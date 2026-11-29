@@ -1,5 +1,5 @@
 ---
-title: "伊勢神宮・二見浦おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "伊勢神宮・二見浦おすすめ高級旅館10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/ise-jingu-futamiura-hotels-guide/"
 hotel_name: "伊勢神宮・二見浦おすすめ宿10選"
 prefecture: "三重県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-31"
 ---
 
-# 伊勢神宮・二見浦おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 伊勢神宮・二見浦おすすめ高級旅館10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ise-jingu-futamiura-hotels-guide/
 - **宿泊施設・特集名**: 伊勢神宮・二見浦おすすめ宿10選

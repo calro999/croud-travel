@@ -1,5 +1,5 @@
 ---
-title: "吉野山・洞川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "吉野山・洞川温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/yoshino-mountain-dorogawa-onsen-hotels-guide/"
 hotel_name: "吉野山・洞川温泉おすすめ宿10選"
 prefecture: "奈良県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-01"
 ---
 
-# 吉野山・洞川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 吉野山・洞川温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yoshino-mountain-dorogawa-onsen-hotels-guide/
 - **宿泊施設・特集名**: 吉野山・洞川温泉おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月のグランピング特集】秋の澄んだ星空と焚き火BBQ！温泉・サウナ付きで快適に過ごす関東・甲信の人気アウトドア宿5選（2026年）"
+title: "グランピング特集の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-kanto-koshin-glamping-bonfire-bbq-guide/"
 hotel_name: "秋のグランピング 星空焚き火＆温泉サウナ宿5選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 18
 last_modified: "2026-10-19"
 ---
 
-# 【10月-11月のグランピング特集】秋の澄んだ星空と焚き火BBQ！温泉・サウナ付きで快適に過ごす関東・甲信の人気アウトドア宿5選（2026年）
+# グランピング特集の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kanto-koshin-glamping-bonfire-bbq-guide/
 - **宿泊施設・特集名**: 秋のグランピング 星空焚き火＆温泉サウナ宿5選

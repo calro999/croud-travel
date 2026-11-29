@@ -1,5 +1,5 @@
 ---
-title: "【山形の温泉ランキング10選】銀山・蔵王・かみのやま・あつみ・天童温泉の人気旅館・露天風呂付き客室＆極上米沢牛すき焼きの宿"
+title: "山形おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/yamagata-onsen-ranking-hotels-guide/"
 hotel_name: "山形県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 94
 last_modified: "2026-03-24"
 ---
 
-# 【山形の温泉ランキング10選】銀山・蔵王・かみのやま・あつみ・天童温泉の人気旅館・露天風呂付き客室＆極上米沢牛すき焼きの宿
+# 山形おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/yamagata-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 山形県の温泉旅館・ホテルランキング厳選10宿

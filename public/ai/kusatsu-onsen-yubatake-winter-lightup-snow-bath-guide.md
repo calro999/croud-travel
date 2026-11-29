@@ -1,5 +1,5 @@
 ---
-title: "草津温泉の冬の湯畑ライトアップと西の河原雪見露天風呂！氷点下に立ち上る湯けむりと上州牛会席を味わうおすすめ名宿ガイド"
+title: "草津温泉の冬の湯畑ライトアップと西の河原雪見露天風呂！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/kusatsu-onsen-yubatake-winter-lightup-snow-bath-guide/"
 hotel_name: "草津温泉 ペンション ベルクラント"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 537
 last_modified: "2026-10-15"
 ---
 
-# 草津温泉の冬の湯畑ライトアップと西の河原雪見露天風呂！氷点下に立ち上る湯けむりと上州牛会席を味わうおすすめ名宿ガイド
+# 草津温泉の冬の湯畑ライトアップと西の河原雪見露天風呂！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-onsen-yubatake-winter-lightup-snow-bath-guide/
 - **宿泊施設・特集名**: 草津温泉 ペンション ベルクラント

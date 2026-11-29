@@ -1,5 +1,5 @@
 ---
-title: "【神奈川の有名なもの＆名物グルメ完全ガイド】神奈川の王道名所・人気お土産・地酒・おすすめ温泉宿（横浜中華街の本格点心）"
+title: "神奈川の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kanagawa-famous-things-gourmet-spots-guide/"
 hotel_name: "神奈川県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 615
 last_modified: "2026-05-30"
 ---
 
-# 【神奈川の有名なもの＆名物グルメ完全ガイド】神奈川の王道名所・人気お土産・地酒・おすすめ温泉宿（横浜中華街の本格点心）
+# 神奈川の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kanagawa-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 神奈川県の有名なもの・観光名所＆厳選おすすめ宿特集

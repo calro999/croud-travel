@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【熊本】阿蘇内牧温泉宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/aso-plaza-hotel-guide/"
 hotel_name: "阿蘇内牧温泉 阿蘇プラザホテル"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 549
 last_modified: "2026-02-18"
 ---
 
-# 【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【熊本】阿蘇内牧温泉宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-plaza-hotel-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 阿蘇プラザホテル

@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027年最新】日本全国温泉地ランキングTOP12＆おすすめ名旅館徹底ガイド｜一生に一度は泊まりたい名湯・露天風呂・美肌の宿"
+title: "【全国】日本屈指の名湯ランキングTOP12＆一度は泊まりたい名旅館ガイド"
 url: "https://croud-travel.pages.dev/posts/japan-onsen-ranking-best-hotels-guide/"
 hotel_name: "草津温泉 ホテル一井"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 5200
 last_modified: "2026-11-09"
 ---
 
-# 【2026-2027年最新】日本全国温泉地ランキングTOP12＆おすすめ名旅館徹底ガイド｜一生に一度は泊まりたい名湯・露天風呂・美肌の宿
+# 【全国】日本屈指の名湯ランキングTOP12＆一度は泊まりたい名旅館ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/japan-onsen-ranking-best-hotels-guide/
 - **宿泊施設・特集名**: 草津温泉 ホテル一井

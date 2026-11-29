@@ -1,5 +1,5 @@
 ---
-title: "冬休みの道後温泉本館リニューアル＆坊っちゃん列車学生旅行！道後ハイカラ通りみかんパフェ・温泉名宿5選"
+title: "冬休みの道後温泉本館リニューアル＆坊っちゃん列車学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-ehime-dogo-onsen-honkan-botan-guide/"
 hotel_name: "愛媛 松山 道後温泉本館全館営業再開＆みかんパフェ 学生友達旅名宿5選"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 360
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの道後温泉本館リニューアル＆坊っちゃん列車学生旅行！道後ハイカラ通りみかんパフェ・温泉名宿5選
+# 冬休みの道後温泉本館リニューアル＆坊っちゃん列車学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-ehime-dogo-onsen-honkan-botan-guide/
 - **宿泊施設・特集名**: 愛媛 松山 道後温泉本館全館営業再開＆みかんパフェ 学生友達旅名宿5選

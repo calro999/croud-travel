@@ -1,5 +1,5 @@
 ---
-title: "【山形・山形市】深山荘 高見屋の温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド"
+title: "【山形】深山荘 高見屋の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/winter-yukimi-onsen-guide/"
 hotel_name: "深山荘 高見屋"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 729
 last_modified: "2026-10-31"
 ---
 
-# 【山形・山形市】深山荘 高見屋の温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド
+# 【山形】深山荘 高見屋の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-yukimi-onsen-guide/
 - **宿泊施設・特集名**: 深山荘 高見屋

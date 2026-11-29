@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の伊豆・大仁温泉】富士山を望む高台露天と狩野川の秋景！大仁ホテル＆修善寺近郊の湯浴み名旅館5選（2026年秋）"
+title: "伊豆の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-shizuoka-izu-ohito-shuzenji-onsen-guide/"
 hotel_name: "伊豆 大仁温泉 富士山眺望＆修善寺近郊名湯宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1202
 last_modified: "2026-11-04"
 ---
 
-# 【10月-11月の伊豆・大仁温泉】富士山を望む高台露天と狩野川の秋景！大仁ホテル＆修善寺近郊の湯浴み名旅館5選（2026年秋）
+# 伊豆の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shizuoka-izu-ohito-shuzenji-onsen-guide/
 - **宿泊施設・特集名**: 伊豆 大仁温泉 富士山眺望＆修善寺近郊名湯宿5選

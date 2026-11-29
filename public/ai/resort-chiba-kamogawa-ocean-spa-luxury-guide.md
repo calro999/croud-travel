@@ -1,5 +1,5 @@
 ---
-title: "【千葉・鴨川市】鴨川館のカップル・記念日ステイ｜人気の鴨川シーワールドまで徒歩3分と客室・露天風呂"
+title: "【千葉】鴨川館記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/resort-chiba-kamogawa-ocean-spa-luxury-guide/"
 hotel_name: "鴨川館"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 1492
 last_modified: "2026-02-13"
 ---
 
-# 【千葉・鴨川市】鴨川館のカップル・記念日ステイ｜人気の鴨川シーワールドまで徒歩3分と客室・露天風呂
+# 【千葉】鴨川館記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/resort-chiba-kamogawa-ocean-spa-luxury-guide/
 - **宿泊施設・特集名**: 鴨川館

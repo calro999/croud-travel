@@ -1,5 +1,5 @@
 ---
-title: "【2026決定版：親戚旅行・三世代旅行におすすめの温泉宿10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較"
+title: "【三世代・グループ家族旅行】みんなで寛げるおすすめ人気温泉宿10選"
 url: "https://croud-travel.pages.dev/posts/relatives-group-travel-family-onsen-hotels-guide/"
 hotel_name: "親戚旅行・三世代グループ向けおすすめ温泉宿特集"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-08-11"
 ---
 
-# 【2026決定版：親戚旅行・三世代旅行におすすめの温泉宿10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較
+# 【三世代・グループ家族旅行】みんなで寛げるおすすめ人気温泉宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/relatives-group-travel-family-onsen-hotels-guide/
 - **宿泊施設・特集名**: 親戚旅行・三世代グループ向けおすすめ温泉宿特集

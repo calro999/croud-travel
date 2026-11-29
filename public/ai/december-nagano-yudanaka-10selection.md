@@ -1,5 +1,5 @@
 ---
-title: "湯田中・渋温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "湯田中・渋温泉郷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/december-nagano-yudanaka-10selection/"
 hotel_name: "湯田中・渋温泉郷おすすめ温泉宿10選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 1004
 last_modified: "2026-11-20"
 ---
 
-# 湯田中・渋温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 湯田中・渋温泉郷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-nagano-yudanaka-10selection/
 - **宿泊施設・特集名**: 湯田中・渋温泉郷おすすめ温泉宿10選

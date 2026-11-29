@@ -1,5 +1,5 @@
 ---
-title: "【兵庫の温泉ランキング10選】有馬・城崎・洲本（淡路島）・赤穂・湯村温泉の人気旅館・露天風呂付き客室＆世界に誇る神戸ビーフ鉄板焼の宿"
+title: "兵庫おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/hyogo-onsen-ranking-hotels-guide/"
 hotel_name: "兵庫県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 143
 last_modified: "2026-08-23"
 ---
 
-# 【兵庫の温泉ランキング10選】有馬・城崎・洲本（淡路島）・赤穂・湯村温泉の人気旅館・露天風呂付き客室＆世界に誇る神戸ビーフ鉄板焼の宿
+# 兵庫おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/hyogo-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 兵庫県の温泉旅館・ホテルランキング厳選10宿

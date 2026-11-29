@@ -1,5 +1,5 @@
 ---
-title: "登別・定山渓おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "登別・定山渓おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-noboribetsu-jozankei-10selection/"
 hotel_name: "登別・定山渓おすすめ温泉宿10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 100
 last_modified: "2026-07-03"
 ---
 
-# 登別・定山渓おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 登別・定山渓おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-noboribetsu-jozankei-10selection/
 - **宿泊施設・特集名**: 登別・定山渓おすすめ温泉宿10選

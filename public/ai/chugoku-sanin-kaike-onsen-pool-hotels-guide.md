@@ -1,5 +1,5 @@
 ---
-title: "鳥取の皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
+title: "鳥取の皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ宿！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/chugoku-sanin-kaike-onsen-pool-hotels-guide/"
 hotel_name: "皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿セレクション"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 1195
 last_modified: "2026-03-16"
 ---
 
-# 鳥取の皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
+# 鳥取の皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ宿！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/chugoku-sanin-kaike-onsen-pool-hotels-guide/
 - **宿泊施設・特集名**: 皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿セレクション

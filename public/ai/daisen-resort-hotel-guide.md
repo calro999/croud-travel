@@ -1,5 +1,5 @@
 ---
-title: "【鳥取・西伯】メルキュール鳥取大山リゾート＆スパの宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【鳥取】メルキュール鳥取大山リゾート＆スパの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/daisen-resort-hotel-guide/"
 hotel_name: "メルキュール鳥取大山リゾート＆スパ"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 2806
 last_modified: "2026-05-05"
 ---
 
-# 【鳥取・西伯】メルキュール鳥取大山リゾート＆スパの宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【鳥取】メルキュール鳥取大山リゾート＆スパの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/daisen-resort-hotel-guide/
 - **宿泊施設・特集名**: メルキュール鳥取大山リゾート＆スパ

@@ -1,5 +1,5 @@
 ---
-title: "八戸・下北半島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "八戸・下北半島おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/"
 hotel_name: "八戸・下北半島おすすめ宿10選"
 prefecture: "青森県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-07"
 ---
 
-# 八戸・下北半島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 八戸・下北半島おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/
 - **宿泊施設・特集名**: 八戸・下北半島おすすめ宿10選

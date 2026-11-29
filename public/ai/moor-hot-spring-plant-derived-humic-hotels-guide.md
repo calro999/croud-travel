@@ -1,5 +1,5 @@
 ---
-title: "モール温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "モール温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/moor-hot-spring-plant-derived-humic-hotels-guide/"
 hotel_name: "モール温泉・植物性フミン酸美肌温泉おすすめ宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-06-06"
 ---
 
-# モール温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# モール温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/moor-hot-spring-plant-derived-humic-hotels-guide/
 - **宿泊施設・特集名**: モール温泉・植物性フミン酸美肌温泉おすすめ宿10選

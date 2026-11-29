@@ -1,5 +1,5 @@
 ---
-title: "萩温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "萩温泉郷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-yamaguchi-hagi-10selection/"
 hotel_name: "萩温泉郷おすすめ温泉宿10選"
 prefecture: "山口県"
@@ -10,7 +10,7 @@ review_count: 2500
 last_modified: "2026-03-12"
 ---
 
-# 萩温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 萩温泉郷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamaguchi-hagi-10selection/
 - **宿泊施設・特集名**: 萩温泉郷おすすめ温泉宿10選

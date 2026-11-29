@@ -1,5 +1,5 @@
 ---
-title: "【福井・あわら市】北陸 あわら温泉 まつや千千の温泉・露天風呂＆泉質ガイド｜日本の宿の贅沢は・お風呂から始まります"
+title: "【福井】北陸の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/awara-matsuya-sensen-guide/"
 hotel_name: "北陸 あわら温泉 まつや千千"
 prefecture: "福井県"
@@ -10,7 +10,7 @@ review_count: 2047
 last_modified: "2026-10-13"
 ---
 
-# 【福井・あわら市】北陸 あわら温泉 まつや千千の温泉・露天風呂＆泉質ガイド｜日本の宿の贅沢は・お風呂から始まります
+# 【福井】北陸の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/awara-matsuya-sensen-guide/
 - **宿泊施設・特集名**: 北陸 あわら温泉 まつや千千

@@ -1,5 +1,5 @@
 ---
-title: "関西・秋の松茸グルメ旅：丹波松茸＆近江牛すき焼き！京都・滋賀の秋の味覚を極める名湯旅館｜失敗しないおすすめ宿ガイド"
+title: "関西・秋の松茸グルメ旅：丹波松茸＆近江牛すき焼き！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/autumn-kansai-matsutake-gourmet-guide/"
 hotel_name: "京都奥座敷や琵琶湖畔で味わう丹波松茸と特選近江牛の饗宴。歴史ある湯処で深まる秋を満喫する大人の贅沢"
 prefecture: "京都府・滋賀県"
@@ -10,7 +10,7 @@ review_count: 369
 last_modified: "2026-02-10"
 ---
 
-# 関西・秋の松茸グルメ旅：丹波松茸＆近江牛すき焼き！京都・滋賀の秋の味覚を極める名湯旅館｜失敗しないおすすめ宿ガイド
+# 関西・秋の松茸グルメ旅：丹波松茸＆近江牛すき焼き！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kansai-matsutake-gourmet-guide/
 - **宿泊施設・特集名**: 京都奥座敷や琵琶湖畔で味わう丹波松茸と特選近江牛の饗宴。歴史ある湯処で深まる秋を満喫する大人の贅沢

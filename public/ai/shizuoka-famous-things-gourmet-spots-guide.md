@@ -1,5 +1,5 @@
 ---
-title: "【静岡の有名なもの＆名物グルメ完全ガイド】静岡の王道名所・人気お土産・地酒・おすすめ温泉宿（伊豆稲取の金目鯛煮付け）"
+title: "静岡の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shizuoka-famous-things-gourmet-spots-guide/"
 hotel_name: "静岡県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3167
 last_modified: "2026-10-09"
 ---
 
-# 【静岡の有名なもの＆名物グルメ完全ガイド】静岡の王道名所・人気お土産・地酒・おすすめ温泉宿（伊豆稲取の金目鯛煮付け）
+# 静岡の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shizuoka-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 静岡県の有名なもの・観光名所＆厳選おすすめ宿特集

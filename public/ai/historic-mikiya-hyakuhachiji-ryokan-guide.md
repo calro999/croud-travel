@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・城崎温泉】城崎温泉 登録有形文化財の宿 三木屋の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【兵庫】城崎温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/historic-mikiya-hyakuhachiji-ryokan-guide/"
 hotel_name: "城崎温泉 登録有形文化財の宿 三木屋"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 249
 last_modified: "2026-05-13"
 ---
 
-# 【兵庫・城崎温泉】城崎温泉 登録有形文化財の宿 三木屋の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【兵庫】城崎温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/historic-mikiya-hyakuhachiji-ryokan-guide/
 - **宿泊施設・特集名**: 城崎温泉 登録有形文化財の宿 三木屋

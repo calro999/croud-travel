@@ -1,5 +1,5 @@
 ---
-title: "【青森・弘前市】弘前パークホテルの温泉・露天風呂＆泉質ガイド｜当ホテルは全客室禁煙となっております"
+title: "【青森】弘前パークホテルの温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/hirosaki-park-hotel-aomori-stay-guide/"
 hotel_name: "弘前パークホテル"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 2751
 last_modified: "2026-03-28"
 ---
 
-# 【青森・弘前市】弘前パークホテルの温泉・露天風呂＆泉質ガイド｜当ホテルは全客室禁煙となっております
+# 【青森】弘前パークホテルの温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/hirosaki-park-hotel-aomori-stay-guide/
 - **宿泊施設・特集名**: 弘前パークホテル

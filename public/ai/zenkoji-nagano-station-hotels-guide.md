@@ -1,5 +1,5 @@
 ---
-title: "【長野・長野市】善光寺・長野駅前おすすめホテル厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "【長野・長野市】善光寺・長野駅前おすすめホテル厳選ガイド"
 url: "https://croud-travel.pages.dev/posts/zenkoji-nagano-station-hotels-guide/"
 hotel_name: "善光寺・長野駅前おすすめホテルセレクション"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 3075
 last_modified: "2026-10-16"
 ---
 
-# 【長野・長野市】善光寺・長野駅前おすすめホテル厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 【長野・長野市】善光寺・長野駅前おすすめホテル厳選ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/zenkoji-nagano-station-hotels-guide/
 - **宿泊施設・特集名**: 善光寺・長野駅前おすすめホテルセレクション

@@ -1,5 +1,5 @@
 ---
-title: "囲炉裏でブランド牛が味わえるおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "囲炉裏でブランド牛が味わえるおすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-wagyu-beef-hotels-guide/"
 hotel_name: "囲炉裏炭火焼き・特選ブランド牛おすすめ温泉宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-09-25"
 ---
 
-# 囲炉裏でブランド牛が味わえるおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 囲炉裏でブランド牛が味わえるおすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-wagyu-beef-hotels-guide/
 - **宿泊施設・特集名**: 囲炉裏炭火焼き・特選ブランド牛おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【埼玉・秩父市】秩父七湯『御代の湯』 新木鉱泉旅館の温泉・露天風呂＆泉質ガイド｜2025楽天トラベルアワード13度目の受賞・民芸調のほのぼ徹底ガイド"
+title: "【埼玉】秩父七湯『御代の湯』の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/chichibu-onsen-ryokan-guide/"
 hotel_name: "秩父七湯『御代の湯』 新木鉱泉旅館"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 2178
 last_modified: "2026-04-14"
 ---
 
-# 【埼玉・秩父市】秩父七湯『御代の湯』 新木鉱泉旅館の温泉・露天風呂＆泉質ガイド｜2025楽天トラベルアワード13度目の受賞・民芸調のほのぼ徹底ガイド
+# 【埼玉】秩父七湯『御代の湯』の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/chichibu-onsen-ryokan-guide/
 - **宿泊施設・特集名**: 秩父七湯『御代の湯』 新木鉱泉旅館

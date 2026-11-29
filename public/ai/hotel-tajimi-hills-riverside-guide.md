@@ -1,5 +1,5 @@
 ---
-title: "ホテル多治見ヒルズ リバーサイド店：美濃焼の窯元めぐり＆虎渓山永保寺観光！長期連泊割引と快適Wi-Fiビジネス｜失敗しないおすすめ宿ガイド"
+title: "ホテル多治見ヒルズ リバーサイド店：美濃焼の窯元めぐり＆虎渓山永保寺観光！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/hotel-tajimi-hills-riverside-guide/"
 hotel_name: "ホテル多治見ヒルズ リバーサイド店（岐阜）"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 561
 last_modified: "2026-06-22"
 ---
 
-# ホテル多治見ヒルズ リバーサイド店：美濃焼の窯元めぐり＆虎渓山永保寺観光！長期連泊割引と快適Wi-Fiビジネス｜失敗しないおすすめ宿ガイド
+# ホテル多治見ヒルズ リバーサイド店：美濃焼の窯元めぐり＆虎渓山永保寺観光！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-tajimi-hills-riverside-guide/
 - **宿泊施設・特集名**: ホテル多治見ヒルズ リバーサイド店（岐阜）

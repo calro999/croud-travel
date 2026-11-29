@@ -1,5 +1,5 @@
 ---
-title: "水上温泉郷の谷川岳冠雪パノラマと利根川渓谷雪見露天風呂！首都圏から新幹線で行く白銀秘湯と上州牛会席名宿ガイド"
+title: "水上温泉郷の谷川岳冠雪パノラマと利根川渓谷雪見露天風呂！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/minakami-onsen-tanigawadake-snow-river-roten-guide/"
 hotel_name: "水上温泉 ペンション 朝ねぼう"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 635
 last_modified: "2026-10-21"
 ---
 
-# 水上温泉郷の谷川岳冠雪パノラマと利根川渓谷雪見露天風呂！首都圏から新幹線で行く白銀秘湯と上州牛会席名宿ガイド
+# 水上温泉郷の谷川岳冠雪パノラマと利根川渓谷雪見露天風呂！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/minakami-onsen-tanigawadake-snow-river-roten-guide/
 - **宿泊施設・特集名**: 水上温泉 ペンション 朝ねぼう

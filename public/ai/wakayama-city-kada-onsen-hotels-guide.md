@@ -1,5 +1,5 @@
 ---
-title: "和歌山市・加太おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "和歌山市・加太おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/wakayama-city-kada-onsen-hotels-guide/"
 hotel_name: "和歌山市・加太おすすめ宿10選"
 prefecture: "和歌山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-11"
 ---
 
-# 和歌山市・加太おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 和歌山市・加太おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/wakayama-city-kada-onsen-hotels-guide/
 - **宿泊施設・特集名**: 和歌山市・加太おすすめ宿10選

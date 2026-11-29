@@ -1,5 +1,5 @@
 ---
-title: "【京都・東山】永観堂・清水寺・東福寺の紅葉ライトアップ夜間特別拝観！秋の古都を雅に歩く大人の特選名宿5選"
+title: "【京都・東山】永観堂・清水寺・東福寺の紅葉ライトアップ夜間特別拝観！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/autumn-kyoto-momiji-lightup-eikando-kiyomizu-hotels-guide/"
 hotel_name: "京都紅葉ライトアップ周辺 厳選名宿5選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 3879
 last_modified: "2026-01-30"
 ---
 
-# 【京都・東山】永観堂・清水寺・東福寺の紅葉ライトアップ夜間特別拝観！秋の古都を雅に歩く大人の特選名宿5選
+# 【京都・東山】永観堂・清水寺・東福寺の紅葉ライトアップ夜間特別拝観！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyoto-momiji-lightup-eikando-kiyomizu-hotels-guide/
 - **宿泊施設・特集名**: 京都紅葉ライトアップ周辺 厳選名宿5選

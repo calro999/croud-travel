@@ -1,5 +1,5 @@
 ---
-title: "【岐阜・奥飛騨温泉郷/新穂高】新穂高ロープウェイ白銀パノラマ＆雪見露天風呂完全攻略！北アルプス槍ヶ岳の冬絶景と極上A5飛騨牛を味わい尽くす名門温泉宿5選"
+title: "岐阜の新穂高ロープウェイ白銀パ！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-okuhida-shin-hotaka-ropeway-snow-onsen-hotels-guide/"
 hotel_name: "匠の宿 深山桜庵（共立リゾート）・穂高荘 山のホテル ほか"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 1771
 last_modified: "2026-11-01"
 ---
 
-# 【岐阜・奥飛騨温泉郷/新穂高】新穂高ロープウェイ白銀パノラマ＆雪見露天風呂完全攻略！北アルプス槍ヶ岳の冬絶景と極上A5飛騨牛を味わい尽くす名門温泉宿5選
+# 岐阜の新穂高ロープウェイ白銀パ！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-okuhida-shin-hotaka-ropeway-snow-onsen-hotels-guide/
 - **宿泊施設・特集名**: 匠の宿 深山桜庵（共立リゾート）・穂高荘 山のホテル ほか

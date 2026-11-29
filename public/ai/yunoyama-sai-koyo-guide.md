@@ -1,5 +1,5 @@
 ---
-title: "【三重・三重郡】湯の山温泉 彩向陽（いろどりこうよう）の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【三重】湯の山温泉 彩向陽の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/yunoyama-sai-koyo-guide/"
 hotel_name: "湯の山温泉 彩向陽（いろどりこうよう）"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 1194
 last_modified: "2026-06-09"
 ---
 
-# 【三重・三重郡】湯の山温泉 彩向陽（いろどりこうよう）の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【三重】湯の山温泉 彩向陽の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-sai-koyo-guide/
 - **宿泊施設・特集名**: 湯の山温泉 彩向陽（いろどりこうよう）

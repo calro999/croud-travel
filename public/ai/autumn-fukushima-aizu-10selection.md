@@ -1,5 +1,5 @@
 ---
-title: "会津若松・東山温泉・磐梯山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "会津若松・東山温泉・磐梯山おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-fukushima-aizu-10selection/"
 hotel_name: "会津若松・東山温泉・磐梯山おすすめ温泉宿10選"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 6722
 last_modified: "2026-06-09"
 ---
 
-# 会津若松・東山温泉・磐梯山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 会津若松・東山温泉・磐梯山おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-fukushima-aizu-10selection/
 - **宿泊施設・特集名**: 会津若松・東山温泉・磐梯山おすすめ温泉宿10選

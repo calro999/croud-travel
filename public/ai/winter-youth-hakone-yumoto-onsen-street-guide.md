@@ -1,5 +1,5 @@
 ---
-title: "冬休みの箱根湯本温泉街食べ歩き＆ロマンスカー学生旅行！映えスイーツと露天風呂付き客室・格安名宿5選"
+title: "冬休みの箱根湯本温泉街食べ歩き＆ロマンスカー学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-hakone-yumoto-onsen-street-guide/"
 hotel_name: "神奈川 箱根湯本 温泉街食べ歩き＆ロマンスカー学生・友達旅名宿5選"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの箱根湯本温泉街食べ歩き＆ロマンスカー学生旅行！映えスイーツと露天風呂付き客室・格安名宿5選
+# 冬休みの箱根湯本温泉街食べ歩き＆ロマンスカー学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-hakone-yumoto-onsen-street-guide/
 - **宿泊施設・特集名**: 神奈川 箱根湯本 温泉街食べ歩き＆ロマンスカー学生・友達旅名宿5選

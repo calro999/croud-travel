@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】本格座禅・写経・朝のお勤め体験！禅リトリート＆美の宿坊ホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "本格座禅・写経・朝のお勤め体験！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/zen-meditation-shukubo-temple-retreat-hotels-guide/"
 hotel_name: "本格座禅・写経・朝のお勤め体験！禅リトリート＆美の宿坊ホテルおすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-01-20"
 ---
 
-# 【2026最新】本格座禅・写経・朝のお勤め体験！禅リトリート＆美の宿坊ホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# 本格座禅・写経・朝のお勤め体験！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/zen-meditation-shukubo-temple-retreat-hotels-guide/
 - **宿泊施設・特集名**: 本格座禅・写経・朝のお勤め体験！禅リトリート＆美の宿坊ホテルおすすめ10選

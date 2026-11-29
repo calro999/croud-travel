@@ -1,5 +1,5 @@
 ---
-title: "冬休みの福井・恐竜博物館リニューアル探検＆越前おろしそば！学生友達旅で大迫力化石と冬の美味を満喫する名宿5選"
+title: "冬休みの福井・恐竜博物館リニューアル探検＆越前おろしそば！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-fukui-dinosaur-museum-echizen-crab-guide/"
 hotel_name: "福井 福井県立恐竜博物館＆越前ガニ 学生友達旅名宿5選"
 prefecture: "福井県"
@@ -10,7 +10,7 @@ review_count: 1610
 last_modified: "2026-10-19"
 ---
 
-# 冬休みの福井・恐竜博物館リニューアル探検＆越前おろしそば！学生友達旅で大迫力化石と冬の美味を満喫する名宿5選
+# 冬休みの福井・恐竜博物館リニューアル探検＆越前おろしそば！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-fukui-dinosaur-museum-echizen-crab-guide/
 - **宿泊施設・特集名**: 福井 福井県立恐竜博物館＆越前ガニ 学生友達旅名宿5選

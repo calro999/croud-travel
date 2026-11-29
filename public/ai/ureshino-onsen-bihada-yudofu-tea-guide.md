@@ -1,5 +1,5 @@
 ---
-title: "【佐賀・嬉野市】嬉野温泉 旅館 吉田屋の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド"
+title: "【佐賀】嬉野温泉 旅館 吉田屋の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/ureshino-onsen-bihada-yudofu-tea-guide/"
 hotel_name: "嬉野温泉 旅館 吉田屋"
 prefecture: "佐賀県"
@@ -10,7 +10,7 @@ review_count: 1251
 last_modified: "2026-06-04"
 ---
 
-# 【佐賀・嬉野市】嬉野温泉 旅館 吉田屋の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド
+# 【佐賀】嬉野温泉 旅館 吉田屋の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/ureshino-onsen-bihada-yudofu-tea-guide/
 - **宿泊施設・特集名**: 嬉野温泉 旅館 吉田屋

@@ -1,5 +1,5 @@
 ---
-title: "絶景足湯カフェ・足湯テラスが人気のおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "【海を望む足湯カフェ＆バー】絶景テラスでくつろげるおすすめ温泉ホテル10選"
 url: "https://croud-travel.pages.dev/posts/ocean-footbath-cafe-bar-hotels-guide/"
 hotel_name: "絶景足湯カフェ・足湯バーおすすめホテル宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-21"
 ---
 
-# 絶景足湯カフェ・足湯テラスが人気のおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 【海を望む足湯カフェ＆バー】絶景テラスでくつろげるおすすめ温泉ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/ocean-footbath-cafe-bar-hotels-guide/
 - **宿泊施設・特集名**: 絶景足湯カフェ・足湯バーおすすめホテル宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【長野・下伊那】昼神温泉 湯多利の里 伊那華の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【長野】昼神温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/hirugami-inaka-guide/"
 hotel_name: "昼神温泉 湯多利の里 伊那華"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 585
 last_modified: "2026-03-10"
 ---
 
-# 【長野・下伊那】昼神温泉 湯多利の里 伊那華の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【長野】昼神温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hirugami-inaka-guide/
 - **宿泊施設・特集名**: 昼神温泉 湯多利の里 伊那華

@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊豆の国市】伊豆長岡温泉 ホテル天坊に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【静岡】伊豆長岡温泉 ホテル天坊宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/izunagaoka-tenbo-guide/"
 hotel_name: "伊豆長岡温泉 ホテル天坊"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 711
 last_modified: "2026-01-19"
 ---
 
-# 【静岡・伊豆の国市】伊豆長岡温泉 ホテル天坊に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【静岡】伊豆長岡温泉 ホテル天坊宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/izunagaoka-tenbo-guide/
 - **宿泊施設・特集名**: 伊豆長岡温泉 ホテル天坊

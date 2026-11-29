@@ -1,5 +1,5 @@
 ---
-title: "冬休みの世界遺産日光東照宮＆江戸ワンダーランド日光江戸村学生旅行！忍者変身体験と湯波御膳・温泉名宿5選"
+title: "冬休みの世界遺産日光東照宮＆江戸ワンダーランド日光江戸村学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-nikko-kinugawa-edo-wonderland-guide/"
 hotel_name: "栃木 日光・鬼怒川 日光東照宮初詣＆江戸村忍者変身 学生友達旅名宿5選"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの世界遺産日光東照宮＆江戸ワンダーランド日光江戸村学生旅行！忍者変身体験と湯波御膳・温泉名宿5選
+# 冬休みの世界遺産日光東照宮＆江戸ワンダーランド日光江戸村学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-nikko-kinugawa-edo-wonderland-guide/
 - **宿泊施設・特集名**: 栃木 日光・鬼怒川 日光東照宮初詣＆江戸村忍者変身 学生友達旅名宿5選

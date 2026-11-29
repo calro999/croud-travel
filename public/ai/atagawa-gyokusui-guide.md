@@ -1,5 +1,5 @@
 ---
-title: "【静岡・東伊豆・河津】伊豆熱川温泉 迎賓館 玉翠｜楽天トラベル高評価宿の温泉・客室・料金比較"
+title: "【静岡】伊豆熱川温泉の宿泊プラン！温泉・客室・料金情報"
 url: "https://croud-travel.pages.dev/posts/atagawa-gyokusui-guide/"
 hotel_name: "伊豆熱川温泉 迎賓館 玉翠"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 13
 last_modified: "2026-02-09"
 ---
 
-# 【静岡・東伊豆・河津】伊豆熱川温泉 迎賓館 玉翠｜楽天トラベル高評価宿の温泉・客室・料金比較
+# 【静岡】伊豆熱川温泉の宿泊プラン！温泉・客室・料金情報
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-gyokusui-guide/
 - **宿泊施設・特集名**: 伊豆熱川温泉 迎賓館 玉翠

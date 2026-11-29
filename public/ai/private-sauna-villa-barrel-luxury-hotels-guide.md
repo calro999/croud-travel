@@ -1,5 +1,5 @@
 ---
-title: "客室サウナ付きおすすめ温泉宿ヴィラ10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "客室サウナ付きおすすめ温泉宿ヴィラ10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/private-sauna-villa-barrel-luxury-hotels-guide/"
 hotel_name: "客室プライベートサウナ・温泉ヴィラおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-08-14"
 ---
 
-# 客室サウナ付きおすすめ温泉宿ヴィラ10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 客室サウナ付きおすすめ温泉宿ヴィラ10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/private-sauna-villa-barrel-luxury-hotels-guide/
 - **宿泊施設・特集名**: 客室プライベートサウナ・温泉ヴィラおすすめ10選

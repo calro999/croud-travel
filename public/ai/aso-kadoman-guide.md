@@ -1,5 +1,5 @@
 ---
-title: "【熊本】阿蘇内牧温泉 ホテル角万の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【熊本】阿蘇内牧温泉 ホテル角万の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/aso-kadoman-guide/"
 hotel_name: "阿蘇内牧温泉 ホテル角万"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 302
 last_modified: "2026-05-25"
 ---
 
-# 【熊本】阿蘇内牧温泉 ホテル角万の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【熊本】阿蘇内牧温泉 ホテル角万の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-kadoman-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 ホテル角万

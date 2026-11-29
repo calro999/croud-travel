@@ -1,5 +1,5 @@
 ---
-title: "【岐阜・長野】晩秋の白川郷合掌造りライトアップ＆上高地閉山祭から奥飛騨雪見温泉へ！飛騨牛と秘湯を巡る大人の山岳リゾート宿5選"
+title: "【白川郷・飛騨高山・奥飛騨】ライトアップと雪見温泉！大人の山岳リゾート宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-winter-shirakawago-okuhida-takayama-hotels-guide/"
 hotel_name: "白川郷＆奥飛騨雪見温泉 厳選名宿5選"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 3370
 last_modified: "2026-02-21"
 ---
 
-# 【岐阜・長野】晩秋の白川郷合掌造りライトアップ＆上高地閉山祭から奥飛騨雪見温泉へ！飛騨牛と秘湯を巡る大人の山岳リゾート宿5選
+# 【白川郷・飛騨高山・奥飛騨】ライトアップと雪見温泉！大人の山岳リゾート宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-winter-shirakawago-okuhida-takayama-hotels-guide/
 - **宿泊施設・特集名**: 白川郷＆奥飛騨雪見温泉 厳選名宿5選

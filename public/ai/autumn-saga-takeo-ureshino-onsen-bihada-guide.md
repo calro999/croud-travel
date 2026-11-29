@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の佐賀・武雄嬉野】日本三大美肌の湯とうれしの茶・とろける温泉湯どうふ！武雄御船山楽園の紅葉まつりと佐賀牛名宿5選（2026年）"
+title: "佐賀の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-saga-takeo-ureshino-onsen-bihada-guide/"
 hotel_name: "佐賀 武雄温泉・嬉野温泉 美肌湯＆御船山楽園紅葉名宿5選"
 prefecture: "佐賀県"
@@ -10,7 +10,7 @@ review_count: 1219
 last_modified: "2026-11-02"
 ---
 
-# 【10月-11月の佐賀・武雄嬉野】日本三大美肌の湯とうれしの茶・とろける温泉湯どうふ！武雄御船山楽園の紅葉まつりと佐賀牛名宿5選（2026年）
+# 佐賀の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-saga-takeo-ureshino-onsen-bihada-guide/
 - **宿泊施設・特集名**: 佐賀 武雄温泉・嬉野温泉 美肌湯＆御船山楽園紅葉名宿5選

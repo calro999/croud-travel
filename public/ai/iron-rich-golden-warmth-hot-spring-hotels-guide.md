@@ -1,5 +1,5 @@
 ---
-title: "含鉄泉が自慢のおすすめ金泉にごり湯宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "含鉄泉が自慢のおすすめ金泉にごり湯宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/iron-rich-golden-warmth-hot-spring-hotels-guide/"
 hotel_name: "含鉄泉・黄金の湯赤茶色にごり湯温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-18"
 ---
 
-# 含鉄泉が自慢のおすすめ金泉にごり湯宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 含鉄泉が自慢のおすすめ金泉にごり湯宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/iron-rich-golden-warmth-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 含鉄泉・黄金の湯赤茶色にごり湯温泉宿おすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【2027年GW・北海道花見ホテル】五稜郭1,500本桜＆松前城へ！日本最後の満開桜と湯の川温泉・海鮮朝食5選"
+title: "【2027年GW・北海道花見ホテル】五稜郭1,500本桜＆松前城へ！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/hanami-2027-hokkaido-hakodate-goryokaku-matsumae-sapporo-sakura-hotels-guide/"
 hotel_name: "湯の川温泉　平成館　しおさい亭　別館花月・ラビスタ函館ベイＡＮＮＥＸ（共立リゾート） ほか厳選5宿"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.58
 last_modified: "2026-11-21"
 ---
 
-# 【2027年GW・北海道花見ホテル】五稜郭1,500本桜＆松前城へ！日本最後の満開桜と湯の川温泉・海鮮朝食5選
+# 【2027年GW・北海道花見ホテル】五稜郭1,500本桜＆松前城へ！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hanami-2027-hokkaido-hakodate-goryokaku-matsumae-sapporo-sakura-hotels-guide/
 - **宿泊施設・特集名**: 湯の川温泉　平成館　しおさい亭　別館花月・ラビスタ函館ベイＡＮＮＥＸ（共立リゾート） ほか厳選5宿

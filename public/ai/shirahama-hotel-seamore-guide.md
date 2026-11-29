@@ -1,5 +1,5 @@
 ---
-title: "【和歌山】ＳＨＩＲＡＨＡＭＡの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【和歌山】ＳＨＩＲＡＨＡＭＡの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/shirahama-hotel-seamore-guide/"
 hotel_name: "ＳＨＩＲＡＨＡＭＡ ＫＥＹ ＴＥＲＲＡＣＥ ＨＯＴＥＬ ＳＥＡＭＯＲＥ（ホテルシーモア）"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 2411
 last_modified: "2026-04-08"
 ---
 
-# 【和歌山】ＳＨＩＲＡＨＡＭＡの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【和歌山】ＳＨＩＲＡＨＡＭＡの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/shirahama-hotel-seamore-guide/
 - **宿泊施設・特集名**: ＳＨＩＲＡＨＡＭＡ ＫＥＹ ＴＥＲＲＡＣＥ ＨＯＴＥＬ ＳＥＡＭＯＲＥ（ホテルシーモア）

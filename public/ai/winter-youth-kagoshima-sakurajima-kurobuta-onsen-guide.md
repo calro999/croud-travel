@@ -1,5 +1,5 @@
 ---
-title: "冬休みの鹿児島・桜島フェリーうどん＆黒豚しゃぶしゃぶ！学生友達旅で雄大火山と砂むし温泉を体感する名宿5選"
+title: "冬休みの鹿児島・桜島フェリーうどん＆黒豚しゃぶしゃぶ！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-kagoshima-sakurajima-kurobuta-onsen-guide/"
 hotel_name: "鹿児島 桜島フェリー＆黒豚しゃぶしゃぶ 学生友達旅名宿5選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 531
 last_modified: "2026-10-24"
 ---
 
-# 冬休みの鹿児島・桜島フェリーうどん＆黒豚しゃぶしゃぶ！学生友達旅で雄大火山と砂むし温泉を体感する名宿5選
+# 冬休みの鹿児島・桜島フェリーうどん＆黒豚しゃぶしゃぶ！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-kagoshima-sakurajima-kurobuta-onsen-guide/
 - **宿泊施設・特集名**: 鹿児島 桜島フェリー＆黒豚しゃぶしゃぶ 学生友達旅名宿5選

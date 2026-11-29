@@ -1,5 +1,5 @@
 ---
-title: "お台場・東京ベイ・奥多摩おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "お台場・東京ベイ・奥多摩おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/odaiba-tokyo-bay-okutama-hotels-guide/"
 hotel_name: "お台場・東京ベイ・奥多摩おすすめ宿10選"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-27"
 ---
 
-# お台場・東京ベイ・奥多摩おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# お台場・東京ベイ・奥多摩おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/odaiba-tokyo-bay-okutama-hotels-guide/
 - **宿泊施設・特集名**: お台場・東京ベイ・奥多摩おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "別府八湯・鉄輪・観海寺おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "別府八湯・鉄輪・観海寺おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-oita-beppu-10selection/"
 hotel_name: "別府八湯・鉄輪・観海寺おすすめ温泉宿10選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 7
 last_modified: "2026-07-06"
 ---
 
-# 別府八湯・鉄輪・観海寺おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 別府八湯・鉄輪・観海寺おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-oita-beppu-10selection/
 - **宿泊施設・特集名**: 別府八湯・鉄輪・観海寺おすすめ温泉宿10選

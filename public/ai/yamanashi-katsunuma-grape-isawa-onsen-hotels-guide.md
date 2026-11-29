@@ -1,5 +1,5 @@
 ---
-title: "【山梨・笛吹市】石和温泉 華やぎの章 慶山の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【山梨】石和温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/yamanashi-katsunuma-grape-isawa-onsen-hotels-guide/"
 hotel_name: "石和温泉 華やぎの章 慶山"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 2019
 last_modified: "2026-09-30"
 ---
 
-# 【山梨・笛吹市】石和温泉 華やぎの章 慶山の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【山梨】石和温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/yamanashi-katsunuma-grape-isawa-onsen-hotels-guide/
 - **宿泊施設・特集名**: 石和温泉 華やぎの章 慶山

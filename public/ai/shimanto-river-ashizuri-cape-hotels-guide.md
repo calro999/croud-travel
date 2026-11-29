@@ -1,5 +1,5 @@
 ---
-title: "四万十川・足摺岬おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "四万十川・足摺岬おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/shimanto-river-ashizuri-cape-hotels-guide/"
 hotel_name: "四万十川・足摺岬おすすめ宿10選"
 prefecture: "高知県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-17"
 ---
 
-# 四万十川・足摺岬おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 四万十川・足摺岬おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shimanto-river-ashizuri-cape-hotels-guide/
 - **宿泊施設・特集名**: 四万十川・足摺岬おすすめ宿10選

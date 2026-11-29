@@ -1,5 +1,5 @@
 ---
-title: "【岐阜・下呂市】下呂温泉 水明館の朝食・夕食グルメ徹底解説｜A5飛騨牛の朴葉味噌焼き＆趣のことなる三箇所の大浴場と充実した設備が自慢です"
+title: "【岐阜】下呂温泉 水明館のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/gero-suimeikan-guide/"
 hotel_name: "下呂温泉 水明館"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 6417
 last_modified: "2026-04-19"
 ---
 
-# 【岐阜・下呂市】下呂温泉 水明館の朝食・夕食グルメ徹底解説｜A5飛騨牛の朴葉味噌焼き＆趣のことなる三箇所の大浴場と充実した設備が自慢です
+# 【岐阜】下呂温泉 水明館のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/gero-suimeikan-guide/
 - **宿泊施設・特集名**: 下呂温泉 水明館

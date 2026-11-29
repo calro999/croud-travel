@@ -1,5 +1,5 @@
 ---
-title: "【青森・青森市】酸ヶ湯温泉旅館の温泉・露天風呂＆泉質ガイド｜昔ながらの混浴を守っています"
+title: "【青森】酸ヶ湯温泉旅館の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/sukayu-onsen-guide/"
 hotel_name: "酸ヶ湯温泉旅館"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 1560
 last_modified: "2026-06-30"
 ---
 
-# 【青森・青森市】酸ヶ湯温泉旅館の温泉・露天風呂＆泉質ガイド｜昔ながらの混浴を守っています
+# 【青森】酸ヶ湯温泉旅館の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/sukayu-onsen-guide/
 - **宿泊施設・特集名**: 酸ヶ湯温泉旅館

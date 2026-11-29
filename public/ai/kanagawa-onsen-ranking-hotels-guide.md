@@ -1,5 +1,5 @@
 ---
-title: "【神奈川の温泉ランキング10選】箱根湯本・強羅・仙石原・芦ノ湖・湯河原温泉の人気旅館・露天風呂付き客室＆横浜中華街の本格点心の宿"
+title: "神奈川おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/kanagawa-onsen-ranking-hotels-guide/"
 hotel_name: "神奈川県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 381
 last_modified: "2026-07-20"
 ---
 
-# 【神奈川の温泉ランキング10選】箱根湯本・強羅・仙石原・芦ノ湖・湯河原温泉の人気旅館・露天風呂付き客室＆横浜中華街の本格点心の宿
+# 神奈川おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/kanagawa-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 神奈川県の温泉旅館・ホテルランキング厳選10宿

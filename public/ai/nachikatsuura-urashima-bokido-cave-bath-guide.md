@@ -1,5 +1,5 @@
 ---
-title: "南紀勝浦：ホテル浦島「大洞窟風呂 忘帰洞」完全宿泊ルポ！海蝕洞窟の絶景温泉と生マグロ会席｜失敗しないおすすめ宿ガイド"
+title: "南紀勝浦：ホテル浦島「大洞窟風呂 忘帰洞」完全宿泊ルポ！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/nachikatsuura-urashima-bokido-cave-bath-guide/"
 hotel_name: "南紀勝浦温泉 ホテル浦島"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 6497
 last_modified: "2026-08-30"
 ---
 
-# 南紀勝浦：ホテル浦島「大洞窟風呂 忘帰洞」完全宿泊ルポ！海蝕洞窟の絶景温泉と生マグロ会席｜失敗しないおすすめ宿ガイド
+# 南紀勝浦：ホテル浦島「大洞窟風呂 忘帰洞」完全宿泊ルポ！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/nachikatsuura-urashima-bokido-cave-bath-guide/
 - **宿泊施設・特集名**: 南紀勝浦温泉 ホテル浦島

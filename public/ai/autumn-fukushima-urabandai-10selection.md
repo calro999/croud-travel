@@ -1,5 +1,5 @@
 ---
-title: "裏磐梯・五色沼おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "裏磐梯・五色沼おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-fukushima-urabandai-10selection/"
 hotel_name: "裏磐梯・五色沼おすすめ温泉宿10選"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 202
 last_modified: "2026-05-28"
 ---
 
-# 裏磐梯・五色沼おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 裏磐梯・五色沼おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-fukushima-urabandai-10selection/
 - **宿泊施設・特集名**: 裏磐梯・五色沼おすすめ温泉宿10選

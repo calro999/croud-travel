@@ -1,5 +1,5 @@
 ---
-title: "【2026年11月の金沢】兼六園雪吊り開幕＆金沢城ライトアップ・11月6日解禁「香箱ガニ」美食特選宿5選"
+title: "【11月の金沢】兼六園の雪吊りと解禁香箱ガニ！秋の味覚とライトアップの宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-november-kanazawa-yukitsuri-kobako-guide/"
 hotel_name: "金沢 兼六園雪吊り＆香箱ガニ特選名宿"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 2877
 last_modified: "2026-11-03"
 ---
 
-# 【2026年11月の金沢】兼六園雪吊り開幕＆金沢城ライトアップ・11月6日解禁「香箱ガニ」美食特選宿5選
+# 【11月の金沢】兼六園の雪吊りと解禁香箱ガニ！秋の味覚とライトアップの宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-kanazawa-yukitsuri-kobako-guide/
 - **宿泊施設・特集名**: 金沢 兼六園雪吊り＆香箱ガニ特選名宿

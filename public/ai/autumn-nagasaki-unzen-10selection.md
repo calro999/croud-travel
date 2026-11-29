@@ -1,5 +1,5 @@
 ---
-title: "雲仙温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "雲仙温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nagasaki-unzen-10selection/"
 hotel_name: "雲仙温泉おすすめ温泉宿10選"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 31
 last_modified: "2026-08-14"
 ---
 
-# 雲仙温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 雲仙温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nagasaki-unzen-10selection/
 - **宿泊施設・特集名**: 雲仙温泉おすすめ温泉宿10選

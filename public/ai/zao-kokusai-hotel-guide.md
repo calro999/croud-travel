@@ -1,5 +1,5 @@
 ---
-title: "【山形・山形市】蔵王温泉 蔵王国際ホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【山形】蔵王温泉 蔵王国際ホテル宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/zao-kokusai-hotel-guide/"
 hotel_name: "蔵王温泉 蔵王国際ホテル"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1564
 last_modified: "2026-03-02"
 ---
 
-# 【山形・山形市】蔵王温泉 蔵王国際ホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【山形】蔵王温泉 蔵王国際ホテル宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/zao-kokusai-hotel-guide/
 - **宿泊施設・特集名**: 蔵王温泉 蔵王国際ホテル

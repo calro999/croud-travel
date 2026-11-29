@@ -1,5 +1,5 @@
 ---
-title: "下関の本場とらふぐフルコースと長門湯本温泉！元乃隅神社開運初詣と冬の日本海絶景を巡る大人の美食湯宿ガイド"
+title: "下関の本場とらふぐフルコースと長門湯本温泉！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/shimonoseki-torafugu-nagato-yumoto-onsen-motonosumi-winter-guide/"
 hotel_name: "長門湯本温泉 山村別館"
 prefecture: "山口県"
@@ -10,7 +10,7 @@ review_count: 941
 last_modified: "2026-11-20"
 ---
 
-# 下関の本場とらふぐフルコースと長門湯本温泉！元乃隅神社開運初詣と冬の日本海絶景を巡る大人の美食湯宿ガイド
+# 下関の本場とらふぐフルコースと長門湯本温泉！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shimonoseki-torafugu-nagato-yumoto-onsen-motonosumi-winter-guide/
 - **宿泊施設・特集名**: 長門湯本温泉 山村別館

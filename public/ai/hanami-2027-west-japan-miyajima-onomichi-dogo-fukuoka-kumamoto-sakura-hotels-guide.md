@@ -1,5 +1,5 @@
 ---
-title: "【2027年春・西日本花見宿】宮島厳島神社・尾道千光寺・道後温泉・福岡城・熊本城！瀬戸内＆九州の名宿5選"
+title: "【西日本の桜名所】宮島・尾道・道後温泉・福岡城！お花見満喫おすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/hanami-2027-west-japan-miyajima-onomichi-dogo-fukuoka-kumamoto-sakura-hotels-guide/"
 hotel_name: "宮島潮湯温泉　錦水館・安芸グランドホテル ほか厳選5宿"
 prefecture: "広島県"
@@ -9,7 +9,7 @@ rating: 4.45
 last_modified: "2026-11-21"
 ---
 
-# 【2027年春・西日本花見宿】宮島厳島神社・尾道千光寺・道後温泉・福岡城・熊本城！瀬戸内＆九州の名宿5選
+# 【西日本の桜名所】宮島・尾道・道後温泉・福岡城！お花見満喫おすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/hanami-2027-west-japan-miyajima-onomichi-dogo-fukuoka-kumamoto-sakura-hotels-guide/
 - **宿泊施設・特集名**: 宮島潮湯温泉　錦水館・安芸グランドホテル ほか厳選5宿

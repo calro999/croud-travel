@@ -1,5 +1,5 @@
 ---
-title: "【静岡・熱海】熱海海上花火大会（冬）＆熱海梅園「日本一遅い紅葉と日本一早い梅」完全攻略！澄んだ冬空を焦がす大空中ナイアガラと相模湾金目鯛・伊勢海老を愉しむ熱海温泉の名宿5選"
+title: "静岡の熱海海上花火大会（冬）！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-shizuoka-atami-winter-fireworks-baien-momiji-ume-hotels-guide/"
 hotel_name: "ホテルニューアカオ・熱海温泉 熱海後楽園ホテル ほか"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3666
 last_modified: "2026-10-28"
 ---
 
-# 【静岡・熱海】熱海海上花火大会（冬）＆熱海梅園「日本一遅い紅葉と日本一早い梅」完全攻略！澄んだ冬空を焦がす大空中ナイアガラと相模湾金目鯛・伊勢海老を愉しむ熱海温泉の名宿5選
+# 静岡の熱海海上花火大会（冬）！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-shizuoka-atami-winter-fireworks-baien-momiji-ume-hotels-guide/
 - **宿泊施設・特集名**: ホテルニューアカオ・熱海温泉 熱海後楽園ホテル ほか

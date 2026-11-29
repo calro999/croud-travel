@@ -1,5 +1,5 @@
 ---
-title: "淡路島温泉の冬の極上味覚「淡路島3年とらふぐ」と灘黒岩水仙郷！鳴門海峡の冬渦潮とうずしお温泉美肌の湯・絶景名宿ガイド"
+title: "淡路島温泉の冬の極上味覚「淡路島3年とらふぐ」と灘黒岩水仙郷！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/awajishima-3year-torafugu-suisenkyo-uzushio-winter-guide/"
 hotel_name: "休暇村 南淡路 ＜淡路島＞"
 prefecture: "兵庫県"
@@ -9,7 +9,7 @@ rating: 4.47
 last_modified: "2026-09-26"
 ---
 
-# 淡路島温泉の冬の極上味覚「淡路島3年とらふぐ」と灘黒岩水仙郷！鳴門海峡の冬渦潮とうずしお温泉美肌の湯・絶景名宿ガイド
+# 淡路島温泉の冬の極上味覚「淡路島3年とらふぐ」と灘黒岩水仙郷！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/awajishima-3year-torafugu-suisenkyo-uzushio-winter-guide/
 - **宿泊施設・特集名**: 休暇村 南淡路 ＜淡路島＞

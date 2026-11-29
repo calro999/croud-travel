@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊豆の国市】伊豆長岡温泉 ニュー八景園の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【静岡】伊豆長岡温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/spring-strawberry-fruit-sweets-onsen-guide/"
 hotel_name: "伊豆長岡温泉 ニュー八景園"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 2325
 last_modified: "2026-02-28"
 ---
 
-# 【静岡・伊豆の国市】伊豆長岡温泉 ニュー八景園の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【静岡】伊豆長岡温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/spring-strawberry-fruit-sweets-onsen-guide/
 - **宿泊施設・特集名**: 伊豆長岡温泉 ニュー八景園

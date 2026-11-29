@@ -1,5 +1,5 @@
 ---
-title: "霧島温泉・妙見おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "霧島温泉・妙見おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kirishima-onsen-myoken-hotels-guide/"
 hotel_name: "霧島温泉・妙見おすすめ宿10選"
 prefecture: "鹿児島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-28"
 ---
 
-# 霧島温泉・妙見おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 霧島温泉・妙見おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kirishima-onsen-myoken-hotels-guide/
 - **宿泊施設・特集名**: 霧島温泉・妙見おすすめ宿10選

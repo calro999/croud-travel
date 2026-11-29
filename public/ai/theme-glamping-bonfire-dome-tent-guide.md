@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊東市】伊豆シャボテンヴィレッジ グランピングの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【伊豆高原】伊豆シャボテンヴィレッジ宿泊ガイド！大自然グランピング"
 url: "https://croud-travel.pages.dev/posts/theme-glamping-bonfire-dome-tent-guide/"
 hotel_name: "伊豆シャボテンヴィレッジ グランピング"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 159
 last_modified: "2026-05-23"
 ---
 
-# 【静岡・伊東市】伊豆シャボテンヴィレッジ グランピングの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【伊豆高原】伊豆シャボテンヴィレッジ宿泊ガイド！大自然グランピング
 
 - **URL**: https://croud-travel.pages.dev/posts/theme-glamping-bonfire-dome-tent-guide/
 - **宿泊施設・特集名**: 伊豆シャボテンヴィレッジ グランピング

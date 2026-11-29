@@ -1,5 +1,5 @@
 ---
-title: "祇園・八坂神社おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "祇園・八坂神社おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/january-kyoto-gion-10selection/"
 hotel_name: "祇園・八坂神社おすすめ温泉宿10選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 306
 last_modified: "2026-11-20"
 ---
 
-# 祇園・八坂神社おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 祇園・八坂神社おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-kyoto-gion-10selection/
 - **宿泊施設・特集名**: 祇園・八坂神社おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【和歌山の温泉ランキング10選】南紀白浜・南紀勝浦・川湯・湯の峰・龍神温泉の人気旅館・露天風呂付き客室＆幻の高級魚・本クエ鍋の宿"
+title: "和歌山おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/wakayama-onsen-ranking-hotels-guide/"
 hotel_name: "和歌山県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 75
 last_modified: "2026-10-26"
 ---
 
-# 【和歌山の温泉ランキング10選】南紀白浜・南紀勝浦・川湯・湯の峰・龍神温泉の人気旅館・露天風呂付き客室＆幻の高級魚・本クエ鍋の宿
+# 和歌山おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/wakayama-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 和歌山県の温泉旅館・ホテルランキング厳選10宿

@@ -1,5 +1,5 @@
 ---
-title: "別府・鉄輪温泉：名物「地獄蒸し料理」と湯けむり展望露天風呂の宿7選！別府八湯巡り｜失敗しないおすすめ宿ガイド"
+title: "別府・鉄輪温泉：名物「地獄蒸し料理」と湯けむり展望露天風呂の宿7選！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/kannawa-onsen-beppu-jigokumushi-view-guide/"
 hotel_name: "別府鉄輪温泉 旅館 喜楽＜大分県＞"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 108
 last_modified: "2026-04-01"
 ---
 
-# 別府・鉄輪温泉：名物「地獄蒸し料理」と湯けむり展望露天風呂の宿7選！別府八湯巡り｜失敗しないおすすめ宿ガイド
+# 別府・鉄輪温泉：名物「地獄蒸し料理」と湯けむり展望露天風呂の宿7選！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kannawa-onsen-beppu-jigokumushi-view-guide/
 - **宿泊施設・特集名**: 別府鉄輪温泉 旅館 喜楽＜大分県＞

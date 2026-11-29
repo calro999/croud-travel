@@ -1,5 +1,5 @@
 ---
-title: "【岐阜・下呂市】下呂温泉 水明館の温泉・露天風呂＆泉質ガイド｜趣のことなる三箇所の大浴場と充実した設備が自慢です"
+title: "【岐阜】下呂温泉 水明館の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/autumn-tokai-hida-beef-matsutake-guide/"
 hotel_name: "下呂温泉 水明館"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 6417
 last_modified: "2026-10-14"
 ---
 
-# 【岐阜・下呂市】下呂温泉 水明館の温泉・露天風呂＆泉質ガイド｜趣のことなる三箇所の大浴場と充実した設備が自慢です
+# 【岐阜】下呂温泉 水明館の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tokai-hida-beef-matsutake-guide/
 - **宿泊施設・特集名**: 下呂温泉 水明館

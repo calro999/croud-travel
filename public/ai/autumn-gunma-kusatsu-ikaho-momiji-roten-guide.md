@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の群馬温泉】伊香保の河鹿橋もみじ＆草津の湯畑ライトアップ！秋の風情と名湯を味わうおすすめ人気旅館5選（2026年）"
+title: "群馬温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-gunma-kusatsu-ikaho-momiji-roten-guide/"
 hotel_name: "群馬 伊香保河鹿橋紅葉＆草津温泉名湯宿5選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 946
 last_modified: "2026-11-07"
 ---
 
-# 【10月-11月の群馬温泉】伊香保の河鹿橋もみじ＆草津の湯畑ライトアップ！秋の風情と名湯を味わうおすすめ人気旅館5選（2026年）
+# 群馬温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-gunma-kusatsu-ikaho-momiji-roten-guide/
 - **宿泊施設・特集名**: 群馬 伊香保河鹿橋紅葉＆草津温泉名湯宿5選

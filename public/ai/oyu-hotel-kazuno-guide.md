@@ -1,5 +1,5 @@
 ---
-title: "【秋田・鹿角市】縄文のふる里 大湯温泉 ホテル鹿角に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【秋田】縄文のふる里宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/oyu-hotel-kazuno-guide/"
 hotel_name: "縄文のふる里 大湯温泉 ホテル鹿角"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 1542
 last_modified: "2026-05-25"
 ---
 
-# 【秋田・鹿角市】縄文のふる里 大湯温泉 ホテル鹿角に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【秋田】縄文のふる里宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/oyu-hotel-kazuno-guide/
 - **宿泊施設・特集名**: 縄文のふる里 大湯温泉 ホテル鹿角

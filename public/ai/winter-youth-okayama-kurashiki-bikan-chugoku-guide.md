@@ -1,5 +1,5 @@
 ---
-title: "冬休みの岡山・倉敷美観地区白壁レトロ散策＆フルーツパフェ！学生友達旅で映え写真と瀬戸内グルメを満喫する名宿5選"
+title: "冬休みの岡山・倉敷美観地区白壁レトロ散策＆フルーツパフェ！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-okayama-kurashiki-bikan-chugoku-guide/"
 hotel_name: "岡山 倉敷美観地区＆瀬戸内海 学生友達旅名宿5選"
 prefecture: "岡山県"
@@ -10,7 +10,7 @@ review_count: 2730
 last_modified: "2026-10-18"
 ---
 
-# 冬休みの岡山・倉敷美観地区白壁レトロ散策＆フルーツパフェ！学生友達旅で映え写真と瀬戸内グルメを満喫する名宿5選
+# 冬休みの岡山・倉敷美観地区白壁レトロ散策＆フルーツパフェ！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-okayama-kurashiki-bikan-chugoku-guide/
 - **宿泊施設・特集名**: 岡山 倉敷美観地区＆瀬戸内海 学生友達旅名宿5選

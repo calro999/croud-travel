@@ -1,5 +1,5 @@
 ---
-title: "京都おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "京都おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kyoto-hotels-selection-guide/"
 hotel_name: "京都おすすめホテル・高級旅館10選"
 prefecture: "京都府"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-11"
 ---
 
-# 京都おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 京都おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kyoto-hotels-selection-guide/
 - **宿泊施設・特集名**: 京都おすすめホテル・高級旅館10選

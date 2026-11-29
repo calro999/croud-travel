@@ -1,5 +1,5 @@
 ---
-title: "【長野】白馬八方温泉 白馬ホテルの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【長野】白馬八方温泉 白馬ホテルの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/hakuba-hotel-guide/"
 hotel_name: "白馬八方温泉 白馬ホテル"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 478
 last_modified: "2026-06-21"
 ---
 
-# 【長野】白馬八方温泉 白馬ホテルの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【長野】白馬八方温泉 白馬ホテルの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-hotel-guide/
 - **宿泊施設・特集名**: 白馬八方温泉 白馬ホテル

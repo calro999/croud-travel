@@ -1,5 +1,5 @@
 ---
-title: "【富山・黒部市】宇奈月温泉の老舗旅館 延対寺荘の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【富山】宇奈月温泉の老舗旅館の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/autumn-hokuriku-unazuki-salmon-guide/"
 hotel_name: "宇奈月温泉の老舗旅館 延対寺荘"
 prefecture: "富山県"
@@ -10,7 +10,7 @@ review_count: 1600
 last_modified: "2026-07-30"
 ---
 
-# 【富山・黒部市】宇奈月温泉の老舗旅館 延対寺荘の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【富山】宇奈月温泉の老舗旅館の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokuriku-unazuki-salmon-guide/
 - **宿泊施設・特集名**: 宇奈月温泉の老舗旅館 延対寺荘

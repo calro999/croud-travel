@@ -1,5 +1,5 @@
 ---
-title: "静岡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "静岡おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/shizuoka-hotels-selection-guide/"
 hotel_name: "静岡おすすめホテル・温泉旅館10選"
 prefecture: "静岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-21"
 ---
 
-# 静岡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 静岡おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shizuoka-hotels-selection-guide/
 - **宿泊施設・特集名**: 静岡おすすめホテル・温泉旅館10選

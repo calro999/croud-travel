@@ -1,5 +1,5 @@
 ---
-title: "平戸・西海おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "平戸・西海おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nagasaki-hirado-sasebo-10selection/"
 hotel_name: "平戸・西海おすすめ温泉宿10選"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 25
 last_modified: "2026-09-07"
 ---
 
-# 平戸・西海おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 平戸・西海おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nagasaki-hirado-sasebo-10selection/
 - **宿泊施設・特集名**: 平戸・西海おすすめ温泉宿10選

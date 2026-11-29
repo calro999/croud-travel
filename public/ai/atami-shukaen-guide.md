@@ -1,5 +1,5 @@
 ---
-title: "【静岡・熱海市】熱海温泉 秀花園湯の花膳に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【静岡】熱海温泉 秀花園湯の花膳宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/atami-shukaen-guide/"
 hotel_name: "熱海温泉 秀花園湯の花膳"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1462
 last_modified: "2026-03-14"
 ---
 
-# 【静岡・熱海市】熱海温泉 秀花園湯の花膳に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【静岡】熱海温泉 秀花園湯の花膳宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/atami-shukaen-guide/
 - **宿泊施設・特集名**: 熱海温泉 秀花園湯の花膳

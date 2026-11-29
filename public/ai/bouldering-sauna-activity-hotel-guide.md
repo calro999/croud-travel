@@ -1,5 +1,5 @@
 ---
-title: "ボルダリング＆本格サウナ付きホテル2026：アクティビティ充実の体験型リゾート宿特集！｜失敗しないおすすめ宿ガイド"
+title: "【ボルダリング＆本格サウナ】アクティビティ充実の体験型リゾートホテル"
 url: "https://croud-travel.pages.dev/posts/bouldering-sauna-activity-hotel-guide/"
 hotel_name: "ボルダリング＆アクティビティホテル特集"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 73
 last_modified: "2026-01-22"
 ---
 
-# ボルダリング＆本格サウナ付きホテル2026：アクティビティ充実の体験型リゾート宿特集！｜失敗しないおすすめ宿ガイド
+# 【ボルダリング＆本格サウナ】アクティビティ充実の体験型リゾートホテル
 
 - **URL**: https://croud-travel.pages.dev/posts/bouldering-sauna-activity-hotel-guide/
 - **宿泊施設・特集名**: ボルダリング＆アクティビティホテル特集

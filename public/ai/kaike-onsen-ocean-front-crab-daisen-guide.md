@@ -1,5 +1,5 @@
 ---
-title: "鳥取・皆生温泉：日本海の白砂青松を一望する海辺の名湯宿7選！松葉ガニ＆大山地鶏会席｜失敗しないおすすめ宿ガイド"
+title: "鳥取・皆生温泉：日本海の白砂青松を一望する海辺の名湯宿7選！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/kaike-onsen-ocean-front-crab-daisen-guide/"
 hotel_name: "皆生温泉 皆生シーサイドホテル 海の四季"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 5054
 last_modified: "2026-10-17"
 ---
 
-# 鳥取・皆生温泉：日本海の白砂青松を一望する海辺の名湯宿7選！松葉ガニ＆大山地鶏会席｜失敗しないおすすめ宿ガイド
+# 鳥取・皆生温泉：日本海の白砂青松を一望する海辺の名湯宿7選！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kaike-onsen-ocean-front-crab-daisen-guide/
 - **宿泊施設・特集名**: 皆生温泉 皆生シーサイドホテル 海の四季

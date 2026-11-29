@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】レトロゲームの宿・昭和アーケードゲーム＆アミューズメント温泉ホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "レトロゲームの宿・昭和アーケー！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/retro-arcade-game-amusement-onsen-hotels-guide/"
 hotel_name: "レトロゲームの宿・昭和アーケードゲーム＆アミューズメント温泉ホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-03-09"
 ---
 
-# 【2026最新】レトロゲームの宿・昭和アーケードゲーム＆アミューズメント温泉ホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# レトロゲームの宿・昭和アーケー！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/retro-arcade-game-amusement-onsen-hotels-guide/
 - **宿泊施設・特集名**: レトロゲームの宿・昭和アーケードゲーム＆アミューズメント温泉ホテルおすすめ10選

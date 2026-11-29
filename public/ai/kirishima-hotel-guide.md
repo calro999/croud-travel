@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・霧島市】霧島温泉郷 霧島ホテルの温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド"
+title: "【鹿児島】霧島温泉郷 霧島ホテルの温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/kirishima-hotel-guide/"
 hotel_name: "霧島温泉郷 霧島ホテル"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2169
 last_modified: "2026-07-27"
 ---
 
-# 【鹿児島・霧島市】霧島温泉郷 霧島ホテルの温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド
+# 【鹿児島】霧島温泉郷 霧島ホテルの温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kirishima-hotel-guide/
 - **宿泊施設・特集名**: 霧島温泉郷 霧島ホテル

@@ -1,5 +1,5 @@
 ---
-title: "本格岩盤浴・ストーンスパ＆薬石デトックスロウリュが体験できる名門温泉ホテルを満喫する人気ホテル10選！極上体験プラン"
+title: "【岩盤浴・ストーンスパ】本格デトックスが体験できる名門温泉ホテル10選"
 url: "https://croud-travel.pages.dev/posts/bedrock-bath-stone-spa-detox-hot-spring-hotels-guide/"
 hotel_name: "本格岩盤浴・ストーンスパ＆薬石デトックスロウリュが体験できる名門温泉ホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-01-24"
 ---
 
-# 本格岩盤浴・ストーンスパ＆薬石デトックスロウリュが体験できる名門温泉ホテルを満喫する人気ホテル10選！極上体験プラン
+# 【岩盤浴・ストーンスパ】本格デトックスが体験できる名門温泉ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/bedrock-bath-stone-spa-detox-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 本格岩盤浴・ストーンスパ＆薬石デトックスロウリュが体験できる名門温泉ホテルおすすめ10選

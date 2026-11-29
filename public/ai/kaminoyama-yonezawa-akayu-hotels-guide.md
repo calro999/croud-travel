@@ -1,5 +1,5 @@
 ---
-title: "かみのやま温泉・米沢・赤湯おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "かみのやま温泉・米沢・赤湯おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kaminoyama-yonezawa-akayu-hotels-guide/"
 hotel_name: "かみのやま・米沢・赤湯おすすめ宿10選"
 prefecture: "山形県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-16"
 ---
 
-# かみのやま温泉・米沢・赤湯おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# かみのやま温泉・米沢・赤湯おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kaminoyama-yonezawa-akayu-hotels-guide/
 - **宿泊施設・特集名**: かみのやま・米沢・赤湯おすすめ宿10選

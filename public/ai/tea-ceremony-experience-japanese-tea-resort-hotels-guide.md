@@ -1,5 +1,5 @@
 ---
-title: "お茶・茶道体験が人気のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "お茶・茶道体験が人気のおすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/tea-ceremony-experience-japanese-tea-resort-hotels-guide/"
 hotel_name: "お茶・茶道体験ティーリゾートおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-02"
 ---
 
-# お茶・茶道体験が人気のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# お茶・茶道体験が人気のおすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tea-ceremony-experience-japanese-tea-resort-hotels-guide/
 - **宿泊施設・特集名**: お茶・茶道体験ティーリゾートおすすめ10選

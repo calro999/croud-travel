@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊東市】絶景の癒しの湯宿 茄子のはなの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【静岡】絶景の癒しの湯宿の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/izukogen-nasunohana-guide/"
 hotel_name: "絶景の癒しの湯宿 茄子のはな"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 410
 last_modified: "2026-08-03"
 ---
 
-# 【静岡・伊東市】絶景の癒しの湯宿 茄子のはなの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【静岡】絶景の癒しの湯宿の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/izukogen-nasunohana-guide/
 - **宿泊施設・特集名**: 絶景の癒しの湯宿 茄子のはな

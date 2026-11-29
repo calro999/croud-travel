@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 舞鶴荘の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【山形】天童温泉 舞鶴荘の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/tendo-maizurusou-guide/"
 hotel_name: "天童温泉 舞鶴荘"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 189
 last_modified: "2026-02-21"
 ---
 
-# 【山形・天童市】天童温泉 舞鶴荘の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【山形】天童温泉 舞鶴荘の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-maizurusou-guide/
 - **宿泊施設・特集名**: 天童温泉 舞鶴荘

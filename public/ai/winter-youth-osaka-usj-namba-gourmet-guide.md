@@ -1,5 +1,5 @@
 ---
-title: "冬休みのUSJユニバ＆道頓堀たこ焼き食べ歩き学生旅行！グリコサイン映え写真とオフィシャルホテル格安名宿5選"
+title: "冬休みのUSJユニバ＆道頓堀たこ焼き食べ歩き学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-osaka-usj-namba-gourmet-guide/"
 hotel_name: "大阪 USJユニバ＆難波道頓堀食べ歩き 学生・卒業旅行名宿5選"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-11-20"
 ---
 
-# 冬休みのUSJユニバ＆道頓堀たこ焼き食べ歩き学生旅行！グリコサイン映え写真とオフィシャルホテル格安名宿5選
+# 冬休みのUSJユニバ＆道頓堀たこ焼き食べ歩き学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-osaka-usj-namba-gourmet-guide/
 - **宿泊施設・特集名**: 大阪 USJユニバ＆難波道頓堀食べ歩き 学生・卒業旅行名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "冬の長野・白馬バレー極上パウダースノー＆北アルプス絶景！スノボ友達旅と山岳リゾートを満喫する名宿5選"
+title: "冬の長野・白馬バレー極上パウダースノー＆北アルプス絶景！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-snow-nagano-hakuba-valley-powder-guide/"
 hotel_name: "長野 白馬バレー 絶景スノボ＆北アルプス雪見温泉名宿5選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 479
 last_modified: "2026-10-28"
 ---
 
-# 冬の長野・白馬バレー極上パウダースノー＆北アルプス絶景！スノボ友達旅と山岳リゾートを満喫する名宿5選
+# 冬の長野・白馬バレー極上パウダースノー＆北アルプス絶景！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-snow-nagano-hakuba-valley-powder-guide/
 - **宿泊施設・特集名**: 長野 白馬バレー 絶景スノボ＆北アルプス雪見温泉名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの函館山100万ドルの夜景＆五稜郭星形イルミ学生旅行！ラッキーピエロチャイニーズチキンバーガー名宿5選"
+title: "冬休みの函館山100万ドルの夜景＆五稜郭星形イルミ学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-hokkaido-hakodate-goryokaku-nightview-guide/"
 hotel_name: "北海道 函館 函館山ロープウェイ夜景＆ラッキーピエロ 学生卒業旅行名宿5選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 360
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの函館山100万ドルの夜景＆五稜郭星形イルミ学生旅行！ラッキーピエロチャイニーズチキンバーガー名宿5選
+# 冬休みの函館山100万ドルの夜景＆五稜郭星形イルミ学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-hokkaido-hakodate-goryokaku-nightview-guide/
 - **宿泊施設・特集名**: 北海道 函館 函館山ロープウェイ夜景＆ラッキーピエロ 学生卒業旅行名宿5選

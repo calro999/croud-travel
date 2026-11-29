@@ -1,5 +1,5 @@
 ---
-title: "太宰府・二日市おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "太宰府・二日市おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/january-fukuoka-dazaifu-10selection/"
 hotel_name: "太宰府・二日市おすすめ温泉宿10選"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 494
 last_modified: "2026-11-20"
 ---
 
-# 太宰府・二日市おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 太宰府・二日市おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-fukuoka-dazaifu-10selection/
 - **宿泊施設・特集名**: 太宰府・二日市おすすめ温泉宿10選

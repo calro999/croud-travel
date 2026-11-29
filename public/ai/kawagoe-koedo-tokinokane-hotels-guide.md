@@ -1,5 +1,5 @@
 ---
-title: "小江戸川越おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "小江戸川越おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kawagoe-koedo-tokinokane-hotels-guide/"
 hotel_name: "小江戸川越おすすめ宿10選"
 prefecture: "埼玉県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-28"
 ---
 
-# 小江戸川越おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 小江戸川越おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kawagoe-koedo-tokinokane-hotels-guide/
 - **宿泊施設・特集名**: 小江戸川越おすすめ宿10選

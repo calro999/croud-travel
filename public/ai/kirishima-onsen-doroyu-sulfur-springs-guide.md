@@ -1,5 +1,5 @@
 ---
-title: "霧島温泉：天然泥湯＆源泉かけ流しにごり湯の宿6選！霧島神宮参拝と黒豚料理｜失敗しないおすすめ宿ガイド"
+title: "霧島温泉：天然泥湯＆源泉かけ流しにごり湯の宿6選！霧島神宮参拝と黒豚料理"
 url: "https://croud-travel.pages.dev/posts/kirishima-onsen-doroyu-sulfur-springs-guide/"
 hotel_name: "霧島温泉郷 民宿 みちや荘"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2116
 last_modified: "2026-01-26"
 ---
 
-# 霧島温泉：天然泥湯＆源泉かけ流しにごり湯の宿6選！霧島神宮参拝と黒豚料理｜失敗しないおすすめ宿ガイド
+# 霧島温泉：天然泥湯＆源泉かけ流しにごり湯の宿6選！霧島神宮参拝と黒豚料理
 
 - **URL**: https://croud-travel.pages.dev/posts/kirishima-onsen-doroyu-sulfur-springs-guide/
 - **宿泊施設・特集名**: 霧島温泉郷 民宿 みちや荘

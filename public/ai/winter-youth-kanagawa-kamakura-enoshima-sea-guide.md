@@ -1,5 +1,5 @@
 ---
-title: "冬休みの鎌倉小町通り食べ歩き＆江の島シーキャンドルイルミ学生旅行！江ノ電スラムダンク聖地と海街名宿5選"
+title: "冬休みの鎌倉小町通り食べ歩き＆江の島シーキャンドルイルミ学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-kanagawa-kamakura-enoshima-sea-guide/"
 hotel_name: "神奈川 鎌倉・江の島 江ノ電沿線スラムダンク踏切＆シーキャンドル 学生名宿5選"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの鎌倉小町通り食べ歩き＆江の島シーキャンドルイルミ学生旅行！江ノ電スラムダンク聖地と海街名宿5選
+# 冬休みの鎌倉小町通り食べ歩き＆江の島シーキャンドルイルミ学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-kanagawa-kamakura-enoshima-sea-guide/
 - **宿泊施設・特集名**: 神奈川 鎌倉・江の島 江ノ電沿線スラムダンク踏切＆シーキャンドル 学生名宿5選

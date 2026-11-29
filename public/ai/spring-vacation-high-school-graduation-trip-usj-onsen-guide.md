@@ -1,5 +1,5 @@
 ---
-title: "高校最後の春休みに友達と行く卒業旅行！制服ユニバ＆温泉テーマパークを満喫する1万円台格安学割ホテル5選"
+title: "【高校卒業旅行】ユニバと温泉を満喫！友達と泊まりたい格安学割ホテル5選"
 url: "https://croud-travel.pages.dev/posts/spring-vacation-high-school-graduation-trip-usj-onsen-guide/"
 hotel_name: "ホテルユニバーサルポート・大江戸温泉物語Ｐｒｅｍｉｕｍ　あたみ・草津温泉　ホテルヴィレッジ・大江戸温泉物語Ｐｒｅｍｉｕｍ　鳥羽彩朝楽・南紀勝浦温泉　ホテル浦島"
 prefecture: "大阪府・静岡県・群馬県・和歌山県"
@@ -9,7 +9,7 @@ rating: 4.20
 last_modified: "2026-11-27"
 ---
 
-# 高校最後の春休みに友達と行く卒業旅行！制服ユニバ＆温泉テーマパークを満喫する1万円台格安学割ホテル5選
+# 【高校卒業旅行】ユニバと温泉を満喫！友達と泊まりたい格安学割ホテル5選
 
 - **URL**: https://croud-travel.pages.dev/posts/spring-vacation-high-school-graduation-trip-usj-onsen-guide/
 - **宿泊施設・特集名**: ホテルユニバーサルポート・大江戸温泉物語Ｐｒｅｍｉｕｍ　あたみ・草津温泉　ホテルヴィレッジ・大江戸温泉物語Ｐｒｅｍｉｕｍ　鳥羽彩朝楽・南紀勝浦温泉　ホテル浦島

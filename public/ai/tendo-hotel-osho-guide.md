@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 ホテル王将の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【山形】天童温泉 ホテル王将の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/tendo-hotel-osho-guide/"
 hotel_name: "天童温泉 ホテル王将"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 579
 last_modified: "2026-06-27"
 ---
 
-# 【山形・天童市】天童温泉 ホテル王将の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【山形】天童温泉 ホテル王将の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-hotel-osho-guide/
 - **宿泊施設・特集名**: 天童温泉 ホテル王将

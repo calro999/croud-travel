@@ -1,5 +1,5 @@
 ---
-title: "【11月解禁！城崎温泉カニ旅行】松葉ガニ本解禁と七田外湯めぐり！柳並木紅葉＆極上カニ尽くし会席の温泉旅館5選（2026年秋）"
+title: "【城崎温泉カニ旅行】松葉ガニと外湯めぐり！極上カニ尽くしの温泉旅館5選"
 url: "https://croud-travel.pages.dev/posts/autumn-hyogo-kinosaki-onsen-matsuba-crab-guide/"
 hotel_name: "城崎温泉 松葉ガニ解禁＆外湯めぐり特選旅館5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 338
 last_modified: "2026-10-21"
 ---
 
-# 【11月解禁！城崎温泉カニ旅行】松葉ガニ本解禁と七田外湯めぐり！柳並木紅葉＆極上カニ尽くし会席の温泉旅館5選（2026年秋）
+# 【城崎温泉カニ旅行】松葉ガニと外湯めぐり！極上カニ尽くしの温泉旅館5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hyogo-kinosaki-onsen-matsuba-crab-guide/
 - **宿泊施設・特集名**: 城崎温泉 松葉ガニ解禁＆外湯めぐり特選旅館5選

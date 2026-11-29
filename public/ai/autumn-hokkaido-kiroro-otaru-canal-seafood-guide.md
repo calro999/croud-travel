@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の北海道・小樽キロロ】小樽運河のガス灯紅葉とキロロ高原リゾート！秋シャコ・生ウニ・海鮮三昧の名宿5選（2026最新）"
+title: "北海道の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-kiroro-otaru-canal-seafood-guide/"
 hotel_name: "北海道 小樽運河紅葉＆キロロ高原リゾート宿5選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 25
 last_modified: "2026-10-16"
 ---
 
-# 【10月-11月の北海道・小樽キロロ】小樽運河のガス灯紅葉とキロロ高原リゾート！秋シャコ・生ウニ・海鮮三昧の名宿5選（2026最新）
+# 北海道の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-kiroro-otaru-canal-seafood-guide/
 - **宿泊施設・特集名**: 北海道 小樽運河紅葉＆キロロ高原リゾート宿5選

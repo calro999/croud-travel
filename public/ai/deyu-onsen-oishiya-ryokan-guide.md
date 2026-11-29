@@ -1,5 +1,5 @@
 ---
-title: "【新潟】出湯温泉 大石屋旅館の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【新潟】出湯温泉 大石屋旅館の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/deyu-onsen-oishiya-ryokan-guide/"
 hotel_name: "出湯温泉 大石屋旅館（新潟県）"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 25
 last_modified: "2026-10-11"
 ---
 
-# 【新潟】出湯温泉 大石屋旅館の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【新潟】出湯温泉 大石屋旅館の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/deyu-onsen-oishiya-ryokan-guide/
 - **宿泊施設・特集名**: 出湯温泉 大石屋旅館（新潟県）

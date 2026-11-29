@@ -1,5 +1,5 @@
 ---
-title: "勝浦・鴨川おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "勝浦・鴨川おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/january-chiba-katsuura-10selection/"
 hotel_name: "勝浦・鴨川おすすめ温泉宿10選"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 1578
 last_modified: "2026-11-20"
 ---
 
-# 勝浦・鴨川おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 勝浦・鴨川おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-chiba-katsuura-10selection/
 - **宿泊施設・特集名**: 勝浦・鴨川おすすめ温泉宿10選

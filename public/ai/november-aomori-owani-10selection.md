@@ -1,5 +1,5 @@
 ---
-title: "大鰐温泉・岩木山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "大鰐温泉・岩木山おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/november-aomori-owani-10selection/"
 hotel_name: "大鰐温泉・岩木山おすすめ温泉宿10選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 943
 last_modified: "2026-10-25"
 ---
 
-# 大鰐温泉・岩木山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 大鰐温泉・岩木山おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-aomori-owani-10selection/
 - **宿泊施設・特集名**: 大鰐温泉・岩木山おすすめ温泉宿10選

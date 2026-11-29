@@ -1,5 +1,5 @@
 ---
-title: "シニア・三世代旅行におすすめの温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "シニア・三世代旅行におすすめの温泉宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/senior-barrier-free-room-dining-onsen-hotels-guide/"
 hotel_name: "シニア・バリアフリー温泉旅館おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-26"
 ---
 
-# シニア・三世代旅行におすすめの温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# シニア・三世代旅行におすすめの温泉宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/senior-barrier-free-room-dining-onsen-hotels-guide/
 - **宿泊施設・特集名**: シニア・バリアフリー温泉旅館おすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【秋田の温泉ランキング10選】乳頭温泉郷・玉川・男鹿・田沢湖・十和田大湯温泉の人気旅館・露天風呂付き客室＆本場きりたんぽ鍋の宿"
+title: "秋田おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/akita-onsen-ranking-hotels-guide/"
 hotel_name: "秋田県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 248
 last_modified: "2026-07-18"
 ---
 
-# 【秋田の温泉ランキング10選】乳頭温泉郷・玉川・男鹿・田沢湖・十和田大湯温泉の人気旅館・露天風呂付き客室＆本場きりたんぽ鍋の宿
+# 秋田おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/akita-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 秋田県の温泉旅館・ホテルランキング厳選10宿

@@ -1,5 +1,5 @@
 ---
-title: "道後温泉・松山おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "道後温泉・松山おすすめ高級旅館10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/dogo-onsen-matsuyama-hotels-guide/"
 hotel_name: "道後温泉・松山おすすめ宿10選"
 prefecture: "愛媛県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-26"
 ---
 
-# 道後温泉・松山おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 道後温泉・松山おすすめ高級旅館10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/dogo-onsen-matsuyama-hotels-guide/
 - **宿泊施設・特集名**: 道後温泉・松山おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "北九州・小倉・門司港レトロおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "北九州・小倉・門司港レトロおすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kitakyushu-kokura-mojiko-hotels-guide/"
 hotel_name: "北九州・小倉・門司港おすすめ宿10選"
 prefecture: "福岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-04"
 ---
 
-# 北九州・小倉・門司港レトロおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 北九州・小倉・門司港レトロおすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kitakyushu-kokura-mojiko-hotels-guide/
 - **宿泊施設・特集名**: 北九州・小倉・門司港おすすめ宿10選

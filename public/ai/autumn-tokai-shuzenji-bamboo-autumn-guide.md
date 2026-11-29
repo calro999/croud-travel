@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊豆市】修善寺温泉 国の登録文化財の宿 新井旅館の温泉・露天風呂＆泉質ガイド｜ミシュランで二つ星の竹林の小径まで徒歩2分・修善寺温泉の中心"
+title: "【静岡】修善寺温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/autumn-tokai-shuzenji-bamboo-autumn-guide/"
 hotel_name: "修善寺温泉 国の登録文化財の宿 新井旅館"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 267
 last_modified: "2026-08-12"
 ---
 
-# 【静岡・伊豆市】修善寺温泉 国の登録文化財の宿 新井旅館の温泉・露天風呂＆泉質ガイド｜ミシュランで二つ星の竹林の小径まで徒歩2分・修善寺温泉の中心
+# 【静岡】修善寺温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tokai-shuzenji-bamboo-autumn-guide/
 - **宿泊施設・特集名**: 修善寺温泉 国の登録文化財の宿 新井旅館

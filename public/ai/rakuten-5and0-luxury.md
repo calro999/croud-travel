@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】楽天トラベル「5と0のつく日」最高級宿・温泉旅館セール攻略ガイド｜最大20%OFFクーポンの併用術"
+title: "【楽天トラベル5と0のつく日】最高級宿・温泉旅館をお得に予約する攻略法"
 url: "https://croud-travel.pages.dev/posts/rakuten-5and0-luxury/"
 hotel_name: "楽天トラベル「5と0のつく日」最高級宿セール特設会場"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 103
 last_modified: "2026-07-10"
 ---
 
-# 【2026最新】楽天トラベル「5と0のつく日」最高級宿・温泉旅館セール攻略ガイド｜最大20%OFFクーポンの併用術
+# 【楽天トラベル5と0のつく日】最高級宿・温泉旅館をお得に予約する攻略法
 
 - **URL**: https://croud-travel.pages.dev/posts/rakuten-5and0-luxury/
 - **宿泊施設・特集名**: 楽天トラベル「5と0のつく日」最高級宿セール特設会場

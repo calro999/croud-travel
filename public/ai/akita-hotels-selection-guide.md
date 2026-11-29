@@ -1,5 +1,5 @@
 ---
-title: "秋田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "秋田おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/akita-hotels-selection-guide/"
 hotel_name: "秋田おすすめ温泉旅館・ホテル10選"
 prefecture: "秋田県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-21"
 ---
 
-# 秋田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 秋田おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/akita-hotels-selection-guide/
 - **宿泊施設・特集名**: 秋田おすすめ温泉旅館・ホテル10選

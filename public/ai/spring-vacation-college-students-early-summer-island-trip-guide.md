@@ -1,5 +1,5 @@
 ---
-title: "大学生の春休みは本州を脱出して初夏へ！格安レンタカー＆割り勘で泊まる沖縄・石垣島・宮古島オーシャンビューリゾート5選"
+title: "【大学生の春休み】沖縄・石垣・宮古島！レンタカーで巡る絶景リゾート5選"
 url: "https://croud-travel.pages.dev/posts/spring-vacation-college-students-early-summer-island-trip-guide/"
 hotel_name: "ホテル日航アリビラ・東急バケーションズ宮古島＜宮古島＞・石垣シーサイドホテル　＜石垣島＞・フサキビーチリゾート　ホテル＆ヴィラズ　＜石垣島＞・ＡＮＡインターコンチネンタル石垣リゾート　ｂｙ　ＩＨＧ　＜石垣島＞"
 prefecture: "沖縄県"
@@ -9,7 +9,7 @@ rating: 4.49
 last_modified: "2026-11-27"
 ---
 
-# 大学生の春休みは本州を脱出して初夏へ！格安レンタカー＆割り勘で泊まる沖縄・石垣島・宮古島オーシャンビューリゾート5選
+# 【大学生の春休み】沖縄・石垣・宮古島！レンタカーで巡る絶景リゾート5選
 
 - **URL**: https://croud-travel.pages.dev/posts/spring-vacation-college-students-early-summer-island-trip-guide/
 - **宿泊施設・特集名**: ホテル日航アリビラ・東急バケーションズ宮古島＜宮古島＞・石垣シーサイドホテル　＜石垣島＞・フサキビーチリゾート　ホテル＆ヴィラズ　＜石垣島＞・ＡＮＡインターコンチネンタル石垣リゾート　ｂｙ　ＩＨＧ　＜石垣島＞

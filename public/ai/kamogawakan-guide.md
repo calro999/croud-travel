@@ -1,5 +1,5 @@
 ---
-title: "【鴨川館】に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【鴨川館】宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/kamogawakan-guide/"
 hotel_name: "鴨川館"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 1492
 last_modified: "2026-08-18"
 ---
 
-# 【鴨川館】に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【鴨川館】宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/kamogawakan-guide/
 - **宿泊施設・特集名**: 鴨川館

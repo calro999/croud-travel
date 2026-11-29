@@ -1,5 +1,5 @@
 ---
-title: "【軽井沢】軽井沢高原教会「星降る森のクリスマス2026」＆ハルニレテラス完全攻略！無数のランタンキャンドルと白糸の滝ライトアップ、星野温泉トンボの湯＆信州牛・極上フレンチを堪能するクラシックリゾート宿5選"
+title: "軽井沢の軽井沢高原教会星降る森の！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-nagano-karuizawa-plateau-church-christmas-candle-hotels-guide/"
 hotel_name: "万平ホテル・旧軽井沢KIKYO・ルグラン軽井沢ホテル＆リゾート ほか"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 536
 last_modified: "2026-11-20"
 ---
 
-# 【軽井沢】軽井沢高原教会「星降る森のクリスマス2026」＆ハルニレテラス完全攻略！無数のランタンキャンドルと白糸の滝ライトアップ、星野温泉トンボの湯＆信州牛・極上フレンチを堪能するクラシックリゾート宿5選
+# 軽井沢の軽井沢高原教会星降る森の！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-nagano-karuizawa-plateau-church-christmas-candle-hotels-guide/
 - **宿泊施設・特集名**: 万平ホテル・旧軽井沢KIKYO・ルグラン軽井沢ホテル＆リゾート ほか

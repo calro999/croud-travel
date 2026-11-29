@@ -1,5 +1,5 @@
 ---
-title: "氷見・高岡・雨晴海岸おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "氷見・高岡・雨晴海岸おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/himi-takaoka-amaharashi-hotels-guide/"
 hotel_name: "氷見・高岡おすすめ宿・ホテル10選"
 prefecture: "富山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-12"
 ---
 
-# 氷見・高岡・雨晴海岸おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 氷見・高岡・雨晴海岸おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/himi-takaoka-amaharashi-hotels-guide/
 - **宿泊施設・特集名**: 氷見・高岡おすすめ宿・ホテル10選

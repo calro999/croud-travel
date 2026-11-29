@@ -1,5 +1,5 @@
 ---
-title: "【静岡】熱川温泉 一柳閣の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【静岡】熱川温泉 一柳閣の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/atagawa-ichiryukaku-guide/"
 hotel_name: "熱川温泉 一柳閣"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1277
 last_modified: "2026-03-28"
 ---
 
-# 【静岡】熱川温泉 一柳閣の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【静岡】熱川温泉 一柳閣の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-ichiryukaku-guide/
 - **宿泊施設・特集名**: 熱川温泉 一柳閣

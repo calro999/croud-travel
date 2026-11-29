@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】万座温泉 万座亭の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【群馬】万座温泉 万座亭の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/manza-manzatei-guide/"
 hotel_name: "万座温泉 万座亭"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 974
 last_modified: "2026-06-03"
 ---
 
-# 【群馬・吾妻】万座温泉 万座亭の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【群馬】万座温泉 万座亭の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/manza-manzatei-guide/
 - **宿泊施設・特集名**: 万座温泉 万座亭

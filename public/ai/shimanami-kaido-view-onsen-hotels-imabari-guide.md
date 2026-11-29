@@ -1,5 +1,5 @@
 ---
-title: "しまなみ海道：瀬戸内海を一望する絶景温泉宿！今治・来島海峡大橋の夕景と海鮮会席｜失敗しないおすすめ宿ガイド"
+title: "しまなみ海道：瀬戸内海を一望する絶景温泉宿！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/shimanami-kaido-view-onsen-hotels-imabari-guide/"
 hotel_name: "天然温泉 海道の湯 スーパーホテル今治"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 1189
 last_modified: "2026-07-01"
 ---
 
-# しまなみ海道：瀬戸内海を一望する絶景温泉宿！今治・来島海峡大橋の夕景と海鮮会席｜失敗しないおすすめ宿ガイド
+# しまなみ海道：瀬戸内海を一望する絶景温泉宿！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shimanami-kaido-view-onsen-hotels-imabari-guide/
 - **宿泊施設・特集名**: 天然温泉 海道の湯 スーパーホテル今治

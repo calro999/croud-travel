@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルの朝食・夕食グルメ徹底解説｜本場熊本の極上霜降り馬刺し＆人気の展望露天風呂から阿蘇のパノラマビューを満喫・旬の会席徹底ガイド"
+title: "【熊本】阿蘇内牧温泉のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/aso-plaza-hotel-review-guide/"
 hotel_name: "阿蘇内牧温泉 阿蘇プラザホテル"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 549
 last_modified: "2026-07-22"
 ---
 
-# 【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルの朝食・夕食グルメ徹底解説｜本場熊本の極上霜降り馬刺し＆人気の展望露天風呂から阿蘇のパノラマビューを満喫・旬の会席徹底ガイド
+# 【熊本】阿蘇内牧温泉のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-plaza-hotel-review-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 阿蘇プラザホテル

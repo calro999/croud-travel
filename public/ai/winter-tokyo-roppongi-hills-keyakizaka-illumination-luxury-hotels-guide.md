@@ -1,5 +1,5 @@
 ---
-title: "【六本木】六本木ヒルズけやき坂イルミネーション2026＆東京ミッドタウン完全攻略！80万球の白銀スノー＆ブルーと東京タワー冬夜景、クリスマスディナーと憧れの超高層ラグジュアリーホテル5選"
+title: "六本木の六本木ヒルズけやき坂イル！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-tokyo-roppongi-hills-keyakizaka-illumination-luxury-hotels-guide/"
 hotel_name: "グランドハイアット東京・ザ・リッツ・カールトン東京・オークラ東京 ほか"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.29
 last_modified: "2026-11-20"
 ---
 
-# 【六本木】六本木ヒルズけやき坂イルミネーション2026＆東京ミッドタウン完全攻略！80万球の白銀スノー＆ブルーと東京タワー冬夜景、クリスマスディナーと憧れの超高層ラグジュアリーホテル5選
+# 六本木の六本木ヒルズけやき坂イル！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-tokyo-roppongi-hills-keyakizaka-illumination-luxury-hotels-guide/
 - **宿泊施設・特集名**: グランドハイアット東京・ザ・リッツ・カールトン東京・オークラ東京 ほか

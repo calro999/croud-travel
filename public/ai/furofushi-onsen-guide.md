@@ -1,5 +1,5 @@
 ---
-title: "【青森・西津軽】黄金崎不老ふ死温泉の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【青森】黄金崎不老ふ死温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/furofushi-onsen-guide/"
 hotel_name: "黄金崎不老ふ死温泉"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 1294
 last_modified: "2026-02-25"
 ---
 
-# 【青森・西津軽】黄金崎不老ふ死温泉の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【青森】黄金崎不老ふ死温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/furofushi-onsen-guide/
 - **宿泊施設・特集名**: 黄金崎不老ふ死温泉

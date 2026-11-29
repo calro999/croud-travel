@@ -1,5 +1,5 @@
 ---
-title: "冬休みのレゴランド・ジャパン＆名古屋港水族館！レゴの世界に泊まれるホテルとシャチの公開トレーニングを楽しむ家族名宿5選"
+title: "冬休みのレゴランド・ジャパン＆名古屋港水族館！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-family-aichi-legoland-nagoya-port-guide/"
 hotel_name: "愛知 名古屋 レゴランド＆名古屋港水族館 子連れファミリー名宿5選"
 prefecture: "愛知県"
@@ -10,7 +10,7 @@ review_count: 915
 last_modified: "2026-10-22"
 ---
 
-# 冬休みのレゴランド・ジャパン＆名古屋港水族館！レゴの世界に泊まれるホテルとシャチの公開トレーニングを楽しむ家族名宿5選
+# 冬休みのレゴランド・ジャパン＆名古屋港水族館！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-aichi-legoland-nagoya-port-guide/
 - **宿泊施設・特集名**: 愛知 名古屋 レゴランド＆名古屋港水族館 子連れファミリー名宿5選

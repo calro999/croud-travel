@@ -1,5 +1,5 @@
 ---
-title: "【2026年11月開幕】全長4kmの光の回廊「大阪・御堂筋イルミネーション」＆大阪城紅葉特選ホテル5選"
+title: "【大阪・御堂筋イルミネーション】光の回廊と大阪城紅葉を楽しむ特選ホテル5選"
 url: "https://croud-travel.pages.dev/posts/autumn-november-osaka-midosuji-lightup-guide/"
 hotel_name: "大阪 御堂筋イルミネーション＆天然温泉特選ホテル"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 2332
 last_modified: "2026-10-25"
 ---
 
-# 【2026年11月開幕】全長4kmの光の回廊「大阪・御堂筋イルミネーション」＆大阪城紅葉特選ホテル5選
+# 【大阪・御堂筋イルミネーション】光の回廊と大阪城紅葉を楽しむ特選ホテル5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-osaka-midosuji-lightup-guide/
 - **宿泊施設・特集名**: 大阪 御堂筋イルミネーション＆天然温泉特選ホテル

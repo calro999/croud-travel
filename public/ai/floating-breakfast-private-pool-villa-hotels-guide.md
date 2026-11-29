@@ -1,5 +1,5 @@
 ---
-title: "【フローティング朝食が楽しめるプールヴィラ10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較"
+title: "【フローティング朝食】憧れのプライベートプール付きヴィラ10選"
 url: "https://croud-travel.pages.dev/posts/floating-breakfast-private-pool-villa-hotels-guide/"
 hotel_name: "フローティングブレックファスト＆プライベートプールヴィラおすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-09-16"
 ---
 
-# 【フローティング朝食が楽しめるプールヴィラ10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較
+# 【フローティング朝食】憧れのプライベートプール付きヴィラ10選
 
 - **URL**: https://croud-travel.pages.dev/posts/floating-breakfast-private-pool-villa-hotels-guide/
 - **宿泊施設・特集名**: フローティングブレックファスト＆プライベートプールヴィラおすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【センティアホテル内藤（centia hotel naito）】の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【センティアホテル内藤（centia hotel naito）】の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/centia-hotel-naito/"
 hotel_name: "センティアホテル内藤（centia hotel naito）"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1958
 last_modified: "2026-08-02"
 ---
 
-# 【センティアホテル内藤（centia hotel naito）】の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【センティアホテル内藤（centia hotel naito）】の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/centia-hotel-naito/
 - **宿泊施設・特集名**: センティアホテル内藤（centia hotel naito）

@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・藤沢市】天然温泉 伝馬の湯 スーパーホテル湘南・藤沢駅南口の子連れ・家族宿泊ガイド｜ＪＲ・小田急電鉄・江ノ島電鉄・藤沢駅より徒歩２分・客室・周辺観光"
+title: "【神奈川】天然温泉子連れ宿泊ガイド！ファミリー向け客室・温泉"
 url: "https://croud-travel.pages.dev/posts/rakuten-travel-sale-coupons-hacks-guide/"
 hotel_name: "天然温泉 伝馬の湯 スーパーホテル湘南・藤沢駅南口"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 1694
 last_modified: "2026-10-02"
 ---
 
-# 【神奈川・藤沢市】天然温泉 伝馬の湯 スーパーホテル湘南・藤沢駅南口の子連れ・家族宿泊ガイド｜ＪＲ・小田急電鉄・江ノ島電鉄・藤沢駅より徒歩２分・客室・周辺観光
+# 【神奈川】天然温泉子連れ宿泊ガイド！ファミリー向け客室・温泉
 
 - **URL**: https://croud-travel.pages.dev/posts/rakuten-travel-sale-coupons-hacks-guide/
 - **宿泊施設・特集名**: 天然温泉 伝馬の湯 スーパーホテル湘南・藤沢駅南口

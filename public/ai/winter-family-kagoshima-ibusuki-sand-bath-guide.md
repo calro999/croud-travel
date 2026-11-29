@@ -1,5 +1,5 @@
 ---
-title: "冬休みの鹿児島指宿天然砂むし温泉＆桜島家族旅行！温かい南国温泉と黒豚しゃぶしゃぶ・白くまアイス名宿5選"
+title: "鹿児島指宿天然砂むし温泉＆桜島冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-kagoshima-ibusuki-sand-bath-guide/"
 hotel_name: "鹿児島 指宿温泉 砂むし風呂＆黒豚グルメ家族旅名宿5選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-10-19"
 ---
 
-# 冬休みの鹿児島指宿天然砂むし温泉＆桜島家族旅行！温かい南国温泉と黒豚しゃぶしゃぶ・白くまアイス名宿5選
+# 鹿児島指宿天然砂むし温泉＆桜島冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-kagoshima-ibusuki-sand-bath-guide/
 - **宿泊施設・特集名**: 鹿児島 指宿温泉 砂むし風呂＆黒豚グルメ家族旅名宿5選

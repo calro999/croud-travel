@@ -1,5 +1,5 @@
 ---
-title: "冬休みの高知・ひろめ市場かつおの藁焼きタタキ食べ歩き＆桂浜絶景！学生友達旅で屋台村と南国情緒を熱く語る名宿5選"
+title: "冬休みの高知・ひろめ市場かつおの藁焼きタタキ食べ歩き＆桂浜絶景！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-kochi-hirome-market-katsuo-guide/"
 hotel_name: "高知 ひろめ市場藁焼きタタキ＆桂浜 学生友達旅名宿5選"
 prefecture: "高知県"
@@ -10,7 +10,7 @@ review_count: 2268
 last_modified: "2026-11-05"
 ---
 
-# 冬休みの高知・ひろめ市場かつおの藁焼きタタキ食べ歩き＆桂浜絶景！学生友達旅で屋台村と南国情緒を熱く語る名宿5選
+# 冬休みの高知・ひろめ市場かつおの藁焼きタタキ食べ歩き＆桂浜絶景！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-kochi-hirome-market-katsuo-guide/
 - **宿泊施設・特集名**: 高知 ひろめ市場藁焼きタタキ＆桂浜 学生友達旅名宿5選

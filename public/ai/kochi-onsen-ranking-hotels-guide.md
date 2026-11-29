@@ -1,5 +1,5 @@
 ---
-title: "【高知の温泉ランキング10選】足摺・三翠園（高知城下）・松葉川・馬路・よさこい温泉の人気旅館・露天風呂付き客室＆豪快な藁焼きカツオのたたきの宿"
+title: "高知おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/kochi-onsen-ranking-hotels-guide/"
 hotel_name: "高知県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "高知県"
@@ -10,7 +10,7 @@ review_count: 110
 last_modified: "2026-08-06"
 ---
 
-# 【高知の温泉ランキング10選】足摺・三翠園（高知城下）・松葉川・馬路・よさこい温泉の人気旅館・露天風呂付き客室＆豪快な藁焼きカツオのたたきの宿
+# 高知おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/kochi-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 高知県の温泉旅館・ホテルランキング厳選10宿

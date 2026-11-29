@@ -1,5 +1,5 @@
 ---
-title: "冬休みの直前追い込み＆合格祈願！家庭の雑音を遮断する静音デスク・加湿空気清浄機完備の受験生応援ホテル5選"
+title: "【受験生の直前合宿・合格祈願】静音デスク＆加湿空気清浄機完備の応援ホテル5選"
 url: "https://croud-travel.pages.dev/posts/winter-vacation-exam-students-study-stay-hotels-guide/"
 hotel_name: "ホテルメトロポリタン　エドモント・三井ガーデンホテル上野・ホテル椿山荘東京・京王プラザホテル八王子・ホテル龍名館お茶の水本店"
 prefecture: "東京都・福岡県"
@@ -9,7 +9,7 @@ rating: 4.56
 last_modified: "2026-11-27"
 ---
 
-# 冬休みの直前追い込み＆合格祈願！家庭の雑音を遮断する静音デスク・加湿空気清浄機完備の受験生応援ホテル5選
+# 【受験生の直前合宿・合格祈願】静音デスク＆加湿空気清浄機完備の応援ホテル5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-vacation-exam-students-study-stay-hotels-guide/
 - **宿泊施設・特集名**: ホテルメトロポリタン　エドモント・三井ガーデンホテル上野・ホテル椿山荘東京・京王プラザホテル八王子・ホテル龍名館お茶の水本店

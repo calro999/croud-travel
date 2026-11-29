@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】伊豆熱川温泉 ホテルカターラ RESORT＆SPAの朝食・夕食グルメ徹底解説｜源泉と地元美食を味わう宿泊ガイド"
+title: "【静岡】伊豆熱川温泉のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/atagawa-onsen-roten-guide/"
 hotel_name: "伊豆熱川温泉 ホテルカターラ RESORT＆SPA"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1655
 last_modified: "2026-10-09"
 ---
 
-# 【静岡・賀茂】伊豆熱川温泉 ホテルカターラ RESORT＆SPAの朝食・夕食グルメ徹底解説｜源泉と地元美食を味わう宿泊ガイド
+# 【静岡】伊豆熱川温泉のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-onsen-roten-guide/
 - **宿泊施設・特集名**: 伊豆熱川温泉 ホテルカターラ RESORT＆SPA

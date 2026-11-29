@@ -1,5 +1,5 @@
 ---
-title: "天童温泉の雪の山寺（立石寺）水墨画絶景と将棋駒の街！弱アルカリ美肌の湯と極上山形牛すき焼き・寒中さくらんぼ名宿ガイド"
+title: "天童温泉の雪の山寺（立石寺）水墨画絶景と将棋駒の街！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/tendo-onsen-snow-yamadera-risshakuji-yamagata-beef-guide/"
 hotel_name: "天童温泉 松伯亭 あづま荘"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 616
 last_modified: "2026-08-05"
 ---
 
-# 天童温泉の雪の山寺（立石寺）水墨画絶景と将棋駒の街！弱アルカリ美肌の湯と極上山形牛すき焼き・寒中さくらんぼ名宿ガイド
+# 天童温泉の雪の山寺（立石寺）水墨画絶景と将棋駒の街！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-onsen-snow-yamadera-risshakuji-yamagata-beef-guide/
 - **宿泊施設・特集名**: 天童温泉 松伯亭 あづま荘

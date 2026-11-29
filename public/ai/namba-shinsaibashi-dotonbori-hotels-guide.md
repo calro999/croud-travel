@@ -1,5 +1,5 @@
 ---
-title: "難波・心斎橋・道頓堀おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "難波・心斎橋・道頓堀おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/namba-shinsaibashi-dotonbori-hotels-guide/"
 hotel_name: "難波・心斎橋・道頓堀おすすめホテル10選"
 prefecture: "大阪府"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-15"
 ---
 
-# 難波・心斎橋・道頓堀おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 難波・心斎橋・道頓堀おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/namba-shinsaibashi-dotonbori-hotels-guide/
 - **宿泊施設・特集名**: 難波・心斎橋・道頓堀おすすめホテル10選

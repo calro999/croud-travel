@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・指宿市】指宿温泉 こらんの湯 錦江楼の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【鹿児島・指宿市】指宿温泉 こらんの湯 錦江楼の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/ibusuki-kinkouro-guide/"
 hotel_name: "指宿温泉 こらんの湯 錦江楼"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 630
 last_modified: "2026-08-08"
 ---
 
-# 【鹿児島・指宿市】指宿温泉 こらんの湯 錦江楼の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【鹿児島・指宿市】指宿温泉 こらんの湯 錦江楼の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/ibusuki-kinkouro-guide/
 - **宿泊施設・特集名**: 指宿温泉 こらんの湯 錦江楼

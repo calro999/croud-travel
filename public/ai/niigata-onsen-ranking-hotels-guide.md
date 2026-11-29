@@ -1,5 +1,5 @@
 ---
-title: "【新潟の温泉ランキング10選】越後湯沢・月岡・瀬波・赤倉・弥彦温泉の人気旅館・露天風呂付き客室＆日本海のノドグロ塩焼きの宿"
+title: "新潟おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/niigata-onsen-ranking-hotels-guide/"
 hotel_name: "新潟県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 459
 last_modified: "2026-06-17"
 ---
 
-# 【新潟の温泉ランキング10選】越後湯沢・月岡・瀬波・赤倉・弥彦温泉の人気旅館・露天風呂付き客室＆日本海のノドグロ塩焼きの宿
+# 新潟おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/niigata-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 新潟県の温泉旅館・ホテルランキング厳選10宿

@@ -1,5 +1,5 @@
 ---
-title: "岩手おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "岩手おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/iwate-hotels-selection-guide/"
 hotel_name: "岩手おすすめ温泉旅館・ホテル特集"
 prefecture: "岩手県"
@@ -9,7 +9,7 @@ rating: 4.15
 last_modified: "2026-05-11"
 ---
 
-# 岩手おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 岩手おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/iwate-hotels-selection-guide/
 - **宿泊施設・特集名**: 岩手おすすめ温泉旅館・ホテル特集

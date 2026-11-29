@@ -1,5 +1,5 @@
 ---
-title: "冬休みの讃岐うどん巡り＆こんぴら温泉家族旅行！高松国際ホテルの絶品朝食うどんと琴平金刀比羅宮参拝名宿5選"
+title: "讃岐うどん巡り＆こんぴら温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-kagawa-takamatsu-kotohira-udon-guide/"
 hotel_name: "香川 高松・琴平 高松国際ホテル朝食＆こんぴら温泉 子連れ名宿5選"
 prefecture: "香川県"
@@ -10,7 +10,7 @@ review_count: 3313
 last_modified: "2026-10-15"
 ---
 
-# 冬休みの讃岐うどん巡り＆こんぴら温泉家族旅行！高松国際ホテルの絶品朝食うどんと琴平金刀比羅宮参拝名宿5選
+# 讃岐うどん巡り＆こんぴら温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-kagawa-takamatsu-kotohira-udon-guide/
 - **宿泊施設・特集名**: 香川 高松・琴平 高松国際ホテル朝食＆こんぴら温泉 子連れ名宿5選

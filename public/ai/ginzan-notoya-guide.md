@@ -1,5 +1,5 @@
 ---
-title: "【山形・尾花沢市】銀山温泉 能登屋旅館の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【山形】銀山温泉 能登屋旅館の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/ginzan-notoya-guide/"
 hotel_name: "銀山温泉 能登屋旅館"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1
 last_modified: "2026-07-02"
 ---
 
-# 【山形・尾花沢市】銀山温泉 能登屋旅館の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【山形】銀山温泉 能登屋旅館の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/ginzan-notoya-guide/
 - **宿泊施設・特集名**: 銀山温泉 能登屋旅館

@@ -1,5 +1,5 @@
 ---
-title: "【年末年始の温泉旅行2026-2027】予約のポイントと混雑回避！初湯・年越し会席が自慢のおすすめ名門温泉宿5選"
+title: "【年末年始の温泉旅行2026-2027】予約のポイントと混雑回避！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/newyear-onsen-reservation-crowd-avoidance-guide/"
 hotel_name: "年末年始・正月おすすめ名門温泉宿5選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.58
 last_modified: "2026-11-23"
 ---
 
-# 【年末年始の温泉旅行2026-2027】予約のポイントと混雑回避！初湯・年越し会席が自慢のおすすめ名門温泉宿5選
+# 【年末年始の温泉旅行2026-2027】予約のポイントと混雑回避！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/newyear-onsen-reservation-crowd-avoidance-guide/
 - **宿泊施設・特集名**: 年末年始・正月おすすめ名門温泉宿5選

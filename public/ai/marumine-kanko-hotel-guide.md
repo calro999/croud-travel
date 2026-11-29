@@ -1,5 +1,5 @@
 ---
-title: "【福島・会津若松市】会津芦ノ牧温泉 丸峰観光ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【福島】会津芦ノ牧温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/marumine-kanko-hotel-guide/"
 hotel_name: "会津芦ノ牧温泉 丸峰観光ホテル"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 3388
 last_modified: "2026-06-20"
 ---
 
-# 【福島・会津若松市】会津芦ノ牧温泉 丸峰観光ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【福島】会津芦ノ牧温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/marumine-kanko-hotel-guide/
 - **宿泊施設・特集名**: 会津芦ノ牧温泉 丸峰観光ホテル

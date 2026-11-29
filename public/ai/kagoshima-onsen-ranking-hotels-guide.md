@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島の温泉ランキング10選】指宿・霧島・妙見・城山（鹿児島市内）・桜島温泉の人気旅館・露天風呂付き客室＆かごしま黒豚の出汁しゃぶしゃぶの宿"
+title: "鹿児島おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/kagoshima-onsen-ranking-hotels-guide/"
 hotel_name: "鹿児島県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 289
 last_modified: "2026-05-31"
 ---
 
-# 【鹿児島の温泉ランキング10選】指宿・霧島・妙見・城山（鹿児島市内）・桜島温泉の人気旅館・露天風呂付き客室＆かごしま黒豚の出汁しゃぶしゃぶの宿
+# 鹿児島おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/kagoshima-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 鹿児島県の温泉旅館・ホテルランキング厳選10宿

@@ -1,5 +1,5 @@
 ---
-title: "【群馬・渋川市】伊香保温泉 福一の温泉・露天風呂＆泉質ガイド｜創業440年"
+title: "【群馬】伊香保温泉 福一の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/ikaho-fukuichi-guide/"
 hotel_name: "伊香保温泉 福一"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 1733
 last_modified: "2026-07-17"
 ---
 
-# 【群馬・渋川市】伊香保温泉 福一の温泉・露天風呂＆泉質ガイド｜創業440年
+# 【群馬】伊香保温泉 福一の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/ikaho-fukuichi-guide/
 - **宿泊施設・特集名**: 伊香保温泉 福一

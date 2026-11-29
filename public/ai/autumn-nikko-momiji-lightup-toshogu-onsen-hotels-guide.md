@@ -1,5 +1,5 @@
 ---
-title: "【栃木・日光】日光東照宮「秋のライトアップ2026」＆中禅寺湖の錦秋完全攻略！世界遺産の社寺紅葉と日光湯元・鬼怒川の名湯を堪能する厳選温泉宿5選"
+title: "栃木の日光東照宮秋のライトアッ！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-nikko-momiji-lightup-toshogu-onsen-hotels-guide/"
 hotel_name: "日光温泉 日光千姫物語・日光金谷ホテル ほか"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 869
 last_modified: "2026-03-15"
 ---
 
-# 【栃木・日光】日光東照宮「秋のライトアップ2026」＆中禅寺湖の錦秋完全攻略！世界遺産の社寺紅葉と日光湯元・鬼怒川の名湯を堪能する厳選温泉宿5選
+# 栃木の日光東照宮秋のライトアッ！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nikko-momiji-lightup-toshogu-onsen-hotels-guide/
 - **宿泊施設・特集名**: 日光温泉 日光千姫物語・日光金谷ホテル ほか

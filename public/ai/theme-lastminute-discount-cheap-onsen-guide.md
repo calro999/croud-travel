@@ -1,5 +1,5 @@
 ---
-title: "【群馬・渋川市】伊香保温泉 福一の朝食・夕食グルメ徹底解説｜上州牛すき焼き＆創業440年"
+title: "【群馬】伊香保温泉 福一のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/theme-lastminute-discount-cheap-onsen-guide/"
 hotel_name: "伊香保温泉 福一"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 1733
 last_modified: "2026-09-08"
 ---
 
-# 【群馬・渋川市】伊香保温泉 福一の朝食・夕食グルメ徹底解説｜上州牛すき焼き＆創業440年
+# 【群馬】伊香保温泉 福一のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/theme-lastminute-discount-cheap-onsen-guide/
 - **宿泊施設・特集名**: 伊香保温泉 福一

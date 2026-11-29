@@ -1,5 +1,5 @@
 ---
-title: "北海道全域おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "北海道全域おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/september-hokkaido-travel-10selection/"
 hotel_name: "北海道全域（登別・阿刊・定山渓・知床・洞爺・十勝川等）おすすめ温泉宿10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1891
 last_modified: "2026-11-20"
 ---
 
-# 北海道全域おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 北海道全域おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/september-hokkaido-travel-10selection/
 - **宿泊施設・特集名**: 北海道全域（登別・阿刊・定山渓・知床・洞爺・十勝川等）おすすめ温泉宿10選

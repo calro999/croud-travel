@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】草津温泉 ホテル一井に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【群馬】草津温泉 ホテル一井宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/kusatsu-hotel-ichii-guide/"
 hotel_name: "草津温泉 ホテル一井"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 3292
 last_modified: "2026-08-19"
 ---
 
-# 【群馬・吾妻】草津温泉 ホテル一井に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【群馬】草津温泉 ホテル一井宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-hotel-ichii-guide/
 - **宿泊施設・特集名**: 草津温泉 ホテル一井

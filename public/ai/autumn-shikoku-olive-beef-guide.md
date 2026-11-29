@@ -1,5 +1,5 @@
 ---
-title: "【香川・仲多度】こんぴら温泉 琴平グランドホテル 桜の抄の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【香川】こんぴら温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/autumn-shikoku-olive-beef-guide/"
 hotel_name: "こんぴら温泉 琴平グランドホテル 桜の抄"
 prefecture: "香川県"
@@ -10,7 +10,7 @@ review_count: 2051
 last_modified: "2026-09-20"
 ---
 
-# 【香川・仲多度】こんぴら温泉 琴平グランドホテル 桜の抄の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【香川】こんぴら温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shikoku-olive-beef-guide/
 - **宿泊施設・特集名**: こんぴら温泉 琴平グランドホテル 桜の抄

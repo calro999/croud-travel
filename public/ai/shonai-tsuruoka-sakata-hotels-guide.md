@@ -1,5 +1,5 @@
 ---
-title: "庄内・鶴岡・酒田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "庄内・鶴岡・酒田おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/shonai-tsuruoka-sakata-hotels-guide/"
 hotel_name: "庄内・鶴岡・酒田おすすめ宿10選"
 prefecture: "山形県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-10"
 ---
 
-# 庄内・鶴岡・酒田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 庄内・鶴岡・酒田おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shonai-tsuruoka-sakata-hotels-guide/
 - **宿泊施設・特集名**: 庄内・鶴岡・酒田おすすめ宿10選

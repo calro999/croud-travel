@@ -1,5 +1,5 @@
 ---
-title: "長湯温泉の奇跡の天然炭酸泉とラムネ温泉館！久住連山雪景色と芹川沿い雪見湯・極上豊後牛＆スッポン鍋名宿ガイド"
+title: "長湯温泉の奇跡の天然炭酸泉とラムネ温泉館！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/nagayu-onsen-natural-carbonated-spring-kuju-winter-guide/"
 hotel_name: "長湯温泉 やすらぎの宿 かどやＲｅ"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 148
 last_modified: "2026-09-03"
 ---
 
-# 長湯温泉の奇跡の天然炭酸泉とラムネ温泉館！久住連山雪景色と芹川沿い雪見湯・極上豊後牛＆スッポン鍋名宿ガイド
+# 長湯温泉の奇跡の天然炭酸泉とラムネ温泉館！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/nagayu-onsen-natural-carbonated-spring-kuju-winter-guide/
 - **宿泊施設・特集名**: 長湯温泉 やすらぎの宿 かどやＲｅ

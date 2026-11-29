@@ -1,5 +1,5 @@
 ---
-title: "冬休みの世界遺産平泉中尊寺＆花巻温泉郷家族旅！温泉旅館itsumuとバラ風呂・わんこそば体験を楽しむ岩手名宿5選"
+title: "冬休みの世界遺産平泉中尊寺＆花巻温泉郷家族旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-family-iwate-hiraizumi-hanamaki-onsen-guide/"
 hotel_name: "岩手 平泉・花巻 世界遺産中尊寺＆温泉旅館itsumu 子連れ名宿5選"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 98
 last_modified: "2026-10-23"
 ---
 
-# 冬休みの世界遺産平泉中尊寺＆花巻温泉郷家族旅！温泉旅館itsumuとバラ風呂・わんこそば体験を楽しむ岩手名宿5選
+# 冬休みの世界遺産平泉中尊寺＆花巻温泉郷家族旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-iwate-hiraizumi-hanamaki-onsen-guide/
 - **宿泊施設・特集名**: 岩手 平泉・花巻 世界遺産中尊寺＆温泉旅館itsumu 子連れ名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】伊豆ホテル リゾート＆スパ｜楽天トラベル高評価宿の温泉・客室・料金比較"
+title: "【静岡】伊豆ホテルの宿泊プラン！温泉・客室・料金情報"
 url: "https://croud-travel.pages.dev/posts/izu-hotel-resort-spa-guide/"
 hotel_name: "伊豆ホテル リゾート＆スパ"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 78
 last_modified: "2026-06-16"
 ---
 
-# 【静岡・賀茂】伊豆ホテル リゾート＆スパ｜楽天トラベル高評価宿の温泉・客室・料金比較
+# 【静岡】伊豆ホテルの宿泊プラン！温泉・客室・料金情報
 
 - **URL**: https://croud-travel.pages.dev/posts/izu-hotel-resort-spa-guide/
 - **宿泊施設・特集名**: 伊豆ホテル リゾート＆スパ

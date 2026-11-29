@@ -1,5 +1,5 @@
 ---
-title: "【1月・2月が旬の最高潮】活松葉ガニ・越前ガニ・下関トラフグ・南紀白浜クエ！冬の3大王様グルメと名湯を味わい尽くす美食温泉宿6選"
+title: "最高潮の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/january-february-winter-gourmet-crab-fugu-kue-onsen-hotels-guide/"
 hotel_name: "北陸　あわら温泉　まつや・城崎温泉　西村屋本館・皆生游月 ほか"
 prefecture: "福井県"
@@ -9,7 +9,7 @@ rating: 4.69
 last_modified: "2026-11-20"
 ---
 
-# 【1月・2月が旬の最高潮】活松葉ガニ・越前ガニ・下関トラフグ・南紀白浜クエ！冬の3大王様グルメと名湯を味わい尽くす美食温泉宿6選
+# 最高潮の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/january-february-winter-gourmet-crab-fugu-kue-onsen-hotels-guide/
 - **宿泊施設・特集名**: 北陸　あわら温泉　まつや・城崎温泉　西村屋本館・皆生游月 ほか

@@ -1,5 +1,5 @@
 ---
-title: "【石川・七尾市】和倉温泉 お宿 すず花の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【石川】和倉温泉 お宿 すず花の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-hokuriku-wajima-nodoguro-guide/"
 hotel_name: "和倉温泉 お宿 すず花"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 364
 last_modified: "2026-07-24"
 ---
 
-# 【石川・七尾市】和倉温泉 お宿 すず花の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【石川】和倉温泉 お宿 すず花の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokuriku-wajima-nodoguro-guide/
 - **宿泊施設・特集名**: 和倉温泉 お宿 すず花

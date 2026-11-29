@@ -1,5 +1,5 @@
 ---
-title: "【長野・北安曇】白馬八方温泉 ホテル五龍館のカップル・記念日ステイ｜北アルプスを望む温泉宿・白馬村の自然に包まれと客室・露天風呂"
+title: "【長野】白馬八方温泉記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/hakuba-happo-yado-guide/"
 hotel_name: "白馬八方温泉 ホテル五龍館"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 248
 last_modified: "2026-02-21"
 ---
 
-# 【長野・北安曇】白馬八方温泉 ホテル五龍館のカップル・記念日ステイ｜北アルプスを望む温泉宿・白馬村の自然に包まれと客室・露天風呂
+# 【長野】白馬八方温泉記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-happo-yado-guide/
 - **宿泊施設・特集名**: 白馬八方温泉 ホテル五龍館

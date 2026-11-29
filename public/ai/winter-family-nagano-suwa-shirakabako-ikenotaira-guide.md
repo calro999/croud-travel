@@ -1,5 +1,5 @@
 ---
-title: "冬休みの信州白樺湖池の平ホテル家族旅行！ポタスノーランド雪遊び＆室内温水プール・混浴大露天風呂とバイキング名宿5選"
+title: "信州白樺湖池の平ホテル冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-nagano-suwa-shirakabako-ikenotaira-guide/"
 hotel_name: "長野 白樺湖・蓼科 池の平ホテル雪遊び＆温泉リゾート 子連れ名宿5選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 5363
 last_modified: "2026-11-07"
 ---
 
-# 冬休みの信州白樺湖池の平ホテル家族旅行！ポタスノーランド雪遊び＆室内温水プール・混浴大露天風呂とバイキング名宿5選
+# 信州白樺湖池の平ホテル冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-nagano-suwa-shirakabako-ikenotaira-guide/
 - **宿泊施設・特集名**: 長野 白樺湖・蓼科 池の平ホテル雪遊び＆温泉リゾート 子連れ名宿5選

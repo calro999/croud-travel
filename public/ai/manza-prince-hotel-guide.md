@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】万座温泉 万座プリンスホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【群馬】万座温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/manza-prince-hotel-guide/"
 hotel_name: "万座温泉 万座プリンスホテル"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 2232
 last_modified: "2026-10-16"
 ---
 
-# 【群馬・吾妻】万座温泉 万座プリンスホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【群馬】万座温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/manza-prince-hotel-guide/
 - **宿泊施設・特集名**: 万座温泉 万座プリンスホテル

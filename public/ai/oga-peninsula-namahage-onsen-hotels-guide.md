@@ -1,5 +1,5 @@
 ---
-title: "男鹿半島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "男鹿半島おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/oga-peninsula-namahage-onsen-hotels-guide/"
 hotel_name: "男鹿半島・男鹿温泉おすすめ宿10選"
 prefecture: "秋田県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-23"
 ---
 
-# 男鹿半島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 男鹿半島おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-peninsula-namahage-onsen-hotels-guide/
 - **宿泊施設・特集名**: 男鹿半島・男鹿温泉おすすめ宿10選

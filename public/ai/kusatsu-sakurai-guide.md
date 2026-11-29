@@ -1,5 +1,5 @@
 ---
-title: "【群馬・渋川市】草津温泉 ホテル櫻井の温泉・露天風呂＆泉質ガイド｜2024年楽天お風呂評価_全国２位・北関東最大級1300坪_"
+title: "【群馬】草津温泉 ホテル櫻井の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/kusatsu-sakurai-guide/"
 hotel_name: "草津温泉 ホテル櫻井"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 2025
 last_modified: "2026-05-02"
 ---
 
-# 【群馬・渋川市】草津温泉 ホテル櫻井の温泉・露天風呂＆泉質ガイド｜2024年楽天お風呂評価_全国２位・北関東最大級1300坪_
+# 【群馬】草津温泉 ホテル櫻井の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-sakurai-guide/
 - **宿泊施設・特集名**: 草津温泉 ホテル櫻井

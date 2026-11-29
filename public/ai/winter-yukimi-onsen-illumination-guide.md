@@ -1,5 +1,5 @@
 ---
-title: "【冬の国内旅行2026-2027】雪見温泉とイルミネーションの楽しみ方！絶景露天＆光の祭典おすすめ名宿5選"
+title: "【冬の国内旅行2026-2027】雪見温泉とイルミネーションの楽しみ方！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-yukimi-onsen-illumination-guide/"
 hotel_name: "雪見温泉＆イルミネーション厳選名宿5選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.50
 last_modified: "2026-11-23"
 ---
 
-# 【冬の国内旅行2026-2027】雪見温泉とイルミネーションの楽しみ方！絶景露天＆光の祭典おすすめ名宿5選
+# 【冬の国内旅行2026-2027】雪見温泉とイルミネーションの楽しみ方！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-yukimi-onsen-illumination-guide/
 - **宿泊施設・特集名**: 雪見温泉＆イルミネーション厳選名宿5選

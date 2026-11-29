@@ -1,5 +1,5 @@
 ---
-title: "【2027年春・神奈川花見温泉】小田原城・鎌倉段葛〜箱根強羅へ「3週間の桜リレー」を狙う海と温泉の厳選宿5選"
+title: "【神奈川の花見温泉】小田原城・鎌倉・箱根強羅！桜を愛でる厳選宿5選"
 url: "https://croud-travel.pages.dev/posts/hanami-2027-kanagawa-hakone-kamakura-odawara-sakura-onsen-hotels-guide/"
 hotel_name: "箱根湯本温泉　天成園・鎌倉プリンスホテル ほか厳選5宿"
 prefecture: "神奈川県"
@@ -9,7 +9,7 @@ rating: 4.32
 last_modified: "2026-11-21"
 ---
 
-# 【2027年春・神奈川花見温泉】小田原城・鎌倉段葛〜箱根強羅へ「3週間の桜リレー」を狙う海と温泉の厳選宿5選
+# 【神奈川の花見温泉】小田原城・鎌倉・箱根強羅！桜を愛でる厳選宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/hanami-2027-kanagawa-hakone-kamakura-odawara-sakura-onsen-hotels-guide/
 - **宿泊施設・特集名**: 箱根湯本温泉　天成園・鎌倉プリンスホテル ほか厳選5宿

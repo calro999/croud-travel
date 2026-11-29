@@ -1,5 +1,5 @@
 ---
-title: "【千葉・鴨川市】鴨川シーワールドホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【千葉・鴨川市】鴨川シーワールドホテルの口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/kamogawa_seaworld_hotel/"
 hotel_name: "鴨川シーワールドホテル"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 3627
 last_modified: "2026-08-09"
 ---
 
-# 【千葉・鴨川市】鴨川シーワールドホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【千葉・鴨川市】鴨川シーワールドホテルの口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kamogawa_seaworld_hotel/
 - **宿泊施設・特集名**: 鴨川シーワールドホテル

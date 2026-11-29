@@ -1,5 +1,5 @@
 ---
-title: "冬休みの博多中洲屋台ラーメン＆太宰府天満宮合格祈願学生旅行！もつ鍋・明太子食べ放題とサウナ付き名宿5選"
+title: "冬休みの博多中洲屋台ラーメン＆太宰府天満宮合格祈願学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-fukuoka-hakata-yatai-ramen-guide/"
 hotel_name: "福岡 博多 中洲屋台ラーメン＆太宰府天満宮初詣 学生グルメ旅名宿5選"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの博多中洲屋台ラーメン＆太宰府天満宮合格祈願学生旅行！もつ鍋・明太子食べ放題とサウナ付き名宿5選
+# 冬休みの博多中洲屋台ラーメン＆太宰府天満宮合格祈願学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-fukuoka-hakata-yatai-ramen-guide/
 - **宿泊施設・特集名**: 福岡 博多 中洲屋台ラーメン＆太宰府天満宮初詣 学生グルメ旅名宿5選

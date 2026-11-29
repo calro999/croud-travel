@@ -1,5 +1,5 @@
 ---
-title: "【和歌山・西牟婁】紀州・白浜温泉 むさしの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【和歌山・西牟婁】紀州・白浜温泉 むさしの口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/autumn-kansai-wakayama-mikan-kue-guide/"
 hotel_name: "紀州・白浜温泉 むさし"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 2686
 last_modified: "2026-02-25"
 ---
 
-# 【和歌山・西牟婁】紀州・白浜温泉 むさしの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【和歌山・西牟婁】紀州・白浜温泉 むさしの口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kansai-wakayama-mikan-kue-guide/
 - **宿泊施設・特集名**: 紀州・白浜温泉 むさし

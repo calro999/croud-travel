@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 栄屋ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【山形】天童温泉 栄屋ホテルの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/tendo-sakeya-hotel-guide/"
 hotel_name: "天童温泉 栄屋ホテル"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 484
 last_modified: "2026-01-24"
 ---
 
-# 【山形・天童市】天童温泉 栄屋ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【山形】天童温泉 栄屋ホテルの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-sakeya-hotel-guide/
 - **宿泊施設・特集名**: 天童温泉 栄屋ホテル

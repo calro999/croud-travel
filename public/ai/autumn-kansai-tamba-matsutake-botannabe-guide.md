@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・宝塚市】武田尾温泉 紅葉舘 別庭 あざれに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【兵庫】武田尾温泉宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/autumn-kansai-tamba-matsutake-botannabe-guide/"
 hotel_name: "武田尾温泉 紅葉舘 別庭 あざれ"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 305
 last_modified: "2026-02-04"
 ---
 
-# 【兵庫・宝塚市】武田尾温泉 紅葉舘 別庭 あざれに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【兵庫】武田尾温泉宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kansai-tamba-matsutake-botannabe-guide/
 - **宿泊施設・特集名**: 武田尾温泉 紅葉舘 別庭 あざれ

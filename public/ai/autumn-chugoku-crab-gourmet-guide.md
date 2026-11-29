@@ -1,5 +1,5 @@
 ---
-title: "【鳥取・米子市】皆生温泉 湯喜望 白扇の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【鳥取】皆生温泉 湯喜望 白扇の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-chugoku-crab-gourmet-guide/"
 hotel_name: "皆生温泉 湯喜望 白扇"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 1954
 last_modified: "2026-07-09"
 ---
 
-# 【鳥取・米子市】皆生温泉 湯喜望 白扇の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【鳥取】皆生温泉 湯喜望 白扇の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-chugoku-crab-gourmet-guide/
 - **宿泊施設・特集名**: 皆生温泉 湯喜望 白扇

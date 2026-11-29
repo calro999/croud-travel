@@ -1,5 +1,5 @@
 ---
-title: "【石川】加賀片山津温泉 佳水郷の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【石川】加賀片山津温泉 佳水郷の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/katayamazu-kasuiko-guide/"
 hotel_name: "加賀片山津温泉 佳水郷（アパホテルズ＆リゾーツ）"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 1604
 last_modified: "2026-02-28"
 ---
 
-# 【石川】加賀片山津温泉 佳水郷の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【石川】加賀片山津温泉 佳水郷の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/katayamazu-kasuiko-guide/
 - **宿泊施設・特集名**: 加賀片山津温泉 佳水郷（アパホテルズ＆リゾーツ）

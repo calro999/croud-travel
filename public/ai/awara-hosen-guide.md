@@ -1,5 +1,5 @@
 ---
-title: "【福井・あわら市】あわら温泉 グランディア芳泉に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【福井】あわら温泉宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/awara-hosen-guide/"
 hotel_name: "あわら温泉 グランディア芳泉"
 prefecture: "福井県"
@@ -10,7 +10,7 @@ review_count: 2583
 last_modified: "2026-04-16"
 ---
 
-# 【福井・あわら市】あわら温泉 グランディア芳泉に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【福井】あわら温泉宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/awara-hosen-guide/
 - **宿泊施設・特集名**: あわら温泉 グランディア芳泉

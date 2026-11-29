@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・湘南江の島/鎌倉】江の島「湘南の宝石2026-2027」＆冬の古都散策完全攻略！シーキャンドル煌めく光の大空間と相模湾の伊勢海老・地魚会席を味わう海景ホテル＆老舗名旅館5選"
+title: "神奈川の江の島湘南の宝石！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-kanagawa-enoshima-shonan-jewel-illumination-kamakura-hotels-guide/"
 hotel_name: "湘南・江の島の海と富士山を望む歴史の宿 岩本楼本館・鎌倉プリンスホテル ほか"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 1840
 last_modified: "2026-11-04"
 ---
 
-# 【神奈川・湘南江の島/鎌倉】江の島「湘南の宝石2026-2027」＆冬の古都散策完全攻略！シーキャンドル煌めく光の大空間と相模湾の伊勢海老・地魚会席を味わう海景ホテル＆老舗名旅館5選
+# 神奈川の江の島湘南の宝石！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-kanagawa-enoshima-shonan-jewel-illumination-kamakura-hotels-guide/
 - **宿泊施設・特集名**: 湘南・江の島の海と富士山を望む歴史の宿 岩本楼本館・鎌倉プリンスホテル ほか

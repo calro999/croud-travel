@@ -1,5 +1,5 @@
 ---
-title: "冬の群馬・万座温泉の極上白濁にごり湯＆標高1,800mの絶景星空！日本最高峰の高濃度硫黄泉名宿5選"
+title: "冬の群馬・万座温泉の極上白濁にごり湯＆標高1,800mの絶景星空！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-snow-gunma-manza-kusatsu-milky-onsen-guide/"
 hotel_name: "群馬 万座温泉 白濁雪見露天風呂＆満天星空名宿5選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 2610
 last_modified: "2026-10-27"
 ---
 
-# 冬の群馬・万座温泉の極上白濁にごり湯＆標高1,800mの絶景星空！日本最高峰の高濃度硫黄泉名宿5選
+# 冬の群馬・万座温泉の極上白濁にごり湯＆標高1,800mの絶景星空！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-snow-gunma-manza-kusatsu-milky-onsen-guide/
 - **宿泊施設・特集名**: 群馬 万座温泉 白濁雪見露天風呂＆満天星空名宿5選

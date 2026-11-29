@@ -1,5 +1,5 @@
 ---
-title: "【宮城・仙台】2026SENDAI光のページェント＆名湯秋保・作並温泉完全攻略！杜の都を黄金色に染めるケヤキ並木と仙台牛・セリ鍋を堪能する厳選名宿5選"
+title: "宮城のSENDAI光のページェ！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-sendai-hikari-no-pageant-akiu-onsen-hotels-guide/"
 hotel_name: "SENDAI光のページェント周辺 厳選名宿5選"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 9361
 last_modified: "2026-11-05"
 ---
 
-# 【宮城・仙台】2026SENDAI光のページェント＆名湯秋保・作並温泉完全攻略！杜の都を黄金色に染めるケヤキ並木と仙台牛・セリ鍋を堪能する厳選名宿5選
+# 宮城のSENDAI光のページェ！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-sendai-hikari-no-pageant-akiu-onsen-hotels-guide/
 - **宿泊施設・特集名**: SENDAI光のページェント周辺 厳選名宿5選

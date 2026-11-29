@@ -1,5 +1,5 @@
 ---
-title: "ゲレンデ直結温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "ゲレンデ直結温泉宿おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/ski-in-ski-out-slopeside-hot-spring-resorts-guide/"
 hotel_name: "ゲレンデ直結・スキーインスキーアウトができる温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-09-05"
 ---
 
-# ゲレンデ直結温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# ゲレンデ直結温泉宿おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ski-in-ski-out-slopeside-hot-spring-resorts-guide/
 - **宿泊施設・特集名**: ゲレンデ直結・スキーインスキーアウトができる温泉宿10選

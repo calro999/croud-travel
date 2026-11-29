@@ -1,5 +1,5 @@
 ---
-title: "【静岡】修善寺温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【静岡】修善寺温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/arai-ryokan-shuzenji-cultural-heritage-guide/"
 hotel_name: "修善寺温泉 国の登録文化財の宿 新井旅館"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 267
 last_modified: "2026-08-25"
 ---
 
-# 【静岡】修善寺温泉の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【静岡】修善寺温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/arai-ryokan-shuzenji-cultural-heritage-guide/
 - **宿泊施設・特集名**: 修善寺温泉 国の登録文化財の宿 新井旅館

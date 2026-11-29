@@ -1,5 +1,5 @@
 ---
-title: "冬休みの鴨川シーワールドシャチショー＆鴨川館家族旅行！南房総の温泉と金目鯛煮付け・いちご狩り名宿5選"
+title: "鴨川シーワールドシャチショー＆鴨川館冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-chiba-kamogawa-seaworld-kamogawakan-guide/"
 hotel_name: "千葉 南房総 鴨川館＆鴨川シーワールド子連れ名宿5選"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの鴨川シーワールドシャチショー＆鴨川館家族旅行！南房総の温泉と金目鯛煮付け・いちご狩り名宿5選
+# 鴨川シーワールドシャチショー＆鴨川館冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-chiba-kamogawa-seaworld-kamogawakan-guide/
 - **宿泊施設・特集名**: 千葉 南房総 鴨川館＆鴨川シーワールド子連れ名宿5選

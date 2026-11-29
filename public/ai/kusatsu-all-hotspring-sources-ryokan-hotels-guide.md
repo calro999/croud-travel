@@ -1,5 +1,5 @@
 ---
-title: "草津温泉の源泉が楽しめるおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "草津温泉の源泉が楽しめるおすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kusatsu-all-hotspring-sources-ryokan-hotels-guide/"
 hotel_name: "草津温泉の全源泉湯巡り名旅館おすすめ10選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 142
 last_modified: "2026-09-12"
 ---
 
-# 草津温泉の源泉が楽しめるおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 草津温泉の源泉が楽しめるおすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-all-hotspring-sources-ryokan-hotels-guide/
 - **宿泊施設・特集名**: 草津温泉の全源泉湯巡り名旅館おすすめ10選

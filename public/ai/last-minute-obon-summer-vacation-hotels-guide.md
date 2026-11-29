@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027決定版】冬休み・年末年始にまだ間に合う温泉宿＆穴場ホテル特集！直前予約・混雑回避ガイド"
+title: "【直前予約】冬休み・年末年始にまだ間に合う温泉宿＆穴場ホテル特集"
 url: "https://croud-travel.pages.dev/posts/last-minute-obon-summer-vacation-hotels-guide/"
 hotel_name: "年末年始・冬休みでもあきらめない！直前予約＆混雑回避で押さえる厳選温泉宿・リゾートホテル"
 prefecture: "岡山県"
@@ -10,7 +10,7 @@ review_count: 1049
 last_modified: "2026-11-20"
 ---
 
-# 【2026-2027決定版】冬休み・年末年始にまだ間に合う温泉宿＆穴場ホテル特集！直前予約・混雑回避ガイド
+# 【直前予約】冬休み・年末年始にまだ間に合う温泉宿＆穴場ホテル特集
 
 - **URL**: https://croud-travel.pages.dev/posts/last-minute-obon-summer-vacation-hotels-guide/
 - **宿泊施設・特集名**: 年末年始・冬休みでもあきらめない！直前予約＆混雑回避で押さえる厳選温泉宿・リゾートホテル

@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の下呂温泉】温泉寺の紅葉ライトアップと絶景露天風呂！美肌の湯＆飛騨牛を満喫する秋の特選名宿5選（2026年最新）"
+title: "下呂温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-gifu-gero-momiji-lightup-openair-guide/"
 hotel_name: "下呂温泉 温泉寺紅葉ライトアップ＆名湯特選宿5選"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 6455
 last_modified: "2026-10-23"
 ---
 
-# 【10月-11月の下呂温泉】温泉寺の紅葉ライトアップと絶景露天風呂！美肌の湯＆飛騨牛を満喫する秋の特選名宿5選（2026年最新）
+# 下呂温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-gifu-gero-momiji-lightup-openair-guide/
 - **宿泊施設・特集名**: 下呂温泉 温泉寺紅葉ライトアップ＆名湯特選宿5選

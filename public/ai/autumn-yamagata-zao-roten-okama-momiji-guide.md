@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の蔵王温泉】神秘のエメラルド御釜と黄金色の紅葉ライン！強酸性硫黄泉の美肌湯＆山形牛を味わう名旅館5選（2026秋）"
+title: "蔵王温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-yamagata-zao-roten-okama-momiji-guide/"
 hotel_name: "山形 蔵王温泉 御釜紅葉＆強酸性硫黄泉名宿5選"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 737
 last_modified: "2026-11-04"
 ---
 
-# 【10月-11月の蔵王温泉】神秘のエメラルド御釜と黄金色の紅葉ライン！強酸性硫黄泉の美肌湯＆山形牛を味わう名旅館5選（2026秋）
+# 蔵王温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamagata-zao-roten-okama-momiji-guide/
 - **宿泊施設・特集名**: 山形 蔵王温泉 御釜紅葉＆強酸性硫黄泉名宿5選

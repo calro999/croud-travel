@@ -1,5 +1,5 @@
 ---
-title: "札幌・定山渓・小樽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "札幌・定山渓・小樽おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/sapporo-otaru-jozankei-hotels-guide/"
 hotel_name: "札幌・定山渓・小樽おすすめホテル・旅館10選"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-08"
 ---
 
-# 札幌・定山渓・小樽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 札幌・定山渓・小樽おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sapporo-otaru-jozankei-hotels-guide/
 - **宿泊施設・特集名**: 札幌・定山渓・小樽おすすめホテル・旅館10選

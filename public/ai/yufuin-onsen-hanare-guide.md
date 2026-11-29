@@ -1,5 +1,5 @@
 ---
-title: "【大分・由布市】ＥＴＡＶＩＡ 湯布院駅前の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【大分・由布市】ＥＴＡＶＩＡ 湯布院駅前の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/yufuin-onsen-hanare-guide/"
 hotel_name: "ＥＴＡＶＩＡ 湯布院駅前"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 41
 last_modified: "2026-09-23"
 ---
 
-# 【大分・由布市】ＥＴＡＶＩＡ 湯布院駅前の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【大分・由布市】ＥＴＡＶＩＡ 湯布院駅前の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/yufuin-onsen-hanare-guide/
 - **宿泊施設・特集名**: ＥＴＡＶＩＡ 湯布院駅前

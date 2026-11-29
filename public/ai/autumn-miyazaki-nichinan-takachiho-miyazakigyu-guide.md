@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の南国宮崎】日南海岸の絶景オーシャンビューと高千穂峡の紅葉！日本一の宮崎牛と伊勢海老を味わう特選宿5選（2026最新）"
+title: "南国宮崎の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-miyazaki-nichinan-takachiho-miyazakigyu-guide/"
 hotel_name: "宮崎 日南海岸シーサイド＆高千穂峡紅葉名宿5選"
 prefecture: "宮崎県"
@@ -10,7 +10,7 @@ review_count: 802
 last_modified: "2026-10-26"
 ---
 
-# 【10月-11月の南国宮崎】日南海岸の絶景オーシャンビューと高千穂峡の紅葉！日本一の宮崎牛と伊勢海老を味わう特選宿5選（2026最新）
+# 南国宮崎の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-miyazaki-nichinan-takachiho-miyazakigyu-guide/
 - **宿泊施設・特集名**: 宮崎 日南海岸シーサイド＆高千穂峡紅葉名宿5選

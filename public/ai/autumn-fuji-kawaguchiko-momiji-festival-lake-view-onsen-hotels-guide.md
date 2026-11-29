@@ -1,5 +1,5 @@
 ---
-title: "【山梨・河口湖】富士河口湖紅葉まつり2026＆もみじ回廊ライトアップ完全攻略！紅葉と富士山の絶景パノラマ露天風呂を愉しむ厳選温泉宿5選"
+title: "山梨の富士河口湖紅葉まつり！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-fuji-kawaguchiko-momiji-festival-lake-view-onsen-hotels-guide/"
 hotel_name: "富士河口湖紅葉まつり周辺 厳選温泉宿5選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 2433
 last_modified: "2026-07-29"
 ---
 
-# 【山梨・河口湖】富士河口湖紅葉まつり2026＆もみじ回廊ライトアップ完全攻略！紅葉と富士山の絶景パノラマ露天風呂を愉しむ厳選温泉宿5選
+# 山梨の富士河口湖紅葉まつり！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-fuji-kawaguchiko-momiji-festival-lake-view-onsen-hotels-guide/
 - **宿泊施設・特集名**: 富士河口湖紅葉まつり周辺 厳選温泉宿5選

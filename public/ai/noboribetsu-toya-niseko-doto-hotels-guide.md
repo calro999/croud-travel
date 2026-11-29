@@ -1,5 +1,5 @@
 ---
-title: "登別・洞爺湖・ニセコ・道東おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "登別・洞爺湖・ニセコ・道東おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/noboribetsu-toya-niseko-doto-hotels-guide/"
 hotel_name: "登別・洞爺湖・ニセコ・道東おすすめ宿10選"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-18"
 ---
 
-# 登別・洞爺湖・ニセコ・道東おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 登別・洞爺湖・ニセコ・道東おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/noboribetsu-toya-niseko-doto-hotels-guide/
 - **宿泊施設・特集名**: 登別・洞爺湖・ニセコ・道東おすすめ宿10選

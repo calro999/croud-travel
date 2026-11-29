@@ -1,5 +1,5 @@
 ---
-title: "【北海道・登別市】登別温泉 登別グランドホテルの温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【北海道】登別温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/noboribetsu-onsen-jigokudani-nine-springs-guide/"
 hotel_name: "登別温泉 登別グランドホテル"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 3347
 last_modified: "2026-06-09"
 ---
 
-# 【北海道・登別市】登別温泉 登別グランドホテルの温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【北海道】登別温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/noboribetsu-onsen-jigokudani-nine-springs-guide/
 - **宿泊施設・特集名**: 登別温泉 登別グランドホテル

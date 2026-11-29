@@ -1,5 +1,5 @@
 ---
-title: "徳島市街・徳島駅前おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "徳島市街・徳島駅前おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/tokushima-city-awaodori-bizan-hotels-guide/"
 hotel_name: "徳島市街・徳島駅前おすすめ宿10選"
 prefecture: "徳島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-04"
 ---
 
-# 徳島市街・徳島駅前おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 徳島市街・徳島駅前おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tokushima-city-awaodori-bizan-hotels-guide/
 - **宿泊施設・特集名**: 徳島市街・徳島駅前おすすめ宿10選

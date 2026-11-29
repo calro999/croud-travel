@@ -1,5 +1,5 @@
 ---
-title: "【熊本の温泉ランキング10選】黒川・阿蘇内牧・杖立・人吉・山鹿・天草松島温泉の人気旅館・露天風呂付き客室＆本場熊本の極上霜降り馬刺しの宿"
+title: "熊本おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/kumamoto-onsen-ranking-hotels-guide/"
 hotel_name: "熊本県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 283
 last_modified: "2026-08-09"
 ---
 
-# 【熊本の温泉ランキング10選】黒川・阿蘇内牧・杖立・人吉・山鹿・天草松島温泉の人気旅館・露天風呂付き客室＆本場熊本の極上霜降り馬刺しの宿
+# 熊本おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/kumamoto-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 熊本県の温泉旅館・ホテルランキング厳選10宿

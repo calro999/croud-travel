@@ -1,5 +1,5 @@
 ---
-title: "会津若松・東山・芦ノ牧温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "会津若松・東山・芦ノ牧温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/aizu-wakamatsu-higashiyama-ashinomaki-hotels-guide/"
 hotel_name: "会津若松・東山・芦ノ牧おすすめ宿10選"
 prefecture: "福島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-16"
 ---
 
-# 会津若松・東山・芦ノ牧温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 会津若松・東山・芦ノ牧温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/aizu-wakamatsu-higashiyama-ashinomaki-hotels-guide/
 - **宿泊施設・特集名**: 会津若松・東山・芦ノ牧おすすめ宿10選

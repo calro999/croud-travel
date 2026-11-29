@@ -1,5 +1,5 @@
 ---
-title: "【石川・加賀市】山代温泉 雄山閣（ＢＢＨホテルグループ）の朝食・夕食グルメ徹底解説｜加能ガニ（ズワイガニ）＆加賀山代を彩る旬の味覚と源泉露天風呂・周辺観光"
+title: "【石川】山代温泉 雄山閣のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/noto-airport-footbath-pokemon-tour-guide/"
 hotel_name: "山代温泉 雄山閣（ＢＢＨホテルグループ）"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 728
 last_modified: "2026-05-02"
 ---
 
-# 【石川・加賀市】山代温泉 雄山閣（ＢＢＨホテルグループ）の朝食・夕食グルメ徹底解説｜加能ガニ（ズワイガニ）＆加賀山代を彩る旬の味覚と源泉露天風呂・周辺観光
+# 【石川】山代温泉 雄山閣のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/noto-airport-footbath-pokemon-tour-guide/
 - **宿泊施設・特集名**: 山代温泉 雄山閣（ＢＢＨホテルグループ）

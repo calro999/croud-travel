@@ -1,5 +1,5 @@
 ---
-title: "長門湯本温泉・角島おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "長門湯本温泉・角島おすすめ高級宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/nagato-yumoto-tsunoshima-motonosumi-hotels-guide/"
 hotel_name: "長門湯本温泉・角島おすすめ宿10選"
 prefecture: "山口県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-12"
 ---
 
-# 長門湯本温泉・角島おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 長門湯本温泉・角島おすすめ高級宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nagato-yumoto-tsunoshima-motonosumi-hotels-guide/
 - **宿泊施設・特集名**: 長門湯本温泉・角島おすすめ宿10選

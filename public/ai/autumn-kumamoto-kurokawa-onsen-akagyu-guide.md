@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の九州・黒川温泉】入湯手形で巡る渓谷紅葉露天！阿蘇あか牛と馬刺しに舌鼓を打つ秋の里山風情旅館5選（2026最新）"
+title: "九州の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-kumamoto-kurokawa-onsen-akagyu-guide/"
 hotel_name: "熊本 黒川温泉 渓谷紅葉露天＆阿蘇あか牛名宿5選"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 374
 last_modified: "2026-11-02"
 ---
 
-# 【10月-11月の九州・黒川温泉】入湯手形で巡る渓谷紅葉露天！阿蘇あか牛と馬刺しに舌鼓を打つ秋の里山風情旅館5選（2026最新）
+# 九州の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kumamoto-kurokawa-onsen-akagyu-guide/
 - **宿泊施設・特集名**: 熊本 黒川温泉 渓谷紅葉露天＆阿蘇あか牛名宿5選

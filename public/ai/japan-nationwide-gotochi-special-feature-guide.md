@@ -1,5 +1,5 @@
 ---
-title: "【日本全国47都道府県ご当地グルメ＆名湯特集】一生に一度は食べたい全国の有名名物・旬の味覚と人気温泉宿ランキング"
+title: "【日本全国】ご当地グルメ＆名湯特集！旬の味覚と人気温泉宿ランキング"
 url: "https://croud-travel.pages.dev/posts/japan-nationwide-gotochi-special-feature-guide/"
 hotel_name: "草津温泉 ホテル櫻井"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 5104
 last_modified: "2026-05-23"
 ---
 
-# 【日本全国47都道府県ご当地グルメ＆名湯特集】一生に一度は食べたい全国の有名名物・旬の味覚と人気温泉宿ランキング
+# 【日本全国】ご当地グルメ＆名湯特集！旬の味覚と人気温泉宿ランキング
 
 - **URL**: https://croud-travel.pages.dev/posts/japan-nationwide-gotochi-special-feature-guide/
 - **宿泊施設・特集名**: 草津温泉 ホテル櫻井

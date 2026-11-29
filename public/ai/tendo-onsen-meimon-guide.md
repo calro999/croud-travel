@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 ほほえみの宿 滝の湯に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【山形】天童温泉宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/tendo-onsen-meimon-guide/"
 hotel_name: "天童温泉 ほほえみの宿 滝の湯"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1058
 last_modified: "2026-08-07"
 ---
 
-# 【山形・天童市】天童温泉 ほほえみの宿 滝の湯に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【山形】天童温泉宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-onsen-meimon-guide/
 - **宿泊施設・特集名**: 天童温泉 ほほえみの宿 滝の湯

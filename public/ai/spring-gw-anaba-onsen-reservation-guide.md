@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】四万温泉 積善館 佳松亭・山荘の温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ"
+title: "【群馬】四万温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/spring-gw-anaba-onsen-reservation-guide/"
 hotel_name: "四万温泉 積善館 佳松亭・山荘"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 1224
 last_modified: "2026-05-09"
 ---
 
-# 【群馬・吾妻】四万温泉 積善館 佳松亭・山荘の温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ
+# 【群馬】四万温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/spring-gw-anaba-onsen-reservation-guide/
 - **宿泊施設・特集名**: 四万温泉 積善館 佳松亭・山荘

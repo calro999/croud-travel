@@ -1,5 +1,5 @@
 ---
-title: "【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！全9県の厳選名宿と美肌温泉・冬の味覚"
+title: "【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/christmas-date-chugoku-shikoku-guide/"
 hotel_name: "皆生游月・玉造温泉　佳翠苑　皆美・倉敷国際ホテル・宮島潮湯温泉　錦水館 ほか"
 prefecture: "鳥取県"
@@ -9,7 +9,7 @@ rating: 4.60
 last_modified: "2026-11-20"
 ---
 
-# 【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！全9県の厳選名宿と美肌温泉・冬の味覚
+# 【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/christmas-date-chugoku-shikoku-guide/
 - **宿泊施設・特集名**: 皆生游月・玉造温泉　佳翠苑　皆美・倉敷国際ホテル・宮島潮湯温泉　錦水館 ほか

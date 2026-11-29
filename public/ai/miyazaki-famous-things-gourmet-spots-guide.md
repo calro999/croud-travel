@@ -1,5 +1,5 @@
 ---
-title: "【宮崎の有名なもの＆名物グルメ完全ガイド】宮崎の王道名所・人気お土産・地酒・おすすめ温泉宿（日本一4連覇・宮崎牛ステーキ）"
+title: "宮崎の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/miyazaki-famous-things-gourmet-spots-guide/"
 hotel_name: "宮崎県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "宮崎県"
@@ -10,7 +10,7 @@ review_count: 819
 last_modified: "2026-08-11"
 ---
 
-# 【宮崎の有名なもの＆名物グルメ完全ガイド】宮崎の王道名所・人気お土産・地酒・おすすめ温泉宿（日本一4連覇・宮崎牛ステーキ）
+# 宮崎の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/miyazaki-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 宮崎県の有名なもの・観光名所＆厳選おすすめ宿特集

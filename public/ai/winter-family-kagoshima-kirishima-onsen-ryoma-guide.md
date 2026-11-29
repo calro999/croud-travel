@@ -1,5 +1,5 @@
 ---
-title: "冬休みの霧島神宮初詣＆霧島温泉郷家族旅行！天孫降臨のパワースポットと名物黒豚しゃぶしゃぶ名宿5選"
+title: "霧島神宮初詣＆霧島温泉郷冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-kagoshima-kirishima-onsen-ryoma-guide/"
 hotel_name: "鹿児島 霧島温泉郷 霧島神宮国宝初詣＆黒豚しゃぶしゃぶ子連れ名宿5選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの霧島神宮初詣＆霧島温泉郷家族旅行！天孫降臨のパワースポットと名物黒豚しゃぶしゃぶ名宿5選
+# 霧島神宮初詣＆霧島温泉郷冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-kagoshima-kirishima-onsen-ryoma-guide/
 - **宿泊施設・特集名**: 鹿児島 霧島温泉郷 霧島神宮国宝初詣＆黒豚しゃぶしゃぶ子連れ名宿5選

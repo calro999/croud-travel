@@ -1,5 +1,5 @@
 ---
-title: "【北海道・小樽市】運河の宿 おたる ふる川の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【北海道】運河の宿 おたる ふる川の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-otaru-herring-guide/"
 hotel_name: "運河の宿 おたる ふる川"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1137
 last_modified: "2026-07-18"
 ---
 
-# 【北海道・小樽市】運河の宿 おたる ふる川の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【北海道】運河の宿 おたる ふる川の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-otaru-herring-guide/
 - **宿泊施設・特集名**: 運河の宿 おたる ふる川

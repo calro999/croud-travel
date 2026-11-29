@@ -1,5 +1,5 @@
 ---
-title: "冬の味覚 白子・あんこう鍋・痛風鍋：濃厚な旨味に溺れる！海のミルクと極上海鮮を味わう温泉宿｜失敗しないおすすめ宿ガイド"
+title: "冬の味覚 白子・あんこう鍋・痛風鍋：濃厚な旨味に溺れる！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-shirako-milt-tsufunabe-onsen-hotels-guide/"
 hotel_name: "ぷりぷりの白子、濃厚あん肝、牡蠣やいくらを贅沢に盛った痛風鍋。寒い季節に身体の芯から温まる冬グルメの決定版"
 prefecture: "茨城県・宮城県・北海道"
@@ -10,7 +10,7 @@ review_count: 285
 last_modified: "2026-10-23"
 ---
 
-# 冬の味覚 白子・あんこう鍋・痛風鍋：濃厚な旨味に溺れる！海のミルクと極上海鮮を味わう温泉宿｜失敗しないおすすめ宿ガイド
+# 冬の味覚 白子・あんこう鍋・痛風鍋：濃厚な旨味に溺れる！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-shirako-milt-tsufunabe-onsen-hotels-guide/
 - **宿泊施設・特集名**: ぷりぷりの白子、濃厚あん肝、牡蠣やいくらを贅沢に盛った痛風鍋。寒い季節に身体の芯から温まる冬グルメの決定版

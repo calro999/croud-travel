@@ -1,5 +1,5 @@
 ---
-title: "【山形・鶴岡市】温海温泉 たちばなやに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【山形】温海温泉 たちばなや宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/atsumi-tachibanaya-guide/"
 hotel_name: "温海温泉 たちばなや"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1208
 last_modified: "2026-05-26"
 ---
 
-# 【山形・鶴岡市】温海温泉 たちばなやに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【山形】温海温泉 たちばなや宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/atsumi-tachibanaya-guide/
 - **宿泊施設・特集名**: 温海温泉 たちばなや

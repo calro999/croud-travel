@@ -1,5 +1,5 @@
 ---
-title: "冬休みの神奈川・小田原箱根の玄関口子連れ旅！小田原城天守閣のSAMURAI体験＆わんぱくらんど・海鮮バイキング名宿5選"
+title: "神奈川冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-kanagawa-odawara-hotspring-castle-guide/"
 hotel_name: "神奈川 小田原 小田原城・わんぱくらんど 子連れファミリー名宿5選"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 1479
 last_modified: "2026-10-17"
 ---
 
-# 冬休みの神奈川・小田原箱根の玄関口子連れ旅！小田原城天守閣のSAMURAI体験＆わんぱくらんど・海鮮バイキング名宿5選
+# 神奈川冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-kanagawa-odawara-hotspring-castle-guide/
 - **宿泊施設・特集名**: 神奈川 小田原 小田原城・わんぱくらんど 子連れファミリー名宿5選

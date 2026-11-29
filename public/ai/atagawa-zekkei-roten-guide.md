@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】伊豆熱川温泉 ホテルカターラ RESORT＆SPAのカップル・記念日ステイ｜一年中遊べる屋内プールに夏は徒歩５分でビーチ・秋冬はほっこりと客室・露天風呂"
+title: "【静岡】伊豆熱川温泉記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/atagawa-zekkei-roten-guide/"
 hotel_name: "伊豆熱川温泉 ホテルカターラ RESORT＆SPA"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1655
 last_modified: "2026-04-26"
 ---
 
-# 【静岡・賀茂】伊豆熱川温泉 ホテルカターラ RESORT＆SPAのカップル・記念日ステイ｜一年中遊べる屋内プールに夏は徒歩５分でビーチ・秋冬はほっこりと客室・露天風呂
+# 【静岡】伊豆熱川温泉記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-zekkei-roten-guide/
 - **宿泊施設・特集名**: 伊豆熱川温泉 ホテルカターラ RESORT＆SPA

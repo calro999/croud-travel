@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・霧島・別府・八幡平】霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）の温泉・露天風呂＆泉質ガイド｜霧島・別府・八幡平の好立地＆かごしま黒豚の出汁しゃぶしゃぶ"
+title: "【鹿児島】霧島温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/mud-onsen-doroyu-pack-japan-guide/"
 hotel_name: "霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 238
 last_modified: "2026-06-13"
 ---
 
-# 【鹿児島・霧島・別府・八幡平】霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）の温泉・露天風呂＆泉質ガイド｜霧島・別府・八幡平の好立地＆かごしま黒豚の出汁しゃぶしゃぶ
+# 【鹿児島】霧島温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/mud-onsen-doroyu-pack-japan-guide/
 - **宿泊施設・特集名**: 霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）

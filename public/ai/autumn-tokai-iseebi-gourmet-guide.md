@@ -1,5 +1,5 @@
 ---
-title: "【三重・鳥羽市】鳥羽国際ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【三重】鳥羽国際ホテルの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-tokai-iseebi-gourmet-guide/"
 hotel_name: "鳥羽国際ホテル"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 1134
 last_modified: "2026-06-18"
 ---
 
-# 【三重・鳥羽市】鳥羽国際ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【三重】鳥羽国際ホテルの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tokai-iseebi-gourmet-guide/
 - **宿泊施設・特集名**: 鳥羽国際ホテル

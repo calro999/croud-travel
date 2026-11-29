@@ -1,5 +1,5 @@
 ---
-title: "【三重】上質の美味とおもてなし。オーシャンビューの宿の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【三重】上質の美味とおもてなし。オーシャンビューの宿の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/toba-uminochou-guide/"
 hotel_name: "上質の美味とおもてなし。オーシャンビューの宿 旅荘 海の蝶"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 2724
 last_modified: "2026-03-18"
 ---
 
-# 【三重】上質の美味とおもてなし。オーシャンビューの宿の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【三重】上質の美味とおもてなし。オーシャンビューの宿の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/toba-uminochou-guide/
 - **宿泊施設・特集名**: 上質の美味とおもてなし。オーシャンビューの宿 旅荘 海の蝶

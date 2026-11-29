@@ -1,5 +1,5 @@
 ---
-title: "【広島・宮島】世界遺産・嚴島神社＆紅葉谷公園もみじ狩り完全攻略！大鳥居の潮汐と紅葉ライトアップ、旬の広島牡蠣・穴子を堪能する厳選温泉宿5選"
+title: "広島の世界遺産・嚴島神社！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-hiroshima-miyajima-momijidani-itsukushima-onsen-hotels-guide/"
 hotel_name: "宮島嚴島神社＆紅葉谷公園周辺 厳選名宿5選"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 2371
 last_modified: "2026-03-18"
 ---
 
-# 【広島・宮島】世界遺産・嚴島神社＆紅葉谷公園もみじ狩り完全攻略！大鳥居の潮汐と紅葉ライトアップ、旬の広島牡蠣・穴子を堪能する厳選温泉宿5選
+# 広島の世界遺産・嚴島神社！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hiroshima-miyajima-momijidani-itsukushima-onsen-hotels-guide/
 - **宿泊施設・特集名**: 宮島嚴島神社＆紅葉谷公園周辺 厳選名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "湯元さぬき瀬戸大橋温泉 せとうちそう（香川）：「湯元さぬき瀬戸大橋温泉 せとうちそう（香川）」香川県坂出・宇多津・丸亀観光のベスト拠点を満喫する旅ガイド"
+title: "湯元さぬき瀬戸大橋温泉宿泊ガイド！観光拠点とおすすめプラン"
 url: "https://croud-travel.pages.dev/posts/setouchiso-kagawa-sakaide-guide/"
 hotel_name: "湯元さぬき瀬戸大橋温泉 せとうちそう（香川）"
 prefecture: "香川県"
@@ -10,7 +10,7 @@ review_count: 2314
 last_modified: "2026-05-01"
 ---
 
-# 湯元さぬき瀬戸大橋温泉 せとうちそう（香川）：「湯元さぬき瀬戸大橋温泉 せとうちそう（香川）」香川県坂出・宇多津・丸亀観光のベスト拠点を満喫する旅ガイド
+# 湯元さぬき瀬戸大橋温泉宿泊ガイド！観光拠点とおすすめプラン
 
 - **URL**: https://croud-travel.pages.dev/posts/setouchiso-kagawa-sakaide-guide/
 - **宿泊施設・特集名**: 湯元さぬき瀬戸大橋温泉 せとうちそう（香川）

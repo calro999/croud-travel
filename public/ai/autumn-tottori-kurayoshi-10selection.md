@@ -1,5 +1,5 @@
 ---
-title: "倉吉・三朝温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "倉吉・三朝温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-tottori-kurayoshi-10selection/"
 hotel_name: "倉吉・三朝温泉おすすめ温泉宿10選"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 325
 last_modified: "2026-07-07"
 ---
 
-# 倉吉・三朝温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 倉吉・三朝温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tottori-kurayoshi-10selection/
 - **宿泊施設・特集名**: 倉吉・三朝温泉おすすめ温泉宿10選

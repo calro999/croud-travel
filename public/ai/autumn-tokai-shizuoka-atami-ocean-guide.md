@@ -1,5 +1,5 @@
 ---
-title: "【静岡・熱海市】熱海温泉 熱海後楽園ホテルの朝食・夕食グルメ徹底解説｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【静岡】熱海温泉のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/autumn-tokai-shizuoka-atami-ocean-guide/"
 hotel_name: "熱海温泉 熱海後楽園ホテル"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3218
 last_modified: "2026-08-11"
 ---
 
-# 【静岡・熱海市】熱海温泉 熱海後楽園ホテルの朝食・夕食グルメ徹底解説｜温泉・客室・食事＆アクセス徹底ガイド
+# 【静岡】熱海温泉のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tokai-shizuoka-atami-ocean-guide/
 - **宿泊施設・特集名**: 熱海温泉 熱海後楽園ホテル

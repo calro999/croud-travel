@@ -1,5 +1,5 @@
 ---
-title: "【千葉】勝浦ヒルトップホテル＆ローザヴィラの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【千葉】勝浦ヒルトップホテル＆ローザヴィラの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/katsuura-mikazuki-guide/"
 hotel_name: "勝浦ヒルトップホテル＆ローザヴィラ（旧：勝浦ホテル三日月）"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 1659
 last_modified: "2026-06-29"
 ---
 
-# 【千葉】勝浦ヒルトップホテル＆ローザヴィラの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【千葉】勝浦ヒルトップホテル＆ローザヴィラの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/katsuura-mikazuki-guide/
 - **宿泊施設・特集名**: 勝浦ヒルトップホテル＆ローザヴィラ（旧：勝浦ホテル三日月）

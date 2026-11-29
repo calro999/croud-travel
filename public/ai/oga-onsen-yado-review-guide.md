@@ -1,5 +1,5 @@
 ---
-title: "【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿ホテルの子連れ・家族宿泊ガイド｜【桜露天風呂と名物石焼料理】の宿・源泉かけ流し露天風呂と名物石焼料理・客室・周辺観光"
+title: "【秋田】男鹿温泉子連れ宿泊ガイド！ファミリー向け客室・温泉"
 url: "https://croud-travel.pages.dev/posts/oga-onsen-yado-review-guide/"
 hotel_name: "男鹿温泉 湯けむりリゾート 男鹿ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 509
 last_modified: "2026-03-21"
 ---
 
-# 【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿ホテルの子連れ・家族宿泊ガイド｜【桜露天風呂と名物石焼料理】の宿・源泉かけ流し露天風呂と名物石焼料理・客室・周辺観光
+# 【秋田】男鹿温泉子連れ宿泊ガイド！ファミリー向け客室・温泉
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-onsen-yado-review-guide/
 - **宿泊施設・特集名**: 男鹿温泉 湯けむりリゾート 男鹿ホテル

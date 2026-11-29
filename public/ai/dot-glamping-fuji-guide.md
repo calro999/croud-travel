@@ -1,5 +1,5 @@
 ---
-title: "【山梨】dotの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【山梨】dotの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/dot-glamping-fuji-guide/"
 hotel_name: "dot glamping 富士山（山梨県河口湖）"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 232
 last_modified: "2026-02-04"
 ---
 
-# 【山梨】dotの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【山梨】dotの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/dot-glamping-fuji-guide/
 - **宿泊施設・特集名**: dot glamping 富士山（山梨県河口湖）

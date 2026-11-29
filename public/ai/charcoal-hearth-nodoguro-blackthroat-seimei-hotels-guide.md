@@ -1,5 +1,5 @@
 ---
-title: "のどぐろ塩焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "のどぐろ塩焼きが美味しいおすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-nodoguro-blackthroat-seimei-hotels-guide/"
 hotel_name: "のどぐろ炭火塩焼き・日本海鮮魚会席おすすめ温泉宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-09-03"
 ---
 
-# のどぐろ塩焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# のどぐろ塩焼きが美味しいおすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-nodoguro-blackthroat-seimei-hotels-guide/
 - **宿泊施設・特集名**: のどぐろ炭火塩焼き・日本海鮮魚会席おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【長野・松本市】白骨の名湯 泡の湯に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【長野】白骨の名湯 泡の湯宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/shirabone-awanoyu-guide/"
 hotel_name: "白骨の名湯 泡の湯"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 1274
 last_modified: "2026-09-06"
 ---
 
-# 【長野・松本市】白骨の名湯 泡の湯に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【長野】白骨の名湯 泡の湯宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/shirabone-awanoyu-guide/
 - **宿泊施設・特集名**: 白骨の名湯 泡の湯

@@ -1,5 +1,5 @@
 ---
-title: "【静岡・熱海市】熱海温泉 熱海後楽園ホテルのカップル・記念日ステイ｜熱海の夜景と相模灘を眼前に望める絶好のロケーション・源泉を使と客室・露天風呂"
+title: "【静岡】熱海温泉記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/obon-lastminute-couples-family-guide/"
 hotel_name: "熱海温泉 熱海後楽園ホテル"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3218
 last_modified: "2026-11-15"
 ---
 
-# 【静岡・熱海市】熱海温泉 熱海後楽園ホテルのカップル・記念日ステイ｜熱海の夜景と相模灘を眼前に望める絶好のロケーション・源泉を使と客室・露天風呂
+# 【静岡】熱海温泉記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/obon-lastminute-couples-family-guide/
 - **宿泊施設・特集名**: 熱海温泉 熱海後楽園ホテル

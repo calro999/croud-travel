@@ -1,5 +1,5 @@
 ---
-title: "冬休みの屋久島白谷雲水峡トレッキング＆縄文杉学生旅行！もののけの森苔むす雪景色と屋久島いわさきホテル名宿5選"
+title: "冬休みの屋久島白谷雲水峡トレッキング＆縄文杉学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-kagoshima-yakushima-nature-trekking-guide/"
 hotel_name: "鹿児島 屋久島 白谷雲水峡もののけの森＆縄文杉 学生大自然冒険名宿5選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの屋久島白谷雲水峡トレッキング＆縄文杉学生旅行！もののけの森苔むす雪景色と屋久島いわさきホテル名宿5選
+# 冬休みの屋久島白谷雲水峡トレッキング＆縄文杉学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-kagoshima-yakushima-nature-trekking-guide/
 - **宿泊施設・特集名**: 鹿児島 屋久島 白谷雲水峡もののけの森＆縄文杉 学生大自然冒険名宿5選

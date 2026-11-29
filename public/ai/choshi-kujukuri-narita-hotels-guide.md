@@ -1,5 +1,5 @@
 ---
-title: "銚子・成田・九十九里おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "銚子・成田・九十九里おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/choshi-kujukuri-narita-hotels-guide/"
 hotel_name: "銚子・成田・九十九里おすすめ宿10選"
 prefecture: "千葉県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-16"
 ---
 
-# 銚子・成田・九十九里おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 銚子・成田・九十九里おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/choshi-kujukuri-narita-hotels-guide/
 - **宿泊施設・特集名**: 銚子・成田・九十九里おすすめ宿10選

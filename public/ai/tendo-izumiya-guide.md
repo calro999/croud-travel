@@ -1,5 +1,5 @@
 ---
-title: "【山形】天童温泉{ホテルいづみや}の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【山形】天童温泉{ホテルいづみや}の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/tendo-izumiya-guide/"
 hotel_name: "天童温泉{ホテルいづみや}"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 189
 last_modified: "2026-04-02"
 ---
 
-# 【山形】天童温泉{ホテルいづみや}の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【山形】天童温泉{ホテルいづみや}の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-izumiya-guide/
 - **宿泊施設・特集名**: 天童温泉{ホテルいづみや}

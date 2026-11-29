@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027冬グランピング】澄んだ星空と焚き火・暖房完備ラグジュアリー宿12選｜冬の温泉＆快適アウトドア体験"
+title: "【冬のグランピング】澄んだ星空と焚き火！暖房完備のラグジュアリー宿12選"
 url: "https://croud-travel.pages.dev/posts/silver-week-glamping-luxury-guide/"
 hotel_name: "冬の冴えわたる星空と温かな薪ストーブ・天然温泉を満喫する全国ラグジュアリーグランピング12選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 1208
 last_modified: "2026-11-15"
 ---
 
-# 【2026-2027冬グランピング】澄んだ星空と焚き火・暖房完備ラグジュアリー宿12選｜冬の温泉＆快適アウトドア体験
+# 【冬のグランピング】澄んだ星空と焚き火！暖房完備のラグジュアリー宿12選
 
 - **URL**: https://croud-travel.pages.dev/posts/silver-week-glamping-luxury-guide/
 - **宿泊施設・特集名**: 冬の冴えわたる星空と温かな薪ストーブ・天然温泉を満喫する全国ラグジュアリーグランピング12選

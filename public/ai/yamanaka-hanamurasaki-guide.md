@@ -1,5 +1,5 @@
 ---
-title: "【石川】山中温泉 花紫の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【石川】山中温泉 花紫の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/yamanaka-hanamurasaki-guide/"
 hotel_name: "山中温泉 花紫"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 408
 last_modified: "2026-08-09"
 ---
 
-# 【石川】山中温泉 花紫の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【石川】山中温泉 花紫の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/yamanaka-hanamurasaki-guide/
 - **宿泊施設・特集名**: 山中温泉 花紫

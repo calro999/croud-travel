@@ -1,5 +1,5 @@
 ---
-title: "【シルバーウィーク グランピング特集2026】秋の連休・グランピング＆BBQおすすめ人気宿！手ぶら・温泉付き・星空絶景"
+title: "【手ぶらで楽しむグランピング】温泉＆星空BBQを満喫するおすすめ人気宿"
 url: "https://croud-travel.pages.dev/posts/silverweek-glamping-outdoor-guide/"
 hotel_name: "冬の冴えわたる星空・パチパチと爆ぜる焚き火・暖房完備の快適テント＆温泉付き高規格グランピング特集"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 297
 last_modified: "2026-11-15"
 ---
 
-# 【シルバーウィーク グランピング特集2026】秋の連休・グランピング＆BBQおすすめ人気宿！手ぶら・温泉付き・星空絶景
+# 【手ぶらで楽しむグランピング】温泉＆星空BBQを満喫するおすすめ人気宿
 
 - **URL**: https://croud-travel.pages.dev/posts/silverweek-glamping-outdoor-guide/
 - **宿泊施設・特集名**: 冬の冴えわたる星空・パチパチと爆ぜる焚き火・暖房完備の快適テント＆温泉付き高規格グランピング特集

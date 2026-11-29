@@ -1,5 +1,5 @@
 ---
-title: "薪ストーブ＆本格薪割り体験・焚き火アウトドア料理が楽しめる高原リゾートホテルを満喫する人気ホテル10選！極上体験プラン"
+title: "【薪ストーブ＆本格薪割り体験】焚き火とアウトドア料理を楽しむ高原リゾート"
 url: "https://croud-travel.pages.dev/posts/wood-stove-firewood-chopping-forest-resort-hotels-guide/"
 hotel_name: "薪ストーブ＆本格薪割り体験・焚き火アウトドア料理が楽しめる高原リゾートホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-09-22"
 ---
 
-# 薪ストーブ＆本格薪割り体験・焚き火アウトドア料理が楽しめる高原リゾートホテルを満喫する人気ホテル10選！極上体験プラン
+# 【薪ストーブ＆本格薪割り体験】焚き火とアウトドア料理を楽しむ高原リゾート
 
 - **URL**: https://croud-travel.pages.dev/posts/wood-stove-firewood-chopping-forest-resort-hotels-guide/
 - **宿泊施設・特集名**: 薪ストーブ＆本格薪割り体験・焚き火アウトドア料理が楽しめる高原リゾートホテルおすすめ10選

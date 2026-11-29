@@ -1,5 +1,5 @@
 ---
-title: "【2027年3月・卒業旅行＆学生春休み】国内おすすめ旅行先＆コスパ最強ホテル・温泉宿6選！箱根・熱海・USJ・京都・金沢・博多を遊び尽くす完全攻略"
+title: "【卒業旅行＆春休み】USJ・京都・金沢！コスパ抜群おすすめ名宿6選"
 url: "https://croud-travel.pages.dev/posts/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide/"
 hotel_name: "箱根湯本温泉　天成園・熱海温泉　ホテル大野屋（・ホテルユニバーサルポート ほか"
 prefecture: "神奈川県"
@@ -9,7 +9,7 @@ rating: 4.43
 last_modified: "2026-11-20"
 ---
 
-# 【2027年3月・卒業旅行＆学生春休み】国内おすすめ旅行先＆コスパ最強ホテル・温泉宿6選！箱根・熱海・USJ・京都・金沢・博多を遊び尽くす完全攻略
+# 【卒業旅行＆春休み】USJ・京都・金沢！コスパ抜群おすすめ名宿6選
 
 - **URL**: https://croud-travel.pages.dev/posts/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide/
 - **宿泊施設・特集名**: 箱根湯本温泉　天成園・熱海温泉　ホテル大野屋（・ホテルユニバーサルポート ほか

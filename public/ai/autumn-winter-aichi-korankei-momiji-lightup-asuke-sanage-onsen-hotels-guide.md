@@ -1,5 +1,5 @@
 ---
-title: "【愛知・豊田/足助】香嵐渓もみじまつり2026＆巴川ライトアップ完全攻略！4000本のもみじが織りなす錦秋絶景と足助の重伝建町並み・医者がすすめる天然ラドン猿投温泉を堪能する名宿5選"
+title: "愛知の香嵐渓もみじまつり！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-winter-aichi-korankei-momiji-lightup-asuke-sanage-onsen-hotels-guide/"
 hotel_name: "しあわせ隠れ里 猿投温泉 癒しの宿 金泉閣・ホテルトヨタキャッスル ほか"
 prefecture: "愛知県"
@@ -10,7 +10,7 @@ review_count: 1181
 last_modified: "2026-08-28"
 ---
 
-# 【愛知・豊田/足助】香嵐渓もみじまつり2026＆巴川ライトアップ完全攻略！4000本のもみじが織りなす錦秋絶景と足助の重伝建町並み・医者がすすめる天然ラドン猿投温泉を堪能する名宿5選
+# 愛知の香嵐渓もみじまつり！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-winter-aichi-korankei-momiji-lightup-asuke-sanage-onsen-hotels-guide/
 - **宿泊施設・特集名**: しあわせ隠れ里 猿投温泉 癒しの宿 金泉閣・ホテルトヨタキャッスル ほか

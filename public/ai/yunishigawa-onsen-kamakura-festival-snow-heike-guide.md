@@ -1,5 +1,5 @@
 ---
-title: "日光・湯西川温泉「かまくら祭」の雪あかりと平家落人の里！秘湯の雪見露天風呂と囲炉裏炭火焼き会席を味わうおすすめ宿厳選ガイド"
+title: "日光・湯西川温泉「かまくら祭」の雪あかりと平家落人の里！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/yunishigawa-onsen-kamakura-festival-snow-heike-guide/"
 hotel_name: "湯西川温泉 彩り湯かしき 花と華"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 201
 last_modified: "2026-11-20"
 ---
 
-# 日光・湯西川温泉「かまくら祭」の雪あかりと平家落人の里！秘湯の雪見露天風呂と囲炉裏炭火焼き会席を味わうおすすめ宿厳選ガイド
+# 日光・湯西川温泉「かまくら祭」の雪あかりと平家落人の里！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/yunishigawa-onsen-kamakura-festival-snow-heike-guide/
 - **宿泊施設・特集名**: 湯西川温泉 彩り湯かしき 花と華

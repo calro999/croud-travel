@@ -1,5 +1,5 @@
 ---
-title: "【全国15大ドーム・メガアリーナ】推し活遠征ホテル完全攻略！予算別（コスパ節約vsご褒美）おすすめ宿ガイド"
+title: "【全国15大ドーム・メガアリーナ】推し活遠征ホテル完全攻略！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/national-arena-dome-oshikatsu-live-hotels-guide/"
 hotel_name: "全国ドーム・アリーナ推し活ホテル厳選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 12500
 last_modified: "2026-11-14"
 ---
 
-# 【全国15大ドーム・メガアリーナ】推し活遠征ホテル完全攻略！予算別（コスパ節約vsご褒美）おすすめ宿ガイド
+# 【全国15大ドーム・メガアリーナ】推し活遠征ホテル完全攻略！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/national-arena-dome-oshikatsu-live-hotels-guide/
 - **宿泊施設・特集名**: 全国ドーム・アリーナ推し活ホテル厳選

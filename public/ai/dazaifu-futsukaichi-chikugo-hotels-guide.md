@@ -1,5 +1,5 @@
 ---
-title: "【太宰府・二日市温泉・筑後おすすめ宿10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較"
+title: "【太宰府天満宮＆二日市温泉】歴史散策と美肌の湯を満喫するおすすめ宿ガイド"
 url: "https://croud-travel.pages.dev/posts/dazaifu-futsukaichi-chikugo-hotels-guide/"
 hotel_name: "太宰府・二日市温泉・筑後おすすめ宿特集"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 520
 last_modified: "2026-08-29"
 ---
 
-# 【太宰府・二日市温泉・筑後おすすめ宿10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較
+# 【太宰府天満宮＆二日市温泉】歴史散策と美肌の湯を満喫するおすすめ宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/dazaifu-futsukaichi-chikugo-hotels-guide/
 - **宿泊施設・特集名**: 太宰府・二日市温泉・筑後おすすめ宿特集

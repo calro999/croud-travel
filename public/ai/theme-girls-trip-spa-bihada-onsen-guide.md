@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）のカップル・記念日ステイ｜楽天トラベルCM撮影地になりましたと客室・露天風呂"
+title: "【神奈川】箱根小涌園 天悠記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/theme-girls-trip-spa-bihada-onsen-guide/"
 hotel_name: "箱根小涌園 天悠（藤田観光リゾート）"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 905
 last_modified: "2026-04-07"
 ---
 
-# 【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）のカップル・記念日ステイ｜楽天トラベルCM撮影地になりましたと客室・露天風呂
+# 【神奈川】箱根小涌園 天悠記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/theme-girls-trip-spa-bihada-onsen-guide/
 - **宿泊施設・特集名**: 箱根小涌園 天悠（藤田観光リゾート）

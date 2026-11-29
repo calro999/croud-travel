@@ -1,5 +1,5 @@
 ---
-title: "京都・加賀温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "京都・加賀温泉郷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/october-kyoto-kanazawa-10selection/"
 hotel_name: "京都・加賀温泉郷・和倉・城崎・有馬おすすめ温泉宿10選"
 prefecture: "京都府・石川県・兵庫県"
@@ -10,7 +10,7 @@ review_count: 100
 last_modified: "2026-11-15"
 ---
 
-# 京都・加賀温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 京都・加賀温泉郷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/october-kyoto-kanazawa-10selection/
 - **宿泊施設・特集名**: 京都・加賀温泉郷・和倉・城崎・有馬おすすめ温泉宿10選

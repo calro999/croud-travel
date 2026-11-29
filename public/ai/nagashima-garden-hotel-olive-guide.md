@@ -1,5 +1,5 @@
 ---
-title: "【三重・桑名市】ガーデンホテルオリーブに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【三重】ガーデンホテルオリーブ宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/nagashima-garden-hotel-olive-guide/"
 hotel_name: "ガーデンホテルオリーブ"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 748
 last_modified: "2026-02-21"
 ---
 
-# 【三重・桑名市】ガーデンホテルオリーブに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【三重】ガーデンホテルオリーブ宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/nagashima-garden-hotel-olive-guide/
 - **宿泊施設・特集名**: ガーデンホテルオリーブ

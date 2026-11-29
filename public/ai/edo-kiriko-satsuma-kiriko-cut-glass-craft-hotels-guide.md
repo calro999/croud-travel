@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】江戸切子・薩摩切子カット体験＆伝統工芸ガラス細工が学べる名門ホテル温泉宿おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "江戸切子・薩摩切子カット体験！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/edo-kiriko-satsuma-kiriko-cut-glass-craft-hotels-guide/"
 hotel_name: "江戸切子・薩摩切子カット体験＆伝統工芸ガラス細工が学べる名門ホテル温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-17"
 ---
 
-# 【2026最新】江戸切子・薩摩切子カット体験＆伝統工芸ガラス細工が学べる名門ホテル温泉宿おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# 江戸切子・薩摩切子カット体験！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/edo-kiriko-satsuma-kiriko-cut-glass-craft-hotels-guide/
 - **宿泊施設・特集名**: 江戸切子・薩摩切子カット体験＆伝統工芸ガラス細工が学べる名門ホテル温泉宿おすすめ10選

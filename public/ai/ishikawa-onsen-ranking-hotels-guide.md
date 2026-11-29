@@ -1,5 +1,5 @@
 ---
-title: "【石川の温泉ランキング10選】和倉・加賀山代・山中・片山津・粟津温泉の人気旅館・露天風呂付き客室＆加能ガニ（ズワイガニ）の宿"
+title: "石川おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/ishikawa-onsen-ranking-hotels-guide/"
 hotel_name: "石川県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 1657
 last_modified: "2026-03-24"
 ---
 
-# 【石川の温泉ランキング10選】和倉・加賀山代・山中・片山津・粟津温泉の人気旅館・露天風呂付き客室＆加能ガニ（ズワイガニ）の宿
+# 石川おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/ishikawa-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 石川県の温泉旅館・ホテルランキング厳選10宿

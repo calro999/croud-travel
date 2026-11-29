@@ -1,5 +1,5 @@
 ---
-title: "【広島】宮島温泉 滝乃荘の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【広島】宮島温泉 滝乃荘の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/autumn-chugoku-hiroshima-oyster-guide/"
 hotel_name: "宮島温泉 滝乃荘"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 500
 last_modified: "2026-05-17"
 ---
 
-# 【広島】宮島温泉 滝乃荘の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【広島】宮島温泉 滝乃荘の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-chugoku-hiroshima-oyster-guide/
 - **宿泊施設・特集名**: 宮島温泉 滝乃荘

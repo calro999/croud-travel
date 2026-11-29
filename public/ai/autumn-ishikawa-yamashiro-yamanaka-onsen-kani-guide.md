@@ -1,5 +1,5 @@
 ---
-title: "【11月解禁！加賀温泉郷カニ旅】山中温泉・鶴仙渓の紅葉と加能ガニ！名湯古総湯＆九谷焼の器で味わう美食名旅館5選（2026年秋）"
+title: "【加賀温泉郷カニ旅】山中温泉の紅葉と加能ガニ！美食と名湯旅館5選"
 url: "https://croud-travel.pages.dev/posts/autumn-ishikawa-yamashiro-yamanaka-onsen-kani-guide/"
 hotel_name: "石川 加賀温泉郷 鶴仙渓紅葉＆加能ガニ名宿5選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 3787
 last_modified: "2026-10-28"
 ---
 
-# 【11月解禁！加賀温泉郷カニ旅】山中温泉・鶴仙渓の紅葉と加能ガニ！名湯古総湯＆九谷焼の器で味わう美食名旅館5選（2026年秋）
+# 【加賀温泉郷カニ旅】山中温泉の紅葉と加能ガニ！美食と名湯旅館5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-ishikawa-yamashiro-yamanaka-onsen-kani-guide/
 - **宿泊施設・特集名**: 石川 加賀温泉郷 鶴仙渓紅葉＆加能ガニ名宿5選

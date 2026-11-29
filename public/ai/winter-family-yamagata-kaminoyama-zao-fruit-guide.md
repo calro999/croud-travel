@@ -1,5 +1,5 @@
 ---
-title: "冬休みのかみのやま温泉家族旅行！蔵王スキー場直行＆赤ちゃん歓迎認定の果実の山あづまや・山形牛ステーキ名宿5選"
+title: "かみのやま温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-yamagata-kaminoyama-zao-fruit-guide/"
 hotel_name: "山形 かみのやま温泉 赤ちゃん歓迎＆蔵王アクセス 子連れ名宿5選"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 3277
 last_modified: "2026-10-15"
 ---
 
-# 冬休みのかみのやま温泉家族旅行！蔵王スキー場直行＆赤ちゃん歓迎認定の果実の山あづまや・山形牛ステーキ名宿5選
+# かみのやま温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-yamagata-kaminoyama-zao-fruit-guide/
 - **宿泊施設・特集名**: 山形 かみのやま温泉 赤ちゃん歓迎＆蔵王アクセス 子連れ名宿5選

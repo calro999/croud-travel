@@ -1,5 +1,5 @@
 ---
-title: "【北海道・登別市】登別温泉 ホテル まほろばの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【北海道】登別温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/noboribetsu-mahoba-guide/"
 hotel_name: "登別温泉 ホテル まほろば"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 2998
 last_modified: "2026-06-01"
 ---
 
-# 【北海道・登別市】登別温泉 ホテル まほろばの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【北海道】登別温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/noboribetsu-mahoba-guide/
 - **宿泊施設・特集名**: 登別温泉 ホテル まほろば

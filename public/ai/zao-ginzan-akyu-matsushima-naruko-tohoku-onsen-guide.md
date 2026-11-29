@@ -1,5 +1,5 @@
 ---
-title: "【山形】湯野浜温泉 竹屋ホテルの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【山形】湯野浜温泉 竹屋ホテルの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/zao-ginzan-akyu-matsushima-naruko-tohoku-onsen-guide/"
 hotel_name: "湯野浜温泉 竹屋ホテル（鶴岡・酒田）"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 479
 last_modified: "2026-06-06"
 ---
 
-# 【山形】湯野浜温泉 竹屋ホテルの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【山形】湯野浜温泉 竹屋ホテルの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/zao-ginzan-akyu-matsushima-naruko-tohoku-onsen-guide/
 - **宿泊施設・特集名**: 湯野浜温泉 竹屋ホテル（鶴岡・酒田）

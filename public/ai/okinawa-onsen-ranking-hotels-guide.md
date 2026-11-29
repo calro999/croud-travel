@@ -1,5 +1,5 @@
 ---
-title: "【沖縄の温泉ランキング10選】恩納村・瀬長島琉球温泉・宮古島シギラ黄金温泉・北谷温泉の人気旅館・露天風呂付き客室＆特選石垣牛・もとぶ牛ステーキの宿"
+title: "沖縄おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/okinawa-onsen-ranking-hotels-guide/"
 hotel_name: "沖縄県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 54
 last_modified: "2026-04-08"
 ---
 
-# 【沖縄の温泉ランキング10選】恩納村・瀬長島琉球温泉・宮古島シギラ黄金温泉・北谷温泉の人気旅館・露天風呂付き客室＆特選石垣牛・もとぶ牛ステーキの宿
+# 沖縄おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/okinawa-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 沖縄県の温泉旅館・ホテルランキング厳選10宿

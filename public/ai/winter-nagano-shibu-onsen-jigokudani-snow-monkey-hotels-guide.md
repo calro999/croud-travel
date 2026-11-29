@@ -1,5 +1,5 @@
 ---
-title: "【長野・渋温泉/地獄谷】世界が息を呑む「スノーモンキー」地獄谷野猿公苑＆渋温泉「厄除九湯めぐり」完全攻略！木造文化財の老舗湯宿と信州牛・地酒を愉しむ極上温泉宿5選"
+title: "長野の世界が息を呑むスノーモン！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-nagano-shibu-onsen-jigokudani-snow-monkey-hotels-guide/"
 hotel_name: "渋温泉 歴史の宿 金具屋・渋温泉 春蘭の宿 さかえや ほか"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 1066
 last_modified: "2026-11-06"
 ---
 
-# 【長野・渋温泉/地獄谷】世界が息を呑む「スノーモンキー」地獄谷野猿公苑＆渋温泉「厄除九湯めぐり」完全攻略！木造文化財の老舗湯宿と信州牛・地酒を愉しむ極上温泉宿5選
+# 長野の世界が息を呑むスノーモン！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-nagano-shibu-onsen-jigokudani-snow-monkey-hotels-guide/
 - **宿泊施設・特集名**: 渋温泉 歴史の宿 金具屋・渋温泉 春蘭の宿 さかえや ほか

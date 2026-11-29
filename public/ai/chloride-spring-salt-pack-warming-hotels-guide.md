@@ -1,5 +1,5 @@
 ---
-title: "塩化物泉・天然塩パック温まり温泉宿おすすめ10選：塩化物泉が自慢のおすすめ美肌温泉宿10選を満喫する旅ガイド"
+title: "【塩化物泉の温まり湯10選】湯冷めしにくい天然塩パック美肌温泉ガイド"
 url: "https://croud-travel.pages.dev/posts/chloride-spring-salt-pack-warming-hotels-guide/"
 hotel_name: "塩化物泉・天然塩パック温まり温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-01-19"
 ---
 
-# 塩化物泉・天然塩パック温まり温泉宿おすすめ10選：塩化物泉が自慢のおすすめ美肌温泉宿10選を満喫する旅ガイド
+# 【塩化物泉の温まり湯10選】湯冷めしにくい天然塩パック美肌温泉ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/chloride-spring-salt-pack-warming-hotels-guide/
 - **宿泊施設・特集名**: 塩化物泉・天然塩パック温まり温泉宿おすすめ10選

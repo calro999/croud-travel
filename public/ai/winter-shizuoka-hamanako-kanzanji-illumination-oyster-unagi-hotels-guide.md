@@ -1,5 +1,5 @@
 ---
-title: "【静岡・浜名湖/舘山寺】はままつフラワーパーク「光の花の庭」イルミネーション＆浜名湖冬の三大味覚「幻のどうまん蟹・牡蠣カバ丼・極上うなぎ」完全攻略！湖畔の絶景名湯を愉しむ宿5選"
+title: "静岡のはままつフラワーパーク光！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-shizuoka-hamanako-kanzanji-illumination-oyster-unagi-hotels-guide/"
 hotel_name: "浜名湖かんざんじ温泉 山水館龍・ホテル ウェルシーズン浜名湖 ほか"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3586
 last_modified: "2026-11-02"
 ---
 
-# 【静岡・浜名湖/舘山寺】はままつフラワーパーク「光の花の庭」イルミネーション＆浜名湖冬の三大味覚「幻のどうまん蟹・牡蠣カバ丼・極上うなぎ」完全攻略！湖畔の絶景名湯を愉しむ宿5選
+# 静岡のはままつフラワーパーク光！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-shizuoka-hamanako-kanzanji-illumination-oyster-unagi-hotels-guide/
 - **宿泊施設・特集名**: 浜名湖かんざんじ温泉 山水館龍・ホテル ウェルシーズン浜名湖 ほか

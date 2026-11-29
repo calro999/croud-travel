@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島】霧島温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【鹿児島】霧島温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/kirishima-akamatsuso-onsen-minshuku-guide/"
 hotel_name: "霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 238
 last_modified: "2026-03-28"
 ---
 
-# 【鹿児島】霧島温泉の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【鹿児島】霧島温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kirishima-akamatsuso-onsen-minshuku-guide/
 - **宿泊施設・特集名**: 霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）

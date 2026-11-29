@@ -1,5 +1,5 @@
 ---
-title: "恩納村・読谷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "恩納村・読谷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/onna-yomitan-nago-hotels-guide/"
 hotel_name: "恩納村・読谷おすすめ高級リゾート10選"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 754
 last_modified: "2026-05-07"
 ---
 
-# 恩納村・読谷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 恩納村・読谷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/onna-yomitan-nago-hotels-guide/
 - **宿泊施設・特集名**: 恩納村・読谷おすすめ高級リゾート10選

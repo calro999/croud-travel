@@ -1,5 +1,5 @@
 ---
-title: "【山梨・甲府市】甲府駅前・シティホテル厳選おすすめ厳選ガイド｜客室・お風呂・食事・アクセス徹底比較"
+title: "【山梨・甲府市】甲府駅前・シティホテル厳選おすすめ厳選ガイド"
 url: "https://croud-travel.pages.dev/posts/kofu-station-onsen-city-hotels-guide/"
 hotel_name: "甲府駅前・シティホテル厳選セレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1958
 last_modified: "2026-02-03"
 ---
 
-# 【山梨・甲府市】甲府駅前・シティホテル厳選おすすめ厳選ガイド｜客室・お風呂・食事・アクセス徹底比較
+# 【山梨・甲府市】甲府駅前・シティホテル厳選おすすめ厳選ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kofu-station-onsen-city-hotels-guide/
 - **宿泊施設・特集名**: 甲府駅前・シティホテル厳選セレクション

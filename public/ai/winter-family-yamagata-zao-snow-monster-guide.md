@@ -1,5 +1,5 @@
 ---
-title: "冬休みの山形蔵王温泉樹氷スノーモンスター＆スキー家族旅！乳白色の硫黄泉と山形牛・芋煮を味わう名宿5選"
+title: "冬休みの山形蔵王温泉樹氷スノーモンスター＆スキー家族旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-family-yamagata-zao-snow-monster-guide/"
 hotel_name: "山形 蔵王温泉 樹氷スノーモンスター＆スキー子連れ名宿5選"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの山形蔵王温泉樹氷スノーモンスター＆スキー家族旅！乳白色の硫黄泉と山形牛・芋煮を味わう名宿5選
+# 冬休みの山形蔵王温泉樹氷スノーモンスター＆スキー家族旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-yamagata-zao-snow-monster-guide/
 - **宿泊施設・特集名**: 山形 蔵王温泉 樹氷スノーモンスター＆スキー子連れ名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "雪見露天風呂が綺麗な絶景温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "雪見露天風呂が綺麗な絶景温泉宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/snow-view-winter-hotspring-secret-onsen-hotels-guide/"
 hotel_name: "雪見露天風呂・白銀の秘湯宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-25"
 ---
 
-# 雪見露天風呂が綺麗な絶景温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 雪見露天風呂が綺麗な絶景温泉宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/snow-view-winter-hotspring-secret-onsen-hotels-guide/
 - **宿泊施設・特集名**: 雪見露天風呂・白銀の秘湯宿おすすめ10選

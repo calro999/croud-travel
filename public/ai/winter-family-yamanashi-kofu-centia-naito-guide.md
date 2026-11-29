@@ -1,5 +1,5 @@
 ---
-title: "冬休みの甲府城下町・武田神社＆センティアホテル内藤家族旅行！信玄公ゆかりの湯と名物甲州ほうとう名宿5選"
+title: "甲府城下町冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-yamanashi-kofu-centia-naito-guide/"
 hotel_name: "山梨 甲府 センティアホテル内藤＆信玄公の湯・甲州ほうとう子連れ名宿5選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-10-15"
 ---
 
-# 冬休みの甲府城下町・武田神社＆センティアホテル内藤家族旅行！信玄公ゆかりの湯と名物甲州ほうとう名宿5選
+# 甲府城下町冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-yamanashi-kofu-centia-naito-guide/
 - **宿泊施設・特集名**: 山梨 甲府 センティアホテル内藤＆信玄公の湯・甲州ほうとう子連れ名宿5選

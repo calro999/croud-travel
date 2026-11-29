@@ -1,5 +1,5 @@
 ---
-title: "冬休みサンリオピューロランド子連れ家族旅行！完全屋内テーマパークとハローキティルーム＆朝食バイキングが楽しい名宿5選"
+title: "冬休みサンリオピューロランド子連れ家族旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-family-tokyo-sanrio-puroland-tama-guide/"
 hotel_name: "東京 多摩・立川 ピューロランド至近＆ハローキティルーム 子連れ名宿5選"
 prefecture: "東京都"
@@ -10,7 +10,7 @@ review_count: 3569
 last_modified: "2026-10-19"
 ---
 
-# 冬休みサンリオピューロランド子連れ家族旅行！完全屋内テーマパークとハローキティルーム＆朝食バイキングが楽しい名宿5選
+# 冬休みサンリオピューロランド子連れ家族旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-tokyo-sanrio-puroland-tama-guide/
 - **宿泊施設・特集名**: 東京 多摩・立川 ピューロランド至近＆ハローキティルーム 子連れ名宿5選

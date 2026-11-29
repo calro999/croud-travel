@@ -1,5 +1,5 @@
 ---
-title: "【福島】旅館 清風荘の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【福島】旅館 清風荘の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/bandaiatami-seifuso-guide/"
 hotel_name: "旅館 清風荘"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 110
 last_modified: "2026-02-11"
 ---
 
-# 【福島】旅館 清風荘の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【福島】旅館 清風荘の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/bandaiatami-seifuso-guide/
 - **宿泊施設・特集名**: 旅館 清風荘

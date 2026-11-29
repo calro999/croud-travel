@@ -1,5 +1,5 @@
 ---
-title: "層雲峡温泉の氷瀑まつりと大雪山白銀大渓谷！七色ライトアップ氷の宮殿と旭山動物園雪景色・源泉かけ流し名宿ガイド"
+title: "層雲峡温泉の氷瀑まつりと大雪山白銀大渓谷！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/sounkyo-onsen-hyobaku-festival-daisetsuzan-winter-guide/"
 hotel_name: "層雲峡温泉 湯元 銀泉閣（ＢＢＨホテルグループ）"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 607
 last_modified: "2026-02-12"
 ---
 
-# 層雲峡温泉の氷瀑まつりと大雪山白銀大渓谷！七色ライトアップ氷の宮殿と旭山動物園雪景色・源泉かけ流し名宿ガイド
+# 層雲峡温泉の氷瀑まつりと大雪山白銀大渓谷！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/sounkyo-onsen-hyobaku-festival-daisetsuzan-winter-guide/
 - **宿泊施設・特集名**: 層雲峡温泉 湯元 銀泉閣（ＢＢＨホテルグループ）

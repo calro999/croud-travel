@@ -1,5 +1,5 @@
 ---
-title: "冬の兵庫・城崎温泉7つの外湯めぐり＆絶品津居山ガニ会席！雪降る柳並木を浴衣で歩く冬の王道温泉宿5選"
+title: "冬の兵庫・城崎温泉7つの外湯めぐり＆絶品津居山ガニ会席！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-snow-hyogo-kinosaki-onsen-crab-yukata-guide/"
 hotel_name: "兵庫 城崎温泉 冬の松葉ガニ＆外湯7箇所有名名宿5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 338
 last_modified: "2026-10-24"
 ---
 
-# 冬の兵庫・城崎温泉7つの外湯めぐり＆絶品津居山ガニ会席！雪降る柳並木を浴衣で歩く冬の王道温泉宿5選
+# 冬の兵庫・城崎温泉7つの外湯めぐり＆絶品津居山ガニ会席！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-snow-hyogo-kinosaki-onsen-crab-yukata-guide/
 - **宿泊施設・特集名**: 兵庫 城崎温泉 冬の松葉ガニ＆外湯7箇所有名名宿5選

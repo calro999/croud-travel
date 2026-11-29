@@ -1,5 +1,5 @@
 ---
-title: "【冬休み子連れ旅・福島裏磐梯】そり遊びゲレンデ＆室内温水プール直結！猪苗代・磐梯山の雪景色と赤べこ絵付け体験が楽しいファミリー温泉宿5選（2026-2027）"
+title: "福島裏磐梯冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-fukushima-bandai-inawashiro-snow-guide/"
 hotel_name: "福島 裏磐梯・猪苗代 子連れ雪遊び＆温水プール温泉リゾート5選"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 2379
 last_modified: "2026-11-03"
 ---
 
-# 【冬休み子連れ旅・福島裏磐梯】そり遊びゲレンデ＆室内温水プール直結！猪苗代・磐梯山の雪景色と赤べこ絵付け体験が楽しいファミリー温泉宿5選（2026-2027）
+# 福島裏磐梯冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-fukushima-bandai-inawashiro-snow-guide/
 - **宿泊施設・特集名**: 福島 裏磐梯・猪苗代 子連れ雪遊び＆温水プール温泉リゾート5選

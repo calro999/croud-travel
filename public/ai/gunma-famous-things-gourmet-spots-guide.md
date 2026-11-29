@@ -1,5 +1,5 @@
 ---
-title: "【群馬の有名なもの＆名物グルメ完全ガイド】群馬の王道名所・人気お土産・地酒・おすすめ温泉宿（上州牛すき焼き）"
+title: "群馬の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/gunma-famous-things-gourmet-spots-guide/"
 hotel_name: "群馬県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 104
 last_modified: "2026-09-29"
 ---
 
-# 【群馬の有名なもの＆名物グルメ完全ガイド】群馬の王道名所・人気お土産・地酒・おすすめ温泉宿（上州牛すき焼き）
+# 群馬の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/gunma-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 群馬県の有名なもの・観光名所＆厳選おすすめ宿特集

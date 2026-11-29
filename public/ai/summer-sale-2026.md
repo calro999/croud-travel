@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】楽天トラベル大型セール・特別クーポン攻略ガイド｜全国の対象リゾートホテル＆温泉宿をお得に予約"
+title: "【2026最新】楽天トラベル大型セール・特別クーポン攻略ガイド"
 url: "https://croud-travel.pages.dev/posts/summer-sale-2026/"
 hotel_name: "楽天トラベル「サマーSALE」特設会場"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 103
 last_modified: "2026-05-13"
 ---
 
-# 【2026最新】楽天トラベル大型セール・特別クーポン攻略ガイド｜全国の対象リゾートホテル＆温泉宿をお得に予約
+# 【2026最新】楽天トラベル大型セール・特別クーポン攻略ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/summer-sale-2026/
 - **宿泊施設・特集名**: 楽天トラベル「サマーSALE」特設会場

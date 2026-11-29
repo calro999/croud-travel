@@ -1,5 +1,5 @@
 ---
-title: "お部屋食が嬉しいおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "お部屋食が嬉しいおすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/private-in-room-dining-luxury-onsen-hotels-guide/"
 hotel_name: "お部屋食確約・個室ダイニング高級温泉旅館おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-05"
 ---
 
-# お部屋食が嬉しいおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# お部屋食が嬉しいおすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/private-in-room-dining-luxury-onsen-hotels-guide/
 - **宿泊施設・特集名**: お部屋食確約・個室ダイニング高級温泉旅館おすすめ10選

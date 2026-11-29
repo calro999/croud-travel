@@ -1,5 +1,5 @@
 ---
-title: "兵庫・有馬温泉：日本三古湯！赤褐色の金泉＆無色の銀泉を満喫する極上宿7選！神戸牛会席｜失敗しないおすすめ宿ガイド"
+title: "【有馬温泉】金泉・銀泉の湯めぐりと極上神戸牛会席を味わうおすすめ宿7選"
 url: "https://croud-travel.pages.dev/posts/arima-onsen-gold-silver-bath-kobe-beef-guide/"
 hotel_name: "神戸牛と有馬温泉 天然金泉・銀泉の宿 有馬御苑"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 2890
 last_modified: "2026-09-16"
 ---
 
-# 兵庫・有馬温泉：日本三古湯！赤褐色の金泉＆無色の銀泉を満喫する極上宿7選！神戸牛会席｜失敗しないおすすめ宿ガイド
+# 【有馬温泉】金泉・銀泉の湯めぐりと極上神戸牛会席を味わうおすすめ宿7選
 
 - **URL**: https://croud-travel.pages.dev/posts/arima-onsen-gold-silver-bath-kobe-beef-guide/
 - **宿泊施設・特集名**: 神戸牛と有馬温泉 天然金泉・銀泉の宿 有馬御苑

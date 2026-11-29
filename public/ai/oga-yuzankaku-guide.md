@@ -1,5 +1,5 @@
 ---
-title: "【秋田・男鹿市】男鹿温泉郷 元湯雄山閣の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【秋田】男鹿温泉郷 元湯雄山閣の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/oga-yuzankaku-guide/"
 hotel_name: "男鹿温泉郷 元湯雄山閣"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 260
 last_modified: "2026-02-20"
 ---
 
-# 【秋田・男鹿市】男鹿温泉郷 元湯雄山閣の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【秋田】男鹿温泉郷 元湯雄山閣の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-yuzankaku-guide/
 - **宿泊施設・特集名**: 男鹿温泉郷 元湯雄山閣

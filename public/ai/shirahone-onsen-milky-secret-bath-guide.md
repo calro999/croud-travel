@@ -1,5 +1,5 @@
 ---
-title: "長野・白骨温泉：乳白色の秘湯源泉かけ流し宿5選！「3日入れば3年風邪をひかない」名湯と信州牛｜失敗しないおすすめ宿ガイド"
+title: "長野・白骨温泉：乳白色の秘湯源泉かけ流し宿5選！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/shirahone-onsen-milky-secret-bath-guide/"
 hotel_name: "白骨温泉 白船グランドホテル"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 432
 last_modified: "2026-10-12"
 ---
 
-# 長野・白骨温泉：乳白色の秘湯源泉かけ流し宿5選！「3日入れば3年風邪をひかない」名湯と信州牛｜失敗しないおすすめ宿ガイド
+# 長野・白骨温泉：乳白色の秘湯源泉かけ流し宿5選！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shirahone-onsen-milky-secret-bath-guide/
 - **宿泊施設・特集名**: 白骨温泉 白船グランドホテル

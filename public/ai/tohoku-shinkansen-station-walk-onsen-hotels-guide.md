@@ -1,5 +1,5 @@
 ---
-title: "東北新幹線：駅から徒歩・送迎ですぐ行ける名湯宿8選！車なしで巡る東北温泉旅｜失敗しないおすすめ宿ガイド"
+title: "東北新幹線：駅から徒歩・送迎ですぐ行ける名湯宿8選！車なしで巡る東北温泉旅"
 url: "https://croud-travel.pages.dev/posts/tohoku-shinkansen-station-walk-onsen-hotels-guide/"
 hotel_name: "盛岡つなぎ温泉 旅染屋 山いち"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 436
 last_modified: "2026-07-07"
 ---
 
-# 東北新幹線：駅から徒歩・送迎ですぐ行ける名湯宿8選！車なしで巡る東北温泉旅｜失敗しないおすすめ宿ガイド
+# 東北新幹線：駅から徒歩・送迎ですぐ行ける名湯宿8選！車なしで巡る東北温泉旅
 
 - **URL**: https://croud-travel.pages.dev/posts/tohoku-shinkansen-station-walk-onsen-hotels-guide/
 - **宿泊施設・特集名**: 盛岡つなぎ温泉 旅染屋 山いち

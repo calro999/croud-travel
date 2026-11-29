@@ -1,5 +1,5 @@
 ---
-title: "冬休みの金沢女子旅＆学生旅行！21世紀美術館ロケ地聖地巡礼とひがし茶屋街映えカフェ・近江町海鮮丼コスパ名宿5選"
+title: "【冬休みの金沢女子旅】21世紀美術館とひがし茶屋街！近江町海鮮丼コスパ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-youth-kanazawa-21st-century-museum-larc-guide/"
 hotel_name: "石川 金沢 21世紀美術館ロケ地巡り＆ひがし茶屋街映え旅 学生・女子旅名宿5選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの金沢女子旅＆学生旅行！21世紀美術館ロケ地聖地巡礼とひがし茶屋街映えカフェ・近江町海鮮丼コスパ名宿5選
+# 【冬休みの金沢女子旅】21世紀美術館とひがし茶屋街！近江町海鮮丼コスパ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-kanazawa-21st-century-museum-larc-guide/
 - **宿泊施設・特集名**: 石川 金沢 21世紀美術館ロケ地巡り＆ひがし茶屋街映え旅 学生・女子旅名宿5選

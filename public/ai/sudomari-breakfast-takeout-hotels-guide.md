@@ -1,5 +1,5 @@
 ---
-title: "【全国厳選】素泊まり快適 電子レンジ・ケトル完備おすすめホテル厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "【全国厳選】素泊まり快適 電子レンジ・ケトル完備おすすめホテル厳選ガイド"
 url: "https://croud-travel.pages.dev/posts/sudomari-breakfast-takeout-hotels-guide/"
 hotel_name: "素泊まり快適 電子レンジ・ケトル完備おすすめホテルセレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 895
 last_modified: "2026-03-18"
 ---
 
-# 【全国厳選】素泊まり快適 電子レンジ・ケトル完備おすすめホテル厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 【全国厳選】素泊まり快適 電子レンジ・ケトル完備おすすめホテル厳選ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/sudomari-breakfast-takeout-hotels-guide/
 - **宿泊施設・特集名**: 素泊まり快適 電子レンジ・ケトル完備おすすめホテルセレクション

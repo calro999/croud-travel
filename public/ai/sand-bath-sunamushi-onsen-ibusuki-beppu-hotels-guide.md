@@ -1,5 +1,5 @@
 ---
-title: "【砂風呂・砂蒸し温泉おすすめ宿10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較"
+title: "【指宿・別府の砂蒸し温泉】デトックス効果抜群の砂風呂を満喫する名宿10選"
 url: "https://croud-travel.pages.dev/posts/sand-bath-sunamushi-onsen-ibusuki-beppu-hotels-guide/"
 hotel_name: "砂風呂・砂蒸し温泉が体験できるおすすめ宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-06"
 ---
 
-# 【砂風呂・砂蒸し温泉おすすめ宿10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較
+# 【指宿・別府の砂蒸し温泉】デトックス効果抜群の砂風呂を満喫する名宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/sand-bath-sunamushi-onsen-ibusuki-beppu-hotels-guide/
 - **宿泊施設・特集名**: 砂風呂・砂蒸し温泉が体験できるおすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【2027年GW前・東北四大桜早期予約】弘前城・角館・会津鶴ヶ城・仙台！ツアーに奪われる前に押さえる厳選宿5選"
+title: "【2027年GW前・東北四大桜早期予約】弘前城・角館・会津鶴ヶ城・仙台！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/hanami-2027-tohoku-hirosaki-kakunodate-shiroishi-tsurugajo-sakura-hotels-guide/"
 hotel_name: "アートホテル弘前シティ・角館温泉　花葉館 ほか厳選5宿"
 prefecture: "青森県"
@@ -9,7 +9,7 @@ rating: 4.33
 last_modified: "2026-11-21"
 ---
 
-# 【2027年GW前・東北四大桜早期予約】弘前城・角館・会津鶴ヶ城・仙台！ツアーに奪われる前に押さえる厳選宿5選
+# 【2027年GW前・東北四大桜早期予約】弘前城・角館・会津鶴ヶ城・仙台！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hanami-2027-tohoku-hirosaki-kakunodate-shiroishi-tsurugajo-sakura-hotels-guide/
 - **宿泊施設・特集名**: アートホテル弘前シティ・角館温泉　花葉館 ほか厳選5宿

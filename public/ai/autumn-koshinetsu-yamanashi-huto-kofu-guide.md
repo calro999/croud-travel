@@ -1,5 +1,5 @@
 ---
-title: "【山梨・甲府市】信玄の湯 湯村温泉 常磐ホテルの温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ"
+title: "【山梨】信玄の湯の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/autumn-koshinetsu-yamanashi-huto-kofu-guide/"
 hotel_name: "信玄の湯 湯村温泉 常磐ホテル"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1584
 last_modified: "2026-10-04"
 ---
 
-# 【山梨・甲府市】信玄の湯 湯村温泉 常磐ホテルの温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ
+# 【山梨】信玄の湯の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-koshinetsu-yamanashi-huto-kofu-guide/
 - **宿泊施設・特集名**: 信玄の湯 湯村温泉 常磐ホテル

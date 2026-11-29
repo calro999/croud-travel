@@ -1,5 +1,5 @@
 ---
-title: "【三重・志摩市】賢島宝生苑の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【三重】賢島宝生苑の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/kashikojima-hosoen-guide/"
 hotel_name: "賢島宝生苑"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 2630
 last_modified: "2026-08-24"
 ---
 
-# 【三重・志摩市】賢島宝生苑の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【三重】賢島宝生苑の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/kashikojima-hosoen-guide/
 - **宿泊施設・特集名**: 賢島宝生苑

@@ -1,5 +1,5 @@
 ---
-title: "塩化物泉が自慢のおすすめ美肌温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "塩化物泉が自慢のおすすめ美肌温泉宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/chloride-hot-spring-warming-moisturizing-hotels-guide/"
 hotel_name: "塩化物泉・ポカポカ保温美肌温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-02"
 ---
 
-# 塩化物泉が自慢のおすすめ美肌温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 塩化物泉が自慢のおすすめ美肌温泉宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/chloride-hot-spring-warming-moisturizing-hotels-guide/
 - **宿泊施設・特集名**: 塩化物泉・ポカポカ保温美肌温泉宿おすすめ10選

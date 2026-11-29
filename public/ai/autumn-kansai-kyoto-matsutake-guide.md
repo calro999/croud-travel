@@ -1,5 +1,5 @@
 ---
-title: "【京都】小さなホテル 花いかだの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【京都】小さなホテル 花いかだの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/autumn-kansai-kyoto-matsutake-guide/"
 hotel_name: "小さなホテル 花いかだ"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 255
 last_modified: "2026-05-30"
 ---
 
-# 【京都】小さなホテル 花いかだの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【京都】小さなホテル 花いかだの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kansai-kyoto-matsutake-guide/
 - **宿泊施設・特集名**: 小さなホテル 花いかだ

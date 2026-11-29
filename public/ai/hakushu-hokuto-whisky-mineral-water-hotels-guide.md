@@ -1,5 +1,5 @@
 ---
-title: "山梨の白州＆北杜 サントリー白州蒸溜所＆八ヶ岳高原リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン"
+title: "山梨の白州＆北杜 サントリー白州蒸溜所＆八ヶ岳高原リゾートおすすめ宿！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/hakushu-hokuto-whisky-mineral-water-hotels-guide/"
 hotel_name: "白州＆北杜 サントリー白州蒸溜所＆八ヶ岳高原リゾートセレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1197
 last_modified: "2026-04-22"
 ---
 
-# 山梨の白州＆北杜 サントリー白州蒸溜所＆八ヶ岳高原リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン
+# 山梨の白州＆北杜 サントリー白州蒸溜所＆八ヶ岳高原リゾートおすすめ宿！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hakushu-hokuto-whisky-mineral-water-hotels-guide/
 - **宿泊施設・特集名**: 白州＆北杜 サントリー白州蒸溜所＆八ヶ岳高原リゾートセレクション

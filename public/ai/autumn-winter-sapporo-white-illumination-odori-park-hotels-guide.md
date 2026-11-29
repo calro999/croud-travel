@@ -1,5 +1,5 @@
 ---
-title: "【北海道・札幌/定山渓】さっぽろホワイトイルミネーション2026＆ミュンヘン・クリスマス市完全攻略！大通公園の光の芸術と定山渓雪見露天・極上三大カニを堪能する名宿5選"
+title: "北海道のさっぽろホワイトイルミネ！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-winter-sapporo-white-illumination-odori-park-hotels-guide/"
 hotel_name: "ＪＲタワーホテル日航札幌・定山渓温泉 定山渓第一寶亭留 翠山亭 ほか"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1480
 last_modified: "2026-11-20"
 ---
 
-# 【北海道・札幌/定山渓】さっぽろホワイトイルミネーション2026＆ミュンヘン・クリスマス市完全攻略！大通公園の光の芸術と定山渓雪見露天・極上三大カニを堪能する名宿5選
+# 北海道のさっぽろホワイトイルミネ！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-winter-sapporo-white-illumination-odori-park-hotels-guide/
 - **宿泊施設・特集名**: ＪＲタワーホテル日航札幌・定山渓温泉 定山渓第一寶亭留 翠山亭 ほか

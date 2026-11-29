@@ -1,5 +1,5 @@
 ---
-title: "【岐阜の温泉ランキング10選】下呂・奥飛騨（平湯・福地）・飛騨高山・長良川温泉の人気旅館・露天風呂付き客室＆A5飛騨牛の朴葉味噌焼きの宿"
+title: "岐阜おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/gifu-onsen-ranking-hotels-guide/"
 hotel_name: "岐阜県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 659
 last_modified: "2026-02-21"
 ---
 
-# 【岐阜の温泉ランキング10選】下呂・奥飛騨（平湯・福地）・飛騨高山・長良川温泉の人気旅館・露天風呂付き客室＆A5飛騨牛の朴葉味噌焼きの宿
+# 岐阜おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/gifu-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 岐阜県の温泉旅館・ホテルランキング厳選10宿

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの沖縄本島美ら海水族館巨大ジンベエザメ＆西海岸リゾート学生旅行！シェラトン沖縄サンマリーナ名宿5選"
+title: "冬休みの沖縄本島美ら海水族館巨大ジンベエザメ＆西海岸リゾート学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-okinawa-churaumi-beach-resort-guide/"
 hotel_name: "沖縄 恩納村・本部 美ら海水族館ジンベエザメ＆ジップライン 学生卒業旅行名宿5選"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 360
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの沖縄本島美ら海水族館巨大ジンベエザメ＆西海岸リゾート学生旅行！シェラトン沖縄サンマリーナ名宿5選
+# 冬休みの沖縄本島美ら海水族館巨大ジンベエザメ＆西海岸リゾート学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-okinawa-churaumi-beach-resort-guide/
 - **宿泊施設・特集名**: 沖縄 恩納村・本部 美ら海水族館ジンベエザメ＆ジップライン 学生卒業旅行名宿5選

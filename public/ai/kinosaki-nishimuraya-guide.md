@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・豊岡市】城崎温泉 西村屋本館の温泉・露天風呂＆泉質ガイド｜売切れの日は公式サイトもご確認下さい・江戸安政期創業"
+title: "【兵庫】城崎温泉 西村屋本館の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/kinosaki-nishimuraya-guide/"
 hotel_name: "城崎温泉 西村屋本館"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 338
 last_modified: "2026-08-02"
 ---
 
-# 【兵庫・豊岡市】城崎温泉 西村屋本館の温泉・露天風呂＆泉質ガイド｜売切れの日は公式サイトもご確認下さい・江戸安政期創業
+# 【兵庫】城崎温泉 西村屋本館の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kinosaki-nishimuraya-guide/
 - **宿泊施設・特集名**: 城崎温泉 西村屋本館

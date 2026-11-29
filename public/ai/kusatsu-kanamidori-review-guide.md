@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】草津温泉 昔心の宿 金みどりの温泉・露天風呂＆泉質ガイド｜2021年8月にリニューアルオープン・湯畑まで徒歩３分"
+title: "【群馬】草津温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/kusatsu-kanamidori-review-guide/"
 hotel_name: "草津温泉 昔心の宿 金みどり"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 868
 last_modified: "2026-04-16"
 ---
 
-# 【群馬・吾妻】草津温泉 昔心の宿 金みどりの温泉・露天風呂＆泉質ガイド｜2021年8月にリニューアルオープン・湯畑まで徒歩３分
+# 【群馬】草津温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-kanamidori-review-guide/
 - **宿泊施設・特集名**: 草津温泉 昔心の宿 金みどり

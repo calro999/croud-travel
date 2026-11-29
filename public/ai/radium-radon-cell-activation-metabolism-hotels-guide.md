@@ -1,5 +1,5 @@
 ---
-title: "【全国ラドン温泉・ラジウム名湯宿ランキング】三朝・有馬・山梨増富など細胞活性＆免疫力向上の厳選療養泉10選（2026最新）"
+title: "【全国ラドン・ラジウム温泉】三朝・有馬など免疫力を高める名湯療養宿10選"
 url: "https://croud-travel.pages.dev/posts/radium-radon-cell-activation-metabolism-hotels-guide/"
 hotel_name: "ラジウム・ラドン温泉・ホルミシス細胞活性化名宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-05-21"
 ---
 
-# 【全国ラドン温泉・ラジウム名湯宿ランキング】三朝・有馬・山梨増富など細胞活性＆免疫力向上の厳選療養泉10選（2026最新）
+# 【全国ラドン・ラジウム温泉】三朝・有馬など免疫力を高める名湯療養宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/radium-radon-cell-activation-metabolism-hotels-guide/
 - **宿泊施設・特集名**: ラジウム・ラドン温泉・ホルミシス細胞活性化名宿おすすめ10選

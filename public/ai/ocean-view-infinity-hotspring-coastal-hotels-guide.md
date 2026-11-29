@@ -1,5 +1,5 @@
 ---
-title: "オーシャンビュー絶景温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "オーシャンビュー絶景温泉宿おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/ocean-view-infinity-hotspring-coastal-hotels-guide/"
 hotel_name: "オーシャンビュー・海一望絶景温泉宿おすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-02"
 ---
 
-# オーシャンビュー絶景温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# オーシャンビュー絶景温泉宿おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ocean-view-infinity-hotspring-coastal-hotels-guide/
 - **宿泊施設・特集名**: オーシャンビュー・海一望絶景温泉宿おすすめ10選

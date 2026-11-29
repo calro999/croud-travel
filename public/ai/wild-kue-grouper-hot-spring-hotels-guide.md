@@ -1,5 +1,5 @@
 ---
-title: "天然クエ鍋・クエ料理おすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "天然クエ鍋・クエ料理おすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/wild-kue-grouper-hot-spring-hotels-guide/"
 hotel_name: "天然クエ鍋・クエ尽くし会席が絶品の温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-10-15"
 ---
 
-# 天然クエ鍋・クエ料理おすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 天然クエ鍋・クエ料理おすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/wild-kue-grouper-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 天然クエ鍋・クエ尽くし会席が絶品の温泉宿10選

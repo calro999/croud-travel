@@ -1,5 +1,5 @@
 ---
-title: "【愛媛の温泉ランキング10選】道後・奥道後・鈍川・今治湯ノ浦・別子温泉の人気旅館・露天風呂付き客室＆宇和島鯛めし（生卵ダレ）＆松山鯛めしの宿"
+title: "愛媛おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/ehime-onsen-ranking-hotels-guide/"
 hotel_name: "愛媛県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 314
 last_modified: "2026-03-22"
 ---
 
-# 【愛媛の温泉ランキング10選】道後・奥道後・鈍川・今治湯ノ浦・別子温泉の人気旅館・露天風呂付き客室＆宇和島鯛めし（生卵ダレ）＆松山鯛めしの宿
+# 愛媛おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/ehime-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 愛媛県の温泉旅館・ホテルランキング厳選10宿

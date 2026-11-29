@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊豆高原/伊東】伊豆高原グランイルミ2026-2027＆城ヶ崎海岸冬絶景完全攻略！体験型イルミ日本一の立体光世界と相模湾金目鯛・伊勢海老を味わう絶景温泉ホテル5選"
+title: "静岡の伊豆高原グランイルミ！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-shizuoka-izukogen-granillumi-omuro-ito-onsen-hotels-guide/"
 hotel_name: "杜の湯 きらの里（共立リゾート）・伊東温泉 淘心庵 米屋（共立リゾート） ほか"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1567
 last_modified: "2026-11-07"
 ---
 
-# 【静岡・伊豆高原/伊東】伊豆高原グランイルミ2026-2027＆城ヶ崎海岸冬絶景完全攻略！体験型イルミ日本一の立体光世界と相模湾金目鯛・伊勢海老を味わう絶景温泉ホテル5選
+# 静岡の伊豆高原グランイルミ！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-shizuoka-izukogen-granillumi-omuro-ito-onsen-hotels-guide/
 - **宿泊施設・特集名**: 杜の湯 きらの里（共立リゾート）・伊東温泉 淘心庵 米屋（共立リゾート） ほか

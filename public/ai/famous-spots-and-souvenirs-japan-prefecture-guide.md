@@ -1,5 +1,5 @@
 ---
-title: "【47都道府県の有名なもの・名物一覧】各都道府県の観光名所・ご当地グルメ・人気お土産＆おすすめ温泉宿完全ガイド"
+title: "【47都道府県の名物・観光地一覧】ご当地グルメ・人気土産とおすすめ温泉宿"
 url: "https://croud-travel.pages.dev/posts/famous-spots-and-souvenirs-japan-prefecture-guide/"
 hotel_name: "草津温泉 ホテル櫻井"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 5104
 last_modified: "2026-05-31"
 ---
 
-# 【47都道府県の有名なもの・名物一覧】各都道府県の観光名所・ご当地グルメ・人気お土産＆おすすめ温泉宿完全ガイド
+# 【47都道府県の名物・観光地一覧】ご当地グルメ・人気土産とおすすめ温泉宿
 
 - **URL**: https://croud-travel.pages.dev/posts/famous-spots-and-souvenirs-japan-prefecture-guide/
 - **宿泊施設・特集名**: 草津温泉 ホテル櫻井

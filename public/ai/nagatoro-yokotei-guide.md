@@ -1,5 +1,5 @@
 ---
-title: "【埼玉・秩父】渋沢栄一翁命名の宿 養浩亭に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【埼玉】渋沢栄一翁命名の宿宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/nagatoro-yokotei-guide/"
 hotel_name: "渋沢栄一翁命名の宿 養浩亭"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 190
 last_modified: "2026-07-15"
 ---
 
-# 【埼玉・秩父】渋沢栄一翁命名の宿 養浩亭に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【埼玉】渋沢栄一翁命名の宿宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/nagatoro-yokotei-guide/
 - **宿泊施設・特集名**: 渋沢栄一翁命名の宿 養浩亭

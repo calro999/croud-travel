@@ -1,5 +1,5 @@
 ---
-title: "冬休みの沖縄やんばる大自然エコツアー家族旅！アダ・ガーデンホテル沖縄とヤンバルクイナ観察・星空マングローブ体験名宿5選"
+title: "冬休みの沖縄やんばる大自然エコツアー家族旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-family-okinawa-ada-garden-yanbaru-nature-guide/"
 hotel_name: "沖縄 やんばる・国頭村 アダ・ガーデンホテル＆世界遺産自然体験 子連れ名宿5選"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 168
 last_modified: "2026-10-28"
 ---
 
-# 冬休みの沖縄やんばる大自然エコツアー家族旅！アダ・ガーデンホテル沖縄とヤンバルクイナ観察・星空マングローブ体験名宿5選
+# 冬休みの沖縄やんばる大自然エコツアー家族旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-okinawa-ada-garden-yanbaru-nature-guide/
 - **宿泊施設・特集名**: 沖縄 やんばる・国頭村 アダ・ガーデンホテル＆世界遺産自然体験 子連れ名宿5選

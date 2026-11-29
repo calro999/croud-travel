@@ -1,5 +1,5 @@
 ---
-title: "弱酸性泉が自慢のおすすめ美肌温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "弱酸性泉が自慢のおすすめ美肌温泉宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/weakly-acidic-gentle-astringent-beauty-hotels-guide/"
 hotel_name: "弱酸性泉・肌引き締め美肌温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-12"
 ---
 
-# 弱酸性泉が自慢のおすすめ美肌温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 弱酸性泉が自慢のおすすめ美肌温泉宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/weakly-acidic-gentle-astringent-beauty-hotels-guide/
 - **宿泊施設・特集名**: 弱酸性泉・肌引き締め美肌温泉宿おすすめ10選

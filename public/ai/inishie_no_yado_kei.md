@@ -1,5 +1,5 @@
 ---
-title: "【島根・出雲市】いにしえの宿 佳雲（共立リゾート）に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【島根】いにしえの宿 佳雲宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/inishie_no_yado_kei/"
 hotel_name: "いにしえの宿 佳雲（共立リゾート）"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 1169
 last_modified: "2026-07-22"
 ---
 
-# 【島根・出雲市】いにしえの宿 佳雲（共立リゾート）に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【島根】いにしえの宿 佳雲宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/inishie_no_yado_kei/
 - **宿泊施設・特集名**: いにしえの宿 佳雲（共立リゾート）

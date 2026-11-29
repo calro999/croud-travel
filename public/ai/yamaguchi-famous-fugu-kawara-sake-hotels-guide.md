@@ -1,5 +1,5 @@
 ---
-title: "【山口・下関市】川棚グランドホテル お多福の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【山口】川棚グランドホテルの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/yamaguchi-famous-fugu-kawara-sake-hotels-guide/"
 hotel_name: "川棚グランドホテル お多福"
 prefecture: "山口県"
@@ -10,7 +10,7 @@ review_count: 1333
 last_modified: "2026-08-12"
 ---
 
-# 【山口・下関市】川棚グランドホテル お多福の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【山口】川棚グランドホテルの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/yamaguchi-famous-fugu-kawara-sake-hotels-guide/
 - **宿泊施設・特集名**: 川棚グランドホテル お多福

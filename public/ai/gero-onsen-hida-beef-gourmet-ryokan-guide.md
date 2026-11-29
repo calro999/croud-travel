@@ -1,5 +1,5 @@
 ---
-title: "下呂温泉：A5等級飛騨牛を堪能できる美食旅館7選！ステーキ・しゃぶしゃぶ・朴葉味噌焼き｜失敗しないおすすめ宿ガイド"
+title: "下呂温泉：A5等級飛騨牛を堪能できる美食旅館7選！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/gero-onsen-hida-beef-gourmet-ryokan-guide/"
 hotel_name: "下呂温泉 ホテルくさかべアルメリア"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 1453
 last_modified: "2026-06-21"
 ---
 
-# 下呂温泉：A5等級飛騨牛を堪能できる美食旅館7選！ステーキ・しゃぶしゃぶ・朴葉味噌焼き｜失敗しないおすすめ宿ガイド
+# 下呂温泉：A5等級飛騨牛を堪能できる美食旅館7選！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/gero-onsen-hida-beef-gourmet-ryokan-guide/
 - **宿泊施設・特集名**: 下呂温泉 ホテルくさかべアルメリア

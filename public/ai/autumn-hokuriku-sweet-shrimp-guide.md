@@ -1,5 +1,5 @@
 ---
-title: "【富山・黒部市】宇奈月温泉の老舗旅館 延対寺荘の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【富山】宇奈月温泉の老舗旅館の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/autumn-hokuriku-sweet-shrimp-guide/"
 hotel_name: "宇奈月温泉の老舗旅館 延対寺荘"
 prefecture: "富山県"
@@ -10,7 +10,7 @@ review_count: 1600
 last_modified: "2026-09-27"
 ---
 
-# 【富山・黒部市】宇奈月温泉の老舗旅館 延対寺荘の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【富山】宇奈月温泉の老舗旅館の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokuriku-sweet-shrimp-guide/
 - **宿泊施設・特集名**: 宇奈月温泉の老舗旅館 延対寺荘

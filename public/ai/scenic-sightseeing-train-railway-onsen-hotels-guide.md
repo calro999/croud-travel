@@ -1,5 +1,5 @@
 ---
-title: "【絶景観光列車で行く温泉宿おすすめ10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較"
+title: "【絶景観光列車で行く温泉宿10選】車窓の絶景と名湯を楽しむ鉄道旅"
 url: "https://croud-travel.pages.dev/posts/scenic-sightseeing-train-railway-onsen-hotels-guide/"
 hotel_name: "絶景観光列車で行くおすすめ温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.97
 last_modified: "2026-04-11"
 ---
 
-# 【絶景観光列車で行く温泉宿おすすめ10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較
+# 【絶景観光列車で行く温泉宿10選】車窓の絶景と名湯を楽しむ鉄道旅
 
 - **URL**: https://croud-travel.pages.dev/posts/scenic-sightseeing-train-railway-onsen-hotels-guide/
 - **宿泊施設・特集名**: 絶景観光列車で行くおすすめ温泉宿10選

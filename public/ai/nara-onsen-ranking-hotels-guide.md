@@ -1,5 +1,5 @@
 ---
-title: "【奈良の温泉ランキング10選】十津川・洞川・吉野・奈良公園周辺の天然温泉宿の人気旅館・露天風呂付き客室＆鎌倉時代からの銘牛・大和牛の宿"
+title: "奈良おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/nara-onsen-ranking-hotels-guide/"
 hotel_name: "奈良県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "奈良県"
@@ -10,7 +10,7 @@ review_count: 167
 last_modified: "2026-03-29"
 ---
 
-# 【奈良の温泉ランキング10選】十津川・洞川・吉野・奈良公園周辺の天然温泉宿の人気旅館・露天風呂付き客室＆鎌倉時代からの銘牛・大和牛の宿
+# 奈良おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/nara-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 奈良県の温泉旅館・ホテルランキング厳選10宿

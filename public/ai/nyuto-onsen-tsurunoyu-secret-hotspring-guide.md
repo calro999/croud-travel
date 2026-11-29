@@ -1,5 +1,5 @@
 ---
-title: "秋田・乳頭温泉郷：憧れの秘湯「鶴の湯温泉」と七湯めぐり宿6選！白濁にごり湯ときりたんぽ鍋｜失敗しないおすすめ宿ガイド"
+title: "秋田・乳頭温泉郷：憧れの秘湯「鶴の湯温泉」と七湯めぐり宿6選！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/nyuto-onsen-tsurunoyu-secret-hotspring-guide/"
 hotel_name: "田沢湖高原温泉 田沢高原ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 314
 last_modified: "2026-07-18"
 ---
 
-# 秋田・乳頭温泉郷：憧れの秘湯「鶴の湯温泉」と七湯めぐり宿6選！白濁にごり湯ときりたんぽ鍋｜失敗しないおすすめ宿ガイド
+# 秋田・乳頭温泉郷：憧れの秘湯「鶴の湯温泉」と七湯めぐり宿6選！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/nyuto-onsen-tsurunoyu-secret-hotspring-guide/
 - **宿泊施設・特集名**: 田沢湖高原温泉 田沢高原ホテル

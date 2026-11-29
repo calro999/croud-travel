@@ -1,5 +1,5 @@
 ---
-title: "由布院温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "由布院温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-oita-yufuin-10selection/"
 hotel_name: "由布院温泉おすすめ温泉宿10選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 121
 last_modified: "2026-03-23"
 ---
 
-# 由布院温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 由布院温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-oita-yufuin-10selection/
 - **宿泊施設・特集名**: 由布院温泉おすすめ温泉宿10選

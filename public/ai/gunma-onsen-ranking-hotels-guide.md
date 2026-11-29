@@ -1,5 +1,5 @@
 ---
-title: "【群馬の温泉ランキング10選】草津・伊香保・万座・四万・みなかみ温泉の人気旅館・露天風呂付き客室＆上州牛すき焼きの宿"
+title: "群馬おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/gunma-onsen-ranking-hotels-guide/"
 hotel_name: "群馬県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 324
 last_modified: "2026-02-12"
 ---
 
-# 【群馬の温泉ランキング10選】草津・伊香保・万座・四万・みなかみ温泉の人気旅館・露天風呂付き客室＆上州牛すき焼きの宿
+# 群馬おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/gunma-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 群馬県の温泉旅館・ホテルランキング厳選10宿

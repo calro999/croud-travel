@@ -1,5 +1,5 @@
 ---
-title: "冬休みの山形あつみ温泉家族旅行！プロが選ぶ日本のホテル旅館100選「萬国屋」名湯露天と日本海寒鱈まつり・山形牛美食宿5選"
+title: "山形あつみ温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-yamagata-atsumi-bankokuya-guide/"
 hotel_name: "山形 あつみ温泉 萬国屋＆日本海冬の味覚 子連れ名宿5選"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 2718
 last_modified: "2026-10-16"
 ---
 
-# 冬休みの山形あつみ温泉家族旅行！プロが選ぶ日本のホテル旅館100選「萬国屋」名湯露天と日本海寒鱈まつり・山形牛美食宿5選
+# 山形あつみ温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-yamagata-atsumi-bankokuya-guide/
 - **宿泊施設・特集名**: 山形 あつみ温泉 萬国屋＆日本海冬の味覚 子連れ名宿5選

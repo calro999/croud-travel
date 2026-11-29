@@ -1,5 +1,5 @@
 ---
-title: "センティア・ホテル内藤（甲府市相生）徹底ガイド｜駐車場・客室タイプ・朝食・甲府駅＆県民文化ホールからのアクセス"
+title: "センティア・ホテル内藤（甲府市相生）徹底ガイド"
 url: "https://croud-travel.pages.dev/posts/centia-hotel-naito-kofu-stay-guide/"
 hotel_name: "甲府駅周辺での宿泊に便利。リーズナブルな価格設定と清潔な客室、地元郷土料理を取り入れた朝食が人気"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1958
 last_modified: "2026-08-28"
 ---
 
-# センティア・ホテル内藤（甲府市相生）徹底ガイド｜駐車場・客室タイプ・朝食・甲府駅＆県民文化ホールからのアクセス
+# センティア・ホテル内藤（甲府市相生）徹底ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/centia-hotel-naito-kofu-stay-guide/
 - **宿泊施設・特集名**: 甲府駅周辺での宿泊に便利。リーズナブルな価格設定と清潔な客室、地元郷土料理を取り入れた朝食が人気

@@ -1,5 +1,5 @@
 ---
-title: "別府鉄輪・地獄蒸し自炊湯治：温泉の噴気釜で野菜・卵・海鮮を蒸し上げる！貸間旅館と体験型ステイおすすめ10選"
+title: "別府鉄輪・地獄蒸し自炊湯治：温泉の噴気釜で野菜・卵・海鮮を蒸し上げる！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/jigokumushi-steam-spring-gourmet-hotels-guide/"
 hotel_name: "地獄蒸し・源泉せいろ蒸し料理おすすめ温泉宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-05-17"
 ---
 
-# 別府鉄輪・地獄蒸し自炊湯治：温泉の噴気釜で野菜・卵・海鮮を蒸し上げる！貸間旅館と体験型ステイおすすめ10選
+# 別府鉄輪・地獄蒸し自炊湯治：温泉の噴気釜で野菜・卵・海鮮を蒸し上げる！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/jigokumushi-steam-spring-gourmet-hotels-guide/
 - **宿泊施設・特集名**: 地獄蒸し・源泉せいろ蒸し料理おすすめ温泉宿10選

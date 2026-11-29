@@ -1,5 +1,5 @@
 ---
-title: "【長野・軽井沢】雲場池の紅葉水鏡＆軽井沢高原教会クリスマスイルミネーション2026完全攻略！白糸の滝ライトアップと星野温泉・信州フレンチを味わう極上リゾート宿5選"
+title: "長野の雲場池の紅葉水鏡！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-winter-karuizawa-kumobaike-illumination-resort-hotels-guide/"
 hotel_name: "ルグラン軽井沢ホテル＆リゾート（グランベルホテルズ＆リゾーツ）・軽井沢マリオットホテル ほか"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 228
 last_modified: "2026-11-20"
 ---
 
-# 【長野・軽井沢】雲場池の紅葉水鏡＆軽井沢高原教会クリスマスイルミネーション2026完全攻略！白糸の滝ライトアップと星野温泉・信州フレンチを味わう極上リゾート宿5選
+# 長野の雲場池の紅葉水鏡！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-winter-karuizawa-kumobaike-illumination-resort-hotels-guide/
 - **宿泊施設・特集名**: ルグラン軽井沢ホテル＆リゾート（グランベルホテルズ＆リゾーツ）・軽井沢マリオットホテル ほか

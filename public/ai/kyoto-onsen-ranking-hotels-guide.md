@@ -1,5 +1,5 @@
 ---
-title: "【京都の温泉ランキング10選】嵐山・天橋立・夕日ヶ浦・湯の花・京都駅周辺の温泉宿の人気旅館・露天風呂付き客室＆四季の京懐石・川床料理の宿"
+title: "京都おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/kyoto-onsen-ranking-hotels-guide/"
 hotel_name: "京都府の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 326
 last_modified: "2026-07-31"
 ---
 
-# 【京都の温泉ランキング10選】嵐山・天橋立・夕日ヶ浦・湯の花・京都駅周辺の温泉宿の人気旅館・露天風呂付き客室＆四季の京懐石・川床料理の宿
+# 京都おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/kyoto-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 京都府の温泉旅館・ホテルランキング厳選10宿

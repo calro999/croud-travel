@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】金沢金箔貼り・金箔工芸体験！黄金の輝きと加賀百万石の美に包まれる名門温泉宿おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "金沢金箔貼り・金箔工芸体験！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/gold-leaf-craft-artisan-experience-onsen-hotels-guide/"
 hotel_name: "金沢金箔貼り・金箔工芸体験！黄金の輝きと加賀百万石の美に包まれる名門温泉宿おすすめ10選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 984
 last_modified: "2026-04-13"
 ---
 
-# 【2026最新】金沢金箔貼り・金箔工芸体験！黄金の輝きと加賀百万石の美に包まれる名門温泉宿おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# 金沢金箔貼り・金箔工芸体験！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/gold-leaf-craft-artisan-experience-onsen-hotels-guide/
 - **宿泊施設・特集名**: 金沢金箔貼り・金箔工芸体験！黄金の輝きと加賀百万石の美に包まれる名門温泉宿おすすめ10選

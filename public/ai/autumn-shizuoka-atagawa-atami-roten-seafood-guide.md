@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の静岡・伊豆熱川熱海】伊豆熱川一柳閣と相模灘の日の出パノラマ！金目鯛姿煮と源泉かけ流し湯煙めぐり名宿5選（2026最新）"
+title: "静岡の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-shizuoka-atagawa-atami-roten-seafood-guide/"
 hotel_name: "東伊豆 熱川温泉＆熱海 海景露天・金目鯛会席名宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 967
 last_modified: "2026-10-27"
 ---
 
-# 【10月-11月の静岡・伊豆熱川熱海】伊豆熱川一柳閣と相模灘の日の出パノラマ！金目鯛姿煮と源泉かけ流し湯煙めぐり名宿5選（2026最新）
+# 静岡の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shizuoka-atagawa-atami-roten-seafood-guide/
 - **宿泊施設・特集名**: 東伊豆 熱川温泉＆熱海 海景露天・金目鯛会席名宿5選

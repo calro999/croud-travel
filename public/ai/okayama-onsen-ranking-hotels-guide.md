@@ -1,5 +1,5 @@
 ---
-title: "【岡山の温泉ランキング10選】湯原・湯郷・奥津・鷲羽山吹上・倉敷周辺の温泉宿の人気旅館・露天風呂付き客室＆和牛のルーツ・千屋牛ステーキの宿"
+title: "岡山おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/okayama-onsen-ranking-hotels-guide/"
 hotel_name: "岡山県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "岡山県"
@@ -10,7 +10,7 @@ review_count: 162
 last_modified: "2026-01-21"
 ---
 
-# 【岡山の温泉ランキング10選】湯原・湯郷・奥津・鷲羽山吹上・倉敷周辺の温泉宿の人気旅館・露天風呂付き客室＆和牛のルーツ・千屋牛ステーキの宿
+# 岡山おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/okayama-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 岡山県の温泉旅館・ホテルランキング厳選10宿

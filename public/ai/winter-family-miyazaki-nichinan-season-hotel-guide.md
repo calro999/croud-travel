@@ -1,5 +1,5 @@
 ---
-title: "冬休みの宮崎日南海岸モアイ像＆ホテルシーズン日南家族旅行！青島神社初詣と名物チキン南蛮・地頭鶏名宿5選"
+title: "宮崎日南海岸モアイ像＆ホテルシーズン日南冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-miyazaki-nichinan-season-hotel-guide/"
 hotel_name: "宮崎 日南海岸 ホテルシーズン日南＆サンメッセ日南モアイ子連れ名宿5選"
 prefecture: "宮崎県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの宮崎日南海岸モアイ像＆ホテルシーズン日南家族旅行！青島神社初詣と名物チキン南蛮・地頭鶏名宿5選
+# 宮崎日南海岸モアイ像＆ホテルシーズン日南冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-miyazaki-nichinan-season-hotel-guide/
 - **宿泊施設・特集名**: 宮崎 日南海岸 ホテルシーズン日南＆サンメッセ日南モアイ子連れ名宿5選

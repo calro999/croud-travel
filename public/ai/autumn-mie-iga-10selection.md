@@ -1,5 +1,5 @@
 ---
-title: "伊賀上野おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "伊賀上野おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-mie-iga-10selection/"
 hotel_name: "伊賀上野おすすめ温泉宿10選"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 12
 last_modified: "2026-06-13"
 ---
 
-# 伊賀上野おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 伊賀上野おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-mie-iga-10selection/
 - **宿泊施設・特集名**: 伊賀上野おすすめ温泉宿10選

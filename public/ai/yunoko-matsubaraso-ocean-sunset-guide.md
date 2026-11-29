@@ -1,5 +1,5 @@
 ---
-title: "【熊本・水俣市】湯の児温泉 松原荘＜熊本県＞の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【熊本】湯の児温泉 松原荘の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/yunoko-matsubaraso-ocean-sunset-guide/"
 hotel_name: "湯の児温泉 松原荘＜熊本県＞"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 5
 last_modified: "2026-07-24"
 ---
 
-# 【熊本・水俣市】湯の児温泉 松原荘＜熊本県＞の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【熊本】湯の児温泉 松原荘の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoko-matsubaraso-ocean-sunset-guide/
 - **宿泊施設・特集名**: 湯の児温泉 松原荘＜熊本県＞

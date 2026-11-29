@@ -1,5 +1,5 @@
 ---
-title: "【さがみ湖イルミリオン2026-2027】関東三大イルミネーション600万球の絶景と相模湖・高尾山温泉！焚き火コテージ＆極上リゾート宿5選"
+title: "【さがみ湖イルミリオン】600万球の絶景と温泉！焚き火コテージ＆名宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide/"
 hotel_name: "ＰＩＣＡさがみ湖・タカオネ・京王プラザホテル八王子 ほか"
 prefecture: "神奈川県"
@@ -9,7 +9,7 @@ rating: 4.03
 last_modified: "2026-11-11"
 ---
 
-# 【さがみ湖イルミリオン2026-2027】関東三大イルミネーション600万球の絶景と相模湖・高尾山温泉！焚き火コテージ＆極上リゾート宿5選
+# 【さがみ湖イルミリオン】600万球の絶景と温泉！焚き火コテージ＆名宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide/
 - **宿泊施設・特集名**: ＰＩＣＡさがみ湖・タカオネ・京王プラザホテル八王子 ほか

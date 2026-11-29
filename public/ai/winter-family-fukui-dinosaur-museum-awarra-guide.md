@@ -1,5 +1,5 @@
 ---
-title: "冬休みに福井県立恐竜博物館へ！世界三大恐竜ランドとあわら温泉・越前がにを家族で味わう子連れ特選名宿5選"
+title: "【冬休み福井恐竜博物館】恐竜ランドとあわら温泉・越前がにの家族名宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-fukui-dinosaur-museum-awarra-guide/"
 hotel_name: "福井 恐竜博物館＆あわら温泉 子連れファミリー名宿5選"
 prefecture: "福井県"
@@ -10,7 +10,7 @@ review_count: 2595
 last_modified: "2026-10-20"
 ---
 
-# 冬休みに福井県立恐竜博物館へ！世界三大恐竜ランドとあわら温泉・越前がにを家族で味わう子連れ特選名宿5選
+# 【冬休み福井恐竜博物館】恐竜ランドとあわら温泉・越前がにの家族名宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-fukui-dinosaur-museum-awarra-guide/
 - **宿泊施設・特集名**: 福井 恐竜博物館＆あわら温泉 子連れファミリー名宿5選

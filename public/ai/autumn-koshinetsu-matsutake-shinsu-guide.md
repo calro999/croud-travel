@@ -1,5 +1,5 @@
 ---
-title: "【長野・諏訪市】上諏訪温泉 しんゆ（親湯）の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【長野】上諏訪温泉 しんゆの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-koshinetsu-matsutake-shinsu-guide/"
 hotel_name: "上諏訪温泉 しんゆ（親湯）"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 2168
 last_modified: "2026-04-30"
 ---
 
-# 【長野・諏訪市】上諏訪温泉 しんゆ（親湯）の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【長野】上諏訪温泉 しんゆの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-koshinetsu-matsutake-shinsu-guide/
 - **宿泊施設・特集名**: 上諏訪温泉 しんゆ（親湯）

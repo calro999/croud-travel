@@ -1,5 +1,5 @@
 ---
-title: "山中湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "山中湖おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-yamanashi-yamanakako-10selection/"
 hotel_name: "山中湖おすすめ温泉宿10選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 141
 last_modified: "2026-04-28"
 ---
 
-# 山中湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 山中湖おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamanashi-yamanakako-10selection/
 - **宿泊施設・特集名**: 山中湖おすすめ温泉宿10選

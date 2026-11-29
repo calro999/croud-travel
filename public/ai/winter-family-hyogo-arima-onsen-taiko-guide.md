@@ -1,5 +1,5 @@
 ---
-title: "冬休みの有馬温泉家族旅行！太閤の湯で26種の温泉テーマパーク体験＆神戸牛・金泉銀泉を満喫するファミリー名旅館5選"
+title: "有馬温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-hyogo-arima-onsen-taiko-guide/"
 hotel_name: "兵庫 有馬温泉 太閤の湯＆金泉銀泉 子連れファミリー名宿5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 2653
 last_modified: "2026-10-29"
 ---
 
-# 冬休みの有馬温泉家族旅行！太閤の湯で26種の温泉テーマパーク体験＆神戸牛・金泉銀泉を満喫するファミリー名旅館5選
+# 有馬温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-hyogo-arima-onsen-taiko-guide/
 - **宿泊施設・特集名**: 兵庫 有馬温泉 太閤の湯＆金泉銀泉 子連れファミリー名宿5選

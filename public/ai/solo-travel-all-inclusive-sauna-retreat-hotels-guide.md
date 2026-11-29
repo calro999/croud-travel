@@ -1,5 +1,5 @@
 ---
-title: "一人旅・おこもりワーケーションにおすすめの極上宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "【一人旅・おこもりワーケーション】オールインクルーシブ＆極上サウナ宿10選"
 url: "https://croud-travel.pages.dev/posts/solo-travel-all-inclusive-sauna-retreat-hotels-guide/"
 hotel_name: "一人旅・リトリートおすすめ宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-25"
 ---
 
-# 一人旅・おこもりワーケーションにおすすめの極上宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 【一人旅・おこもりワーケーション】オールインクルーシブ＆極上サウナ宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/solo-travel-all-inclusive-sauna-retreat-hotels-guide/
 - **宿泊施設・特集名**: 一人旅・リトリートおすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【冬休み子連れ旅・越後湯沢】ゲレンデ直結＆キッズパーク・室内温水プール完備！新幹線直結で雪遊びを満喫するファミリー温泉リゾート5選（2026-2027冬）"
+title: "越後湯沢冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-niigata-echigoyuzawa-snow-resort-guide/"
 hotel_name: "越後湯沢 子連れ雪遊び＆ゲレンデ直結ファミリーリゾート5選"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 5116
 last_modified: "2026-11-06"
 ---
 
-# 【冬休み子連れ旅・越後湯沢】ゲレンデ直結＆キッズパーク・室内温水プール完備！新幹線直結で雪遊びを満喫するファミリー温泉リゾート5選（2026-2027冬）
+# 越後湯沢冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-niigata-echigoyuzawa-snow-resort-guide/
 - **宿泊施設・特集名**: 越後湯沢 子連れ雪遊び＆ゲレンデ直結ファミリーリゾート5選

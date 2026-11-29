@@ -1,5 +1,5 @@
 ---
-title: "【沖縄】ハイアットの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【沖縄】ハイアットの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/hotel-okinawa-3/"
 hotel_name: "ハイアット リージェンシー 瀬良垣アイランド 沖縄"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 1002
 last_modified: "2026-05-14"
 ---
 
-# 【沖縄】ハイアットの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【沖縄】ハイアットの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-okinawa-3/
 - **宿泊施設・特集名**: ハイアット リージェンシー 瀬良垣アイランド 沖縄

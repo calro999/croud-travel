@@ -1,5 +1,5 @@
 ---
-title: "【香川の温泉ランキング10選】こんぴら（琴平）・小豆島・高松・塩江・庵治温泉の人気旅館・露天風呂付き客室＆本場さぬきの手打ち讃岐うどんの宿"
+title: "香川おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/kagawa-onsen-ranking-hotels-guide/"
 hotel_name: "香川県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "香川県"
@@ -10,7 +10,7 @@ review_count: 2032
 last_modified: "2026-09-28"
 ---
 
-# 【香川の温泉ランキング10選】こんぴら（琴平）・小豆島・高松・塩江・庵治温泉の人気旅館・露天風呂付き客室＆本場さぬきの手打ち讃岐うどんの宿
+# 香川おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/kagawa-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 香川県の温泉旅館・ホテルランキング厳選10宿

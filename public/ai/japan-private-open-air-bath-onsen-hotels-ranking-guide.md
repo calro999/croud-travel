@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027年最新】全国の客室露天風呂・貸切風呂付き温泉宿ランキングTOP12｜極上のプライベート湯浴み・カップル＆家族旅行決定版"
+title: "【全国】客室露天風呂・貸切風呂付き温泉宿ランキングTOP12"
 url: "https://croud-travel.pages.dev/posts/japan-private-open-air-bath-onsen-hotels-ranking-guide/"
 hotel_name: "全国客室露天風呂・貸切風呂付き名旅館12選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 2350
 last_modified: "2026-11-10T09:09:21.925Z"
 ---
 
-# 【2026-2027年最新】全国の客室露天風呂・貸切風呂付き温泉宿ランキングTOP12｜極上のプライベート湯浴み・カップル＆家族旅行決定版
+# 【全国】客室露天風呂・貸切風呂付き温泉宿ランキングTOP12
 
 - **URL**: https://croud-travel.pages.dev/posts/japan-private-open-air-bath-onsen-hotels-ranking-guide/
 - **宿泊施設・特集名**: 全国客室露天風呂・貸切風呂付き名旅館12選

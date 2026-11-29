@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】草津温泉 昔心の宿 金みどりの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【群馬】草津温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/kusatsu-kanamidori-guide/"
 hotel_name: "草津温泉 昔心の宿 金みどり"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 868
 last_modified: "2026-10-12"
 ---
 
-# 【群馬・吾妻】草津温泉 昔心の宿 金みどりの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【群馬】草津温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-kanamidori-guide/
 - **宿泊施設・特集名**: 草津温泉 昔心の宿 金みどり

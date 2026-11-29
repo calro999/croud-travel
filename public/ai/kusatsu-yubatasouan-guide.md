@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】草津温泉 湯畑草庵の温泉・露天風呂＆泉質ガイド｜湯畑前の好立地・街歩きに最適"
+title: "【群馬】草津温泉 湯畑草庵の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/kusatsu-yubatasouan-guide/"
 hotel_name: "草津温泉 湯畑草庵"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 453
 last_modified: "2026-09-15"
 ---
 
-# 【群馬・吾妻】草津温泉 湯畑草庵の温泉・露天風呂＆泉質ガイド｜湯畑前の好立地・街歩きに最適
+# 【群馬】草津温泉 湯畑草庵の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-yubatasouan-guide/
 - **宿泊施設・特集名**: 草津温泉 湯畑草庵

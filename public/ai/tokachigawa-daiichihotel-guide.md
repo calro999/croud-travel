@@ -1,5 +1,5 @@
 ---
-title: "【北海道・河東】十勝川温泉 第一ホテルの宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【北海道】十勝川温泉 第一ホテルの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/tokachigawa-daiichihotel-guide/"
 hotel_name: "十勝川温泉 第一ホテル"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1460
 last_modified: "2026-03-09"
 ---
 
-# 【北海道・河東】十勝川温泉 第一ホテルの宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【北海道】十勝川温泉 第一ホテルの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tokachigawa-daiichihotel-guide/
 - **宿泊施設・特集名**: 十勝川温泉 第一ホテル

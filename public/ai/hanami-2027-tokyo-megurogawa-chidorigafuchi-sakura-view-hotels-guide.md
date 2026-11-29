@@ -1,5 +1,5 @@
 ---
-title: "【2027年春・東京花見宿の早期予約】目黒川・千鳥ヶ淵・日本庭園の桜を部屋から＆徒歩で独占する都内厳選ホテル5選"
+title: "【東京の花見ホテル】目黒川・千鳥ヶ淵！部屋や徒歩で桜を独占する名宿5選"
 url: "https://croud-travel.pages.dev/posts/hanami-2027-tokyo-megurogawa-chidorigafuchi-sakura-view-hotels-guide/"
 hotel_name: "ホテルニューオータニ・ザ・プリンス　さくらタワー東京、オートグラフ　コレクション ほか厳選5宿"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.66
 last_modified: "2026-11-21"
 ---
 
-# 【2027年春・東京花見宿の早期予約】目黒川・千鳥ヶ淵・日本庭園の桜を部屋から＆徒歩で独占する都内厳選ホテル5選
+# 【東京の花見ホテル】目黒川・千鳥ヶ淵！部屋や徒歩で桜を独占する名宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/hanami-2027-tokyo-megurogawa-chidorigafuchi-sakura-view-hotels-guide/
 - **宿泊施設・特集名**: ホテルニューオータニ・ザ・プリンス　さくらタワー東京、オートグラフ　コレクション ほか厳選5宿

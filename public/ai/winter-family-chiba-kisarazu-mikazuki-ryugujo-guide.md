@@ -1,5 +1,5 @@
 ---
-title: "冬休みの木更津・龍宮城スパホテル三日月家族旅！全天候型アクアパーク＆富士山パノラマ温泉・カニ食べ放題バイキング名宿5選"
+title: "冬休みの木更津・龍宮城スパホテル三日月家族旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-family-chiba-kisarazu-mikazuki-ryugujo-guide/"
 hotel_name: "千葉 木更津 龍宮城スパホテル三日月＆アクアライン 子連れ名宿5選"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 1653
 last_modified: "2026-10-18"
 ---
 
-# 冬休みの木更津・龍宮城スパホテル三日月家族旅！全天候型アクアパーク＆富士山パノラマ温泉・カニ食べ放題バイキング名宿5選
+# 冬休みの木更津・龍宮城スパホテル三日月家族旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-chiba-kisarazu-mikazuki-ryugujo-guide/
 - **宿泊施設・特集名**: 千葉 木更津 龍宮城スパホテル三日月＆アクアライン 子連れ名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルの子連れ・家族宿泊ガイド｜人気の展望露天風呂から阿蘇のパノラマビューを満喫・旬の会席料理・客室・周辺観光"
+title: "【熊本】阿蘇内牧温泉子連れ宿泊ガイド！ファミリー向け客室・温泉"
 url: "https://croud-travel.pages.dev/posts/aso-uchinamaki-yado-guide/"
 hotel_name: "阿蘇内牧温泉 阿蘇プラザホテル"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 549
 last_modified: "2026-07-05"
 ---
 
-# 【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルの子連れ・家族宿泊ガイド｜人気の展望露天風呂から阿蘇のパノラマビューを満喫・旬の会席料理・客室・周辺観光
+# 【熊本】阿蘇内牧温泉子連れ宿泊ガイド！ファミリー向け客室・温泉
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-uchinamaki-yado-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 阿蘇プラザホテル

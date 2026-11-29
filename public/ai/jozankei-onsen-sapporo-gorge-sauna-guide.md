@@ -1,5 +1,5 @@
 ---
-title: "定山渓温泉：札幌から1時間！渓谷美露天風呂＆本格サウナが自慢の人気宿7選｜失敗しないおすすめ宿ガイド"
+title: "定山渓温泉：札幌から1時間！渓谷美露天風呂＆本格サウナが自慢の人気宿7選"
 url: "https://croud-travel.pages.dev/posts/jozankei-onsen-sapporo-gorge-sauna-guide/"
 hotel_name: "定山渓温泉 章月グランドホテル"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 291
 last_modified: "2026-06-18"
 ---
 
-# 定山渓温泉：札幌から1時間！渓谷美露天風呂＆本格サウナが自慢の人気宿7選｜失敗しないおすすめ宿ガイド
+# 定山渓温泉：札幌から1時間！渓谷美露天風呂＆本格サウナが自慢の人気宿7選
 
 - **URL**: https://croud-travel.pages.dev/posts/jozankei-onsen-sapporo-gorge-sauna-guide/
 - **宿泊施設・特集名**: 定山渓温泉 章月グランドホテル

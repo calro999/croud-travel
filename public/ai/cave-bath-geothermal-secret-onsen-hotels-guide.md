@@ -1,5 +1,5 @@
 ---
-title: "【洞窟温泉・洞窟風呂おすすめ宿ランキング】南紀勝浦・忘帰洞など日本全国の神秘的な洞窟露天風呂＆名湯旅館（2026最新）"
+title: "【全国の洞窟風呂・洞窟温泉】神秘的な自然と秘湯を満喫する名宿ランキング"
 url: "https://croud-travel.pages.dev/posts/cave-bath-geothermal-secret-onsen-hotels-guide/"
 hotel_name: "岩肌から湧き出る本物の名湯！洞窟に響く湯音と幻想的な灯りに包まれて味わう究極の非日常バスタイム"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 2696
 last_modified: "2026-07-11"
 ---
 
-# 【洞窟温泉・洞窟風呂おすすめ宿ランキング】南紀勝浦・忘帰洞など日本全国の神秘的な洞窟露天風呂＆名湯旅館（2026最新）
+# 【全国の洞窟風呂・洞窟温泉】神秘的な自然と秘湯を満喫する名宿ランキング
 
 - **URL**: https://croud-travel.pages.dev/posts/cave-bath-geothermal-secret-onsen-hotels-guide/
 - **宿泊施設・特集名**: 岩肌から湧き出る本物の名湯！洞窟に響く湯音と幻想的な灯りに包まれて味わう究極の非日常バスタイム

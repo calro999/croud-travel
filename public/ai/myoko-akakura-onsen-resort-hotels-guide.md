@@ -1,5 +1,5 @@
 ---
-title: "【妙高高原＆赤倉温泉 雲海クラシックホテル・名湯セレクション】標高1000mの絶景露天風呂と越後美味"
+title: "【妙高高原＆赤倉温泉】標高1000mの絶景露天風呂と雲海を楽しむクラシックホテル"
 url: "https://croud-travel.pages.dev/posts/myoko-akakura-onsen-resort-hotels-guide/"
 hotel_name: "妙高高原＆赤倉温泉 雲海クラシック＆名湯セレクション"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 671
 last_modified: "2026-06-09"
 ---
 
-# 【妙高高原＆赤倉温泉 雲海クラシックホテル・名湯セレクション】標高1000mの絶景露天風呂と越後美味
+# 【妙高高原＆赤倉温泉】標高1000mの絶景露天風呂と雲海を楽しむクラシックホテル
 
 - **URL**: https://croud-travel.pages.dev/posts/myoko-akakura-onsen-resort-hotels-guide/
 - **宿泊施設・特集名**: 妙高高原＆赤倉温泉 雲海クラシック＆名湯セレクション

@@ -1,5 +1,5 @@
 ---
-title: "石和温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "石和温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-yamanashi-isawa-10selection/"
 hotel_name: "石和温泉おすすめ温泉宿10選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1997
 last_modified: "2026-02-13"
 ---
 
-# 石和温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 石和温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamanashi-isawa-10selection/
 - **宿泊施設・特集名**: 石和温泉おすすめ温泉宿10選

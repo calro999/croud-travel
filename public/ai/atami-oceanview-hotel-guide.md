@@ -1,5 +1,5 @@
 ---
-title: "【静岡・熱海市】熱海温泉 熱海後楽園ホテルの温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ"
+title: "【静岡】熱海温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/atami-oceanview-hotel-guide/"
 hotel_name: "熱海温泉 熱海後楽園ホテル"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3218
 last_modified: "2026-01-23"
 ---
 
-# 【静岡・熱海市】熱海温泉 熱海後楽園ホテルの温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ
+# 【静岡】熱海温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/atami-oceanview-hotel-guide/
 - **宿泊施設・特集名**: 熱海温泉 熱海後楽園ホテル

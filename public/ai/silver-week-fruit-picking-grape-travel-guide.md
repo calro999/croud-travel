@@ -1,5 +1,5 @@
 ---
-title: "山梨・勝沼：本場のぶどう狩り・シャインマスカット食べ放題＆ワイナリー巡りに最適な温泉宿特集｜失敗しないおすすめ宿ガイド"
+title: "【山梨・勝沼】ぶどう狩り＆ワイナリー巡り！秋の味覚を満喫する温泉宿"
 url: "https://croud-travel.pages.dev/posts/silver-week-fruit-picking-grape-travel-guide/"
 hotel_name: "旬のシャインマスカットや巨峰を心ゆくまで味わい、甲州ワインと名湯に酔いしれる秋の至福ステイ"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 250
 last_modified: "2026-11-15"
 ---
 
-# 山梨・勝沼：本場のぶどう狩り・シャインマスカット食べ放題＆ワイナリー巡りに最適な温泉宿特集｜失敗しないおすすめ宿ガイド
+# 【山梨・勝沼】ぶどう狩り＆ワイナリー巡り！秋の味覚を満喫する温泉宿
 
 - **URL**: https://croud-travel.pages.dev/posts/silver-week-fruit-picking-grape-travel-guide/
 - **宿泊施設・特集名**: 旬のシャインマスカットや巨峰を心ゆくまで味わい、甲州ワインと名湯に酔いしれる秋の至福ステイ

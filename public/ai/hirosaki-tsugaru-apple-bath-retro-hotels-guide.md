@@ -1,5 +1,5 @@
 ---
-title: "【青森・弘前市】天然温泉 岩木桜の湯 ドーミーイン弘前（ドーミーイン・御宿野乃 ホテルズグループ）の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【青森】天然温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/hirosaki-tsugaru-apple-bath-retro-hotels-guide/"
 hotel_name: "天然温泉 岩木桜の湯 ドーミーイン弘前（ドーミーイン・御宿野乃 ホテルズグループ）"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 4520
 last_modified: "2026-07-09"
 ---
 
-# 【青森・弘前市】天然温泉 岩木桜の湯 ドーミーイン弘前（ドーミーイン・御宿野乃 ホテルズグループ）の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【青森】天然温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/hirosaki-tsugaru-apple-bath-retro-hotels-guide/
 - **宿泊施設・特集名**: 天然温泉 岩木桜の湯 ドーミーイン弘前（ドーミーイン・御宿野乃 ホテルズグループ）

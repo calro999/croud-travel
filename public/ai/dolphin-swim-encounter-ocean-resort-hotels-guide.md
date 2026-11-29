@@ -1,5 +1,5 @@
 ---
-title: "イルカと泳ぐドルフィンスイム＆ふれあい体験ができるリゾートホテルを満喫する人気ホテル10選！極上体験プラン"
+title: "【イルカと泳ぐドルフィンスイム】海のふれあい体験ができるリゾート10選"
 url: "https://croud-travel.pages.dev/posts/dolphin-swim-encounter-ocean-resort-hotels-guide/"
 hotel_name: "イルカと泳ぐドルフィンスイム＆ふれあい体験ができるリゾートホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-05-26"
 ---
 
-# イルカと泳ぐドルフィンスイム＆ふれあい体験ができるリゾートホテルを満喫する人気ホテル10選！極上体験プラン
+# 【イルカと泳ぐドルフィンスイム】海のふれあい体験ができるリゾート10選
 
 - **URL**: https://croud-travel.pages.dev/posts/dolphin-swim-encounter-ocean-resort-hotels-guide/
 - **宿泊施設・特集名**: イルカと泳ぐドルフィンスイム＆ふれあい体験ができるリゾートホテルおすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【静岡・焼津市】焼津温泉 焼津グランドホテルの宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【静岡】焼津温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/autumn-tokai-shizuhama-maguro-guide/"
 hotel_name: "焼津温泉 焼津グランドホテル"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3166
 last_modified: "2026-04-12"
 ---
 
-# 【静岡・焼津市】焼津温泉 焼津グランドホテルの宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【静岡】焼津温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tokai-shizuhama-maguro-guide/
 - **宿泊施設・特集名**: 焼津温泉 焼津グランドホテル

@@ -1,5 +1,5 @@
 ---
-title: "【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿観光ホテルの温泉・露天風呂＆泉質ガイド｜最上階８階の展望台浴場は最高のロケーションです"
+title: "【秋田】男鹿温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/oga-kankohotel-guide/"
 hotel_name: "男鹿温泉 湯けむりリゾート 男鹿観光ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 632
 last_modified: "2026-01-22"
 ---
 
-# 【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿観光ホテルの温泉・露天風呂＆泉質ガイド｜最上階８階の展望台浴場は最高のロケーションです
+# 【秋田】男鹿温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-kankohotel-guide/
 - **宿泊施設・特集名**: 男鹿温泉 湯けむりリゾート 男鹿観光ホテル

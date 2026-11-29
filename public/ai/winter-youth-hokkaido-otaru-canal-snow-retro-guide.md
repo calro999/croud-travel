@@ -1,5 +1,5 @@
 ---
-title: "冬休みの小樽運河雪あかり散策＆海鮮丼食べ歩き学生旅行！北一硝子カフェとおたる水族館・小樽ふる川名宿5選"
+title: "冬休みの小樽運河雪あかり散策＆海鮮丼食べ歩き学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-hokkaido-otaru-canal-snow-retro-guide/"
 hotel_name: "北海道 小樽 運河雪景色＆ルタオ本店スイーツ 学生・卒業旅行名宿5選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの小樽運河雪あかり散策＆海鮮丼食べ歩き学生旅行！北一硝子カフェとおたる水族館・小樽ふる川名宿5選
+# 冬休みの小樽運河雪あかり散策＆海鮮丼食べ歩き学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-hokkaido-otaru-canal-snow-retro-guide/
 - **宿泊施設・特集名**: 北海道 小樽 運河雪景色＆ルタオ本店スイーツ 学生・卒業旅行名宿5選

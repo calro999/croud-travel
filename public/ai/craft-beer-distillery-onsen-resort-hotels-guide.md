@@ -1,5 +1,5 @@
 ---
-title: "クラフトビールが飲めるおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "クラフトビールが飲めるおすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/craft-beer-distillery-onsen-resort-hotels-guide/"
 hotel_name: "クラフトビール・ブルワリー温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-22"
 ---
 
-# クラフトビールが飲めるおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# クラフトビールが飲めるおすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/craft-beer-distillery-onsen-resort-hotels-guide/
 - **宿泊施設・特集名**: クラフトビール・ブルワリー温泉宿おすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "和倉温泉・能登おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "和倉温泉・能登おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-isikawa-wakura-noto-10selection/"
 hotel_name: "和倉温泉・能登おすすめ温泉宿10選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 100
 last_modified: "2026-06-02"
 ---
 
-# 和倉温泉・能登おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 和倉温泉・能登おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-isikawa-wakura-noto-10selection/
 - **宿泊施設・特集名**: 和倉温泉・能登おすすめ温泉宿10選

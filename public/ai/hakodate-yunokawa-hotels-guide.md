@@ -1,5 +1,5 @@
 ---
-title: "函館・湯の川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "函館・湯の川温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/hakodate-yunokawa-hotels-guide/"
 hotel_name: "函館・湯の川温泉おすすめホテル・旅館10選"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-05"
 ---
 
-# 函館・湯の川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 函館・湯の川温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hakodate-yunokawa-hotels-guide/
 - **宿泊施設・特集名**: 函館・湯の川温泉おすすめホテル・旅館10選

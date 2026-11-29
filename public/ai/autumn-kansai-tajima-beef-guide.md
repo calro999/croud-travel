@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・豊岡市】城崎温泉 西村屋本館の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【兵庫】城崎温泉 西村屋本館の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-kansai-tajima-beef-guide/"
 hotel_name: "城崎温泉 西村屋本館"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 338
 last_modified: "2026-03-28"
 ---
 
-# 【兵庫・豊岡市】城崎温泉 西村屋本館の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【兵庫】城崎温泉 西村屋本館の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kansai-tajima-beef-guide/
 - **宿泊施設・特集名**: 城崎温泉 西村屋本館

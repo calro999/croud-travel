@@ -1,5 +1,5 @@
 ---
-title: "【山形・蔵王温泉】蔵王樹氷（スノーモンスター）ライトアップ2026-2027＆蔵王ロープウェイ空中散歩完全攻略！標高1661m白銀の氷雪回廊と開湯1900年強酸性硫黄泉・極上山形牛すき焼きを味わう名宿5選"
+title: "山形の蔵王樹氷（スノーモンスタ！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-yamagata-zao-snow-monster-ropeway-onsen-hotels-guide/"
 hotel_name: "蔵王温泉 蔵王国際ホテル・深山荘 高見屋 ほか"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1581
 last_modified: "2026-11-20"
 ---
 
-# 【山形・蔵王温泉】蔵王樹氷（スノーモンスター）ライトアップ2026-2027＆蔵王ロープウェイ空中散歩完全攻略！標高1661m白銀の氷雪回廊と開湯1900年強酸性硫黄泉・極上山形牛すき焼きを味わう名宿5選
+# 山形の蔵王樹氷（スノーモンスタ！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-yamagata-zao-snow-monster-ropeway-onsen-hotels-guide/
 - **宿泊施設・特集名**: 蔵王温泉 蔵王国際ホテル・深山荘 高見屋 ほか

@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の南国鹿児島】霧島神宮の鮮やか紅葉と桜島ビュー！黒豚しゃぶしゃぶ＆泥湯・硫黄泉を満喫する極上温泉宿5選（2026年）"
+title: "南国鹿児島の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-kagoshima-kirishima-sakurajima-kurobuta-guide/"
 hotel_name: "鹿児島 霧島神宮紅葉＆桜島眺望温泉宿5選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2185
 last_modified: "2026-10-25"
 ---
 
-# 【10月-11月の南国鹿児島】霧島神宮の鮮やか紅葉と桜島ビュー！黒豚しゃぶしゃぶ＆泥湯・硫黄泉を満喫する極上温泉宿5選（2026年）
+# 南国鹿児島の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kagoshima-kirishima-sakurajima-kurobuta-guide/
 - **宿泊施設・特集名**: 鹿児島 霧島神宮紅葉＆桜島眺望温泉宿5選

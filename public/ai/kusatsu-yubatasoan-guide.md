@@ -1,5 +1,5 @@
 ---
-title: "【群馬】草津温泉 湯畑草庵の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【群馬】草津温泉 湯畑草庵の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/kusatsu-yubatasoan-guide/"
 hotel_name: "草津温泉 湯畑草庵"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 453
 last_modified: "2026-04-28"
 ---
 
-# 【群馬】草津温泉 湯畑草庵の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【群馬】草津温泉 湯畑草庵の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-yubatasoan-guide/
 - **宿泊施設・特集名**: 草津温泉 湯畑草庵

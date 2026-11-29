@@ -1,5 +1,5 @@
 ---
-title: "【秋田・鹿角市】四季彩り 秋田づくし 湯瀬ホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【秋田】四季彩り宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/yuze-hotel-guide/"
 hotel_name: "四季彩り 秋田づくし 湯瀬ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 2327
 last_modified: "2026-05-14"
 ---
 
-# 【秋田・鹿角市】四季彩り 秋田づくし 湯瀬ホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【秋田】四季彩り宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/yuze-hotel-guide/
 - **宿泊施設・特集名**: 四季彩り 秋田づくし 湯瀬ホテル

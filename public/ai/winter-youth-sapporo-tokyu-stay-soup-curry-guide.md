@@ -1,5 +1,5 @@
 ---
-title: "冬休みの札幌大通イルミネーション＆スープカレー爆食い学生旅行！東急ステイ札幌大浴場とシメパフェ映え名宿5選"
+title: "冬休みの札幌大通イルミネーション＆スープカレー爆食い学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-sapporo-tokyu-stay-soup-curry-guide/"
 hotel_name: "北海道 札幌 大通ホワイトイルミ＆シメパフェ・東急ステイ札幌 学生名宿5選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 360
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの札幌大通イルミネーション＆スープカレー爆食い学生旅行！東急ステイ札幌大浴場とシメパフェ映え名宿5選
+# 冬休みの札幌大通イルミネーション＆スープカレー爆食い学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-sapporo-tokyu-stay-soup-curry-guide/
 - **宿泊施設・特集名**: 北海道 札幌 大通ホワイトイルミ＆シメパフェ・東急ステイ札幌 学生名宿5選

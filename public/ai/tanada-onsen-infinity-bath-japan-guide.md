@@ -1,5 +1,5 @@
 ---
-title: "【棚田温泉・棚田露天風呂おすすめ宿ランキング】絶景インフィニティ温泉＆里山原風景に癒やされる全国名湯旅館（2026最新）"
+title: "【棚田の絶景温泉】里山の原風景とインフィニティ露天風呂に癒やされる名宿"
 url: "https://croud-travel.pages.dev/posts/tanada-onsen-infinity-bath-japan-guide/"
 hotel_name: "棚田風露天風呂・絶景温泉特集"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 1120
 last_modified: "2026-08-15"
 ---
 
-# 【棚田温泉・棚田露天風呂おすすめ宿ランキング】絶景インフィニティ温泉＆里山原風景に癒やされる全国名湯旅館（2026最新）
+# 【棚田の絶景温泉】里山の原風景とインフィニティ露天風呂に癒やされる名宿
 
 - **URL**: https://croud-travel.pages.dev/posts/tanada-onsen-infinity-bath-japan-guide/
 - **宿泊施設・特集名**: 棚田風露天風呂・絶景温泉特集

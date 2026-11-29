@@ -1,5 +1,5 @@
 ---
-title: "【滋賀・長浜/湖北】冬の琵琶湖・湖北雪景色と伝統「天然真鴨鍋」完全攻略！渡り鳥舞う水鳥公園と長浜太閤温泉・黒壁スクエアを巡る近江牛＆美肌湯宿5選"
+title: "滋賀の冬の琵琶湖・湖北雪景色と！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-shiga-nagahama-kohoku-wild-duck-nabe-taiko-onsen-hotels-guide/"
 hotel_name: "びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月・北ビワコホテル グラツィエ ほか"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 79
 last_modified: "2026-10-31"
 ---
 
-# 【滋賀・長浜/湖北】冬の琵琶湖・湖北雪景色と伝統「天然真鴨鍋」完全攻略！渡り鳥舞う水鳥公園と長浜太閤温泉・黒壁スクエアを巡る近江牛＆美肌湯宿5選
+# 滋賀の冬の琵琶湖・湖北雪景色と！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-shiga-nagahama-kohoku-wild-duck-nabe-taiko-onsen-hotels-guide/
 - **宿泊施設・特集名**: びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月・北ビワコホテル グラツィエ ほか

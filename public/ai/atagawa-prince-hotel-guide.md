@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】熱川温泉 熱川プリンスホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【静岡】熱川温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/atagawa-prince-hotel-guide/"
 hotel_name: "熱川温泉 熱川プリンスホテル"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1285
 last_modified: "2026-01-15"
 ---
 
-# 【静岡・賀茂】熱川温泉 熱川プリンスホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【静岡】熱川温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-prince-hotel-guide/
 - **宿泊施設・特集名**: 熱川温泉 熱川プリンスホテル

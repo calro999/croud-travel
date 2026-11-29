@@ -1,5 +1,5 @@
 ---
-title: "石和温泉・勝沼・甲府おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "石和温泉・勝沼・甲府おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/isawa-onsen-katsunuma-kofu-hotels-guide/"
 hotel_name: "石和・勝沼・甲府おすすめ宿10選"
 prefecture: "山梨県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-21"
 ---
 
-# 石和温泉・勝沼・甲府おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 石和温泉・勝沼・甲府おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/isawa-onsen-katsunuma-kofu-hotels-guide/
 - **宿泊施設・特集名**: 石和・勝沼・甲府おすすめ宿10選

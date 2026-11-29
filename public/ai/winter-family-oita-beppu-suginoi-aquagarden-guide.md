@@ -1,5 +1,5 @@
 ---
-title: "冬休みの別府温泉家族旅行！杉乃井ホテル棚湯＆アクアガーデン・うみたまご水族館を楽しむ極上ファミリー名宿5選"
+title: "別府温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-oita-beppu-suginoi-aquagarden-guide/"
 hotel_name: "大分 別府温泉 杉乃井ホテル＆うみたまご 子連れファミリー名宿5選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 13213
 last_modified: "2026-11-05"
 ---
 
-# 冬休みの別府温泉家族旅行！杉乃井ホテル棚湯＆アクアガーデン・うみたまご水族館を楽しむ極上ファミリー名宿5選
+# 別府温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-oita-beppu-suginoi-aquagarden-guide/
 - **宿泊施設・特集名**: 大分 別府温泉 杉乃井ホテル＆うみたまご 子連れファミリー名宿5選

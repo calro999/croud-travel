@@ -1,5 +1,5 @@
 ---
-title: "【秋の秘湯探訪：洞窟温泉＆天然岩風呂】地熱の神秘と波音を聴く！伊豆・南紀・九州の幻想的な洞窟風呂旅館5選（2026最新）"
+title: "【秋の秘湯探訪：洞窟温泉＆天然岩風呂】地熱の神秘と波音を聴く！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/autumn-shizuoka-izu-cave-bath-secret-onsen-guide/"
 hotel_name: "神秘の洞窟温泉＆波打ち際岩風呂の名宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 309
 last_modified: "2026-04-27"
 ---
 
-# 【秋の秘湯探訪：洞窟温泉＆天然岩風呂】地熱の神秘と波音を聴く！伊豆・南紀・九州の幻想的な洞窟風呂旅館5選（2026最新）
+# 【秋の秘湯探訪：洞窟温泉＆天然岩風呂】地熱の神秘と波音を聴く！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shizuoka-izu-cave-bath-secret-onsen-guide/
 - **宿泊施設・特集名**: 神秘の洞窟温泉＆波打ち際岩風呂の名宿5選

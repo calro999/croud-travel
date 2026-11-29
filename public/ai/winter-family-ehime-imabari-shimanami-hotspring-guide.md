@@ -1,5 +1,5 @@
 ---
-title: "冬休みのしまなみ海道・今治家族旅行！来島海峡の絶景パノラマ大橋と今治タオル美術館・瀬戸内海鮮天然温泉名宿5選"
+title: "しまなみ海道・今治冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-ehime-imabari-shimanami-hotspring-guide/"
 hotel_name: "愛媛 今治・しまなみ海道 絶景来島海峡＆タオル美術館 子連れ名宿5選"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 2116
 last_modified: "2026-11-02"
 ---
 
-# 冬休みのしまなみ海道・今治家族旅行！来島海峡の絶景パノラマ大橋と今治タオル美術館・瀬戸内海鮮天然温泉名宿5選
+# しまなみ海道・今治冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-ehime-imabari-shimanami-hotspring-guide/
 - **宿泊施設・特集名**: 愛媛 今治・しまなみ海道 絶景来島海峡＆タオル美術館 子連れ名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの武田尾温泉＆宝塚ファミリー旅！廃線跡ハイキングの自然冒険と関西屈指の天然ラドン温泉・極上ぼたん鍋名宿5選"
+title: "【武田尾温泉＆宝塚】廃線ハイキングと天然ラドン温泉！ぼたん鍋の名宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-hyogo-takarazuka-takeda-radon-guide/"
 hotel_name: "兵庫 武田尾温泉・宝塚 廃線跡アドベンチャー＆ラドン温泉 子連れ名宿5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 306
 last_modified: "2026-11-01"
 ---
 
-# 冬休みの武田尾温泉＆宝塚ファミリー旅！廃線跡ハイキングの自然冒険と関西屈指の天然ラドン温泉・極上ぼたん鍋名宿5選
+# 【武田尾温泉＆宝塚】廃線ハイキングと天然ラドン温泉！ぼたん鍋の名宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-hyogo-takarazuka-takeda-radon-guide/
 - **宿泊施設・特集名**: 兵庫 武田尾温泉・宝塚 廃線跡アドベンチャー＆ラドン温泉 子連れ名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【大阪の温泉ランキング10選】犬鳴山・伏尾・箕面・牛滝・大阪ベイエリア天然温泉ホテルの人気旅館・露天風呂付き客室＆本場道頓堀のたこ焼き・お好み焼きの宿"
+title: "大阪おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/osaka-onsen-ranking-hotels-guide/"
 hotel_name: "大阪府の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 57
 last_modified: "2026-10-18"
 ---
 
-# 【大阪の温泉ランキング10選】犬鳴山・伏尾・箕面・牛滝・大阪ベイエリア天然温泉ホテルの人気旅館・露天風呂付き客室＆本場道頓堀のたこ焼き・お好み焼きの宿
+# 大阪おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/osaka-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 大阪府の温泉旅館・ホテルランキング厳選10宿

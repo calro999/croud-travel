@@ -1,5 +1,5 @@
 ---
-title: "【岡山の有名なもの＆名物グルメ完全ガイド】岡山の王道名所・人気お土産・地酒・おすすめ温泉宿（和牛のルーツ・千屋牛ステーキ）"
+title: "岡山の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/okayama-famous-things-gourmet-spots-guide/"
 hotel_name: "岡山県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "岡山県"
@@ -10,7 +10,7 @@ review_count: 1967
 last_modified: "2026-02-05"
 ---
 
-# 【岡山の有名なもの＆名物グルメ完全ガイド】岡山の王道名所・人気お土産・地酒・おすすめ温泉宿（和牛のルーツ・千屋牛ステーキ）
+# 岡山の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/okayama-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 岡山県の有名なもの・観光名所＆厳選おすすめ宿特集

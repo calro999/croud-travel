@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】一枚岩風呂の宿・天然巨石露天風呂名門秘湯温泉おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "一枚岩風呂の宿・天然巨石露天風！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/monolith-giant-rock-onsen-hotels-guide/"
 hotel_name: "一枚岩風呂の宿・天然巨石露天風呂名門秘湯温泉おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-30"
 ---
 
-# 【2026最新】一枚岩風呂の宿・天然巨石露天風呂名門秘湯温泉おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# 一枚岩風呂の宿・天然巨石露天風！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/monolith-giant-rock-onsen-hotels-guide/
 - **宿泊施設・特集名**: 一枚岩風呂の宿・天然巨石露天風呂名門秘湯温泉おすすめ10選

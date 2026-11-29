@@ -1,5 +1,5 @@
 ---
-title: "【青森・青森市】浅虫温泉 絶景の宿 浅虫さくら観光ホテルの温泉・露天風呂＆泉質ガイド｜【全室海側】陸奥湾を一望・絶景の春夏秋冬"
+title: "【青森】浅虫温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/asamushi-sakura-kanko-hotel-guide/"
 hotel_name: "浅虫温泉 絶景の宿 浅虫さくら観光ホテル"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 790
 last_modified: "2026-07-25"
 ---
 
-# 【青森・青森市】浅虫温泉 絶景の宿 浅虫さくら観光ホテルの温泉・露天風呂＆泉質ガイド｜【全室海側】陸奥湾を一望・絶景の春夏秋冬
+# 【青森】浅虫温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/asamushi-sakura-kanko-hotel-guide/
 - **宿泊施設・特集名**: 浅虫温泉 絶景の宿 浅虫さくら観光ホテル

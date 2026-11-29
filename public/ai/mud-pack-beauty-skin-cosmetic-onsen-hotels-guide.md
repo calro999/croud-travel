@@ -1,5 +1,5 @@
 ---
-title: "泥パック＆美肌コスメが人気のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "泥パック＆美肌コスメが人気のおすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/mud-pack-beauty-skin-cosmetic-onsen-hotels-guide/"
 hotel_name: "泥パック・美肌コスメ温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-19"
 ---
 
-# 泥パック＆美肌コスメが人気のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 泥パック＆美肌コスメが人気のおすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/mud-pack-beauty-skin-cosmetic-onsen-hotels-guide/
 - **宿泊施設・特集名**: 泥パック・美肌コスメ温泉宿おすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "加賀温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "加賀温泉郷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-ishikawa-kaga-10selection/"
 hotel_name: "加賀温泉郷おすすめ温泉宿10選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 3744
 last_modified: "2026-09-25"
 ---
 
-# 加賀温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 加賀温泉郷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-ishikawa-kaga-10selection/
 - **宿泊施設・特集名**: 加賀温泉郷おすすめ温泉宿10選

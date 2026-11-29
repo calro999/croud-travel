@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇黒川温泉】冬の風物詩「黒川温泉 湯あかり2026-2027」＆入湯手形露天風呂巡り完全攻略！田の原川を照らす無数の鞠灯篭と肥後あかうし・馬刺しを味わう情緒豊かな名旅館5選"
+title: "熊本の冬の風物詩黒川温泉 湯あ！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-kumamoto-kurokawa-onsen-yuakari-bamboo-lantern-hotels-guide/"
 hotel_name: "黒川温泉 歴史の宿 御客屋・黒川温泉 山あいの宿 山みず木 ほか"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 488
 last_modified: "2026-10-17"
 ---
 
-# 【熊本・阿蘇黒川温泉】冬の風物詩「黒川温泉 湯あかり2026-2027」＆入湯手形露天風呂巡り完全攻略！田の原川を照らす無数の鞠灯篭と肥後あかうし・馬刺しを味わう情緒豊かな名旅館5選
+# 熊本の冬の風物詩黒川温泉 湯あ！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-kumamoto-kurokawa-onsen-yuakari-bamboo-lantern-hotels-guide/
 - **宿泊施設・特集名**: 黒川温泉 歴史の宿 御客屋・黒川温泉 山あいの宿 山みず木 ほか

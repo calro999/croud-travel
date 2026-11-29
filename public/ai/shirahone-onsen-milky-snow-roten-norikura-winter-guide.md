@@ -1,5 +1,5 @@
 ---
-title: "白骨温泉の白銀乳白色秘湯と名物野天風呂！「三日入れば三年風邪をひかぬ」名湯と乗鞍高原氷瀑・信州投じ蕎麦名宿ガイド"
+title: "【白骨温泉＆乗鞍高原】白銀の乳白色秘湯と野天風呂！信州美食の宿ガイド"
 url: "https://croud-travel.pages.dev/posts/shirahone-onsen-milky-snow-roten-norikura-winter-guide/"
 hotel_name: "白骨温泉 小梨の湯 笹屋"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 127
 last_modified: "2026-07-27"
 ---
 
-# 白骨温泉の白銀乳白色秘湯と名物野天風呂！「三日入れば三年風邪をひかぬ」名湯と乗鞍高原氷瀑・信州投じ蕎麦名宿ガイド
+# 【白骨温泉＆乗鞍高原】白銀の乳白色秘湯と野天風呂！信州美食の宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shirahone-onsen-milky-snow-roten-norikura-winter-guide/
 - **宿泊施設・特集名**: 白骨温泉 小梨の湯 笹屋

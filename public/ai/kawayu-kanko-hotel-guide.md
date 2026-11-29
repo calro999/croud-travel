@@ -1,5 +1,5 @@
 ---
-title: "【北海道・川上】川湯温泉 川湯観光ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【北海道】川湯温泉 川湯観光ホテルの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/kawayu-kanko-hotel-guide/"
 hotel_name: "川湯温泉 川湯観光ホテル"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 778
 last_modified: "2026-07-07"
 ---
 
-# 【北海道・川上】川湯温泉 川湯観光ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【北海道】川湯温泉 川湯観光ホテルの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/kawayu-kanko-hotel-guide/
 - **宿泊施設・特集名**: 川湯温泉 川湯観光ホテル

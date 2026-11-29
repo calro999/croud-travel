@@ -1,5 +1,5 @@
 ---
-title: "【銀座・日比谷・汐留】大人のクリスマスデート完全攻略2026！煌めく並木通り・日比谷仲通り光の回廊と東京ベイ冬夜景、極上記念日ディナー＆憧れホテル5選"
+title: "銀座のクリスマス！夜景とディナーを楽しむ極上ホテル5選"
 url: "https://croud-travel.pages.dev/posts/winter-tokyo-ginza-hibiya-christmas-date-luxury-hotels-guide/"
 hotel_name: "帝国ホテル 東京・メズム東京・ホテル ザ セレスティン銀座・三井ガーデンホテル銀座プレミア ほか"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.67
 last_modified: "2026-11-20"
 ---
 
-# 【銀座・日比谷・汐留】大人のクリスマスデート完全攻略2026！煌めく並木通り・日比谷仲通り光の回廊と東京ベイ冬夜景、極上記念日ディナー＆憧れホテル5選
+# 銀座のクリスマス！夜景とディナーを楽しむ極上ホテル5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-tokyo-ginza-hibiya-christmas-date-luxury-hotels-guide/
 - **宿泊施設・特集名**: 帝国ホテル 東京・メズム東京・ホテル ザ セレスティン銀座・三井ガーデンホテル銀座プレミア ほか

@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊豆市】湯回廊 菊屋（共立リゾート）の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【静岡・伊豆市】湯回廊 菊屋（共立リゾート）の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/shuzenji-kikuya-guide/"
 hotel_name: "湯回廊 菊屋（共立リゾート）"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1719
 last_modified: "2026-04-25"
 ---
 
-# 【静岡・伊豆市】湯回廊 菊屋（共立リゾート）の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【静岡・伊豆市】湯回廊 菊屋（共立リゾート）の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shuzenji-kikuya-guide/
 - **宿泊施設・特集名**: 湯回廊 菊屋（共立リゾート）

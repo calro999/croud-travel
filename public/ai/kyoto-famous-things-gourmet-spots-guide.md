@@ -1,5 +1,5 @@
 ---
-title: "【京都の有名なもの＆名物グルメ完全ガイド】京都の王道名所・人気お土産・地酒・おすすめ温泉宿（四季の京懐石・川床料理）"
+title: "京都の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kyoto-famous-things-gourmet-spots-guide/"
 hotel_name: "京都府の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 191
 last_modified: "2026-06-13"
 ---
 
-# 【京都の有名なもの＆名物グルメ完全ガイド】京都の王道名所・人気お土産・地酒・おすすめ温泉宿（四季の京懐石・川床料理）
+# 京都の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kyoto-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 京都府の有名なもの・観光名所＆厳選おすすめ宿特集

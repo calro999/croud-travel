@@ -1,5 +1,5 @@
 ---
-title: "【福島】磐梯熱海温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【福島】磐梯熱海温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/bandaiatami-asakasou-guide/"
 hotel_name: "磐梯熱海温泉 ＡＳＡＫＡＳＯ ～五の香を感じる宿 浅香荘～"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 336
 last_modified: "2026-07-05"
 ---
 
-# 【福島】磐梯熱海温泉の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【福島】磐梯熱海温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/bandaiatami-asakasou-guide/
 - **宿泊施設・特集名**: 磐梯熱海温泉 ＡＳＡＫＡＳＯ ～五の香を感じる宿 浅香荘～

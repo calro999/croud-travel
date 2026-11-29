@@ -1,5 +1,5 @@
 ---
-title: "妙高高原・赤倉温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "妙高高原・赤倉温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-niigata-myoko-10selection/"
 hotel_name: "妙高高原・赤倉温泉おすすめ温泉宿10選"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 663
 last_modified: "2026-05-28"
 ---
 
-# 妙高高原・赤倉温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 妙高高原・赤倉温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-niigata-myoko-10selection/
 - **宿泊施設・特集名**: 妙高高原・赤倉温泉おすすめ温泉宿10選

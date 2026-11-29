@@ -1,5 +1,5 @@
 ---
-title: "北海道おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "北海道おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/hokkaido-hotels-selection-guide/"
 hotel_name: "北海道おすすめホテル・温泉旅館10選"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-03"
 ---
 
-# 北海道おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 北海道おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hokkaido-hotels-selection-guide/
 - **宿泊施設・特集名**: 北海道おすすめホテル・温泉旅館10選

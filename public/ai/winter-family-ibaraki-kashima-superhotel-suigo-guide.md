@@ -1,5 +1,5 @@
 ---
-title: "冬休みの鹿島神宮初詣＆スーパーホテル鹿嶋夕食満喫家族旅行！東国三社巡りと天然温泉＆常陸牛名宿5選"
+title: "鹿島神宮初詣＆スーパーホテル鹿嶋夕食満喫冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-ibaraki-kashima-superhotel-suigo-guide/"
 hotel_name: "茨城 鹿嶋 鹿島神宮初詣＆スーパーホテル鹿嶋 子連れ名宿5選"
 prefecture: "茨城県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの鹿島神宮初詣＆スーパーホテル鹿嶋夕食満喫家族旅行！東国三社巡りと天然温泉＆常陸牛名宿5選
+# 鹿島神宮初詣＆スーパーホテル鹿嶋夕食満喫冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-ibaraki-kashima-superhotel-suigo-guide/
 - **宿泊施設・特集名**: 茨城 鹿嶋 鹿島神宮初詣＆スーパーホテル鹿嶋 子連れ名宿5選

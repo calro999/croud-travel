@@ -1,5 +1,5 @@
 ---
-title: "冬休みの京都レトロ着物レンタル＆祇園・清水寺女子旅！八坂庚申堂くくり猿映え写真とおばんざい名宿5選"
+title: "冬休みの京都レトロ着物レンタル＆祇園・清水寺女子旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-kyoto-kimono-kiyomizu-gion-guide/"
 hotel_name: "京都 清水寺・祇園 レトロ着物女子旅＆八坂庚申堂映え 学生名宿5選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-10-20"
 ---
 
-# 冬休みの京都レトロ着物レンタル＆祇園・清水寺女子旅！八坂庚申堂くくり猿映え写真とおばんざい名宿5選
+# 冬休みの京都レトロ着物レンタル＆祇園・清水寺女子旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-kyoto-kimono-kiyomizu-gion-guide/
 - **宿泊施設・特集名**: 京都 清水寺・祇園 レトロ着物女子旅＆八坂庚申堂映え 学生名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "伏見・千本鳥居おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "伏見・千本鳥居おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/january-kyoto-fushimi-10selection/"
 hotel_name: "伏見・千本鳥居おすすめ温泉宿10選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 6
 last_modified: "2026-11-20"
 ---
 
-# 伏見・千本鳥居おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 伏見・千本鳥居おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-kyoto-fushimi-10selection/
 - **宿泊施設・特集名**: 伏見・千本鳥居おすすめ温泉宿10選

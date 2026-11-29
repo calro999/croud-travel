@@ -1,5 +1,5 @@
 ---
-title: "【山形・山形市】深山荘 高見屋の朝食・夕食グルメ徹底解説｜客室設備・アクセス・周辺観光ガイド"
+title: "【山形】深山荘 高見屋のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/zao-takamiya-guide/"
 hotel_name: "深山荘 高見屋"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 729
 last_modified: "2026-03-18"
 ---
 
-# 【山形・山形市】深山荘 高見屋の朝食・夕食グルメ徹底解説｜客室設備・アクセス・周辺観光ガイド
+# 【山形】深山荘 高見屋のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/zao-takamiya-guide/
 - **宿泊施設・特集名**: 深山荘 高見屋

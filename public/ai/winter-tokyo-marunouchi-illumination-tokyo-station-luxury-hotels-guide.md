@@ -1,5 +1,5 @@
 ---
-title: "【丸の内】丸の内イルミネーション2026＆東京駅丸の内駅舎ライトアップ完全攻略！シャンパンゴールドに輝く1.2kmの仲通り・皇居前の冬夜景、最高峰フレンチディナーと憧れのラグジュアリーホテル5選"
+title: "丸の内の丸の内イルミネーション！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-tokyo-marunouchi-illumination-tokyo-station-luxury-hotels-guide/"
 hotel_name: "東京ステーションホテル・パレスホテル東京・ザ・ペニンシュラ東京 ほか"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.9
 last_modified: "2026-11-09"
 ---
 
-# 【丸の内】丸の内イルミネーション2026＆東京駅丸の内駅舎ライトアップ完全攻略！シャンパンゴールドに輝く1.2kmの仲通り・皇居前の冬夜景、最高峰フレンチディナーと憧れのラグジュアリーホテル5選
+# 丸の内の丸の内イルミネーション！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-tokyo-marunouchi-illumination-tokyo-station-luxury-hotels-guide/
 - **宿泊施設・特集名**: 東京ステーションホテル・パレスホテル東京・ザ・ペニンシュラ東京 ほか

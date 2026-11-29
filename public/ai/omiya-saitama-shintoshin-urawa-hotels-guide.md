@@ -1,5 +1,5 @@
 ---
-title: "大宮・さいたま新都心おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "大宮・さいたま新都心おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/omiya-saitama-shintoshin-urawa-hotels-guide/"
 hotel_name: "大宮・さいたま新都心おすすめ宿10選"
 prefecture: "埼玉県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-17"
 ---
 
-# 大宮・さいたま新都心おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 大宮・さいたま新都心おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/omiya-saitama-shintoshin-urawa-hotels-guide/
 - **宿泊施設・特集名**: 大宮・さいたま新都心おすすめ宿10選

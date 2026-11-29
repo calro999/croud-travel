@@ -1,5 +1,5 @@
 ---
-title: "【石川・金沢市】ＴＨＥ ＨＯＴＥＬ ＳＡＮＲＡＫＵ ＫＡＮＡＺＡＷＡ（ザ ホテル山楽 金沢）の温泉・露天風呂＆泉質ガイド｜2022年12月21日開業"
+title: "【石川】ＴＨＥの温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/kanazawa-art-museum-girls-trip-hotels-guide/"
 hotel_name: "ＴＨＥ ＨＯＴＥＬ ＳＡＮＲＡＫＵ ＫＡＮＡＺＡＷＡ（ザ ホテル山楽 金沢）"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 913
 last_modified: "2026-11-20"
 ---
 
-# 【石川・金沢市】ＴＨＥ ＨＯＴＥＬ ＳＡＮＲＡＫＵ ＫＡＮＡＺＡＷＡ（ザ ホテル山楽 金沢）の温泉・露天風呂＆泉質ガイド｜2022年12月21日開業
+# 【石川】ＴＨＥの温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kanazawa-art-museum-girls-trip-hotels-guide/
 - **宿泊施設・特集名**: ＴＨＥ ＨＯＴＥＬ ＳＡＮＲＡＫＵ ＫＡＮＡＺＡＷＡ（ザ ホテル山楽 金沢）

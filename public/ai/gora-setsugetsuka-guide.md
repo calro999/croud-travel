@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】季の湯 雪月花（共立リゾート）の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【神奈川】季の湯 雪月花の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/gora-setsugetsuka-guide/"
 hotel_name: "季の湯 雪月花（共立リゾート）"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 4084
 last_modified: "2026-03-22"
 ---
 
-# 【神奈川・足柄下】季の湯 雪月花（共立リゾート）の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【神奈川】季の湯 雪月花の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/gora-setsugetsuka-guide/
 - **宿泊施設・特集名**: 季の湯 雪月花（共立リゾート）

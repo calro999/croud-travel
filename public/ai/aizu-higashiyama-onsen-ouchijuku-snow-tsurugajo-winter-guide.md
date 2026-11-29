@@ -1,5 +1,5 @@
 ---
-title: "大内宿の白銀茅葺き雪まつりと会津若松・東山温泉！鶴ヶ城の雪化粧と名物ねぎそば・極上会津馬刺しを味わう名宿ガイド"
+title: "大内宿の白銀茅葺き雪まつりと会津若松・東山温泉！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/aizu-higashiyama-onsen-ouchijuku-snow-tsurugajo-winter-guide/"
 hotel_name: "会津東山温泉 月のあかり"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 1148
 last_modified: "2026-11-20"
 ---
 
-# 大内宿の白銀茅葺き雪まつりと会津若松・東山温泉！鶴ヶ城の雪化粧と名物ねぎそば・極上会津馬刺しを味わう名宿ガイド
+# 大内宿の白銀茅葺き雪まつりと会津若松・東山温泉！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/aizu-higashiyama-onsen-ouchijuku-snow-tsurugajo-winter-guide/
 - **宿泊施設・特集名**: 会津東山温泉 月のあかり

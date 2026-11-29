@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】はつはなの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【神奈川】はつはなの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/hakone-hatsuhana-guide/"
 hotel_name: "はつはな"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 660
 last_modified: "2026-06-14"
 ---
 
-# 【神奈川・足柄下】はつはなの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【神奈川】はつはなの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-hatsuhana-guide/
 - **宿泊施設・特集名**: はつはな

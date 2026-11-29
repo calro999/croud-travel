@@ -1,5 +1,5 @@
 ---
-title: "【青森・南津軽】大鰐温泉 不二やホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【青森】大鰐温泉 不二やホテルの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/owani-fujiya-hotel-guide/"
 hotel_name: "大鰐温泉 不二やホテル"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 966
 last_modified: "2026-07-31"
 ---
 
-# 【青森・南津軽】大鰐温泉 不二やホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【青森】大鰐温泉 不二やホテルの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/owani-fujiya-hotel-guide/
 - **宿泊施設・特集名**: 大鰐温泉 不二やホテル

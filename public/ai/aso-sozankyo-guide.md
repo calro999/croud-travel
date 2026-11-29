@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇市】蘇る山と故郷 阿蘇内牧温泉 蘇山郷に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【熊本】蘇る山と故郷宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/aso-sozankyo-guide/"
 hotel_name: "蘇る山と故郷 阿蘇内牧温泉 蘇山郷"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 649
 last_modified: "2026-09-30"
 ---
 
-# 【熊本・阿蘇市】蘇る山と故郷 阿蘇内牧温泉 蘇山郷に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【熊本】蘇る山と故郷宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-sozankyo-guide/
 - **宿泊施設・特集名**: 蘇る山と故郷 阿蘇内牧温泉 蘇山郷

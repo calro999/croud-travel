@@ -1,5 +1,5 @@
 ---
-title: "【岐阜・下呂市】下呂温泉 小川屋の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【岐阜】下呂温泉 小川屋の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/gero-ogawaya-tatami-bath-spa-guide/"
 hotel_name: "下呂温泉 小川屋"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 5006
 last_modified: "2026-05-18"
 ---
 
-# 【岐阜・下呂市】下呂温泉 小川屋の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【岐阜】下呂温泉 小川屋の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/gero-ogawaya-tatami-bath-spa-guide/
 - **宿泊施設・特集名**: 下呂温泉 小川屋

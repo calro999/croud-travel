@@ -1,5 +1,5 @@
 ---
-title: "【ホテルのドライヤー・ヘアアイロン持ち込み完全ガイド】海外・国内ホテルの電圧・ワット数注意点とReFa・ダイソン完備の名宿厳選"
+title: "【ホテルのドライヤー持込ガイド】電圧注意点とReFa完備のおすすめ宿"
 url: "https://croud-travel.pages.dev/posts/hotel-hair-dryer-bring-in-voltage-guide/"
 hotel_name: "ホテルのドライヤー・ヘアアイロン持ち込み＆電圧ガイド"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 3770
 last_modified: "2026-07-04"
 ---
 
-# 【ホテルのドライヤー・ヘアアイロン持ち込み完全ガイド】海外・国内ホテルの電圧・ワット数注意点とReFa・ダイソン完備の名宿厳選
+# 【ホテルのドライヤー持込ガイド】電圧注意点とReFa完備のおすすめ宿
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-hair-dryer-bring-in-voltage-guide/
 - **宿泊施設・特集名**: ホテルのドライヤー・ヘアアイロン持ち込み＆電圧ガイド

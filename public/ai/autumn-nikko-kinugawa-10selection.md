@@ -1,5 +1,5 @@
 ---
-title: "日光・鬼怒川・奥日光おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "日光・鬼怒川・奥日光おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nikko-kinugawa-10selection/"
 hotel_name: "日光・鬼怒川・奥日光おすすめ温泉宿10選"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 5601
 last_modified: "2026-10-09"
 ---
 
-# 日光・鬼怒川・奥日光おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 日光・鬼怒川・奥日光おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nikko-kinugawa-10selection/
 - **宿泊施設・特集名**: 日光・鬼怒川・奥日光おすすめ温泉宿10選

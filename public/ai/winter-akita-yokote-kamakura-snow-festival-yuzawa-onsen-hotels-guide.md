@@ -1,5 +1,5 @@
 ---
-title: "【秋田・横手/湯沢】横手の雪まつり「かまくら2027」＆泥湯・秋ノ宮温泉郷完全攻略！450年の水神様雪夜景と元祖横手やきそば・比内地鶏きりたんぽ鍋を愉しむ雪国名宿5選"
+title: "秋田の横手の雪まつりかまくら！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-akita-yokote-kamakura-snow-festival-yuzawa-onsen-hotels-guide/"
 hotel_name: "秋の宮温泉郷 湯けむりの宿 稲住温泉（共立リゾート）・ホテルプラザアネックス横手 ほか"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 3537
 last_modified: "2026-11-20"
 ---
 
-# 【秋田・横手/湯沢】横手の雪まつり「かまくら2027」＆泥湯・秋ノ宮温泉郷完全攻略！450年の水神様雪夜景と元祖横手やきそば・比内地鶏きりたんぽ鍋を愉しむ雪国名宿5選
+# 秋田の横手の雪まつりかまくら！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-akita-yokote-kamakura-snow-festival-yuzawa-onsen-hotels-guide/
 - **宿泊施設・特集名**: 秋の宮温泉郷 湯けむりの宿 稲住温泉（共立リゾート）・ホテルプラザアネックス横手 ほか

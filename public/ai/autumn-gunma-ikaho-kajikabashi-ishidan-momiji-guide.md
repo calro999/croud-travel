@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の伊香保温泉】河鹿橋の紅葉ライトアップと石段街の湯煙！黄金の湯・白銀の湯と上州牛を満喫する秋の名旅館5選（2026年）"
+title: "伊香保温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-gunma-ikaho-kajikabashi-ishidan-momiji-guide/"
 hotel_name: "伊香保温泉 河鹿橋紅葉ライトアップ＆石段街名宿5選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 1733
 last_modified: "2026-10-16"
 ---
 
-# 【10月-11月の伊香保温泉】河鹿橋の紅葉ライトアップと石段街の湯煙！黄金の湯・白銀の湯と上州牛を満喫する秋の名旅館5選（2026年）
+# 伊香保温泉の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-gunma-ikaho-kajikabashi-ishidan-momiji-guide/
 - **宿泊施設・特集名**: 伊香保温泉 河鹿橋紅葉ライトアップ＆石段街名宿5選

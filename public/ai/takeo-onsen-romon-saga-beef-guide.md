@@ -1,5 +1,5 @@
 ---
-title: "【佐賀・武雄市】武雄温泉 なかます旅館の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【佐賀】武雄温泉 なかます旅館の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/takeo-onsen-romon-saga-beef-guide/"
 hotel_name: "武雄温泉 なかます旅館"
 prefecture: "佐賀県"
@@ -10,7 +10,7 @@ review_count: 219
 last_modified: "2026-01-31"
 ---
 
-# 【佐賀・武雄市】武雄温泉 なかます旅館の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【佐賀】武雄温泉 なかます旅館の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/takeo-onsen-romon-saga-beef-guide/
 - **宿泊施設・特集名**: 武雄温泉 なかます旅館

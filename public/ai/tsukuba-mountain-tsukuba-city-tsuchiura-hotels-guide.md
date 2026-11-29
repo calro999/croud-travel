@@ -1,5 +1,5 @@
 ---
-title: "筑波山・つくばおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "筑波山・つくばおすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/tsukuba-mountain-tsukuba-city-tsuchiura-hotels-guide/"
 hotel_name: "筑波山・つくばおすすめ宿10選"
 prefecture: "茨城県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-16"
 ---
 
-# 筑波山・つくばおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 筑波山・つくばおすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tsukuba-mountain-tsukuba-city-tsuchiura-hotels-guide/
 - **宿泊施設・特集名**: 筑波山・つくばおすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの山口萩城下町＆長門湯本温泉家族旅行！川床足湯散策と本場下関ふぐ料理・瓦そば名宿5選"
+title: "山口萩城下町＆長門湯本温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-yamaguchi-hagi-nagato-senzaki-guide/"
 hotel_name: "山口 萩・長門湯本温泉 川床足湯＆本場とらふぐ家族旅名宿5選"
 prefecture: "山口県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-10-16"
 ---
 
-# 冬休みの山口萩城下町＆長門湯本温泉家族旅行！川床足湯散策と本場下関ふぐ料理・瓦そば名宿5選
+# 山口萩城下町＆長門湯本温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-yamaguchi-hagi-nagato-senzaki-guide/
 - **宿泊施設・特集名**: 山口 萩・長門湯本温泉 川床足湯＆本場とらふぐ家族旅名宿5選

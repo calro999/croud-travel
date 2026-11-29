@@ -1,5 +1,5 @@
 ---
-title: "冬休みのジブリパーク＆名古屋メシ爆食い学生旅行！ひつまぶし・手羽先・味噌カツと名駅直結コスパ名宿5選"
+title: "冬休みのジブリパーク＆名古屋メシ爆食い学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-nagoya-gourmet-gibri-park-guide/"
 hotel_name: "愛知 名古屋 ジブリパーク大倉庫＆名古屋めし爆食い 学生映え名宿5選"
 prefecture: "愛知県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-11-20"
 ---
 
-# 冬休みのジブリパーク＆名古屋メシ爆食い学生旅行！ひつまぶし・手羽先・味噌カツと名駅直結コスパ名宿5選
+# 冬休みのジブリパーク＆名古屋メシ爆食い学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-nagoya-gourmet-gibri-park-guide/
 - **宿泊施設・特集名**: 愛知 名古屋 ジブリパーク大倉庫＆名古屋めし爆食い 学生映え名宿5選

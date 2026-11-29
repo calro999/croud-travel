@@ -1,5 +1,5 @@
 ---
-title: "焼き蟹・炭火甲羅焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "【焼き蟹・炭火甲羅焼き】香ばしいカニ料理を堪能できる名門温泉宿10選"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-matsuba-crab-onsen-hotels-guide/"
 hotel_name: "炭火焼き蟹・特選松葉ガニ・越前ガニおすすめ温泉宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-19"
 ---
 
-# 焼き蟹・炭火甲羅焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 【焼き蟹・炭火甲羅焼き】香ばしいカニ料理を堪能できる名門温泉宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-matsuba-crab-onsen-hotels-guide/
 - **宿泊施設・特集名**: 炭火焼き蟹・特選松葉ガニ・越前ガニおすすめ温泉宿10選

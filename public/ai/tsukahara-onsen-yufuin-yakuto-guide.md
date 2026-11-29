@@ -1,5 +1,5 @@
 ---
-title: "由布院・塚原温泉：日本三大薬湯・伽藍岳火口の秘湯宿！驚異の強酸性美肌湯と豊後牛｜失敗しないおすすめ宿ガイド"
+title: "由布院・塚原温泉：日本三大薬湯・伽藍岳火口の秘湯宿！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/tsukahara-onsen-yufuin-yakuto-guide/"
 hotel_name: "由布院温泉 日の春旅館"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 97
 last_modified: "2026-08-01"
 ---
 
-# 由布院・塚原温泉：日本三大薬湯・伽藍岳火口の秘湯宿！驚異の強酸性美肌湯と豊後牛｜失敗しないおすすめ宿ガイド
+# 由布院・塚原温泉：日本三大薬湯・伽藍岳火口の秘湯宿！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/tsukahara-onsen-yufuin-yakuto-guide/
 - **宿泊施設・特集名**: 由布院温泉 日の春旅館

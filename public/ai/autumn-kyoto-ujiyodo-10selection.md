@@ -1,5 +1,5 @@
 ---
-title: "宇治おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "宇治おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kyoto-ujiyodo-10selection/"
 hotel_name: "宇治おすすめ温泉宿10選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 159
 last_modified: "2026-06-23"
 ---
 
-# 宇治おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 宇治おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyoto-ujiyodo-10selection/
 - **宿泊施設・特集名**: 宇治おすすめ温泉宿10選

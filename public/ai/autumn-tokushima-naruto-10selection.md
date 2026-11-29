@@ -1,5 +1,5 @@
 ---
-title: "鳴門おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "鳴門おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-tokushima-naruto-10selection/"
 hotel_name: "鳴門おすすめ温泉宿10選"
 prefecture: "徳島県"
@@ -10,7 +10,7 @@ review_count: 4297
 last_modified: "2026-05-10"
 ---
 
-# 鳴門おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 鳴門おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tokushima-naruto-10selection/
 - **宿泊施設・特集名**: 鳴門おすすめ温泉宿10選

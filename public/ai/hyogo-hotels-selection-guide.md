@@ -1,5 +1,5 @@
 ---
-title: "兵庫おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "兵庫おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/hyogo-hotels-selection-guide/"
 hotel_name: "兵庫おすすめホテル・名湯旅館10選"
 prefecture: "兵庫県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-21"
 ---
 
-# 兵庫おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 兵庫おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hyogo-hotels-selection-guide/
 - **宿泊施設・特集名**: 兵庫おすすめホテル・名湯旅館10選

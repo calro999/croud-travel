@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の淡路島・洲本温泉】紀淡海峡の朝焼けパノラマと秋の戻り鰹・淡路牛！海辺の絶景露天風呂ホテル5選（2026年最新）"
+title: "淡路島の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-hyogo-awaji-sumoto-onsen-seafood-guide/"
 hotel_name: "淡路島 洲本温泉 紀淡海峡パノラマ＆淡路牛宿5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 2708
 last_modified: "2026-11-06"
 ---
 
-# 【10月-11月の淡路島・洲本温泉】紀淡海峡の朝焼けパノラマと秋の戻り鰹・淡路牛！海辺の絶景露天風呂ホテル5選（2026年最新）
+# 淡路島の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hyogo-awaji-sumoto-onsen-seafood-guide/
 - **宿泊施設・特集名**: 淡路島 洲本温泉 紀淡海峡パノラマ＆淡路牛宿5選

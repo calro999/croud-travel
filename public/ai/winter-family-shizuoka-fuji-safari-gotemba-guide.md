@@ -1,5 +1,5 @@
 ---
-title: "冬休みの富士山麓・御殿場家族旅！富士サファリパークのマイカー探検と御殿場高原時之栖イルミネーションを満喫する名宿5選"
+title: "【冬休みの富士山麓・御殿場】サファリパーク＆時之栖イルミネーションの宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-shizuoka-fuji-safari-gotemba-guide/"
 hotel_name: "静岡 富士山麓・御殿場 サファリパーク＆イルミネーション家族宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 4806
 last_modified: "2026-10-15"
 ---
 
-# 冬休みの富士山麓・御殿場家族旅！富士サファリパークのマイカー探検と御殿場高原時之栖イルミネーションを満喫する名宿5選
+# 【冬休みの富士山麓・御殿場】サファリパーク＆時之栖イルミネーションの宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-shizuoka-fuji-safari-gotemba-guide/
 - **宿泊施設・特集名**: 静岡 富士山麓・御殿場 サファリパーク＆イルミネーション家族宿5選

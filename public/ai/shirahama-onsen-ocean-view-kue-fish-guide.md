@@ -1,5 +1,5 @@
 ---
-title: "【和歌山・西牟婁】白浜温泉 ホテル三楽荘の温泉・露天風呂＆泉質ガイド｜得旅ポイント最大15倍・全室オーシャンビュー&白良浜徒歩1分"
+title: "【和歌山】白浜温泉 ホテル三楽荘の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/shirahama-onsen-ocean-view-kue-fish-guide/"
 hotel_name: "白浜温泉 ホテル三楽荘"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 2637
 last_modified: "2026-03-31"
 ---
 
-# 【和歌山・西牟婁】白浜温泉 ホテル三楽荘の温泉・露天風呂＆泉質ガイド｜得旅ポイント最大15倍・全室オーシャンビュー&白良浜徒歩1分
+# 【和歌山】白浜温泉 ホテル三楽荘の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/shirahama-onsen-ocean-view-kue-fish-guide/
 - **宿泊施設・特集名**: 白浜温泉 ホテル三楽荘

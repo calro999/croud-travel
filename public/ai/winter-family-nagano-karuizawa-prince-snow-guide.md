@@ -1,5 +1,5 @@
 ---
-title: "冬休みの軽井沢子連れリゾート！駅前ゲレンデ直結＆キッズスノーパーク・アウトレットを満喫するファミリーホテル5選"
+title: "【冬休みの軽井沢家族旅】ゲレンデ直結＆キッズスノーパーク満喫ホテル5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-nagano-karuizawa-prince-snow-guide/"
 hotel_name: "長野 軽井沢 駅前スキー＆キッズ雪遊び名宿5選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 226
 last_modified: "2026-10-29"
 ---
 
-# 冬休みの軽井沢子連れリゾート！駅前ゲレンデ直結＆キッズスノーパーク・アウトレットを満喫するファミリーホテル5選
+# 【冬休みの軽井沢家族旅】ゲレンデ直結＆キッズスノーパーク満喫ホテル5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-nagano-karuizawa-prince-snow-guide/
 - **宿泊施設・特集名**: 長野 軽井沢 駅前スキー＆キッズ雪遊び名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "蒲郡・三谷・西浦温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "蒲郡・三谷・西浦温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/gamagori-miya-nishiura-hotels-guide/"
 hotel_name: "蒲郡・三谷・西浦温泉おすすめ宿10選"
 prefecture: "愛知県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-05"
 ---
 
-# 蒲郡・三谷・西浦温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 蒲郡・三谷・西浦温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/gamagori-miya-nishiura-hotels-guide/
 - **宿泊施設・特集名**: 蒲郡・三谷・西浦温泉おすすめ宿10選

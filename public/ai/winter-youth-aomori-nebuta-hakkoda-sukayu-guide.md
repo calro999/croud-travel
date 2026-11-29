@@ -1,5 +1,5 @@
 ---
-title: "冬休みの青森・ねぶたの家ワラッセ＆のっけ丼海鮮市場！学生友達旅で雪国の熱気と豪快グルメを味わう名宿5選"
+title: "冬休みの青森・ねぶたの家ワラッセ＆のっけ丼海鮮市場！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-aomori-nebuta-hakkoda-sukayu-guide/"
 hotel_name: "青森 ねぶた＆青森魚菜センターのっけ丼 学生友達旅名宿5選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 1561
 last_modified: "2026-10-23"
 ---
 
-# 冬休みの青森・ねぶたの家ワラッセ＆のっけ丼海鮮市場！学生友達旅で雪国の熱気と豪快グルメを味わう名宿5選
+# 冬休みの青森・ねぶたの家ワラッセ＆のっけ丼海鮮市場！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-aomori-nebuta-hakkoda-sukayu-guide/
 - **宿泊施設・特集名**: 青森 ねぶた＆青森魚菜センターのっけ丼 学生友達旅名宿5選

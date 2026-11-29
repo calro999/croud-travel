@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・石垣市】石垣島・八重山諸島の絶景リゾート｜楽天トラベル高評価宿の温泉・客室・料金比較"
+title: "【沖縄】石垣島・八重山諸島の絶景リゾートの宿泊プラン！温泉・客室・料金情報"
 url: "https://croud-travel.pages.dev/posts/tour-okinawa-3/"
 hotel_name: "石垣島・八重山諸島の絶景リゾート"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 1652
 last_modified: "2026-01-16"
 ---
 
-# 【沖縄・石垣市】石垣島・八重山諸島の絶景リゾート｜楽天トラベル高評価宿の温泉・客室・料金比較
+# 【沖縄】石垣島・八重山諸島の絶景リゾートの宿泊プラン！温泉・客室・料金情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tour-okinawa-3/
 - **宿泊施設・特集名**: 石垣島・八重山諸島の絶景リゾート

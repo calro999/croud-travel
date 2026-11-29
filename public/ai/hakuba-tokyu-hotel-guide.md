@@ -1,5 +1,5 @@
 ---
-title: "【長野・北安曇】白馬東急ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【長野】白馬東急ホテルの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/hakuba-tokyu-hotel-guide/"
 hotel_name: "白馬東急ホテル"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 478
 last_modified: "2026-02-01"
 ---
 
-# 【長野・北安曇】白馬東急ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【長野】白馬東急ホテルの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-tokyu-hotel-guide/
 - **宿泊施設・特集名**: 白馬東急ホテル

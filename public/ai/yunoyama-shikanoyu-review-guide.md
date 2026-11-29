@@ -1,5 +1,5 @@
 ---
-title: "【三重・三重郡】湯の山温泉 鹿の湯ホテルの朝食・夕食グルメ徹底解説｜特産松阪牛のすき焼き＆露天風呂付き客室・貸切風呂・無料スイーツカフェが人気・女性徹底ガイド"
+title: "【三重】湯の山温泉 鹿の湯ホテルのグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/yunoyama-shikanoyu-review-guide/"
 hotel_name: "湯の山温泉 鹿の湯ホテル"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 822
 last_modified: "2026-04-17"
 ---
 
-# 【三重・三重郡】湯の山温泉 鹿の湯ホテルの朝食・夕食グルメ徹底解説｜特産松阪牛のすき焼き＆露天風呂付き客室・貸切風呂・無料スイーツカフェが人気・女性徹底ガイド
+# 【三重】湯の山温泉 鹿の湯ホテルのグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-shikanoyu-review-guide/
 - **宿泊施設・特集名**: 湯の山温泉 鹿の湯ホテル

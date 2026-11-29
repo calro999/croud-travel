@@ -1,5 +1,5 @@
 ---
-title: "八幡平・玉川温泉・湯沢おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "八幡平・玉川温泉・湯沢おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/hachimantai-tamagawa-goshogake-yuzawa-hotels-guide/"
 hotel_name: "八幡平・玉川温泉・湯沢おすすめ宿10選"
 prefecture: "秋田県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-05"
 ---
 
-# 八幡平・玉川温泉・湯沢おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 八幡平・玉川温泉・湯沢おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hachimantai-tamagawa-goshogake-yuzawa-hotels-guide/
 - **宿泊施設・特集名**: 八幡平・玉川温泉・湯沢おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【11月解禁！南紀白浜クエ旅】冬の味覚の王様「紀州本クエ」と円月島の夕景美！源泉かけ流し温泉旅館5選（2026年秋）"
+title: "【南紀白浜クエ旅】冬の味覚の王様「本クエ」と名湯を楽しむ温泉旅館5選"
 url: "https://croud-travel.pages.dev/posts/autumn-november-shirahama-kue-onsen-guide/"
 hotel_name: "南紀白浜 紀州本クエ解禁＆名湯特選宿5選"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 600
 last_modified: "2026-11-01"
 ---
 
-# 【11月解禁！南紀白浜クエ旅】冬の味覚の王様「紀州本クエ」と円月島の夕景美！源泉かけ流し温泉旅館5選（2026年秋）
+# 【南紀白浜クエ旅】冬の味覚の王様「本クエ」と名湯を楽しむ温泉旅館5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-shirahama-kue-onsen-guide/
 - **宿泊施設・特集名**: 南紀白浜 紀州本クエ解禁＆名湯特選宿5選

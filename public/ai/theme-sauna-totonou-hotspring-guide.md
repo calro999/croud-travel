@@ -1,5 +1,5 @@
 ---
-title: "【北海道・虻田】洞爺湖万世閣ホテルレイクサイドテラスの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【北海道・虻田】洞爺湖万世閣ホテルレイクサイドテラスの口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/theme-sauna-totonou-hotspring-guide/"
 hotel_name: "洞爺湖万世閣ホテルレイクサイドテラス"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1754
 last_modified: "2026-01-20"
 ---
 
-# 【北海道・虻田】洞爺湖万世閣ホテルレイクサイドテラスの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【北海道・虻田】洞爺湖万世閣ホテルレイクサイドテラスの口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/theme-sauna-totonou-hotspring-guide/
 - **宿泊施設・特集名**: 洞爺湖万世閣ホテルレイクサイドテラス

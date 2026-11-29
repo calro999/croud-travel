@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・本島・読谷村】星のや沖縄｜楽天トラベル高評価宿の温泉・客室・料金比較"
+title: "【沖縄】星のや沖縄の宿泊プラン！温泉・客室・料金情報"
 url: "https://croud-travel.pages.dev/posts/hotel-okinawa-2/"
 hotel_name: "星のや沖縄"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 67
 last_modified: "2026-05-14"
 ---
 
-# 【沖縄・本島・読谷村】星のや沖縄｜楽天トラベル高評価宿の温泉・客室・料金比較
+# 【沖縄】星のや沖縄の宿泊プラン！温泉・客室・料金情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-okinawa-2/
 - **宿泊施設・特集名**: 星のや沖縄

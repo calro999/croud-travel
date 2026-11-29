@@ -1,5 +1,5 @@
 ---
-title: "修善寺温泉の冬の小京都・竹林の小径と早咲き修善寺梅林！弘法大師ゆかりの独鈷の湯とズガニうどん・伊豆牛会席名宿ガイド"
+title: "修善寺温泉の冬の小京都・竹林の小径と早咲き修善寺梅林！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/shuzenji-onsen-bamboo-forest-snow-winter-plum-izu-guide/"
 hotel_name: "修善寺温泉 瑞の里 〇久（まるきゅう）旅館"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 680
 last_modified: "2026-03-20"
 ---
 
-# 修善寺温泉の冬の小京都・竹林の小径と早咲き修善寺梅林！弘法大師ゆかりの独鈷の湯とズガニうどん・伊豆牛会席名宿ガイド
+# 修善寺温泉の冬の小京都・竹林の小径と早咲き修善寺梅林！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shuzenji-onsen-bamboo-forest-snow-winter-plum-izu-guide/
 - **宿泊施設・特集名**: 修善寺温泉 瑞の里 〇久（まるきゅう）旅館

@@ -1,5 +1,5 @@
 ---
-title: "【群馬】草津温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【群馬】草津温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/kusatsu-onsen-rotenburo-guide/"
 hotel_name: "草津温泉 湯畑展望露天の宿 ぬ志勇旅館（ぬしゆうりょかん）"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 567
 last_modified: "2026-10-14"
 ---
 
-# 【群馬】草津温泉の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【群馬】草津温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-onsen-rotenburo-guide/
 - **宿泊施設・特集名**: 草津温泉 湯畑展望露天の宿 ぬ志勇旅館（ぬしゆうりょかん）

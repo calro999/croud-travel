@@ -1,5 +1,5 @@
 ---
-title: "冬休みの名湯草津温泉子連れ旅！雪景色の湯畑ライトアップ＆熱乃湯湯もみショー・広々大浴場とキッズバイキング名宿5選"
+title: "名湯草津温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-gunma-kusatsu-yubatake-snow-guide/"
 hotel_name: "群馬 草津温泉 湯畑ライトアップ＆雪景色 子連れファミリー名宿5選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 5065
 last_modified: "2026-11-06"
 ---
 
-# 冬休みの名湯草津温泉子連れ旅！雪景色の湯畑ライトアップ＆熱乃湯湯もみショー・広々大浴場とキッズバイキング名宿5選
+# 名湯草津温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-gunma-kusatsu-yubatake-snow-guide/
 - **宿泊施設・特集名**: 群馬 草津温泉 湯畑ライトアップ＆雪景色 子連れファミリー名宿5選

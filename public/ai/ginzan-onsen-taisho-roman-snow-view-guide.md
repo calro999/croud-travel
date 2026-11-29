@@ -1,5 +1,5 @@
 ---
-title: "山形・銀山温泉：大正ロマンの木造建築＆ガス灯灯る雪景色宿6選！尾花沢牛と立ち並ぶ名旅館｜失敗しないおすすめ宿ガイド"
+title: "山形・銀山温泉：大正ロマンの木造建築＆ガス灯灯る雪景色宿6選！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/ginzan-onsen-taisho-roman-snow-view-guide/"
 hotel_name: "銀山温泉 古勢起屋別館"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 315
 last_modified: "2026-01-15"
 ---
 
-# 山形・銀山温泉：大正ロマンの木造建築＆ガス灯灯る雪景色宿6選！尾花沢牛と立ち並ぶ名旅館｜失敗しないおすすめ宿ガイド
+# 山形・銀山温泉：大正ロマンの木造建築＆ガス灯灯る雪景色宿6選！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/ginzan-onsen-taisho-roman-snow-view-guide/
 - **宿泊施設・特集名**: 銀山温泉 古勢起屋別館

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの伊豆・熱海〜下田海岸ドライブ＆金目鯛海鮮丼！学生友達旅で映えカフェと海露天を満喫するホテル5選"
+title: "冬休みの伊豆・熱海〜下田海岸ドライブ＆金目鯛海鮮丼！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-shizuoka-izu-atami-shimoda-onsen-guide/"
 hotel_name: "伊豆熱海・下田 冬の海沿いドライブ＆海鮮友達旅名宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1846
 last_modified: "2026-10-23"
 ---
 
-# 冬休みの伊豆・熱海〜下田海岸ドライブ＆金目鯛海鮮丼！学生友達旅で映えカフェと海露天を満喫するホテル5選
+# 冬休みの伊豆・熱海〜下田海岸ドライブ＆金目鯛海鮮丼！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-shizuoka-izu-atami-shimoda-onsen-guide/
 - **宿泊施設・特集名**: 伊豆熱海・下田 冬の海沿いドライブ＆海鮮友達旅名宿5選

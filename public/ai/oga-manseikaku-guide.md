@@ -1,5 +1,5 @@
 ---
-title: "【秋田】男鹿温泉 男鹿萬盛閣の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【秋田】男鹿温泉 男鹿萬盛閣の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/oga-manseikaku-guide/"
 hotel_name: "男鹿温泉 男鹿萬盛閣"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 491
 last_modified: "2026-10-10"
 ---
 
-# 【秋田】男鹿温泉 男鹿萬盛閣の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【秋田】男鹿温泉 男鹿萬盛閣の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-manseikaku-guide/
 - **宿泊施設・特集名**: 男鹿温泉 男鹿萬盛閣

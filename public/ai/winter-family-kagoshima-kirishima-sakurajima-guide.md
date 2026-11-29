@@ -1,5 +1,5 @@
 ---
-title: "冬休みの鹿児島・霧島温泉家族旅行！霧島錦江湾国立公園の大自然＆黒豚しゃぶしゃぶ・湯けむり露天風呂を満喫する名宿5選"
+title: "鹿児島・霧島温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-kagoshima-kirishima-sakurajima-guide/"
 hotel_name: "鹿児島 霧島温泉郷 湯けむり露天＆黒豚美食 子連れファミリー名宿5選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2185
 last_modified: "2026-10-31"
 ---
 
-# 冬休みの鹿児島・霧島温泉家族旅行！霧島錦江湾国立公園の大自然＆黒豚しゃぶしゃぶ・湯けむり露天風呂を満喫する名宿5選
+# 鹿児島・霧島温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-kagoshima-kirishima-sakurajima-guide/
 - **宿泊施設・特集名**: 鹿児島 霧島温泉郷 湯けむり露天＆黒豚美食 子連れファミリー名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【冬休み子連れ沖縄】美ら海水族館巨大水槽とイルカショー！冬でも泳げる室内温水プール＆美ら海オーシャンフロントホテル5選（2026-2027冬）"
+title: "【冬休み子連れ沖縄】美ら海水族館巨大水槽とイルカショー！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-family-okinawa-motobu-churaumi-resort-guide/"
 hotel_name: "沖縄 本部・名護 美ら海水族館至近＆室内プール完備ファミリーリゾート5選"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 978
 last_modified: "2026-10-22"
 ---
 
-# 【冬休み子連れ沖縄】美ら海水族館巨大水槽とイルカショー！冬でも泳げる室内温水プール＆美ら海オーシャンフロントホテル5選（2026-2027冬）
+# 【冬休み子連れ沖縄】美ら海水族館巨大水槽とイルカショー！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-okinawa-motobu-churaumi-resort-guide/
 - **宿泊施設・特集名**: 沖縄 本部・名護 美ら海水族館至近＆室内プール完備ファミリーリゾート5選

@@ -1,5 +1,5 @@
 ---
-title: "【愛媛・松山市】道後温泉 道後グランドホテルの温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド"
+title: "【愛媛】道後温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/dogo-onsen-honkan-botchan-ehime-guide/"
 hotel_name: "道後温泉 道後グランドホテル"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 3015
 last_modified: "2026-03-05"
 ---
 
-# 【愛媛・松山市】道後温泉 道後グランドホテルの温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド
+# 【愛媛】道後温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/dogo-onsen-honkan-botchan-ehime-guide/
 - **宿泊施設・特集名**: 道後温泉 道後グランドホテル

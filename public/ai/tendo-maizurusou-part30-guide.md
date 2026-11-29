@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 舞鶴荘の温泉・露天風呂＆泉質ガイド｜天童唯一二種類の源泉100%を掛流し・山形牛付お部屋食"
+title: "【山形】天童温泉 舞鶴荘の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/tendo-maizurusou-part30-guide/"
 hotel_name: "天童温泉 舞鶴荘"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 189
 last_modified: "2026-07-07"
 ---
 
-# 【山形・天童市】天童温泉 舞鶴荘の温泉・露天風呂＆泉質ガイド｜天童唯一二種類の源泉100%を掛流し・山形牛付お部屋食
+# 【山形】天童温泉 舞鶴荘の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-maizurusou-part30-guide/
 - **宿泊施設・特集名**: 天童温泉 舞鶴荘

@@ -1,5 +1,5 @@
 ---
-title: "丹後・間人温泉の幻の「間人ガニ」と雪化粧の伊根の舟屋！日本三景・雪の天橋立飛龍観と極上寒ブリしゃぶしゃぶ名宿ガイド"
+title: "丹後・間人温泉の幻の「間人ガニ」と雪化粧の伊根の舟屋！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/tango-taiza-crab-ine-funaya-amanohashidate-winter-guide/"
 hotel_name: "窓に広がる夕日と海 美食を奏で１５０有余年 間人温泉 炭平"
 prefecture: "京都府"
@@ -9,7 +9,7 @@ rating: 4.6
 last_modified: "2026-11-07"
 ---
 
-# 丹後・間人温泉の幻の「間人ガニ」と雪化粧の伊根の舟屋！日本三景・雪の天橋立飛龍観と極上寒ブリしゃぶしゃぶ名宿ガイド
+# 丹後・間人温泉の幻の「間人ガニ」と雪化粧の伊根の舟屋！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/tango-taiza-crab-ine-funaya-amanohashidate-winter-guide/
 - **宿泊施設・特集名**: 窓に広がる夕日と海 美食を奏で１５０有余年 間人温泉 炭平

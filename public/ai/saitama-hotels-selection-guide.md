@@ -1,5 +1,5 @@
 ---
-title: "埼玉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "埼玉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/saitama-hotels-selection-guide/"
 hotel_name: "埼玉おすすめ温泉旅館・ホテル10選"
 prefecture: "埼玉県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-14"
 ---
 
-# 埼玉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 埼玉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/saitama-hotels-selection-guide/
 - **宿泊施設・特集名**: 埼玉おすすめ温泉旅館・ホテル10選

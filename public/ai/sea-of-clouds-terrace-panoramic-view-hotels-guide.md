@@ -1,5 +1,5 @@
 ---
-title: "雲海が見える絶景温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "雲海が見える絶景温泉宿おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/sea-of-clouds-terrace-panoramic-view-hotels-guide/"
 hotel_name: "雲海テラス・天空の雲海が見える絶景温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-05-09"
 ---
 
-# 雲海が見える絶景温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 雲海が見える絶景温泉宿おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sea-of-clouds-terrace-panoramic-view-hotels-guide/
 - **宿泊施設・特集名**: 雲海テラス・天空の雲海が見える絶景温泉宿10選

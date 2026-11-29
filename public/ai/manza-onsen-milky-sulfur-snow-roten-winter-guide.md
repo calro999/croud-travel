@@ -1,5 +1,5 @@
 ---
-title: "万座温泉の標高1800m白銀乳白色秘湯と日本一の濃厚硫黄泉！満天の冬星空・パウダースノー雪見大露天風呂名宿ガイド"
+title: "万座温泉の標高1800m白銀乳白色秘湯と日本一の濃厚硫黄泉！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/manza-onsen-milky-sulfur-snow-roten-winter-guide/"
 hotel_name: "万座温泉 万座亭"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 941
 last_modified: "2026-05-17"
 ---
 
-# 万座温泉の標高1800m白銀乳白色秘湯と日本一の濃厚硫黄泉！満天の冬星空・パウダースノー雪見大露天風呂名宿ガイド
+# 万座温泉の標高1800m白銀乳白色秘湯と日本一の濃厚硫黄泉！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/manza-onsen-milky-sulfur-snow-roten-winter-guide/
 - **宿泊施設・特集名**: 万座温泉 万座亭

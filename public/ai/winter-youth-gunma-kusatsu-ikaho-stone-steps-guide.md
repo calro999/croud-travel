@@ -1,5 +1,5 @@
 ---
-title: "冬休みの群馬・伊香保温泉365段石段街＆水沢うどん！学生友達旅で射的レトロ街歩きと黄金の湯を楽しむ名宿5選"
+title: "冬休みの群馬・伊香保温泉365段石段街＆水沢うどん！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-gunma-kusatsu-ikaho-stone-steps-guide/"
 hotel_name: "群馬 伊香保温泉 石段街レトロ散策＆水沢うどん友達旅名宿5選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 2033
 last_modified: "2026-10-29"
 ---
 
-# 冬休みの群馬・伊香保温泉365段石段街＆水沢うどん！学生友達旅で射的レトロ街歩きと黄金の湯を楽しむ名宿5選
+# 冬休みの群馬・伊香保温泉365段石段街＆水沢うどん！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-gunma-kusatsu-ikaho-stone-steps-guide/
 - **宿泊施設・特集名**: 群馬 伊香保温泉 石段街レトロ散策＆水沢うどん友達旅名宿5選

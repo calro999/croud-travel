@@ -1,5 +1,5 @@
 ---
-title: "【下呂温泉 旅館・ホテルおすすめランキング10選】水明館・湯之島館・小川屋など日本三名泉の絶景露天＆飛騨牛会席宿（2026秋冬最新）"
+title: "【下呂温泉おすすめ宿10選】名泉の絶景露天風呂と飛騨牛会席を味わう旅"
 url: "https://croud-travel.pages.dev/posts/autumn-gifu-gero-10selection/"
 hotel_name: "下呂温泉おすすめ人気旅館・ホテル10選"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 6345
 last_modified: "2026-06-28"
 ---
 
-# 【下呂温泉 旅館・ホテルおすすめランキング10選】水明館・湯之島館・小川屋など日本三名泉の絶景露天＆飛騨牛会席宿（2026秋冬最新）
+# 【下呂温泉おすすめ宿10選】名泉の絶景露天風呂と飛騨牛会席を味わう旅
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-gifu-gero-10selection/
 - **宿泊施設・特集名**: 下呂温泉おすすめ人気旅館・ホテル10選

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの神戸・六甲山スノーパーク子連れ旅！雪遊び＆神戸アンパンマンミュージアム・ハーバーランド夜景を満喫する名宿5選"
+title: "神戸・六甲山スノーパーク冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-hyogo-kobe-rokko-snow-harbor-guide/"
 hotel_name: "兵庫 神戸 六甲山スノー＆アンパンマンミュージアム 子連れ名宿5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 7334
 last_modified: "2026-10-27"
 ---
 
-# 冬休みの神戸・六甲山スノーパーク子連れ旅！雪遊び＆神戸アンパンマンミュージアム・ハーバーランド夜景を満喫する名宿5選
+# 神戸・六甲山スノーパーク冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-hyogo-kobe-rokko-snow-harbor-guide/
 - **宿泊施設・特集名**: 兵庫 神戸 六甲山スノー＆アンパンマンミュージアム 子連れ名宿5選

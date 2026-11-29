@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 湯の香 松の湯の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【山形・天童市】天童温泉 湯の香 松の湯の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/tendo-matsunoyu-guide/"
 hotel_name: "天童温泉 湯の香 松の湯"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 189
 last_modified: "2026-04-03"
 ---
 
-# 【山形・天童市】天童温泉 湯の香 松の湯の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【山形・天童市】天童温泉 湯の香 松の湯の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-matsunoyu-guide/
 - **宿泊施設・特集名**: 天童温泉 湯の香 松の湯

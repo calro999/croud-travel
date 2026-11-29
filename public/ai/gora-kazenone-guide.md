@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】強羅温泉 強羅 風の音に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【神奈川】強羅温泉 強羅 風の音宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/gora-kazenone-guide/"
 hotel_name: "強羅温泉 強羅 風の音"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 515
 last_modified: "2026-03-30"
 ---
 
-# 【神奈川・足柄下】強羅温泉 強羅 風の音に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【神奈川】強羅温泉 強羅 風の音宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/gora-kazenone-guide/
 - **宿泊施設・特集名**: 強羅温泉 強羅 風の音

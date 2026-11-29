@@ -1,5 +1,5 @@
 ---
-title: "pH8.5以上アルカリ性単純温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "pH8.5以上アルカリ性単純温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/alkaline-simple-beauty-hot-spring-hotels-guide/"
 hotel_name: "アルカリ性単純温泉・pH8.5以上美肌宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-05-07"
 ---
 
-# pH8.5以上アルカリ性単純温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# pH8.5以上アルカリ性単純温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/alkaline-simple-beauty-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: アルカリ性単純温泉・pH8.5以上美肌宿おすすめ10選

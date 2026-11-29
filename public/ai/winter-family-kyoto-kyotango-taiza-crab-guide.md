@@ -1,5 +1,5 @@
 ---
-title: "冬休み解禁！京都丹後・天橋立の間人ガニ家族旅！日本三景天橋立の雪景色と幻の間人ガニ・美肌天然温泉名宿5選"
+title: "【冬休みの京都丹後】天橋立の雪景色と幻の間人ガニを味わう美肌温泉名宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-kyoto-kyotango-taiza-crab-guide/"
 hotel_name: "京都 丹後・天橋立 間人ガニ＆日本三景 子連れ名宿5選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-29"
 ---
 
-# 冬休み解禁！京都丹後・天橋立の間人ガニ家族旅！日本三景天橋立の雪景色と幻の間人ガニ・美肌天然温泉名宿5選
+# 【冬休みの京都丹後】天橋立の雪景色と幻の間人ガニを味わう美肌温泉名宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-kyoto-kyotango-taiza-crab-guide/
 - **宿泊施設・特集名**: 京都 丹後・天橋立 間人ガニ＆日本三景 子連れ名宿5選

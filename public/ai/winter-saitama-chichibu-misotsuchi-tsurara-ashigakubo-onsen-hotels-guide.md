@@ -1,5 +1,5 @@
 ---
-title: "【埼玉・奥秩父】三十槌の氷柱＆あしがくぼの氷柱2027完全攻略！荒川源流の巨大天然氷瀑ライトアップと秩父七湯・名物豚みそ丼を堪能する極上温泉宿5選"
+title: "埼玉の三十槌の氷柱！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-saitama-chichibu-misotsuchi-tsurara-ashigakubo-onsen-hotels-guide/"
 hotel_name: "秩父七湯『御代の湯』 新木鉱泉旅館・ちちぶ温泉 はなのや ほか"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 2189
 last_modified: "2026-10-27"
 ---
 
-# 【埼玉・奥秩父】三十槌の氷柱＆あしがくぼの氷柱2027完全攻略！荒川源流の巨大天然氷瀑ライトアップと秩父七湯・名物豚みそ丼を堪能する極上温泉宿5選
+# 埼玉の三十槌の氷柱！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-saitama-chichibu-misotsuchi-tsurara-ashigakubo-onsen-hotels-guide/
 - **宿泊施設・特集名**: 秩父七湯『御代の湯』 新木鉱泉旅館・ちちぶ温泉 はなのや ほか

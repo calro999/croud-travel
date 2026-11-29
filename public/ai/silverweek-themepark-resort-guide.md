@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027冬イベント＆イルミネーション】ディズニー・USJ・ナガシマ至近のオフィシャル＆温泉ホテル6選"
+title: "【冬のテーマパーク旅】ディズニー・USJ至近のオフィシャル＆温泉ホテル6選"
 url: "https://croud-travel.pages.dev/posts/silverweek-themepark-resort-guide/"
 hotel_name: "ディズニークリスマス＆年末年始、USJ冬パレード、なばなの里イルミネーションに直結・至近の快適リゾートホテル"
 prefecture: "千葉県・大阪府・三重県"
@@ -10,7 +10,7 @@ review_count: 10986
 last_modified: "2026-11-15"
 ---
 
-# 【2026-2027冬イベント＆イルミネーション】ディズニー・USJ・ナガシマ至近のオフィシャル＆温泉ホテル6選
+# 【冬のテーマパーク旅】ディズニー・USJ至近のオフィシャル＆温泉ホテル6選
 
 - **URL**: https://croud-travel.pages.dev/posts/silverweek-themepark-resort-guide/
 - **宿泊施設・特集名**: ディズニークリスマス＆年末年始、USJ冬パレード、なばなの里イルミネーションに直結・至近の快適リゾートホテル

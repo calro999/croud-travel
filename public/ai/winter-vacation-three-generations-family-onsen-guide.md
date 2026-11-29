@@ -1,5 +1,5 @@
 ---
-title: "祖父母・親・孫の三世代で楽しむ冬休み温泉旅行！移動負担ゼロ・バリアフリー・個室料亭の老舗名湯旅館5選"
+title: "祖父母・親・孫の三世代で楽しむ冬休み温泉旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/"
 hotel_name: "鬼怒川温泉　あさや・有馬温泉　兵衛向陽閣・道後温泉　ふなや・登別温泉　第一滝本館・加賀屋グループ　料理旅館　金沢茶屋"
 prefecture: "栃木県・兵庫県・愛媛県・北海道"
@@ -9,7 +9,7 @@ rating: 4.65
 last_modified: "2026-11-27"
 ---
 
-# 祖父母・親・孫の三世代で楽しむ冬休み温泉旅行！移動負担ゼロ・バリアフリー・個室料亭の老舗名湯旅館5選
+# 祖父母・親・孫の三世代で楽しむ冬休み温泉旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/
 - **宿泊施設・特集名**: 鬼怒川温泉　あさや・有馬温泉　兵衛向陽閣・道後温泉　ふなや・登別温泉　第一滝本館・加賀屋グループ　料理旅館　金沢茶屋

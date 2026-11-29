@@ -1,5 +1,5 @@
 ---
-title: "兼六園の雪吊りと旬の香箱ガニ（せいこがに）解禁！冬の金沢・加賀温泉郷で極上カニ尽くしと名湯を堪能する大人の湯宿ガイド"
+title: "兼六園の雪吊りと旬の香箱ガニ（せいこがに）解禁！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/kenrokuen-yukitsuri-kanazawa-koubakogani-kaga-onsen-guide/"
 hotel_name: "山中温泉 白鷺湯たわらや"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 993
 last_modified: "2026-09-13"
 ---
 
-# 兼六園の雪吊りと旬の香箱ガニ（せいこがに）解禁！冬の金沢・加賀温泉郷で極上カニ尽くしと名湯を堪能する大人の湯宿ガイド
+# 兼六園の雪吊りと旬の香箱ガニ（せいこがに）解禁！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kenrokuen-yukitsuri-kanazawa-koubakogani-kaga-onsen-guide/
 - **宿泊施設・特集名**: 山中温泉 白鷺湯たわらや

@@ -1,5 +1,5 @@
 ---
-title: "【宮城・刈田】温泉山荘だいこんの花の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【宮城】温泉山荘だいこんの花の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/daikonno-hana-guide/"
 hotel_name: "温泉山荘だいこんの花"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 186
 last_modified: "2026-04-18"
 ---
 
-# 【宮城・刈田】温泉山荘だいこんの花の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【宮城】温泉山荘だいこんの花の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/daikonno-hana-guide/
 - **宿泊施設・特集名**: 温泉山荘だいこんの花

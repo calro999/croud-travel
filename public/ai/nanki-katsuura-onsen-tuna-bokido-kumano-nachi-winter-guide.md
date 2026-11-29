@@ -1,5 +1,5 @@
 ---
-title: "南紀勝浦温泉の冬本番生マグロ会席と洞窟露天風呂・忘帰洞！世界遺産熊野那智大社新春開運初詣を巡る名宿ガイド"
+title: "南紀勝浦温泉の冬本番生マグロ会席と洞窟露天風呂・忘帰洞！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/nanki-katsuura-onsen-tuna-bokido-kumano-nachi-winter-guide/"
 hotel_name: "南紀勝浦温泉 くつろぎの宿 料理旅館 万清楼"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 6478
 last_modified: "2026-11-20"
 ---
 
-# 南紀勝浦温泉の冬本番生マグロ会席と洞窟露天風呂・忘帰洞！世界遺産熊野那智大社新春開運初詣を巡る名宿ガイド
+# 南紀勝浦温泉の冬本番生マグロ会席と洞窟露天風呂・忘帰洞！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/nanki-katsuura-onsen-tuna-bokido-kumano-nachi-winter-guide/
 - **宿泊施設・特集名**: 南紀勝浦温泉 くつろぎの宿 料理旅館 万清楼

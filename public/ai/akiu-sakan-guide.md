@@ -1,5 +1,5 @@
 ---
-title: "【宮城】秋保温泉 伝承の宿 佐かんの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【宮城】秋保温泉 伝承の宿 佐かんの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/akiu-sakan-guide/"
 hotel_name: "秋保温泉 伝承の宿 佐かん"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 2138
 last_modified: "2026-09-02"
 ---
 
-# 【宮城】秋保温泉 伝承の宿 佐かんの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【宮城】秋保温泉 伝承の宿 佐かんの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/akiu-sakan-guide/
 - **宿泊施設・特集名**: 秋保温泉 伝承の宿 佐かん

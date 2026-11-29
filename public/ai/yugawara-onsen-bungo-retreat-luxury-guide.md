@@ -1,5 +1,5 @@
 ---
-title: "神奈川・湯河原温泉：文豪が愛した名湯の隠れ宿6選！プライベート貸切露天と相模湾地魚会席｜失敗しないおすすめ宿ガイド"
+title: "神奈川・湯河原温泉：文豪が愛した名湯の隠れ宿6選！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/yugawara-onsen-bungo-retreat-luxury-guide/"
 hotel_name: "湯河原温泉 島崎藤村ゆかりの宿 伊藤屋"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 611
 last_modified: "2026-04-28"
 ---
 
-# 神奈川・湯河原温泉：文豪が愛した名湯の隠れ宿6選！プライベート貸切露天と相模湾地魚会席｜失敗しないおすすめ宿ガイド
+# 神奈川・湯河原温泉：文豪が愛した名湯の隠れ宿6選！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/yugawara-onsen-bungo-retreat-luxury-guide/
 - **宿泊施設・特集名**: 湯河原温泉 島崎藤村ゆかりの宿 伊藤屋

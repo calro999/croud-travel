@@ -1,5 +1,5 @@
 ---
-title: "【埼玉・秩父市】秩父七湯『御代の湯』 新木鉱泉旅館に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【埼玉】秩父七湯『御代の湯』宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/autumn-kanto-chichibu-soba-guide/"
 hotel_name: "秩父七湯『御代の湯』 新木鉱泉旅館"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 2178
 last_modified: "2026-01-16"
 ---
 
-# 【埼玉・秩父市】秩父七湯『御代の湯』 新木鉱泉旅館に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【埼玉】秩父七湯『御代の湯』宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kanto-chichibu-soba-guide/
 - **宿泊施設・特集名**: 秩父七湯『御代の湯』 新木鉱泉旅館

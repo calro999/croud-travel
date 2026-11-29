@@ -1,5 +1,5 @@
 ---
-title: "【北海道・釧路市】あかん遊久の里鶴雅のカップル・記念日ステイ｜阿寒のおもてなしをさらに深めて・日本の旅館文化を継承するおもと客室・露天風呂"
+title: "【北海道】あかん遊久の里鶴雅記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/akan-roten-yado-guide/"
 hotel_name: "あかん遊久の里鶴雅"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1917
 last_modified: "2026-04-05"
 ---
 
-# 【北海道・釧路市】あかん遊久の里鶴雅のカップル・記念日ステイ｜阿寒のおもてなしをさらに深めて・日本の旅館文化を継承するおもと客室・露天風呂
+# 【北海道】あかん遊久の里鶴雅記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/akan-roten-yado-guide/
 - **宿泊施設・特集名**: あかん遊久の里鶴雅

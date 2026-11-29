@@ -1,5 +1,5 @@
 ---
-title: "島根おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "島根おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/shimane-hotels-selection-guide/"
 hotel_name: "島根観光おすすめ温泉旅館・ホテル特集"
 prefecture: "島根県"
@@ -9,7 +9,7 @@ rating: 4.15
 last_modified: "2026-06-30"
 ---
 
-# 島根おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 島根おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shimane-hotels-selection-guide/
 - **宿泊施設・特集名**: 島根観光おすすめ温泉旅館・ホテル特集

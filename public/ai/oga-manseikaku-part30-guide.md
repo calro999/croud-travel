@@ -1,5 +1,5 @@
 ---
-title: "【秋田・男鹿市】男鹿温泉 男鹿萬盛閣の温泉・露天風呂＆泉質ガイド｜２１年連続入賞"
+title: "【秋田】男鹿温泉 男鹿萬盛閣の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/oga-manseikaku-part30-guide/"
 hotel_name: "男鹿温泉 男鹿萬盛閣"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 491
 last_modified: "2026-05-29"
 ---
 
-# 【秋田・男鹿市】男鹿温泉 男鹿萬盛閣の温泉・露天風呂＆泉質ガイド｜２１年連続入賞
+# 【秋田】男鹿温泉 男鹿萬盛閣の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-manseikaku-part30-guide/
 - **宿泊施設・特集名**: 男鹿温泉 男鹿萬盛閣

@@ -1,5 +1,5 @@
 ---
-title: "【秋田】フォレストリゾート山の手ホテルの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【秋田】フォレストリゾート山の手ホテルの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/akita-famous-kiritanpo-hinai-sake-hotels-guide/"
 hotel_name: "フォレストリゾート山の手ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 121
 last_modified: "2026-04-16"
 ---
 
-# 【秋田】フォレストリゾート山の手ホテルの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【秋田】フォレストリゾート山の手ホテルの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/akita-famous-kiritanpo-hinai-sake-hotels-guide/
 - **宿泊施設・特集名**: フォレストリゾート山の手ホテル

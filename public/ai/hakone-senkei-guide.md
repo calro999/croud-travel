@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】箱根湯本温泉 ホテル仙景の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【神奈川】箱根湯本温泉 ホテル仙景の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/hakone-senkei-guide/"
 hotel_name: "箱根湯本温泉 ホテル仙景"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 405
 last_modified: "2026-08-17"
 ---
 
-# 【神奈川・足柄下】箱根湯本温泉 ホテル仙景の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【神奈川】箱根湯本温泉 ホテル仙景の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-senkei-guide/
 - **宿泊施設・特集名**: 箱根湯本温泉 ホテル仙景

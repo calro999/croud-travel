@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】楽天トラベル「能登・北陸応援クーポン」活用ガイド｜和倉・加賀・輪島の対象温泉宿＆割引予約術"
+title: "【2026最新】楽天トラベル「能登・北陸応援クーポン」活用ガイド"
 url: "https://croud-travel.pages.dev/posts/noto-offers-coupon/"
 hotel_name: "楽天トラベル「能登応援クーポン」特設会場"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 188
 last_modified: "2026-04-22"
 ---
 
-# 【2026最新】楽天トラベル「能登・北陸応援クーポン」活用ガイド｜和倉・加賀・輪島の対象温泉宿＆割引予約術
+# 【2026最新】楽天トラベル「能登・北陸応援クーポン」活用ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/noto-offers-coupon/
 - **宿泊施設・特集名**: 楽天トラベル「能登応援クーポン」特設会場

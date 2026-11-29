@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の南房総・鴨川館】太平洋の一望絶景インフィニティ温泉と勝浦タンタンメン！伊勢海老・鮑を味わう秋の海辺リゾート宿5選（2026年）"
+title: "南房総の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-chiba-kamogawa-katsuura-sea-view-onsen-guide/"
 hotel_name: "南房総 鴨川館＆太平洋絶景オーシャンビュー宿5選"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 1496
 last_modified: "2026-10-18"
 ---
 
-# 【10月-11月の南房総・鴨川館】太平洋の一望絶景インフィニティ温泉と勝浦タンタンメン！伊勢海老・鮑を味わう秋の海辺リゾート宿5選（2026年）
+# 南房総の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-chiba-kamogawa-katsuura-sea-view-onsen-guide/
 - **宿泊施設・特集名**: 南房総 鴨川館＆太平洋絶景オーシャンビュー宿5選

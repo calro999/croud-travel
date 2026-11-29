@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の大分・別府由布院】金鱗湖の朝霧紅葉と別府八湯の湯煙！豊後牛と関アジ関サバに舌鼓を打つ名湯旅館5選（2026年）"
+title: "大分の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-oita-beppu-yufuin-kinrinko-momiji-guide/"
 hotel_name: "大分 別府八湯＆由布院金鱗湖朝霧紅葉宿5選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 173
 last_modified: "2026-10-17"
 ---
 
-# 【10月-11月の大分・別府由布院】金鱗湖の朝霧紅葉と別府八湯の湯煙！豊後牛と関アジ関サバに舌鼓を打つ名湯旅館5選（2026年）
+# 大分の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-oita-beppu-yufuin-kinrinko-momiji-guide/
 - **宿泊施設・特集名**: 大分 別府八湯＆由布院金鱗湖朝霧紅葉宿5選

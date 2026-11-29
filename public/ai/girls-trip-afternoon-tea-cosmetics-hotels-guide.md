@@ -1,5 +1,5 @@
 ---
-title: "女子旅・ご褒美ステイにおすすめのホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "女子旅・ご褒美ステイにおすすめのホテル10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/girls-trip-afternoon-tea-cosmetics-hotels-guide/"
 hotel_name: "女子旅・ご褒美ホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-03-24"
 ---
 
-# 女子旅・ご褒美ステイにおすすめのホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 女子旅・ご褒美ステイにおすすめのホテル10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/girls-trip-afternoon-tea-cosmetics-hotels-guide/
 - **宿泊施設・特集名**: 女子旅・ご褒美ホテルおすすめ10選

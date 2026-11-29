@@ -1,5 +1,5 @@
 ---
-title: "【熊本】マイホテル 竜宮の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【熊本】マイホテル 竜宮の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/amakusa-hotel-ryugu-guide/"
 hotel_name: "マイホテル 竜宮"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 767
 last_modified: "2026-09-16"
 ---
 
-# 【熊本】マイホテル 竜宮の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【熊本】マイホテル 竜宮の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/amakusa-hotel-ryugu-guide/
 - **宿泊施設・特集名**: マイホテル 竜宮

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの世界遺産宮島厳島神社＆広島お好み焼き学生旅行！揚げもみじ食べ歩きと宮島コーラルホテル名宿5選"
+title: "冬休みの世界遺産宮島厳島神社＆広島お好み焼き学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-hiroshima-miyajima-oyster-coral-guide/"
 hotel_name: "広島 宮島・宮島口 厳島神社大鳥居＆宮島コーラルホテル 学生コスパ名宿5選"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 360
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの世界遺産宮島厳島神社＆広島お好み焼き学生旅行！揚げもみじ食べ歩きと宮島コーラルホテル名宿5選
+# 冬休みの世界遺産宮島厳島神社＆広島お好み焼き学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-hiroshima-miyajima-oyster-coral-guide/
 - **宿泊施設・特集名**: 広島 宮島・宮島口 厳島神社大鳥居＆宮島コーラルホテル 学生コスパ名宿5選

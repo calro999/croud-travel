@@ -1,5 +1,5 @@
 ---
-title: "冬休みのナガシマスパーランド絶叫マシン＆なばなの里イルミネーション学生旅行！国内最大級光のトンネル名宿5選"
+title: "冬休みのナガシマスパーランド絶叫マシン＆なばなの里イルミネーション学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-mie-nagashima-spaland-illumination-guide/"
 hotel_name: "三重 桑名 ナガシマスパーランド絶叫＆なばなの里イルミ 学生映え名宿5選"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-11-20"
 ---
 
-# 冬休みのナガシマスパーランド絶叫マシン＆なばなの里イルミネーション学生旅行！国内最大級光のトンネル名宿5選
+# 冬休みのナガシマスパーランド絶叫マシン＆なばなの里イルミネーション学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-mie-nagashima-spaland-illumination-guide/
 - **宿泊施設・特集名**: 三重 桑名 ナガシマスパーランド絶叫＆なばなの里イルミ 学生映え名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【島根・松江市】玉造温泉 佳翠苑 皆美に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【島根】玉造温泉 佳翠苑 皆美宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/autumn-chugoku-matsutake-shimane-guide/"
 hotel_name: "玉造温泉 佳翠苑 皆美"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 1510
 last_modified: "2026-08-25"
 ---
 
-# 【島根・松江市】玉造温泉 佳翠苑 皆美に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【島根】玉造温泉 佳翠苑 皆美宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-chugoku-matsutake-shimane-guide/
 - **宿泊施設・特集名**: 玉造温泉 佳翠苑 皆美

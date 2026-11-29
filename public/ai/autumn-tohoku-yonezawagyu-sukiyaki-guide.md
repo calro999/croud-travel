@@ -1,5 +1,5 @@
 ---
-title: "【山形・米沢市】湯の沢温泉 時の宿すみれに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【山形】湯の沢温泉 時の宿すみれ宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/autumn-tohoku-yonezawagyu-sukiyaki-guide/"
 hotel_name: "湯の沢温泉 時の宿すみれ"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 134
 last_modified: "2026-02-03"
 ---
 
-# 【山形・米沢市】湯の沢温泉 時の宿すみれに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【山形】湯の沢温泉 時の宿すみれ宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tohoku-yonezawagyu-sukiyaki-guide/
 - **宿泊施設・特集名**: 湯の沢温泉 時の宿すみれ

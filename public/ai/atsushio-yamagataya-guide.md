@@ -1,5 +1,5 @@
 ---
-title: "【福島・喜多方市】創作料理が自慢の宿 会津 喜多方 熱塩温泉 山形屋の温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド"
+title: "【福島】創作料理が自慢の宿の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/atsushio-yamagataya-guide/"
 hotel_name: "創作料理が自慢の宿 会津 喜多方 熱塩温泉 山形屋"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 627
 last_modified: "2026-03-03"
 ---
 
-# 【福島・喜多方市】創作料理が自慢の宿 会津 喜多方 熱塩温泉 山形屋の温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド
+# 【福島】創作料理が自慢の宿の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/atsushio-yamagataya-guide/
 - **宿泊施設・特集名**: 創作料理が自慢の宿 会津 喜多方 熱塩温泉 山形屋

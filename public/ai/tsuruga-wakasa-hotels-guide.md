@@ -1,5 +1,5 @@
 ---
-title: "敦賀・若狭おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "敦賀・若狭おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/tsuruga-wakasa-hotels-guide/"
 hotel_name: "敦賀・若狭・三方五湖おすすめ宿・ホテル10選"
 prefecture: "福井県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-30"
 ---
 
-# 敦賀・若狭おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 敦賀・若狭おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tsuruga-wakasa-hotels-guide/
 - **宿泊施設・特集名**: 敦賀・若狭・三方五湖おすすめ宿・ホテル10選

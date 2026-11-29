@@ -1,5 +1,5 @@
 ---
-title: "【山形】あつみ温泉 万国屋の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【山形】あつみ温泉 万国屋の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/atsumi-bankokuya-guide/"
 hotel_name: "あつみ温泉 万国屋"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 165
 last_modified: "2026-10-01"
 ---
 
-# 【山形】あつみ温泉 万国屋の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【山形】あつみ温泉 万国屋の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/atsumi-bankokuya-guide/
 - **宿泊施設・特集名**: あつみ温泉 万国屋

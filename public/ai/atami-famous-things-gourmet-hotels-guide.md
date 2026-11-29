@@ -1,5 +1,5 @@
 ---
-title: "【静岡】伊豆高原温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【静岡】伊豆高原温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/atami-famous-things-gourmet-hotels-guide/"
 hotel_name: "伊豆高原温泉 客室露天風呂付リゾートホテル コルテラルゴ伊豆高原"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 402
 last_modified: "2026-06-21"
 ---
 
-# 【静岡】伊豆高原温泉の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【静岡】伊豆高原温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/atami-famous-things-gourmet-hotels-guide/
 - **宿泊施設・特集名**: 伊豆高原温泉 客室露天風呂付リゾートホテル コルテラルゴ伊豆高原

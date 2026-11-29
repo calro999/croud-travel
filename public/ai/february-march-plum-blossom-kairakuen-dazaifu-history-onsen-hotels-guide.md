@@ -1,5 +1,5 @@
 ---
-title: "【2027年2月・3月】水戸偕楽園の梅まつり・金沢兼六園・太宰府天満宮の飛梅！早春の香り漂う日本名園と名湯・あんこう鍋＆加賀会席の名宿6選"
+title: "【2027年2月・3月】水戸偕楽園の梅まつり・金沢兼六園・太宰府天満宮の飛梅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/february-march-plum-blossom-kairakuen-dazaifu-history-onsen-hotels-guide/"
 hotel_name: "大洗ホテルＡＮＮＥＸ魚来・水戸プラザホテル・加賀屋グループ　料理旅館 ほか"
 prefecture: "茨城県"
@@ -9,7 +9,7 @@ rating: 4.59
 last_modified: "2026-11-20"
 ---
 
-# 【2027年2月・3月】水戸偕楽園の梅まつり・金沢兼六園・太宰府天満宮の飛梅！早春の香り漂う日本名園と名湯・あんこう鍋＆加賀会席の名宿6選
+# 【2027年2月・3月】水戸偕楽園の梅まつり・金沢兼六園・太宰府天満宮の飛梅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/february-march-plum-blossom-kairakuen-dazaifu-history-onsen-hotels-guide/
 - **宿泊施設・特集名**: 大洗ホテルＡＮＮＥＸ魚来・水戸プラザホテル・加賀屋グループ　料理旅館 ほか

@@ -1,5 +1,5 @@
 ---
-title: "【三重・・四日市】湯の山温泉 ホテルウェルネス鈴鹿路の温泉・露天風呂＆泉質ガイド｜楽天トラベルアワード連続受賞・旬の味覚と絶景露天風呂を満喫"
+title: "【三重】湯の山温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/yunoyama-wellness-suzukaji-guide/"
 hotel_name: "湯の山温泉 ホテルウェルネス鈴鹿路"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 1323
 last_modified: "2026-09-23"
 ---
 
-# 【三重・・四日市】湯の山温泉 ホテルウェルネス鈴鹿路の温泉・露天風呂＆泉質ガイド｜楽天トラベルアワード連続受賞・旬の味覚と絶景露天風呂を満喫
+# 【三重】湯の山温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-wellness-suzukaji-guide/
 - **宿泊施設・特集名**: 湯の山温泉 ホテルウェルネス鈴鹿路

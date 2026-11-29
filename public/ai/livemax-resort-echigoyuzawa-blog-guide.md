@@ -1,5 +1,5 @@
 ---
-title: "【新潟・南魚沼】リブマックスリゾート越後湯沢の温泉・露天風呂＆泉質ガイド｜越後の自然に抱かれるリゾートホテル"
+title: "【新潟】リブマックスリゾート越後湯沢の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/livemax-resort-echigoyuzawa-blog-guide/"
 hotel_name: "リブマックスリゾート越後湯沢"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 31
 last_modified: "2026-06-20"
 ---
 
-# 【新潟・南魚沼】リブマックスリゾート越後湯沢の温泉・露天風呂＆泉質ガイド｜越後の自然に抱かれるリゾートホテル
+# 【新潟】リブマックスリゾート越後湯沢の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/livemax-resort-echigoyuzawa-blog-guide/
 - **宿泊施設・特集名**: リブマックスリゾート越後湯沢

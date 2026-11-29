@@ -1,5 +1,5 @@
 ---
-title: "【北海道・函館市】センチュリーマリーナ函館の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【北海道】センチュリーマリーナ函館の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-hakodate-seafood-guide/"
 hotel_name: "センチュリーマリーナ函館"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 4064
 last_modified: "2026-09-04"
 ---
 
-# 【北海道・函館市】センチュリーマリーナ函館の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【北海道】センチュリーマリーナ函館の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-hakodate-seafood-guide/
 - **宿泊施設・特集名**: センチュリーマリーナ函館

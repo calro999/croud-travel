@@ -1,5 +1,5 @@
 ---
-title: "別府温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "別府温泉郷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/november-oita-beppu-10selection/"
 hotel_name: "別府温泉郷おすすめ温泉宿10選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 13024
 last_modified: "2026-10-24"
 ---
 
-# 別府温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 別府温泉郷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-oita-beppu-10selection/
 - **宿泊施設・特集名**: 別府温泉郷おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【沖縄】シェラトン沖縄サンマリーナリゾートの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【沖縄】シェラトン沖縄サンマリーナリゾートの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/sheraton-okinawa-sunmarina-resort-guide/"
 hotel_name: "シェラトン沖縄サンマリーナリゾート"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 808
 last_modified: "2026-01-23"
 ---
 
-# 【沖縄】シェラトン沖縄サンマリーナリゾートの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【沖縄】シェラトン沖縄サンマリーナリゾートの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/sheraton-okinawa-sunmarina-resort-guide/
 - **宿泊施設・特集名**: シェラトン沖縄サンマリーナリゾート

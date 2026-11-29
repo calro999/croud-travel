@@ -1,5 +1,5 @@
 ---
-title: "伊東・一碧湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "伊東・一碧湖おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/november-shizuoka-ito-10selection/"
 hotel_name: "伊東・一碧湖おすすめ温泉宿10選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 58
 last_modified: "2026-10-15"
 ---
 
-# 伊東・一碧湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 伊東・一碧湖おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-shizuoka-ito-10selection/
 - **宿泊施設・特集名**: 伊東・一碧湖おすすめ温泉宿10選

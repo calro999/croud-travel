@@ -1,5 +1,5 @@
 ---
-title: "富山湾・氷見の寒ブリ：脂がのった極上ブリしゃぶ＆刺身を堪能！冬の北陸・海鮮自慢の温泉宿｜失敗しないおすすめ宿ガイド"
+title: "富山湾・氷見の寒ブリ：脂がのった極上ブリしゃぶ＆刺身を堪能！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-kanburi-yellowtail-shabu-onsen-hotels-guide/"
 hotel_name: "富山湾の冬の王者「寒ブリ」。富山湾越しに立山連峰を望む絶景露天風呂と、とろける寒ブリ三昧の至福"
 prefecture: "富山県・石川県"
@@ -10,7 +10,7 @@ review_count: 1180
 last_modified: "2026-11-04"
 ---
 
-# 富山湾・氷見の寒ブリ：脂がのった極上ブリしゃぶ＆刺身を堪能！冬の北陸・海鮮自慢の温泉宿｜失敗しないおすすめ宿ガイド
+# 富山湾・氷見の寒ブリ：脂がのった極上ブリしゃぶ＆刺身を堪能！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-kanburi-yellowtail-shabu-onsen-hotels-guide/
 - **宿泊施設・特集名**: 富山湾の冬の王者「寒ブリ」。富山湾越しに立山連峰を望む絶景露天風呂と、とろける寒ブリ三昧の至福

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの苗場プリンスホテル＆ドラゴンドラ家族旅行！小学生リフト無料とゲレンデ直結温泉名宿5選"
+title: "苗場プリンスホテル＆ドラゴンドラ冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-niigata-naeba-ski-snowboard-guide/"
 hotel_name: "新潟 苗場スキー場＆苗場プリンスホテル 子連れゲレンデ直結名宿5選"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-11-01"
 ---
 
-# 冬休みの苗場プリンスホテル＆ドラゴンドラ家族旅行！小学生リフト無料とゲレンデ直結温泉名宿5選
+# 苗場プリンスホテル＆ドラゴンドラ冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-niigata-naeba-ski-snowboard-guide/
 - **宿泊施設・特集名**: 新潟 苗場スキー場＆苗場プリンスホテル 子連れゲレンデ直結名宿5選

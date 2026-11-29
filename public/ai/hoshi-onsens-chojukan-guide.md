@@ -1,5 +1,5 @@
 ---
-title: "【群馬・利根】法師温泉 長寿館に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【群馬】法師温泉 長寿館宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/hoshi-onsens-chojukan-guide/"
 hotel_name: "法師温泉 長寿館"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 528
 last_modified: "2026-07-12"
 ---
 
-# 【群馬・利根】法師温泉 長寿館に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【群馬】法師温泉 長寿館宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/hoshi-onsens-chojukan-guide/
 - **宿泊施設・特集名**: 法師温泉 長寿館

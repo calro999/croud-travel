@@ -1,5 +1,5 @@
 ---
-title: "星空が綺麗に見えるおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "星空が綺麗に見えるおすすめホテル10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/starry-sky-night-tour-astronomy-hotels-guide/"
 hotel_name: "星空観賞・ナイトツアー宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-11"
 ---
 
-# 星空が綺麗に見えるおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 星空が綺麗に見えるおすすめホテル10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/starry-sky-night-tour-astronomy-hotels-guide/
 - **宿泊施設・特集名**: 星空観賞・ナイトツアー宿おすすめ10選

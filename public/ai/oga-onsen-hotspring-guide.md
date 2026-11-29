@@ -1,5 +1,5 @@
 ---
-title: "【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿ホテルの温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【秋田】男鹿温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/oga-onsen-hotspring-guide/"
 hotel_name: "男鹿温泉 湯けむりリゾート 男鹿ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 509
 last_modified: "2026-10-02"
 ---
 
-# 【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿ホテルの温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【秋田】男鹿温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-onsen-hotspring-guide/
 - **宿泊施設・特集名**: 男鹿温泉 湯けむりリゾート 男鹿ホテル

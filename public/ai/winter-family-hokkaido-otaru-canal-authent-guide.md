@@ -1,5 +1,5 @@
 ---
-title: "冬休みの小樽運河雪景色＆オーセントホテル小樽家族旅行！小樽水族館イトウ給餌＆豪華朝食バイキングと海鮮丼名宿5選"
+title: "小樽運河雪景色＆オーセントホテル小樽冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-hokkaido-otaru-canal-authent-guide/"
 hotel_name: "北海道 小樽 オーセントホテル朝食＆運河雪景色 子連れ名宿5選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 2145
 last_modified: "2026-11-02"
 ---
 
-# 冬休みの小樽運河雪景色＆オーセントホテル小樽家族旅行！小樽水族館イトウ給餌＆豪華朝食バイキングと海鮮丼名宿5選
+# 小樽運河雪景色＆オーセントホテル小樽冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-hokkaido-otaru-canal-authent-guide/
 - **宿泊施設・特集名**: 北海道 小樽 オーセントホテル朝食＆運河雪景色 子連れ名宿5選

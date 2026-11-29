@@ -1,5 +1,5 @@
 ---
-title: "混浴露天風呂が自慢の秘湯温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "混浴露天風呂が自慢の秘湯温泉宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/mixed-bath-secret-hotspring-pure-nature-hotels-guide/"
 hotel_name: "混浴露天風呂・本物の秘湯温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-04"
 ---
 
-# 混浴露天風呂が自慢の秘湯温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 混浴露天風呂が自慢の秘湯温泉宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/mixed-bath-secret-hotspring-pure-nature-hotels-guide/
 - **宿泊施設・特集名**: 混浴露天風呂・本物の秘湯温泉宿おすすめ10選

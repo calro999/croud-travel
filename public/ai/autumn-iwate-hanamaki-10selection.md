@@ -1,5 +1,5 @@
 ---
-title: "花巻温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "花巻温泉郷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-iwate-hanamaki-10selection/"
 hotel_name: "花巻温泉郷おすすめ温泉宿10選"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 2152
 last_modified: "2026-10-17"
 ---
 
-# 花巻温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 花巻温泉郷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-iwate-hanamaki-10selection/
 - **宿泊施設・特集名**: 花巻温泉郷おすすめ温泉宿10選

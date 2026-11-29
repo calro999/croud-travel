@@ -1,5 +1,5 @@
 ---
-title: "人吉・球磨おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "人吉・球磨おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kumamoto-hitoyoshi-10selection/"
 hotel_name: "人吉・球磨おすすめ温泉宿10選"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 115
 last_modified: "2026-05-25"
 ---
 
-# 人吉・球磨おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 人吉・球磨おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kumamoto-hitoyoshi-10selection/
 - **宿泊施設・特集名**: 人吉・球磨おすすめ温泉宿10選

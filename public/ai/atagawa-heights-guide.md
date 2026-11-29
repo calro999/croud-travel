@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】熱川温泉 熱川ハイツ（伊東園ホテルズ）に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【静岡】熱川温泉 熱川ハイツ宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/atagawa-heights-guide/"
 hotel_name: "熱川温泉 熱川ハイツ（伊東園ホテルズ）"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 497
 last_modified: "2026-03-17"
 ---
 
-# 【静岡・賀茂】熱川温泉 熱川ハイツ（伊東園ホテルズ）に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【静岡】熱川温泉 熱川ハイツ宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-heights-guide/
 - **宿泊施設・特集名**: 熱川温泉 熱川ハイツ（伊東園ホテルズ）

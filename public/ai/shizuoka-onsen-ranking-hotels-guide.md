@@ -1,5 +1,5 @@
 ---
-title: "【静岡の温泉ランキング10選】熱海・伊東・修善寺・熱川・稲取・堂ヶ島・浜名湖温泉の人気旅館・露天風呂付き客室＆伊豆稲取の金目鯛煮付けの宿"
+title: "静岡おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/shizuoka-onsen-ranking-hotels-guide/"
 hotel_name: "静岡県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 144
 last_modified: "2026-01-17"
 ---
 
-# 【静岡の温泉ランキング10選】熱海・伊東・修善寺・熱川・稲取・堂ヶ島・浜名湖温泉の人気旅館・露天風呂付き客室＆伊豆稲取の金目鯛煮付けの宿
+# 静岡おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/shizuoka-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 静岡県の温泉旅館・ホテルランキング厳選10宿

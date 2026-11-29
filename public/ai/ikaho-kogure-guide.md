@@ -1,5 +1,5 @@
 ---
-title: "【群馬・渋川市】伊香保温泉 ホテル木暮に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【群馬】伊香保温泉 ホテル木暮宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/ikaho-kogure-guide/"
 hotel_name: "伊香保温泉 ホテル木暮"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 2025
 last_modified: "2026-07-23"
 ---
 
-# 【群馬・渋川市】伊香保温泉 ホテル木暮に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【群馬】伊香保温泉 ホテル木暮宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/ikaho-kogure-guide/
 - **宿泊施設・特集名**: 伊香保温泉 ホテル木暮

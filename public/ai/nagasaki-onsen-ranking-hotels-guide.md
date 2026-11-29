@@ -1,5 +1,5 @@
 ---
-title: "【長崎の温泉ランキング10選】雲仙・小浜・島原・平戸・壱岐・稲佐山温泉の人気旅館・露天風呂付き客室＆長崎ちゃんぽん・皿うどんの宿"
+title: "長崎おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/nagasaki-onsen-ranking-hotels-guide/"
 hotel_name: "長崎県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 174
 last_modified: "2026-10-19"
 ---
 
-# 【長崎の温泉ランキング10選】雲仙・小浜・島原・平戸・壱岐・稲佐山温泉の人気旅館・露天風呂付き客室＆長崎ちゃんぽん・皿うどんの宿
+# 長崎おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/nagasaki-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 長崎県の温泉旅館・ホテルランキング厳選10宿

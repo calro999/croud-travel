@@ -1,5 +1,5 @@
 ---
-title: "こんぴら温泉・三豊おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "こんぴら温泉・三豊おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kotohira-onsen-mitoyo-chichibugahama-hotels-guide/"
 hotel_name: "こんぴら温泉・三豊おすすめ宿10選"
 prefecture: "香川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-16"
 ---
 
-# こんぴら温泉・三豊おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# こんぴら温泉・三豊おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kotohira-onsen-mitoyo-chichibugahama-hotels-guide/
 - **宿泊施設・特集名**: こんぴら温泉・三豊おすすめ宿10選

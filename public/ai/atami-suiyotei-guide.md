@@ -1,5 +1,5 @@
 ---
-title: "【静岡】ＴＡＯＹＡ熱海の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【静岡】ＴＡＯＹＡ熱海の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/atami-suiyotei-guide/"
 hotel_name: "ＴＡＯＹＡ熱海（旧：大江戸温泉物語 ホテル水葉亭）（２０２６年７月１８日リブランドオープン）"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1301
 last_modified: "2026-10-09"
 ---
 
-# 【静岡】ＴＡＯＹＡ熱海の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【静岡】ＴＡＯＹＡ熱海の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/atami-suiyotei-guide/
 - **宿泊施設・特集名**: ＴＡＯＹＡ熱海（旧：大江戸温泉物語 ホテル水葉亭）（２０２６年７月１８日リブランドオープン）

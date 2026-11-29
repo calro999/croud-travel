@@ -1,5 +1,5 @@
 ---
-title: "【長野・北安曇】白馬アルパインホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【長野】白馬アルパインホテル宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/hakuba-alpine-hotel-guide/"
 hotel_name: "白馬アルパインホテル"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 73
 last_modified: "2026-01-13"
 ---
 
-# 【長野・北安曇】白馬アルパインホテルに泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【長野】白馬アルパインホテル宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-alpine-hotel-guide/
 - **宿泊施設・特集名**: 白馬アルパインホテル

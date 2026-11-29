@@ -1,5 +1,5 @@
 ---
-title: "【熊本・上天草市】松島温泉 海のやすらぎ ホテル竜宮の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【熊本・上天草市】松島温泉 海のやすらぎ ホテル竜宮の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/autumn-kyushu-amakuza-kurumaebi-guide/"
 hotel_name: "松島温泉 海のやすらぎ ホテル竜宮"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 1523
 last_modified: "2026-09-23"
 ---
 
-# 【熊本・上天草市】松島温泉 海のやすらぎ ホテル竜宮の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【熊本・上天草市】松島温泉 海のやすらぎ ホテル竜宮の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyushu-amakuza-kurumaebi-guide/
 - **宿泊施設・特集名**: 松島温泉 海のやすらぎ ホテル竜宮

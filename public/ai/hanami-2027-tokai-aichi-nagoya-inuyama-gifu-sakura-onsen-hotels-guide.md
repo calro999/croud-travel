@@ -1,5 +1,5 @@
 ---
-title: "【2027年春・東海花見宿】名古屋城・国宝犬山城・長良川堤の桜を特等席で！城ビュー＆リバーサイド温泉宿5選"
+title: "【2027年春・東海花見宿】名古屋城・国宝犬山城・長良川堤の桜を特等席で！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/hanami-2027-tokai-aichi-nagoya-inuyama-gifu-sakura-onsen-hotels-guide/"
 hotel_name: "名古屋観光ホテル・ホテルインディゴ犬山有楽苑　ｂｙ　ＩＨＧ ほか厳選5宿"
 prefecture: "愛知県"
@@ -9,7 +9,7 @@ rating: 4.48
 last_modified: "2026-11-21"
 ---
 
-# 【2027年春・東海花見宿】名古屋城・国宝犬山城・長良川堤の桜を特等席で！城ビュー＆リバーサイド温泉宿5選
+# 【2027年春・東海花見宿】名古屋城・国宝犬山城・長良川堤の桜を特等席で！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hanami-2027-tokai-aichi-nagoya-inuyama-gifu-sakura-onsen-hotels-guide/
 - **宿泊施設・特集名**: 名古屋観光ホテル・ホテルインディゴ犬山有楽苑　ｂｙ　ＩＨＧ ほか厳選5宿

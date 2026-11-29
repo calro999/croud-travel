@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇・黒川】黒川温泉 湯峡の響き 優彩の温泉・露天風呂＆泉質ガイド｜阿蘇・黒川の好立地＆本場熊本の極上霜降り馬刺し"
+title: "【熊本】黒川温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/kurokawa-onsen-ryokan-guide/"
 hotel_name: "黒川温泉 湯峡の響き 優彩"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 2103
 last_modified: "2026-05-27"
 ---
 
-# 【熊本・阿蘇・黒川】黒川温泉 湯峡の響き 優彩の温泉・露天風呂＆泉質ガイド｜阿蘇・黒川の好立地＆本場熊本の極上霜降り馬刺し
+# 【熊本】黒川温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kurokawa-onsen-ryokan-guide/
 - **宿泊施設・特集名**: 黒川温泉 湯峡の響き 優彩

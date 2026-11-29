@@ -1,5 +1,5 @@
 ---
-title: "【ヒカル 宮古島 ホテル完全ガイド】HOTEL 385（ホテル サンハチゴ）ReZARD villa宮古島の魅力・口コミ評判・予約まとめ"
+title: "【宮古島】HOTEL 385宿泊完全ガイド！ReZARD villaの魅力と予約"
 url: "https://croud-travel.pages.dev/posts/hotel-385-miyakojima-hikaru-rezard-guide/"
 hotel_name: "Ｈｏｔｅｌ ３８５＜宮古島＞"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 203
 last_modified: "2026-09-24"
 ---
 
-# 【ヒカル 宮古島 ホテル完全ガイド】HOTEL 385（ホテル サンハチゴ）ReZARD villa宮古島の魅力・口コミ評判・予約まとめ
+# 【宮古島】HOTEL 385宿泊完全ガイド！ReZARD villaの魅力と予約
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-385-miyakojima-hikaru-rezard-guide/
 - **宿泊施設・特集名**: Ｈｏｔｅｌ ３８５＜宮古島＞

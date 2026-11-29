@@ -1,5 +1,5 @@
 ---
-title: "志摩・賢島おすすめリゾートホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "志摩・賢島おすすめリゾートホテル10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/shima-kashikojima-agowan-hotels-guide/"
 hotel_name: "志摩・賢島おすすめ宿10選"
 prefecture: "三重県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-03"
 ---
 
-# 志摩・賢島おすすめリゾートホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 志摩・賢島おすすめリゾートホテル10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shima-kashikojima-agowan-hotels-guide/
 - **宿泊施設・特集名**: 志摩・賢島おすすめ宿10選

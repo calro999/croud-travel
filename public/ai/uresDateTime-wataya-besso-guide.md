@@ -1,5 +1,5 @@
 ---
-title: "【佐賀・嬉野市】嬉野温泉 和多屋別荘の朝食・夕食グルメ徹底解説｜露天風呂・旬の料理・口コミ評判まとめ"
+title: "【佐賀】嬉野温泉 和多屋別荘のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/uresDateTime-wataya-besso-guide/"
 hotel_name: "嬉野温泉 和多屋別荘"
 prefecture: "佐賀県"
@@ -10,7 +10,7 @@ review_count: 1379
 last_modified: "2026-07-02"
 ---
 
-# 【佐賀・嬉野市】嬉野温泉 和多屋別荘の朝食・夕食グルメ徹底解説｜露天風呂・旬の料理・口コミ評判まとめ
+# 【佐賀】嬉野温泉 和多屋別荘のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/uresDateTime-wataya-besso-guide/
 - **宿泊施設・特集名**: 嬉野温泉 和多屋別荘

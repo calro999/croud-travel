@@ -1,5 +1,5 @@
 ---
-title: "【長野・白馬・小谷】ホテルグレース白馬の温泉・露天風呂＆泉質ガイド｜白馬・小谷の好立地＆戸隠・信州手打ちそば"
+title: "【長野】ホテルグレース白馬の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/hakuba-hotel-grace-guide/"
 hotel_name: "ホテルグレース白馬"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 173
 last_modified: "2026-09-22"
 ---
 
-# 【長野・白馬・小谷】ホテルグレース白馬の温泉・露天風呂＆泉質ガイド｜白馬・小谷の好立地＆戸隠・信州手打ちそば
+# 【長野】ホテルグレース白馬の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-hotel-grace-guide/
 - **宿泊施設・特集名**: ホテルグレース白馬

@@ -1,5 +1,5 @@
 ---
-title: "【山口の温泉ランキング10選】長門湯本・川棚・湯田・萩・下関つくの温泉の人気旅館・露天風呂付き客室＆下関の本場とらふぐ（ふくフルコース）の宿"
+title: "山口おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/yamaguchi-onsen-ranking-hotels-guide/"
 hotel_name: "山口県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "山口県"
@@ -10,7 +10,7 @@ review_count: 1481
 last_modified: "2026-05-29"
 ---
 
-# 【山口の温泉ランキング10選】長門湯本・川棚・湯田・萩・下関つくの温泉の人気旅館・露天風呂付き客室＆下関の本場とらふぐ（ふくフルコース）の宿
+# 山口おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/yamaguchi-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 山口県の温泉旅館・ホテルランキング厳選10宿

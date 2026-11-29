@@ -1,5 +1,5 @@
 ---
-title: "【三重・三重郡】湯の山温泉 旅館寿亭の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【三重】湯の山温泉 旅館寿亭の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/yunoyama-kotobukitei-guide/"
 hotel_name: "湯の山温泉 旅館寿亭"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 1463
 last_modified: "2026-10-10"
 ---
 
-# 【三重・三重郡】湯の山温泉 旅館寿亭の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【三重】湯の山温泉 旅館寿亭の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-kotobukitei-guide/
 - **宿泊施設・特集名**: 湯の山温泉 旅館寿亭

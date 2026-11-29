@@ -1,5 +1,5 @@
 ---
-title: "【山梨・笛吹市】石和温泉 華やぎの章 慶山の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【山梨】石和温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-koshinetsu-grape-gourmet-guide/"
 hotel_name: "石和温泉 華やぎの章 慶山"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 2019
 last_modified: "2026-06-08"
 ---
 
-# 【山梨・笛吹市】石和温泉 華やぎの章 慶山の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【山梨】石和温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-koshinetsu-grape-gourmet-guide/
 - **宿泊施設・特集名**: 石和温泉 華やぎの章 慶山

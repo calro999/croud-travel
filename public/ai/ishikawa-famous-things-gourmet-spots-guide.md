@@ -1,5 +1,5 @@
 ---
-title: "【石川の有名なもの＆名物グルメ完全ガイド】石川の王道名所・人気お土産・地酒・おすすめ温泉宿（加能ガニ（ズワイガニ））"
+title: "石川の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ishikawa-famous-things-gourmet-spots-guide/"
 hotel_name: "石川県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 1781
 last_modified: "2026-02-06"
 ---
 
-# 【石川の有名なもの＆名物グルメ完全ガイド】石川の王道名所・人気お土産・地酒・おすすめ温泉宿（加能ガニ（ズワイガニ））
+# 石川の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ishikawa-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 石川県の有名なもの・観光名所＆厳選おすすめ宿特集

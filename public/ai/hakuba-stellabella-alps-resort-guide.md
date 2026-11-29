@@ -1,5 +1,5 @@
 ---
-title: "【長野】白馬五竜 ホテル ステラベラの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【長野】白馬五竜 ホテル ステラベラの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/hakuba-stellabella-alps-resort-guide/"
 hotel_name: "白馬五竜 ホテル ステラベラ"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 48
 last_modified: "2026-06-17"
 ---
 
-# 【長野】白馬五竜 ホテル ステラベラの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【長野】白馬五竜 ホテル ステラベラの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-stellabella-alps-resort-guide/
 - **宿泊施設・特集名**: 白馬五竜 ホテル ステラベラ

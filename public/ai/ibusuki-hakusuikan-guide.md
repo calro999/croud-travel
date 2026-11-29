@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・指宿市】鹿児島 砂むし温泉 指宿白水館の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド"
+title: "【鹿児島】鹿児島の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/ibusuki-hakusuikan-guide/"
 hotel_name: "鹿児島 砂むし温泉 指宿白水館"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2482
 last_modified: "2026-01-18"
 ---
 
-# 【鹿児島・指宿市】鹿児島 砂むし温泉 指宿白水館の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド
+# 【鹿児島】鹿児島の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/ibusuki-hakusuikan-guide/
 - **宿泊施設・特集名**: 鹿児島 砂むし温泉 指宿白水館

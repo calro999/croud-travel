@@ -1,5 +1,5 @@
 ---
-title: "パワースポット・神秘の森に癒されるおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "パワースポット・神秘の森に癒されるおすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/spiritual-sacred-forest-retreat-hotels-guide/"
 hotel_name: "パワースポット・神秘の森リトリート宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-20"
 ---
 
-# パワースポット・神秘の森に癒されるおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# パワースポット・神秘の森に癒されるおすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/spiritual-sacred-forest-retreat-hotels-guide/
 - **宿泊施設・特集名**: パワースポット・神秘の森リトリート宿おすすめ10選

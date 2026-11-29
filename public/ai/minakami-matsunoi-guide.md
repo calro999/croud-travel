@@ -1,5 +1,5 @@
 ---
-title: "【群馬】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【群馬】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/minakami-matsunoi-guide/"
 hotel_name: "大江戸温泉物語Ｐｒｅｍｉｕｍ 松乃井（旧：水上温泉 源泉湯の宿 松乃井）（２０２６年８月７日開業）"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 3852
 last_modified: "2026-02-13"
 ---
 
-# 【群馬】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【群馬】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/minakami-matsunoi-guide/
 - **宿泊施設・特集名**: 大江戸温泉物語Ｐｒｅｍｉｕｍ 松乃井（旧：水上温泉 源泉湯の宿 松乃井）（２０２６年８月７日開業）

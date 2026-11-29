@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）の温泉・露天風呂＆泉質ガイド｜楽天トラベルCM撮影地になりました"
+title: "【神奈川】箱根小涌園 天悠の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/hakone-tenyu-guide/"
 hotel_name: "箱根小涌園 天悠（藤田観光リゾート）"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 905
 last_modified: "2026-08-21"
 ---
 
-# 【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）の温泉・露天風呂＆泉質ガイド｜楽天トラベルCM撮影地になりました
+# 【神奈川】箱根小涌園 天悠の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-tenyu-guide/
 - **宿泊施設・特集名**: 箱根小涌園 天悠（藤田観光リゾート）

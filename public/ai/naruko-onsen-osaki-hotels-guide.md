@@ -1,5 +1,5 @@
 ---
-title: "鳴子温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "鳴子温泉郷おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/naruko-onsen-osaki-hotels-guide/"
 hotel_name: "鳴子温泉郷おすすめ宿10選"
 prefecture: "宮城県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-04"
 ---
 
-# 鳴子温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 鳴子温泉郷おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/naruko-onsen-osaki-hotels-guide/
 - **宿泊施設・特集名**: 鳴子温泉郷おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "あわら温泉・三国おすすめ旅館おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "あわら温泉・三国おすすめ旅館おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/awara-onsen-mikuni-hotels-guide/"
 hotel_name: "あわら温泉・三国おすすめ温泉旅館10選"
 prefecture: "福井県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-19"
 ---
 
-# あわら温泉・三国おすすめ旅館おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# あわら温泉・三国おすすめ旅館おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/awara-onsen-mikuni-hotels-guide/
 - **宿泊施設・特集名**: あわら温泉・三国おすすめ温泉旅館10選

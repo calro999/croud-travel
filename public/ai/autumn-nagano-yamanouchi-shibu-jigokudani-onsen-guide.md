@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の信州・渋温泉】志賀高原の錦秋パノラマと九湯めぐり！信州牛と信州そばに舌鼓を打つ老舗温泉旅館5選（2026年最新）"
+title: "信州の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-nagano-yamanouchi-shibu-jigokudani-onsen-guide/"
 hotel_name: "信州 渋温泉九湯めぐり＆志賀高原紅葉名宿5選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 132
 last_modified: "2026-11-02"
 ---
 
-# 【10月-11月の信州・渋温泉】志賀高原の錦秋パノラマと九湯めぐり！信州牛と信州そばに舌鼓を打つ老舗温泉旅館5選（2026年最新）
+# 信州の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nagano-yamanouchi-shibu-jigokudani-onsen-guide/
 - **宿泊施設・特集名**: 信州 渋温泉九湯めぐり＆志賀高原紅葉名宿5選

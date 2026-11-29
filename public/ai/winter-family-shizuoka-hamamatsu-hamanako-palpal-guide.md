@@ -1,5 +1,5 @@
 ---
-title: "冬休みの浜名湖パルパル＆うなぎ家族旅！温暖な浜名湖パノラマ遊覧船と舘山寺温泉・豪華うなぎバイキング名宿5選"
+title: "【冬休み浜名湖家族旅】パルパル遊覧船と舘山寺温泉・名物うなぎを味わう名宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-shizuoka-hamamatsu-hamanako-palpal-guide/"
 hotel_name: "静岡 浜名湖・舘山寺 浜名湖パルパル＆うなぎバイキング 子連れ名宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3576
 last_modified: "2026-11-07"
 ---
 
-# 冬休みの浜名湖パルパル＆うなぎ家族旅！温暖な浜名湖パノラマ遊覧船と舘山寺温泉・豪華うなぎバイキング名宿5選
+# 【冬休み浜名湖家族旅】パルパル遊覧船と舘山寺温泉・名物うなぎを味わう名宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-shizuoka-hamamatsu-hamanako-palpal-guide/
 - **宿泊施設・特集名**: 静岡 浜名湖・舘山寺 浜名湖パルパル＆うなぎバイキング 子連れ名宿5選

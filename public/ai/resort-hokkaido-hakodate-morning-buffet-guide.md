@@ -1,5 +1,5 @@
 ---
-title: "【北海道・函館市】センチュリーマリーナ函館の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド"
+title: "【北海道】センチュリーマリーナ函館の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/resort-hokkaido-hakodate-morning-buffet-guide/"
 hotel_name: "センチュリーマリーナ函館"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 4064
 last_modified: "2026-02-22"
 ---
 
-# 【北海道・函館市】センチュリーマリーナ函館の温泉・露天風呂＆泉質ガイド｜温泉・客室・食事＆アクセス徹底ガイド
+# 【北海道】センチュリーマリーナ函館の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/resort-hokkaido-hakodate-morning-buffet-guide/
 - **宿泊施設・特集名**: センチュリーマリーナ函館

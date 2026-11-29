@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・指宿市】指宿温泉 いぶすき秀水園の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【鹿児島】指宿温泉 いぶすき秀水園の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/ibusuki-onsen-sand-bath-kaimondake-guide/"
 hotel_name: "指宿温泉 いぶすき秀水園"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 547
 last_modified: "2026-06-05"
 ---
 
-# 【鹿児島・指宿市】指宿温泉 いぶすき秀水園の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【鹿児島】指宿温泉 いぶすき秀水園の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/ibusuki-onsen-sand-bath-kaimondake-guide/
 - **宿泊施設・特集名**: 指宿温泉 いぶすき秀水園

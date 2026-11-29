@@ -1,5 +1,5 @@
 ---
-title: "【石川・七尾市】和倉温泉・能登半島の絶景リゾート｜楽天トラベル高評価宿の温泉・客室・料金比較"
+title: "【石川】和倉温泉・能登半島の絶景リゾートの宿泊プラン！温泉・客室・料金情報"
 url: "https://croud-travel.pages.dev/posts/tour-ishikawa-3/"
 hotel_name: "和倉温泉・能登半島の絶景リゾート"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 514
 last_modified: "2026-06-10"
 ---
 
-# 【石川・七尾市】和倉温泉・能登半島の絶景リゾート｜楽天トラベル高評価宿の温泉・客室・料金比較
+# 【石川】和倉温泉・能登半島の絶景リゾートの宿泊プラン！温泉・客室・料金情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tour-ishikawa-3/
 - **宿泊施設・特集名**: 和倉温泉・能登半島の絶景リゾート

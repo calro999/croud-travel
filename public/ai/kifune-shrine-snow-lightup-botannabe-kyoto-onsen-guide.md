@@ -1,5 +1,5 @@
 ---
-title: "貴船神社の積雪日限定ライトアップと冬の京都奥座敷！名物ぼたん鍋と静寂の雪見温泉・大人の風情を愉しむ料理宿ガイド"
+title: "貴船神社の積雪日限定ライトアップと冬の京都奥座敷！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/kifune-shrine-snow-lightup-botannabe-kyoto-onsen-guide/"
 hotel_name: "大原温泉湯元 旬味草菜 お宿 芹生"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 448
 last_modified: "2026-11-06"
 ---
 
-# 貴船神社の積雪日限定ライトアップと冬の京都奥座敷！名物ぼたん鍋と静寂の雪見温泉・大人の風情を愉しむ料理宿ガイド
+# 貴船神社の積雪日限定ライトアップと冬の京都奥座敷！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kifune-shrine-snow-lightup-botannabe-kyoto-onsen-guide/
 - **宿泊施設・特集名**: 大原温泉湯元 旬味草菜 お宿 芹生

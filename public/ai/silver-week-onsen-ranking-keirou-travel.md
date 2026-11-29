@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027冬休み・お正月】三世代＆大人旅に人気の温泉旅行ランキング｜冬の三連休・年末年始に泊まる極上湯宿"
+title: "【2026-2027冬休み・お正月】三世代＆大人旅に人気の温泉旅行ランキング"
 url: "https://croud-travel.pages.dev/posts/silver-week-onsen-ranking-keirou-travel/"
 hotel_name: "冬休み・お正月の三世代家族旅行や親孝行に喜ばれる極上名湯＆バリアフリー対応宿ランキング"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 103
 last_modified: "2026-11-20"
 ---
 
-# 【2026-2027冬休み・お正月】三世代＆大人旅に人気の温泉旅行ランキング｜冬の三連休・年末年始に泊まる極上湯宿
+# 【2026-2027冬休み・お正月】三世代＆大人旅に人気の温泉旅行ランキング
 
 - **URL**: https://croud-travel.pages.dev/posts/silver-week-onsen-ranking-keirou-travel/
 - **宿泊施設・特集名**: 冬休み・お正月の三世代家族旅行や親孝行に喜ばれる極上名湯＆バリアフリー対応宿ランキング

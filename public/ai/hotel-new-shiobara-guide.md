@@ -1,5 +1,5 @@
 ---
-title: "【栃木】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【栃木】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/hotel-new-shiobara-guide/"
 hotel_name: "大江戸温泉物語Ｐｒｅｍｉｕｍ ホテルニュー塩原"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 6219
 last_modified: "2026-03-12"
 ---
 
-# 【栃木】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【栃木】大江戸温泉物語Ｐｒｅｍｉｕｍの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-new-shiobara-guide/
 - **宿泊施設・特集名**: 大江戸温泉物語Ｐｒｅｍｉｕｍ ホテルニュー塩原

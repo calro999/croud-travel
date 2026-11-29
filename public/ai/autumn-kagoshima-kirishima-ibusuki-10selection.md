@@ -1,5 +1,5 @@
 ---
-title: "霧島・指宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "霧島・指宿おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kagoshima-kirishima-ibusuki-10selection/"
 hotel_name: "霧島・指宿おすすめ温泉宿10選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2156
 last_modified: "2026-03-01"
 ---
 
-# 霧島・指宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 霧島・指宿おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kagoshima-kirishima-ibusuki-10selection/
 - **宿泊施設・特集名**: 霧島・指宿おすすめ温泉宿10選

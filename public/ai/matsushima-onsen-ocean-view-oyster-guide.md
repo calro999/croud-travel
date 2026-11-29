@@ -1,5 +1,5 @@
 ---
-title: "松島温泉：日本三景・松島湾を一望する絶景ホテル7選！松島牡蠣＆仙台牛会席｜失敗しないおすすめ宿ガイド"
+title: "松島温泉：日本三景・松島湾を一望する絶景ホテル7選！松島牡蠣＆仙台牛会席"
 url: "https://croud-travel.pages.dev/posts/matsushima-onsen-ocean-view-oyster-guide/"
 hotel_name: "松島温泉 ホテル絶景の館"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 174
 last_modified: "2026-06-20"
 ---
 
-# 松島温泉：日本三景・松島湾を一望する絶景ホテル7選！松島牡蠣＆仙台牛会席｜失敗しないおすすめ宿ガイド
+# 松島温泉：日本三景・松島湾を一望する絶景ホテル7選！松島牡蠣＆仙台牛会席
 
 - **URL**: https://croud-travel.pages.dev/posts/matsushima-onsen-ocean-view-oyster-guide/
 - **宿泊施設・特集名**: 松島温泉 ホテル絶景の館

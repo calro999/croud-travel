@@ -1,5 +1,5 @@
 ---
-title: "【千葉・南房総市】グランドホテル太陽の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【千葉】グランドホテル太陽の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-kanto-chiba-isobi-lobster-guide/"
 hotel_name: "グランドホテル太陽"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 984
 last_modified: "2026-10-04"
 ---
 
-# 【千葉・南房総市】グランドホテル太陽の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【千葉】グランドホテル太陽の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kanto-chiba-isobi-lobster-guide/
 - **宿泊施設・特集名**: グランドホテル太陽

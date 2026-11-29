@@ -1,5 +1,5 @@
 ---
-title: "冬休みの草津温泉湯畑ライトアップ＆湯もみ体験学生旅行！西の河原大露天風呂と温泉まんじゅう食べ歩き名宿5選"
+title: "冬休みの草津温泉湯畑ライトアップ＆湯もみ体験学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-kusatsu-onsen-yubatake-retro-guide/"
 hotel_name: "群馬 草津温泉 湯畑ライトアップ＆湯もみ体験 学生コスパ名宿5選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの草津温泉湯畑ライトアップ＆湯もみ体験学生旅行！西の河原大露天風呂と温泉まんじゅう食べ歩き名宿5選
+# 冬休みの草津温泉湯畑ライトアップ＆湯もみ体験学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-kusatsu-onsen-yubatake-retro-guide/
 - **宿泊施設・特集名**: 群馬 草津温泉 湯畑ライトアップ＆湯もみ体験 学生コスパ名宿5選

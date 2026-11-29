@@ -1,5 +1,5 @@
 ---
-title: "【岐阜・奥飛騨温泉郷】新穂高ロープウェイ白銀の北アルプス絶景＆雪見露天風呂完全攻略！日本唯一の2階建てゴンドラと標高2156m雲上の大雪原・最高峰飛騨牛を炭火で味わう厳選名宿5選"
+title: "岐阜の新穂高ロープウェイ白銀の！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-gifu-shinhotaka-ropeway-snow-alps-okuhida-onsen-hotels-guide/"
 hotel_name: "隠庵ひだ路・匠の宿 深山桜庵（共立リゾート） ほか"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 1771
 last_modified: "2026-10-18"
 ---
 
-# 【岐阜・奥飛騨温泉郷】新穂高ロープウェイ白銀の北アルプス絶景＆雪見露天風呂完全攻略！日本唯一の2階建てゴンドラと標高2156m雲上の大雪原・最高峰飛騨牛を炭火で味わう厳選名宿5選
+# 岐阜の新穂高ロープウェイ白銀の！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-gifu-shinhotaka-ropeway-snow-alps-okuhida-onsen-hotels-guide/
 - **宿泊施設・特集名**: 隠庵ひだ路・匠の宿 深山桜庵（共立リゾート） ほか

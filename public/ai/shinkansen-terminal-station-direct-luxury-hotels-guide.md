@@ -1,5 +1,5 @@
 ---
-title: "新幹線・駅直結おすすめ高級ホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "新幹線・駅直結おすすめ高級ホテル10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/shinkansen-terminal-station-direct-luxury-hotels-guide/"
 hotel_name: "新幹線・ターミナル駅直結高級ホテルおすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.92
 last_modified: "2026-08-23"
 ---
 
-# 新幹線・駅直結おすすめ高級ホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 新幹線・駅直結おすすめ高級ホテル10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shinkansen-terminal-station-direct-luxury-hotels-guide/
 - **宿泊施設・特集名**: 新幹線・ターミナル駅直結高級ホテルおすすめ10選

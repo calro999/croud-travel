@@ -1,5 +1,5 @@
 ---
-title: "【山形・尾花沢市】銀山温泉 滝と蕎麦の宿 瀧見舘の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【山形・尾花沢市】銀山温泉 滝と蕎麦の宿 瀧見舘の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/ginzan-takimikan-guide/"
 hotel_name: "銀山温泉 滝と蕎麦の宿 瀧見舘"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 116
 last_modified: "2026-08-14"
 ---
 
-# 【山形・尾花沢市】銀山温泉 滝と蕎麦の宿 瀧見舘の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【山形・尾花沢市】銀山温泉 滝と蕎麦の宿 瀧見舘の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/ginzan-takimikan-guide/
 - **宿泊施設・特集名**: 銀山温泉 滝と蕎麦の宿 瀧見舘

@@ -1,5 +1,5 @@
 ---
-title: "【三重・三重郡】湯の山温泉 鹿の湯ホテルのカップル・記念日ステイ｜露天風呂付き客室・貸切風呂・無料スイーツカフェが人気・女性に人気の客室・露天風呂ガイド"
+title: "【三重】湯の山温泉 鹿の湯ホテル記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/yunoyama-shikanoyu-review-part28-guide/"
 hotel_name: "湯の山温泉 鹿の湯ホテル"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 822
 last_modified: "2026-07-20"
 ---
 
-# 【三重・三重郡】湯の山温泉 鹿の湯ホテルのカップル・記念日ステイ｜露天風呂付き客室・貸切風呂・無料スイーツカフェが人気・女性に人気の客室・露天風呂ガイド
+# 【三重】湯の山温泉 鹿の湯ホテル記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-shikanoyu-review-part28-guide/
 - **宿泊施設・特集名**: 湯の山温泉 鹿の湯ホテル

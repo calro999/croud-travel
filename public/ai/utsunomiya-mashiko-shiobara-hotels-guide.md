@@ -1,5 +1,5 @@
 ---
-title: "宇都宮・塩原温泉・益子おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "宇都宮・塩原温泉・益子おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/utsunomiya-mashiko-shiobara-hotels-guide/"
 hotel_name: "宇都宮・塩原温泉・益子おすすめ宿10選"
 prefecture: "栃木県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-03"
 ---
 
-# 宇都宮・塩原温泉・益子おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 宇都宮・塩原温泉・益子おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/utsunomiya-mashiko-shiobara-hotels-guide/
 - **宿泊施設・特集名**: 宇都宮・塩原温泉・益子おすすめ宿10選

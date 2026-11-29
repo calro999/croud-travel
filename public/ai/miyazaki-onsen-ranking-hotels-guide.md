@@ -1,5 +1,5 @@
 ---
-title: "【宮崎の温泉ランキング10選】青島・フェニックスシーガイア・北郷・高千穂・京町温泉の人気旅館・露天風呂付き客室＆日本一4連覇・宮崎牛ステーキの宿"
+title: "宮崎おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/miyazaki-onsen-ranking-hotels-guide/"
 hotel_name: "宮崎県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "宮崎県"
@@ -10,7 +10,7 @@ review_count: 245
 last_modified: "2026-08-29"
 ---
 
-# 【宮崎の温泉ランキング10選】青島・フェニックスシーガイア・北郷・高千穂・京町温泉の人気旅館・露天風呂付き客室＆日本一4連覇・宮崎牛ステーキの宿
+# 宮崎おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/miyazaki-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 宮崎県の温泉旅館・ホテルランキング厳選10宿

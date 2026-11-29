@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の宮城・松島温泉】円通院もみじライトアップと旬の松島牡蠣！日本三景を望む海側客室と美肌温泉旅館5選（2026最新）"
+title: "宮城の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-miyagi-matsushima-onsen-oyster-guide/"
 hotel_name: "宮城 松島円通院紅葉ライトアップ＆名物牡蠣温泉宿5選"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 1414
 last_modified: "2026-11-03"
 ---
 
-# 【10月-11月の宮城・松島温泉】円通院もみじライトアップと旬の松島牡蠣！日本三景を望む海側客室と美肌温泉旅館5選（2026最新）
+# 宮城の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-miyagi-matsushima-onsen-oyster-guide/
 - **宿泊施設・特集名**: 宮城 松島円通院紅葉ライトアップ＆名物牡蠣温泉宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】強羅温泉 メルヴェール箱根強羅の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【神奈川】強羅温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/gora-merveil-guide/"
 hotel_name: "強羅温泉 メルヴェール箱根強羅"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 4678
 last_modified: "2026-09-14"
 ---
 
-# 【神奈川・足柄下】強羅温泉 メルヴェール箱根強羅の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【神奈川】強羅温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/gora-merveil-guide/
 - **宿泊施設・特集名**: 強羅温泉 メルヴェール箱根強羅

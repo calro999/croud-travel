@@ -1,5 +1,5 @@
 ---
-title: "【石川・金沢市】加賀屋グループ 料理旅館 金沢茶屋の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【石川・金沢市】加賀屋グループ 料理旅館 金沢茶屋の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/wakura-kagaya-guide/"
 hotel_name: "加賀屋グループ 料理旅館 金沢茶屋"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 188
 last_modified: "2026-03-14"
 ---
 
-# 【石川・金沢市】加賀屋グループ 料理旅館 金沢茶屋の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【石川・金沢市】加賀屋グループ 料理旅館 金沢茶屋の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/wakura-kagaya-guide/
 - **宿泊施設・特集名**: 加賀屋グループ 料理旅館 金沢茶屋

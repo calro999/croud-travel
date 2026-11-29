@@ -1,5 +1,5 @@
 ---
-title: "【石川・加賀市】山代温泉 ゆのくに天祥の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【石川・加賀市】山代温泉 ゆのくに天祥の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/yamashiro-yunokuni-tensho-guide/"
 hotel_name: "山代温泉 ゆのくに天祥"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 3781
 last_modified: "2026-02-18"
 ---
 
-# 【石川・加賀市】山代温泉 ゆのくに天祥の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【石川・加賀市】山代温泉 ゆのくに天祥の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/yamashiro-yunokuni-tensho-guide/
 - **宿泊施設・特集名**: 山代温泉 ゆのくに天祥

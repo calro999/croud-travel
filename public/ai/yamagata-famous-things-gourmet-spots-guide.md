@@ -1,5 +1,5 @@
 ---
-title: "【山形の有名なもの＆名物グルメ完全ガイド】山形の王道名所・人気お土産・地酒・おすすめ温泉宿（極上米沢牛すき焼き）"
+title: "山形の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yamagata-famous-things-gourmet-spots-guide/"
 hotel_name: "山形県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 110
 last_modified: "2026-04-21"
 ---
 
-# 【山形の有名なもの＆名物グルメ完全ガイド】山形の王道名所・人気お土産・地酒・おすすめ温泉宿（極上米沢牛すき焼き）
+# 山形の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yamagata-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 山形県の有名なもの・観光名所＆厳選おすすめ宿特集

@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027冬・東北新幹線で行く温泉旅】トクだ値・えきねっと割引攻略＆駅からすぐの名湯・送迎付き宿"
+title: "【東北新幹線で行く温泉旅】えきねっと割引でお得に巡る駅近の名湯宿ガイド"
 url: "https://croud-travel.pages.dev/posts/tohoku-shinkansen-silver-week-discount-guide/"
 hotel_name: "東京駅から東北新幹線で直行！雪見露天や冬グルメを駅チカ＆無料送迎付きで楽しむ東北名湯ホテル"
 prefecture: "宮城県・岩手県・青森県"
@@ -10,7 +10,7 @@ review_count: 1306
 last_modified: "2026-11-15"
 ---
 
-# 【2026-2027冬・東北新幹線で行く温泉旅】トクだ値・えきねっと割引攻略＆駅からすぐの名湯・送迎付き宿
+# 【東北新幹線で行く温泉旅】えきねっと割引でお得に巡る駅近の名湯宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/tohoku-shinkansen-silver-week-discount-guide/
 - **宿泊施設・特集名**: 東京駅から東北新幹線で直行！雪見露天や冬グルメを駅チカ＆無料送迎付きで楽しむ東北名湯ホテル

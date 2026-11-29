@@ -1,5 +1,5 @@
 ---
-title: "USJ・大阪ベイ・箕面温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "USJ・大阪ベイ・箕面温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/usj-osaka-bay-minoo-onsen-hotels-guide/"
 hotel_name: "USJ・大阪ベイ・箕面温泉おすすめ宿10選"
 prefecture: "大阪府"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-12"
 ---
 
-# USJ・大阪ベイ・箕面温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# USJ・大阪ベイ・箕面温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/usj-osaka-bay-minoo-onsen-hotels-guide/
 - **宿泊施設・特集名**: USJ・大阪ベイ・箕面温泉おすすめ宿10選

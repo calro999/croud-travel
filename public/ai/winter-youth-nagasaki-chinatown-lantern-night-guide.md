@@ -1,5 +1,5 @@
 ---
-title: "冬休みの長崎新地中華街＆世界新三大夜景稲佐山学生旅行！長崎ちゃんぽんと軍艦島クルーズ・温泉名宿5選"
+title: "冬休みの長崎新地中華街＆世界新三大夜景稲佐山学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-nagasaki-chinatown-lantern-night-guide/"
 hotel_name: "長崎 稲佐山世界新三大夜景＆長崎新地中華街食べ歩き 学生友達旅名宿5選"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 360
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの長崎新地中華街＆世界新三大夜景稲佐山学生旅行！長崎ちゃんぽんと軍艦島クルーズ・温泉名宿5選
+# 冬休みの長崎新地中華街＆世界新三大夜景稲佐山学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-nagasaki-chinatown-lantern-night-guide/
 - **宿泊施設・特集名**: 長崎 稲佐山世界新三大夜景＆長崎新地中華街食べ歩き 学生友達旅名宿5選

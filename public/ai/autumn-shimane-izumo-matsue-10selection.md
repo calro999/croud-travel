@@ -1,5 +1,5 @@
 ---
-title: "出雲・玉造温泉・松江おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "出雲・玉造温泉・松江おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-shimane-izumo-matsue-10selection/"
 hotel_name: "出雲・玉造温泉・松江おすすめ温泉宿10選"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 1490
 last_modified: "2026-06-24"
 ---
 
-# 出雲・玉造温泉・松江おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 出雲・玉造温泉・松江おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shimane-izumo-matsue-10selection/
 - **宿泊施設・特集名**: 出雲・玉造温泉・松江おすすめ温泉宿10選

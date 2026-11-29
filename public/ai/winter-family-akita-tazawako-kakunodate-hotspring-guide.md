@@ -1,5 +1,5 @@
 ---
-title: "冬休みの秋田・田沢湖角館子連れ雪国旅！日本一の深さ田沢湖の雪景色＆武家屋敷雪灯篭・乳頭温泉郷の秘湯雪見風呂名宿5選"
+title: "【冬休みの秋田・田沢湖】角館の雪景色と乳頭温泉郷！秘湯の雪見風呂宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-akita-tazawako-kakunodate-hotspring-guide/"
 hotel_name: "秋田 田沢湖・角館・乳頭温泉 子連れ雪国体験＆雪見露天名宿5選"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 2009
 last_modified: "2026-11-01"
 ---
 
-# 冬休みの秋田・田沢湖角館子連れ雪国旅！日本一の深さ田沢湖の雪景色＆武家屋敷雪灯篭・乳頭温泉郷の秘湯雪見風呂名宿5選
+# 【冬休みの秋田・田沢湖】角館の雪景色と乳頭温泉郷！秘湯の雪見風呂宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-akita-tazawako-kakunodate-hotspring-guide/
 - **宿泊施設・特集名**: 秋田 田沢湖・角館・乳頭温泉 子連れ雪国体験＆雪見露天名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "湯の山温泉・ナガシマ・鈴鹿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "湯の山温泉・ナガシマ・鈴鹿おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/yunoyama-suzuka-nagashima-hotels-guide/"
 hotel_name: "湯の山温泉・ナガシマ・鈴鹿おすすめ宿10選"
 prefecture: "三重県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-17"
 ---
 
-# 湯の山温泉・ナガシマ・鈴鹿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 湯の山温泉・ナガシマ・鈴鹿おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-suzuka-nagashima-hotels-guide/
 - **宿泊施設・特集名**: 湯の山温泉・ナガシマ・鈴鹿おすすめ宿10選

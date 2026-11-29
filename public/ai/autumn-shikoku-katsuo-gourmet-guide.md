@@ -1,5 +1,5 @@
 ---
-title: "【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）の温泉・露天風呂＆泉質ガイド｜昭和24年創業・高知城まで徒歩10分"
+title: "【高知】高知城下の天然温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/autumn-shikoku-katsuo-gourmet-guide/"
 hotel_name: "高知城下の天然温泉 三翠園（さんすいえん）"
 prefecture: "高知県"
@@ -10,7 +10,7 @@ review_count: 2569
 last_modified: "2026-07-06"
 ---
 
-# 【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）の温泉・露天風呂＆泉質ガイド｜昭和24年創業・高知城まで徒歩10分
+# 【高知】高知城下の天然温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shikoku-katsuo-gourmet-guide/
 - **宿泊施設・特集名**: 高知城下の天然温泉 三翠園（さんすいえん）

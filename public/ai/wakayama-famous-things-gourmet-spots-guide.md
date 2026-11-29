@@ -1,5 +1,5 @@
 ---
-title: "【和歌山の有名なもの＆名物グルメ完全ガイド】和歌山の王道名所・人気お土産・地酒・おすすめ温泉宿（幻の高級魚・本クエ鍋）"
+title: "和歌山の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/wakayama-famous-things-gourmet-spots-guide/"
 hotel_name: "和歌山県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 424
 last_modified: "2026-10-24"
 ---
 
-# 【和歌山の有名なもの＆名物グルメ完全ガイド】和歌山の王道名所・人気お土産・地酒・おすすめ温泉宿（幻の高級魚・本クエ鍋）
+# 和歌山の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/wakayama-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 和歌山県の有名なもの・観光名所＆厳選おすすめ宿特集

@@ -1,5 +1,5 @@
 ---
-title: "【静岡・熱海市】熱海温泉 熱海後楽園ホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【静岡・熱海市】熱海温泉 熱海後楽園ホテルの口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/atami-korakuen-hotel-guide/"
 hotel_name: "熱海温泉 熱海後楽園ホテル"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3218
 last_modified: "2026-01-20"
 ---
 
-# 【静岡・熱海市】熱海温泉 熱海後楽園ホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【静岡・熱海市】熱海温泉 熱海後楽園ホテルの口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/atami-korakuen-hotel-guide/
 - **宿泊施設・特集名**: 熱海温泉 熱海後楽園ホテル

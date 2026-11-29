@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】湯宿 季の庭（共立リゾート）の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【群馬】湯宿 季の庭の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/kusatsu-tokinoniwa-guide/"
 hotel_name: "湯宿 季の庭（共立リゾート）"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 1814
 last_modified: "2026-02-24"
 ---
 
-# 【群馬・吾妻】湯宿 季の庭（共立リゾート）の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【群馬】湯宿 季の庭の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-tokinoniwa-guide/
 - **宿泊施設・特集名**: 湯宿 季の庭（共立リゾート）

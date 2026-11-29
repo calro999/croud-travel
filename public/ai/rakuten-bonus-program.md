@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】楽天トラベルボーナスプログラム徹底ガイド｜対象宿で楽天ポイント最大倍率を獲得する予約術"
+title: "【2026最新】楽天トラベルボーナスプログラム徹底ガイド"
 url: "https://croud-travel.pages.dev/posts/rakuten-bonus-program/"
 hotel_name: "楽天トラベルボーナスプログラム"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 103
 last_modified: "2026-05-03"
 ---
 
-# 【2026最新】楽天トラベルボーナスプログラム徹底ガイド｜対象宿で楽天ポイント最大倍率を獲得する予約術
+# 【2026最新】楽天トラベルボーナスプログラム徹底ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/rakuten-bonus-program/
 - **宿泊施設・特集名**: 楽天トラベルボーナスプログラム

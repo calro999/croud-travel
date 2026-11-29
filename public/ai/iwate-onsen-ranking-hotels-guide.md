@@ -1,5 +1,5 @@
 ---
-title: "【岩手の温泉ランキング10選】花巻・つなぎ・鶯宿・夏油・安比高原温泉の人気旅館・露天風呂付き客室＆前沢牛・いわて短角牛の宿"
+title: "岩手おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/iwate-onsen-ranking-hotels-guide/"
 hotel_name: "岩手県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 338
 last_modified: "2026-03-18"
 ---
 
-# 【岩手の温泉ランキング10選】花巻・つなぎ・鶯宿・夏油・安比高原温泉の人気旅館・露天風呂付き客室＆前沢牛・いわて短角牛の宿
+# 岩手おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/iwate-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 岩手県の温泉旅館・ホテルランキング厳選10宿

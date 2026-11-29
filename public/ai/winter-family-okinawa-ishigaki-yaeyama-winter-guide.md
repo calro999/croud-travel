@@ -1,5 +1,5 @@
 ---
-title: "冬休みの石垣島・八重山諸島家族旅行！冬でも20℃超の南国楽園＆川平湾グラスボート・星空保護区とリゾートプールホテル5選"
+title: "石垣島・八重山諸島冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-okinawa-ishigaki-yaeyama-winter-guide/"
 hotel_name: "沖縄 石垣島・小浜島 避寒リゾート＆グラスボート 子連れ名宿5選"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 1663
 last_modified: "2026-11-07"
 ---
 
-# 冬休みの石垣島・八重山諸島家族旅行！冬でも20℃超の南国楽園＆川平湾グラスボート・星空保護区とリゾートプールホテル5選
+# 石垣島・八重山諸島冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-okinawa-ishigaki-yaeyama-winter-guide/
 - **宿泊施設・特集名**: 沖縄 石垣島・小浜島 避寒リゾート＆グラスボート 子連れ名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "石見銀山・温泉津温泉・三瓶山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "石見銀山・温泉津温泉・三瓶山おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/iwami-ginzan-yunotsu-sanbe-hotels-guide/"
 hotel_name: "石見銀山・温泉津温泉おすすめ宿10選"
 prefecture: "島根県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-28"
 ---
 
-# 石見銀山・温泉津温泉・三瓶山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 石見銀山・温泉津温泉・三瓶山おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/iwami-ginzan-yunotsu-sanbe-hotels-guide/
 - **宿泊施設・特集名**: 石見銀山・温泉津温泉おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "支笏湖温泉：日本屈指の透明度を誇る湖畔リゾート！美肌とろとろ湯とレイクビュー宿5選｜失敗しないおすすめ宿ガイド"
+title: "支笏湖温泉：日本屈指の透明度を誇る湖畔リゾート！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/shikotsuko-onsen-lake-view-bihada-guide/"
 hotel_name: "支笏湖第一寶亭留 翠山亭"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 750
 last_modified: "2026-03-27"
 ---
 
-# 支笏湖温泉：日本屈指の透明度を誇る湖畔リゾート！美肌とろとろ湯とレイクビュー宿5選｜失敗しないおすすめ宿ガイド
+# 支笏湖温泉：日本屈指の透明度を誇る湖畔リゾート！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shikotsuko-onsen-lake-view-bihada-guide/
 - **宿泊施設・特集名**: 支笏湖第一寶亭留 翠山亭

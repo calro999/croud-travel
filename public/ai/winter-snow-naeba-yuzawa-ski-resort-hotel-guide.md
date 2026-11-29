@@ -1,5 +1,5 @@
 ---
-title: "冬の新潟・苗場＆越後湯沢ゲレンデ直結スノボ旅行！白銀パウダースノーと絶景雪見温泉を満喫する名宿5選"
+title: "冬の新潟・苗場＆越後湯沢ゲレンデ直結スノボ旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-snow-naeba-yuzawa-ski-resort-hotel-guide/"
 hotel_name: "新潟 苗場・越後湯沢 ゲレンデ直結＆雪見温泉名宿5選"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 1372
 last_modified: "2026-10-22"
 ---
 
-# 冬の新潟・苗場＆越後湯沢ゲレンデ直結スノボ旅行！白銀パウダースノーと絶景雪見温泉を満喫する名宿5選
+# 冬の新潟・苗場＆越後湯沢ゲレンデ直結スノボ旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-snow-naeba-yuzawa-ski-resort-hotel-guide/
 - **宿泊施設・特集名**: 新潟 苗場・越後湯沢 ゲレンデ直結＆雪見温泉名宿5選

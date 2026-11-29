@@ -1,5 +1,5 @@
 ---
-title: "【紅葉温泉の楽しみ方2026】見頃と宿の選び方＆紅葉が見える絶景露天風呂おすすめ温泉宿10選！箱根・修善寺・定山渓・嵐山"
+title: "【全国の絶景紅葉露天風呂】見頃に合わせて行きたいおすすめ名湯宿10選"
 url: "https://croud-travel.pages.dev/posts/autumn-foliage-leaves-open-air-bath-hotels-guide/"
 hotel_name: "紅葉露天風呂・秋の味覚温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-01-29"
 ---
 
-# 【紅葉温泉の楽しみ方2026】見頃と宿の選び方＆紅葉が見える絶景露天風呂おすすめ温泉宿10選！箱根・修善寺・定山渓・嵐山
+# 【全国の絶景紅葉露天風呂】見頃に合わせて行きたいおすすめ名湯宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-foliage-leaves-open-air-bath-hotels-guide/
 - **宿泊施設・特集名**: 紅葉露天風呂・秋の味覚温泉宿おすすめ10選

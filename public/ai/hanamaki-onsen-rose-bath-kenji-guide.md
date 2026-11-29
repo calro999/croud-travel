@@ -1,5 +1,5 @@
 ---
-title: "【岩手・花巻市】花巻温泉 割烹旅館 廣美亭の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【岩手・花巻市】花巻温泉 割烹旅館 廣美亭の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/hanamaki-onsen-rose-bath-kenji-guide/"
 hotel_name: "花巻温泉 割烹旅館 廣美亭"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 339
 last_modified: "2026-01-30"
 ---
 
-# 【岩手・花巻市】花巻温泉 割烹旅館 廣美亭の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【岩手・花巻市】花巻温泉 割烹旅館 廣美亭の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hanamaki-onsen-rose-bath-kenji-guide/
 - **宿泊施設・特集名**: 花巻温泉 割烹旅館 廣美亭

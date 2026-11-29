@@ -1,5 +1,5 @@
 ---
-title: "奈良公園おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "奈良公園おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nara-nara-10selection/"
 hotel_name: "奈良公園おすすめ温泉宿10選"
 prefecture: "奈良県"
@@ -10,7 +10,7 @@ review_count: 549
 last_modified: "2026-01-29"
 ---
 
-# 奈良公園おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 奈良公園おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nara-nara-10selection/
 - **宿泊施設・特集名**: 奈良公園おすすめ温泉宿10選

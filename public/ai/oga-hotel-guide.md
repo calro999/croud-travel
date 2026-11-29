@@ -1,5 +1,5 @@
 ---
-title: "【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【秋田】男鹿温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/oga-hotel-guide/"
 hotel_name: "男鹿温泉 湯けむりリゾート 男鹿ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 509
 last_modified: "2026-01-27"
 ---
 
-# 【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿ホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【秋田】男鹿温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-hotel-guide/
 - **宿泊施設・特集名**: 男鹿温泉 湯けむりリゾート 男鹿ホテル

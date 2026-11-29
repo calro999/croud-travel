@@ -1,5 +1,5 @@
 ---
-title: "【宮城・大崎市】鳴子温泉 名湯の宿 鳴子ホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【宮城・大崎市】鳴子温泉 名湯の宿 鳴子ホテルの口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/naruko-hotel-guide/"
 hotel_name: "鳴子温泉 名湯の宿 鳴子ホテル"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 2783
 last_modified: "2026-05-26"
 ---
 
-# 【宮城・大崎市】鳴子温泉 名湯の宿 鳴子ホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【宮城・大崎市】鳴子温泉 名湯の宿 鳴子ホテルの口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/naruko-hotel-guide/
 - **宿泊施設・特集名**: 鳴子温泉 名湯の宿 鳴子ホテル

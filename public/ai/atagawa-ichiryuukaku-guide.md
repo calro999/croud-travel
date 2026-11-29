@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】熱川温泉 一柳閣の温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ"
+title: "【静岡】熱川温泉 一柳閣の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/atagawa-ichiryuukaku-guide/"
 hotel_name: "熱川温泉 一柳閣"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1277
 last_modified: "2026-01-12"
 ---
 
-# 【静岡・賀茂】熱川温泉 一柳閣の温泉・露天風呂＆泉質ガイド｜露天風呂・旬の料理・口コミ評判まとめ
+# 【静岡】熱川温泉 一柳閣の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-ichiryuukaku-guide/
 - **宿泊施設・特集名**: 熱川温泉 一柳閣

@@ -1,5 +1,5 @@
 ---
-title: "冬休みの世界遺産・厳島神社宮島子連れ旅！宮島コーラルホテルと大鳥居・宮島水族館みやじマリン・広島牡蠣を味わう家族名宿5選"
+title: "宮島冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-hiroshima-miyajima-coral-hotel-guide/"
 hotel_name: "広島 宮島・宮島口 厳島神社参拝＆宮島水族館 子連れ名宿5選"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 2056
 last_modified: "2026-11-05"
 ---
 
-# 冬休みの世界遺産・厳島神社宮島子連れ旅！宮島コーラルホテルと大鳥居・宮島水族館みやじマリン・広島牡蠣を味わう家族名宿5選
+# 宮島冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-hiroshima-miyajima-coral-hotel-guide/
 - **宿泊施設・特集名**: 広島 宮島・宮島口 厳島神社参拝＆宮島水族館 子連れ名宿5選

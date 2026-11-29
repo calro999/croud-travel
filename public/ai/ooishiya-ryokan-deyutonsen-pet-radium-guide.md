@@ -1,5 +1,5 @@
 ---
-title: "【新潟】五頭温泉郷の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【新潟】五頭温泉郷の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/ooishiya-ryokan-deyutonsen-pet-radium-guide/"
 hotel_name: "五頭温泉郷 出湯温泉 郷愁の宿 大石屋旅館"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 25
 last_modified: "2026-04-15"
 ---
 
-# 【新潟】五頭温泉郷の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【新潟】五頭温泉郷の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/ooishiya-ryokan-deyutonsen-pet-radium-guide/
 - **宿泊施設・特集名**: 五頭温泉郷 出湯温泉 郷愁の宿 大石屋旅館

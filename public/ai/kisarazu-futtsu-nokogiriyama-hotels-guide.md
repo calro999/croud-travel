@@ -1,5 +1,5 @@
 ---
-title: "木更津・富津・鋸山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "木更津・富津・鋸山おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/kisarazu-futtsu-nokogiriyama-hotels-guide/"
 hotel_name: "木更津・富津・鋸山おすすめ宿10選"
 prefecture: "千葉県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-26"
 ---
 
-# 木更津・富津・鋸山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 木更津・富津・鋸山おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kisarazu-futtsu-nokogiriyama-hotels-guide/
 - **宿泊施設・特集名**: 木更津・富津・鋸山おすすめ宿10選

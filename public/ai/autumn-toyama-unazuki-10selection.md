@@ -1,5 +1,5 @@
 ---
-title: "宇奈月温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "宇奈月温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-toyama-unazuki-10selection/"
 hotel_name: "宇奈月温泉おすすめ温泉宿10選"
 prefecture: "富山県"
@@ -10,7 +10,7 @@ review_count: 1562
 last_modified: "2026-09-06"
 ---
 
-# 宇奈月温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 宇奈月温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-toyama-unazuki-10selection/
 - **宿泊施設・特集名**: 宇奈月温泉おすすめ温泉宿10選

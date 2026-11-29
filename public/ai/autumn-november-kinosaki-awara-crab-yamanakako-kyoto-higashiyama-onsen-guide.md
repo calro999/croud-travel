@@ -1,5 +1,5 @@
 ---
-title: "【2026年11月】城崎＆あわら温泉の松葉ガニ・越前ガニ解禁！山中湖紅葉ライトアップと京都永観堂｜楽天名宿4選"
+title: "【2026年11月】城崎＆あわら温泉の松葉ガニ・越前ガニ解禁！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/autumn-november-kinosaki-awara-crab-yamanakako-kyoto-higashiyama-onsen-guide/"
 hotel_name: "城崎温泉 西村屋ホテル招月庭・あわら温泉 グランディア芳泉 ほか"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 1196
 last_modified: "2026-11-02"
 ---
 
-# 【2026年11月】城崎＆あわら温泉の松葉ガニ・越前ガニ解禁！山中湖紅葉ライトアップと京都永観堂｜楽天名宿4選
+# 【2026年11月】城崎＆あわら温泉の松葉ガニ・越前ガニ解禁！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-kinosaki-awara-crab-yamanakako-kyoto-higashiyama-onsen-guide/
 - **宿泊施設・特集名**: 城崎温泉 西村屋ホテル招月庭・あわら温泉 グランディア芳泉 ほか

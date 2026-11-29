@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）の朝食・夕食グルメ徹底解説｜横浜中華街の本格点心＆楽天トラベルCM撮影地になりました"
+title: "【神奈川】箱根小涌園 天悠のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/hakone_kowakien_tenyu/"
 hotel_name: "箱根小涌園 天悠（藤田観光リゾート）"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 905
 last_modified: "2026-05-09"
 ---
 
-# 【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）の朝食・夕食グルメ徹底解説｜横浜中華街の本格点心＆楽天トラベルCM撮影地になりました
+# 【神奈川】箱根小涌園 天悠のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone_kowakien_tenyu/
 - **宿泊施設・特集名**: 箱根小涌園 天悠（藤田観光リゾート）

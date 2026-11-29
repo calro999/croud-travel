@@ -1,5 +1,5 @@
 ---
-title: "【群馬・万座・草津・四万】草津温泉宿 永田屋｜楽天トラベル高評価宿の温泉・客室・料金比較"
+title: "【群馬】草津温泉宿 永田屋の宿泊プラン！温泉・客室・料金情報"
 url: "https://croud-travel.pages.dev/posts/kusatsu-nagataya-guide/"
 hotel_name: "草津温泉宿 永田屋"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 175
 last_modified: "2026-07-08"
 ---
 
-# 【群馬・万座・草津・四万】草津温泉宿 永田屋｜楽天トラベル高評価宿の温泉・客室・料金比較
+# 【群馬】草津温泉宿 永田屋の宿泊プラン！温泉・客室・料金情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-nagataya-guide/
 - **宿泊施設・特集名**: 草津温泉宿 永田屋

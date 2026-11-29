@@ -1,5 +1,5 @@
 ---
-title: "岐阜市・長良川温泉・大垣おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "岐阜市・長良川温泉・大垣おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/gifu-city-nagaragawa-oogaki-hotels-guide/"
 hotel_name: "岐阜市・長良川温泉おすすめ宿10選"
 prefecture: "岐阜県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-18"
 ---
 
-# 岐阜市・長良川温泉・大垣おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 岐阜市・長良川温泉・大垣おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/gifu-city-nagaragawa-oogaki-hotels-guide/
 - **宿泊施設・特集名**: 岐阜市・長良川温泉おすすめ宿10選

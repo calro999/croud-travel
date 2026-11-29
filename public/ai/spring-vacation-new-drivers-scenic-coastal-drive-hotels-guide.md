@@ -1,5 +1,5 @@
 ---
-title: "免許取り立てでも安心の春休み初ドライブ！道幅が広い海沿い直線ルート＆無料大駐車場完備の絶景温泉ホテル5選"
+title: "【春休み初ドライブ旅行】運転しやすい海沿いルート＆駐車場完備の絶景温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/spring-vacation-new-drivers-scenic-coastal-drive-hotels-guide/"
 hotel_name: "下田東急ホテル・伊良湖オーシャンリゾート・グランドメルキュール琵琶湖リゾート＆スパ・鳥羽国際ホテル・伊豆熱川温泉　ホテルカターラ　RESORT＆SPA"
 prefecture: "静岡県・愛知県・滋賀県・三重県"
@@ -9,7 +9,7 @@ rating: 4.29
 last_modified: "2026-11-27"
 ---
 
-# 免許取り立てでも安心の春休み初ドライブ！道幅が広い海沿い直線ルート＆無料大駐車場完備の絶景温泉ホテル5選
+# 【春休み初ドライブ旅行】運転しやすい海沿いルート＆駐車場完備の絶景温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/spring-vacation-new-drivers-scenic-coastal-drive-hotels-guide/
 - **宿泊施設・特集名**: 下田東急ホテル・伊良湖オーシャンリゾート・グランドメルキュール琵琶湖リゾート＆スパ・鳥羽国際ホテル・伊豆熱川温泉　ホテルカターラ　RESORT＆SPA

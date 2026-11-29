@@ -1,5 +1,5 @@
 ---
-title: "【香川・高松/琴平】国の特別名勝・栗林公園「秋の紅葉ライトアップ」＆金刀比羅宮もみじ祭完全攻略！大名庭園の錦秋水鏡と讃岐うどん・こんぴら温泉郷を巡る厳選名宿5選"
+title: "香川の国の特別名勝・栗林公園秋！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-kagawa-ritsurin-garden-lightup-kotohira-onsen-hotels-guide/"
 hotel_name: "栗林公園＆金刀比羅宮周辺 厳選名宿5選"
 prefecture: "香川県"
@@ -10,7 +10,7 @@ review_count: 5058
 last_modified: "2026-01-21"
 ---
 
-# 【香川・高松/琴平】国の特別名勝・栗林公園「秋の紅葉ライトアップ」＆金刀比羅宮もみじ祭完全攻略！大名庭園の錦秋水鏡と讃岐うどん・こんぴら温泉郷を巡る厳選名宿5選
+# 香川の国の特別名勝・栗林公園秋！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kagawa-ritsurin-garden-lightup-kotohira-onsen-hotels-guide/
 - **宿泊施設・特集名**: 栗林公園＆金刀比羅宮周辺 厳選名宿5選

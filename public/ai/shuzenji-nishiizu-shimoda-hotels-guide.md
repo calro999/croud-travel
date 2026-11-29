@@ -1,5 +1,5 @@
 ---
-title: "修善寺・西伊豆・南伊豆下田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "修善寺・西伊豆・南伊豆下田おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/shuzenji-nishiizu-shimoda-hotels-guide/"
 hotel_name: "修善寺・西伊豆・下田おすすめ宿10選"
 prefecture: "静岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-16"
 ---
 
-# 修善寺・西伊豆・南伊豆下田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 修善寺・西伊豆・南伊豆下田おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shuzenji-nishiizu-shimoda-hotels-guide/
 - **宿泊施設・特集名**: 修善寺・西伊豆・下田おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇市】阿蘇内牧温泉 御料理旅館 親和苑の温泉・露天風呂＆泉質ガイド｜料理長が贈る美味しい芸術・【源泉掛け流し】露天風呂（男女別）"
+title: "【熊本】阿蘇内牧温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/aso-shinwaen-part30-guide/"
 hotel_name: "阿蘇内牧温泉 御料理旅館 親和苑"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 196
 last_modified: "2026-07-23"
 ---
 
-# 【熊本・阿蘇市】阿蘇内牧温泉 御料理旅館 親和苑の温泉・露天風呂＆泉質ガイド｜料理長が贈る美味しい芸術・【源泉掛け流し】露天風呂（男女別）
+# 【熊本】阿蘇内牧温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-shinwaen-part30-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 御料理旅館 親和苑

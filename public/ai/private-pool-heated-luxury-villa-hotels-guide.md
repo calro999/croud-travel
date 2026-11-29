@@ -1,5 +1,5 @@
 ---
-title: "プライベートプール付き高級ヴィラホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "プライベートプール付き高級ヴィラホテル10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/private-pool-heated-luxury-villa-hotels-guide/"
 hotel_name: "プライベートプール・温水プール付き高級ヴィラリゾートおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-12"
 ---
 
-# プライベートプール付き高級ヴィラホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# プライベートプール付き高級ヴィラホテル10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/private-pool-heated-luxury-villa-hotels-guide/
 - **宿泊施設・特集名**: プライベートプール・温水プール付き高級ヴィラリゾートおすすめ10選

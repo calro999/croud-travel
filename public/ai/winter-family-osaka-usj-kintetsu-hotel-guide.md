@@ -1,5 +1,5 @@
 ---
-title: "冬休みUSJ子連れ家族旅行！パーク徒歩圏内＆キャラクタールーム・豪華朝食バイキングが嬉しい人気オフィシャルホテル5選"
+title: "【冬休みUSJ家族旅行】パーク徒歩圏内＆キャラクタールームのある人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-osaka-usj-kintetsu-hotel-guide/"
 hotel_name: "大阪 USJオフィシャル＆子連れファミリー人気ホテル5選"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 13949
 last_modified: "2026-10-15"
 ---
 
-# 冬休みUSJ子連れ家族旅行！パーク徒歩圏内＆キャラクタールーム・豪華朝食バイキングが嬉しい人気オフィシャルホテル5選
+# 【冬休みUSJ家族旅行】パーク徒歩圏内＆キャラクタールームのある人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-osaka-usj-kintetsu-hotel-guide/
 - **宿泊施設・特集名**: 大阪 USJオフィシャル＆子連れファミリー人気ホテル5選

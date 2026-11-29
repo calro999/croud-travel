@@ -1,5 +1,5 @@
 ---
-title: "【2027年3月の沖縄・宮古島・石垣島】花粉ゼロの楽園で日本一早い海開き＆ホエールウォッチング！夏前の特別価格で泊まる最高峰ビーチリゾート6選"
+title: "【春の沖縄・宮古島】日本一早い海開き＆クジラに出会うビーチリゾート6選"
 url: "https://croud-travel.pages.dev/posts/march-okinawa-miyakojima-early-summer-whale-watching-luxury-resorts-guide/"
 hotel_name: "ザ・ブセナテラス・ホテルモントレ沖縄　スパ・ルネッサンスリゾートオキ ほか"
 prefecture: "沖縄県"
@@ -9,7 +9,7 @@ rating: 4.65
 last_modified: "2026-11-20"
 ---
 
-# 【2027年3月の沖縄・宮古島・石垣島】花粉ゼロの楽園で日本一早い海開き＆ホエールウォッチング！夏前の特別価格で泊まる最高峰ビーチリゾート6選
+# 【春の沖縄・宮古島】日本一早い海開き＆クジラに出会うビーチリゾート6選
 
 - **URL**: https://croud-travel.pages.dev/posts/march-okinawa-miyakojima-early-summer-whale-watching-luxury-resorts-guide/
 - **宿泊施設・特集名**: ザ・ブセナテラス・ホテルモントレ沖縄　スパ・ルネッサンスリゾートオキ ほか

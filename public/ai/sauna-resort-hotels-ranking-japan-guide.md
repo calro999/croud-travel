@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027年最新】全国サウナが凄いホテル＆温泉旅館ランキング12選｜サウナシュラン受賞・絶景外気浴・天然水風呂の名宿"
+title: "【2026-2027年最新】全国サウナが凄いホテル＆温泉旅館ランキング12選"
 url: "https://croud-travel.pages.dev/posts/sauna-resort-hotels-ranking-japan-guide/"
 hotel_name: "武雄温泉 御船山楽園ホテル"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 2800
 last_modified: "2026-11-09"
 ---
 
-# 【2026-2027年最新】全国サウナが凄いホテル＆温泉旅館ランキング12選｜サウナシュラン受賞・絶景外気浴・天然水風呂の名宿
+# 【2026-2027年最新】全国サウナが凄いホテル＆温泉旅館ランキング12選
 
 - **URL**: https://croud-travel.pages.dev/posts/sauna-resort-hotels-ranking-japan-guide/
 - **宿泊施設・特集名**: 武雄温泉 御船山楽園ホテル

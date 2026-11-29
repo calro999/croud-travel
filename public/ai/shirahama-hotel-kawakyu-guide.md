@@ -1,5 +1,5 @@
 ---
-title: "【和歌山・西牟婁】白浜温泉 ホテル川久の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド"
+title: "【和歌山】白浜温泉 ホテル川久の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/shirahama-hotel-kawakyu-guide/"
 hotel_name: "白浜温泉 ホテル川久"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 3770
 last_modified: "2026-09-30"
 ---
 
-# 【和歌山・西牟婁】白浜温泉 ホテル川久の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド
+# 【和歌山】白浜温泉 ホテル川久の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/shirahama-hotel-kawakyu-guide/
 - **宿泊施設・特集名**: 白浜温泉 ホテル川久

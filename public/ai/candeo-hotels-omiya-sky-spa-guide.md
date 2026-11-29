@@ -1,5 +1,5 @@
 ---
-title: "【埼玉】ＢＢＱ×半露天風呂付き一棟貸切ホテルの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【埼玉】ＢＢＱ×半露天風呂付き一棟貸切ホテルの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/candeo-hotels-omiya-sky-spa-guide/"
 hotel_name: "ＢＢＱ×半露天風呂付き一棟貸切ホテル ｔｅｉｈａｋｕ秩父 茶畑邸"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 25
 last_modified: "2026-03-18"
 ---
 
-# 【埼玉】ＢＢＱ×半露天風呂付き一棟貸切ホテルの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【埼玉】ＢＢＱ×半露天風呂付き一棟貸切ホテルの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/candeo-hotels-omiya-sky-spa-guide/
 - **宿泊施設・特集名**: ＢＢＱ×半露天風呂付き一棟貸切ホテル ｔｅｉｈａｋｕ秩父 茶畑邸

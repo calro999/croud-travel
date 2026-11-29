@@ -1,5 +1,5 @@
 ---
-title: "【北海道】阿寒湖温泉 阿寒湖荘の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【北海道】阿寒湖温泉 阿寒湖荘の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/akan-akankoso-guide/"
 hotel_name: "阿寒湖温泉 阿寒湖荘"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 246
 last_modified: "2026-06-28"
 ---
 
-# 【北海道】阿寒湖温泉 阿寒湖荘の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【北海道】阿寒湖温泉 阿寒湖荘の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/akan-akankoso-guide/
 - **宿泊施設・特集名**: 阿寒湖温泉 阿寒湖荘

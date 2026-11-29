@@ -1,5 +1,5 @@
 ---
-title: "城崎温泉の冬本番・活松葉ガニ会席と雪の柳並木外湯めぐり！七田の外湯巡り手形と玄武洞・出石皿そば名宿ガイド"
+title: "城崎温泉の冬本番・活松葉ガニ会席と雪の柳並木外湯めぐり！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/kinosaki-onsen-matsuba-crab-snow-sotoyu-meguri-guide/"
 hotel_name: "城崎温泉 西村屋ホテル招月庭"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 126
 last_modified: "2026-10-30"
 ---
 
-# 城崎温泉の冬本番・活松葉ガニ会席と雪の柳並木外湯めぐり！七田の外湯巡り手形と玄武洞・出石皿そば名宿ガイド
+# 城崎温泉の冬本番・活松葉ガニ会席と雪の柳並木外湯めぐり！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/kinosaki-onsen-matsuba-crab-snow-sotoyu-meguri-guide/
 - **宿泊施設・特集名**: 城崎温泉 西村屋ホテル招月庭

@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 ほほえみの宿 滝の湯のカップル・記念日ステイ｜天童温泉と宿泊者専用ラウンジで心身をやさしく整える滞在と客室・露天風呂ガイド"
+title: "【山形】天童温泉記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/tendo-takinoyu-guide/"
 hotel_name: "天童温泉 ほほえみの宿 滝の湯"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1058
 last_modified: "2026-05-03"
 ---
 
-# 【山形・天童市】天童温泉 ほほえみの宿 滝の湯のカップル・記念日ステイ｜天童温泉と宿泊者専用ラウンジで心身をやさしく整える滞在と客室・露天風呂ガイド
+# 【山形】天童温泉記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-takinoyu-guide/
 - **宿泊施設・特集名**: 天童温泉 ほほえみの宿 滝の湯

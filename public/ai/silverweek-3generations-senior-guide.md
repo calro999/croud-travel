@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027冬休み・お正月】三世代・シニア家族旅行におすすめの温泉宿6選｜バリアフリー・個室食・貸切風呂で安心の冬旅"
+title: "【三世代・シニア旅行】バリアフリー・個室食・貸切風呂で安心の温泉宿6選"
 url: "https://croud-travel.pages.dev/posts/silverweek-3generations-senior-guide/"
 hotel_name: "年末年始の帰省兼ねてゆったり滞在！段差控えめ客室・部屋食/個室食・広々貸切風呂が揃う全国の三世代名宿"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 2200
 last_modified: "2026-11-20"
 ---
 
-# 【2026-2027冬休み・お正月】三世代・シニア家族旅行におすすめの温泉宿6選｜バリアフリー・個室食・貸切風呂で安心の冬旅
+# 【三世代・シニア旅行】バリアフリー・個室食・貸切風呂で安心の温泉宿6選
 
 - **URL**: https://croud-travel.pages.dev/posts/silverweek-3generations-senior-guide/
 - **宿泊施設・特集名**: 年末年始の帰省兼ねてゆったり滞在！段差控えめ客室・部屋食/個室食・広々貸切風呂が揃う全国の三世代名宿

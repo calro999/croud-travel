@@ -1,5 +1,5 @@
 ---
-title: "冬休みの長野・野沢温泉外湯めぐり＆天然パウダースノー！学生友達旅で熱湯風呂と温泉街散策を満喫する名宿5選"
+title: "冬休みの長野・野沢温泉外湯めぐり＆天然パウダースノー！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-nagano-nozawa-onsen-sotoyu-guide/"
 hotel_name: "長野 野沢温泉 外湯13箇所巡り＆スノボ友達旅名宿5選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 839
 last_modified: "2026-11-06"
 ---
 
-# 冬休みの長野・野沢温泉外湯めぐり＆天然パウダースノー！学生友達旅で熱湯風呂と温泉街散策を満喫する名宿5選
+# 冬休みの長野・野沢温泉外湯めぐり＆天然パウダースノー！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-nagano-nozawa-onsen-sotoyu-guide/
 - **宿泊施設・特集名**: 長野 野沢温泉 外湯13箇所巡り＆スノボ友達旅名宿5選

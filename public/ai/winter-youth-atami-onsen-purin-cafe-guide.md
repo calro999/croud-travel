@@ -1,5 +1,5 @@
 ---
-title: "冬休みの熱海温泉街食べ歩き＆映えカフェ女子旅！熱海プリンとMOA美術館円形ホール・オーシャンビュー格安名宿5選"
+title: "冬休みの熱海温泉街食べ歩き＆映えカフェ女子旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-atami-onsen-purin-cafe-guide/"
 hotel_name: "静岡 熱海温泉 熱海プリン食べ歩き＆MOA美術館映え 学生・女子旅名宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-10-30"
 ---
 
-# 冬休みの熱海温泉街食べ歩き＆映えカフェ女子旅！熱海プリンとMOA美術館円形ホール・オーシャンビュー格安名宿5選
+# 冬休みの熱海温泉街食べ歩き＆映えカフェ女子旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-atami-onsen-purin-cafe-guide/
 - **宿泊施設・特集名**: 静岡 熱海温泉 熱海プリン食べ歩き＆MOA美術館映え 学生・女子旅名宿5選

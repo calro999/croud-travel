@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】茶室がある名門宿・数寄屋建築＆本格お抹茶体験の温泉旅館おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "茶室がある名門宿・数寄屋建築！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/chashitsu-tea-ceremony-sukiya-onsen-ryokan-hotels-guide/"
 hotel_name: "茶室がある名門宿・数寄屋建築＆本格お抹茶体験の温泉旅館おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 908
 last_modified: "2026-07-31"
 ---
 
-# 【2026最新】茶室がある名門宿・数寄屋建築＆本格お抹茶体験の温泉旅館おすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# 茶室がある名門宿・数寄屋建築！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/chashitsu-tea-ceremony-sukiya-onsen-ryokan-hotels-guide/
 - **宿泊施設・特集名**: 茶室がある名門宿・数寄屋建築＆本格お抹茶体験の温泉旅館おすすめ10選

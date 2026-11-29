@@ -1,5 +1,5 @@
 ---
-title: "冬休みの富士急ハイランド絶叫制覇＆河口湖ほうとう友達旅行！ええじゃないか絶叫とお泊まり温泉ロッジ名宿5選"
+title: "冬休みの富士急ハイランド絶叫制覇＆河口湖ほうとう友達旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-fujiq-highland-roller-coaster-guide/"
 hotel_name: "山梨 富士急ハイランド絶叫アトラクション＆河口湖 学生アクティブ名宿5選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-10-26"
 ---
 
-# 冬休みの富士急ハイランド絶叫制覇＆河口湖ほうとう友達旅行！ええじゃないか絶叫とお泊まり温泉ロッジ名宿5選
+# 冬休みの富士急ハイランド絶叫制覇＆河口湖ほうとう友達旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-fujiq-highland-roller-coaster-guide/
 - **宿泊施設・特集名**: 山梨 富士急ハイランド絶叫アトラクション＆河口湖 学生アクティブ名宿5選

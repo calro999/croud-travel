@@ -1,5 +1,5 @@
 ---
-title: "冬休みの兵庫シルク温泉やまびこ＆城崎・出石家族旅行！つるつる美肌の湯と旬の松葉ガニ・出石皿そば名宿5選"
+title: "兵庫シルク温泉やまびこ＆城崎冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-hyogo-tango-silk-onsen-crab-guide/"
 hotel_name: "兵庫 但馬 シルク温泉やまびこ＆松葉ガニ・出石皿そば子連れ名宿5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-10-27"
 ---
 
-# 冬休みの兵庫シルク温泉やまびこ＆城崎・出石家族旅行！つるつる美肌の湯と旬の松葉ガニ・出石皿そば名宿5選
+# 兵庫シルク温泉やまびこ＆城崎冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-hyogo-tango-silk-onsen-crab-guide/
 - **宿泊施設・特集名**: 兵庫 但馬 シルク温泉やまびこ＆松葉ガニ・出石皿そば子連れ名宿5選

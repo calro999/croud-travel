@@ -1,5 +1,5 @@
 ---
-title: "【夏休みの温泉＆プール付きおすすめホテル10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較"
+title: "【インフィニティ温泉プール】絶景スパリゾートを満喫するおすすめ宿10選"
 url: "https://croud-travel.pages.dev/posts/heated-infinity-onsen-pool-spa-resort-hotels-guide/"
 hotel_name: "温泉＆プール付きおすすめリゾートホテル特集"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 4120
 last_modified: "2026-04-14"
 ---
 
-# 【夏休みの温泉＆プール付きおすすめホテル10選】楽天トラベル高評価の人気ホテル・温泉旅館｜客室・料理・口コミ徹底比較
+# 【インフィニティ温泉プール】絶景スパリゾートを満喫するおすすめ宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/heated-infinity-onsen-pool-spa-resort-hotels-guide/
 - **宿泊施設・特集名**: 温泉＆プール付きおすすめリゾートホテル特集

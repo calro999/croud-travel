@@ -1,5 +1,5 @@
 ---
-title: "宇奈月温泉：黒部峡谷トロッコ電車の拠点！日本一の透明度を誇る名湯旅館7選｜失敗しないおすすめ宿ガイド"
+title: "宇奈月温泉：黒部峡谷トロッコ電車の拠点！日本一の透明度を誇る名湯旅館7選"
 url: "https://croud-travel.pages.dev/posts/unazuki-kurobe-gorge-trolley-ryokan-guide/"
 hotel_name: "ＴＯＧＥＮ 黒部 宇奈月温泉"
 prefecture: "富山県"
@@ -10,7 +10,7 @@ review_count: 1231
 last_modified: "2026-03-09"
 ---
 
-# 宇奈月温泉：黒部峡谷トロッコ電車の拠点！日本一の透明度を誇る名湯旅館7選｜失敗しないおすすめ宿ガイド
+# 宇奈月温泉：黒部峡谷トロッコ電車の拠点！日本一の透明度を誇る名湯旅館7選
 
 - **URL**: https://croud-travel.pages.dev/posts/unazuki-kurobe-gorge-trolley-ryokan-guide/
 - **宿泊施設・特集名**: ＴＯＧＥＮ 黒部 宇奈月温泉

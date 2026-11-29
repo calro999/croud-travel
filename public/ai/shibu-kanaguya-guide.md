@@ -1,5 +1,5 @@
 ---
-title: "【長野・下高井】渋温泉 歴史の宿 金具屋の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【長野・下高井】渋温泉 歴史の宿 金具屋の口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/shibu-kanaguya-guide/"
 hotel_name: "渋温泉 歴史の宿 金具屋"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 1035
 last_modified: "2026-03-12"
 ---
 
-# 【長野・下高井】渋温泉 歴史の宿 金具屋の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【長野・下高井】渋温泉 歴史の宿 金具屋の口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/shibu-kanaguya-guide/
 - **宿泊施設・特集名**: 渋温泉 歴史の宿 金具屋

@@ -1,5 +1,5 @@
 ---
-title: "【鍛造温泉・刀鍛冶体験の旅】日本刀・包丁の鍛造見学ができる全国の名湯＆おすすめ温泉旅館ガイド（関・越前・燕三条・奥出雲）"
+title: "【鍛造・刀鍛冶体験の旅】刃物の名産地を巡るおすすめ温泉旅館ガイド"
 url: "https://croud-travel.pages.dev/posts/blacksmith-blade-forging-artisan-onsen-hotels-guide/"
 hotel_name: "世界が認める日本の鍛冶・金属加工の聖地へ。職人の工房見学や包丁研ぎ体験と、近隣の名湯宿で過ごす知的好奇心の旅"
 prefecture: "新潟県・岐阜県・福井県"
@@ -10,7 +10,7 @@ review_count: 558
 last_modified: "2026-04-13"
 ---
 
-# 【鍛造温泉・刀鍛冶体験の旅】日本刀・包丁の鍛造見学ができる全国の名湯＆おすすめ温泉旅館ガイド（関・越前・燕三条・奥出雲）
+# 【鍛造・刀鍛冶体験の旅】刃物の名産地を巡るおすすめ温泉旅館ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/blacksmith-blade-forging-artisan-onsen-hotels-guide/
 - **宿泊施設・特集名**: 世界が認める日本の鍛冶・金属加工の聖地へ。職人の工房見学や包丁研ぎ体験と、近隣の名湯宿で過ごす知的好奇心の旅

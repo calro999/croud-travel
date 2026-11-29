@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・神戸市】有馬温泉 有馬グランドホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【兵庫・神戸市】有馬温泉 有馬グランドホテルの口コミ評価＆滞在ガイド"
 url: "https://croud-travel.pages.dev/posts/arima-onsen-luxury-guide/"
 hotel_name: "有馬温泉 有馬グランドホテル"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 1797
 last_modified: "2026-02-21"
 ---
 
-# 【兵庫・神戸市】有馬温泉 有馬グランドホテルの口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【兵庫・神戸市】有馬温泉 有馬グランドホテルの口コミ評価＆滞在ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/arima-onsen-luxury-guide/
 - **宿泊施設・特集名**: 有馬温泉 有馬グランドホテル

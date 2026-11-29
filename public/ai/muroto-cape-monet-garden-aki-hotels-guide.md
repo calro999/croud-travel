@@ -1,5 +1,5 @@
 ---
-title: "室戸岬・北川村モネの庭おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "室戸岬・北川村モネの庭おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/muroto-cape-monet-garden-aki-hotels-guide/"
 hotel_name: "室戸岬・モネの庭おすすめ宿10選"
 prefecture: "高知県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-13"
 ---
 
-# 室戸岬・北川村モネの庭おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 室戸岬・北川村モネの庭おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/muroto-cape-monet-garden-aki-hotels-guide/
 - **宿泊施設・特集名**: 室戸岬・モネの庭おすすめ宿10選

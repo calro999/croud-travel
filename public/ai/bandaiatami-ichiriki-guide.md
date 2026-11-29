@@ -1,5 +1,5 @@
 ---
-title: "【福島・山市】磐梯熱海温泉 四季彩 一力の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【福島】磐梯熱海温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/bandaiatami-ichiriki-guide/"
 hotel_name: "磐梯熱海温泉 四季彩 一力"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 1049
 last_modified: "2026-10-02"
 ---
 
-# 【福島・山市】磐梯熱海温泉 四季彩 一力の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【福島】磐梯熱海温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/bandaiatami-ichiriki-guide/
 - **宿泊施設・特集名**: 磐梯熱海温泉 四季彩 一力

@@ -1,5 +1,5 @@
 ---
-title: "【三重・なばなの里】2026なばなの里イルミネーション完全攻略！国内最大級の光の祭典と紅葉水鏡＆伊勢湾の味覚を堪能する厳選名宿5選"
+title: "三重のなばなの里イルミネーショ！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-mie-nabana-no-sato-illumination-nagashima-hotels-guide/"
 hotel_name: "なばなの里イルミネーション周辺 厳選宿5選"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 1408
 last_modified: "2026-10-19"
 ---
 
-# 【三重・なばなの里】2026なばなの里イルミネーション完全攻略！国内最大級の光の祭典と紅葉水鏡＆伊勢湾の味覚を堪能する厳選名宿5選
+# 三重のなばなの里イルミネーショ！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-mie-nabana-no-sato-illumination-nagashima-hotels-guide/
 - **宿泊施設・特集名**: なばなの里イルミネーション周辺 厳選宿5選

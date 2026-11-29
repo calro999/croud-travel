@@ -1,5 +1,5 @@
 ---
-title: "【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）の朝食・夕食グルメ徹底解説｜豪快な藁焼きカツオのたたき＆昭和24年創業・高知城まで徒歩10分"
+title: "【高知】高知城下の天然温泉のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/kochi-sansuien-castle-history-tataki-guide/"
 hotel_name: "高知城下の天然温泉 三翠園（さんすいえん）"
 prefecture: "高知県"
@@ -10,7 +10,7 @@ review_count: 2569
 last_modified: "2026-05-30"
 ---
 
-# 【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）の朝食・夕食グルメ徹底解説｜豪快な藁焼きカツオのたたき＆昭和24年創業・高知城まで徒歩10分
+# 【高知】高知城下の天然温泉のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/kochi-sansuien-castle-history-tataki-guide/
 - **宿泊施設・特集名**: 高知城下の天然温泉 三翠園（さんすいえん）

@@ -1,5 +1,5 @@
 ---
-title: "【徳島の有名なもの＆名物グルメ完全ガイド】徳島の王道名所・人気お土産・地酒・おすすめ温泉宿（地鶏の王様・阿波尾鶏の炭火焼）"
+title: "徳島の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tokushima-famous-things-gourmet-spots-guide/"
 hotel_name: "徳島県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "徳島県"
@@ -10,7 +10,7 @@ review_count: 513
 last_modified: "2026-01-26"
 ---
 
-# 【徳島の有名なもの＆名物グルメ完全ガイド】徳島の王道名所・人気お土産・地酒・おすすめ温泉宿（地鶏の王様・阿波尾鶏の炭火焼）
+# 徳島の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tokushima-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 徳島県の有名なもの・観光名所＆厳選おすすめ宿特集

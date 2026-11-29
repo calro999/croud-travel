@@ -1,5 +1,5 @@
 ---
-title: "十和田湖・奥入瀬・酸ヶ湯おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "十和田湖・奥入瀬・酸ヶ湯おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-aomori-hirosaki-towada-10selection/"
 hotel_name: "十和田湖・奥入瀬・酸ヶ湯おすすめ温泉宿10選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 1271
 last_modified: "2026-01-21"
 ---
 
-# 十和田湖・奥入瀬・酸ヶ湯おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 十和田湖・奥入瀬・酸ヶ湯おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-aomori-hirosaki-towada-10selection/
 - **宿泊施設・特集名**: 十和田湖・奥入瀬・酸ヶ湯おすすめ温泉宿10選

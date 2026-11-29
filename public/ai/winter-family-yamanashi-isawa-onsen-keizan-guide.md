@@ -1,5 +1,5 @@
 ---
-title: "冬休みの信玄の隠し湯・甲州石和温泉家族旅行！華やぎの章慶山の太鼓ショー＆豪華朝食バイキング・いちご狩り名宿5選"
+title: "信玄の隠し湯冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-yamanashi-isawa-onsen-keizan-guide/"
 hotel_name: "山梨 石和温泉 慶山太鼓ショー＆いちご狩り 子連れファミリー名宿5選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 2026
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの信玄の隠し湯・甲州石和温泉家族旅行！華やぎの章慶山の太鼓ショー＆豪華朝食バイキング・いちご狩り名宿5選
+# 信玄の隠し湯冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-yamanashi-isawa-onsen-keizan-guide/
 - **宿泊施設・特集名**: 山梨 石和温泉 慶山太鼓ショー＆いちご狩り 子連れファミリー名宿5選

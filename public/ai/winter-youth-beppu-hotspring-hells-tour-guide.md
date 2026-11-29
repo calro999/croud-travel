@@ -1,5 +1,5 @@
 ---
-title: "冬休みの別府地獄めぐり＆湯けむり展望学生旅行！海地獄コバルトブルーととり天・天然温泉サウナ名宿5選"
+title: "冬休みの別府地獄めぐり＆湯けむり展望学生旅行！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-beppu-hotspring-hells-tour-guide/"
 hotel_name: "大分 別府温泉 別府地獄めぐり＆とり天グルメ 学生湯けむり名宿5選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの別府地獄めぐり＆湯けむり展望学生旅行！海地獄コバルトブルーととり天・天然温泉サウナ名宿5選
+# 冬休みの別府地獄めぐり＆湯けむり展望学生旅行！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-beppu-hotspring-hells-tour-guide/
 - **宿泊施設・特集名**: 大分 別府温泉 別府地獄めぐり＆とり天グルメ 学生湯けむり名宿5選

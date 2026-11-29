@@ -1,5 +1,5 @@
 ---
-title: "活あわびの踊り焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "活あわびの踊り焼きが美味しいおすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-live-abalone-grilled-hotels-guide/"
 hotel_name: "活あわび踊り焼き・炭火焼き極上鮑会席おすすめ宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-05"
 ---
 
-# 活あわびの踊り焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 活あわびの踊り焼きが美味しいおすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-live-abalone-grilled-hotels-guide/
 - **宿泊施設・特集名**: 活あわび踊り焼き・炭火焼き極上鮑会席おすすめ宿10選

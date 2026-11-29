@@ -1,5 +1,5 @@
 ---
-title: "函館・湯の川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "函館・湯の川温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-hakodate-10selection/"
 hotel_name: "函館・湯の川温泉おすすめ温泉宿10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 476
 last_modified: "2026-07-08"
 ---
 
-# 函館・湯の川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 函館・湯の川温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-hakodate-10selection/
 - **宿泊施設・特集名**: 函館・湯の川温泉おすすめ温泉宿10選

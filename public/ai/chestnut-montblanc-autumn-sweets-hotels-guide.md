@@ -1,5 +1,5 @@
 ---
-title: "和栗モンブラン＆栗スイーツ旅：小布施栗・丹波栗を味わう秋のご褒美スイーツ温泉ステイ｜失敗しないおすすめ宿ガイド"
+title: "【和栗モンブラン＆栗スイーツ旅】秋のご褒美スイーツと癒やしの温泉ステイ"
 url: "https://croud-travel.pages.dev/posts/chestnut-montblanc-autumn-sweets-hotels-guide/"
 hotel_name: "絞りたて和栗モンブランや栗おこわ、栗懐石。栗の聖地で楽しむ極上スイーツと秋の温泉リトリート"
 prefecture: "長野県・京都府・兵庫県"
@@ -10,7 +10,7 @@ review_count: 779
 last_modified: "2026-09-16"
 ---
 
-# 和栗モンブラン＆栗スイーツ旅：小布施栗・丹波栗を味わう秋のご褒美スイーツ温泉ステイ｜失敗しないおすすめ宿ガイド
+# 【和栗モンブラン＆栗スイーツ旅】秋のご褒美スイーツと癒やしの温泉ステイ
 
 - **URL**: https://croud-travel.pages.dev/posts/chestnut-montblanc-autumn-sweets-hotels-guide/
 - **宿泊施設・特集名**: 絞りたて和栗モンブランや栗おこわ、栗懐石。栗の聖地で楽しむ極上スイーツと秋の温泉リトリート

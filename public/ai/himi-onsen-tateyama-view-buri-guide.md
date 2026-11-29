@@ -1,5 +1,5 @@
 ---
-title: "【富山】氷見温泉郷の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【富山】氷見温泉郷の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/himi-onsen-tateyama-view-buri-guide/"
 hotel_name: "氷見温泉郷 魚巡りの宿 永芳閣（ＢＢＨホテルグループ）"
 prefecture: "富山県"
@@ -10,7 +10,7 @@ review_count: 1731
 last_modified: "2026-10-16"
 ---
 
-# 【富山】氷見温泉郷の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【富山】氷見温泉郷の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/himi-onsen-tateyama-view-buri-guide/
 - **宿泊施設・特集名**: 氷見温泉郷 魚巡りの宿 永芳閣（ＢＢＨホテルグループ）

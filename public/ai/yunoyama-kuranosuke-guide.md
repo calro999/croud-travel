@@ -1,5 +1,5 @@
 ---
-title: "【三重・三重郡】湯の山温泉 渓流の宿 観光旅館 蔵之助に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【三重】湯の山温泉宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/yunoyama-kuranosuke-guide/"
 hotel_name: "湯の山温泉 渓流の宿 観光旅館 蔵之助"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 40
 last_modified: "2026-08-22"
 ---
 
-# 【三重・三重郡】湯の山温泉 渓流の宿 観光旅館 蔵之助に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【三重】湯の山温泉宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-kuranosuke-guide/
 - **宿泊施設・特集名**: 湯の山温泉 渓流の宿 観光旅館 蔵之助

@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の四国・道後温泉】本館保存修理完了記念と松山城の紅葉！名物宇和島鯛めし＆美肌湯を愉しむおすすめ温泉旅館5選（2026最新）"
+title: "四国の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-ehime-dogo-onsen-matsuyama-taimeshi-guide/"
 hotel_name: "愛媛 道後温泉本館＆松山城紅葉の名湯宿5選"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 2096
 last_modified: "2026-11-04"
 ---
 
-# 【10月-11月の四国・道後温泉】本館保存修理完了記念と松山城の紅葉！名物宇和島鯛めし＆美肌湯を愉しむおすすめ温泉旅館5選（2026最新）
+# 四国の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-ehime-dogo-onsen-matsuyama-taimeshi-guide/
 - **宿泊施設・特集名**: 愛媛 道後温泉本館＆松山城紅葉の名湯宿5選

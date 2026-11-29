@@ -1,5 +1,5 @@
 ---
-title: "トンボ玉・吹きガラス・切子細工！ガラス工芸体験ができる名門温泉宿おすすめ10選 ｜ 小樽・伊豆高原・長浜・諏訪湖・山中温泉"
+title: "【吹きガラス・切子細工体験】伝統工芸と温泉を楽しむおすすめ名宿10選"
 url: "https://croud-travel.pages.dev/posts/glass-blowing-tombodama-craft-artisan-onsen-hotels-guide/"
 hotel_name: "トンボ玉・吹きガラス・切子細工！ガラス工芸体験ができる名門温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 294
 last_modified: "2026-06-12"
 ---
 
-# トンボ玉・吹きガラス・切子細工！ガラス工芸体験ができる名門温泉宿おすすめ10選 ｜ 小樽・伊豆高原・長浜・諏訪湖・山中温泉
+# 【吹きガラス・切子細工体験】伝統工芸と温泉を楽しむおすすめ名宿10選
 
 - **URL**: https://croud-travel.pages.dev/posts/glass-blowing-tombodama-craft-artisan-onsen-hotels-guide/
 - **宿泊施設・特集名**: トンボ玉・吹きガラス・切子細工！ガラス工芸体験ができる名門温泉宿おすすめ10選

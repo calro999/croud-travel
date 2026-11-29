@@ -1,5 +1,5 @@
 ---
-title: "地獄谷野猿公苑スノーモンキーと渋温泉・湯田中温泉郷の旅！九湯めぐりと冬の信州牛会席を満喫する名旅館厳選ガイド"
+title: "地獄谷野猿公苑スノーモンキーと渋温泉・湯田中温泉郷の旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/snow-monkey-jigokudani-shibu-yudanaka-onsen-guide/"
 hotel_name: "渋温泉 大陽館 ヤマト屋"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 338
 last_modified: "2026-06-09"
 ---
 
-# 地獄谷野猿公苑スノーモンキーと渋温泉・湯田中温泉郷の旅！九湯めぐりと冬の信州牛会席を満喫する名旅館厳選ガイド
+# 地獄谷野猿公苑スノーモンキーと渋温泉・湯田中温泉郷の旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/snow-monkey-jigokudani-shibu-yudanaka-onsen-guide/
 - **宿泊施設・特集名**: 渋温泉 大陽館 ヤマト屋

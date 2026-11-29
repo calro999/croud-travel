@@ -1,5 +1,5 @@
 ---
-title: "【全国厳選】日本酒・地酒ペアリング温泉宿おすすめ10選｜楽天トラベル高評価宿の温泉・客室・料金比較"
+title: "全国厳選】日本酒・地酒ペアリン！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/sake-brewery-pairing-gourmet-onsen-hotels-guide/"
 hotel_name: "日本酒・地酒ペアリング温泉宿おすすめ10選"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 568
 last_modified: "2026-03-09"
 ---
 
-# 【全国厳選】日本酒・地酒ペアリング温泉宿おすすめ10選｜楽天トラベル高評価宿の温泉・客室・料金比較
+# 全国厳選】日本酒・地酒ペアリン！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/sake-brewery-pairing-gourmet-onsen-hotels-guide/
 - **宿泊施設・特集名**: 日本酒・地酒ペアリング温泉宿おすすめ10選

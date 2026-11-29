@@ -1,5 +1,5 @@
 ---
-title: "【岩手・雫石/盛岡】小岩井農場「銀河農場の夜2026」＆鶯宿温泉・繋温泉の雪見露天完全攻略！東北最大級100万球の光の回廊と岩手山白銀絶景、前沢牛・雫石牛ステーキを堪能する名宿5選"
+title: "岩手の小岩井農場銀河農場の夜！絶景とディナーを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-iwate-koiwai-farm-milky-way-illumination-oujuku-shizukuishi-hotels-guide/"
 hotel_name: "雫石プリンスホテル・フラワー＆ガーデン ホテル森の風鶯宿 ほか"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 2523
 last_modified: "2026-11-03"
 ---
 
-# 【岩手・雫石/盛岡】小岩井農場「銀河農場の夜2026」＆鶯宿温泉・繋温泉の雪見露天完全攻略！東北最大級100万球の光の回廊と岩手山白銀絶景、前沢牛・雫石牛ステーキを堪能する名宿5選
+# 岩手の小岩井農場銀河農場の夜！絶景とディナーを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-iwate-koiwai-farm-milky-way-illumination-oujuku-shizukuishi-hotels-guide/
 - **宿泊施設・特集名**: 雫石プリンスホテル・フラワー＆ガーデン ホテル森の風鶯宿 ほか

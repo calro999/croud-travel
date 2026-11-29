@@ -1,5 +1,5 @@
 ---
-title: "【北海道・釧路市】あかん遊久の里鶴雅の朝食・夕食グルメ徹底解説｜客室設備・アクセス・周辺観光ガイド"
+title: "【北海道】あかん遊久の里鶴雅のグルメ解説！名物朝食バイキング＆夕食"
 url: "https://croud-travel.pages.dev/posts/akan-onsen-yados-guide/"
 hotel_name: "あかん遊久の里鶴雅"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1917
 last_modified: "2026-09-17"
 ---
 
-# 【北海道・釧路市】あかん遊久の里鶴雅の朝食・夕食グルメ徹底解説｜客室設備・アクセス・周辺観光ガイド
+# 【北海道】あかん遊久の里鶴雅のグルメ解説！名物朝食バイキング＆夕食
 
 - **URL**: https://croud-travel.pages.dev/posts/akan-onsen-yados-guide/
 - **宿泊施設・特集名**: あかん遊久の里鶴雅

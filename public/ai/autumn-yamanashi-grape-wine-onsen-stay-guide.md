@@ -1,5 +1,5 @@
 ---
-title: "【10月-11月の山梨フルーツ温泉旅】勝沼ぶどう狩り＆甲州ワイナリー巡り！石和温泉の美肌湯と甲州牛を味わう厳選旅館5選（2026秋）"
+title: "山梨フルーツ温泉旅の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-yamanashi-grape-wine-onsen-stay-guide/"
 hotel_name: "山梨 勝沼ぶどう狩り＆石和温泉ワイナリー宿5選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1840
 last_modified: "2026-10-23"
 ---
 
-# 【10月-11月の山梨フルーツ温泉旅】勝沼ぶどう狩り＆甲州ワイナリー巡り！石和温泉の美肌湯と甲州牛を味わう厳選旅館5選（2026秋）
+# 山梨フルーツ温泉旅の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamanashi-grape-wine-onsen-stay-guide/
 - **宿泊施設・特集名**: 山梨 勝沼ぶどう狩り＆石和温泉ワイナリー宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027年最新】全国絶景インフィニティ温泉＆天空露天風呂ランキングTOP12｜海・富士山・雲海・夜景を一望する奇跡の宿決定版"
+title: "【全国】絶景インフィニティ温泉＆天空露天風呂ランキングTOP12"
 url: "https://croud-travel.pages.dev/posts/japan-infinity-sky-onsen-hotels-ranking-best-guide/"
 hotel_name: "全国絶景インフィニティ温泉＆天空露天風呂12選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 3200
 last_modified: "2026-11-10T09:50:31.954Z"
 ---
 
-# 【2026-2027年最新】全国絶景インフィニティ温泉＆天空露天風呂ランキングTOP12｜海・富士山・雲海・夜景を一望する奇跡の宿決定版
+# 【全国】絶景インフィニティ温泉＆天空露天風呂ランキングTOP12
 
 - **URL**: https://croud-travel.pages.dev/posts/japan-infinity-sky-onsen-hotels-ranking-best-guide/
 - **宿泊施設・特集名**: 全国絶景インフィニティ温泉＆天空露天風呂12選

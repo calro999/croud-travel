@@ -1,5 +1,5 @@
 ---
-title: "【北海道・登別市】登別温泉 第一滝本館の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド"
+title: "【北海道】登別温泉 第一滝本館の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-salmon-ikura-guide/"
 hotel_name: "登別温泉 第一滝本館"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 4044
 last_modified: "2026-09-09"
 ---
 
-# 【北海道・登別市】登別温泉 第一滝本館の温泉・露天風呂＆泉質ガイド｜源泉と地元美食を味わう宿泊ガイド
+# 【北海道】登別温泉 第一滝本館の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-salmon-ikura-guide/
 - **宿泊施設・特集名**: 登別温泉 第一滝本館

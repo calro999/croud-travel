@@ -1,5 +1,5 @@
 ---
-title: "【石川・加賀市】山代温泉 雄山閣（ＢＢＨホテルグループ）の温泉・露天風呂＆泉質ガイド｜加賀山代を彩る旬の味覚と源泉露天風呂・周辺観光"
+title: "【石川】山代温泉 雄山閣の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/larc-link-mv-location-kanazawa-21-museum-guide/"
 hotel_name: "山代温泉 雄山閣（ＢＢＨホテルグループ）"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 728
 last_modified: "2026-09-02"
 ---
 
-# 【石川・加賀市】山代温泉 雄山閣（ＢＢＨホテルグループ）の温泉・露天風呂＆泉質ガイド｜加賀山代を彩る旬の味覚と源泉露天風呂・周辺観光
+# 【石川】山代温泉 雄山閣の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/larc-link-mv-location-kanazawa-21-museum-guide/
 - **宿泊施設・特集名**: 山代温泉 雄山閣（ＢＢＨホテルグループ）

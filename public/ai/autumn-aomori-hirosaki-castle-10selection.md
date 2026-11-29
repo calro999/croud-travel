@@ -1,5 +1,5 @@
 ---
-title: "弘前・岩木山・嶽温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "弘前・岩木山・嶽温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-aomori-hirosaki-castle-10selection/"
 hotel_name: "弘前・岩木山・嶽温泉おすすめ温泉宿10選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 2775
 last_modified: "2026-07-26"
 ---
 
-# 弘前・岩木山・嶽温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 弘前・岩木山・嶽温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-aomori-hirosaki-castle-10selection/
 - **宿泊施設・特集名**: 弘前・岩木山・嶽温泉おすすめ温泉宿10選

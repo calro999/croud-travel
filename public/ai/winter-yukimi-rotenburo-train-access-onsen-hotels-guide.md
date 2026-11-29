@@ -1,5 +1,5 @@
 ---
-title: "【雪道運転不要】新幹線・電車＆送迎で行ける全国の絶景「雪見露天風呂」温泉宿16選｜スタッドレスなしで楽しむ冬旅"
+title: "【雪道運転不要】新幹線や電車で行ける絶景雪見露天風呂の温泉宿16選"
 url: "https://croud-travel.pages.dev/posts/winter-yukimi-rotenburo-train-access-onsen-hotels-guide/"
 hotel_name: "上越・北陸・東北新幹線＆札幌バス直結！車なしで安心して行けるコスパ宿＆名門秘湯を厳選"
 prefecture: "全国（新潟・群馬・長野・東北・北海道）"
@@ -10,7 +10,7 @@ review_count: 1600
 last_modified: "2026-11-15"
 ---
 
-# 【雪道運転不要】新幹線・電車＆送迎で行ける全国の絶景「雪見露天風呂」温泉宿16選｜スタッドレスなしで楽しむ冬旅
+# 【雪道運転不要】新幹線や電車で行ける絶景雪見露天風呂の温泉宿16選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-yukimi-rotenburo-train-access-onsen-hotels-guide/
 - **宿泊施設・特集名**: 上越・北陸・東北新幹線＆札幌バス直結！車なしで安心して行けるコスパ宿＆名門秘湯を厳選

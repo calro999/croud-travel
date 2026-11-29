@@ -1,5 +1,5 @@
 ---
-title: "全国厳選の幅広キングベッド＆ハリウッドツイン 快眠ホテルおすすめ宿！温泉と客室を楽しむ厳選プラン"
+title: "全国厳選の幅広キングベッド＆ハリウッドツイン 快眠ホテルおすすめ宿！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/hotel-king-bed-hollywood-twin-guide/"
 hotel_name: "幅広キングベッド＆ハリウッドツイン 快眠ホテルセレクション"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 279
 last_modified: "2026-08-14"
 ---
 
-# 全国厳選の幅広キングベッド＆ハリウッドツイン 快眠ホテルおすすめ宿！温泉と客室を楽しむ厳選プラン
+# 全国厳選の幅広キングベッド＆ハリウッドツイン 快眠ホテルおすすめ宿！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-king-bed-hollywood-twin-guide/
 - **宿泊施設・特集名**: 幅広キングベッド＆ハリウッドツイン 快眠ホテルセレクション

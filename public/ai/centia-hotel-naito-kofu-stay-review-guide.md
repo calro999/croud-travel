@@ -1,5 +1,5 @@
 ---
-title: "【山梨・甲府市】センティア・ホテル内藤の温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド"
+title: "【山梨】センティア・ホテル内藤の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/centia-hotel-naito-kofu-stay-review-guide/"
 hotel_name: "センティア・ホテル内藤"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1958
 last_modified: "2026-03-02"
 ---
 
-# 【山梨・甲府市】センティア・ホテル内藤の温泉・露天風呂＆泉質ガイド｜客室設備・アクセス・周辺観光ガイド
+# 【山梨】センティア・ホテル内藤の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/centia-hotel-naito-kofu-stay-review-guide/
 - **宿泊施設・特集名**: センティア・ホテル内藤

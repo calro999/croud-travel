@@ -1,5 +1,5 @@
 ---
-title: "鳥羽・相差・答志島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "鳥羽・相差・答志島おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/toba-osatsu-toshijima-hotels-guide/"
 hotel_name: "鳥羽・相差おすすめ宿10選"
 prefecture: "三重県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-12"
 ---
 
-# 鳥羽・相差・答志島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 鳥羽・相差・答志島おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/toba-osatsu-toshijima-hotels-guide/
 - **宿泊施設・特集名**: 鳥羽・相差おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【静岡】伊豆大島を正面に臨むの宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【静岡】伊豆大島を正面に臨むの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/atagawa-atagawakan-guide/"
 hotel_name: "伊豆大島を正面に臨む 眺望絶佳の宿 熱川館"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 966
 last_modified: "2026-03-30"
 ---
 
-# 【静岡】伊豆大島を正面に臨むの宿泊ガイド！温泉・食事・アクセスまとめ
+# 【静岡】伊豆大島を正面に臨むの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/atagawa-atagawakan-guide/
 - **宿泊施設・特集名**: 伊豆大島を正面に臨む 眺望絶佳の宿 熱川館

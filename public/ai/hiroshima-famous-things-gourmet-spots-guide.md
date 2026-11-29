@@ -1,5 +1,5 @@
 ---
-title: "【広島の有名なもの＆名物グルメ完全ガイド】広島の王道名所・人気お土産・地酒・おすすめ温泉宿（広島風お好み焼き）"
+title: "広島の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hiroshima-famous-things-gourmet-spots-guide/"
 hotel_name: "広島県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 7554
 last_modified: "2026-09-24"
 ---
 
-# 【広島の有名なもの＆名物グルメ完全ガイド】広島の王道名所・人気お土産・地酒・おすすめ温泉宿（広島風お好み焼き）
+# 広島の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hiroshima-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 広島県の有名なもの・観光名所＆厳選おすすめ宿特集

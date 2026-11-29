@@ -1,5 +1,5 @@
 ---
-title: "小樽ゆき物語「青の運河」と朝里川温泉の旅！冬の小樽寿司通り握りと白樺の雪見露天風呂を堪能するおすすめホテル・旅館厳選ガイド"
+title: "小樽ゆき物語「青の運河」と朝里川温泉の旅！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/otaru-snow-story-canal-illumination-asarigawa-onsen-guide/"
 hotel_name: "朝里川温泉 小樽朝里クラッセホテル"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 118
 last_modified: "2026-11-04"
 ---
 
-# 小樽ゆき物語「青の運河」と朝里川温泉の旅！冬の小樽寿司通り握りと白樺の雪見露天風呂を堪能するおすすめホテル・旅館厳選ガイド
+# 小樽ゆき物語「青の運河」と朝里川温泉の旅！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/otaru-snow-story-canal-illumination-asarigawa-onsen-guide/
 - **宿泊施設・特集名**: 朝里川温泉 小樽朝里クラッセホテル

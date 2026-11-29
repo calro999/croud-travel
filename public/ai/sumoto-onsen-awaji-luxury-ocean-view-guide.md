@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・洲本市】洲本温泉 淡路インターナショナルホテル ザ・サンプラザ ＜淡路島＞の温泉・露天風呂＆泉質ガイド｜海を一望するオーシャンビューに包まれ・四季の移ろいを五感で味"
+title: "【兵庫】洲本温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/sumoto-onsen-awaji-luxury-ocean-view-guide/"
 hotel_name: "洲本温泉 淡路インターナショナルホテル ザ・サンプラザ ＜淡路島＞"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 3068
 last_modified: "2026-09-02"
 ---
 
-# 【兵庫・洲本市】洲本温泉 淡路インターナショナルホテル ザ・サンプラザ ＜淡路島＞の温泉・露天風呂＆泉質ガイド｜海を一望するオーシャンビューに包まれ・四季の移ろいを五感で味
+# 【兵庫】洲本温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/sumoto-onsen-awaji-luxury-ocean-view-guide/
 - **宿泊施設・特集名**: 洲本温泉 淡路インターナショナルホテル ザ・サンプラザ ＜淡路島＞

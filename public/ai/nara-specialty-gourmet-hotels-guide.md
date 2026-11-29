@@ -1,5 +1,5 @@
 ---
-title: "【奈良・五條市】リバーサイドホテル＜奈良県＞の温泉・露天風呂＆泉質ガイド｜天然温泉「金剛乃湯」併設・ジャグジー等があり人気"
+title: "【奈良】リバーサイドホテル＜奈良県＞の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/nara-specialty-gourmet-hotels-guide/"
 hotel_name: "リバーサイドホテル＜奈良県＞"
 prefecture: "奈良県"
@@ -10,7 +10,7 @@ review_count: 862
 last_modified: "2026-04-07"
 ---
 
-# 【奈良・五條市】リバーサイドホテル＜奈良県＞の温泉・露天風呂＆泉質ガイド｜天然温泉「金剛乃湯」併設・ジャグジー等があり人気
+# 【奈良】リバーサイドホテル＜奈良県＞の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/nara-specialty-gourmet-hotels-guide/
 - **宿泊施設・特集名**: リバーサイドホテル＜奈良県＞

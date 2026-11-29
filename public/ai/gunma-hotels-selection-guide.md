@@ -1,5 +1,5 @@
 ---
-title: "群馬おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "群馬おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/gunma-hotels-selection-guide/"
 hotel_name: "群馬おすすめ名湯温泉旅館10選"
 prefecture: "群馬県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-15"
 ---
 
-# 群馬おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 群馬おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/gunma-hotels-selection-guide/
 - **宿泊施設・特集名**: 群馬おすすめ名湯温泉旅館10選

@@ -1,5 +1,5 @@
 ---
-title: "盛岡市街・繋温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "盛岡市街・繋温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/morioka-city-tsunagi-onsen-shizukuishi-hotels-guide/"
 hotel_name: "盛岡市街・繋温泉おすすめ宿10選"
 prefecture: "岩手県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-20"
 ---
 
-# 盛岡市街・繋温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 盛岡市街・繋温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/morioka-city-tsunagi-onsen-shizukuishi-hotels-guide/
 - **宿泊施設・特集名**: 盛岡市街・繋温泉おすすめ宿10選

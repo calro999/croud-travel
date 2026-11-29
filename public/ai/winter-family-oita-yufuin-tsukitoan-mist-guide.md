@@ -1,5 +1,5 @@
 ---
-title: "冬休みの湯布院朝霧＆ゆふいん月燈庵家族旅行！全室離れ露天風呂と豊後牛ステーキ・金鱗湖散策名宿5選"
+title: "湯布院朝霧＆ゆふいん月燈庵冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-oita-yufuin-tsukitoan-mist-guide/"
 hotel_name: "大分 由布院温泉 ゆふいん月燈庵＆金鱗湖朝霧・豊後牛子連れ名宿5選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-10-30"
 ---
 
-# 冬休みの湯布院朝霧＆ゆふいん月燈庵家族旅行！全室離れ露天風呂と豊後牛ステーキ・金鱗湖散策名宿5選
+# 湯布院朝霧＆ゆふいん月燈庵冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-oita-yufuin-tsukitoan-mist-guide/
 - **宿泊施設・特集名**: 大分 由布院温泉 ゆふいん月燈庵＆金鱗湖朝霧・豊後牛子連れ名宿5選

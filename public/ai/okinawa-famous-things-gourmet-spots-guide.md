@@ -1,5 +1,5 @@
 ---
-title: "【沖縄の有名なもの＆名物グルメ完全ガイド】沖縄の王道名所・人気お土産・地酒・おすすめ温泉宿（特選石垣牛・もとぶ牛ステーキ）"
+title: "沖縄の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/okinawa-famous-things-gourmet-spots-guide/"
 hotel_name: "沖縄県の有名なもの・観光名所＆厳選おすすめ宿特集"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 1605
 last_modified: "2026-06-16"
 ---
 
-# 【沖縄の有名なもの＆名物グルメ完全ガイド】沖縄の王道名所・人気お土産・地酒・おすすめ温泉宿（特選石垣牛・もとぶ牛ステーキ）
+# 沖縄の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/okinawa-famous-things-gourmet-spots-guide/
 - **宿泊施設・特集名**: 沖縄県の有名なもの・観光名所＆厳選おすすめ宿特集

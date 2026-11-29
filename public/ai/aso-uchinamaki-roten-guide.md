@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルのカップル・記念日ステイ｜人気の展望露天風呂から阿蘇のパノラマビューを満喫・旬の会席をと客室・露天風呂"
+title: "【熊本】阿蘇内牧温泉記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/aso-uchinamaki-roten-guide/"
 hotel_name: "阿蘇内牧温泉 阿蘇プラザホテル"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 549
 last_modified: "2026-01-10"
 ---
 
-# 【熊本・阿蘇市】阿蘇内牧温泉 阿蘇プラザホテルのカップル・記念日ステイ｜人気の展望露天風呂から阿蘇のパノラマビューを満喫・旬の会席をと客室・露天風呂
+# 【熊本】阿蘇内牧温泉記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-uchinamaki-roten-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 阿蘇プラザホテル

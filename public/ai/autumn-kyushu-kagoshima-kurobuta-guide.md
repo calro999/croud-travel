@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・指宿市】鹿児島 砂むし温泉 指宿白水館に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【鹿児島】鹿児島宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/autumn-kyushu-kagoshima-kurobuta-guide/"
 hotel_name: "鹿児島 砂むし温泉 指宿白水館"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2482
 last_modified: "2026-04-25"
 ---
 
-# 【鹿児島・指宿市】鹿児島 砂むし温泉 指宿白水館に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【鹿児島】鹿児島宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyushu-kagoshima-kurobuta-guide/
 - **宿泊施設・特集名**: 鹿児島 砂むし温泉 指宿白水館

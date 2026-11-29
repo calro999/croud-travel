@@ -1,5 +1,5 @@
 ---
-title: "【北海道・札幌市】定山渓万世閣ホテルミリオーネの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【北海道】定山渓万世閣ホテルミリオーネの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-crab-gourmet-guide/"
 hotel_name: "定山渓万世閣ホテルミリオーネ"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 2541
 last_modified: "2026-07-10"
 ---
 
-# 【北海道・札幌市】定山渓万世閣ホテルミリオーネの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【北海道】定山渓万世閣ホテルミリオーネの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-crab-gourmet-guide/
 - **宿泊施設・特集名**: 定山渓万世閣ホテルミリオーネ

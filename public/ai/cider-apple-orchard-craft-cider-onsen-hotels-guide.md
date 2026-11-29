@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】シードルが美味しい宿・りんご風呂＆クラフトサイダー温泉リゾートおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "シードルが美味しい宿・りんご風！極上体験ができるおすすめ人気ホテル10選"
 url: "https://croud-travel.pages.dev/posts/cider-apple-orchard-craft-cider-onsen-hotels-guide/"
 hotel_name: "シードルが美味しい宿・りんご風呂＆クラフトサイダー温泉リゾートおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-09-21"
 ---
 
-# 【2026最新】シードルが美味しい宿・りんご風呂＆クラフトサイダー温泉リゾートおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# シードルが美味しい宿・りんご風！極上体験ができるおすすめ人気ホテル10選
 
 - **URL**: https://croud-travel.pages.dev/posts/cider-apple-orchard-craft-cider-onsen-hotels-guide/
 - **宿泊施設・特集名**: シードルが美味しい宿・りんご風呂＆クラフトサイダー温泉リゾートおすすめ10選

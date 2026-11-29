@@ -1,5 +1,5 @@
 ---
-title: "平泉・一関おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "平泉・一関おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/hiraizumi-chusonji-ichinoseki-hotels-guide/"
 hotel_name: "平泉・一関おすすめ宿10選"
 prefecture: "岩手県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-22"
 ---
 
-# 平泉・一関おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 平泉・一関おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hiraizumi-chusonji-ichinoseki-hotels-guide/
 - **宿泊施設・特集名**: 平泉・一関おすすめ宿10選

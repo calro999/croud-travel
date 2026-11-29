@@ -1,5 +1,5 @@
 ---
-title: "山梨おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "山梨おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/yamanashi-hotels-selection-guide/"
 hotel_name: "山梨おすすめホテル・温泉旅館特集"
 prefecture: "山梨県"
@@ -9,7 +9,7 @@ rating: 4.95
 last_modified: "2026-05-18"
 ---
 
-# 山梨おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 山梨おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yamanashi-hotels-selection-guide/
 - **宿泊施設・特集名**: 山梨おすすめホテル・温泉旅館特集

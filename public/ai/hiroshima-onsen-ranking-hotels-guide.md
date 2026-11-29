@@ -1,5 +1,5 @@
 ---
-title: "【広島の温泉ランキング10選】宮島・宮浜・鞆の浦・湯来・東広島の温泉宿の人気旅館・露天風呂付き客室＆広島風お好み焼きの宿"
+title: "広島おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/hiroshima-onsen-ranking-hotels-guide/"
 hotel_name: "広島県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 348
 last_modified: "2026-02-04"
 ---
 
-# 【広島の温泉ランキング10選】宮島・宮浜・鞆の浦・湯来・東広島の温泉宿の人気旅館・露天風呂付き客室＆広島風お好み焼きの宿
+# 広島おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/hiroshima-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 広島県の温泉旅館・ホテルランキング厳選10宿

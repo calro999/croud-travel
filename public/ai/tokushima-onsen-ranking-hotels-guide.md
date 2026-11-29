@@ -1,5 +1,5 @@
 ---
-title: "【徳島の温泉ランキング10選】大歩危・祖谷・鳴門・神山・宍喰温泉の人気旅館・露天風呂付き客室＆地鶏の王様・阿波尾鶏の炭火焼の宿"
+title: "徳島おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/tokushima-onsen-ranking-hotels-guide/"
 hotel_name: "徳島県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "徳島県"
@@ -10,7 +10,7 @@ review_count: 939
 last_modified: "2026-04-12"
 ---
 
-# 【徳島の温泉ランキング10選】大歩危・祖谷・鳴門・神山・宍喰温泉の人気旅館・露天風呂付き客室＆地鶏の王様・阿波尾鶏の炭火焼の宿
+# 徳島おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/tokushima-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 徳島県の温泉旅館・ホテルランキング厳選10宿

@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇】つえたて温泉 米屋別荘の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【熊本】つえたて温泉 米屋別荘の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/tsuetate-yomeyabesso-guide/"
 hotel_name: "つえたて温泉 米屋別荘"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 1837
 last_modified: "2026-02-24"
 ---
 
-# 【熊本・阿蘇】つえたて温泉 米屋別荘の魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【熊本】つえたて温泉 米屋別荘の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/tsuetate-yomeyabesso-guide/
 - **宿泊施設・特集名**: つえたて温泉 米屋別荘

@@ -1,5 +1,5 @@
 ---
-title: "【群馬】万座温泉 湯の花旅館の宿泊ガイド！温泉・食事・アクセスまとめ"
+title: "【群馬】万座温泉 湯の花旅館の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/manza-onsen-highest-sulfur-springs-guide/"
 hotel_name: "万座温泉 湯の花旅館"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 77
 last_modified: "2026-06-13"
 ---
 
-# 【群馬】万座温泉 湯の花旅館の宿泊ガイド！温泉・食事・アクセスまとめ
+# 【群馬】万座温泉 湯の花旅館の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/manza-onsen-highest-sulfur-springs-guide/
 - **宿泊施設・特集名**: 万座温泉 湯の花旅館

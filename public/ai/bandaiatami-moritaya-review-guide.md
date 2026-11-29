@@ -1,5 +1,5 @@
 ---
-title: "【福島・山市】磐梯熱海温泉 あたたかい記憶が宿る 守田屋の温泉・露天風呂＆泉質ガイド｜源泉掛け流し100％の露天風呂付客室・料理評価は抜群"
+title: "【福島】磐梯熱海温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/bandaiatami-moritaya-review-guide/"
 hotel_name: "磐梯熱海温泉 あたたかい記憶が宿る 守田屋"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 286
 last_modified: "2026-09-06"
 ---
 
-# 【福島・山市】磐梯熱海温泉 あたたかい記憶が宿る 守田屋の温泉・露天風呂＆泉質ガイド｜源泉掛け流し100％の露天風呂付客室・料理評価は抜群
+# 【福島】磐梯熱海温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/bandaiatami-moritaya-review-guide/
 - **宿泊施設・特集名**: 磐梯熱海温泉 あたたかい記憶が宿る 守田屋

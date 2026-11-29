@@ -1,5 +1,5 @@
 ---
-title: "冬休みの山形・蔵王樹氷スノーモンスター＆白濁露天風呂！学生友達旅で絶景と温泉を遊び尽くすコスパ名宿5選"
+title: "冬休みの山形・蔵王樹氷スノーモンスター＆白濁露天風呂！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-yamagata-zao-snow-monster-onsen-guide/"
 hotel_name: "山形 蔵王温泉 樹氷ライトアップ＆スノボ友達旅名宿5選"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1072
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの山形・蔵王樹氷スノーモンスター＆白濁露天風呂！学生友達旅で絶景と温泉を遊び尽くすコスパ名宿5選
+# 冬休みの山形・蔵王樹氷スノーモンスター＆白濁露天風呂！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-yamagata-zao-snow-monster-onsen-guide/
 - **宿泊施設・特集名**: 山形 蔵王温泉 樹氷ライトアップ＆スノボ友達旅名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【岩手・宮古市】浄土ヶ浜パークホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報"
+title: "【岩手】浄土ヶ浜パークホテルの宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/autumn-tohoku-iwate-salmon-gourmet-guide/"
 hotel_name: "浄土ヶ浜パークホテル"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 1627
 last_modified: "2026-02-08"
 ---
 
-# 【岩手・宮古市】浄土ヶ浜パークホテルの魅力と宿泊レビュー｜客室タイプ・温浴・朝食・駐車場情報
+# 【岩手】浄土ヶ浜パークホテルの宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tohoku-iwate-salmon-gourmet-guide/
 - **宿泊施設・特集名**: 浄土ヶ浜パークホテル

@@ -1,5 +1,5 @@
 ---
-title: "【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）のカップル・記念日ステイ｜昭和24年創業・高知城まで徒歩10分と客室・露天風呂"
+title: "【高知】高知城下の天然温泉記念日ステイ！カップル向け客室露天風呂"
 url: "https://croud-travel.pages.dev/posts/kochi-sansuien-onsen-castle-guide/"
 hotel_name: "高知城下の天然温泉 三翠園（さんすいえん）"
 prefecture: "高知県"
@@ -10,7 +10,7 @@ review_count: 2569
 last_modified: "2026-02-27"
 ---
 
-# 【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）のカップル・記念日ステイ｜昭和24年創業・高知城まで徒歩10分と客室・露天風呂
+# 【高知】高知城下の天然温泉記念日ステイ！カップル向け客室露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/kochi-sansuien-onsen-castle-guide/
 - **宿泊施設・特集名**: 高知城下の天然温泉 三翠園（さんすいえん）

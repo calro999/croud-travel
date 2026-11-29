@@ -1,5 +1,5 @@
 ---
-title: "冬休みの東京おこもり女子旅＆推し活旅行！大画面プロジェクター・シアタールーム完備の学生コスパ名宿5選"
+title: "【冬休みの東京推し活・女子旅】大画面シアタールーム完備のコスパ名宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-youth-tokyo-theater-room-hotel-guide/"
 hotel_name: "東京 シアタールーム＆大画面プロジェクター完備 推し活・学生おこもり名宿5選"
 prefecture: "東京都"
@@ -10,7 +10,7 @@ review_count: 320
 last_modified: "2026-10-25"
 ---
 
-# 冬休みの東京おこもり女子旅＆推し活旅行！大画面プロジェクター・シアタールーム完備の学生コスパ名宿5選
+# 【冬休みの東京推し活・女子旅】大画面シアタールーム完備のコスパ名宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-tokyo-theater-room-hotel-guide/
 - **宿泊施設・特集名**: 東京 シアタールーム＆大画面プロジェクター完備 推し活・学生おこもり名宿5選

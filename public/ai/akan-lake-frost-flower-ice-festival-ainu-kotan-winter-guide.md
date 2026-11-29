@@ -1,5 +1,5 @@
 ---
-title: "阿寒湖の奇跡フロストフラワーと氷上フェスティバル！アイヌコタン雪灯りと源泉かけ流し雪見温泉・道東美味宿ガイド"
+title: "阿寒湖の奇跡フロストフラワーと氷上フェスティバル！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/akan-lake-frost-flower-ice-festival-ainu-kotan-winter-guide/"
 hotel_name: "阿寒湖温泉 あかん鶴雅別荘鄙の座"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 715
 last_modified: "2026-08-22"
 ---
 
-# 阿寒湖の奇跡フロストフラワーと氷上フェスティバル！アイヌコタン雪灯りと源泉かけ流し雪見温泉・道東美味宿ガイド
+# 阿寒湖の奇跡フロストフラワーと氷上フェスティバル！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/akan-lake-frost-flower-ice-festival-ainu-kotan-winter-guide/
 - **宿泊施設・特集名**: 阿寒湖温泉 あかん鶴雅別荘鄙の座

@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】強羅温泉 強羅花扇の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ"
+title: "【神奈川】強羅温泉 強羅花扇の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/gora-hanaougi-guide/"
 hotel_name: "強羅温泉 強羅花扇"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 343
 last_modified: "2026-08-19"
 ---
 
-# 【神奈川・足柄下】強羅温泉 強羅花扇の宿泊ガイド＆口コミ評判｜客室・お風呂・食事・アクセスまとめ
+# 【神奈川】強羅温泉 強羅花扇の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/gora-hanaougi-guide/
 - **宿泊施設・特集名**: 強羅温泉 強羅花扇

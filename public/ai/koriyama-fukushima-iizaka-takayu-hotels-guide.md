@@ -1,5 +1,5 @@
 ---
-title: "福島市・郡山・高湯・飯坂おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "福島市・郡山・高湯・飯坂おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/koriyama-fukushima-iizaka-takayu-hotels-guide/"
 hotel_name: "福島市・郡山・高湯・飯坂おすすめ宿10選"
 prefecture: "福島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-04"
 ---
 
-# 福島市・郡山・高湯・飯坂おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 福島市・郡山・高湯・飯坂おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/koriyama-fukushima-iizaka-takayu-hotels-guide/
 - **宿泊施設・特集名**: 福島市・郡山・高湯・飯坂おすすめ宿10選

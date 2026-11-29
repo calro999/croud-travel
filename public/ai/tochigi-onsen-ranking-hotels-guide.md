@@ -1,5 +1,5 @@
 ---
-title: "【栃木の温泉ランキング10選】鬼怒川・日光湯元・那須・塩原・川治温泉の人気旅館・露天風呂付き客室＆宇都宮餃子の宿"
+title: "栃木おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室"
 url: "https://croud-travel.pages.dev/posts/tochigi-onsen-ranking-hotels-guide/"
 hotel_name: "栃木県の温泉旅館・ホテルランキング厳選10宿"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 60
 last_modified: "2026-02-08"
 ---
 
-# 【栃木の温泉ランキング10選】鬼怒川・日光湯元・那須・塩原・川治温泉の人気旅館・露天風呂付き客室＆宇都宮餃子の宿
+# 栃木おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室
 
 - **URL**: https://croud-travel.pages.dev/posts/tochigi-onsen-ranking-hotels-guide/
 - **宿泊施設・特集名**: 栃木県の温泉旅館・ホテルランキング厳選10宿

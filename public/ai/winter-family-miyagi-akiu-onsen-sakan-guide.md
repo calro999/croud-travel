@@ -1,5 +1,5 @@
 ---
-title: "冬休みの仙台奥座敷・秋保温泉家族旅行！伝承千年の宿佐勘の源泉掛け流しと仙台牛・ずんだ餅名宿5選"
+title: "仙台奥座敷・秋保温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-family-miyagi-akiu-onsen-sakan-guide/"
 hotel_name: "宮城 仙台 秋保温泉 伝承千年の宿佐勘＆仙台牛・ずんだ餅子連れ名宿5選"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 280
 last_modified: "2026-11-03"
 ---
 
-# 冬休みの仙台奥座敷・秋保温泉家族旅行！伝承千年の宿佐勘の源泉掛け流しと仙台牛・ずんだ餅名宿5選
+# 仙台奥座敷・秋保温泉冬休み子連れ家族旅行！雪遊び・体験と人気温泉宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-family-miyagi-akiu-onsen-sakan-guide/
 - **宿泊施設・特集名**: 宮城 仙台 秋保温泉 伝承千年の宿佐勘＆仙台牛・ずんだ餅子連れ名宿5選

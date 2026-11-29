@@ -1,5 +1,5 @@
 ---
-title: "星空が綺麗に見えるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "星空が綺麗に見えるおすすめホテル宿10選おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/stargazing-planetarium-astronomy-resort-hotels-guide/"
 hotel_name: "満天の星空観賞・天体リゾートおすすめホテル宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-09-16"
 ---
 
-# 星空が綺麗に見えるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 星空が綺麗に見えるおすすめホテル宿10選おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/stargazing-planetarium-astronomy-resort-hotels-guide/
 - **宿泊施設・特集名**: 満天の星空観賞・天体リゾートおすすめホテル宿10選

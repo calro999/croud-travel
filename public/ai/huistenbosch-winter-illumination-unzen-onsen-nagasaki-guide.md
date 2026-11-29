@@ -1,5 +1,5 @@
 ---
-title: "ハウステンボス「白銀の世界・光の街のクリスマス」と雲仙温泉！1300万球冬イルミネーションと湯煙地獄・霧氷名宿ガイド"
+title: "ハウステンボス「白銀の世界・光の街のクリスマス」と雲仙温泉！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/huistenbosch-winter-illumination-unzen-onsen-nagasaki-guide/"
 hotel_name: "ホテルオークラＪＲハウステンボス"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 3256
 last_modified: "2026-11-20"
 ---
 
-# ハウステンボス「白銀の世界・光の街のクリスマス」と雲仙温泉！1300万球冬イルミネーションと湯煙地獄・霧氷名宿ガイド
+# ハウステンボス「白銀の世界・光の街のクリスマス」と雲仙温泉！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/huistenbosch-winter-illumination-unzen-onsen-nagasaki-guide/
 - **宿泊施設・特集名**: ホテルオークラＪＲハウステンボス

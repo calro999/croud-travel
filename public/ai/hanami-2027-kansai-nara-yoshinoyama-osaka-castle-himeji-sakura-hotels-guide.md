@@ -1,5 +1,5 @@
 ---
-title: "【2027年春・関西花見の王道】吉野山・大阪城＆大川・世界遺産姫路城！天守ビューと門前名宿を押さえる厳選5選"
+title: "【2027年春・関西花見の王道】吉野山・大阪城＆大川・世界遺産姫路城！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/hanami-2027-kansai-nara-yoshinoyama-osaka-castle-himeji-sakura-hotels-guide/"
 hotel_name: "竹林院群芳園・奈良ホテル ほか厳選5宿"
 prefecture: "奈良県"
@@ -9,7 +9,7 @@ rating: 4.40
 last_modified: "2026-11-21"
 ---
 
-# 【2027年春・関西花見の王道】吉野山・大阪城＆大川・世界遺産姫路城！天守ビューと門前名宿を押さえる厳選5選
+# 【2027年春・関西花見の王道】吉野山・大阪城＆大川・世界遺産姫路城！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/hanami-2027-kansai-nara-yoshinoyama-osaka-castle-himeji-sakura-hotels-guide/
 - **宿泊施設・特集名**: 竹林院群芳園・奈良ホテル ほか厳選5宿

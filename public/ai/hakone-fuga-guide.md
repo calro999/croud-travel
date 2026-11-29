@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】箱根風雅に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ"
+title: "【神奈川】箱根風雅宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/hakone-fuga-guide/"
 hotel_name: "箱根風雅"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 1788
 last_modified: "2026-02-03"
 ---
 
-# 【神奈川・足柄下】箱根風雅に泊まる前に知りたいポイント｜客室・料理・アクセス・予約のコツ
+# 【神奈川】箱根風雅宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-fuga-guide/
 - **宿泊施設・特集名**: 箱根風雅

@@ -1,5 +1,5 @@
 ---
-title: "【11月解禁！茨城・大洗大津港のあんこう鍋】筑波山紅葉ロープウェイと太平洋の潮騒！コラーゲンたっぷり濃厚どぶ汁と常陸牛を味わう海鮮宿5選（2026年）"
+title: "あんこう鍋の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-ibaraki-oarai-tsukuba-ankou-nabe-guide/"
 hotel_name: "茨城 大洗・日立 あんこう鍋解禁＆筑波山紅葉名宿5選"
 prefecture: "茨城県"
@@ -10,7 +10,7 @@ review_count: 154
 last_modified: "2026-10-20"
 ---
 
-# 【11月解禁！茨城・大洗大津港のあんこう鍋】筑波山紅葉ロープウェイと太平洋の潮騒！コラーゲンたっぷり濃厚どぶ汁と常陸牛を味わう海鮮宿5選（2026年）
+# あんこう鍋の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-ibaraki-oarai-tsukuba-ankou-nabe-guide/
 - **宿泊施設・特集名**: 茨城 大洗・日立 あんこう鍋解禁＆筑波山紅葉名宿5選

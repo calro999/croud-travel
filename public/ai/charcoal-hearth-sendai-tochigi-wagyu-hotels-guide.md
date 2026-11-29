@@ -1,5 +1,5 @@
 ---
-title: "仙台牛・とちぎ和牛が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
+title: "仙台牛・とちぎ和牛が美味しいおすすめ温泉宿10選！極上グルメと温泉プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-sendai-tochigi-wagyu-hotels-guide/"
 hotel_name: "仙台牛・とちぎ和牛・山形牛囲炉裏炭火温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-02"
 ---
 
-# 仙台牛・とちぎ和牛が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
+# 仙台牛・とちぎ和牛が美味しいおすすめ温泉宿10選！極上グルメと温泉プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-sendai-tochigi-wagyu-hotels-guide/
 - **宿泊施設・特集名**: 仙台牛・とちぎ和牛・山形牛囲炉裏炭火温泉宿おすすめ10選

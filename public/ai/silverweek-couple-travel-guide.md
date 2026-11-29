@@ -1,5 +1,5 @@
 ---
-title: "【2026-2027冬休み・クリスマス】カップル・夫婦におすすめの温泉宿｜露天風呂付き客室＆記念日ディナーガイド"
+title: "【2026-2027冬休み・クリスマス】カップル・夫婦におすすめの温泉宿"
 url: "https://croud-travel.pages.dev/posts/silverweek-couple-travel-guide/"
 hotel_name: "冬限定プランやプライベート温泉で二人の距離が縮まる、クリスマス・冬旅向け温泉リゾート特集"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 525
 last_modified: "2026-11-20"
 ---
 
-# 【2026-2027冬休み・クリスマス】カップル・夫婦におすすめの温泉宿｜露天風呂付き客室＆記念日ディナーガイド
+# 【2026-2027冬休み・クリスマス】カップル・夫婦におすすめの温泉宿
 
 - **URL**: https://croud-travel.pages.dev/posts/silverweek-couple-travel-guide/
 - **宿泊施設・特集名**: 冬限定プランやプライベート温泉で二人の距離が縮まる、クリスマス・冬旅向け温泉リゾート特集

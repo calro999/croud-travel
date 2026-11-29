@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・京都・福井】11月6日カニ漁解禁！越前がに・松葉がに初競りと本場タグ付き活蟹を極める山陰・北陸名湯露天の宿5選"
+title: "【兵庫・京都・福井】11月6日カニ漁解禁！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-crab-season-matsuba-echizen-onsen-hotels-guide/"
 hotel_name: "カニ解禁！越前がに＆松葉がに 厳選名宿5選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 5642
 last_modified: "2026-10-15"
 ---
 
-# 【兵庫・京都・福井】11月6日カニ漁解禁！越前がに・松葉がに初競りと本場タグ付き活蟹を極める山陰・北陸名湯露天の宿5選
+# 【兵庫・京都・福井】11月6日カニ漁解禁！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-crab-season-matsuba-echizen-onsen-hotels-guide/
 - **宿泊施設・特集名**: カニ解禁！越前がに＆松葉がに 厳選名宿5選

@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊豆修善寺】修善寺もみじまつり2026＆竹林の小径・虹の郷ライトアップ完全攻略！伊豆最古の湯の街と桂川の錦秋、伊豆の極上会席を愉しむ厳選温泉宿5選"
+title: "静岡の修善寺もみじまつり！名湯とグルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-shuzenji-momiji-festival-bamboo-lightup-izu-onsen-hotels-guide/"
 hotel_name: "修善寺温泉 宙ＳＯＲＡ 渡月荘金龍・湯回廊 菊屋（共立リゾート） ほか"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 647
 last_modified: "2026-05-24"
 ---
 
-# 【静岡・伊豆修善寺】修善寺もみじまつり2026＆竹林の小径・虹の郷ライトアップ完全攻略！伊豆最古の湯の街と桂川の錦秋、伊豆の極上会席を愉しむ厳選温泉宿5選
+# 静岡の修善寺もみじまつり！名湯とグルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shuzenji-momiji-festival-bamboo-lightup-izu-onsen-hotels-guide/
 - **宿泊施設・特集名**: 修善寺温泉 宙ＳＯＲＡ 渡月荘金龍・湯回廊 菊屋（共立リゾート） ほか

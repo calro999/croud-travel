@@ -1,5 +1,5 @@
 ---
-title: "【三重・四日市・鈴鹿・湯の山】湯の山温泉 ホテル湯の陣の温泉・露天風呂＆泉質ガイド｜四日市・鈴鹿・湯の山の好立地＆特産松阪牛のすき焼き"
+title: "【三重】湯の山温泉 ホテル湯の陣の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/yunoyama-yunojin-review-guide/"
 hotel_name: "湯の山温泉 ホテル湯の陣"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 778
 last_modified: "2026-06-23"
 ---
 
-# 【三重・四日市・鈴鹿・湯の山】湯の山温泉 ホテル湯の陣の温泉・露天風呂＆泉質ガイド｜四日市・鈴鹿・湯の山の好立地＆特産松阪牛のすき焼き
+# 【三重】湯の山温泉 ホテル湯の陣の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-yunojin-review-guide/
 - **宿泊施設・特集名**: 湯の山温泉 ホテル湯の陣

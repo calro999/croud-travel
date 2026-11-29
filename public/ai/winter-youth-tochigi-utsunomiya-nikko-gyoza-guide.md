@@ -1,5 +1,5 @@
 ---
-title: "冬休みの栃木・宇都宮餃子食べ比べ＆日光東照宮初詣！学生友達旅でご当地グルメと世界遺産を制覇するホテル5選"
+title: "冬休みの栃木・宇都宮餃子食べ比べ＆日光東照宮初詣！おすすめ温泉宿ガイド"
 url: "https://croud-travel.pages.dev/posts/winter-youth-tochigi-utsunomiya-nikko-gyoza-guide/"
 hotel_name: "栃木 宇都宮餃子＆日光東照宮 学生友達旅名宿5選"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 2406
 last_modified: "2026-11-20"
 ---
 
-# 冬休みの栃木・宇都宮餃子食べ比べ＆日光東照宮初詣！学生友達旅でご当地グルメと世界遺産を制覇するホテル5選
+# 冬休みの栃木・宇都宮餃子食べ比べ＆日光東照宮初詣！おすすめ温泉宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-youth-tochigi-utsunomiya-nikko-gyoza-guide/
 - **宿泊施設・特集名**: 栃木 宇都宮餃子＆日光東照宮 学生友達旅名宿5選
