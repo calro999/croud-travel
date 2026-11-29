@@ -98,6 +98,7 @@ const criticalFiles = [
   'sitemap-spots.xml',
   'sitemap-posts.xml',
   'feed.xml',
+  'pinterest_catalog.xml',
   'llms.txt',
   'llms-full.txt',
   'manifest.json'

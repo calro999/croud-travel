@@ -894,17 +894,47 @@ Sitemap: ${BASE_URL}/sitemap-posts.xml
   fs.writeFileSync(path.join(PUBLIC_DIR, 'llms-full.txt'), llmsIndex, 'utf8');
   console.log(`Generated llms index, ${prefKeys.length} prefecture files, ${posts.length} markdown files`);
 
-  // RSS（更新日の新しい順に100件）
+  // RSS（更新日の新しい順に100件）および Pinterest用カタログ
   const escXml = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const toRfc822 = (d) => { const t = new Date(String(d).replace(' ', 'T') + (String(d).length <= 19 ? '+09:00' : '')); return isNaN(t) ? new Date().toUTCString() : t.toUTCString(); };
+  const getMimeType = (url) => {
+    const clean = String(url || '').split('?')[0].toLowerCase();
+    if (clean.endsWith('.png')) return 'image/png';
+    if (clean.endsWith('.gif')) return 'image/gif';
+    if (clean.endsWith('.webp')) return 'image/webp';
+    return 'image/jpeg';
+  };
   const recent = [...posts].sort((a, b) => String(b.date || '').localeCompare(String(a.date || ''))).slice(0, 100);
-  let rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n<title>旅宿クラウド</title>\n<link>${BASE_URL}/</link>\n<description>日本全国の温泉宿・ホテルを紹介する旅行マガジン</description>\n<language>ja</language>\n<atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml"/>\n`;
+
+  // 1. feed.xml 生成 (xmlns:media="http://search.yahoo.com/mrss/" 対応 & enclosure/media:content 完備)
+  let rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">\n<channel>\n<title>旅宿クラウド</title>\n<link>${BASE_URL}/</link>\n<description>日本全国の温泉宿・ホテルを紹介する旅行マガジン</description>\n<language>ja</language>\n<atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml"/>\n`;
   recent.forEach(p => {
-    rss += `<item><title>${escXml(p.title)}</title><link>${BASE_URL}/posts/${p.id}/</link><guid>${BASE_URL}/posts/${p.id}/</guid><pubDate>${toRfc822(p.date)}</pubDate><description>${escXml(p.description)}</description></item>\n`;
+    const imgUrl = (p.image || (p.other_images && p.other_images[0]) || '').trim();
+    let imgTags = '';
+    if (imgUrl) {
+      const mime = getMimeType(imgUrl);
+      imgTags = `<enclosure url="${escXml(imgUrl)}" type="${mime}" /><media:content url="${escXml(imgUrl)}" type="${mime}" medium="image" />`;
+    }
+    rss += `<item><title>${escXml(p.title)}</title><link>${BASE_URL}/posts/${p.id}/</link><guid>${BASE_URL}/posts/${p.id}/</guid><pubDate>${toRfc822(p.date)}</pubDate><description>${escXml(p.description)}</description>${imgTags}</item>\n`;
   });
   rss += `</channel>\n</rss>\n`;
   fs.writeFileSync(path.join(PUBLIC_DIR, 'feed.xml'), rss, 'utf8');
   console.log('Generated feed.xml');
+
+  // 2. pinterest_catalog.xml 生成 (Pinterest RSS自動投稿専用カタログ)
+  let pinterestRss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">\n<channel>\n<title>旅宿クラウド</title>\n<link>${BASE_URL}/</link>\n<description>日本全国の温泉宿・ホテルを紹介する旅行マガジン</description>\n<language>ja</language>\n<atom:link href="${BASE_URL}/pinterest_catalog.xml" rel="self" type="application/rss+xml"/>\n`;
+  recent.forEach(p => {
+    const imgUrl = (p.image || (p.other_images && p.other_images[0]) || '').trim();
+    let imgTags = '';
+    if (imgUrl) {
+      const mime = getMimeType(imgUrl);
+      imgTags = `<enclosure url="${escXml(imgUrl)}" type="${mime}" /><media:content url="${escXml(imgUrl)}" type="${mime}" medium="image" />`;
+    }
+    pinterestRss += `<item><title>${escXml(p.title)}</title><link>${BASE_URL}/posts/${p.id}/</link><guid>${BASE_URL}/posts/${p.id}/</guid><pubDate>${toRfc822(p.date)}</pubDate><description>${escXml(p.description)}</description>${imgTags}</item>\n`;
+  });
+  pinterestRss += `</channel>\n</rss>\n`;
+  fs.writeFileSync(path.join(PUBLIC_DIR, 'pinterest_catalog.xml'), pinterestRss, 'utf8');
+  console.log('Generated pinterest_catalog.xml');
 }
 
 main();
