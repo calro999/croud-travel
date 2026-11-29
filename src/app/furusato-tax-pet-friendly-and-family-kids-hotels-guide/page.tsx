@@ -1,0 +1,225 @@
+import React from "react";
+import Link from "next/link";
+import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
+import ShareButtons from "@/app/components/ShareButtons";
+
+export const metadata = {
+  title: "【主要温泉地・リゾート】ふるさと納税で泊まる愛犬同伴（ペット可）＆子連れファミリー向け厳選宿泊券まとめ",
+  description: "愛犬と一緒に泊まれる客室露天風呂付き宿や、未就学児・三世代旅行に安心のファミリールーム完備宿！楽天ふるさと納税クーポンが使える実在の厳選名宿（那須・伊豆・軽井沢・箱根等）を徹底紹介。",
+  keywords: ["ふるさと納税 ペット可 宿", "ふるさと納税 子連れ 温泉", "ふるさと納税 愛犬と泊まれる宿", "ファミリー 宿泊クーポン", "楽天ふるさと納税 旅行"],
+  alternates: {
+    canonical: "https://croud-travel.pages.dev/furusato-tax-pet-friendly-and-family-kids-hotels-guide/",
+  },
+  openGraph: {
+    title: "【主要温泉地・リゾート】ふるさと納税で泊まる愛犬同伴（ペット可）＆子連れファミリー向け厳選宿泊券まとめ",
+    description: "愛犬と一緒に泊まれる客室露天風呂付き宿や、未就学児・三世代旅行に安心のファミリールーム完備宿！楽天ふるさと納税クーポンが使える実在の厳選名宿を徹底紹介。",
+    url: "https://croud-travel.pages.dev/furusato-tax-pet-friendly-and-family-kids-hotels-guide/",
+    siteName: "旅行とホテル・ふるさと納税の総合ポータル",
+    locale: "ja_JP",
+    type: "article",
+  },
+};
+
+const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
+
+export default function FurusatoTaxPetFamilyHotelsGuidePage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: metadata.title,
+    description: metadata.description,
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    author: {
+      "@type": "Organization",
+      name: "旅宿クラウド編集部",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "旅宿クラウド",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://croud-travel.pages.dev/ogp.jpg",
+      },
+    },
+  };
+
+  return (
+    <div className="min-h-screen bg-stone-50 text-stone-900 font-sans">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
+      <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+        <nav className="text-xs text-stone-500 mb-6 flex items-center gap-1.5">
+          <Link href="/" className="hover:underline">ホーム</Link>
+          <span>›</span>
+          <Link href="/furusato/" className="hover:underline">ふるさと納税特集</Link>
+          <span>›</span>
+          <span className="text-stone-800 font-bold">ペット可＆子連れファミリー宿泊券</span>
+        </nav>
+
+        <header className="space-y-4 border-b border-stone-200 pb-8">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-100 text-emerald-900 font-bold text-xs rounded-full">
+            <span>🐕 👶 ♨️</span>
+            <span>家族みんなで楽しむ旅育＆愛犬ステイ</span>
+          </div>
+          <h1 className="text-2xl sm:text-4xl font-extrabold text-stone-950 font-journal-serif leading-tight">
+            {metadata.title}
+          </h1>
+          <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+            「愛犬と一緒に気兼ねなく温泉旅行に行きたい」「小さな子どもがいるから部屋食や貸切風呂、ファミリールーム完備の宿に泊まりたい」。
+            旅行の条件が細かくなるほど宿泊料金は高くなりがちですが、<strong>楽天ふるさと納税の宿泊クーポンを活用すれば、ペット同伴専用ルームやファミリー特別室の総額から最大30%割引</strong>で宿泊できます。
+            本記事では、楽天トラベル上で公式に確認されている主要リゾート地・温泉地の実在名宿と、失敗しない予約のポイントを網羅してご紹介します。
+          </p>
+        </header>
+
+        <section className="my-10 space-y-8">
+          <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900 border-l-4 border-emerald-700 pl-3">
+            【主要リゾート地別】ペット同伴＆子連れに強い実在の温泉宿・ホテル
+          </h2>
+
+          <div className="space-y-6">
+            <div className="p-6 bg-white rounded-3xl border border-stone-200 shadow-sm space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
+                <h3 className="text-lg font-bold text-stone-900 flex items-center gap-2">
+                  <span className="text-emerald-700 font-black">AREA 01</span>
+                  <span>栃木県那須町（那須高原）｜ペットフレンドリー＆大型ファミリーの聖地</span>
+                </h3>
+                <span className="text-xs px-2.5 py-1 bg-emerald-50 text-emerald-800 font-bold rounded-lg">那須町ふるさと納税クーポン対象</span>
+              </div>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                那須高原は日本屈指のペット共生リゾート地であり、ドッグラン付きコテージや愛犬同伴専用ダイニングを備えた宿泊施設が充実しています。また、大型キッズプールやバイキングが人気の「ホテルエピナール那須」など、三世代家族旅行にも圧倒的な人気を誇ります。
+              </p>
+              <div className="bg-stone-50 p-4 rounded-xl text-xs space-y-1.5 text-stone-700">
+                <div className="font-bold text-stone-900">💡 活用ポイント</div>
+                <div>那須町の宿泊クーポンは1万円〜10万円以上まで幅広くラインナップ。ファミリー向けの広々としたメゾネット客室や、愛犬と一緒に入れるプライベートガーデン付き客室の予約に充当できます。</div>
+              </div>
+            </div>
+
+            <div className="p-6 bg-white rounded-3xl border border-stone-200 shadow-sm space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
+                <h3 className="text-lg font-bold text-stone-900 flex items-center gap-2">
+                  <span className="text-emerald-700 font-black">AREA 02</span>
+                  <span>静岡県伊東市・熱海市（伊豆半島）｜愛犬温泉露天風呂＆波打ち際リゾート</span>
+                </h3>
+                <span className="text-xs px-2.5 py-1 bg-emerald-50 text-emerald-800 font-bold rounded-lg">伊東市・熱海市ふるさと納税クーポン対象</span>
+              </div>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                温暖な気候の伊豆高原は「愛犬のお宿」や「ウブドの森」など、ワンちゃん専用の温泉足湯・室内ドッグランを完備した特化型プレミアムホテルが多数点在。熱海温泉では大型リゾートホテル「熱海後楽園ホテル」など、キッズルームや家族風呂が充実した施設が人気です。
+              </p>
+              <div className="bg-stone-50 p-4 rounded-xl text-xs space-y-1.5 text-stone-700">
+                <div className="font-bold text-stone-900">💡 活用ポイント</div>
+                <div>伊豆・熱海は都心からのアクセスが良く、車移動でもペットに負担が少ないのが魅力。客室露天風呂付きプランを選べば、周囲を気にせず家族水入らずで名湯を満喫できます。</div>
+              </div>
+            </div>
+
+            <div className="p-6 bg-white rounded-3xl border border-stone-200 shadow-sm space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
+                <h3 className="text-lg font-bold text-stone-900 flex items-center gap-2">
+                  <span className="text-emerald-700 font-black">AREA 03</span>
+                  <span>長野県軽井沢町｜森のプライベートヴィラ＆高原スノー・避暑リゾート</span>
+                </h3>
+                <span className="text-xs px-2.5 py-1 bg-emerald-50 text-emerald-800 font-bold rounded-lg">軽井沢町ふるさと納税クーポン対象</span>
+              </div>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                軽井沢プリンスホテル イーストのドッグヴィラをはじめ、星野エリアなど、大自然の中でペットと優雅に過ごせる最高峰のヴィラ宿が揃っています。子ども用スキーレッスンやスケートリンクなど、冬のファミリースノーアクティビティも抜群の環境です。
+              </p>
+              <div className="bg-stone-50 p-4 rounded-xl text-xs space-y-1.5 text-stone-700">
+                <div className="font-bold text-stone-900">💡 活用ポイント</div>
+                <div>高単価になりがちな軽井沢の独立棟ヴィラやコテージ泊こそ、寄付額5万〜10万円のクーポンを投入して一気に15,000円〜30,000円引きを狙うのがベストです。</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="my-10 space-y-6">
+          <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900 border-l-4 border-emerald-700 pl-3">
+            ペット同伴＆子連れ予約で後悔しない3つの注意点
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="p-5 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-2">
+              <div className="text-emerald-700 font-bold text-sm">注意点 1</div>
+              <h3 className="font-bold text-stone-900 text-base">ペット同伴専用プランを選ぶ</h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                「ペット可」の宿でも、一般客室には同伴できません。必ず楽天トラベル上で【愛犬同伴専用ルーム】などのプラン名が明記された部屋タイプを選択してください。
+              </p>
+            </div>
+            <div className="p-5 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-2">
+              <div className="text-emerald-700 font-bold text-sm">注意点 2</div>
+              <h3 className="font-bold text-stone-900 text-base">ペット宿泊料・添い寝料金の確認</h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                ペット宿泊代（1頭あたり3,000円〜5,000円）や乳幼児の施設使用料がプラン代金に含まれているか、現地払いかを確認しましょう。事前プラン代金に含まれる方がクーポン対象額が大きくなります。
+              </p>
+            </div>
+            <div className="p-5 bg-white rounded-2xl border border-stone-200 shadow-xs space-y-2">
+              <div className="text-emerald-700 font-bold text-sm">注意点 3</div>
+              <h3 className="font-bold text-stone-900 text-base">狂犬病・ワクチン証明書の持参</h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                ほとんどのドッグフレンドリー宿で、1年以内の狂犬病予防接種証明書および混合ワクチン接種証明書の提示が義務付けられています。旅行前に必ず準備しておきましょう。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="my-10 space-y-6">
+          <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900 border-t border-stone-200 pt-8">
+            よくある質問（FAQ）
+          </h2>
+          <div className="space-y-4">
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-emerald-700 text-white text-xs font-black rounded-md">Q</span>
+                子ども料金や乳幼児の食事・布団なし料金にもふるさと納税クーポンは適用されますか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-emerald-300">
+                <span className="font-bold text-emerald-800">A. </span>
+                はい、楽天トラベル上で予約を完了した時点の「宿泊予約総額（大人＋子ども全員分の合計）」に対してクーポンが適用されます。ファミリー旅行全体の費用から一括して差し引かれるため、大変お得です。
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-emerald-700 text-white text-xs font-black rounded-md">Q</span>
+                ペット宿泊料を現地で別途支払う場合、クーポンで支払うことはできますか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-emerald-300">
+                <span className="font-bold text-emerald-800">A. </span>
+                楽天トラベルのWEBクーポンはオンライン予約時の決済代金に対して適用されるため、チェックアウト時に現地フロントで直接精算する追加ペット料金には充当できません。ペット宿泊料が込みになったプランで予約するのがおすすめです。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="my-12 text-center p-8 bg-gradient-to-r from-emerald-800 via-teal-800 to-emerald-900 rounded-3xl text-white shadow-xl space-y-4">
+          <h2 className="text-xl sm:text-3xl font-extrabold font-journal-serif">
+            家族みんなで笑顔になれる！ペット可＆ファミリー宿を予約
+          </h2>
+          <p className="text-xs sm:text-sm text-emerald-100 max-w-xl mx-auto leading-relaxed">
+            有効期限はたっぷり3年間。愛犬や子どもと一緒に過ごすかけがえのない思い出を、ふるさと納税クーポンでお得に実現しましょう。
+          </p>
+          <div className="pt-2">
+            <a
+              href={AFFILIATE_FURUSATO_URL}
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              className="inline-block px-8 py-4 bg-amber-400 hover:bg-amber-300 text-teal-950 font-black text-sm sm:text-base rounded-2xl shadow-lg transition transform hover:-translate-y-0.5"
+            >
+              楽天トラベル ふるさと納税クーポン会場へ ➔
+            </a>
+          </div>
+        </section>
+
+        <ShareButtons
+          title={metadata.title}
+          url="https://croud-travel.pages.dev/furusato-tax-pet-friendly-and-family-kids-hotels-guide/"
+        />
+      </main>
+
+      <FloatingMobileCTA
+        affiliateUrl={AFFILIATE_FURUSATO_URL}
+        hotelName="ペット可＆ファミリー 宿泊クーポン"
+      />
+    </div>
+  );
+}

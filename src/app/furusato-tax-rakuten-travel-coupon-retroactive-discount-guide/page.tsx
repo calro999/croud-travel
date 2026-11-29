@@ -1,0 +1,266 @@
+import React from "react";
+import Link from "next/link";
+import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
+import ShareButtons from "@/app/components/ShareButtons";
+
+export const metadata = {
+  title: "【実録・あとから割引】楽天トラベルふるさと納税クーポンを予約済みの宿に適用する全手順と失敗しやすい落とし穴",
+  description: "すでに予約している宿泊プランに、後から楽天ふるさと納税宿泊クーポンを適用する具体的な操作手順（チェックイン前日23:59まで）を図解。適用できない失敗パターンや東横イン除外など注意点を網羅解説。",
+  keywords: ["楽天トラベル あとから割引", "ふるさと納税 あとからクーポン適用", "楽天トラベル クーポン 予約後", "チェックイン前日23:59", "あとから適用 失敗"],
+  alternates: {
+    canonical: "https://croud-travel.pages.dev/furusato-tax-rakuten-travel-coupon-retroactive-discount-guide/",
+  },
+  openGraph: {
+    title: "【実録・あとから割引】楽天トラベルふるさと納税クーポンを予約済みの宿に適用する全手順と失敗しやすい落とし穴",
+    description: "すでに予約している宿泊プランに、後から楽天ふるさと納税宿泊クーポンを適用する具体的な操作手順（チェックイン前日23:59まで）を図解。",
+    url: "https://croud-travel.pages.dev/furusato-tax-rakuten-travel-coupon-retroactive-discount-guide/",
+    siteName: "旅行とホテル・ふるさと納税の総合ポータル",
+    locale: "ja_JP",
+    type: "article",
+  },
+};
+
+const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
+
+export default function FurusatoTaxRetroactiveDiscountGuidePage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: metadata.title,
+    description: metadata.description,
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    author: {
+      "@type": "Organization",
+      name: "旅宿クラウド編集部",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "旅宿クラウド",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://croud-travel.pages.dev/ogp.jpg",
+      },
+    },
+  };
+
+  return (
+    <div className="min-h-screen bg-stone-50 text-stone-900 font-sans">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
+      <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+        <nav className="text-xs text-stone-500 mb-6 flex items-center gap-1.5">
+          <Link href="/" className="hover:underline">ホーム</Link>
+          <span>›</span>
+          <Link href="/furusato/" className="hover:underline">ふるさと納税特集</Link>
+          <span>›</span>
+          <span className="text-stone-800 font-bold">予約済みの宿にあとから割引</span>
+        </nav>
+
+        <header className="space-y-4 border-b border-stone-200 pb-8">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-teal-100 text-teal-900 font-bold text-xs rounded-full">
+            <span>⚙️ 📱</span>
+            <span>楽天公式機能・徹底図解ガイド</span>
+          </div>
+          <h1 className="text-2xl sm:text-4xl font-extrabold text-stone-950 font-journal-serif leading-tight">
+            {metadata.title}
+          </h1>
+          <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+            「もう正月の温泉宿を楽天トラベルで予約しちゃったから、今年のふるさと納税クーポンは使えないよね…？」と諦めていませんか？
+            実は、楽天トラベルには<strong>「あとからクーポン適用」</strong>という公式機能があり、<strong>予約済みの宿泊予約に対して、後から獲得したふるさと納税宿泊クーポンを充当して差額割引を受けることが可能</strong>です。
+            ただし、チェックイン前日23:59までの期限や、一部の対象外施設（東横イン等）、利用開始日のルールなど、事前に知っておくべき重要な注意点があります。実録の手順とともに詳しく解説します。
+          </p>
+        </header>
+
+        <section className="my-10 p-6 bg-gradient-to-br from-teal-900 to-slate-900 text-white rounded-3xl shadow-xl space-y-4">
+          <h2 className="text-lg sm:text-xl font-bold font-journal-serif flex items-center gap-2">
+            <span>✅</span>
+            <span>「あとからクーポン適用」ができる4つの必須条件</span>
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+            <div className="bg-white/10 p-4 rounded-xl border border-white/10">
+              <span className="font-bold text-teal-300 block mb-1">条件 1: チェックイン前日23:59まで</span>
+              <p className="text-stone-200 leading-relaxed">
+                宿泊当日の適用は不可。必ずチェックイン日の前日23時59分までに個人ページから操作する必要があります。
+              </p>
+            </div>
+            <div className="bg-white/10 p-4 rounded-xl border border-white/10">
+              <span className="font-bold text-teal-300 block mb-1">条件 2: 宿泊先が自治体の対象宿であること</span>
+              <p className="text-stone-200 leading-relaxed">
+                予約している宿が、寄付した自治体のふるさと納税クーポン対象施設として登録されている必要があります。
+              </p>
+            </div>
+            <div className="bg-white/10 p-4 rounded-xl border border-white/10">
+              <span className="font-bold text-teal-300 block mb-1">条件 3: クーポンが「利用開始日」を迎えていること</span>
+              <p className="text-stone-200 leading-relaxed">
+                クーポンの利用開始日は「原則寄付日の翌々日」です。寄付直後（当日）は予約に適用できないため2日待つ必要があります。
+              </p>
+            </div>
+            <div className="bg-white/10 p-4 rounded-xl border border-white/10">
+              <span className="font-bold text-teal-300 block mb-1">条件 4: オンライン決済または現地決済の予約</span>
+              <p className="text-stone-200 leading-relaxed">
+                楽天トラベル上の通常国内宿泊予約であれば、事前カード決済・現地決済のどちらでもあとから適用可能です（カード決済は差額が自動返金）。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="my-10 space-y-6">
+          <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900 border-l-4 border-teal-800 pl-3">
+            あとから割引を適用する具体的な操作ステップ（スマホ／PC共通）
+          </h2>
+
+          <div className="space-y-4">
+            <div className="p-5 bg-white rounded-2xl border border-stone-200 shadow-xs flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">1</span>
+              <div className="space-y-1">
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">楽天トラベルにログインし「個人ページ（予約確認）」を開く</h3>
+                <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                  楽天トラベルのトップページ右上またはアプリから「個人ページ」へアクセスし、現在予約中の国内宿泊一覧を表示します。
+                </p>
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-2xl border border-stone-200 shadow-xs flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">2</span>
+              <div className="space-y-1">
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">対象予約の「クーポンの利用条件を満たしています」ボタンを押す</h3>
+                <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                  クーポン利用条件を満たしている予約には、緑色または青色のバナーで「あとからクーポン適用」ボタンが表示されます。
+                </p>
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-2xl border border-stone-200 shadow-xs flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">3</span>
+              <div className="space-y-1">
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">保有しているふるさと納税クーポンを選択し、適用を確定する</h3>
+                <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                  マイクーポン内のふるさと納税クーポンにチェックを入れます。宿泊代金総額からクーポン額面分（例: 15,000円）が差し引かれた新しい支払総額を確認し、確定します。
+                </p>
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-2xl border border-stone-200 shadow-xs flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">4</span>
+              <div className="space-y-1">
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">事前決済済みの場合はクレジットカードへ差額返金される</h3>
+                <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                  事前オンラインカード決済ですでに決済が完了している場合、カード会社を通じてクーポン額面分の差額が自動返金されます（現地決済の場合は現地での支払額が安くなります）。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="my-10 space-y-6">
+          <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900 border-l-4 border-rose-600 pl-3">
+            注意！「あとから適用」ができない5つの失敗パターン
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="p-4 bg-rose-50/60 rounded-2xl border border-rose-200 space-y-1">
+              <h3 className="font-bold text-rose-950 text-sm flex items-center gap-1.5">
+                <span>❌</span>
+                <span>東横インなどの一部チェーンホテル</span>
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                東横インなど一部の宿泊施設は、楽天トラベルのあとからクーポン適用システム自体が非対応となっています。予約前に宿ページをご確認ください。
+              </p>
+            </div>
+
+            <div className="p-4 bg-rose-50/60 rounded-2xl border border-rose-200 space-y-1">
+              <h3 className="font-bold text-rose-950 text-sm flex items-center gap-1.5">
+                <span>❌</span>
+                <span>チェックイン前日の23:59を過ぎてしまった</span>
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                当日チェックイン後はシステム上一切のクーポン後付けができません。寄付完了からクーポン付与までに中1日かかるため、直前予約には注意が必要です。
+              </p>
+            </div>
+
+            <div className="p-4 bg-rose-50/60 rounded-2xl border border-rose-200 space-y-1">
+              <h3 className="font-bold text-rose-950 text-sm flex items-center gap-1.5">
+                <span>❌</span>
+                <span>日帰り・デイユースプランの予約</span>
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                ふるさと納税宿泊クーポンは「宿泊を伴うプラン」限定です。日帰り温泉入浴やデイユーステレワークプランには適用できません。
+              </p>
+            </div>
+
+            <div className="p-4 bg-rose-50/60 rounded-2xl border border-rose-200 space-y-1">
+              <h3 className="font-bold text-rose-950 text-sm flex items-center gap-1.5">
+                <span>❌</span>
+                <span>ANA/JAL楽パック（航空券付きツアー）</span>
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                交通機関がセットになったツアーパック予約は、通常の宿泊クーポンとは別枠となるため、宿泊単品のふるさと納税クーポンは適用対象外です。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="my-10 space-y-6">
+          <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900 border-t border-stone-200 pt-8">
+            よくある質問（FAQ）
+          </h2>
+          <div className="space-y-4">
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-teal-700 text-white text-xs font-black rounded-md">Q</span>
+                すでに他のクーポン（宿クーポンや5と0のつく日）を使って予約していても併用できますか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-300">
+                <span className="font-bold text-teal-800">A. </span>
+                はい、クーポンの併用上限枚数（原則最大3枚まで）以内であれば、既存の割引クーポンを維持したまま、ふるさと納税クーポンを追加適用して二重割引にすることができます。
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-teal-700 text-white text-xs font-black rounded-md">Q</span>
+                大晦日12月31日に寄付した場合、三が日（1月1日〜3日）の宿泊にあとから適用できますか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-300">
+                <span className="font-bold text-teal-800">A. </span>
+                間に合わない可能性が高いです。12月31日寄付の場合、利用開始日は翌々日（1月2日頃）となり、チェックイン前日23:59までの期限に引っかかります。年明けすぐの旅行ではなく、1月中旬以降や春以降の旅行への適用をおすすめします。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="my-12 text-center p-8 bg-gradient-to-r from-teal-800 via-emerald-800 to-teal-900 rounded-3xl text-white shadow-xl space-y-4">
+          <h2 className="text-xl sm:text-3xl font-extrabold font-journal-serif">
+            予約済みの宿もあきらめない！ふるさと納税クーポンをチェック
+          </h2>
+          <p className="text-xs sm:text-sm text-teal-100 max-w-xl mx-auto leading-relaxed">
+            チェックイン前日23:59までなら後から割引OK。まずは泊まる宿がある自治体のクーポンを探してみましょう。
+          </p>
+          <div className="pt-2">
+            <a
+              href={AFFILIATE_FURUSATO_URL}
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              className="inline-block px-8 py-4 bg-amber-400 hover:bg-amber-300 text-teal-950 font-black text-sm sm:text-base rounded-2xl shadow-lg transition transform hover:-translate-y-0.5"
+            >
+              楽天トラベル ふるさと納税クーポンを探す ➔
+            </a>
+          </div>
+        </section>
+
+        <ShareButtons
+          title={metadata.title}
+          url="https://croud-travel.pages.dev/furusato-tax-rakuten-travel-coupon-retroactive-discount-guide/"
+        />
+      </main>
+
+      <FloatingMobileCTA
+        affiliateUrl={AFFILIATE_FURUSATO_URL}
+        hotelName="楽天トラベル あとから割引クーポン"
+      />
+    </div>
+  );
+}

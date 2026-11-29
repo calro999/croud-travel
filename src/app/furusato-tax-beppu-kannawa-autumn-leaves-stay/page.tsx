@@ -102,7 +102,7 @@ export default function FeatureArticlePage() {
       <section className="max-w-5xl mx-auto px-4 sm:px-6 mb-12">
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">重要文化的景観の湯けむりと鶴見岳の錦秋！名湯別府八湯の中心・鉄輪</h2>
+            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">重要文化的景観の湯けむりと鶴見岳の白銀冬景色！名湯別府八湯の中心・鉄輪</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
             日本一の湧出量と源泉数を誇る温泉天国・別府。その中でも最も温泉情緒が色濃く残るのが、街のあちこちから白煙が立ち上る「鉄輪（かんなわ）温泉」です。秋のハイライトは、別府ロープウェイで登る「鶴見岳」。山頂から山麓へと駆け下りる紅葉グラデーションと、眼下に広がる別府湾・由布岳の360度大パノラマは圧巻です。観光後は、石畳の路地から立ち上る湯けむりを眺めながら、約100度の温泉蒸気釜で素材の旨味を凝縮させた名物「地獄蒸し料理」や豊後牛を、ふるさと納税トラベルクーポンでお得に心ゆくまで満喫しましょう。
@@ -112,7 +112,7 @@ export default function FeatureArticlePage() {
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                別府ロープウェイで行く鶴見岳の錦秋パノラマ</h3>
+                別府ロープウェイで行く鶴見岳の白銀冬景色パノラマ</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
                 標高1,375mの山頂まで約10分の空中散歩。秋にはナナカマドやモミジが山肌を赤く染め、天気が良ければ遠く四国まで見渡せる絶景が広がります。
               </p>

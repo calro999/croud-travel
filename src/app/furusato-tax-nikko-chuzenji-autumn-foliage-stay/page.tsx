@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
+  title: '【12/31締切】白銀に輝く冬の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
   description: '10月中旬〜11月上旬に見頃を迎える関東屈指の冬の観光名所「日光・中禅寺湖・いろは坂・華厳の滝」。湖畔のクラシックリゾートや乳白色硫黄泉の湯元温泉宿「ホテル花庵」「中禅寺金谷ホテル」「湯元板屋」。とちぎ和牛と湯波会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
   keywords: ["いろは坂", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/"
   },
   openGraph: {
-    title: '【12/31締切】湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
+    title: '【12/31締切】白銀に輝く冬の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
     description: '10月中旬〜11月上旬に見頃を迎える関東屈指の冬の観光名所「日光・中禅寺湖・いろは坂・華厳の滝」。湖畔のクラシックリゾートや乳白色硫黄泉の湯元温泉宿「ホテル花庵」「中禅寺金谷ホテル」「湯元板屋」。とちぎ和牛と湯波会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/',
     siteName: '旅宿クラウド',
@@ -26,7 +26,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
+    "headline": "白銀に輝く冬の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
     "description": "10月中旬〜11月上旬に見頃を迎える関東屈指の冬の観光名所「日光・中禅寺湖・いろは坂・華厳の滝」。湖畔のクラシックリゾートや乳白色硫黄泉の湯元温泉宿「ホテル花庵」「中禅寺金谷ホテル」「湯元板屋」。とちぎ和牛と湯波会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/",
     "publisher": {
@@ -40,7 +40,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "白銀に輝く冬の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/" }
     ]
   };
 
@@ -68,7 +68,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               日光中禅寺湖＆いろは坂 絶景冬の温泉情緒・乳白色硫黄泉名宿特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】白銀に輝く冬の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月中旬〜11月上旬に見頃を迎える関東屈指の冬の観光名所「日光・中禅寺湖・いろは坂・華厳の滝」。湖畔のクラシックリゾートや乳白色硫黄泉の湯元温泉宿「ホテル花庵」「中禅寺金谷ホテル」「湯元板屋」。とちぎ和牛と湯波会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -87,7 +87,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/"} />
+        <ShareButtons title={"白銀に輝く冬の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
@@ -555,7 +555,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/"} />
+        <ShareButtons title={"白銀に輝く冬の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

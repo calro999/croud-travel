@@ -14,8 +14,8 @@
     "キャンペーン",
     "お得情報"
   ],
-  "price": 6780,
-  "rating": 4.73,
+  "price": null,
+  "rating": null,
   "date": "2026-10-10",
   "recommended_for": [
     "カップル",
@@ -50,5 +50,6 @@
     "キャンペーン",
     "お得情報"
   ],
-  "review_count": 103
+  "review_count": 0,
+  "is_special_feature": true
 }

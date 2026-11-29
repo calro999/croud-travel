@@ -4,9 +4,6 @@ url: "https://croud-travel.pages.dev/posts/rakuten-furusato-travel/"
 hotel_name: "楽天トラベル ふるさと納税宿泊クーポン完全攻略ガイド"
 prefecture: "全国"
 area: "特集"
-price_from: 6780
-rating: 4.73
-review_count: 103
 last_modified: "2026-10-10"
 ---
 
@@ -15,8 +12,6 @@ last_modified: "2026-10-10"
 - **URL**: https://croud-travel.pages.dev/posts/rakuten-furusato-travel/
 - **宿泊施設・特集名**: 楽天トラベル ふるさと納税宿泊クーポン完全攻略ガイド
 - **所在地**: 全国（特集）
-- **参考最安料金**: ¥6,780〜
-- **楽天トラベル評価**: ★4.73（口コミ 103件）
 - **最終更新日**: 2026-10-10
 - **おすすめ層**: カップル、ファミリー、女子旅、一人旅
 - **周辺観光名所**: 全国立美術館、全国の人気観光名所、名湯・展望風呂、周辺グルメ処

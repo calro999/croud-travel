@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本の道100選「磐梯吾妻スカイライン」錦秋パノラマと東北屈指の白濁名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】磐梯吾妻の雄大な白銀パノラマと東北屈指の白濁雪見名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月上旬〜10月下旬に見頃を迎える磐梯吾妻スカイライン・浄土平の冬の温泉情緒ドライブ。日本温泉協会オール5評価の源泉かけ流し乳白色硫黄泉「高湯温泉」と、福島牛・地場産旬野菜をふるさと納税でお得に堪能。',
   keywords: ["高湯温泉ステイ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】日本の道100選「磐梯吾妻スカイライン」錦秋パノラマと東北屈指の白濁名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】磐梯吾妻の雄大な白銀パノラマと東北屈指の白濁雪見名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月上旬〜10月下旬に見頃を迎える磐梯吾妻スカイライン・浄土平の冬の温泉情緒ドライブ。日本温泉協会オール5評価の源泉かけ流し乳白色硫黄泉「高湯温泉」と、福島牛・地場産旬野菜をふるさと納税でお得に堪能。',
     url: 'https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "日本の道100選「磐梯吾妻スカイライン」錦秋パノラマと東北屈指の白濁名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "磐梯吾妻の雄大な白銀パノラマと東北屈指の白濁雪見名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月上旬〜10月下旬に見頃を迎える磐梯吾妻スカイライン・浄土平の冬の温泉情緒ドライブ。日本温泉協会オール5評価の源泉かけ流し乳白色硫黄泉「高湯温泉」と、福島牛・地場産旬野菜をふるさと納税でお得に堪能。",
     "author": {
       "@type": "Organization",
@@ -102,7 +102,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本の道100選「磐梯吾妻スカイライン」錦秋パノラマと東北屈指の白濁名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】磐梯吾妻の雄大な白銀パノラマと東北屈指の白濁雪見名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             荒涼とした火山と燃えるような冬の温泉情緒が織りなす雲上の絶景ロード。極上の乳白色名湯・高湯温泉で至福の湯治時間。
           </p>
@@ -114,14 +114,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本の道100選「磐梯吾妻スカイライン」錦秋パノラマと東北屈指の白濁名湯・高湯温泉ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/"} />
+        <ShareButtons title={"磐梯吾妻の雄大な白銀パノラマと東北屈指の白濁雪見名湯・高湯温泉ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"日本の道100選「磐梯吾妻スカイライン」錦秋パノラマと東北屈指の白濁名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"磐梯吾妻の雄大な白銀パノラマと東北屈指の白濁雪見名湯・高湯温泉ステイ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
@@ -510,7 +510,7 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本の道100選「磐梯吾妻スカイライン」錦秋パノラマと東北屈指の白濁名湯・高湯温泉ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/"} />
+        <ShareButtons title={"磐梯吾妻の雄大な白銀パノラマと東北屈指の白濁雪見名湯・高湯温泉ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-bandai-azuma-skyline-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

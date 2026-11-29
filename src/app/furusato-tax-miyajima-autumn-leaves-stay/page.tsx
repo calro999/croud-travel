@@ -93,7 +93,7 @@ export default function FeatureArticlePage() {
       <section className="max-w-5xl mx-auto px-4 sm:px-6 mb-12">
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">約700本のもみじが燃える紅葉谷公園と海に浮かぶ世界遺産・厳島神社</h2>
+            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">静寂の雪化粧に包まれる紅葉谷公園と冬の厳島神社と海に浮かぶ世界遺産・厳島神社</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
             日本三景の一つに数えられる世界遺産「安芸の宮島」。秋の宮島といえば、弥山（みせん）の麓に広がる「紅葉谷公園」が約700本ものモミジで真っ赤に染まり、朱塗りのもみじ橋とのコントラストが絵画のような美しさを誇ります。大鳥居と社殿が秋の澄んだ海に浮かぶ厳島神社の幻想的な姿や、弥山展望台からの瀬戸内海の多島美は一生に一度は見たい絶景。散策後は、名湯・宮島潮湯温泉や対岸の隠れ宿で、解禁を迎えたぷりぷりの広島牡蠣や名物穴子飯をふるさと納税トラベルクーポンでお得に味わいましょう。

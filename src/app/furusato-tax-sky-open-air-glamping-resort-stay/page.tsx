@@ -912,8 +912,8 @@ export default function FurusatoFeaturePage() {
               <p className="text-stone-400 mt-0.5">A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。</p>
             </div>
             <div className="pt-2 border-t border-stone-800">
-              <div className="font-bold text-amber-300">Q. 冬のグランピング施設やドームテントでもふるさと納税宿泊クーポンは利用できますか？</div>
-              <p className="text-stone-300 mt-0.5">A. はい、楽天トラベル上でふるさと納税クーポン対象施設として登録されているグランピング施設であれば、冷暖房完備の快適な冬ステイに割引クーポンを適用できます。薪ストーブやBBQ夕食付きプランにも対応しています。</p>
+              <div className="font-bold text-amber-300">Q. 高原や山頂の天空グランピング施設で、薪ストーブや焚火体験が付いた冬限定ドーム泊にも使えますか？</div>
+              <p className="text-stone-300 mt-0.5">A. はい、楽天トラベルに加盟している星空グランピングリゾートであれば、冬のテントサウナや焚火セット・BBQディナーが付いた宿泊代金にも問題なく利用できます。</p>
             </div>
           </div>
         </div>

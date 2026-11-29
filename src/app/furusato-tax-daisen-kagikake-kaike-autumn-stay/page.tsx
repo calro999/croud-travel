@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】霊峰大山・鍵掛峠の錦秋大パノラマ＆皆生温泉オーシャンビュー露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取',
+  title: '【12/31締切】霊峰大山・鍵掛峠の白銀大パノラマ＆皆生温泉オーシャンビュー雪見露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取',
   description: '10月下旬〜11月中旬に西日本最大級のブナ原生林が黄金色に輝く「鳥取・霊峰大山 鍵掛峠」。大山環状道路の爽快ドライブと、日本海を望む海辺の名湯「皆生温泉 旅館三井」「皆生シーサイドホテル 海の四季」「皆生つるや」で塩分豊富な美肌の塩化物泉露天風呂と11月解禁の境港直送・極上松葉ガニ・…',
   keywords: ["霊峰大山", "鍵掛峠の錦秋大パノラマ", "境港宿×ふるさと納税", "2026年末・冬休み対応", "鳥取", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/"
   },
   openGraph: {
-    title: '【12/31締切】霊峰大山・鍵掛峠の錦秋大パノラマ＆皆生温泉オーシャンビュー露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取',
+    title: '【12/31締切】霊峰大山・鍵掛峠の白銀大パノラマ＆皆生温泉オーシャンビュー雪見露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取',
     description: '10月下旬〜11月中旬に西日本最大級のブナ原生林が黄金色に輝く「鳥取・霊峰大山 鍵掛峠」。大山環状道路の爽快ドライブと、日本海を望む海辺の名湯「皆生温泉 旅館三井」「皆生シーサイドホテル 海の四季」「皆生つるや」で塩分豊富な美肌の塩化物泉露天風呂と11月解禁の境港直送・極上松葉ガニ・鳥取和牛オレイン55を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/',
     siteName: '旅宿クラウド',
@@ -73,7 +73,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "霊峰大山・鍵掛峠の錦秋大パノラマ＆皆生温泉オーシャンビュー露天！松葉ガニ・境港宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】鳥取",
+    "headline": "霊峰大山・鍵掛峠の白銀大パノラマ＆皆生温泉オーシャンビュー雪見露天！松葉ガニ・境港宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】鳥取",
     "description": "10月下旬〜11月中旬に西日本最大級のブナ原生林が黄金色に輝く「鳥取・霊峰大山 鍵掛峠」。大山環状道路の爽快ドライブと、日本海を望む海辺の名湯「皆生温泉 旅館三井」「皆生シーサイドホテル 海の四季」「皆生つるや」で塩分豊富な美肌の塩化物泉露天風呂と11月解禁の境港直送・極上松葉ガニ・鳥取和牛オレイン55を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/",
     "publisher": {
@@ -87,7 +87,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "霊峰大山・鍵掛峠の錦秋大パノラマ＆皆生温泉オーシャンビュー露天！松葉ガニ・境港宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】鳥取", "item": "https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "霊峰大山・鍵掛峠の白銀大パノラマ＆皆生温泉オーシャンビュー雪見露天！松葉ガニ・境港宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】鳥取", "item": "https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/" }
     ]
   };
 
@@ -116,7 +116,7 @@ export default function FeatureArticlePage() {
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】霊峰大山・鍵掛峠の錦秋大パノラマ＆皆生温泉オーシャンビュー露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】霊峰大山・鍵掛峠の白銀大パノラマ＆皆生温泉オーシャンビュー雪見露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取</h1>
           <p className="text-sm md:text-lg text-stone-200 max-w-3xl mx-auto leading-relaxed">
             荒々しい南壁と黄金のブナ林が織りなす大山鍵掛峠の冬の温泉情緒、皆生温泉の海露天と初物松葉ガニ。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
           </p>
@@ -132,7 +132,7 @@ export default function FeatureArticlePage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"霊峰大山・鍵掛峠の錦秋大パノラマ＆皆生温泉オーシャンビュー露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取"} url={"https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/"} />
+        <ShareButtons title={"霊峰大山・鍵掛峠の白銀大パノラマ＆皆生温泉オーシャンビュー雪見露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取"} url={"https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -602,7 +602,7 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"霊峰大山・鍵掛峠の錦秋大パノラマ＆皆生温泉オーシャンビュー露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取"} url={"https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/"} />
+        <ShareButtons title={"霊峰大山・鍵掛峠の白銀大パノラマ＆皆生温泉オーシャンビュー雪見露天！松葉ガニ・境港宿×ふるさと納税厳選ガイド鳥取"} url={"https://croud-travel.pages.dev/furusato-tax-daisen-kagikake-kaike-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-daisen-kagikake-kaike-autumn-stay" />
 </div>

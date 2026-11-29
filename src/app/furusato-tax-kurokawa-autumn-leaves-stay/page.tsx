@@ -102,7 +102,7 @@ export default function FeatureArticlePage() {
       <section className="max-w-5xl mx-auto px-4 sm:px-6 mb-12">
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">街全体が一つの宿！杉木立と清流に抱かれた黒川温泉の錦秋グラデーション</h2>
+            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">街全体が一つの宿！杉木立と清流に抱かれた黒川温泉の白銀グラデーションと湯けむり雪見風呂</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
             「街全体が一つの宿、通りは廊下、旅館は客室」という理念のもと、美しい景観が守り続けられている熊本県・黒川温泉。秋になると、田の原川沿いの雑木林やモミジ、クヌギが一斉に色づき、しっとりとした湯治場の風情と紅葉が完璧な調和を見せます。杉の間伐材で作られた「入湯手形」を首から下げて、洞窟風呂や渓流露天風呂をめぐる湯歩きは黒川ならではの醍醐味。散策後は、囲炉裏端で熊本名物の「あか牛」や「極上馬刺し」、地元野菜の炭火焼きをふるさと納税トラベルクーポンでお得に心ゆくまで堪能しましょう。

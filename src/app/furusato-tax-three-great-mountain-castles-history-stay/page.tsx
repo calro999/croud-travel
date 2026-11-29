@@ -508,8 +508,8 @@ export default function FurusatoUpgradedPage() {
               <p className="text-stone-400 mt-0.5">A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。</p>
             </div>
             <div className="pt-2 border-t border-stone-800">
-              <div className="font-bold text-amber-300">Q. 日本三大山城での宿泊クーポンは、年末年始や春の連休などの繁忙期でも除外日はありませんか？</div>
-              <p className="text-stone-300 mt-0.5">A. 楽天トラベルのふるさと納税宿泊クーポンは、原則として特定のお盆や年末年始などの除外日は設けられておらず、空室がある限り年中いつでも利用可能です（※有効期限は利用開始日の寄付翌々日から3年間）。ただしハイシーズンは客室自体が満室になりやすいため、早めの予約確保を推奨します。</p>
+              <div className="font-bold text-amber-300">Q. 竹田城跡や備中松山城周辺の宿で、早朝の雲海展望台への送迎バス付き宿泊プランにも使えますか？</div>
+              <p className="text-stone-300 mt-0.5">A. はい、早朝雲海ツアーやシャトルバス送迎が含まれる宿泊プランの代金に対してクーポンが適用されます。雲海発生確率が高い10月〜12月のピーク期予約にも事前充当可能です。</p>
             </div>
           </div>
         </div>

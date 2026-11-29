@@ -779,8 +779,8 @@ export default function FurusatoFeaturePage() {
               <p className="text-stone-400 mt-0.5">A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。</p>
             </div>
             <div className="pt-2 border-t border-stone-800">
-              <div className="font-bold text-amber-300">Q. 富士山ビューや湖畔絶景客室の指定プランにもふるさと納税クーポンは使えますか？</div>
-              <p className="text-stone-300 mt-0.5">A. はい、客室眺望が確約された上位グレードプランの宿泊代金に対しても問題なく利用可能です。人気の日程や連休は早く埋まるため、クーポン獲得後に早めの予約をおすすめします。</p>
+              <div className="font-bold text-amber-300">Q. 河口湖や日本平で、客室専用露天風呂から雪化粧した富士山を真正面に望むプレミアムスイートにも使えますか？</div>
+              <p className="text-stone-300 mt-0.5">A. はい、楽天トラベル上で販売されている「富士山展望露天風呂付き客室」確約プランの宿泊代金に対しても満額クーポンを適用可能です。四季折々の富士山と名湯を誰にも気兼ねなく独占する極上ステイに最適です。</p>
             </div>
           </div>
         </div>

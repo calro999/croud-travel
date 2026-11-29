@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】奇跡の四万ブルーと奥四万湖の錦秋カヌー！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬',
-  description: '10月下旬〜11月上旬に見頃を迎える「四万温泉」と「奥四万湖（おくしまこ）」。幻想的なコバルトブルーの水面に映る冬の温泉情緒とカヌーツアー、日本最古の木造湯宿建築『積善館』や『四万たむら』『あやめや旅館』で四万の病を癒やす名湯と上州牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まるレトロ温泉ガイド。',
+  title: '【12/31締切】奇跡の四万ブルーと奥四万湖の白銀絶景！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬',
+  description: "奇跡のコバルトブルー「四万ブルー」と上州の名湯・群馬県四万温泉！日本最古の木造湯宿建築『積善館』や『四万たむら』で四万の病を癒やす名湯と上州牛会席を満喫。中之条町の楽天ふるさと納税宿泊クーポンで実質2,000円で泊まるレトロ温泉ガイド。",
   keywords: ["名湯宿×ふるさと納税", "2026年末・冬休み対応", "群馬", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】奇跡の四万ブルーと奥四万湖の錦秋カヌー！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬',
+    title: '【12/31締切】奇跡の四万ブルーと奥四万湖の白銀絶景！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬',
     description: '10月下旬〜11月上旬に見頃を迎える「四万温泉」と「奥四万湖（おくしまこ）」。幻想的なコバルトブルーの水面に映る冬の温泉情緒とカヌーツアー、日本最古の木造湯宿建築『積善館』や『四万たむら』『あやめや旅館』で四万の病を癒やす名湯と上州牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まるレトロ温泉ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "奇跡の四万ブルーと奥四万湖の錦秋カヌー！千と千尋のモデル積善館＆名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】群馬",
+    "headline": "奇跡の四万ブルーと奥四万湖の白銀絶景！千と千尋のモデル積善館＆名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】群馬",
     "description": "10月下旬〜11月上旬に見頃を迎える「四万温泉」と「奥四万湖（おくしまこ）」。幻想的なコバルトブルーの水面に映る冬の温泉情緒とカヌーツアー、日本最古の木造湯宿建築『積善館』や『四万たむら』『あやめや旅館』で四万の病を癒やす名湯と上州牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まるレトロ温泉ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "奇跡の四万ブルーと奥四万湖の錦秋カヌー！千と千尋のモデル積善館＆名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】群馬", "item": "https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "奇跡の四万ブルーと奥四万湖の白銀絶景！千と千尋のモデル積善館＆名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】群馬", "item": "https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/" }
     ]
   };
 
@@ -67,7 +67,7 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               群馬・四万温泉＆奥四万湖四万ブルー特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】奇跡の四万ブルーと奥四万湖の錦秋カヌー！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】奇跡の四万ブルーと奥四万湖の白銀絶景！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月下旬〜11月上旬に見頃を迎える「四万温泉」と「奥四万湖（おくしまこ）」。幻想的なコバルトブルーの水面に映る冬の温泉情緒とカヌーツアー、日本最古の木造湯宿建築『積善館』や『四万たむら』『あやめや旅館』で四万の病を癒やす名湯と上州牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まるレトロ温泉ガイド。
             </p>
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"奇跡の四万ブルーと奥四万湖の錦秋カヌー！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬"} url={"https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/"} />
+        <ShareButtons title={"奇跡の四万ブルーと奥四万湖の白銀絶景！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬"} url={"https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -512,7 +512,7 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"奇跡の四万ブルーと奥四万湖の錦秋カヌー！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬"} url={"https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/"} />
+        <ShareButtons title={"奇跡の四万ブルーと奥四万湖の白銀絶景！千と千尋のモデル積善館＆名湯宿×ふるさと納税厳選ガイド群馬"} url={"https://croud-travel.pages.dev/furusato-tax-shima-onsen-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

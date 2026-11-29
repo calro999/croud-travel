@@ -50,7 +50,6 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      
 
       <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
         <nav className="text-xs text-stone-500 mb-6 flex items-center gap-1.5">
@@ -71,104 +70,291 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
           </h1>
           <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
             12月の源泉徴収票を確認し、控除シミュレーションを行ってみたら「あと3万円くらい枠が余っている」「ちょうど5万円分残っている」という方が非常に多くいらっしゃいます。
-            食品を頼むと冷凍庫がいっぱいになってしまう年末だからこそ、保管場所不要で最長3年有効な「楽天トラベルふるさと納税宿泊クーポン」が最も賢明な選択肢です。
+            食品を頼むと冷凍庫がいっぱいになってしまう、かといって日用品ばかり頼むのも味気ない……そんなときに最も満足度が高い選択肢が<strong>「楽天ふるさと納税の宿泊クーポン」</strong>です。
+            本記事では、寄付額3万円（9,000円クーポン）・5万円（15,000円クーポン）で実際にどのような温泉旅館やホテルに泊まれるのか、端数枠の組み合わせ方、有効期限3年間の賢い活かし方を徹底解説します。
           </p>
         </header>
 
-        {/* 相互リンク：駆け込みガイド＆シミュレーター */}
-        <section className="my-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <Link
-            href="/furusato-tax-december-yearend-rush-guide/"
-            className="p-4 rounded-2xl bg-red-50 border border-red-200 hover:border-red-400 transition block space-y-1"
-          >
-            <span className="text-xs font-bold text-red-700 block">🚨 12月31日締切直前</span>
-            <strong className="text-sm font-bold text-stone-900 block">大晦日駆け込み完全ガイド｜失敗ゼロの手順 →</strong>
-            <p className="text-xs text-stone-600">オンラインワンストップ申請や決済トラブル対策を網羅。</p>
-          </Link>
-          <Link
-            href="/furusato/simulator/"
-            className="p-4 rounded-2xl bg-teal-50 border border-teal-200 hover:border-teal-400 transition block space-y-1"
-          >
-            <span className="text-xs font-bold text-teal-700 block">📊 控除上限シミュレーター</span>
-            <strong className="text-sm font-bold text-stone-900 block">源泉徴収票から正確な残り枠を計算する →</strong>
-            <p className="text-xs text-stone-600">給与年収と家族構成を入力するだけで上限額がすぐ分かる。</p>
-          </Link>
-        </section>
-
-        {/* 3万円の使い道 */}
-        <section className="my-10 bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-          <div className="flex items-center justify-between border-b border-stone-100 pb-3">
-            <h2 className="text-xl sm:text-2xl font-bold text-stone-900 flex items-center gap-2">
-              <span className="px-3 py-1 bg-teal-600 text-white text-sm font-black rounded-lg">あと3万円</span>
-              <span>宿泊クーポン9,000円分で楽しむ週末温泉旅</span>
-            </h2>
-          </div>
-          <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-            寄付額30,000円に対して、<strong>宿泊割引クーポン9,000円分</strong>が獲得できます。
-            実質自己負担2,000円を差し引いても7,000円相当が純粋にお得になり、首都圏や関西圏からの1泊温泉旅行の宿泊代を大幅に圧縮できます。
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5">
-              <strong className="font-bold text-stone-900 block text-sm">草津温泉（群馬県草津町）</strong>
-              <p className="text-stone-600">1泊2食付き2万円台のプランに充当すれば、ほぼ半額に近い感覚で名湯を満喫できます。</p>
-            </div>
-            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5">
-              <strong className="font-bold text-stone-900 block text-sm">箱根温泉郷（神奈川県箱根町）</strong>
-              <p className="text-stone-600">箱根町は2万円からクーポンがありますが、3万円枠なら9,000円引きで露天風呂付き宿の夕食アップグレードに最適。</p>
-            </div>
-            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5">
-              <strong className="font-bold text-stone-900 block text-sm">別府温泉（大分県別府市）</strong>
-              <p className="text-stone-600">2万円〜3万円の寄付で杉乃井ホテルや山水館などの大型リゾート＆温泉旅館をお得に利用。</p>
-            </div>
-          </div>
-        </section>
-
-        {/* 5万円の使い道 */}
-        <section className="my-10 bg-white border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-          <div className="flex items-center justify-between border-b border-stone-100 pb-3">
-            <h2 className="text-xl sm:text-2xl font-bold text-stone-900 flex items-center gap-2">
-              <span className="px-3 py-1 bg-amber-600 text-white text-sm font-black rounded-lg">あと5万円</span>
-              <span>宿泊クーポン15,000円分で憧れの客室露天風呂・名門老舗宿へ</span>
-            </h2>
-          </div>
-          <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-            寄付額50,000円なら、<strong>宿泊割引クーポン15,000円分</strong>が進呈されます。
-            1.5万円の割引があれば、普段は1人1泊3万円以上する「客室露天風呂付き特別室」「離れヴィラ」「部屋食・個室懐石プラン」に躊躇なく手が届きます。
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5">
-              <strong className="font-bold text-stone-900 block text-sm">由布院温泉（大分県由布市）</strong>
-              <p className="text-stone-600">金鱗湖周辺の全室離れ宿や露天風呂付き客室で、静寂とプライベート感を味わう贅沢ステイ。</p>
-            </div>
-            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5">
-              <strong className="font-bold text-stone-900 block text-sm">有馬温泉（兵庫県神戸市）</strong>
-              <p className="text-stone-600">兵衛向陽閣や欽山など、金泉・銀泉を誇る日本屈指の名門旅館の極上会席プランに充当。</p>
-            </div>
-            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5">
-              <strong className="font-bold text-stone-900 block text-sm">城崎温泉（兵庫県豊岡市）</strong>
-              <p className="text-stone-600">冬の味覚の王様・津居山ガニや松葉ガニフルコース付きの宿泊プランを実質負担を抑えて予約。</p>
-            </div>
-          </div>
-        </section>
-
-        {/* 寄付手順と3年有効の安心感 */}
-        <section className="my-10 p-6 sm:p-8 bg-stone-100 rounded-3xl border border-stone-300 space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-stone-900">
-            大晦日に寄付しても安心！有効期限は利用開始日（寄付翌々日）から3年間
+        <section className="my-10 p-6 bg-gradient-to-br from-teal-900 to-slate-900 text-white rounded-3xl shadow-xl">
+          <h2 className="text-lg sm:text-xl font-bold font-journal-serif mb-4 flex items-center gap-2">
+            <span>💡</span>
+            <span>3万円・5万円の残り枠が宿泊クーポンに最も向いている3つの決定打</span>
           </h2>
-          <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-            「12月31日に寄付しても、旅行の予定が立っていない」という心配は無用です。
-            楽天トラベルのふるさと納税クーポンは、公式定義に基づき<strong>「利用開始日（原則寄付日の翌々日）から3年間」</strong>有効です。
-            年末に枠だけ確定させてクーポンを獲得しておけば、来年の春休み、ゴールデンウィーク、夏休み、紅葉の秋など、ベストな季節を選んでゆっくり旅行を楽しめます。
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+            <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
+              <div className="font-bold text-teal-300 mb-1">① 冷凍庫を圧迫しない</div>
+              <p className="text-stone-200 text-xs leading-relaxed">
+                お肉や海鮮をまとめて申し込むと冷凍庫がパンクしますが、宿泊クーポンなら物理的なお届け物はゼロ。楽天市場のデジタルマイクーポンに直接付与されます。
+              </p>
+            </div>
+            <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
+              <div className="font-bold text-teal-300 mb-1">② 有効期限がたっぷり3年</div>
+              <p className="text-stone-200 text-xs leading-relaxed">
+                利用開始日（原則寄付翌々日）から3年間有効。年内に寄付だけ済ませておけば、来年のゴールデンウィークや夏休み、再来年の記念日旅行にゆっくり充当できます。
+              </p>
+            </div>
+            <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
+              <div className="font-bold text-teal-300 mb-1">③ 予約後でも「あとから割引」可能</div>
+              <p className="text-stone-200 text-xs leading-relaxed">
+                すでに楽天トラベルで予約している日程があっても、チェックイン前日23:59までなら個人ページから後からクーポンを適用して割引を受けられます。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* 金額帯別（3万円／5万円）の具体的な使い道の表 */}
+        <section className="my-10 space-y-6">
+          <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900 border-l-4 border-teal-800 pl-3">
+            【寄付額別】3万円・5万円の宿泊クーポン額面と活用プラン早見表
+          </h2>
+          <p className="text-sm text-stone-700 leading-relaxed">
+            ふるさと納税の宿泊クーポンは、総務省告示に基づき<strong>寄付額の最大30%分</strong>が宿泊補助クーポンとして付与されます。実質2,000円の自己負担を除き、全額が翌年の住民税控除および所得税還付の対象となります。
           </p>
-          <div className="pt-2 text-center">
+
+          <div className="overflow-x-auto my-6">
+            <table className="w-full text-xs sm:text-sm text-left border-collapse border border-slate-200 min-w-[600px]">
+              <thead>
+                <tr className="bg-slate-100 text-slate-800 font-bold">
+                  <th className="border border-slate-200 p-3">寄付金額</th>
+                  <th className="border border-slate-200 p-3">クーポン額面（30%）</th>
+                  <th className="border border-slate-200 p-3">実質自己負担</th>
+                  <th className="border border-slate-200 p-3">おすすめの宿泊・旅行スタイル</th>
+                  <th className="border border-slate-200 p-3">主な対象実在自治体例</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200 bg-white">
+                <tr className="hover:bg-slate-50">
+                  <td className="border border-slate-200 p-3 font-bold text-teal-900 font-mono text-base">30,000円</td>
+                  <td className="border border-slate-200 p-3 font-bold text-amber-600 font-mono text-base">9,000円分</td>
+                  <td className="border border-slate-200 p-3 text-stone-600 font-mono">2,000円※</td>
+                  <td className="border border-slate-200 p-3 text-stone-700 leading-relaxed">
+                    ・週末の温泉宿1泊2食付きプランの値引き（1人あたり4,500円引）<br/>
+                    ・夫婦・カップルの記念日ディナー付きアップグレード<br/>
+                    ・出張や一人旅での高評価ビジネスホテル連泊利用
+                  </td>
+                  <td className="border border-slate-200 p-3 text-xs text-stone-600">
+                    群馬県草津町、大分県由布市、岐阜県下呂市、北海道登別市など多数
+                  </td>
+                </tr>
+                <tr className="hover:bg-slate-50">
+                  <td className="border border-slate-200 p-3 font-bold text-teal-900 font-mono text-base">50,000円</td>
+                  <td className="border border-slate-200 p-3 font-bold text-amber-600 font-mono text-base">15,000円分</td>
+                  <td className="border border-slate-200 p-3 text-stone-600 font-mono">2,000円※</td>
+                  <td className="border border-slate-200 p-3 text-stone-700 leading-relaxed">
+                    ・憧れの客室露天風呂付き客室や離れ宿の予約<br/>
+                    ・家族3〜4人の温泉旅行での総額大幅ディスカウント<br/>
+                    ・高級リゾートホテル（星野リゾート等）の宿泊補助
+                  </td>
+                  <td className="border border-slate-200 p-3 text-xs text-stone-600">
+                    神奈川県箱根町、大分県別府市、広島県廿日市市、兵庫県豊岡市など多数
+                  </td>
+                </tr>
+                <tr className="hover:bg-slate-50 bg-stone-50/50">
+                  <td className="border border-slate-200 p-3 font-bold text-teal-900 font-mono text-base">80,000円（合算）</td>
+                  <td className="border border-slate-200 p-3 font-bold text-amber-600 font-mono text-base">24,000円分</td>
+                  <td className="border border-slate-200 p-3 text-stone-600 font-mono">2,000円※</td>
+                  <td className="border border-slate-200 p-3 text-stone-700 leading-relaxed">
+                    ・3万円と5万円を同一自治体に寄付し、両方のクーポンを獲得<br/>
+                    ・1回の宿泊予約で複数枚クーポンを併用して一括大幅割引
+                  </td>
+                  <td className="border border-slate-200 p-3 text-xs text-stone-600">
+                    3万・5万円両方の段を提供する自治体（草津町、由布市等）
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-stone-500">
+            ※実質自己負担2,000円は、年間の全ふるさと納税寄付の合計額に対して適用される控除上限額内の負担額です。
+          </p>
+        </section>
+
+        {/* 3万円の使い道詳細 */}
+        <section className="my-10 space-y-6">
+          <div className="border-t border-stone-200 pt-8">
+            <span className="text-xs font-bold text-teal-800 tracking-wider uppercase block mb-1">Use Case 01</span>
+            <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900">
+              あと3万円の残り枠活用法：宿泊クーポン9,000円分で楽しむ週末温泉旅
+            </h2>
+          </div>
+
+          <div className="prose prose-stone max-w-none text-stone-700 space-y-4 text-sm sm:text-base leading-relaxed">
+            <p>
+              寄付額30,000円で発行される<strong>9,000円分の宿泊クーポン</strong>は、週末の1泊2日温泉旅行で最も使い勝手が良い金額帯です。
+              1泊2食付きで1人あたり18,000円〜25,000円前後の人気温泉旅館（2名1室利用で総額36,000円〜50,000円）を予約する際、9,000円引きが適用されると、支払い総額が約20%〜25%オフになります。
+            </p>
+            <p>
+              浮いた予算で、夕食時に地酒の飲み比べセットを追加したり、特選和牛への料理グレードアップを行ったり、貸切露天風呂の利用料に充てたりと、旅行全体の満足度を劇的に引き上げることができます。
+            </p>
+
+            <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 my-4 space-y-2">
+              <h3 className="font-bold text-amber-950 text-sm flex items-center gap-2">
+                <span>📍</span>
+                <span>3万円枠で人気の実在温泉地・自治体モデル</span>
+              </h3>
+              <ul className="text-xs sm:text-sm text-stone-700 list-disc list-inside space-y-1.5">
+                <li><strong>群馬県草津町（3万円寄付→9,000円クーポン）：</strong>名湯・草津温泉の湯畑周辺老舗旅館やリゾートホテル櫻井など。</li>
+                <li><strong>大分県由布市（3万円寄付→9,000円クーポン）：</strong>金鱗湖近くの風情ある温泉宿や山あいの静かな離れ宿。</li>
+                <li><strong>岐阜県下呂市（3万円寄付→9,000円クーポン）：</strong>日本三名泉の美肌湯を誇る飛騨川沿いの温泉旅館。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* 5万円の使い道詳細 */}
+        <section className="my-10 space-y-6">
+          <div className="border-t border-stone-200 pt-8">
+            <span className="text-xs font-bold text-teal-800 tracking-wider uppercase block mb-1">Use Case 02</span>
+            <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900">
+              あと5万円の残り枠活用法：宿泊クーポン15,000円分で憧れの客室露天風呂・名門老舗宿へ
+            </h2>
+          </div>
+
+          <div className="prose prose-stone max-w-none text-stone-700 space-y-4 text-sm sm:text-base leading-relaxed">
+            <p>
+              寄付額50,000円で発行される<strong>15,000円分の宿泊クーポン</strong>は、普段なら少し躊躇してしまう「客室露天風呂付きスイート」や「ハイクラス名門旅館」に泊まる絶好のきっかけになります。
+              例えば、1泊1人あたり30,000円〜40,000円の高級離れ宿（2名で総額60,000円〜80,000円）を予約する場合、15,000円の補助が入ることで、通常のスタンダード客室とほぼ変わらない自己負担額で最上位プランを体験できます。
+            </p>
+            <p>
+              また、お子様連れのファミリー旅行でも、家族全員分の宿泊総額から15,000円が直接差し引かれるため、家計に大きなゆとりが生まれます。
+            </p>
+
+            <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 my-4 space-y-2">
+              <h3 className="font-bold text-amber-950 text-sm flex items-center gap-2">
+                <span>📍</span>
+                <span>5万円枠で人気の実在温泉地・自治体モデル</span>
+              </h3>
+              <ul className="text-xs sm:text-sm text-stone-700 list-disc list-inside space-y-1.5">
+                <li><strong>神奈川県箱根町（5万円寄付→15,000円クーポン）：</strong>強羅温泉の客室露天風呂宿や仙石原のラグジュアリーリゾート。</li>
+                <li><strong>大分県別府市（5万円寄付→15,000円クーポン）：</strong>杉乃井ホテルや鉄輪温泉の源泉かけ流し老舗旅館。</li>
+                <li><strong>兵庫県豊岡市（5万円寄付→15,000円クーポン）：</strong>城崎温泉の七大外湯めぐりと松葉ガニフルコース会席旅館。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* 失敗しない端数枠消化のステップ */}
+        <section className="my-10 space-y-6">
+          <div className="border-t border-stone-200 pt-8">
+            <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900">
+              年末駆け込みで失敗しない！残り枠を宿泊クーポンに換える4ステップ
+            </h2>
+          </div>
+
+          <div className="space-y-4">
+            <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-sm flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">1</span>
+              <div>
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">上限額シミュレーターで正確な残り枠を計算する</h3>
+                <p className="text-xs sm:text-sm text-stone-600 mt-1 leading-relaxed">
+                  源泉徴収票の「支払金額」と家族構成を入力し、本年の年間控除上限額を正確に算出します。すでに他の返礼品に寄付した金額を差し引いた差額が今回のターゲットです。
+                </p>
+              </div>
+            </div>
+
+            <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-sm flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">2</span>
+              <div>
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">行きたい温泉地・行きたい宿の自治体（市区町村）を確認する</h3>
+                <p className="text-xs sm:text-sm text-stone-600 mt-1 leading-relaxed">
+                  宿泊クーポンは「自治体単位」で発行されます。例えば草津温泉なら「群馬県草津町」、別府温泉なら「大分県別府市」です。泊まりたい宿が所在する市町村のクーポンを選びましょう。
+                </p>
+              </div>
+            </div>
+
+            <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-sm flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">3</span>
+              <div>
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">12月31日23:59までに楽天ふるさと納税で寄付決済を完了する</h3>
+                <p className="text-xs sm:text-sm text-stone-600 mt-1 leading-relaxed">
+                  クレジットカード決済であれば、12月31日の深夜でも即時年内寄付扱いとなります。寄付完了後、原則として翌々日に楽天トラベルの「マイクーポン」に自動反映されます。
+                </p>
+              </div>
+            </div>
+
+            <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-sm flex items-start gap-4">
+              <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">4</span>
+              <div>
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">有効期間3年の間にゆっくり宿を予約・適用する</h3>
+                <p className="text-xs sm:text-sm text-stone-600 mt-1 leading-relaxed">
+                  クーポンが付与されたら、焦って年末年始に泊まる必要はありません。有効期限はたっぷり3年間ありますので、希望の季節や連休に合わせて自由に旅行を計画できます。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* よくある質問（FAQ） */}
+        <section className="my-10 space-y-6">
+          <div className="border-t border-stone-200 pt-8">
+            <h2 className="text-xl sm:text-2xl font-bold font-journal-serif text-stone-900">
+              残り枠3万・5万円の宿泊クーポンに関するよくある質問（FAQ）
+            </h2>
+          </div>
+
+          <div className="space-y-4">
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-teal-700 text-white text-xs font-black rounded-md">Q</span>
+                残り枠が4万円の場合、3万円と1万円に分けて寄付できますか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-200">
+                <span className="font-bold text-teal-800">A. </span>
+                はい、可能です。例えば草津町のように10,000円段と30,000円段の両方を提供している自治体であれば、3万円（9,000円クーポン）と1万円（3,000円クーポン）をそれぞれ寄付して合計12,000円分の割引を獲得できます。ただし、1回の宿泊予約で使えるクーポンの併用ルールは予約時に確認してください。
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-teal-700 text-white text-xs font-black rounded-md">Q</span>
+                宿泊代金がクーポン額面より安い場合、お釣りは出ますか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-200">
+                <span className="font-bold text-teal-800">A. </span>
+                お釣りは出ません。例えば9,000円分のクーポンを8,000円の素泊まりプランに利用した場合、差額の1,000円分は失効してしまいます。クーポン額面以上の宿泊代金プラン（9,000円クーポンなら10,000円以上の宿泊プラン）で利用するのが最も無駄がありません。
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-teal-700 text-white text-xs font-black rounded-md">Q</span>
+                楽天トラベルの「5と0のつく日」キャンペーンや他の宿クーポンと併用できますか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-200">
+                <span className="font-bold text-teal-800">A. </span>
+                はい、原則として楽天トラベルの「ふるさと納税宿泊クーポン」は、通常の宿泊割引クーポン（自治体発行クーポンや宿独自クーポン、5と0のつく日特典等）と最大3枚まで併用が可能です。二重・三重の割引を重ねることで、驚くほどお得に高級宿へ宿泊できます。
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
+              <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
+                <span className="px-2 py-0.5 bg-teal-700 text-white text-xs font-black rounded-md">Q</span>
+                ワンストップ特例申請の手続きはいつまでに必要ですか？
+              </h3>
+              <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-200">
+                <span className="font-bold text-teal-800">A. </span>
+                寄付した翌年の1月10日自治体必着です。12月31日の大晦日に寄付した場合、郵送申請だと書類の返送が間に合わないリスクがあるため、マイナンバーカードを使ったオンラインワンストップ申請（「自治体マイページ」や「IAM」アプリ等）に対応している自治体を選ぶと即日完了できて安心です。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* CTA */}
+        <section className="my-12 text-center p-8 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 rounded-3xl text-white shadow-xl space-y-4">
+          <h2 className="text-xl sm:text-3xl font-extrabold font-journal-serif">
+            今年の残り枠を無駄にしない！楽天ふるさと納税で宿を探す
+          </h2>
+          <p className="text-xs sm:text-sm text-amber-50 max-w-xl mx-auto leading-relaxed">
+            有効期限は利用開始日からたっぷり3年間。12月31日の寄付締切直前でも間に合います。全国の人気温泉地・リゾートホテルの宿泊クーポンを今すぐチェックしましょう。
+          </p>
+          <div className="pt-2">
             <a
               href={AFFILIATE_FURUSATO_URL}
               target="_blank"
               rel="sponsored noopener noreferrer"
-              className="inline-block px-8 py-3.5 bg-gradient-to-r from-teal-600 to-emerald-600 text-white font-extrabold text-sm md:text-base rounded-2xl shadow-md hover:opacity-95 transition"
+              className="inline-block px-8 py-4 bg-stone-950 hover:bg-stone-900 text-amber-300 font-bold text-sm sm:text-base rounded-2xl shadow-lg transition transform hover:-translate-y-0.5"
             >
-              👉 【公式】楽天トラベルふるさと納税で対象宿を探す →
+              楽天トラベル ふるさと納税特設会場を見る ➔
             </a>
           </div>
         </section>
@@ -181,10 +367,8 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
 
       <FloatingMobileCTA
         affiliateUrl={AFFILIATE_FURUSATO_URL}
-        hotelName="ふるさと納税 宿泊クーポン"
-        price="残り枠3万・5万円に最適"
+        hotelName="楽天トラベル ふるさと納税クーポン"
       />
-      
     </div>
   );
 }

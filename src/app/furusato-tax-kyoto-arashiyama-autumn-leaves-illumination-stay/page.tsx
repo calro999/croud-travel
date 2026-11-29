@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】古都を紅に染める錦秋のパノラマ！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド',
+  title: '【12/31締切】古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド',
   description: '10月下旬〜11月下旬、嵐山全体が朱と黄金の錦絵に染まる秋の京都！天龍寺庭園・常寂光寺・宝厳院の冬の温泉情緒ライトアップと、嵐山温泉のとろりとした美肌湯に癒やされる「渡月亭」「花伝抄」「花筏」。本格京懐石と風雅な滞在を、楽天ふるさと納税トラベルクーポンで実質自己負担2,000円で楽しむ完全ガイド。',
   keywords: ["嵯峨野冬の温泉情緒ライトアップ", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/"
   },
   openGraph: {
-    title: '【12/31締切】古都を紅に染める錦秋のパノラマ！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド',
+    title: '【12/31締切】古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド',
     description: '10月下旬〜11月下旬、嵐山全体が朱と黄金の錦絵に染まる秋の京都！天龍寺庭園・常寂光寺・宝厳院の冬の温泉情緒ライトアップと、嵐山温泉のとろりとした美肌湯に癒やされる「渡月亭」「花伝抄」「花筏」。本格京懐石と風雅な滞在を、楽天ふるさと納税トラベルクーポンで実質自己負担2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/',
     siteName: '旅宿クラウド',
@@ -26,7 +26,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "古都を紅に染める錦秋のパノラマ！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
+    "headline": "古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
     "description": "10月下旬〜11月下旬、嵐山全体が朱と黄金の錦絵に染まる秋の京都！天龍寺庭園・常寂光寺・宝厳院の冬の温泉情緒ライトアップと、嵐山温泉のとろりとした美肌湯に癒やされる「渡月亭」「花伝抄」「花筏」。本格京懐石と風雅な滞在を、楽天ふるさと納税トラベルクーポンで実質自己負担2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/",
     "publisher": {
@@ -40,7 +40,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "古都を紅に染める錦秋のパノラマ！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/" }
     ]
   };
 
@@ -68,7 +68,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               京都嵐山＆嵯峨野・錦秋冬の温泉情緒ライトアップ温泉旅館特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】古都を紅に染める錦秋のパノラマ！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月下旬〜11月下旬、嵐山全体が朱と黄金の錦絵に染まる秋の京都！天龍寺庭園・常寂光寺・宝厳院の冬の温泉情緒ライトアップと、嵐山温泉のとろりとした美肌湯に癒やされる「渡月亭」「花伝抄」「花筏」。本格京懐石と風雅な滞在を、楽天ふるさと納税トラベルクーポンで実質自己負担2,000円で楽しむ完全ガイド。
             </p>
@@ -96,7 +96,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"古都を紅に染める錦秋のパノラマ！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/"} />
+        <ShareButtons title={"古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
@@ -564,7 +564,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"古都を紅に染める錦秋のパノラマ！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/"} />
+        <ShareButtons title={"古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬の温泉情緒ライトアップ＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

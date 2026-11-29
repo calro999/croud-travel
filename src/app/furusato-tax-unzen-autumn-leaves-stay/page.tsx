@@ -102,7 +102,7 @@ export default function FeatureArticlePage() {
       <section className="max-w-5xl mx-auto px-4 sm:px-6 mb-12">
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">海抜1300mの絶景紅葉と立ち上る白煙・乳白色の名湯雲仙</h2>
+            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">海抜1300mの霧氷・白銀絶景と立ち上る白煙・乳白色の名湯雲仙</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
             日本最初の国立公園に指定された長崎県・雲仙天草国立公園。10月下旬から11月中旬にかけて、仁田峠から普賢岳・妙見岳一帯に広がるツクシドウダンやコミネカエデなどの植物群落が真っ赤に色づき、国の天然記念物にも指定される壮大な紅葉絶景が広がります。雲仙ロープウェイから望む360度の大パノラマと、硫黄の香りと白煙が立ち込める「雲仙地獄」の散策を楽しんだ後は、硫黄をたっぷり含んだ乳白色の源泉掛け流し温泉に浸かり、長崎和牛や有明海の海の幸をふるさと納税トラベルクーポンでお得に堪能しましょう。

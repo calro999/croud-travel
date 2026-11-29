@@ -146,7 +146,8 @@ export async function generateMetadata({
   if (!theme) return { title: "特集が見つかりません" };
 
   const pageTitle = `${theme.title}【${theme.monthLabel}最新・高評価順ランキング】`;
-  const pageDesc = `${theme.subTitle}。${theme.lead.slice(0, 120)}...`;
+  const rawDesc = `${theme.subTitle}。${theme.lead}`;
+  const pageDesc = rawDesc.length > 145 ? rawDesc.slice(0, 142) + "..." : rawDesc;
 
   return {
     title: pageTitle,
