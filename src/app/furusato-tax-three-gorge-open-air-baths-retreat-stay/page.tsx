@@ -5,15 +5,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田秋の宮',
-  description: '川と一体化する究極の野天風呂！静岡「天城湯ヶ島温泉」狩野川渓谷の清流露天風呂と天城本わさび・猪鍋会席、群馬「尻焼温泉・花敷温泉」川底から温泉が湧き出す天然の巨大川風呂と四万清流宿、秋田「秋の宮温泉郷・泥湯」役内川沿いの秘湯露天風呂と稲庭うどん会席。',
+  title: '【12/31締切】日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田冬の宮',
+  description: '川と一体化する究極の野天風呂！静岡「天城湯ヶ島温泉」狩野川渓谷の清流露天風呂と天城本わさび・猪鍋会席、群馬「尻焼温泉・花敷温泉」川底から温泉が湧き出す天然の巨大川風呂と四万清流宿、秋田「冬の宮温泉郷・泥湯」役内川沿いの秘湯露天風呂と稲庭うどん会席。',
   keywords: 'ふるさと納税, 楽天トラベル, 旅行クーポン, 宿泊記, ホテル予約, 国内旅行, おすすめ宿, 温泉旅館',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/",
   },
   openGraph: {
-    title: '【12/31締切】日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田秋の宮',
-    description: '川と一体化する究極の野天風呂！静岡「天城湯ヶ島温泉」狩野川渓谷の清流露天風呂と天城本わさび・猪鍋会席、群馬「尻焼温泉・花敷温泉」川底から温泉が湧き出す天然の巨大川風呂と四万清流宿、秋田「秋の宮温泉郷・泥湯」役内川沿いの秘湯露天風呂と稲庭うどん会席。大自然の渓谷美と名湯を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '【12/31締切】日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田冬の宮',
+    description: '川と一体化する究極の野天風呂！静岡「天城湯ヶ島温泉」狩野川渓谷の清流露天風呂と天城本わさび・猪鍋会席、群馬「尻焼温泉・花敷温泉」川底から温泉が湧き出す天然の巨大川風呂と四万清流宿、秋田「冬の宮温泉郷・泥湯」役内川沿いの秘湯露天風呂と稲庭うどん会席。大自然の渓谷美と名湯を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/',
     siteName: 'トラベル総合ナビ',
     locale: 'ja_JP',
@@ -28,8 +28,8 @@ export default function Page() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税完全ガイド【2026年最新】天城湯ヶ島・群馬尻焼・秋田秋の宮",
-    "description": "川と一体化する究極の野天風呂！静岡「天城湯ヶ島温泉」狩野川渓谷の清流露天風呂と天城本わさび・猪鍋会席、群馬「尻焼温泉・花敷温泉」川底から温泉が湧き出す天然の巨大川風呂と四万清流宿、秋田「秋の宮温泉郷・泥湯」役内川沿いの秘湯露天風呂と稲庭うどん会席。大自然の渓谷美と名湯を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。",
+    "headline": "日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税完全ガイド【2026年最新】天城湯ヶ島・群馬尻焼・秋田冬の宮",
+    "description": "川と一体化する究極の野天風呂！静岡「天城湯ヶ島温泉」狩野川渓谷の清流露天風呂と天城本わさび・猪鍋会席、群馬「尻焼温泉・花敷温泉」川底から温泉が湧き出す天然の巨大川風呂と四万清流宿、秋田「冬の宮温泉郷・泥湯」役内川沿いの秘湯露天風呂と稲庭うどん会席。大自然の渓谷美と名湯を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/",
     "publisher": {
       "@type": "Organization",
@@ -42,7 +42,7 @@ export default function Page() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税完全ガイド【2026年最新】天城湯ヶ島・群馬尻焼・秋田秋の宮", "item": "https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税完全ガイド【2026年最新】天城湯ヶ島・群馬尻焼・秋田冬の宮", "item": "https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function Page() {
             <span>✨</span>
             <span>日本三大渓谷野天風呂・秘境温泉特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田秋の宮</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田冬の宮</h1>
           <p className="text-base sm:text-xl text-slate-200 leading-relaxed font-normal max-w-4xl">
             川のせせらぎに手を浸し、眼下に流れる清流とひとつになる。大自然が生み出した奇跡の野天風呂
           </p>
@@ -69,7 +69,7 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田秋の宮"} url={"https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/"} />
+        <ShareButtons title={"日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田冬の宮"} url={"https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -82,7 +82,7 @@ export default function Page() {
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4 border-l-4 border-indigo-600 pl-4">はじめに</h2>
           <p className="text-slate-700 leading-relaxed text-base sm:text-lg">
-            近代的な大浴場では決して味わえない、大自然のダイナミズムを肌で感じる「渓谷野天風呂」――川端康成が『伊豆の踊子』を執筆し狩野川の清流をすぐ間近に望む静岡の「天城湯ヶ島温泉」、川底一面から温泉が自噴し川そのものが巨大な天然温泉となる群馬の「尻焼温泉（花敷温泉）」、そして宮城・秋田の県境に位置し役内川の河原を掘れば湯が湧く秘湯・秋田の「秋の宮温泉郷」。新緑の木漏れ日や冬の温泉情緒の錦、冬の雪景色を眺めながら川の音に包まれる野天風呂体験は、温泉好きにとって最高の贅沢です。川魚料理や山の恵み、地酒を味わう名宿ステイを楽天ふるさと納税でお楽しみください。
+            近代的な大浴場では決して味わえない、大自然のダイナミズムを肌で感じる「渓谷野天風呂」――川端康成が『伊豆の踊子』を執筆し狩野川の清流をすぐ間近に望む静岡の「天城湯ヶ島温泉」、川底一面から温泉が自噴し川そのものが巨大な天然温泉となる群馬の「尻焼温泉（花敷温泉）」、そして宮城・秋田の県境に位置し役内川の河原を掘れば湯が湧く秘湯・秋田の「冬の宮温泉郷」。新緑の木漏れ日や冬の温泉情緒の錦、冬の雪景色を眺めながら川の音に包まれる野天風呂体験は、温泉好きにとって最高の贅沢です。川魚料理や山の恵み、地酒を味わう名宿ステイを楽天ふるさと納税でお楽しみください。
           </p>
 
           <div className="mt-8 bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-xl p-5 sm:p-6">
@@ -402,7 +402,7 @@ export default function Page() {
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 space-y-8">
           <div className="border-b border-slate-200 pb-4">
             <span className="text-xs font-bold text-indigo-600 tracking-wider uppercase bg-indigo-50 px-2.5 py-1 rounded-md">Featured Region</span>
-            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mt-2">秋田県湯沢市ふるさと納税：秋田最古のいで湯「秋の宮温泉郷」役内川の河原露天風呂と稲庭うどん・由利牛美食旅館</h2>
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mt-2">秋田県湯沢市ふるさと納税：秋田最古のいで湯「冬の宮温泉郷」役内川の河原露天風呂と稲庭うどん・由利牛美食旅館</h2>
             <p className="text-slate-600 mt-2 text-sm sm:text-base leading-relaxed">
               開湯1200年を誇る歴史ある温泉郷。役内川沿いに点在する野趣あふれる露天風呂や泥湯温泉の濃厚な湯を巡り、伝統製法で作られる本場稲庭うどんや由利牛ステーキを秋田の地酒とともに味わい尽くせます。
             </p>
@@ -662,7 +662,7 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田秋の宮"} url={"https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/"} />
+        <ShareButtons title={"日本三大渓谷露天風呂＆大自然パノラマ野天温泉宿×ふるさと納税厳選ガイド天城湯ヶ島・群馬尻焼・秋田冬の宮"} url={"https://croud-travel.pages.dev/furusato-tax-three-gorge-open-air-baths-retreat-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

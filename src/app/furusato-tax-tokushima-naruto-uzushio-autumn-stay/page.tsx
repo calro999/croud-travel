@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる秋の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の秋旅。',
-  keywords: ["徳島", "鳴門海峡の秋の大潮うずしお", "大毛島リゾート！鳴門鯛", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
+  title: '【12/31締切】徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる冬の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の冬旅。',
+  keywords: ["徳島", "鳴門海峡の冬の大潮うずしお", "大毛島リゾート！鳴門鯛", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる秋の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の秋旅。',
+    title: '【12/31締切】徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる冬の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる秋の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の秋旅。",
+    "headline": "徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる冬の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の冬旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "徳島・鳴門＆大毛島・鳴門海峡の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬（秋の大潮シーズン・鳴門鯛旬・快適な気候）（秋の大潮鳴門うずしおクルーズ・大塚国際美術館アート散策・鳴門海峡サンライズ）が見頃のピークとなります。山々や海岸・温泉街の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月下旬（冬の大潮シーズン・鳴門鯛旬・快適な気候）（冬の大潮鳴門うずしおクルーズ・大塚国際美術館アート散策・鳴門海峡サンライズ）が見頃のピークとなります。山々や海岸・温泉街の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -67,7 +67,7 @@ export default function Page() {
       },
       {
         "@type": "Question",
-        "name": "徳島・鳴門＆大毛島・鳴門海峡へのアクセスや秋旅の注意点はありますか？",
+        "name": "徳島・鳴門＆大毛島・鳴門海峡へのアクセスや冬旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "秋季は朝夕の寒暖差や海風・山風があるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
@@ -96,37 +96,37 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる秋の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の秋旅。
+            10月・11月の徳島・鳴門特集！一年でもっとも渦が大きくなる冬の大潮「鳴門の渦潮」観潮船クルーズ、大塚国際美術館の西洋名画鑑賞、鳴門海峡を一望する南欧風リゾートホテルと鳴門温泉、激流で引き締まった絶品「鳴門鯛」や阿波牛をふるさと納税トラベルで味わう四国の冬旅。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 徳島・鳴門＆大毛島・鳴門海峡</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（秋の大潮シーズン・鳴門鯛旬・快適な気候）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（冬の大潮シーズン・鳴門鯛旬・快適な気候）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/"} />
+        <ShareButtons title={"徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
-          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の徳島・鳴門＆大毛島・鳴門海峡を旅する魅力と贅沢なふるさと納税活用法</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">冬の徳島・鳴門＆大毛島・鳴門海峡を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「徳島・鳴門＆大毛島・鳴門海峡」は、秋の大潮鳴門うずしおクルーズ・大塚国際美術館アート散策・鳴門海峡サンライズなど、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
+            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「徳島・鳴門＆大毛島・鳴門海峡」は、冬の大潮鳴門うずしおクルーズ・大塚国際美術館アート散策・鳴門海峡サンライズなど、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
           <div className="bg-amber-50 border border-amber-200 p-4 rounded-lg mt-4">
-            <h3 className="font-bold text-amber-900 text-sm mb-1">【秋旅のポイント】ふるさと納税トラベルクーポンの特徴</h3>
+            <h3 className="font-bold text-amber-900 text-sm mb-1">【冬旅のポイント】ふるさと納税トラベルクーポンの特徴</h3>
             <ul className="list-disc list-inside text-xs md:text-sm text-amber-800 space-y-1">
               <li>寄付金額に応じた宿泊補助（最大30%相当のクーポン付与）</li>
               <li>有効期限は最長3年間！12月31日までの寄附で冬休み・年末年始・春休みの旅行にも使える</li>
@@ -137,7 +137,7 @@ export default function Page() {
 
         {/* 季節の見どころと味覚 */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-6">
-          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">10月・11月に訪れたい絶景スポットと秋の味覚</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">10月・11月に訪れたい絶景スポットと冬の味覚</h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
@@ -187,7 +187,7 @@ export default function Page() {
               loading="eager" fetchPriority="high" decoding="async" />
             </div>
             <div className="space-y-3">
-              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と秋の過ごし方</h4>
+              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と冬の過ごし方</h4>
               <p className="text-sm text-stone-700 leading-relaxed">
                 温泉もお部屋もオーシャンビュー！瀬戸内海国立公園内に位置する南欧風リゾートホテルです。
               </p>
@@ -235,7 +235,7 @@ export default function Page() {
               loading="lazy" decoding="async" />
             </div>
             <div className="space-y-3">
-              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と秋の過ごし方</h4>
+              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と冬の過ごし方</h4>
               <p className="text-sm text-stone-700 leading-relaxed">
                 メゾネットスタイルのリゾートホテル。本格イタリア家庭料理と、客室専用ジャグジーで鳴門リゾートを満喫♪
               </p>
@@ -283,7 +283,7 @@ export default function Page() {
               loading="lazy" decoding="async" />
             </div>
             <div className="space-y-3">
-              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と秋の過ごし方</h4>
+              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と冬の過ごし方</h4>
               <p className="text-sm text-stone-700 leading-relaxed">
                 アワード受賞！徳島の幸満載の会席料理が食べ放題のブッフェ！鳴門海峡の絶景！大浴場には露天風呂も
               </p>
@@ -311,7 +311,7 @@ export default function Page() {
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">【おすすめの滞在モデルコース】徳島・鳴門＆大毛島・鳴門海峡を満喫する1泊2日の極上周遊ルート</h2>
           <div className="space-y-6">
             <div className="border-l-2 border-amber-500 pl-4 space-y-3">
-              <h3 className="font-bold text-stone-900 text-base">【1日目】錦秋の絶景巡りと極上温泉チェックイン</h3>
+              <h3 className="font-bold text-stone-900 text-base">【1日目】錦冬の絶景巡りと極上温泉チェックイン</h3>
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、渦の道・大鳴門橋遊歩道（海上45mから覗く渦潮）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（一本釣り天然鳴門鯛の宝楽焼きなど）の贅沢ランチ</li>
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -517,7 +517,7 @@ export default function Page() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
                 <div className="aspect-video rounded-xl overflow-hidden bg-stone-200 border border-stone-300"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/6123/6123_meal1.jpg" alt="アオアヲナルトリゾート 客室・施設イメージ" className="w-full h-full object-cover" loading="lazy" /></div>
                 <div className="md:col-span-2 space-y-2 text-xs text-stone-700 leading-relaxed">
-                  <p><strong>【宿の特徴・魅力】</strong>徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細は、周辺の観光巡りにも便利で快適な滞在環境が整った宿泊施設です。</p>
+                  <p><strong>【宿の特徴・魅力】</strong>徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細は、周辺の観光巡りにも便利で快適な滞在環境が整った宿泊施設です。</p>
                   <p><strong>【所在地・アクセス】</strong>交通案内：神戸淡路鳴門自動車道 鳴門北ＩＣより１分 ＪＲ鳴門駅より車で約１０分 大塚美術館まで車で3分</p>
                   <p><strong>【駐車場・マイカー利用】</strong>有り（詳細はプラン画面参照）</p>
                   
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"徳島・鳴門海峡の秋の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/"} />
+        <ShareButtons title={"徳島・鳴門海峡の冬の大潮うずしお＆大毛島リゾート！鳴門鯛・阿波牛と絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-tokushima-naruto-uzushio-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-tokushima-naruto-uzushio-autumn-stay" />
 </div>

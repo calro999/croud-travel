@@ -4,9 +4,6 @@ url: "https://croud-travel.pages.dev/posts/pool-resort-hotel-guide/"
 hotel_name: "【2026年夏】プール付きホテルおすすめ特集｜インフィニティプール・ナイトプール付きの絶景リゾート"
 prefecture: "千葉県"
 area: "首都圏"
-price_from: 34000
-rating: 4.15
-review_count: 103
 last_modified: "2026-07-15"
 ---
 
@@ -15,8 +12,6 @@ last_modified: "2026-07-15"
 - **URL**: https://croud-travel.pages.dev/posts/pool-resort-hotel-guide/
 - **宿泊施設・特集名**: 【2026年夏】プール付きホテルおすすめ特集｜インフィニティプール・ナイトプール付きの絶景リゾート
 - **所在地**: 千葉県（首都圏）
-- **参考最安料金**: ¥34,000〜
-- **楽天トラベル評価**: ★4.15（口コミ 103件）
 - **最終更新日**: 2026-07-15
 - **周辺観光名所**: 鴨川シーワールド、成田山新勝寺、鋸山日本寺
 - **駐車場**: インフィニティプール＆夏休みプール付きホテルおすすめ（千葉県）：有り

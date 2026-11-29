@@ -1,5 +1,5 @@
 ---
-title: "【秋旬】草津温泉【秋・紅葉】おすすめ10選！温泉と美食プラン"
+title: "【冬旬】草津温泉【秋・雪景色】おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-gunma-kusatsu-10selection/"
 hotel_name: "草津温泉おすすめ温泉宿10選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 3274
 last_modified: "2026-06-15"
 ---
 
-# 【秋旬】草津温泉【秋・紅葉】おすすめ10選！温泉と美食プラン
+# 【冬旬】草津温泉【秋・雪景色】おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-gunma-kusatsu-10selection/
 - **宿泊施設・特集名**: 草津温泉おすすめ温泉宿10選

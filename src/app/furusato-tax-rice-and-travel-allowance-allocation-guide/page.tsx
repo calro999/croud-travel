@@ -209,7 +209,143 @@ export default function FurusatoTaxAllocationGuidePage() {
           title={metadata.title}
           url="https://croud-travel.pages.dev/furusato-tax-rice-and-travel-allowance-allocation-guide/"
         />
-      </main>
+      
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🍚✈️</span>
+            <span>「お米定期便×旅行クーポン」年間支出削減効果シミュレーションと失敗しない保管・発送設計</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            お米と旅行クーポンを組み合わせる最大のメリットは、「毎月の食費という確実な固定費削減」と「年に1〜2回の非日常体験の充実」を完全両立できる点にあります。特に単身者や少人数家族において、一括でお米が20kg〜30kg届いてしまうと保存場所や虫・酸化の問題が発生するため、必ず「定期便」を選択することが重要です。
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm border-collapse border border-stone-200">
+              <thead>
+                <tr className="bg-amber-50">
+                  <th className="border border-stone-200 p-2 text-left font-bold">年収帯</th>
+                  <th className="border border-stone-200 p-2 text-left font-bold">控除上限目安</th>
+                  <th className="border border-stone-200 p-2 text-left font-bold">お米定期便の配分</th>
+                  <th className="border border-stone-200 p-2 text-left font-bold">旅行クーポンの配分</th>
+                  <th className="border border-stone-200 p-2 text-left font-bold">年間経済効果の目安</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-stone-200 p-2 font-bold">500万円前後</td>
+                  <td className="border border-stone-200 p-2">約61,000円</td>
+                  <td className="border border-stone-200 p-2">30,000円（5kg×3回）</td>
+                  <td className="border border-stone-200 p-2 font-semibold text-amber-900">30,000円（9,000円引）</td>
+                  <td className="border border-stone-200 p-2">米15kg（約9,000円相当）＋宿泊割引9,000円＝約18,000円浮く</td>
+                </tr>
+                <tr className="bg-stone-50">
+                  <td className="border border-stone-200 p-2 font-bold">700万円前後</td>
+                  <td className="border border-stone-200 p-2">約108,000円</td>
+                  <td className="border border-stone-200 p-2">50,000円（10kg×3回）</td>
+                  <td className="border border-stone-200 p-2 font-semibold text-amber-900">50,000円（15,000円引）</td>
+                  <td className="border border-stone-200 p-2">米30kg（約18,000円相当）＋宿泊割引15,000円＝約33,000円浮く</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-200 p-2 font-bold">900万円前後</td>
+                  <td className="border border-stone-200 p-2">約151,000円</td>
+                  <td className="border border-stone-200 p-2">70,000円（10kg×5回）</td>
+                  <td className="border border-stone-200 p-2 font-semibold text-amber-900">80,000円（24,000円引）</td>
+                  <td className="border border-stone-200 p-2">米50kg（約30,000円相当）＋宿泊割引24,000円＝約54,000円浮く</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="space-y-4 mb-4 text-stone-700 leading-relaxed text-sm">
+            <p>
+              <strong>定期便の発送月指定のコツ：</strong> 新米の収穫時期である秋（9月〜11月）に合わせて初回発送を指定すると、最も美味しい状態の特Aブランド米（魚沼産コシヒカリ、つや姫、ゆめぴりか等）を楽しむことができます。
+            </p>
+            <p>
+              <strong>旅行クーポンの有効期限管理：</strong> 楽天トラベルクーポンは発行日の翌々日から「3年間」有効です。今年度のお米を味わいながら、翌年のゴールデンウィークや夏休みの家族旅行に向けて計画的にクーポンを温存・ストックしておくことが可能です。
+            </p>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🍚</span>
+            <span>お米の鮮度を落とさない家庭での保存術＆おすすめブランド銘柄ガイド</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            定期便で届く美味しいお米を最後まで美味しく味わうためには、密閉容器に移し替えて冷暗所（可能であれば冷蔵庫の野菜室）で保管するのが理想的です。特に気温が上がる夏季は常温保存だと虫や酸化による食味低下が進みやすいため、1〜2ヶ月で食べ切れるキロ数を指定して定期便を組むのがスマートです。
+          </p>
+          <div className="space-y-3 text-stone-700 text-sm leading-relaxed mb-4">
+            <p>
+              人気の「山形県産つや姫」「新潟県魚沼産コシヒカリ」「北海道産ゆめぴりか」などは、ふるさと納税の返礼品の中でも常にランキング上位を独占しており、レビュー評価も非常に安定しています。旅行クーポンと合わせて申し込むことで、日々の食卓の幸福感と週末の旅の楽しみを両立できます。
+            </p>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🌾</span>
+            <span>全国主要お米産地とおすすめ温泉郷のペアリング提案</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            お米の産地と旅行先をリンクさせることで、旅の思い出と日常の食卓を深く結びつける「ふるさと体感型」の寄付も大人気です。
+          </p>
+          <div className="space-y-4 text-stone-700 text-sm leading-relaxed mb-4">
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">新潟県魚沼市・南魚沼市 × 越後湯沢温泉</h3>
+              <p>
+                最高峰の南魚沼産コシヒカリを定期便で味わいつつ、冬の雪景色と名湯が楽しめる越後湯沢温泉への旅行クーポンを組み合わせる贅沢なペアリング。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">山形県庄内地方 × 銀山温泉・天童温泉</h3>
+              <p>
+                白く輝く粒立ちと甘みが際立つ「つや姫」「雪若丸」を自宅で楽しみ、冬のガス灯が美しい銀山温泉や将棋の宿・天童温泉で名湯を堪能。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">熊本県阿蘇地域 × 黒川温泉・内牧温泉</h3>
+              <p>
+                阿蘇の大自然と名水で育まれた「くまさんの輝き」や「阿蘇コシヒカリ」を味わい、湯巡り手形で有名な黒川温泉の露天風呂へ出かける旅。
+              </p>
+            </div>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🍚🍳</span>
+            <span>「お米×旅行」ハイブリッド返礼品ライフを120%楽しむ実践スケジュール</span>
+          </h2>
+          <div className="space-y-4 text-stone-700 leading-relaxed text-sm">
+            <p>
+              ふるさと納税を「年間を通じて最大限に楽しむ」ための黄金年間スケジュールをご紹介します。一過性の年末駆け込みではなく、季節の循環に合わせたスマートな活用術です。
+            </p>
+            <div className="space-y-3">
+              <div className="p-3 rounded-lg bg-stone-50 border border-stone-200">
+                <span className="font-bold text-amber-900 block mb-1">【1月〜3月】昨年度の旅行クーポンを使って春・GWの温泉旅行を予約</span>
+                <p>年末に寄付して獲得した有効期限3年の楽天トラベルクーポンを使い、早割プランを活用してゴールデンウィークや春休みの温泉旅を割安に確保します。</p>
+              </div>
+              <div className="p-3 rounded-lg bg-stone-50 border border-stone-200">
+                <span className="font-bold text-amber-900 block mb-1">【4月〜6月】お米定期便の先行予約（新米確約コースの申し込み）</span>
+                <p>各自治体が早期受付を開始する「新米確約定期便」をこの時期に申し込んでおくことで、秋口の品薄や値上がりリスクを完全回避できます。</p>
+              </div>
+              <div className="p-3 rounded-lg bg-stone-50 border border-stone-200">
+                <span className="font-bold text-amber-900 block mb-1">【7月〜9月】夏休みの家族旅行・避暑リゾートへ出発</span>
+                <p>夏休み本番は高原リゾートや海沿いホテルでリフレッシュ。浮いた旅行予算で現地でのアクティビティやご当地グルメを贅沢に楽しめます。</p>
+              </div>
+              <div className="p-3 rounded-lg bg-stone-50 border border-stone-200">
+                <span className="font-bold text-amber-900 block mb-1">【10月〜12月】新米が自宅に到着＆残りの控除枠で冬の温泉クーポン獲得</span>
+                <p>炊きたての新米定期便が毎月届き食費を強力にセーブ。源泉徴収票で確定した残枠をすべて冬の温泉・カニ旅クーポンへ集中投下して年を締めくくります。</p>
+              </div>
+            </div>
+            <p>
+              このように、日々の食卓を支える「実利（米）」と、人生の豊かな思い出を紡ぐ「感動（旅）」を緻密に組み合わせることで、納税という制度を最高級のライフスタイル向上ツールへと昇華させることができます。
+            </p>
+          </div>
+        </section>
+
+</main>
 
       <FloatingMobileCTA
         affiliateUrl={AFFILIATE_FURUSATO_URL}

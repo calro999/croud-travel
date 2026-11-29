@@ -363,7 +363,82 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
           title={metadata.title}
           url="https://croud-travel.pages.dev/furusato-tax-remaining-allowance-30000-50000-guide/"
         />
-      </main>
+      
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>💡</span>
+            <span>年収別・残枠3万〜5万円の具体的おすすめ活用モデルケース徹底解説</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            残枠が30,000円〜50,000円ある場合、1つの返礼品に全額を投入するだけでなく、寄付先を賢く分割して「週末の近場温泉旅＋日常の高級グルメ」に分散させるポートフォリオ戦略も極めて有効です。以下に年収別の実践的な配分モデルを示します。
+          </p>
+          <div className="space-y-4 mb-6">
+            <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200">
+              <h3 className="font-bold text-amber-950 mb-2">【年収500万円・独身または共働き世帯】寄付枠50,000円の配分例</h3>
+              <p className="text-sm text-stone-700 leading-relaxed">
+                ・<strong>楽天トラベルふるさと納税クーポン（30,000円寄付＝9,000円分クーポン）</strong>：近場の温泉地（箱根・伊豆・有馬など）の1泊2食付きプランに適用。<br/>
+                ・<strong>お米定期便またはブランド牛（20,000円寄付）</strong>：家計の固定食費を強力に浮かせ、旅と日常の双方で満足度を最大化。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200">
+              <h3 className="font-bold text-amber-950 mb-2">【年収700万円・夫婦子1人世帯】残枠40,000円の配分例</h3>
+              <p className="text-sm text-stone-700 leading-relaxed">
+                ・<strong>家族向けリゾートホテル用クーポン（30,000円寄付＝9,000円分クーポン）</strong>：ファミリー歓迎宿やバイキングが充実したリゾートに充当。<br/>
+                ・<strong>地域名産スイーツ・フルーツ（10,000円寄付）</strong>：家族みんなで楽しめる旬の特産品をチョイス。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200">
+              <h3 className="font-bold text-amber-950 mb-2">【年末駆け込み時】端数枠35,000円のスマート消化術</h3>
+              <p className="text-sm text-stone-700 leading-relaxed">
+                12月31日直前に端数が出た場合、有効期限3年間の楽天トラベルクーポン（10,000円×2口＝6,000円クーポン＋15,000円×1口＝4,500円クーポン）に全額寄付しておけば、翌年〜翌々年の旅行計画が決まるまでじっくり保有できます。
+              </p>
+            </div>
+          </div>
+          <p className="text-stone-700 leading-relaxed">
+            寄付の完了は12月31日23:59までの決済完了が条件となります。クレジットカードの承認遅延やメンテナンスを考慮し、12月31日の22:00頃までには寄付手続きを完了させておくのが鉄則です。
+          </p>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>📝</span>
+            <span>残枠消化で失敗しないための確定申告・ワンストップ特例申請の手順と注意点</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            年末に複数自治体へ寄付を行った場合、申請方式のルールを誤ると控除が正常に適用されないリスクがあります。特に年間寄付自治体数が5自治体以内であれば「ワンストップ特例制度」が利用できますが、6自治体以上になった場合は確定申告が必須となります。
+          </p>
+          <div className="space-y-4 text-stone-700 text-sm leading-relaxed mb-4">
+            <p>
+              ・<strong>ワンストップ申請書の提出期限：</strong> 寄付を行った翌年の1月10日必着です。年末ギリギリの寄付では郵送申請書の到着が間に合わない可能性があるため、マイナンバーカードを用いた「オンラインワンストップ申請（自治体マイページやIAMアプリ等）」に対応している自治体を選ぶと安心です。<br/>
+              ・<strong>確定申告を行う場合：</strong> 医療費控除や住宅ローン控除初年度などの理由で確定申告を行うと、過去に提出したワンストップ申請はすべて無効化されます。必ず確定申告書内にすべてのふるさと納税寄付額を記載して提出してください。<br/>
+              ・<strong>寄付金受領証明書の保管：</strong> 確定申告時に必要となるため、自治体から送付される証明書（または楽天ふるさと納税の年間寄付額証明書XMLデータ）を大切に保管しましょう。
+            </p>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>💰</span>
+            <span>「控除限度額シミュレーションのズレ」を防ぐ給与明細・源泉徴収票の読み解き方</span>
+          </h2>
+          <div className="space-y-4 text-stone-700 leading-relaxed text-sm">
+            <p>
+              12月に残枠計算を行う際、多くの方が「年収の見積もり」を誤ることで控除上限を超過し、自己負担金が2,000円を超えてしまうトラブルが見られます。特に以下の3つの変動要素に注意が必要です。
+            </p>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
+              <p><strong>1. 冬季賞与（ボーナス）の最終確定額：</strong> 会社の業績評価によって12月の支給額が増減した場合、年間総所得が変動します。12月の給与明細が手元に届いてから正確な年収を確定させましょう。</p>
+              <p><strong>2. 配偶者控除・扶養控除の変更：</strong> 配偶者のパート年収が103万円・150万円の壁を超えたか、大学生の子どものアルバイト収入などによる扶養控除の適用可否によって、本人の控除上限額が数万円単位で変動します。</p>
+              <p><strong>3. 住宅ローン控除やiDeCo（個人型確定拠出年金）：</strong> iDeCoの掛金は全額所得控除となるため、年間の掛金合計額に応じてふるさと納税上限額が数千円〜1万円程度引き下がります。シミュレーターには必ずiDeCoの拠出額を入力してください。</p>
+            </div>
+            <p>
+              万が一上限を数千円オーバーした場合でも、超過分は全額無駄になるわけではなく、通常の寄附金控除（所得税からの還付）として一部戻る仕組みになっていますが、実質自己負担2,000円で最大の返礼品メリットを享受するためには、シミュレーション結果の90%〜95%程度にとどめておく「安全バッファ設計」が最も賢明な立ち回りとなります。
+            </p>
+          </div>
+        </section>
+
+</main>
 
       <FloatingMobileCTA
         affiliateUrl={AFFILIATE_FURUSATO_URL}

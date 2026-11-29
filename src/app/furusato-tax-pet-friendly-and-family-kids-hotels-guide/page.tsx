@@ -214,7 +214,109 @@ export default function FurusatoTaxPetFamilyHotelsGuidePage() {
           title={metadata.title}
           url="https://croud-travel.pages.dev/furusato-tax-pet-friendly-and-family-kids-hotels-guide/"
         />
-      </main>
+      
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🐾👶</span>
+            <span>愛犬同伴＆子連れ旅行で失敗しない！持参必須グッズと客室マナー完全ガイド</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            ペット歓迎宿やウェルカムベビーのお宿であっても、快適に滞在するためには事前準備とルール厳守が欠かせません。トラブルなく楽しい思い出を作るためのチェックリストをまとめました。
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <div className="p-4 rounded-xl border border-stone-200 bg-stone-50">
+              <h3 className="font-bold text-stone-900 mb-2 text-base">🐶 愛犬同伴時のチェックポイント</h3>
+              <ul className="text-xs text-stone-700 space-y-2 list-disc list-inside">
+                <li><strong>証明書持参：</strong> 狂犬病および5種以上の混合ワクチン接種証明書（1年以内）の提示が原則必須です。</li>
+                <li><strong>客室内の過ごし方：</strong> ベッドや布団の上への乗船禁止、ケージや専用ベッドの利用が基本ルールとなります。</li>
+                <li><strong>マナーパンツ・シーツ：</strong> 粗相を防ぐため、室内ではマナーウェアの着用を推奨する宿が増えています。</li>
+                <li><strong>足拭き場：</strong> 散歩後の足洗い場や専用タオルの有無をエントランスで確認しましょう。</li>
+              </ul>
+            </div>
+            <div className="p-4 rounded-xl border border-stone-200 bg-stone-50">
+              <h3 className="font-bold text-stone-900 mb-2 text-base">👶 赤ちゃん・子連れ時のチェックポイント</h3>
+              <ul className="text-xs text-stone-700 space-y-2 list-disc list-inside">
+                <li><strong>お風呂選び：</strong> 大浴場の泉質が強酸性や硫黄泉の場合、赤ちゃんの肌に強すぎるため、客室風呂や家族貸切風呂が安心です。</li>
+                <li><strong>食事手配：</strong> 離乳食の温め対応や持ち込み可否、お子様アレルギー対応を事前連絡しておくとスムーズです。</li>
+                <li><strong>調乳設備：</strong> 電気ケトル、調乳ポット、電子レンジの館内配置や貸出サービスを確認しましょう。</li>
+                <li><strong>ベッドガード：</strong> 転落防止用ベッドガードやおむつ専用ゴミ箱の事前予約がおすすめです。</li>
+              </ul>
+            </div>
+          </div>
+          <p className="text-stone-700 leading-relaxed text-sm">
+            ふるさと納税クーポンを活用すれば、普段は少し予算オーバーになりがちな「客室露天風呂付き」「広々プライベートヴィラ」など周囲に気兼ねなく過ごせるワンランク上のお部屋を賢く予約できます。
+          </p>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🚗</span>
+            <span>愛犬＆子連れドライブ旅行を快適にする休憩スポット選定の極意</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            愛犬や小さなお子様を連れた車での旅行では、2時間に1回程度のこまめな休憩が不可欠です。高速道路のサービスエリア（SA・PA）にはドッグラン併設施設や授乳室・オムツ交換台完備のスマートSAが多数整備されています。
+          </p>
+          <div className="space-y-3 text-stone-700 text-sm leading-relaxed mb-4">
+            <p>
+              東名高速の足柄SAや新東名の駿河湾沼津SA、関越道の上里SA、東北道の蓮田SA・那須高原SAなど、愛犬と一緒にお散歩できる屋外遊歩道やドッグランを備えた施設を事前にルート上に組み込んでおくことで、車酔いやストレスを大幅に軽減できます。宿に到着する前から無理のないゆったりとした旅程を心がけましょう。
+            </p>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🏨</span>
+            <span>ファミリー＆愛犬連れにおすすめのふるさと納税対象・高評価リゾート厳選解説</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            客室内にプライベートドッグランや専用露天風呂を備えた人気宿は、家族水入らずで気兼ねなく過ごすための最高の選択肢です。
+          </p>
+          <div className="space-y-4 text-stone-700 text-sm leading-relaxed mb-4">
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">【栃木県那須町】ホテルエピナール那須</h3>
+              <p>
+                那須高原の広大な自然に囲まれたファミリーリゾートの代表格。充実したキッズアメニティやウェルカムベビー認定客室、広大なドッグランを完備し、三世代旅行にも最適です。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">【長野県軽井沢町】軽井沢プリンスホテル イースト</h3>
+              <p>
+                愛犬同伴専用のドッグコテージがあり、軽井沢の美しいカラマツ林を眺めながら愛犬と優雅なリゾートステイが満喫できます。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">【京都府京都市】ホテル・アンドドギー京都二条</h3>
+              <p>
+                古都京都の中心部で愛犬と添い寝ができる都市型ラグジュアリーホテル。ドッグラウンジや愛犬用特製フードも充実しています。
+              </p>
+            </div>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🌟</span>
+            <span>三世代旅行・愛犬同伴旅行で喜ばれる「一棟貸しヴィラ・客室露天風呂」の優位性</span>
+          </h2>
+          <div className="space-y-4 text-stone-700 leading-relaxed text-sm">
+            <p>
+              小さなお子様連れや大型犬を連れたファミリー旅行では、一般的なホテル客室だと「夜泣きや足音で隣室に迷惑をかけないか」「愛犬が興奮して吠えてしまわないか」といった周囲への気兼ねが最大のストレス要因となります。
+            </p>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
+              <p>・<strong>独立した一棟貸しヴィラ・コテージ：</strong> 隣室と壁を共有しないため、お子様がリビングを走り回ったり愛犬が庭で遊んでも完全にプライベートが守られます。</p>
+              <p>・<strong>客室内温泉・露天風呂：</strong> 大浴場への移動や脱衣所での着替えの手間がなく、お部屋から一歩も出ずにいつでも好きなタイミングで良質な温泉を堪能できます。</p>
+              <p>・<strong>お部屋食・テラスBBQプラン：</strong> レストラン会場でお子様がぐずったり愛犬をお留守番させる心配がなく、家族全員で気兼ねなく美味しい食事を満喫できます。</p>
+            </div>
+            <p>
+              一棟貸しや高級スイートは宿泊単価が高めですが、ふるさと納税クーポン（例えば10万円寄付で3万円引き、20万円寄付で6万円引き）を充当することで、通常のスタンダードルームと変わらない実質負担額で極上のプライベートリゾート体験が手に入ります。
+            </p>
+          </div>
+        </section>
+
+</main>
 
       <FloatingMobileCTA
         affiliateUrl={AFFILIATE_FURUSATO_URL}

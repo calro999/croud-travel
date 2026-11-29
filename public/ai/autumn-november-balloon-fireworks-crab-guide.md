@@ -1,5 +1,5 @@
 ---
-title: "【11月の秋旅イベント】佐賀バルーンフェスタ・長野花火・城崎カニ解禁の宿5選"
+title: "【11月の冬旅イベント】佐賀バルーンフェスタ・長野花火・城崎カニ解禁の宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-november-balloon-fireworks-crab-guide/"
 hotel_name: "11月限定イベント特選宿（バルーン・花火・松葉ガニ）"
 prefecture: "佐賀県・長野県・兵庫県"
@@ -10,7 +10,7 @@ review_count: 1590
 last_modified: "2026-11-03"
 ---
 
-# 【11月の秋旅イベント】佐賀バルーンフェスタ・長野花火・城崎カニ解禁の宿5選
+# 【11月の冬旅イベント】佐賀バルーンフェスタ・長野花火・城崎カニ解禁の宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-balloon-fireworks-crab-guide/
 - **宿泊施設・特集名**: 11月限定イベント特選宿（バルーン・花火・松葉ガニ）

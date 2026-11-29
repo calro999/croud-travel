@@ -1,5 +1,5 @@
 ---
-title: "【2026年11月限定】博多ライトアップウォーク「博多千年煌夜」＆秋の博多グルメ特選宿5選"
+title: "【2026年11月限定】博多ライトアップウォーク「博多千年煌夜」＆冬の博多グルメ特選宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-november-hakata-lightup-walk-guide/"
 hotel_name: "博多 博多千年煌夜ライトアップ＆天然温泉特選ホテル"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 1663
 last_modified: "2026-10-30"
 ---
 
-# 【2026年11月限定】博多ライトアップウォーク「博多千年煌夜」＆秋の博多グルメ特選宿5選
+# 【2026年11月限定】博多ライトアップウォーク「博多千年煌夜」＆冬の博多グルメ特選宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-hakata-lightup-walk-guide/
 - **宿泊施設・特集名**: 博多 博多千年煌夜ライトアップ＆天然温泉特選ホテル

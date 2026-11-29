@@ -401,7 +401,7 @@ export default function FurusatoArticlePage() {
               <h4 className="font-bold text-stone-900 text-sm sm:text-base font-serif flex items-center gap-2"><span className="w-6 h-6 rounded-full bg-amber-100 text-amber-900 flex items-center justify-center text-xs font-sans font-bold">2</span>
                 河鹿橋の冬の温泉情緒と源泉湧出地の散策</h4>
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pl-8">
-                伊香保神社の奥、湯元付近にある朱塗りの太鼓橋「河鹿橋」。春の新緑、秋の鮮やかなモミジの冬の温泉情緒ライトアップは息を呑む美しさです。隣接する飲泉所で鉄分を含む温泉の試飲もできます。
+                伊香保神社の奥、湯元付近にある朱塗りの太鼓橋「河鹿橋」。春の新緑、冬の鮮やかなモミジの冬の温泉情緒ライトアップは息を呑む美しさです。隣接する飲泉所で鉄分を含む温泉の試飲もできます。
               </p>
             </div>
             <div className="bg-white p-5 rounded-2xl border border-stone-200/80 shadow-sm space-y-2">

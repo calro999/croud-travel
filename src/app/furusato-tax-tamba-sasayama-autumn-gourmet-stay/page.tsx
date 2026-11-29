@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】丹波篠山の冬の味覚（丹波篠山ぼたん鍋・冬の味覚）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月中旬〜11月下旬に旬のピークを迎える丹波黒枝豆・丹波栗・松茸・本場ぼたん鍋（猪肉）。重要伝統的建造物群保存地区の篠山城下町で、風情ある宿と丹波篠山温泉をふるさと納税でお得に満喫。',
   keywords: ["丹波栗）", "丹波篠山城下町の古民家宿", "名物ぼたん鍋", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/",
   },
   openGraph: {
-    title: '【12/31締切】丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】丹波篠山の冬の味覚（丹波篠山ぼたん鍋・冬の味覚）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月中旬〜11月下旬に旬のピークを迎える丹波黒枝豆・丹波栗・松茸・本場ぼたん鍋（猪肉）。重要伝統的建造物群保存地区の篠山城下町で、風情ある宿と丹波篠山温泉をふるさと納税でお得に満喫。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "丹波篠山の冬の味覚（丹波篠山ぼたん鍋・冬の味覚）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月中旬〜11月下旬に旬のピークを迎える丹波黒枝豆・丹波栗・松茸・本場ぼたん鍋（猪肉）。重要伝統的建造物群保存地区の篠山城下町で、風情ある宿と丹波篠山温泉をふるさと納税でお得に満喫。",
     "author": {
       "@type": "Organization",
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "丹波篠山・篠山城下町・こんだの秋（10月〜11月）の見どころや旬の味覚は？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町冬の温泉情緒が最高のシーズンです。息をのむ秋の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
+          "text": "例年10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町冬の温泉情緒が最高のシーズンです。息をのむ冬の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
         }
       },
       {
@@ -67,7 +67,7 @@ export default function Page() {
       },
       {
         "@type": "Question",
-        "name": "秋の丹波篠山・篠山城下町・こんだ旅行のおすすめの過ごし方は？",
+        "name": "冬の丹波篠山・篠山城下町・こんだ旅行のおすすめの過ごし方は？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "日中は澄んだ秋空の下で景勝地散策や歴史ある街並み歩き、味覚狩りを楽しみ、夕暮れ以降は宿自慢の天然温泉に浸かって旬の贅沢会席を味わう滞在が格別です。"
@@ -102,9 +102,9 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】丹波篠山の冬の味覚（丹波篠山ぼたん鍋・冬の味覚）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            秋の味覚の王者「丹波黒枝豆」「丹波栗」「ぼたん鍋」が集結。歴史息づく城下町の隠れ宿で過ごす極上の美食旅。
+            冬の味覚の王者「丹波黒枝豆」「丹波栗」「ぼたん鍋」が集結。歴史息づく城下町の隠れ宿で過ごす極上の美食旅。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
             <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町冬の温泉情緒</span>
@@ -114,32 +114,32 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋"} url={"https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/"} />
+        <ShareButtons title={"丹波篠山の冬の味覚（丹波篠山ぼたん鍋・冬の味覚）＆丹波篠山城下町の古民家宿・名物ぼたん鍋"} url={"https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"丹波篠山の冬の味覚（丹波篠山ぼたん鍋・冬の味覚）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
-          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：10月・11月の丹波篠山・篠山城下町・こんだで叶える極上の秋旅</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：10月・11月の丹波篠山・篠山城下町・こんだで叶える極上の冬旅</h2>
           <p className="text-slate-700 leading-relaxed mb-4">
-            秋が深まる10月から11月、兵庫県・丹波篠山・篠山城下町・こんだエリアは一年の中で最も豊かで魅力的な表情を見せてくれます。澄み切った秋空に映える山々や渓谷のグラデーション、歴史ある町並みに漂う秋の情緒、そしてこの季節ならではの極上グルメが旅人を迎えます。
+            秋が深まる10月から11月、兵庫県・丹波篠山・篠山城下町・こんだエリアは一年の中で最も豊かで魅力的な表情を見せてくれます。澄み切った秋空に映える山々や渓谷のグラデーション、歴史ある町並みに漂う冬の情緒、そしてこの季節ならではの極上グルメが旅人を迎えます。
           </p>
           <p className="text-slate-700 leading-relaxed mb-4">
             日中は心地よい秋風を感じながら散策やドライブを楽しみ、夕暮れには名湯に浸かって日頃の疲れを解きほぐす――。夜には地域の特産食材や旬の味覚をふんだんに盛り込んだ贅沢な会席料理に舌鼓を打つひとときは、何物にも代えがたい幸福感をもたらします。
           </p>
           <p className="text-slate-700 leading-relaxed">
-            本記事では、丹波篠山・篠山城下町・こんだエリアで高い評価を獲得しているおすすめの名宿3選を詳しくご紹介します。楽天ふるさと納税を活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）でお得に宿泊クーポンを取得可能。賢く上質な大人の秋旅を計画しましょう。
+            本記事では、丹波篠山・篠山城下町・こんだエリアで高い評価を獲得しているおすすめの名宿3選を詳しくご紹介します。楽天ふるさと納税を活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）でお得に宿泊クーポンを取得可能。賢く上質な大人の冬旅を計画しましょう。
           </p>
         </section>
 
         {/* Highlight Map / Summary Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">
-          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">丹波篠山・篠山城下町・こんだ 秋旅の3大魅力ポイント</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">丹波篠山・篠山城下町・こんだ 冬旅の3大魅力ポイント</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">① 秋ならではの絶景パノラマ</div>
@@ -150,7 +150,7 @@ export default function Page() {
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">② 個性あふれる極上の名湯</div>
               <p className="text-xs sm:text-sm text-slate-600">
-                歴史ある湯治場や源泉かけ流しの天然温泉。露天風呂で秋の爽快な外気を感じながらリラックスできます。
+                歴史ある湯治場や源泉かけ流しの天然温泉。露天風呂で冬の爽快な外気を感じながらリラックスできます。
               </p>
             </div>
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
@@ -187,7 +187,7 @@ export default function Page() {
               <div>
                 <h4 className="font-bold text-slate-800 text-base mb-2">宿の概要とロケーション</h4>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
-                  平家の落人伝説が残る奥篠山の秘湯「篭坊温泉」に佇む川沿いの老舗料理旅館。羽束川の清流を望み、天然温泉と秋の丹波篠山名物「ぼたん鍋」を堪能。
+                  平家の落人伝説が残る奥篠山の秘湯「篭坊温泉」に佇む川沿いの老舗料理旅館。羽束川の清流を望み、天然温泉と冬の丹波篠山名物「ぼたん鍋」を堪能。
                 </p>
                 <h4 className="font-bold text-slate-800 text-base mb-2">自慢の温泉・泉質</h4>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -202,7 +202,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 本場丹波篠山の特選ぼたん鍋（極上猪肉×自家製秘伝味噌）、丹波黒枝豆の塩茹で、丹波栗の渋皮煮・栗ご飯、清流あまごの塩焼き
               </p>
@@ -267,7 +267,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 丹波篠山名物・極上猪肉のぼたん鍋会席、丹波牛ステーキ、秋獲れ丹波黒枝豆、丹波松茸の土瓶蒸し（秋季限定）、丹波栗ご飯
               </p>
@@ -275,7 +275,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                篠山城跡や武家屋敷通りの散策に最適なロケーション。歴史あるお屋敷で、秋の味覚の王者・ぼたん鍋と丹波栗を堪能する贅沢な時間。
+                篠山城跡や武家屋敷通りの散策に最適なロケーション。歴史あるお屋敷で、冬の味覚の王者・ぼたん鍋と丹波栗を堪能する贅沢な時間。
               </p>
             </div>
           </div>
@@ -332,7 +332,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 関西フレンチの重鎮が手掛ける丹波篠山テロワールフレンチ。但馬牛・丹波黒豆・丹波栗・地場有機野菜をフレンチ技法で昇華した極上コース
               </p>
@@ -393,7 +393,7 @@ export default function Page() {
           <h3 className="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-200 pb-3 mb-6">よくある質問（FAQ）</h3>
           <div className="space-y-6">
             <div className="border-b border-slate-100 pb-4">
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 丹波篠山・篠山城下町・こんだの秋のベストシーズンはいつですか？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 丹波篠山・篠山城下町・こんだの冬のベストシーズンはいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 例年10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町冬の温泉情緒が最高の見頃となります。標高差や気候に合わせて色づきや食材の旬が移り変わり、10月から11月下旬まで長く楽しめます。
               </p>
@@ -404,7 +404,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 秋の旅行時に必要な服装や装備は？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 冬の旅行時に必要な服装や装備は？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 10月〜11月の丹波篠山・篠山城下町・こんだは朝晩の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、山間部の散策には防風ジャケットやフリース、歩きやすい靴をご用意ください。
               </p>
@@ -514,7 +514,7 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋"} url={"https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/"} />
+        <ShareButtons title={"丹波篠山の冬の味覚（丹波篠山ぼたん鍋・冬の味覚）＆丹波篠山城下町の古民家宿・名物ぼたん鍋"} url={"https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

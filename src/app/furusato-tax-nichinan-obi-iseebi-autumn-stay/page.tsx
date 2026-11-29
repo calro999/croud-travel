@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】秋の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
-  description: '9月〜11月限定で旬を迎える日南海岸の天然伊勢海老。飫肥城下町のレトロな武家屋敷散策と、太平洋を一望する日南温泉リゾートでぷりっぷりの伊勢海老・宮崎牛をふるさと納税で堪能する秋の南九州旅。',
-  keywords: ["秋の伊勢海老まつり解禁！日南", "飫肥城下町の武家屋敷ステイ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
+  title: '【12/31締切】冬の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+  description: '9月〜11月限定で旬を迎える日南海岸の天然伊勢海老。飫肥城下町のレトロな武家屋敷散策と、太平洋を一望する日南温泉リゾートでぷりっぷりの伊勢海老・宮崎牛をふるさと納税で堪能する冬の南九州旅。',
+  keywords: ["冬の伊勢海老まつり解禁！日南", "飫肥城下町の武家屋敷ステイ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】秋の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
-    description: '9月〜11月限定で旬を迎える日南海岸の天然伊勢海老。飫肥城下町のレトロな武家屋敷散策と、太平洋を一望する日南温泉リゾートでぷりっぷりの伊勢海老・宮崎牛をふるさと納税で堪能する秋の南九州旅。',
+    title: '【12/31締切】冬の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+    description: '9月〜11月限定で旬を迎える日南海岸の天然伊勢海老。飫肥城下町のレトロな武家屋敷散策と、太平洋を一望する日南温泉リゾートでぷりっぷりの伊勢海老・宮崎牛をふるさと納税で堪能する冬の南九州旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "秋の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "9月〜11月限定で旬を迎える日南海岸の天然伊勢海老。飫肥城下町のレトロな武家屋敷散策と、太平洋を一望する日南温泉リゾートでぷりっぷりの伊勢海老・宮崎牛をふるさと納税で堪能する秋の南九州旅。",
+    "headline": "冬の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "9月〜11月限定で旬を迎える日南海岸の天然伊勢海老。飫肥城下町のレトロな武家屋敷散策と、太平洋を一望する日南温泉リゾートでぷりっぷりの伊勢海老・宮崎牛をふるさと納税で堪能する冬の南九州旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "日南・飫肥城下町・青島の秋（10月〜11月）の見どころや旬の味覚は？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月〜11月の秋獲れ天然伊勢海老解禁と温暖な日南海岸の秋リゾートが最高のシーズンです。息をのむ秋の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
+          "text": "例年10月〜11月の秋獲れ天然伊勢海老解禁と温暖な日南海岸の秋リゾートが最高のシーズンです。息をのむ冬の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
         }
       },
       {
@@ -67,7 +67,7 @@ export default function Page() {
       },
       {
         "@type": "Question",
-        "name": "秋の日南・飫肥城下町・青島旅行のおすすめの過ごし方は？",
+        "name": "冬の日南・飫肥城下町・青島旅行のおすすめの過ごし方は？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "日中は澄んだ秋空の下で景勝地散策や歴史ある街並み歩き、味覚狩りを楽しみ、夕暮れ以降は宿自慢の天然温泉に浸かって旬の贅沢会席を味わう滞在が格別です。"
@@ -102,9 +102,9 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】秋の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】冬の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            秋の黒潮が育む獲れたて天然伊勢海老と日本一の宮崎牛。飫肥の小京都散策とオーシャンビュー露天に癒やされる秋旅。
+            冬の黒潮が育む獲れたて天然伊勢海老と日本一の宮崎牛。飫肥の小京都散策とオーシャンビュー露天に癒やされる冬旅。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
             <span className="flex items-center gap-1">📅 旬のシーズン：10月〜11月の秋獲れ天然伊勢海老解禁と温暖な日南海岸の秋リゾート</span>
@@ -114,32 +114,32 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"秋の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/"} />
+        <ShareButtons title={"冬の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"秋の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"冬の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
-          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：10月・11月の日南・飫肥城下町・青島で叶える極上の秋旅</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：10月・11月の日南・飫肥城下町・青島で叶える極上の冬旅</h2>
           <p className="text-slate-700 leading-relaxed mb-4">
-            秋が深まる10月から11月、宮崎県・日南・飫肥城下町・青島エリアは一年の中で最も豊かで魅力的な表情を見せてくれます。澄み切った秋空に映える山々や渓谷のグラデーション、歴史ある町並みに漂う秋の情緒、そしてこの季節ならではの極上グルメが旅人を迎えます。
+            秋が深まる10月から11月、宮崎県・日南・飫肥城下町・青島エリアは一年の中で最も豊かで魅力的な表情を見せてくれます。澄み切った秋空に映える山々や渓谷のグラデーション、歴史ある町並みに漂う冬の情緒、そしてこの季節ならではの極上グルメが旅人を迎えます。
           </p>
           <p className="text-slate-700 leading-relaxed mb-4">
             日中は心地よい秋風を感じながら散策やドライブを楽しみ、夕暮れには名湯に浸かって日頃の疲れを解きほぐす――。夜には地域の特産食材や旬の味覚をふんだんに盛り込んだ贅沢な会席料理に舌鼓を打つひとときは、何物にも代えがたい幸福感をもたらします。
           </p>
           <p className="text-slate-700 leading-relaxed">
-            本記事では、日南・飫肥城下町・青島エリアで高い評価を獲得しているおすすめの名宿3選を詳しくご紹介します。楽天ふるさと納税を活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）でお得に宿泊クーポンを取得可能。賢く上質な大人の秋旅を計画しましょう。
+            本記事では、日南・飫肥城下町・青島エリアで高い評価を獲得しているおすすめの名宿3選を詳しくご紹介します。楽天ふるさと納税を活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）でお得に宿泊クーポンを取得可能。賢く上質な大人の冬旅を計画しましょう。
           </p>
         </section>
 
         {/* Highlight Map / Summary Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">
-          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">日南・飫肥城下町・青島 秋旅の3大魅力ポイント</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">日南・飫肥城下町・青島 冬旅の3大魅力ポイント</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">① 秋ならではの絶景パノラマ</div>
@@ -150,7 +150,7 @@ export default function Page() {
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">② 個性あふれる極上の名湯</div>
               <p className="text-xs sm:text-sm text-slate-600">
-                歴史ある湯治場や源泉かけ流しの天然温泉。露天風呂で秋の爽快な外気を感じながらリラックスできます。
+                歴史ある湯治場や源泉かけ流しの天然温泉。露天風呂で冬の爽快な外気を感じながらリラックスできます。
               </p>
             </div>
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
@@ -187,7 +187,7 @@ export default function Page() {
               <div>
                 <h4 className="font-bold text-slate-800 text-base mb-2">宿の概要とロケーション</h4>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
-                  日南・飫肥の自然林に抱かれたスタイリッシュな温泉リゾートホテル。美肌効果抜群の天然アルカリ温泉と、宮崎牛や秋の伊勢海老を盛り込んだ豪華会席が自慢。
+                  日南・飫肥の自然林に抱かれたスタイリッシュな温泉リゾートホテル。美肌効果抜群の天然アルカリ温泉と、宮崎牛や冬の伊勢海老を盛り込んだ豪華会席が自慢。
                 </p>
                 <h4 className="font-bold text-slate-800 text-base mb-2">自慢の温泉・泉質</h4>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -202,9 +202,9 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                秋の日南海岸伊勢海老のお造り＆鬼殻焼き、特選宮崎牛の溶岩プレート焼き、日南一本釣りカツオのタタキ、宮崎名物チキン南蛮
+                冬の日南海岸伊勢海老のお造り＆鬼殻焼き、特選宮崎牛の溶岩プレート焼き、日南一本釣りカツオのタタキ、宮崎名物チキン南蛮
               </p>
             </div>
             <div>
@@ -252,7 +252,7 @@ export default function Page() {
               <div>
                 <h4 className="font-bold text-slate-800 text-base mb-2">宿の概要とロケーション</h4>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
-                  標高290mの丘の上に建ち、鰐塚山系の山並みと日南の自然を一望できる高原温泉リゾート。広大な露天風呂から望む秋の夕景や星空パノラマが圧巻。
+                  標高290mの丘の上に建ち、鰐塚山系の山並みと日南の自然を一望できる高原温泉リゾート。広大な露天風呂から望む冬の夕景や星空パノラマが圧巻。
                 </p>
                 <h4 className="font-bold text-slate-800 text-base mb-2">自慢の温泉・泉質</h4>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -267,7 +267,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 日南海岸獲れたて天然伊勢海老会席、宮崎牛すき焼き、日南鶏の炭火焼き、飫肥名物「厚焼き玉子」と郷土の小鉢
               </p>
@@ -275,7 +275,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                開放感抜群のパノラマ露天風呂に浸かりながら、秋風そよぐ日南の山並みを一望。秋の伊勢海老まつりプランでグルメ旅を極める滞在。
+                開放感抜群のパノラマ露天風呂に浸かりながら、秋風そよぐ日南の山並みを一望。冬の伊勢海老まつりプランでグルメ旅を極める滞在。
               </p>
             </div>
           </div>
@@ -332,7 +332,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 宮崎牛の陶板焼き、日南獲れ伊勢海老鍋（秋季限定）、近海マグロ・カツオのお造り、宮崎郷土料理ビュッフェまたは御膳
               </p>
@@ -340,7 +340,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                青島神社や鬼の洗濯板への観光拠点に最適。温暖な秋の南国リゾート気分と、天然温泉でゆったり寛げるコストパフォーマンス抜群の宿。
+                青島神社や鬼の洗濯板への観光拠点に最適。温暖な冬の南国リゾート気分と、天然温泉でゆったり寛げるコストパフォーマンス抜群の宿。
               </p>
             </div>
           </div>
@@ -393,7 +393,7 @@ export default function Page() {
           <h3 className="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-200 pb-3 mb-6">よくある質問（FAQ）</h3>
           <div className="space-y-6">
             <div className="border-b border-slate-100 pb-4">
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 日南・飫肥城下町・青島の秋のベストシーズンはいつですか？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 日南・飫肥城下町・青島の冬のベストシーズンはいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 例年10月〜11月の秋獲れ天然伊勢海老解禁と温暖な日南海岸の秋リゾートが最高の見頃となります。標高差や気候に合わせて色づきや食材の旬が移り変わり、10月から11月下旬まで長く楽しめます。
               </p>
@@ -404,7 +404,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 秋の旅行時に必要な服装や装備は？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 冬の旅行時に必要な服装や装備は？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 10月〜11月の日南・飫肥城下町・青島は朝晩の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、山間部の散策には防風ジャケットやフリース、歩きやすい靴をご用意ください。
               </p>
@@ -514,7 +514,7 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"秋の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/"} />
+        <ShareButtons title={"冬の伊勢海老まつり解禁！日南・飫肥城下町の武家屋敷ステイ＆南国日南海岸の絶景オーシャンビュー温泉"} url={"https://croud-travel.pages.dev/furusato-tax-nichinan-obi-iseebi-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

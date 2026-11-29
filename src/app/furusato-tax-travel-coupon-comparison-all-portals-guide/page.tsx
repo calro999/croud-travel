@@ -377,7 +377,90 @@ export default function FurusatoTravelCouponComparisonAllPortalsGuidePage() {
           title={metadata.title}
           url="https://croud-travel.pages.dev/furusato-tax-travel-coupon-comparison-all-portals-guide/"
         />
-      </main>
+      
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>⚖️</span>
+            <span>利用シーン・旅行スタイル別のおすすめポータル最適診断チャート</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            各ふるさと納税ポータル（楽天トラベル方式、現地決済型電子マネー方式、旅行券・宿泊ギフト券配送方式）には明確な強みと弱みがあります。旅行の予約タイミングや同行者の構成に応じて最適なポータルを選択しましょう。
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+            <div className="p-4 rounded-xl border border-stone-200 bg-stone-50">
+              <h3 className="font-bold text-stone-900 mb-2 text-base">楽天トラベル型が最適な方</h3>
+              <ul className="text-xs text-stone-700 space-y-2 list-disc list-inside">
+                <li>楽天ポイント（SPUやセール）を最大化したい方</li>
+                <li>既存の予約にクーポンを適用（あとから割引）したい方</li>
+                <li>スマホで寄付から予約完了まで即日完結させたい方</li>
+                <li>有効期限3年間の安心感が欲しい方</li>
+              </ul>
+            </div>
+            <div className="p-4 rounded-xl border border-stone-200 bg-stone-50">
+              <h3 className="font-bold text-stone-900 mb-2 text-base">現地QR決済型が最適な方</h3>
+              <ul className="text-xs text-stone-700 space-y-2 list-disc list-inside">
+                <li>宿の宿泊代だけでなく現地飲食・お土産代も賄いたい方</li>
+                <li>宿泊先がOTAに掲載されていない小規模老舗民宿の方</li>
+                <li>現地到着後に急遽寄付枠を消化したい方</li>
+                <li>1円単位で細かく支払いに充当したい方</li>
+              </ul>
+            </div>
+            <div className="p-4 rounded-xl border border-stone-200 bg-stone-50">
+              <h3 className="font-bold text-stone-900 mb-2 text-base">紙ギフト券型が最適な方</h3>
+              <ul className="text-xs text-stone-700 space-y-2 list-disc list-inside">
+                <li>両親や親族へ温泉旅行をプレゼント・贈答したい方</li>
+                <li>スマートフォンのアプリ操作や電子決済が苦手な方</li>
+                <li>旅行代理店の店頭カウンターで対面相談したい方</li>
+                <li>紙のチケットとして記念に残したい方</li>
+              </ul>
+            </div>
+          </div>
+          <p className="text-stone-700 leading-relaxed text-sm">
+            一般的なWEB予約においては、返礼率30%＋楽天ポイント還元（最大数千〜1万ポイント超）が上乗せされる楽天トラベル方式が実質還元率で頭一つ抜けています。
+          </p>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>📊</span>
+            <span>ふるさと納税旅行返礼品を活用した年間旅行費用の節約モデルケース</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            ふるさと納税を日常の税金控除としてだけでなく「旅行積立」として活用することで、年間の宿泊費を実質3割引きに抑える計画的な旅の運用が可能になります。
+          </p>
+          <div className="space-y-3 text-stone-700 text-sm leading-relaxed mb-4">
+            <p>
+              例えば春の桜旅行、夏の高原避暑、秋の紅葉狩り、冬の温泉・カニ旅と、日本の四季に合わせて年4回の小旅行を楽しむ家庭の場合、各シーズンに1自治体ずつ（合計4自治体）寄付を行うことで、ワンストップ特例の5自治体上限を守りつつ、毎回の旅行で9,000円〜15,000円前後の宿泊割引を受けることができます。
+            </p>
+            <p>
+              さらに楽天トラベルの「毎月5と0のつく日」キャンペーンや「楽天スーパーSALE」期間中にクーポンを充当して予約すれば、宿泊施設側の早期予約割引（最大10〜20%引）とふるさと納税クーポン（30%引）が多重適用され、正規料金の半額近くで憧れの高級温泉旅館やリゾートホテルに宿泊できる圧倒的な節約効果が得られます。
+            </p>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🛡️</span>
+            <span>宿泊予約キャンセル時・日程変更時における各ポータルの返還対応規程</span>
+          </h2>
+          <div className="space-y-4 text-stone-700 leading-relaxed text-sm">
+            <p>
+              旅行を予約した後に急な体調不良や仕事の都合でキャンセルせざるを得なくなった場合、ふるさと納税クーポンがどのように処理されるかはポータルごとに大きく異なります。
+            </p>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
+              <p>・<strong>楽天トラベル方式：</strong> キャンセル料無料期間内のキャンセルであれば、使用していたふるさと納税クーポンは即座にアカウントへ自動返還されます。クーポンの有効期限（3年間）内であれば、別の宿や別の日程への再利用が何度でも可能です。</p>
+              <p>・<strong>現地決済QR型（チョイスPay等）：</strong> アプリ内のポイントから決済するため、宿側がキャンセル処理を行えば即時にポイント残高へ戻ります。ただしポイント自体の有効期限（通常1年程度）が延長されるわけではないため注意が必要です。</p>
+              <p>・<strong>紙の宿泊ギフト券方式：</strong> 発行済みのギフト券は手元に残りますが、宿に連絡して予約を取り消す必要があります。宿の規定に応じたキャンセル料は別途現金等で支払うケースが一般的です。</p>
+            </div>
+            <p>
+              特に冬期や悪天候リスクのあるシーズンにおいては、キャンセル時のクーポン返還が自動化されているオンラインOTA方式が圧倒的に安心です。
+            </p>
+          </div>
+        </section>
+
+</main>
 
       <FloatingMobileCTA
         affiliateUrl={AFFILIATE_FURUSATO_URL}

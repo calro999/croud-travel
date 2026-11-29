@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）秋の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の秋旅。',
-  keywords: ["中山道", "木曽路（妻籠宿", "馬籠宿）秋の街道歩き冬の温泉情緒", "木曽駒高原の美肌温泉", "信州木曽牛", "旅宿クラウドふるさと納税", "温泉宿"],
+  title: '【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の冬旅。',
+  keywords: ["中山道", "木曽路（妻籠宿", "馬籠宿）冬の街道歩き冬の温泉情緒", "木曽駒高原の美肌温泉", "信州木曽牛", "旅宿クラウドふるさと納税", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）秋の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の秋旅。',
+    title: '【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "中山道・木曽路（妻籠宿・馬籠宿）秋の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の秋旅。",
+    "headline": "中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の冬旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -67,7 +67,7 @@ export default function Page() {
       },
       {
         "@type": "Question",
-        "name": "秋の木曽・妻籠宿・馬籠宿・奈良井宿旅行における服装や持ち物のポイントは？",
+        "name": "冬の木曽・妻籠宿・馬籠宿・奈良井宿旅行における服装や持ち物のポイントは？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "10月〜11月の木曽・妻籠宿・馬籠宿・奈良井宿は朝晩の冷え込みが強まります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
@@ -102,9 +102,9 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）秋の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            江戸の面影残す妻籠・馬籠の石畳を彩る秋の木々。木曽ヒノキ香る名湯と信州木曽牛の滋味に満たされる旅。
+            江戸の面影残す妻籠・馬籠の石畳を彩る冬の木々。木曽ヒノキ香る名湯と信州木曽牛の滋味に満たされる旅。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
             <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月中旬の宿場町を彩る冬の温泉情緒と中山道の歴史ロマン</span>
@@ -114,31 +114,31 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"中山道・木曽路（妻籠宿・馬籠宿）秋の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛"} url={"https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/"} />
+        <ShareButtons title={"中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛"} url={"https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"中山道・木曽路（妻籠宿・馬籠宿）秋の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
-          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：秋の木曽・妻籠宿・馬籠宿・奈良井宿で味わう絶景と至高の温泉時間</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：冬の木曽・妻籠宿・馬籠宿・奈良井宿で味わう絶景と至高の温泉時間</h2>
           <p className="text-slate-700 leading-relaxed mb-4">
-            10月から11月にかけての長野県・木曽・妻籠宿・馬籠宿・奈良井宿は、豊かな自然美と歴史情緒が鮮やかに交差する特別なシーズンを迎えます。澄んだ秋空の下、山肌や渓谷が織りなす錦秋のパノラマは息をのむ美しさで、訪れる人々を魅了してやみません。
+            10月から11月にかけての長野県・木曽・妻籠宿・馬籠宿・奈良井宿は、豊かな自然美と歴史情緒が鮮やかに交差する特別なシーズンを迎えます。澄んだ秋空の下、山肌や渓谷が織りなす錦冬のパノラマは息をのむ美しさで、訪れる人々を魅了してやみません。
           </p>
-          <p className="text-slate-700 leading-relaxed mb-4">心地よい秋風を感じながら名所を巡ったあとは、名湯に身を浸して日々の喧騒を忘れ、夜には秋の実りを凝縮した贅沢な郷土会席に舌鼓を打つ――これこそが大人の旅にふさわしい至高の贅沢です。
+          <p className="text-slate-700 leading-relaxed mb-4">心地よい秋風を感じながら名所を巡ったあとは、名湯に身を浸して日々の喧騒を忘れ、夜には冬の実りを凝縮した贅沢な郷土会席に舌鼓を打つ――これこそが大人の旅にふさわしい至高の贅沢です。
           </p>
           <p className="text-slate-700 leading-relaxed">
-            本記事では、木曽・妻籠宿・馬籠宿・奈良井宿エリアで高い評価を誇るおすすめの名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館や温泉宿にお得に宿泊可能です。秋の特別な旅行プランをぜひご検討ください。
+            本記事では、木曽・妻籠宿・馬籠宿・奈良井宿エリアで高い評価を誇るおすすめの名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館や温泉宿にお得に宿泊可能です。冬の特別な旅行プランをぜひご検討ください。
           </p>
         </section>
 
         {/* Highlight Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">
-          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">木曽・妻籠宿・馬籠宿・奈良井宿 秋旅の3大魅力ポイント</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">木曽・妻籠宿・馬籠宿・奈良井宿 冬旅の3大魅力ポイント</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">① 圧巻の秋色パノラマ絶景</div>
@@ -148,7 +148,7 @@ export default function Page() {
             </div>
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">② 歴史と効能を誇る名湯</div>
-              <p className="text-xs sm:text-sm text-slate-600">湯量豊富な天然温泉や情緒ある露天風呂。秋の爽やかな外気を感じながら心身を優しく解きほぐせます。
+              <p className="text-xs sm:text-sm text-slate-600">湯量豊富な天然温泉や情緒ある露天風呂。冬の爽やかな外気を感じながら心身を優しく解きほぐせます。
               </p>
             </div>
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
@@ -200,7 +200,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 特選信州木曽牛の溶岩焼きステーキ、信州サーモンと岩魚のお造り、名物木曽手打ちそば、季節の茸朴葉味噌焼き
               </p>
@@ -208,7 +208,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                木曽川のせせらぎを眼下に望む露天風呂。ヒノキの心地よい香りに包まれながら、秋の木曽路の情緒と美味を堪能できます。
+                木曽川のせせらぎを眼下に望む露天風呂。ヒノキの心地よい香りに包まれながら、冬の木曽路の情緒と美味を堪能できます。
               </p>
             </div>
           </div>
@@ -265,7 +265,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 信州プレミアム木曽牛のフィレステーキ、木曽開田高原のそばがき、自家菜園の朝採れ高原野菜料理、信州の地酒ペアリング
               </p>
@@ -330,7 +330,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 信州ポークと木曽牛の陶板焼き、木曽の清流イワナの塩焼き、五平餅、山採りキノコ汁、地場野菜の天ぷら
               </p>
@@ -391,7 +391,7 @@ export default function Page() {
           <h3 className="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-200 pb-3 mb-6">よくある質問（FAQ）</h3>
           <div className="space-y-6">
             <div className="border-b border-slate-100 pb-4">
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 木曽・妻籠宿・馬籠宿・奈良井宿の秋の見頃時期はいつですか？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 木曽・妻籠宿・馬籠宿・奈良井宿の冬の見頃時期はいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 例年10月中旬〜11月中旬の宿場町を彩る冬の温泉情緒と中山道の歴史ロマンが見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。
               </p>
@@ -402,7 +402,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 秋の旅行時に必要な服装や装備は？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 冬の旅行時に必要な服装や装備は？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 10月〜11月の木曽・妻籠宿・馬籠宿・奈良井宿は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。
               </p>
@@ -471,11 +471,11 @@ export default function Page() {
             </a>
             <a href="/furusato-tax-hida-furukawa-okuhida-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の冬の温泉情緒露天・最高級飛騨牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の冬の温泉情緒露天・最高級飛騨牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/furusato-tax-kiso-valley-magome-tsumago-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">木曽路・馬籠宿と妻籠宿の石畳冬の温泉情緒！木曽福島温泉の清流露天・信州新そば＆木曽牛を味わう秋の中仙道旅｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">木曽路・馬籠宿と妻籠宿の石畳冬の温泉情緒！木曽福島温泉の清流露天・信州新そば＆木曽牛を味わう冬の中仙道旅｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -512,7 +512,7 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"中山道・木曽路（妻籠宿・馬籠宿）秋の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛"} url={"https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/"} />
+        <ShareButtons title={"中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬の温泉情緒＆木曽駒高原の美肌温泉・信州木曽牛"} url={"https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

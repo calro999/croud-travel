@@ -52,7 +52,7 @@
 - [沖縄県（67件）](https://croud-travel.pages.dev/llms/47.txt)
 - [全国・複数県（358件）](https://croud-travel.pages.dev/llms/48.txt)
 
-## 特集記事（2142件）
+## 特集記事（2141件）
 - https://croud-travel.pages.dev/aichi-chita-minamichita-himakajima-stay/
 - https://croud-travel.pages.dev/airport-access-direct-resort-stay/
 - https://croud-travel.pages.dev/akita-oga-peninsula-namahage-nyudozaki-stay/
@@ -199,7 +199,6 @@
 - https://croud-travel.pages.dev/autumn-kanagawa-yokohama-yamate-western-hall-halloween-minatomirai-hotels-stay/
 - https://croud-travel.pages.dev/autumn-kumamoto-kurokawa-onsen-rotenburo-hopping-hotels-stay/
 - https://croud-travel.pages.dev/autumn-kyoto-arashiyama-sagano-momiji-onsen-hotels-stay/
-- https://croud-travel.pages.dev/autumn-leaves/
 - https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/
 - https://croud-travel.pages.dev/autumn-mie-shima-spain-village-halloween-fiesta-resort-hotels-stay/
 - https://croud-travel.pages.dev/autumn-miyagi-naruko-gorge-onsen-momiji-hotels-stay/

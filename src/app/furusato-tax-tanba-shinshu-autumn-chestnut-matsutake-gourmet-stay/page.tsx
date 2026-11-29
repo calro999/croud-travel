@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】大粒の極上丹波栗＆芳醇な秋松茸！丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税厳選ガイド',
-  description: '10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「秋の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
-  keywords: ["大粒の極上丹波栗", "芳醇な秋松茸！丹波篠山", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
+  title: '【12/31締切】大粒の極上丹波栗＆芳醇な冬の蟹・極上肉！丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税厳選ガイド',
+  description: '10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「冬の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+  keywords: ["大粒の極上丹波栗", "芳醇な冬の蟹・極上肉！丹波篠山", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/"
   },
   openGraph: {
-    title: '【12/31締切】大粒の極上丹波栗＆芳醇な秋松茸！丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税厳選ガイド',
-    description: '10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「秋の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】大粒の極上丹波栗＆芳醇な冬の蟹・極上肉！丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税厳選ガイド',
+    description: '10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「冬の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "大粒の極上丹波栗＆芳醇な秋松茸！丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
-    "description": "10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「秋の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "大粒の極上丹波栗＆芳醇な冬の蟹・極上肉！丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
+    "description": "10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「冬の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "大粒の極上丹波栗＆芳醇な秋松茸！丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "大粒の極上丹波栗＆芳醇な冬の蟹・極上肉！丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/" }
     ]
   };
 
@@ -66,11 +66,11 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              丹波篠山＆信州小布施 新栗・焼き松茸・秋の味覚美食宿特集
+              丹波篠山＆信州小布施 新栗・焼き松茸・冬の味覚美食宿特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】大粒の極上丹波栗＆芳醇な秋松茸！丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】大粒の極上丹波栗＆芳醇な冬の蟹・極上肉！丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税厳選ガイド</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「秋の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              10月〜11月限定の最高峰グルメ！大粒で濃厚な甘みを誇る「丹波栗・小布施栗」の焼き栗＆栗おこわと、香り高い「冬の焼き松茸・ぼたん鍋」を本場で堪能。「料理旅館 たかさご」「丹波篠山 近又」「小布施温泉 あけびの湯」など老舗名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -87,15 +87,15 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"大粒の極上丹波栗＆芳醇な秋松茸！丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/"} />
+        <ShareButtons title={"大粒の極上丹波栗＆芳醇な冬の蟹・極上肉！丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">炭火で弾ける大粒の焼き栗、立ちのぼる松茸の高貴な香り。秋の限られた時期だけに許された本物の味覚旅行へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">炭火で弾ける大粒の焼き栗、立ちのぼる松茸の高貴な香り。冬の限られた時期だけに許された本物の味覚旅行へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            日本の秋を象徴する二大味覚「栗」と「松茸」。その最高峰として古くから朝廷や幕府に献上されてきたのが、兵庫県「丹波篠山」の丹波栗・丹波松茸、そして長野県「信州小布施」の小布施栗です。10月から11月にかけてのわずか数週間、産地の城下町や里山には収穫されたばかりの新栗を使った「焼き栗」「栗きんとん」「栗おこわ」が並び、炭火で香ばしく焼き上げられた地場産松茸の香りが漂います。江戸時代からの風情を残す篠山城下町で創業百六十年の歴史を刻み極上のぼたん鍋や丹波松茸会席を提供する「料理旅館 たかさご」、ぼたん鍋発祥の宿として皇室にも愛されてきた老舗名門「丹波篠山 近又」、そして栗と北斎の町・小布施の高台に位置し五色の変わり湯と信州の秋の味覚を堪能できる「小布施温泉 あけびの湯」。この秋だけの特別な美食体験を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、記憶に刻まれる至高の味覚探訪へ出かけましょう。
+            日本の秋を象徴する二大味覚「栗」と「松茸」。その最高峰として古くから朝廷や幕府に献上されてきたのが、兵庫県「丹波篠山」の丹波栗・丹波松茸、そして長野県「信州小布施」の小布施栗です。10月から11月にかけてのわずか数週間、産地の城下町や里山には収穫されたばかりの新栗を使った「焼き栗」「栗きんとん」「栗おこわ」が並び、炭火で香ばしく焼き上げられた地場産松茸の香りが漂います。江戸時代からの風情を残す篠山城下町で創業百六十年の歴史を刻み極上のぼたん鍋や丹波松茸会席を提供する「料理旅館 たかさご」、ぼたん鍋発祥の宿として皇室にも愛されてきた老舗名門「丹波篠山 近又」、そして栗と北斎の町・小布施の高台に位置し五色の変わり湯と信州の冬の味覚を堪能できる「小布施温泉 あけびの湯」。この秋だけの特別な美食体験を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、記憶に刻まれる至高の味覚探訪へ出かけましょう。
           </p>
         </section>
 
@@ -125,7 +125,7 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
                 <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">芳醇な香りが広がる「焼き松茸・松茸土瓶蒸し」と名物「丹波篠山ぼたん鍋」</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                炭火でじっくり焼き上げる香ばしい国産松茸と、秋から脂が乗り始める天然猪肉を使った味噌仕立てのぼたん鍋。身体の芯から温まる秋の贅沢です。
+                炭火でじっくり焼き上げる香ばしい国産松茸と、秋から脂が乗り始める天然猪肉を使った味噌仕立てのぼたん鍋。身体の芯から温まる冬の贅沢です。
               </p>
             </div>
   
@@ -189,7 +189,7 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      江戸末期の嘉永元年創業、篠山城跡や歴史ある商家群の中心に位置する丹波篠山屈指の老舗料理旅館。料理旅館ならではの熟練の技で仕立てる秋の会席は、極上の丹波栗や松茸、黒枝豆、そして名物のぼたん鍋（猪肉）など丹波の秋の恵みを惜しみなく使用。歴史の趣を残す落ち着いた客室で、ゆったりとお部屋食を堪能できます。城下町の秋の散策拠点としても最高のロケーションを誇ります。
+                      江戸末期の嘉永元年創業、篠山城跡や歴史ある商家群の中心に位置する丹波篠山屈指の老舗料理旅館。料理旅館ならではの熟練の技で仕立てる冬の会席は、極上の丹波栗や松茸、黒枝豆、そして名物のぼたん鍋（猪肉）など丹波の冬の恵みを惜しみなく使用。歴史の趣を残す落ち着いた客室で、ゆったりとお部屋食を堪能できます。城下町の冬の散策拠点としても最高のロケーションを誇ります。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 今から約１６０年前の嘉永元年に開業。篠山観光の中心に位置し、観光拠点にもオススメの老舗旅館。</div>
@@ -406,7 +406,7 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （大粒の極上丹波栗＆芳醇な秋松茸）</li>
+            （大粒の極上丹波栗＆芳醇な冬の蟹・極上肉）</li>
   
           </ul>
         </section>
@@ -426,7 +426,7 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「大粒の極上丹波栗＆芳醇な秋松茸（丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税厳選ガイド）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「大粒の極上丹波栗＆芳醇な冬の蟹・極上肉（丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税厳選ガイド）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -555,7 +555,7 @@ export default function FurusatoTanbaShinshuChestnutMatsutakeStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"大粒の極上丹波栗＆芳醇な秋松茸！丹波篠山・信州小布施の秋の味覚プレミアム名旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/"} />
+        <ShareButtons title={"大粒の極上丹波栗＆芳醇な冬の蟹・極上肉！丹波篠山・信州小布施の冬の味覚プレミアム名旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-tanba-shinshu-autumn-chestnut-matsutake-gourmet-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

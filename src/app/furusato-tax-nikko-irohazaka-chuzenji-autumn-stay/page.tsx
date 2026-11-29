@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日光・いろは坂の絶景冬景色と名湯と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する秋の贅沢旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】日光・いろは坂の絶景冬景色と名湯と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する冬の贅沢旅｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月中旬〜11月上旬に見頃を迎える日光・いろは坂と中禅寺湖の冬の温泉情緒。奥日光の乳白色硫黄泉「日光湯元温泉」の名宿で極上の湯浴みととちぎ和牛・湯波料理をふるさと納税でお得に楽しむ完全ガイド。',
   keywords: ["日光", "いろは坂の絶景冬の温泉情緒と中禅寺湖", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】日光・いろは坂の絶景冬景色と名湯と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する秋の贅沢旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】日光・いろは坂の絶景冬景色と名湯と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する冬の贅沢旅｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月中旬〜11月上旬に見頃を迎える日光・いろは坂と中禅寺湖の冬の温泉情緒。奥日光の乳白色硫黄泉「日光湯元温泉」の名宿で極上の湯浴みととちぎ和牛・湯波料理をふるさと納税でお得に楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する秋の贅沢旅｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する冬の贅沢旅｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月中旬〜11月上旬に見頃を迎える日光・いろは坂と中禅寺湖の冬の温泉情緒。奥日光の乳白色硫黄泉「日光湯元温泉」の名宿で極上の湯浴みととちぎ和牛・湯波料理をふるさと納税でお得に楽しむ完全ガイド。",
     "author": {
       "@type": "Organization",
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "日光・中禅寺湖・奥日光の冬の温泉と観光時期はいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月上旬の錦秋グラデーションと奥日光の白濁名湯が見頃となります。標高差がある地域では高所から山麓へと約1ヶ月にわたり美しいグラデーションを楽しめます。"
+          "text": "例年10月中旬〜11月上旬の白銀グラデーションと奥日光の白濁名湯が見頃となります。標高差がある地域では高所から山麓へと約1ヶ月にわたり美しいグラデーションを楽しめます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "10月〜11月の日光・中禅寺湖・奥日光旅行における服装や持ち物の注意点は？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋の日光・中禅寺湖・奥日光は日中と朝晩の寒暖差が非常に大きくなります。日中は長袖シャツや軽いジャケットで快適ですが、早朝・夜間や散策時は厚手のフリース、ダウンジャケット、手袋などの防寒着を必ずご用意ください。"
+          "text": "冬の日光・中禅寺湖・奥日光は日中と朝晩の寒暖差が非常に大きくなります。日中は長袖シャツや軽いジャケットで快適ですが、早朝・夜間や散策時は厚手のフリース、ダウンジャケット、手袋などの防寒着を必ずご用意ください。"
         }
       }
     ]
@@ -102,44 +102,44 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日光・いろは坂の絶景冬景色と名湯と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する秋の贅沢旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日光・いろは坂の絶景冬景色と名湯と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する冬の贅沢旅｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            いろは坂の圧巻パノラマ冬の温泉情緒から奥日光のエメラルド白濁泉へ。世界遺産と自然美に酔いしれる秋の至高旅。
+            いろは坂の圧巻パノラマ冬の温泉情緒から奥日光のエメラルド白濁泉へ。世界遺産と自然美に酔いしれる冬の至高旅。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 ベストシーズン：10月中旬〜11月上旬の錦秋グラデーションと奥日光の白濁名湯</span>
+            <span className="flex items-center gap-1">📅 ベストシーズン：10月中旬〜11月上旬の白銀グラデーションと奥日光の白濁名湯</span>
             <span className="flex items-center gap-1">♨️ 泉質自慢の名湯＆地産会席</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円で高級宿ステイ</span>
           </div>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する秋の贅沢旅"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/"} />
+        <ShareButtons title={"日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する冬の贅沢旅"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する秋の贅沢旅｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する冬の贅沢旅｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
-          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：秋の日光・中禅寺湖・奥日光が魅せる極上の錦秋美と温泉旅</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：冬の日光・中禅寺湖・奥日光が魅せる極上の白銀美と温泉旅</h2>
           <p className="text-slate-700 leading-relaxed mb-4">
             10月から11月にかけて、栃木県・日光・中禅寺湖・奥日光エリアは一年で最も艶やかでドラマチックな季節を迎えます。澄み渡る秋空の下、木々が深紅や山吹色、黄金色へと染まりゆく圧巻のグラデーションは、訪れる旅人の心を奪ってやみません。
           </p>
           <p className="text-slate-700 leading-relaxed mb-4">
-            日中は爽やかな空気のなかで息をのむ絶景冬の温泉情緒を満喫し、夕暮れには湯けむり立ち上る名湯に浸かって冷えた体を芯から温める――これぞ日本の秋旅の醍醐味です。さらに、実りの秋ならではのブランド牛や清流の恵み、旬の味覚を贅沢に味わう会席料理が、旅の満足度を最高潮へと高めてくれます。
+            日中は爽やかな空気のなかで息をのむ絶景冬の温泉情緒を満喫し、夕暮れには湯けむり立ち上る名湯に浸かって冷えた体を芯から温める――これぞ日本の冬旅の醍醐味です。さらに、実りの秋ならではのブランド牛や清流の恵み、旬の味覚を贅沢に味わう会席料理が、旅の満足度を最高潮へと高めてくれます。
           </p>
           <p className="text-slate-700 leading-relaxed">
-            本記事では、日光・中禅寺湖・奥日光エリアの厳選された名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館・温泉リゾートに宿泊可能。賢く贅沢に、心洗われる秋の休日を叶えましょう。
+            本記事では、日光・中禅寺湖・奥日光エリアの厳選された名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館・温泉リゾートに宿泊可能。賢く贅沢に、心洗われる冬の休日を叶えましょう。
           </p>
         </section>
 
         {/* Highlight Map / Summary Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">
-          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">日光・中禅寺湖・奥日光 秋旅の3大魅力ポイント</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">日光・中禅寺湖・奥日光 冬旅の3大魅力ポイント</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">① 標高差が織りなす絶景パノラマ</div>
@@ -156,7 +156,7 @@ export default function Page() {
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">③ 実りの秋を味わい尽くす郷土美食</div>
               <p className="text-xs sm:text-sm text-slate-600">
-                秋の味覚がぎっしり詰まった旬会席。厳選された地場ブランド牛や清流魚、採れたての山の幸をご堪能ください。
+                冬の味覚がぎっしり詰まった旬会席。厳選された地場ブランド牛や清流魚、採れたての山の幸をご堪能ください。
               </p>
             </div>
           </div>
@@ -202,7 +202,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 とちぎ和牛の陶板焼き、日光名物の引き上げ湯波・揚巻湯波、奥日光の清流で育った岩魚の塩焼き、旬の山の幸と契約農家直送の高原野菜会席
               </p>
@@ -267,7 +267,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 郷土料理をモダンにアレンジした山里和食膳。日光湯波の炊き合わせ、栃木県産ハーブ豚のしゃぶしゃぶ鍋、地場産根菜の滋味豊かな小鉢
               </p>
@@ -332,7 +332,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 板長が腕を振るう季節の本格懐石。厳選とちぎ和牛のフィレステーキ、極上生湯波のお造り、日光岩魚の姿造り、手打ち十割そば
               </p>
@@ -395,7 +395,7 @@ export default function Page() {
             <div className="border-b border-slate-100 pb-4">
               <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 日光・中禅寺湖・奥日光の冬の温泉と観光時期はいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
-                例年10月中旬〜11月上旬の錦秋グラデーションと奥日光の白濁名湯が見頃となります。標高の高い山頂付近から徐々に色づきが始まり、山麓の温泉街へと冬の温泉情緒前線が降りてくるため、長期間にわたって楽しめます。
+                例年10月中旬〜11月上旬の白銀グラデーションと奥日光の白濁名湯が見頃となります。標高の高い山頂付近から徐々に色づきが始まり、山麓の温泉街へと冬の温泉情緒前線が降りてくるため、長期間にわたって楽しめます。
               </p>
             </div>
             <div className="border-b border-slate-100 pb-4">
@@ -404,7 +404,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 秋の旅行時に必要な服装や装備は？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 冬の旅行時に必要な服装や装備は？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 10月〜11月の日光・中禅寺湖・奥日光は朝晩の冷え込みが厳しくなります。脱ぎ着しやすいフリースや厚手のジャケット、歩きやすいスニーカーやトレッキングシューズの着用をおすすめします。
               </p>
@@ -514,7 +514,7 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する秋の贅沢旅"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/"} />
+        <ShareButtons title={"日光・いろは坂の絶景冬の温泉情緒と中禅寺湖・奥日光湯元温泉の白濁硫黄泉を満喫する冬の贅沢旅"} url={"https://croud-travel.pages.dev/furusato-tax-nikko-irohazaka-chuzenji-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

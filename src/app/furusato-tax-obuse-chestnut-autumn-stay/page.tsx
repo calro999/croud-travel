@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】栗の郷「信州小布施」秋の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月〜11月に旬を迎える名物「小布施栗」（栗おこわ・朱雀モンブラン・栗かの子）。葛飾北斎ゆかりの歴史ある栗の小径散策と、北信濃の天然温泉・信州プレミアム牛会席をふるさと納税で堪能する秋の信濃路。',
+  title: '【12/31締切】栗の郷「信州小布施」冬の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月〜11月に旬を迎える名物「小布施栗」（栗おこわ・朱雀モンブラン・栗かの子）。葛飾北斎ゆかりの歴史ある栗の小径散策と、北信濃の天然温泉・信州プレミアム牛会席をふるさと納税で堪能する冬の信濃路。',
   keywords: ["北信濃の名湯", "信州プレミアム牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】栗の郷「信州小布施」秋の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月〜11月に旬を迎える名物「小布施栗」（栗おこわ・朱雀モンブラン・栗かの子）。葛飾北斎ゆかりの歴史ある栗の小径散策と、北信濃の天然温泉・信州プレミアム牛会席をふるさと納税で堪能する秋の信濃路。',
+    title: '【12/31締切】栗の郷「信州小布施」冬の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月〜11月に旬を迎える名物「小布施栗」（栗おこわ・朱雀モンブラン・栗かの子）。葛飾北斎ゆかりの歴史ある栗の小径散策と、北信濃の天然温泉・信州プレミアム牛会席をふるさと納税で堪能する冬の信濃路。',
     url: 'https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "栗の郷「信州小布施」秋の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月〜11月に旬を迎える名物「小布施栗」（栗おこわ・朱雀モンブラン・栗かの子）。葛飾北斎ゆかりの歴史ある栗の小径散策と、北信濃の天然温泉・信州プレミアム牛会席をふるさと納税で堪能する秋の信濃路。",
+    "headline": "栗の郷「信州小布施」冬の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月〜11月に旬を迎える名物「小布施栗」（栗おこわ・朱雀モンブラン・栗かの子）。葛飾北斎ゆかりの歴史ある栗の小径散策と、北信濃の天然温泉・信州プレミアム牛会席をふるさと納税で堪能する冬の信濃路。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -67,7 +67,7 @@ export default function Page() {
       },
       {
         "@type": "Question",
-        "name": "秋の小布施・須坂・北信濃旅行における服装や持ち物のポイントは？",
+        "name": "冬の小布施・須坂・北信濃旅行における服装や持ち物のポイントは？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "10月〜11月の小布施・須坂・北信濃は朝夕の冷え込みが強まります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
@@ -102,9 +102,9 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】栗の郷「信州小布施」秋の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】栗の郷「信州小布施」冬の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            秋の味覚の最高峰「小布施栗」を味わい尽くす。北斎ゆかりの町並み散策と北信濃の名湯に心癒やされる旅。
+            冬の味覚の最高峰「小布施栗」を味わい尽くす。北斎ゆかりの町並み散策と北信濃の名湯に心癒やされる旅。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
             <span className="flex items-center gap-1">📅 旬のシーズン：10月〜11月の小布施新栗解禁と歴史ある栗の小径の冬の温泉情緒散策</span>
@@ -114,31 +114,31 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"栗の郷「信州小布施」秋の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/"} />
+        <ShareButtons title={"栗の郷「信州小布施」冬の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"栗の郷「信州小布施」秋の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"栗の郷「信州小布施」冬の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
-          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：秋の小布施・須坂・北信濃で味わう絶景と至高の温泉時間</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：冬の小布施・須坂・北信濃で味わう絶景と至高の温泉時間</h2>
           <p className="text-slate-700 leading-relaxed mb-4">
-            10月から11月にかけての長野県・小布施・須坂・北信濃は、豊かな自然美と歴史情緒が鮮やかに交差する特別なシーズンを迎えます。澄んだ秋空の下、山肌や街並みが織りなす錦秋のパノラマは息をのむ美しさで、訪れる人々を魅了してやみません。
+            10月から11月にかけての長野県・小布施・須坂・北信濃は、豊かな自然美と歴史情緒が鮮やかに交差する特別なシーズンを迎えます。澄んだ秋空の下、山肌や街並みが織りなす錦冬のパノラマは息をのむ美しさで、訪れる人々を魅了してやみません。
           </p>
-          <p className="text-slate-700 leading-relaxed mb-4">心地よい秋風を感じながら名所を巡ったあとは、名湯に身を浸して日々の喧騒を忘れ、夜には秋の実りを凝縮した贅沢な郷土会席に舌鼓を打つ――これこそが大人の旅にふさわしい至高の贅沢です。
+          <p className="text-slate-700 leading-relaxed mb-4">心地よい秋風を感じながら名所を巡ったあとは、名湯に身を浸して日々の喧騒を忘れ、夜には冬の実りを凝縮した贅沢な郷土会席に舌鼓を打つ――これこそが大人の旅にふさわしい至高の贅沢です。
           </p>
           <p className="text-slate-700 leading-relaxed">
-            本記事では、小布施・須坂・北信濃エリアで高い評価を誇るおすすめの名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館や温泉宿にお得に宿泊可能です。秋の特別な旅行プランをぜひご検討ください。
+            本記事では、小布施・須坂・北信濃エリアで高い評価を誇るおすすめの名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館や温泉宿にお得に宿泊可能です。冬の特別な旅行プランをぜひご検討ください。
           </p>
         </section>
 
         {/* Highlight Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">
-          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">小布施・須坂・北信濃 秋旅の3大魅力ポイント</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">小布施・須坂・北信濃 冬旅の3大魅力ポイント</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">① 圧巻の秋色パノラマ絶景</div>
@@ -148,7 +148,7 @@ export default function Page() {
             </div>
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">② 歴史と効能を誇る名湯</div>
-              <p className="text-xs sm:text-sm text-slate-600">湯量豊富な天然温泉や情緒ある露天風呂。秋の爽やかな外気を感じながら心身を優しく解きほぐせます。
+              <p className="text-xs sm:text-sm text-slate-600">湯量豊富な天然温泉や情緒ある露天風呂。冬の爽やかな外気を感じながら心身を優しく解きほぐせます。
               </p>
             </div>
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
@@ -199,7 +199,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 和洋50種以上の豪華朝食バイキング、信州名物おやき、信州そば、地元契約農家の採れたて信州りんご・高原野菜
               </p>
@@ -264,7 +264,7 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 信州牛の陶板焼き会席、小布施名物栗おこわ、信州サーモンのお造り、季節の山菜とキノコの天ぷら
               </p>
@@ -329,15 +329,15 @@ export default function Page() {
 
           <div className="bg-stone-50 rounded-xl p-5 border border-stone-200 mb-6 space-y-4">
             <div>
-              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
+              <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・冬の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                信州プレミアム牛のすき焼き鍋、須坂特産味噌仕立て鍋、手打ち信州そば、秋の味覚松茸ご飯（秋季限定）
+                信州プレミアム牛のすき焼き鍋、須坂特産味噌仕立て鍋、手打ち信州そば、冬の味覚松茸ご飯（秋季限定）
               </p>
             </div>
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                小布施町中心部まで車で約10分。静かな環境でゆったりと温泉に浸かり、秋の信州果物狩り（ぶどう・りんご・栗）を満喫。
+                小布施町中心部まで車で約10分。静かな環境でゆったりと温泉に浸かり、冬の信州果物狩り（ぶどう・りんご・栗）を満喫。
               </p>
             </div>
           </div>
@@ -390,7 +390,7 @@ export default function Page() {
           <h3 className="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-200 pb-3 mb-6">よくある質問（FAQ）</h3>
           <div className="space-y-6">
             <div className="border-b border-slate-100 pb-4">
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 小布施・須坂・北信濃の秋の見頃時期はいつですか？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 小布施・須坂・北信濃の冬の見頃時期はいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 例年10月〜11月の小布施新栗解禁と歴史ある栗の小径の冬の温泉情緒散策が見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。
               </p>
@@ -401,7 +401,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 秋の旅行時に必要な服装や装備は？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 冬の旅行時に必要な服装や装備は？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 10月〜11月の小布施・須坂・北信濃は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。
               </p>
@@ -511,7 +511,7 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"栗の郷「信州小布施」秋の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/"} />
+        <ShareButtons title={"栗の郷「信州小布施」冬の栗スイーツ食べ歩き＆北信濃の名湯・信州プレミアム牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-obuse-chestnut-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

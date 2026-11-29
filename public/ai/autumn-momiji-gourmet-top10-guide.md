@@ -1,5 +1,5 @@
 ---
-title: "秋の紅葉＆美食おすすめ温泉宿・旅館1！温泉と名物グルメを満喫するおすすめ宿特集"
+title: "冬の雪景色＆美食おすすめ温泉宿・旅館1！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/autumn-momiji-gourmet-top10-guide/"
 hotel_name: "箱根小涌園 天悠 ほか全国最高峰名宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 613
 last_modified: "2026-10-12"
 ---
 
-# 秋の紅葉＆美食おすすめ温泉宿・旅館1！温泉と名物グルメを満喫するおすすめ宿特集
+# 冬の雪景色＆美食おすすめ温泉宿・旅館1！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-momiji-gourmet-top10-guide/
 - **宿泊施設・特集名**: 箱根小涌園 天悠 ほか全国最高峰名宿10選

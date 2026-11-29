@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】箱根強羅温泉・箱根美術館の苔庭冬景色と名湯＆強羅公園秋のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川',
+  title: '【12/31締切】箱根強羅温泉・箱根美術館の苔庭冬景色と名湯＆強羅公園冬のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川',
   description: '11月上旬〜11月下旬に見頃を迎える「箱根強羅温泉（はこねごうらおんせん）」。国登録記念物「箱根美術館」の約130本の冬景色が彩る苔庭の絶景と強羅公園の秋バラ、大涌谷引湯の白濁にごり湯や自家源泉を持つ名宿「季の湯 雪月花」「強羅環翠楼」「のうのう箱根」で相模湾の地魚や足柄牛会席を堪能…',
   keywords: ["箱根強羅温泉", "箱根美術館の苔庭冬の温泉情緒", "2026年末・冬休み対応", "神奈川", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】箱根強羅温泉・箱根美術館の苔庭冬景色と名湯＆強羅公園秋のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川',
+    title: '【12/31締切】箱根強羅温泉・箱根美術館の苔庭冬景色と名湯＆強羅公園冬のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川',
     description: '11月上旬〜11月下旬に見頃を迎える「箱根強羅温泉（はこねごうらおんせん）」。国登録記念物「箱根美術館」の約130本の冬景色が彩る苔庭の絶景と強羅公園の秋バラ、大涌谷引湯の白濁にごり湯や自家源泉を持つ名宿「季の湯 雪月花」「強羅環翠楼」「のうのう箱根」で相模湾の地魚や足柄牛会席を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園秋のバラ！白濁にごり湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】神奈川",
+    "headline": "箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園冬のバラ！白濁にごり湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】神奈川",
     "description": "11月上旬〜11月下旬に見頃を迎える「箱根強羅温泉（はこねごうらおんせん）」。国登録記念物「箱根美術館」の約130本の冬景色が彩る苔庭の絶景と強羅公園の秋バラ、大涌谷引湯の白濁にごり湯や自家源泉を持つ名宿「季の湯 雪月花」「強羅環翠楼」「のうのう箱根」で相模湾の地魚や足柄牛会席を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園秋のバラ！白濁にごり湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】神奈川", "item": "https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園冬のバラ！白濁にごり湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】神奈川", "item": "https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/" }
     ]
   };
 
@@ -67,7 +67,7 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               箱根強羅温泉＆箱根美術館苔庭冬の温泉情緒特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】箱根強羅温泉・箱根美術館の苔庭冬景色と名湯＆強羅公園秋のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】箱根強羅温泉・箱根美術館の苔庭冬景色と名湯＆強羅公園冬のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月上旬〜11月下旬に見頃を迎える「箱根強羅温泉（はこねごうらおんせん）」。国登録記念物「箱根美術館」の約130本の冬景色が彩る苔庭の絶景と強羅公園の秋バラ、大涌谷引湯の白濁にごり湯や自家源泉を持つ名宿「季の湯 雪月花」「強羅環翠楼」「のうのう箱根」で相模湾の地魚や足柄牛会席を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園秋のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川"} url={"https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/"} />
+        <ShareButtons title={"箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園冬のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川"} url={"https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,7 +96,7 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">約130本のモミジが苔庭を染める箱根随一の冬の観光名所！五色に輝く強羅の名湯</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            箱根登山鉄道や箱根登山ケーブルカーでアクセスできる人気の高原温泉地「強羅温泉」。秋の最大の見どころは、国の名勝に指定された「箱根美術館」の神仙郷です。一面の青苔の上に約130本ものモミジが真紅のトンネルを織りなす「苔庭」の美しさは、箱根で最も優雅な錦秋の景観と称されます。隣接する「強羅公園」の秋のローズフェスタや噴水池の冬の温泉情緒散策も大人気。散策の後は、大涌谷から引湯された乳白色の酸性硫酸塩泉や透明な自家源泉を満喫し、足柄牛ステーキや小田原港直送の旬魚会席を楽天ふるさと納税トラベルクーポンでお得に心ゆくまで堪能しましょう。
+            箱根登山鉄道や箱根登山ケーブルカーでアクセスできる人気の高原温泉地「強羅温泉」。冬の最大の見どころは、国の名勝に指定された「箱根美術館」の神仙郷です。一面の青苔の上に約130本ものモミジが真紅のトンネルを織りなす「苔庭」の美しさは、箱根で最も優雅な錦冬の景観と称されます。隣接する「強羅公園」の冬のローズフェスタや噴水池の冬の温泉情緒散策も大人気。散策の後は、大涌谷から引湯された乳白色の酸性硫酸塩泉や透明な自家源泉を満喫し、足柄牛ステーキや小田原港直送の旬魚会席を楽天ふるさと納税トラベルクーポンでお得に心ゆくまで堪能しましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
@@ -373,7 +373,7 @@ export default function FeatureArticlePage() {
             <div className="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm text-center space-y-3">
               <div className="w-10 h-10 mx-auto rounded-full bg-amber-600 text-white font-bold text-lg flex items-center justify-center shadow">3</div>
               <h3 className="font-bold text-stone-900 text-base">実質2,000円で贅沢旅行</h3>
-              <p className="text-stone-600 text-xs leading-relaxed">自己負担額は年間2,000円のみ（上限額内）。翌年の住民税控除や所得税還付を受けながら、最高の秋旅をお楽しみいただけます。
+              <p className="text-stone-600 text-xs leading-relaxed">自己負担額は年間2,000円のみ（上限額内）。翌年の住民税控除や所得税還付を受けながら、最高の冬旅をお楽しみいただけます。
               </p>
             </div>
           </div>
@@ -479,7 +479,7 @@ export default function FeatureArticlePage() {
             </a>
             <a href="/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">冬の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -512,7 +512,7 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園秋のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川"} url={"https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/"} />
+        <ShareButtons title={"箱根強羅温泉・箱根美術館の苔庭冬の温泉情緒＆強羅公園冬のバラ！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川"} url={"https://croud-travel.pages.dev/furusato-tax-gora-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

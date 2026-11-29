@@ -1,5 +1,5 @@
 ---
-title: "【東北新幹線で行く紅葉＆名湯旅】新幹線で巡るみちのくの美食名宿ガイド"
+title: "【東北新幹線で行く雪景色＆名湯旅】新幹線で巡るみちのくの美食名宿ガイド"
 url: "https://croud-travel.pages.dev/posts/silver-week-tohoku-shinkansen-travel-guide/"
 hotel_name: "秋風薫る東北へ。最速新幹線でアクセスできる仙台秋保温泉・盛岡つなぎ温泉・八戸の美味を巡る特選ガイド"
 prefecture: "宮城県・岩手県・青森県"
@@ -9,7 +9,7 @@ rating: 4.23
 last_modified: "2026-11-15"
 ---
 
-# 【東北新幹線で行く紅葉＆名湯旅】新幹線で巡るみちのくの美食名宿ガイド
+# 【東北新幹線で行く雪景色＆名湯旅】新幹線で巡るみちのくの美食名宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/silver-week-tohoku-shinkansen-travel-guide/
 - **宿泊施設・特集名**: 秋風薫る東北へ。最速新幹線でアクセスできる仙台秋保温泉・盛岡つなぎ温泉・八戸の美味を巡る特選ガイド

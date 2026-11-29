@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
+  title: '【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
   description: '10月〜11月は日本三名泉「下呂温泉」と古い町並みが美しい「飛騨高山」のベストシーズン！pH9.2を誇る天然の化粧水のようなとろとろ美肌湯と、霜降り「A5等級飛騨牛」のすき焼き・しゃぶしゃぶ・ステーキを堪能。「小川屋」「冨岳」「菊半旅館」など厳選名宿を、',
   keywords: ["日本三名泉のとろとろ美肌湯", "とろける飛騨牛！下呂温泉", "2026年末・冬休み対応", "岐阜", "旅宿クラウド", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/"
   },
   openGraph: {
-    title: '【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
+    title: '【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
     description: '10月〜11月は日本三名泉「下呂温泉」と古い町並みが美しい「飛騨高山」のベストシーズン！pH9.2を誇る天然の化粧水のようなとろとろ美肌湯と、霜降り「A5等級飛騨牛」のすき焼き・しゃぶしゃぶ・ステーキを堪能。「小川屋」「冨岳」「菊半旅館」など厳選名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/',
     siteName: '旅宿クラウド',
@@ -26,7 +26,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岐阜 | 旅宿クラウド",
+    "headline": "日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岐阜 | 旅宿クラウド",
     "description": "10月〜11月は日本三名泉「下呂温泉」と古い町並みが美しい「飛騨高山」のベストシーズン！pH9.2を誇る天然の化粧水のようなとろとろ美肌湯と、霜降り「A5等級飛騨牛」のすき焼き・しゃぶしゃぶ・ステーキを堪能。「小川屋」「冨岳」「菊半旅館」など厳選名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/",
     "publisher": {
@@ -40,7 +40,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岐阜 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岐阜 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/" }
     ]
   };
 
@@ -68,7 +68,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               下呂温泉・日本三名泉＆飛騨高山・極上飛騨牛すき焼き美食宿特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月〜11月は日本三名泉「下呂温泉」と古い町並みが美しい「飛騨高山」のベストシーズン！pH9.2を誇る天然の化粧水のようなとろとろ美肌湯と、霜降り「A5等級飛騨牛」のすき焼き・しゃぶしゃぶ・ステーキを堪能。「小川屋」「冨岳」「菊半旅館」など厳選名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -96,15 +96,15 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜"} url={"https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/"} />
+        <ShareButtons title={"日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜"} url={"https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">美容液のように肌を包み込む日本屈指の美肌泉と、口の中でとろける極上飛騨牛。飛騨路の秋の贅を味わい尽くす温泉旅へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">美容液のように肌を包み込む日本屈指の美肌泉と、口の中でとろける極上飛騨牛。飛騨路の冬の贅を味わい尽くす温泉旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            草津・有馬と並び「日本三名泉」と称えられ、室町時代の僧・万里集九や江戸時代の儒学者・林羅山もその効能を絶賛した岐阜県「下呂温泉」。アルカリ性単純温泉（pH9.2）の源泉は、まるで天然の美容液のようにとろりとして滑らかで、湯船に浸かった瞬間に肌がつるつるすべすべになることから「美肌の湯」として全国の女性や温泉ファンを魅了し続けています。そして秋の下呂・飛騨高山を訪れる最大の歓びが、この地が誇る最高峰ブランド和牛「飛騨牛」の美食体験。きめ細やかな霜降りと上品な脂の甘みが特徴のA5ランク飛騨牛を、炭火焼きステーキ、濃厚な割り下で味わうすき焼き、または香ばしい朴葉味噌焼きで味わう贅沢は格別です。百帖空間の畳風呂やホワイトイオンバスなど多彩な湯殿を誇る名門「小川屋」、飛騨川のせせらぎを望む展望露天風呂とお部屋食で飛騨牛を堪能できる「冨岳」、そして下呂でも希少な源泉かけ流し100％を貫く老舗の湯宿「菊半旅館」。秋の高山祭やせせらぎ街道の冬の温泉情緒ドライブとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して実質自己負担2,000円で賢く予約し、至高の飛騨温泉ステイを満喫しましょう。
+            草津・有馬と並び「日本三名泉」と称えられ、室町時代の僧・万里集九や江戸時代の儒学者・林羅山もその効能を絶賛した岐阜県「下呂温泉」。アルカリ性単純温泉（pH9.2）の源泉は、まるで天然の美容液のようにとろりとして滑らかで、湯船に浸かった瞬間に肌がつるつるすべすべになることから「美肌の湯」として全国の女性や温泉ファンを魅了し続けています。そして冬の下呂・飛騨高山を訪れる最大の歓びが、この地が誇る最高峰ブランド和牛「飛騨牛」の美食体験。きめ細やかな霜降りと上品な脂の甘みが特徴のA5ランク飛騨牛を、炭火焼きステーキ、濃厚な割り下で味わうすき焼き、または香ばしい朴葉味噌焼きで味わう贅沢は格別です。百帖空間の畳風呂やホワイトイオンバスなど多彩な湯殿を誇る名門「小川屋」、飛騨川のせせらぎを望む展望露天風呂とお部屋食で飛騨牛を堪能できる「冨岳」、そして下呂でも希少な源泉かけ流し100％を貫く老舗の湯宿「菊半旅館」。冬の高山祭やせせらぎ街道の冬の温泉情緒ドライブとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して実質自己負担2,000円で賢く予約し、至高の飛騨温泉ステイを満喫しましょう。
           </p>
         </section>
 
@@ -198,7 +198,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      飛騨川の畔に佇み、名物「畳風呂」をはじめとする多彩な温浴施設で全国に知られる下呂温泉屈指の人気宿。滑りにくく足元が温かい畳敷きの大浴場や、人工炭酸泉風呂、ホワイトイオンバスなど多彩な湯殿で下呂の美肌湯を堪能できます。夕食にはA5ランク飛騨牛の陶板焼きやしゃぶしゃぶ、飛騨の秋の味覚を盛り込んだ本格会席料理を提供。リニューアルされた和モダン客室や温泉付き客室も充実しており、あらゆる旅行者におすすめです。
+                      飛騨川の畔に佇み、名物「畳風呂」をはじめとする多彩な温浴施設で全国に知られる下呂温泉屈指の人気宿。滑りにくく足元が温かい畳敷きの大浴場や、人工炭酸泉風呂、ホワイトイオンバスなど多彩な湯殿で下呂の美肌湯を堪能できます。夕食にはA5ランク飛騨牛の陶板焼きやしゃぶしゃぶ、飛騨の冬の味覚を盛り込んだ本格会席料理を提供。リニューアルされた和モダン客室や温泉付き客室も充実しており、あらゆる旅行者におすすめです。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 楽天トラベルアワード金賞受賞！東海最大級100帖空間畳風呂と朝ごはん2年連続日本一受賞の宿</div>
@@ -435,7 +435,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「日本三名泉のとろとろ美肌湯＆とろける飛騨牛（下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「日本三名泉のとろとろ美肌湯＆とろける飛騨牛（下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -564,7 +564,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜"} url={"https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/"} />
+        <ShareButtons title={"日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山冬の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜"} url={"https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}

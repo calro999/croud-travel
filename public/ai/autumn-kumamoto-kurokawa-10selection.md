@@ -1,5 +1,5 @@
 ---
-title: "黒川温泉【秋・紅葉】おすすめ10選！温泉と美食プラン"
+title: "黒川温泉【秋・雪景色】おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kumamoto-kurokawa-10selection/"
 hotel_name: "黒川温泉おすすめ温泉宿10選"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 295
 last_modified: "2026-07-06"
 ---
 
-# 黒川温泉【秋・紅葉】おすすめ10選！温泉と美食プラン
+# 黒川温泉【秋・雪景色】おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kumamoto-kurokawa-10selection/
 - **宿泊施設・特集名**: 黒川温泉おすすめ温泉宿10選

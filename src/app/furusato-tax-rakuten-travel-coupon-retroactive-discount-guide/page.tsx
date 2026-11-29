@@ -255,7 +255,122 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
           title={metadata.title}
           url="https://croud-travel.pages.dev/furusato-tax-rakuten-travel-coupon-retroactive-discount-guide/"
         />
-      </main>
+      
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>📱</span>
+            <span>「あとから割引」適用時のトラブル防止チェックリスト＆返金スケジュールの実態</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            すでに楽天トラベルで成立している予約に対して、後からふるさと納税クーポンを適用する「あとから割引（既存予約への適用）」は非常に便利ですが、一部の決済方法やタイミングによってはエラーとなるケースがあります。適用前に必ず以下の要件を確認してください。
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm border-collapse border border-stone-200">
+              <thead>
+                <tr className="bg-amber-50">
+                  <th className="border border-stone-200 p-2 text-left font-bold">項目</th>
+                  <th className="border border-stone-200 p-2 text-left font-bold">適用可能（○）の条件</th>
+                  <th className="border border-stone-200 p-2 text-left font-bold">適用不可（×）の注意点</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-stone-200 p-2 font-bold">決済方法</td>
+                  <td className="border border-stone-200 p-2">オンラインカード決済 / 現地決済（対応プラン）</td>
+                  <td className="border border-stone-200 p-2">一部の法人決済、コンビニ決済などの即時確定枠</td>
+                </tr>
+                <tr className="bg-stone-50">
+                  <td className="border border-stone-200 p-2 font-bold">適用期限</td>
+                  <td className="border border-stone-200 p-2">チェックイン日前日の23:59まで</td>
+                  <td className="border border-stone-200 p-2 font-bold text-rose-600">チェックイン日当日（0:00以降）はシステム上変更不可</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-200 p-2 font-bold">自治体の一致</td>
+                  <td className="border border-stone-200 p-2">予約先宿の所在地と寄付先自治体が完全一致</td>
+                  <td className="border border-stone-200 p-2">隣接自治体の宿には適用不可（例：箱根町の宿に小田原市クーポン）</td>
+                </tr>
+                <tr className="bg-stone-50">
+                  <td className="border border-stone-200 p-2 font-bold">クーポン併用</td>
+                  <td className="border border-stone-200 p-2">楽天スーパーSALE、5と0のつく日、宿独自クーポン</td>
+                  <td className="border border-stone-200 p-2">他のふるさと納税クーポンの重複（1予約1自治体1枚まで）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="bg-amber-50/50 p-4 rounded-xl border border-amber-200 text-sm text-stone-700 leading-relaxed mb-4">
+            <h3 className="font-bold text-amber-950 mb-1">クレジットカード決済の場合の返金タイミング</h3>
+            <p>
+              オンラインカード決済済みの予約にあとから割引を適用した場合、元の決済金額からクーポン割引額を差し引いた差額で再オーソリ（再決済）が行われます。カード会社によっては一度全額引き落とされた後、翌月または翌々月の明細でクーポン分がマイナス返金される場合があります。
+            </p>
+          </div>
+          <p className="text-stone-700 leading-relaxed text-sm">
+            「予約は先に確保しておきたいが、年末のボーナス額や控除限度額が確定するまで寄付を待ちたい」というケースにおいて、あとから割引は最大の武器となります。
+          </p>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>❓</span>
+            <span>「あとから割引」に関するよくあるトラブルと解決QAまとめ</span>
+          </h2>
+          <div className="space-y-4 text-stone-700 text-sm leading-relaxed mb-4">
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">Q. あとから割引ボタンが表示されません。なぜですか？</h3>
+              <p>
+                A. チェックイン日当日を過ぎている場合、あるいは予約した宿の自治体と獲得したクーポンの自治体が異なっている可能性があります。また、すでに満額割引が適用されているプランなど、一部の特殊プランではあとから割引が利用できない場合があります。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
+              <h3 className="font-bold text-stone-900 mb-1">Q. 楽天ポイントを使って支払った予約にも適用できますか？</h3>
+              <p>
+                A. はい、適用可能です。クーポン適用後にポイント利用分の余剰が発生した場合は、利用ポイントが自動的に口座へ返還されます。
+              </p>
+            </div>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>🔍</span>
+            <span>「あとから割引」を成功させるためのマイページ操作画面完全ガイド</span>
+          </h2>
+          <p className="text-stone-700 leading-relaxed mb-4">
+            楽天トラベルの「個人ページ（予約確認・変更）」からあとから割引を適用する具体的な操作手順を分かりやすく図解解説します。
+          </p>
+          <div className="space-y-3 text-stone-700 text-sm leading-relaxed mb-4">
+            <p>
+              1. <strong>楽天トラベルにログイン：</strong> 予約時に使用した楽天IDでログインし、トップページ右上の「個人ページ（予約の確認・変更）」をクリックします。<br/>
+              2. <strong>現在の予約一覧を開く：</strong> 対象の宿泊予約の詳細画面を表示し、「クーポンの利用条件を変更する」または「あとから割引を適用する」ボタンが表示されているかを確認します。<br/>
+              3. <strong>獲得済みクーポンの選択：</strong> 自治体から付与された楽天トラベルふるさと納税クーポンを選択し、割引額が再計算された合計金額を確認します。<br/>
+              4. <strong>変更手続きの完了：</strong> 変更確認画面で「変更を確定する」ボタンを押すと、登録メールアドレス宛に「予約内容変更完了メール」が即座に配信されます。
+            </p>
+          </div>
+        </section>
+
+
+        <section className="mb-12 bg-white rounded-2xl p-6 md:p-8 border border-stone-200 shadow-sm">
+          <h2 className="text-2xl font-bold text-stone-900 mb-4 pb-2 border-b border-amber-200 flex items-center gap-2">
+            <span>💡</span>
+            <span>「あとから割引」を駆使した人気温泉旅館の最安値予約テクニック</span>
+          </h2>
+          <div className="space-y-4 text-stone-700 leading-relaxed text-sm">
+            <p>
+              ハイシーズン（年末年始、ゴールデンウィーク、お盆、紅葉・桜の特異日）の人気宿は、宿泊日の数ヶ月前から予約枠が埋まってしまいます。ふるさと納税クーポンの寄付手続きを行ってから空室を探していては、希望の客室がすでに満室となっているケースが珍しくありません。
+            </p>
+            <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
+              <p><strong>ステップ1（空室の早期確保）：</strong> まずはキャンセル料無料プランで、希望の宿・希望の日程・お気に入りの客室（露天風呂付き客室など）を通常予約で押さえます。</p>
+              <p><strong>ステップ2（ポイントUP日での寄付）：</strong> 楽天の「お買い物マラソン」や「5と0のつく日」に合わせて、その宿がある自治体へふるさと納税を寄付。最大数千〜1万ポイント超の楽天ポイントを大量獲得します。</p>
+              <p><strong>ステップ3（あとから割引のワンクリック実行）：</strong> クーポンが付与されたら、マイページから先ほどの予約にクーポンを適用。宿泊代金が即座に30%割り引かれます。</p>
+            </div>
+            <p>
+              この「予約先行・あとから寄付割引」の戦略をとることで、人気宿の争奪戦に100%勝利しつつ、ふるさと納税の控除メリットとポイント還元の三重取りを完全に達成することが可能です。
+            </p>
+          </div>
+        </section>
+
+</main>
 
       <FloatingMobileCTA
         affiliateUrl={AFFILIATE_FURUSATO_URL}

@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】阿蘇・大観峰の黄金ススキ大草原＆秋の雲海パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本',
+  title: '【12/31締切】阿蘇・大観峰の黄金ススキ大草原＆冬の雲海・雪景色パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本',
   description: '10月〜11月にカルデラ外輪山一面が黄金色に輝く「熊本・阿蘇大観峰＆ミルクロード」。早朝の幻想的な阿蘇カルデラ雲海と草千里ヶ浜の秋景色、文豪たちに愛された「阿蘇内牧温泉 大観荘」「蘇山郷」「親和苑」で自家源泉掛け流し露天風呂と阿蘇名物・肥後あか牛丼・すき焼きステーキを堪能。',
-  keywords: ["阿蘇", "大観峰の黄金ススキ大草原", "秋の雲海パノラマ！阿蘇内牧温泉", "あか牛会席宿×ふるさと納税", "2026年末・冬休み対応", "熊本", "温泉宿"],
+  keywords: ["阿蘇", "大観峰の黄金ススキ大草原", "冬の雲海・雪景色パノラマ！阿蘇内牧温泉", "あか牛会席宿×ふるさと納税", "2026年末・冬休み対応", "熊本", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/"
   },
   openGraph: {
-    title: '【12/31締切】阿蘇・大観峰の黄金ススキ大草原＆秋の雲海パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本',
+    title: '【12/31締切】阿蘇・大観峰の黄金ススキ大草原＆冬の雲海・雪景色パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本',
     description: '10月〜11月にカルデラ外輪山一面が黄金色に輝く「熊本・阿蘇大観峰＆ミルクロード」。早朝の幻想的な阿蘇カルデラ雲海と草千里ヶ浜の秋景色、文豪たちに愛された「阿蘇内牧温泉 大観荘」「蘇山郷」「親和苑」で自家源泉掛け流し露天風呂と阿蘇名物・肥後あか牛丼・すき焼きステーキを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/',
     siteName: '旅宿クラウド',
@@ -73,7 +73,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "阿蘇・大観峰の黄金ススキ大草原＆秋の雲海パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本",
+    "headline": "阿蘇・大観峰の黄金ススキ大草原＆冬の雲海・雪景色パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本",
     "description": "10月〜11月にカルデラ外輪山一面が黄金色に輝く「熊本・阿蘇大観峰＆ミルクロード」。早朝の幻想的な阿蘇カルデラ雲海と草千里ヶ浜の秋景色、文豪たちに愛された「阿蘇内牧温泉 大観荘」「蘇山郷」「親和苑」で自家源泉掛け流し露天風呂と阿蘇名物・肥後あか牛丼・すき焼きステーキを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/",
     "publisher": {
@@ -87,7 +87,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "阿蘇・大観峰の黄金ススキ大草原＆秋の雲海パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本", "item": "https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "阿蘇・大観峰の黄金ススキ大草原＆冬の雲海・雪景色パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本", "item": "https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/" }
     ]
   };
 
@@ -116,14 +116,14 @@ export default function FeatureArticlePage() {
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】阿蘇・大観峰の黄金ススキ大草原＆秋の雲海パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】阿蘇・大観峰の黄金ススキ大草原＆冬の雲海・雪景色パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本</h1>
           <p className="text-sm md:text-lg text-stone-200 max-w-3xl mx-auto leading-relaxed">
             秋風に波打つ大観峰の黄金ススキと阿蘇雲海、内牧温泉の恵みと極上あか牛ステーキ。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"阿蘇・大観峰の黄金ススキ大草原＆秋の雲海パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/"} />
+        <ShareButtons title={"阿蘇・大観峰の黄金ススキ大草原＆冬の雲海・雪景色パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -131,9 +131,9 @@ export default function FeatureArticlePage() {
         <article className="lg:col-span-2 space-y-10">
           {/* エリア概要セクション */}
           <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200/80">
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900 mb-4 pb-3 border-b border-stone-200 flex items-center gap-3">秋の風情と旬の味覚を堪能する特別な旅</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900 mb-4 pb-3 border-b border-stone-200 flex items-center gap-3">冬の風情と旬の味覚を堪能する特別な旅</h2>
             <p className="text-stone-700 leading-relaxed text-sm md:text-base mb-6">
-              世界最大級のカルデラを誇る熊本県・阿蘇。秋には外輪山最高峰の「大観峰」やミルクロード沿い一面にススキの大草原が広がり、夕陽に照らされて黄金色に輝く景観は圧巻。寒暖差の大きい秋の早朝にはカルデラを埋め尽くす神秘的な雲海が出現します。夏目漱石や与謝野鉄幹・晶子夫妻も訪れた内牧温泉で豊富な源泉に浸かり、赤身肉の旨味が凝縮した「あか牛」の極上会席を満喫できます。
+              世界最大級のカルデラを誇る熊本県・阿蘇。秋には外輪山最高峰の「大観峰」やミルクロード沿い一面にススキの大草原が広がり、夕陽に照らされて黄金色に輝く景観は圧巻。寒暖差の大きい冬の早朝にはカルデラを埋め尽くす神秘的な雲海が出現します。夏目漱石や与謝野鉄幹・晶子夫妻も訪れた内牧温泉で豊富な源泉に浸かり、赤身肉の旨味が凝縮した「あか牛」の極上会席を満喫できます。
             </p>
             <div className="bg-amber-50/80 rounded-xl p-5 border border-amber-200/80">
               <h3 className="font-bold text-amber-950 text-sm md:text-base mb-2 flex items-center gap-2">年末〜冬休み・来春の旅を満喫する3大ポイント</h3>
@@ -167,7 +167,7 @@ export default function FeatureArticlePage() {
             </div>
 
             <p className="text-stone-700 text-sm md:text-base leading-relaxed mb-6">
-              {HOTEL_DATA.aso_uchinomaki_yumeoi.special}。秋の彩りに包まれる極上のロケーションで、日頃の喧騒を忘れ心身を解きほぐす至福の滞在が楽しめます。旬の地元食材をふんだんに使った豪華なお料理とともに、贅沢なひとときを過ごせます。
+              {HOTEL_DATA.aso_uchinomaki_yumeoi.special}。冬の彩りに包まれる極上のロケーションで、日頃の喧騒を忘れ心身を解きほぐす至福の滞在が楽しめます。旬の地元食材をふんだんに使った豪華なお料理とともに、贅沢なひとときを過ごせます。
             </p>
 
             <div className="bg-stone-50 rounded-xl p-4 text-xs md:text-sm text-stone-600 space-y-2 mb-6 border border-stone-200">
@@ -228,7 +228,7 @@ export default function FeatureArticlePage() {
             </div>
 
             <p className="text-stone-700 text-sm md:text-base leading-relaxed mb-6">
-              {HOTEL_DATA.aso_uchinomaki_sansui.special}。清らかな空気と美しい自然の景観に囲まれ、旅情あふれる温泉と自慢の料理を堪能できます。秋の心地よい夜長を過ごすのにぴったりの癒しの空間です。
+              {HOTEL_DATA.aso_uchinomaki_sansui.special}。清らかな空気と美しい自然の景観に囲まれ、旅情あふれる温泉と自慢の料理を堪能できます。冬の心地よい夜長を過ごすのにぴったりの癒しの空間です。
             </p>
 
             <div className="bg-stone-50 rounded-xl p-4 text-xs md:text-sm text-stone-600 space-y-2 mb-6 border border-stone-200">
@@ -289,7 +289,7 @@ export default function FeatureArticlePage() {
             </div>
 
             <p className="text-stone-700 text-sm md:text-base leading-relaxed mb-6">
-              {HOTEL_DATA.aso_uchinomaki_hoshino.special}。旅の目的に合わせて快適に過ごせる温かなおもてなしと充実の設備が魅力。観光や散策の拠点として最適で、心地よい秋の滞在を叶えてくれます。
+              {HOTEL_DATA.aso_uchinomaki_hoshino.special}。旅の目的に合わせて快適に過ごせる温かなおもてなしと充実の設備が魅力。観光や散策の拠点として最適で、心地よい冬の滞在を叶えてくれます。
             </p>
 
             <div className="bg-stone-50 rounded-xl p-4 text-xs md:text-sm text-stone-600 space-y-2 mb-6 border border-stone-200">
@@ -439,7 +439,7 @@ export default function FeatureArticlePage() {
 
             <hr className="my-5 border-stone-200" />
 
-            <h4 className="font-bold text-stone-900 text-xs mb-3">関連する秋の特集</h4>
+            <h4 className="font-bold text-stone-900 text-xs mb-3">関連する冬の特集</h4>
             <ul className="space-y-2 text-xs text-stone-600">
               <li>
                 <Link href="/furusato-tax-jozankei-hoheikyo-autumn-leaves-stay/" className="hover:text-amber-700 hover:underline block py-1">
@@ -593,7 +593,7 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"阿蘇・大観峰の黄金ススキ大草原＆秋の雲海パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/"} />
+        <ShareButtons title={"阿蘇・大観峰の黄金ススキ大草原＆冬の雲海・雪景色パノラマ！阿蘇内牧温泉・あか牛会席宿×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-aso-daikanbo-susuki-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-aso-daikanbo-susuki-autumn-stay" />
 </div>
