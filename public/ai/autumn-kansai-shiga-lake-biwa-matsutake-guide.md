@@ -1,5 +1,5 @@
 ---
-title: "【滋賀】おごと温泉 びわ湖花街道宿泊ガイド！客室・料理・予約のコツ"
+title: "【大津・おごと温泉】【滋賀】おごと温泉 びわ湖花街道宿泊ガイド！客室・料理・予約のコツ"
 url: "https://croud-travel.pages.dev/posts/autumn-kansai-shiga-lake-biwa-matsutake-guide/"
 hotel_name: "おごと温泉 びわ湖花街道"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 695
 last_modified: "2026-05-14"
 ---
 
-# 【滋賀】おごと温泉 びわ湖花街道宿泊ガイド！客室・料理・予約のコツ
+# 【大津・おごと温泉】【滋賀】おごと温泉 びわ湖花街道宿泊ガイド！客室・料理・予約のコツ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kansai-shiga-lake-biwa-matsutake-guide/
 - **宿泊施設・特集名**: おごと温泉 びわ湖花街道

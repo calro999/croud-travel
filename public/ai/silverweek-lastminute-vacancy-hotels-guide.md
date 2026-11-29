@@ -1,5 +1,5 @@
 ---
-title: "全国厳選の年末年始おすすめ宿！温泉と客室を楽しむ厳選プラン"
+title: "冬休み・年末年始直前予約・今から泊まれる穴場名宿セレクション｜全国厳選の年末年始おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/silverweek-lastminute-vacancy-hotels-guide/"
 hotel_name: "冬休み・年末年始直前予約・今から泊まれる穴場名宿セレクション"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 7117
 last_modified: "2026-11-20"
 ---
 
-# 全国厳選の年末年始おすすめ宿！温泉と客室を楽しむ厳選プラン
+# 冬休み・年末年始直前予約・今から泊まれる穴場名宿セレクション｜全国厳選の年末年始おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/silverweek-lastminute-vacancy-hotels-guide/
 - **宿泊施設・特集名**: 冬休み・年末年始直前予約・今から泊まれる穴場名宿セレクション

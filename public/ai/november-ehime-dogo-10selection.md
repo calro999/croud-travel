@@ -1,5 +1,5 @@
 ---
-title: "道後温泉おすすめ10選！温泉と美食プラン"
+title: "道後温泉【11月】おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/november-ehime-dogo-10selection/"
 hotel_name: "道後温泉おすすめ温泉宿10選"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 2040
 last_modified: "2026-10-24"
 ---
 
-# 道後温泉おすすめ10選！温泉と美食プラン
+# 道後温泉【11月】おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-ehime-dogo-10selection/
 - **宿泊施設・特集名**: 道後温泉おすすめ温泉宿10選

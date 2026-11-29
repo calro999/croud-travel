@@ -1,5 +1,5 @@
 ---
-title: "【神奈川】箱根湯本温泉の温泉ガイド！源泉かけ流し・露天風呂"
+title: "箱根湯本温泉 ホテル河鹿荘｜【神奈川】箱根湯本温泉の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/hakone-kajikaso-guide/"
 hotel_name: "箱根湯本温泉 ホテル河鹿荘＜神奈川県＞"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 616
 last_modified: "2026-09-24"
 ---
 
-# 【神奈川】箱根湯本温泉の温泉ガイド！源泉かけ流し・露天風呂
+# 箱根湯本温泉 ホテル河鹿荘｜【神奈川】箱根湯本温泉の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-kajikaso-guide/
 - **宿泊施設・特集名**: 箱根湯本温泉 ホテル河鹿荘＜神奈川県＞

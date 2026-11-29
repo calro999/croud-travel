@@ -1,5 +1,5 @@
 ---
-title: "【愛媛】ＣＡＮＤＥＯの宿泊ガイド＆滞在情報"
+title: "【その2】ＣＡＮＤＥＯ ＨＯＴＥＬＳ｜【愛媛】ＣＡＮＤＥＯの宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/shimanami-kaido-imabari-onsen-hotels-guide/"
 hotel_name: "ＣＡＮＤＥＯ ＨＯＴＥＬＳ（カンデオホテルズ）松山大街道"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 2424
 last_modified: "2026-08-11"
 ---
 
-# 【愛媛】ＣＡＮＤＥＯの宿泊ガイド＆滞在情報
+# 【その2】ＣＡＮＤＥＯ ＨＯＴＥＬＳ｜【愛媛】ＣＡＮＤＥＯの宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/shimanami-kaido-imabari-onsen-hotels-guide/
 - **宿泊施設・特集名**: ＣＡＮＤＥＯ ＨＯＴＥＬＳ（カンデオホテルズ）松山大街道

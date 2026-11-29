@@ -1,5 +1,5 @@
 ---
-title: "飛騨高山おすすめ10選！温泉と美食プラン"
+title: "【プラン1】【1月】飛騨高山おすすめ温泉宿10選｜飛騨高山おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/january-gifu-takayama-10selection/"
 hotel_name: "飛騨高山おすすめ温泉宿10選"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 1392
 last_modified: "2026-11-20"
 ---
 
-# 飛騨高山おすすめ10選！温泉と美食プラン
+# 【プラン1】【1月】飛騨高山おすすめ温泉宿10選｜飛騨高山おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-gifu-takayama-10selection/
 - **宿泊施設・特集名**: 飛騨高山おすすめ温泉宿10選

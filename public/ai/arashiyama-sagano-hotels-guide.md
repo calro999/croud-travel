@@ -1,5 +1,5 @@
 ---
-title: "嵐山・嵯峨野おすすめ10選！温泉と美食プラン"
+title: "嵐山・嵯峨野おすすめホテル・旅館10選｜嵐山・嵯峨野おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/arashiyama-sagano-hotels-guide/"
 hotel_name: "嵐山・嵯峨野おすすめホテル・旅館10選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 170
 last_modified: "2026-06-29"
 ---
 
-# 嵐山・嵯峨野おすすめ10選！温泉と美食プラン
+# 嵐山・嵯峨野おすすめホテル・旅館10選｜嵐山・嵯峨野おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/arashiyama-sagano-hotels-guide/
 - **宿泊施設・特集名**: 嵐山・嵯峨野おすすめホテル・旅館10選

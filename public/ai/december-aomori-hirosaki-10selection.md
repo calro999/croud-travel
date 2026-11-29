@@ -1,5 +1,5 @@
 ---
-title: "弘前おすすめ10選！温泉と美食プラン"
+title: "【12月】弘前おすすめ温泉宿10選｜弘前おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/december-aomori-hirosaki-10selection/"
 hotel_name: "弘前おすすめ温泉宿10選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 33
 last_modified: "2026-11-20"
 ---
 
-# 弘前おすすめ10選！温泉と美食プラン
+# 【12月】弘前おすすめ温泉宿10選｜弘前おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-aomori-hirosaki-10selection/
 - **宿泊施設・特集名**: 弘前おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "宮古島・石垣島おすすめ10選！温泉と美食プラン"
+title: "宮古島・石垣島・八重山諸島おすすめ宿10選｜宮古島・石垣島おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/miyakojima-ishigakijima-yaeyama-hotels-guide/"
 hotel_name: "宮古島・石垣島・八重山諸島おすすめ宿10選"
 prefecture: "沖縄県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-15"
 ---
 
-# 宮古島・石垣島おすすめ10選！温泉と美食プラン
+# 宮古島・石垣島・八重山諸島おすすめ宿10選｜宮古島・石垣島おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/miyakojima-ishigakijima-yaeyama-hotels-guide/
 - **宿泊施設・特集名**: 宮古島・石垣島・八重山諸島おすすめ宿10選

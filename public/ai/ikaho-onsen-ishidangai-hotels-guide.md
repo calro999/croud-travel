@@ -1,5 +1,5 @@
 ---
-title: "伊香保温泉おすすめ10選！温泉と美食プラン"
+title: "伊香保温泉おすすめ宿10選｜伊香保温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/ikaho-onsen-ishidangai-hotels-guide/"
 hotel_name: "伊香保温泉おすすめ宿10選"
 prefecture: "群馬県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-14"
 ---
 
-# 伊香保温泉おすすめ10選！温泉と美食プラン
+# 伊香保温泉おすすめ宿10選｜伊香保温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ikaho-onsen-ishidangai-hotels-guide/
 - **宿泊施設・特集名**: 伊香保温泉おすすめ宿10選

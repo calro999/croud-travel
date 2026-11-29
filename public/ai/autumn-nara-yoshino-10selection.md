@@ -1,5 +1,5 @@
 ---
-title: "吉野山・洞川温泉おすすめ10選！温泉と美食プラン"
+title: "吉野山・洞川温泉おすすめ温泉宿10選｜吉野山・洞川温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nara-yoshino-10selection/"
 hotel_name: "吉野山・洞川温泉おすすめ温泉宿10選"
 prefecture: "奈良県"
@@ -10,7 +10,7 @@ review_count: 185
 last_modified: "2026-10-01"
 ---
 
-# 吉野山・洞川温泉おすすめ10選！温泉と美食プラン
+# 吉野山・洞川温泉おすすめ温泉宿10選｜吉野山・洞川温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nara-yoshino-10selection/
 - **宿泊施設・特集名**: 吉野山・洞川温泉おすすめ温泉宿10選

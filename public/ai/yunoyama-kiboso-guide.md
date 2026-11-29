@@ -1,5 +1,5 @@
 ---
-title: "【三重・三重郡】湯の山温泉 希望荘の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート"
+title: "【三重・三重郡】湯の山温泉 希望荘の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート（yunoyama-kiboso）"
 url: "https://croud-travel.pages.dev/posts/yunoyama-kiboso-guide/"
 hotel_name: "湯の山温泉 希望荘"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 581
 last_modified: "2026-02-09"
 ---
 
-# 【三重・三重郡】湯の山温泉 希望荘の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート
+# 【三重・三重郡】湯の山温泉 希望荘の口コミ評価＆滞在ガイド｜客室設備・お風呂・周辺観光ルート（yunoyama-kiboso）
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-kiboso-guide/
 - **宿泊施設・特集名**: 湯の山温泉 希望荘

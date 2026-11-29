@@ -1,5 +1,5 @@
 ---
-title: "八ヶ岳・清里おすすめ10選！温泉と美食プラン"
+title: "八ヶ岳・清里おすすめ宿10選｜八ヶ岳・清里おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/yatsugatake-kiyosato-kobuchisawa-hotels-guide/"
 hotel_name: "八ヶ岳・清里おすすめ宿10選"
 prefecture: "山梨県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-27"
 ---
 
-# 八ヶ岳・清里おすすめ10選！温泉と美食プラン
+# 八ヶ岳・清里おすすめ宿10選｜八ヶ岳・清里おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yatsugatake-kiyosato-kobuchisawa-hotels-guide/
 - **宿泊施設・特集名**: 八ヶ岳・清里おすすめ宿10選

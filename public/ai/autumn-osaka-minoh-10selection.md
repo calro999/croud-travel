@@ -1,5 +1,5 @@
 ---
-title: "箕面・能勢おすすめ10選！温泉と美食プラン"
+title: "【プラン2】【秋旬】箕面・能勢おすすめ温泉宿10選｜箕面・能勢おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-osaka-minoh-10selection/"
 hotel_name: "箕面・能勢おすすめ温泉宿10選"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 1234
 last_modified: "2026-06-06"
 ---
 
-# 箕面・能勢おすすめ10選！温泉と美食プラン
+# 【プラン2】【秋旬】箕面・能勢おすすめ温泉宿10選｜箕面・能勢おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-osaka-minoh-10selection/
 - **宿泊施設・特集名**: 箕面・能勢おすすめ温泉宿10選

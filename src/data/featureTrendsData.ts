@@ -7,205 +7,205 @@ export interface TrendTopicItem {
 
 export const FEATURE_TREND_TOPICS: TrendTopicItem[] = [
   {
-    slug: 'newyear-onsen-reservation-crowd-avoidance-guide',
+    slug: 'posts/newyear-onsen-reservation-crowd-avoidance-guide',
     title: "【年末年始の温泉旅行2026-2027】予約のポイントと混雑回避！初湯・年越し会席が自慢のおすすめ名門温泉宿5選",
     desc: "年末年始の温泉旅行完全攻略ガイド！予約の激戦を制するタイミング、高速渋滞や雪道リスクを回避するスマートな交通手段、初詣や正月特別会席が楽しめる草津・有馬・箱根・道後などの厳選名門温泉旅館5選を徹底解説。",
     badge: '🎍 年末年始温泉'
   },
   {
-    slug: 'winter-yukimi-onsen-illumination-guide',
+    slug: 'posts/winter-yukimi-onsen-illumination-guide',
     title: "【冬の国内旅行2026-2027】雪見温泉とイルミネーションの楽しみ方！絶景露天＆光の祭典おすすめ名宿5選",
     desc: "冬の国内旅行完全ガイド！銀世界に抱かれる雪見露天風呂の魅力と見頃時期、澄んだ夜空にきらめく全国イルミネーションスポット、定山渓・銀山・長良川・会津などの楽天トラベル高評価温泉旅館・リゾートホテル5選を徹底解説。",
     badge: '❄️ 冬の雪見温泉'
   },
   {
-    slug: 'asakusa-day-trip-onsen-bathhouse-guide',
+    slug: 'posts/asakusa-day-trip-onsen-bathhouse-guide',
     title: "【浅草 温泉旅行2026-2027】浅草周辺の日帰り温泉・天然温泉付きホテル＆入浴施設ガイド！名物黒湯とサウナ厳選5選",
     desc: "浅草の温泉旅行・日帰り温泉完全ガイド！「浅草 温泉」「浅草温泉旅行」で人気の名物黒湯天然温泉、全館畳敷きの御宿野乃浅草別邸、浅草ビューホテルアネックス六区など、観光やサウナを満喫できるおすすめホテル＆入浴施設を徹底比較。",
     badge: '♨️ 浅草温泉'
   },
   {
-    slug: 'hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide',
+    slug: 'posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide',
     title: "【2027年春・全国花見旅行完全攻略】満開桜前線カレンダー＆10大エリア厳選名宿ハブガイド！人混みを避けて特等席で桜を愛でる旅",
     desc: "2027年春の花見シーズンに向けた全国総合親ハブ！桜前線カレンダーや混雑・渋滞回避の鉄則、東京・京都・富士・東北・北海道など10大エリア特化ガイドへの網羅的リンクと厳選フラッグシップ宿10選を総力特集。",
     badge: '🌸 2027花見総合親ハブ'
   },
   {
-    slug: 'hanami-2027-tokyo-megurogawa-chidorigafuchi-sakura-view-hotels-guide',
+    slug: 'posts/hanami-2027-tokyo-megurogawa-chidorigafuchi-sakura-view-hotels-guide',
     title: "【2027年春・東京花見宿の早期予約】目黒川・千鳥ヶ淵・日本庭園の桜を部屋から＆徒歩で独占する都内厳選ホテル5選",
     desc: "2027年の東京桜シーズン（3月下旬〜4月上旬）に備える早期予約ガイド。千鳥ヶ淵・目黒川・隅田公園の混雑を回避し、ホテルニューオータニやザ・プリンス さくらタワー東京の桜ビュー客室を押さえる部屋選びの鉄則を徹底解説。",
     badge: '2027年春・東京花見'
   },
   {
-    slug: 'hanami-2027-kyoto-arashiyama-higashiyama-maruyama-sakura-hotels-guide',
+    slug: 'posts/hanami-2027-kyoto-arashiyama-higashiyama-maruyama-sakura-hotels-guide',
     title: "【2027年春・京都花見宿の早期予約】嵐山渡月橋・蹴上・円山公園へ朝6時散歩！市バス渋滞を回避する京都厳選宿5選",
     desc: "春の京都は市バスが乗れずタクシーも捕まらない大混雑。2027年桜シーズンは蹴上・東山と嵐山の地下鉄＆私鉄駅近・名所徒歩5分以内の宿を11〜1月に押さえ、朝6時の無人桜を独占する攻略法と厳選5宿を紹介。",
     badge: '2027年春・京都花見'
   },
   {
-    slug: 'hanami-2027-kanagawa-hakone-kamakura-odawara-sakura-onsen-hotels-guide',
+    slug: 'posts/hanami-2027-kanagawa-hakone-kamakura-odawara-sakura-onsen-hotels-guide',
     title: "【2027年春・神奈川花見温泉】小田原城・鎌倉段葛〜箱根強羅へ「3週間の桜リレー」を狙う海と温泉の厳選宿5選",
     desc: "海側の小田原・鎌倉（3月下旬満開）から標高の高い箱根湯本・強羅・宮城野早川堤（4月中旬満開）まで、標高差で桜を約3週間追いかけられる神奈川・箱根の早期予約ガイド。実在5宿の部屋選び＆混雑回避策を解説。",
     badge: '2027年春・箱根鎌倉桜'
   },
   {
-    slug: 'hanami-2027-yamanashi-kawaguchiko-fuji-shizuoka-sakura-onsen-hotels-guide',
+    slug: 'posts/hanami-2027-yamanashi-kawaguchiko-fuji-shizuoka-sakura-onsen-hotels-guide',
     title: "【2027年春・富士河口湖花見宿】富士山×五重塔×桜を攻略！北岸桜並木＆客室露天の河口湖厳選宿5選",
     desc: "世界から予約が殺到する新倉山浅間公園（富士山×忠霊塔×桜）と河口湖さくら祭り。2027年4月上〜中旬のベストシーズンに確実に泊まるため、11月から押さえるべき河口湖の逆さ富士×桜ビュー名宿5選を徹底公開。",
     badge: '2027年春・河口湖桜'
   },
   {
-    slug: 'hanami-2027-tohoku-hirosaki-kakunodate-shiroishi-tsurugajo-sakura-hotels-guide',
+    slug: 'posts/hanami-2027-tohoku-hirosaki-kakunodate-shiroishi-tsurugajo-sakura-hotels-guide',
     title: "【2027年GW前・東北四大桜早期予約】弘前城・角館・会津鶴ヶ城・仙台！ツアーに奪われる前に押さえる厳選宿5選",
     desc: "4月中旬〜GWに満開を迎える青森・弘前公園（花筏）、秋田・角館武家屋敷、福島・会津鶴ヶ城、宮城・一目千本桜。ツアー会社が1年前から枠を買い切る東北花見の宿泊難民を防ぐ厳選5宿と予約ルート戦略。",
     badge: '2027年春・東北四大桜'
   },
   {
-    slug: 'hanami-2027-hokkaido-hakodate-goryokaku-matsumae-sapporo-sakura-hotels-guide',
+    slug: 'posts/hanami-2027-hokkaido-hakodate-goryokaku-matsumae-sapporo-sakura-hotels-guide',
     title: "【2027年GW・北海道花見ホテル】五稜郭1,500本桜＆松前城へ！日本最後の満開桜と湯の川温泉・海鮮朝食5選",
     desc: "本州の桜が終わった4月下旬〜5月GWに満開を迎える北海道（函館五稜郭・松前城・札幌円山公園）。GW航空券・新幹線高騰前の11月〜1月に押さえるべき湯の川温泉・ベイエリア＆定山渓の厳選5宿を公開。",
     badge: '2027年GW・五稜郭桜'
   },
   {
-    slug: 'hanami-2027-hokuriku-koshinetsu-kenrokuen-takato-takada-sakura-hotels-guide',
+    slug: 'posts/hanami-2027-hokuriku-koshinetsu-kenrokuen-takato-takada-sakura-hotels-guide',
     title: "【2027年春・北陸甲信越の絶景桜】金沢兼六園・高遠城址公園・国宝松本城へ！渋滞知らずの春旅厳選宿5選",
     desc: "日本三名園兼六園の観桜期無料開園＆ライトアップ、長野・高遠城址公園・国宝松本城の夜桜。北陸新幹線・中央線の機動力で混雑と渋滞をかわす北陸・信州・新潟の名門ホテル＆温泉宿5選。",
     badge: '2027年春・兼六園高遠'
   },
   {
-    slug: 'hanami-2027-tokai-aichi-nagoya-inuyama-gifu-sakura-onsen-hotels-guide',
+    slug: 'posts/hanami-2027-tokai-aichi-nagoya-inuyama-gifu-sakura-onsen-hotels-guide',
     title: "【2027年春・東海花見宿】名古屋城・国宝犬山城・長良川堤の桜を特等席で！城ビュー＆リバーサイド温泉宿5選",
     desc: "東海エリアの桜の名所（名古屋城・国宝犬山城・長良川堤）。城郭の桜と長良川の温泉名宿を11〜1月に押さえる早期予約ガイド。楽天API最新データによる厳選5宿と混雑回避ルート。",
     badge: '2027年春・犬山長良川'
   },
   {
-    slug: 'hanami-2027-kansai-nara-yoshinoyama-osaka-castle-himeji-sakura-hotels-guide',
+    slug: 'posts/hanami-2027-kansai-nara-yoshinoyama-osaka-castle-himeji-sakura-hotels-guide',
     title: "【2027年春・関西花見の王道】吉野山・大阪城＆大川・世界遺産姫路城！天守ビューと門前名宿を押さえる厳選5選",
     desc: "日本一の桜名所「奈良・吉野山（約3万本のシロヤマザクラ）」、大阪「大阪城公園・造幣局・大川桜並木」、兵庫「世界遺産・姫路城」。大渋滞する吉野山の前泊攻略と大阪・姫路の駅近・桜ビュー厳選5宿を解説。",
     badge: '2027年春・吉野山大阪'
   },
   {
-    slug: 'hanami-2027-west-japan-miyajima-onomichi-dogo-fukuoka-kumamoto-sakura-hotels-guide',
+    slug: 'posts/hanami-2027-west-japan-miyajima-onomichi-dogo-fukuoka-kumamoto-sakura-hotels-guide',
     title: "【2027年春・西日本花見宿】宮島厳島神社・尾道千光寺・道後温泉・福岡城・熊本城！瀬戸内＆九州の名宿5選",
     desc: "海と朱色鳥居の桜が競演する広島・宮島＆尾道千光寺公園、日本最古の湯・道後温泉＆松山城、九州の城郭桜・福岡舞鶴公園＆熊本城。3月下旬の早い開花に合わせて今押さえるべき西日本厳選5宿を解説。",
     badge: '2027年春・西日本花見'
   },
   {
-    slug: 'winter-early-spring-jan-feb-mar-travel-japan-hub-guide',
+    slug: 'posts/winter-early-spring-jan-feb-mar-travel-japan-hub-guide',
     title: "【1月・2月・3月】国内旅行おすすめ完全攻略2027！雪見温泉・ブランド蟹・さっぽろ雪まつり・バレンタイン・河津桜・卒業旅行＆春休み名宿【全国保存版】",
     desc: "2027年1月・2月・3月の国内旅行おすすめ先と厳選名宿を網羅した総合ハブガイド！1月の雪見露天と活カニ・白川郷ライトアップ、2月のさっぽろ雪まつり・バレンタイン温泉・伊豆河津桜、3月の卒業旅行・ホワイトデー・春休み家族旅行・沖縄海開きまで11大テーマ別に徹底解説。",
     badge: '1〜3月総合ハブ'
   },
   {
-    slug: 'february-hokkaido-sapporo-snow-festival-otaru-jozankei-hotels-guide',
+    slug: 'posts/february-hokkaido-sapporo-snow-festival-otaru-jozankei-hotels-guide',
     title: "【2027年2月】さっぽろ雪まつり＆小樽雪あかりの路・定山渓雪見露天完全攻略！大雪像・氷像ライトアップと北海道三大ガニ名宿6選",
     desc: "2027年1月・2月・3月の札幌・小樽・定山渓旅行完全攻略ガイド！さっぽろ雪まつり（大通公園・すすきの会場）や北海道三大ガニ（タラバ・ズワイ・毛ガニ）の見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '2月雪まつり特化'
   },
   {
-    slug: 'january-february-shirakawago-snow-lightup-takayama-okuhida-hotels-guide',
+    slug: 'posts/january-february-shirakawago-snow-lightup-takayama-okuhida-hotels-guide',
     title: "【2027年1月・2月】白川郷・五箇山合掌造り雪景色ライトアップ＆飛騨高山・奥飛騨温泉郷完全攻略！白銀の秘境と雪見露天・A5飛騨牛名宿",
     desc: "2027年1月・2月・3月の白川郷・飛騨高山・奥飛騨温泉郷旅行完全攻略ガイド！世界遺産 白川郷・五箇山合掌造り集落やA5ランク飛騨牛の炭火焼き・朴葉みそ焼きの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿5選を徹底解説。",
     badge: '1〜2月白川郷雪景色'
   },
   {
-    slug: 'january-february-winter-gourmet-crab-fugu-kue-onsen-hotels-guide',
+    slug: 'posts/january-february-winter-gourmet-crab-fugu-kue-onsen-hotels-guide',
     title: "【1月・2月が旬の最高潮】活松葉ガニ・越前ガニ・下関トラフグ・南紀白浜クエ！冬の3大王様グルメと名湯を味わい尽くす美食温泉宿6選",
     desc: "2027年1月・2月・3月の北陸・山陰・淡路・下関・南紀白浜旅行完全攻略ガイド！城崎温泉 七つの外湯めぐりと東尋坊の冬荒波やタグ付き活越前ガニ・松葉ガニフルコース（刺し・炭火焼き・甲羅味噌）の見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '1〜2月極上冬美食'
   },
   {
-    slug: 'february-valentine-date-private-onsen-dinner-luxury-hotels-guide',
+    slug: 'posts/february-valentine-date-private-onsen-dinner-luxury-hotels-guide',
     title: "【2027年2月バレンタイン旅行】カップルで行きたい露天風呂付き客室＆極上ディナーの名宿6選！チョコの代わりに贈る非日常の記念日デート",
     desc: "2027年1月・2月・3月の箱根・東京銀座・熱海・京都・神戸・博多旅行完全攻略ガイド！箱根強羅・芦ノ湖の冬富士絶景と美術館巡りやパティシエ特製バレンタインショコラ＆アフタヌーンティーの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '2月バレンタイン特化'
   },
   {
-    slug: 'february-march-izu-kawazu-sakura-atami-plum-ocean-onsen-hotels-guide',
+    slug: 'posts/february-march-izu-kawazu-sakura-atami-plum-ocean-onsen-hotels-guide',
     title: "【2027年2月・3月】伊豆「河津桜まつり」＆熱海梅園・みなみの桜と菜の花完全攻略！日本一早い満開のお花見と海見え露天・金目鯛名宿",
     desc: "2027年1月・2月・3月の河津・稲取・下田・熱海・伊東旅行完全攻略ガイド！第37回 河津桜まつり（河津川沿い約850本・全体8,000本の桜並木）や稲取産・下田産の特大「地金目鯛の姿煮・しゃぶしゃぶ」の見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿5選を徹底解説。",
     badge: '2〜3月河津桜＆早春'
   },
   {
-    slug: 'february-march-minamiboso-flower-strawberry-ocean-onsen-hotels-guide',
+    slug: 'posts/february-march-minamiboso-flower-strawberry-ocean-onsen-hotels-guide',
     title: "【2027年2月・3月】南房総・鴨川・館山の早春お花摘み＆完熟いちご狩り温泉旅行！菜の花ロードと太平洋一望の海見え露天・房総海鮮名宿6選",
     desc: "2027年1月・2月・3月の鴨川・館山・南房総・勝浦・三浦半島旅行完全攻略ガイド！南房総 白間津のお花畑・千倉の花摘み＆房総フラワーライン菜の花や房総伊勢海老・アワビ・サザエの浜焼き＆地魚豪華舟盛りの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '2〜3月房総花＆苺'
   },
   {
-    slug: 'february-march-plum-blossom-kairakuen-dazaifu-history-onsen-hotels-guide',
+    slug: 'posts/february-march-plum-blossom-kairakuen-dazaifu-history-onsen-hotels-guide',
     title: "【2027年2月・3月】水戸偕楽園の梅まつり・金沢兼六園・太宰府天満宮の飛梅！早春の香り漂う日本名園と名湯・あんこう鍋＆加賀会席の名宿6選",
     desc: "2027年1月・2月・3月の水戸・大洗・金沢・太宰府・伊豆修善寺旅行完全攻略ガイド！水戸偕楽園「水戸の梅まつり」（約100品種3,000本・夜梅祭ライトアップ）や茨城・大洗の本場「あんこう鍋・どぶ汁」（3月までの冬限定味覚）の見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '2〜3月梅まつり＆名園'
   },
   {
-    slug: 'march-whiteday-anniversary-couple-luxury-hotels-spa-guide',
+    slug: 'posts/march-whiteday-anniversary-couple-luxury-hotels-spa-guide',
     title: "【2027年3月ホワイトデー旅行】お返し・春の記念日に泊まりたい憧れラグジュアリーホテル6選！高層夜景・極上スパ・春アフタヌーンティー完全ガイド",
     desc: "2027年1月・2月・3月の東京竹芝・横浜・名古屋・大阪・伊勢志摩・沖縄旅行完全攻略ガイド！東京ベイ・横浜みなとみらいの春夜景とクルーズやいちご＆桜をテーマにした春限定ストロベリー・アフタヌーンティーの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '3月ホワイトデー特化'
   },
   {
-    slug: 'march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide',
+    slug: 'posts/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide',
     title: "【2027年3月・卒業旅行＆学生春休み】国内おすすめ旅行先＆コスパ最強ホテル・温泉宿6選！箱根・熱海・USJ・京都・金沢・博多を遊び尽くす完全攻略",
     desc: "2027年1月・2月・3月の箱根・熱海・大阪USJ・京都・金沢・福岡博多旅行完全攻略ガイド！箱根湯本・熱海銀座のレトロ商店街食べ歩き＆絶景日帰り温泉や熱海プリン・いちごボンボン・箱根の温泉まんじゅう食べ歩きの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '3月卒業旅行・学生旅'
   },
   {
-    slug: 'march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide',
+    slug: 'posts/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide',
     title: "【2027年3月・春休み子連れ家族旅行】キッズ大興奮の温水プール・水族館・いちご狩り＆豪華バイキング温泉宿6選！卒園・進級祝いに最適なファミリー名宿",
     desc: "2027年1月・2月・3月の舞浜・那須・熱海・いわき・長島・別府旅行完全攻略ガイド！東京ディズニーリゾート＆スパリゾートハワイアンズ全天候プールやキッズコーナー充実！シェフ実演の和洋中90種バイキング・ビュッフェの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '3月春休み家族旅行'
   },
   {
-    slug: 'march-okinawa-miyakojima-early-summer-whale-watching-luxury-resorts-guide',
+    slug: 'posts/march-okinawa-miyakojima-early-summer-whale-watching-luxury-resorts-guide',
     title: "【2027年3月の沖縄・宮古島・石垣島】花粉ゼロの楽園で日本一早い海開き＆ホエールウォッチング！夏前の特別価格で泊まる最高峰ビーチリゾート6選",
     desc: "2027年1月・2月・3月の恩納村・名護・宮古島・石垣島旅行完全攻略ガイド！慶良間諸島・恩納村沖のザトウクジラ「ホエールウォッチング」（1〜3月限定）や沖縄県産もとぶ牛・石垣牛の炭火ステーキ＆アグー豚しゃぶしゃぶの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。",
     badge: '3月沖縄アーリーサマー'
   },
   {
-    slug: 'christmas-date-travel-japan-hub-guide',
+    slug: 'posts/christmas-date-travel-japan-hub-guide',
     title: "【全国版】クリスマスデート旅行完全攻略2026！全47都道府県の厳選名宿＆6大エリア別冬デートガイド【保存版】",
     desc: "2026年冬の日本全国クリスマスデート旅行完全攻略ハブ！全都道府県（47都道府県）から楽天トラベル高評価の憧れ宿を厳選。北海道から沖縄まで6大エリア特化ガイドへの完全アクセスと、失敗しないクリスマス宿予約の鉄則・モデルプランを徹底解説。",
     badge: '全国クリスマス'
   },
   {
-    slug: 'christmas-date-hokkaido-tohoku-guide',
+    slug: 'posts/christmas-date-hokkaido-tohoku-guide',
     title: "【北海道・東北】クリスマスの温泉＆雪見デート旅行完全攻略2026！全7道県の厳選名宿と白銀イルミネーション・極上グルメ",
     desc: "2026年冬の北海道・東北エリア（全7道県）クリスマスデート旅行完全攻略ガイド！函館・札幌のイルミネーションや銀山温泉・乳頭温泉の雪見露天、大川荘や奥入瀬など楽天トラベル高評価の憧れ名宿7選を徹底解説。",
     badge: '北海道・東北編'
   },
   {
-    slug: 'christmas-date-kanto-koshinetsu-guide',
+    slug: 'posts/christmas-date-kanto-koshinetsu-guide',
     title: "【関東・甲信越】クリスマスの夜景＆高原温泉デート旅行完全攻略2026！全10都県の厳選名宿と煌めく街・冬花火",
     desc: "2026年冬の関東・甲信越エリア（全10都県）クリスマスデート旅行完全攻略ガイド！東京・横浜の摩天楼夜景から箱根・軽井沢・草津・河口湖まで、楽天トラベル高評価の憧れ名宿10選を徹底解説。",
     badge: '関東・甲信越編'
   },
   {
-    slug: 'christmas-date-chubu-hokuriku-guide',
+    slug: 'posts/christmas-date-chubu-hokuriku-guide',
     title: "【中部・東海・北陸】クリスマスの海見え＆冬花火デート旅行完全攻略2026！全7県の厳選名宿となばなの里・加賀カニ会席",
     desc: "2026年冬の中部・東海・北陸エリア（全7県）クリスマスデート旅行完全攻略ガイド！熱海冬花火、なばなの里、金沢茶屋や下呂温泉水明館、志摩観光ホテルなど楽天トラベル高評価の憧れ名宿7選を徹底解説。",
     badge: '中部・北陸編'
   },
   {
-    slug: 'christmas-date-kinki-kansai-guide',
+    slug: 'posts/christmas-date-kinki-kansai-guide',
     title: "【近畿・関西】クリスマスの港夜景＆古都温泉デート旅行完全攻略2026！全6府県の厳選名宿と光のルネサンス・極上ディナー",
     desc: "2026年冬の近畿・関西エリア（全6府県）クリスマスデート旅行完全攻略ガイド！神戸港1000万ドルの夜景、コンラッド大阪、京都嵐山翠嵐、白浜ホテル川久など楽天トラベル高評価の憧れ名宿6選を徹底解説。",
     badge: '近畿・関西編'
   },
   {
-    slug: 'christmas-date-chugoku-shikoku-guide',
+    slug: 'posts/christmas-date-chugoku-shikoku-guide',
     title: "【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！全9県の厳選名宿と美肌温泉・冬の味覚",
     desc: "2026年冬の中国・四国エリア（全9県）クリスマスデート旅行完全攻略ガイド！道後温泉ふなや、宮島錦水館、玉造温泉皆美、皆生游月、アオアヲナルトなど楽天トラベル高評価の憧れ名宿9選を徹底解説。",
     badge: '中国・四国編'
   },
   {
-    slug: 'christmas-date-kyushu-okinawa-guide',
+    slug: 'posts/christmas-date-kyushu-okinawa-guide',
     title: "【九州・沖縄】クリスマスの光の街＆南国冬リゾートデート旅行完全攻略2026！全8県の厳選名宿と世界最大イルミ・美ら海",
     desc: "2026年冬の九州・沖縄エリア（全8県）クリスマスデート旅行完全攻略ガイド！ハウステンボスホテルヨーロッパ、都ホテル博多、ハレクラニ沖縄、黒川・由布院の名宿など楽天トラベル高評価の憧れ名宿8選を徹底解説。",
     badge: '九州・沖縄編'
   },
   {
-    slug: 'winter-tokyo-ginza-hibiya-christmas-date-luxury-hotels-guide',
+    slug: 'posts/winter-tokyo-ginza-hibiya-christmas-date-luxury-hotels-guide',
     title: "【銀座・日比谷・汐留】大人のクリスマスデート完全攻略2026！煌めく並木通り・日比谷仲通り光の回廊と東京ベイ冬夜景、極上記念日ディナー＆憧れホテル5選",
     desc: "2026年冬の銀座・日比谷・汐留のクリスマスデート完全攻略！日比谷マジックタイムイルミネーションやハイブランドウィンドウ、東京ベイ夜景と帝国ホテル東京・メズム東京など楽天トラベル高評価の憧れ名門ホテル5選",
     badge: 'クリスマス特集'

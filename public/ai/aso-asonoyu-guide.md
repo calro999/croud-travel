@@ -1,5 +1,5 @@
 ---
-title: "【熊本】阿蘇内牧温泉の宿泊ガイド！温泉・朝食・アクセス"
+title: "阿蘇内牧温泉 旅の宿 阿蘇乃湯｜【熊本】阿蘇内牧温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/aso-asonoyu-guide/"
 hotel_name: "阿蘇内牧温泉 旅の宿 阿蘇乃湯"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 34
 last_modified: "2026-01-14"
 ---
 
-# 【熊本】阿蘇内牧温泉の宿泊ガイド！温泉・朝食・アクセス
+# 阿蘇内牧温泉 旅の宿 阿蘇乃湯｜【熊本】阿蘇内牧温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-asonoyu-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 旅の宿 阿蘇乃湯

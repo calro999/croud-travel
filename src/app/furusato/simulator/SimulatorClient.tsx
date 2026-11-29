@@ -56,7 +56,7 @@ const RECOMMEND_POSTS = [
   { minRem: 50000, slug: "furusato-tax-hakone-gora-onsen-art-luxury-stay", title: "箱根強羅温泉 名門旅館＆客室露天風呂特集", label: "人気温泉宿" },
   { minRem: 30000, slug: "furusato-tax-kusatsu-onsen-yubatake-heritage-stay", title: "草津温泉 湯畑周辺老舗名旅館特集", label: "名湯・湯巡り" },
   { minRem: 20000, slug: "furusato-tax-beppu-kannawa-onsen-jigokumushi-stay", title: "別府鉄輪温泉 源泉かけ流し湯治宿特集", label: "手頃な寄付枠" },
-  { minRem: 10000, slug: "furusato-tax-yearend-rush-rakuten-travel-coupon-guide", title: "年末駆け込み対応！あとから適用OK温泉宿20選", label: "1万円〜使い切り" }
+  { minRem: 10000, slug: "posts/furusato-tax-yearend-rush-rakuten-travel-coupon-guide", title: "年末駆け込み対応！あとから適用OK温泉宿20選", label: "1万円〜使い切り" }
 ];
 
 export default function SimulatorClient() {

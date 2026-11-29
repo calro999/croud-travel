@@ -1,5 +1,5 @@
 ---
-title: "由布院温泉おすすめ10選！温泉と美食プラン"
+title: "由布院温泉【1月】おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/january-oita-yufuin-10selection/"
 hotel_name: "由布院温泉おすすめ温泉宿10選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 121
 last_modified: "2026-11-20"
 ---
 
-# 由布院温泉おすすめ10選！温泉と美食プラン
+# 由布院温泉【1月】おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-oita-yufuin-10selection/
 - **宿泊施設・特集名**: 由布院温泉おすすめ温泉宿10選

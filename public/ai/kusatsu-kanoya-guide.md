@@ -1,5 +1,5 @@
 ---
-title: "【群馬】草津温泉の宿泊ガイド＆滞在情報"
+title: "草津温泉 湯畑の宿 佳乃や｜【群馬】草津温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/kusatsu-kanoya-guide/"
 hotel_name: "草津温泉 湯畑の宿 佳乃や"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 437
 last_modified: "2026-02-14"
 ---
 
-# 【群馬】草津温泉の宿泊ガイド＆滞在情報
+# 草津温泉 湯畑の宿 佳乃や｜【群馬】草津温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-kanoya-guide/
 - **宿泊施設・特集名**: 草津温泉 湯畑の宿 佳乃や

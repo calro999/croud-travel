@@ -1,5 +1,5 @@
 ---
-title: "【秋田】男鹿温泉の宿泊ガイド！温泉・朝食・アクセス"
+title: "男鹿温泉 男鹿プリンスホテル｜【秋田】男鹿温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/oga-prince-hotel-guide/"
 hotel_name: "男鹿温泉 男鹿プリンスホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 509
 last_modified: "2026-03-20"
 ---
 
-# 【秋田】男鹿温泉の宿泊ガイド！温泉・朝食・アクセス
+# 男鹿温泉 男鹿プリンスホテル｜【秋田】男鹿温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-prince-hotel-guide/
 - **宿泊施設・特集名**: 男鹿温泉 男鹿プリンスホテル

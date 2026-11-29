@@ -1,5 +1,5 @@
 ---
-title: "宮古島・石垣島おすすめ10選！温泉と美食プラン"
+title: "離島ビーチリゾートおすすめ10選｜宮古島・石垣島おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/okinawa-isolated-island-blue-beach-resort-hotels-guide/"
 hotel_name: "離島ビーチリゾートおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-31"
 ---
 
-# 宮古島・石垣島おすすめ10選！温泉と美食プラン
+# 離島ビーチリゾートおすすめ10選｜宮古島・石垣島おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/okinawa-isolated-island-blue-beach-resort-hotels-guide/
 - **宿泊施設・特集名**: 離島ビーチリゾートおすすめ10選

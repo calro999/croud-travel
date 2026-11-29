@@ -1,5 +1,5 @@
 ---
-title: "蔵王温泉おすすめ10選！温泉と美食プラン"
+title: "【1月】蔵王温泉おすすめ温泉宿10選｜蔵王温泉おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/january-yamagata-zao-10selection/"
 hotel_name: "蔵王温泉おすすめ温泉宿10選"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1550
 last_modified: "2026-11-20"
 ---
 
-# 蔵王温泉おすすめ10選！温泉と美食プラン
+# 【1月】蔵王温泉おすすめ温泉宿10選｜蔵王温泉おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-yamagata-zao-10selection/
 - **宿泊施設・特集名**: 蔵王温泉おすすめ温泉宿10選

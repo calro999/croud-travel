@@ -2,9 +2,9 @@ import Link from "next/link";
 
 export default function FeaturedThemesNav() {
   const themes = [
-    { href: "/winter-snow-viewing-open-air-bath-ski-resort-hotels-guide/", icon: "❄️", label: "雪見露天風呂10選", desc: "白銀の絶景とにごり湯名湯" },
-    { href: "/winter-crab-onsen-hotels-ranking-matuba-echizen-guide/", icon: "🦀", label: "本場カニ解禁特集", desc: "松葉・越前ガニフルコース" },
-    { href: "/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/", icon: "🌅", label: "年末年始・初日の出", desc: "富士山ビュー＆開運初詣宿" },
+    { href: "/posts/winter-snow-viewing-open-air-bath-ski-resort-hotels-guide/", icon: "❄️", label: "雪見露天風呂10選", desc: "白銀の絶景とにごり湯名湯" },
+    { href: "/posts/winter-crab-onsen-hotels-ranking-matuba-echizen-guide/", icon: "🦀", label: "本場カニ解禁特集", desc: "松葉・越前ガニフルコース" },
+    { href: "/posts/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/", icon: "🌅", label: "年末年始・初日の出", desc: "富士山ビュー＆開運初詣宿" },
     { href: "/posts/mineral-mud-pack-beauty-skin-onsen-hotels-guide/", icon: "🧴", label: "奇跡の美肌泥湯", desc: "別府明礬温泉の泥パック湯治" },
     { href: "/posts/gero-suimeikan-guide/", icon: "♨️", label: "下呂温泉 水明館", desc: "3つの名湯大浴場と飛騨牛" },
     { href: "/posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide/", icon: "👘", label: "城崎温泉 外湯めぐり", desc: "七湯めぐりと極上松葉ガニ" },

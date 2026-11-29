@@ -1,5 +1,5 @@
 ---
-title: "【島根】玉造温泉 佳翠苑 皆美の温泉ガイド！源泉かけ流し・露天風呂"
+title: "【出雲・松江・玉造・津和野】【島根】玉造温泉 佳翠苑 皆美の温泉ガイド！源泉かけ流し・露天風呂"
 url: "https://croud-travel.pages.dev/posts/shimane-sightseeing-onsen-ranking-guide/"
 hotel_name: "玉造温泉 佳翠苑 皆美"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 1510
 last_modified: "2026-05-18"
 ---
 
-# 【島根】玉造温泉 佳翠苑 皆美の温泉ガイド！源泉かけ流し・露天風呂
+# 【出雲・松江・玉造・津和野】【島根】玉造温泉 佳翠苑 皆美の温泉ガイド！源泉かけ流し・露天風呂
 
 - **URL**: https://croud-travel.pages.dev/posts/shimane-sightseeing-onsen-ranking-guide/
 - **宿泊施設・特集名**: 玉造温泉 佳翠苑 皆美

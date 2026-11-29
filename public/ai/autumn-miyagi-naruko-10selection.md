@@ -1,5 +1,5 @@
 ---
-title: "鳴子温泉郷おすすめ10選！温泉と美食プラン"
+title: "鳴子温泉郷【秋・紅葉】おすすめ10選！温泉と美食プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-miyagi-naruko-10selection/"
 hotel_name: "鳴子温泉郷おすすめ温泉宿10選"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 2740
 last_modified: "2026-08-25"
 ---
 
-# 鳴子温泉郷おすすめ10選！温泉と美食プラン
+# 鳴子温泉郷【秋・紅葉】おすすめ10選！温泉と美食プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-miyagi-naruko-10selection/
 - **宿泊施設・特集名**: 鳴子温泉郷おすすめ温泉宿10選

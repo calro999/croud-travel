@@ -1,5 +1,5 @@
 ---
-title: "【神奈川】箱根湯本温泉の宿泊ガイド＆滞在情報"
+title: "箱根湯本温泉 女性に優しい癒しの宿 ホテルマイユクール祥月｜【神奈川】箱根湯本温泉の宿泊ガイド＆滞在情報"
 url: "https://croud-travel.pages.dev/posts/hakone-shogetsu-guide/"
 hotel_name: "箱根湯本温泉 女性に優しい癒しの宿 ホテルマイユクール祥月"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 6697
 last_modified: "2026-04-13"
 ---
 
-# 【神奈川】箱根湯本温泉の宿泊ガイド＆滞在情報
+# 箱根湯本温泉 女性に優しい癒しの宿 ホテルマイユクール祥月｜【神奈川】箱根湯本温泉の宿泊ガイド＆滞在情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-shogetsu-guide/
 - **宿泊施設・特集名**: 箱根湯本温泉 女性に優しい癒しの宿 ホテルマイユクール祥月

@@ -1,5 +1,5 @@
 ---
-title: "【北海道】登別温泉の宿泊ガイド！温泉・朝食・アクセス"
+title: "登別温泉 登別グランドホテル｜【北海道】登別温泉の宿泊ガイド！温泉・朝食・アクセス"
 url: "https://croud-travel.pages.dev/posts/noboribetsu-grand-hotel-guide/"
 hotel_name: "登別温泉 登別グランドホテル"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 3347
 last_modified: "2026-03-09"
 ---
 
-# 【北海道】登別温泉の宿泊ガイド！温泉・朝食・アクセス
+# 登別温泉 登別グランドホテル｜【北海道】登別温泉の宿泊ガイド！温泉・朝食・アクセス
 
 - **URL**: https://croud-travel.pages.dev/posts/noboribetsu-grand-hotel-guide/
 - **宿泊施設・特集名**: 登別温泉 登別グランドホテル

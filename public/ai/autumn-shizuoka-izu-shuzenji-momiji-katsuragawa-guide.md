@@ -1,5 +1,5 @@
 ---
-title: "伊豆の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
+title: "伊豆 修善寺もみじ散策＆伊豆最古の名湯宿5選｜伊豆の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-shizuoka-izu-shuzenji-momiji-katsuragawa-guide/"
 hotel_name: "伊豆 修善寺もみじ散策＆伊豆最古の名湯宿5選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1720
 last_modified: "2026-10-22"
 ---
 
-# 伊豆の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
+# 伊豆 修善寺もみじ散策＆伊豆最古の名湯宿5選｜伊豆の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shizuoka-izu-shuzenji-momiji-katsuragawa-guide/
 - **宿泊施設・特集名**: 伊豆 修善寺もみじ散策＆伊豆最古の名湯宿5選
