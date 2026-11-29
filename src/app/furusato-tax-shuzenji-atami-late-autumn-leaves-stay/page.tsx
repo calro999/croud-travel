@@ -6,14 +6,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '日本一遅い紅葉を愛でる！伊豆修善寺竹林の小径＆熱海梅園もみじまつり名門旅館×ふるさと納税厳選ガイド静岡',
-  description: '11月中旬〜12月上旬に見頃を迎える「日本一遅い紅葉名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+  description: '11月中旬〜12月上旬に見頃を迎える「日本一遅い冬の観光名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
   keywords: ["2026年末・冬休み対応", "静岡", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shuzenji-atami-late-autumn-leaves-stay/"
   },
   openGraph: {
     title: '日本一遅い紅葉を愛でる！伊豆修善寺竹林の小径＆熱海梅園もみじまつり名門旅館×ふるさと納税厳選ガイド静岡',
-    description: '11月中旬〜12月上旬に見頃を迎える「日本一遅い紅葉名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    description: '11月中旬〜12月上旬に見頃を迎える「日本一遅い冬の観光名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shuzenji-atami-late-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -27,7 +27,7 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "日本一遅い紅葉を愛でる！伊豆修善寺竹林の小径＆熱海梅園もみじまつり名門旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】静岡 | 旅宿クラウド",
-    "description": "11月中旬〜12月上旬に見頃を迎える「日本一遅い紅葉名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "description": "11月中旬〜12月上旬に見頃を迎える「日本一遅い冬の観光名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-shuzenji-atami-late-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -70,7 +70,7 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
             </span>
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">日本一遅い紅葉を愛でる！伊豆修善寺竹林の小径＆熱海梅園もみじまつり名門旅館×ふるさと納税厳選ガイド静岡</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月中旬〜12月上旬に見頃を迎える「日本一遅い紅葉名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              11月中旬〜12月上旬に見頃を迎える「日本一遅い冬の観光名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園もみじまつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -86,6 +86,24 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
           </div>
         </div>
       </header>
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>修善寺温泉</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-shuzenji-onsen-bamboo-heritage-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            修善寺温泉代表特集を見る →
+          </Link>
+        </div>
+        
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>熱海温泉</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-atami-baien-autumn-leaves-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            熱海温泉代表特集を見る →
+          </Link>
+        </div>
+        
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
         <ShareButtons title={"日本一遅い紅葉を愛でる！伊豆修善寺竹林の小径＆熱海梅園もみじまつり名門旅館×ふるさと納税厳選ガイド静岡"} url={"https://croud-travel.pages.dev/furusato-tax-shuzenji-atami-late-autumn-leaves-stay/"} />
       </div>
@@ -557,6 +575,51 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本一遅い紅葉を愛でる！伊豆修善寺竹林の小径＆熱海梅園もみじまつり名門旅館×ふるさと納税厳選ガイド静岡"} url={"https://croud-travel.pages.dev/furusato-tax-shuzenji-atami-late-autumn-leaves-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-shuzenji-atami-late-autumn-leaves-stay" />
 </div>
         </section>

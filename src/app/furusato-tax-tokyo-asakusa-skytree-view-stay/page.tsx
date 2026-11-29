@@ -6,7 +6,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "浅草・スカイツリーをふるさと納税でお得に旅する！雷門の情緒＆大迫力のタワービュー！下町名湯＆最新ホテル特集",
-  description: '江戸情緒と最先端のタワーが交差する東京屈指の観光地・東京都台東区「浅草」を楽天ふるさと納税でお得に満喫！東京スカイツリーと浅草寺を一望する「浅草ビューホテル アネックス 六区」、雷門徒歩2分の洗練デザイナーズ「THE GATE HOTEL 雷門 by HULIC」、全館畳敷き＆黒湯天然温泉の「天然温泉 凌雲の湯 御宿 野乃 浅草」を徹底比較。台東区トラベルクーポン活用術を網羅。',
+  description: '江戸情緒と最先端のタワーが交差する東京屈指の観光地・東京都台東区「浅草」を楽天ふるさと納税でお得に満喫！東京スカイツリーと浅草寺を一望する「浅草ビューホテル アネックス 六区」、雷門徒歩2分の洗練デザイナーズ「THE GATE HOTEL 雷門 by HULIC」、',
   keywords: '浅草 ホテル ふるさと納税,浅草ビューホテル クーポン,THE GATE HOTEL 雷門 ふるさと納税,御宿野乃 浅草 宿泊,台東区 ふるさと納税 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tokyo-asakusa-skytree-view-stay/",
@@ -211,7 +211,30 @@ export default function FurusatoArticlePage() {
                 </a>
               </div>
             </div>
-          </article>
+          
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    </article>
 
           {/* ホテル 2 */}
           <article className="bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/80 transition hover:shadow-md">

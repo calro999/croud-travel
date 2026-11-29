@@ -82,7 +82,7 @@ export default function Page() {
             日本が世界に誇る木造建築美の最高峰「城郭」。白漆喰が青空に映える白鷺城こと姫路城、黒漆塗りの威風堂々たる姿が北アルプスに映える松本城、琵琶湖の畔に佇む国宝彦根城など、城を巡る旅は日本の歴史と美意識を五感で体感する最高の文化紀行です。さらに城下町には、藩主ゆかりの奥座敷温泉や、伝統の町家をモダンに再生したオーベルジュ、ライトアップされた天守を客室や展望露天風呂から一望できる絶景ホテルが点在しています。楽天ふるさと納税のトラベルクーポンを活用すれば、自治体への寄付を通じて歴史遺産の保全に貢献しつつ、城下町の格式ある名宿に実質30％オフでステイ可能。武将たちの夢の跡を辿り、名物の近江牛や信州そば、播磨灘の海の幸を味わう特別な歴史ステイへご案内します。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
-            <span>✓ 寄付額の最大30％相当を宿泊クーポン還元</span>
+            <span>✓ 寄付額の最大30％相当を宿泊寄付額の最大30%分のクーポン</span>
             <span>✓ クーポンの有効期限はゆとりの3年間</span>
             <span>✓ 予約済みでも「あとから割引」対応</span>
           </div>
@@ -603,6 +603,51 @@ export default function Page() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"国宝・名城めぐりをふるさと納税でお得に旅する！天守を望む絶景露天風呂＆歴史ある城下町の名宿厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-castle-town-heritage-onsen-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-castle-town-heritage-onsen-stay" />
 </div>
         </section>

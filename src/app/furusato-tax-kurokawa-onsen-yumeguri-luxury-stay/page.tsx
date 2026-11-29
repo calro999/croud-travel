@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '阿蘇の秘湯・黒川温泉の入湯手形めぐり＆渓流絶景露天風呂×ふるさと納税極上旅ガイド山みず木・奥の湯・新明館',
-  description: 'ミシュラン2つ星を獲得した阿蘇の渓谷温泉地・黒川温泉！名物「入湯手形」で三十軒の個性豊かな露天風呂めぐり。「山あいの宿 山みず木」「旅館 奥の湯」「山の宿 新明館」を、熊本県南小国町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。渓流露天風呂、洞窟風呂、肥後あか牛会席を満喫。',
+  description: '渓流沿いに広がる風情ある黒川温泉郷！入湯手形での湯めぐりと名物あか牛の囲炉裏料理。熊本県南小国町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の黒川温泉ステイ。',
   keywords: ["阿蘇の秘湯", "黒川温泉の入湯手形めぐり", "2026年最新", "山みず木", "奥の湯", "新明館", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kurokawa-onsen-yumeguri-luxury-stay/",
   },
   openGraph: {
     title: '阿蘇の秘湯・黒川温泉の入湯手形めぐり＆渓流絶景露天風呂×ふるさと納税極上旅ガイド山みず木・奥の湯・新明館',
-    description: 'ミシュラン2つ星を獲得した阿蘇の渓谷温泉地・黒川温泉！名物「入湯手形」で三十軒の個性豊かな露天風呂めぐり。「山あいの宿 山みず木」「旅館 奥の湯」「山の宿 新明館」を、熊本県南小国町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。渓流露天風呂、洞窟風呂、肥後あか牛会席を満喫。',
+    description: '渓流沿いに広がる風情ある黒川温泉郷！入湯手形での湯めぐりと名物あか牛の囲炉裏料理。熊本県南小国町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の黒川温泉ステイ。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kurokawa-onsen-yumeguri-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -88,7 +88,7 @@ export default function FurusatoKurokawaOnsenYumeguriStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">渓流のせせらぎ、木漏れ日と立ちのぼる湯煙。入湯手形を手に巡る阿蘇・黒川温泉の極上癒やし旅へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          熊本県阿蘇郡南小国町、標高700メートルの山あいにひっそりと佇む「黒川温泉（くろかわおんせん）」。かつて全国的な過疎の危機を乗り越え、「街全体が一つの宿、通りは廊下、旅館は客室、木々は庭の植木」という一貫した景観哲学のもと再生を遂げ、ミシュラン・グリーンガイド・ジャポンで異例の2つ星評価を獲得した日本屈指の名湯です。黒川温泉を代表する名物が、杉の間伐材で作られた「入湯手形」。これを手にすれば、加盟旅館の中から好きな露天風呂を自由に3箇所めぐることができ、雑木林の小道や川端通りを浴衣と下駄で歩く風情はまさに日本の原風景そのものです。田の原川の清流がすぐ目の前に迫る野趣あふれるダイナミックな渓流露天風呂、職人が長い年月をかけて手彫りした幻想的な洞窟風呂、茅葺き屋根と竹林に包まれた静寂の空間など、宿ごとに全く異なる魅力が凝縮。夕食には、阿蘇の大草原で育ったヘルシーで旨味濃厚な「肥後あか牛」の炭火焼きや陶板焼き、熊本名物の極上馬刺し、清流のヤマメや鮎など、里山の豊かな恵みを五感で堪能できます。本特集では、渓流と森が一体化した圧倒的な露天風呂を誇る「山あいの宿 山みず木」、竹林と茅葺き門に迎えられる多彩な湯処の名宿「旅館 奥の湯」、そして名物「手掘り洞窟風呂」と風情ある川端通りのシンボル「山の宿 新明館」の3大名宿を厳選。熊本県南小国町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの黒川温泉ステイをお得に予約しましょう。
+          熊本県阿蘇郡南小国町、標高700メートルの山あいにひっそりと佇む「黒川温泉（くろかわおんせん）」。かつて全国的な過疎の危機を乗り越え、「街全体が一つの宿、通りは廊下、旅館は客室、木々は庭の植木」という一貫した景観哲学のもと再生を遂げ、ミシュラン・グリーンガイド・ジャポンで異例の2つ星評価を獲得した日本屈指の名湯です。黒川温泉を代表する名物が、杉の間伐材で作られた「入湯手形」。これを手にすれば、加盟旅館の中から好きな露天風呂を自由に3箇所めぐることができ、雑木林の小道や川端通りを浴衣と下駄で歩く風情はまさに日本の原風景そのものです。田の原川の清流がすぐ目の前に迫る野趣あふれるダイナミックな渓流露天風呂、職人が長い年月をかけて手彫りした幻想的な洞窟風呂、茅葺き屋根と竹林に包まれた静寂の空間など、宿ごとに全く異なる魅力が凝縮。夕食には、阿蘇の大草原で育ったヘルシーで旨味濃厚な「肥後あか牛」の炭火焼きや陶板焼き、熊本名物の極上馬刺し、清流のヤマメや鮎など、里山の豊かな恵みを五感で堪能できます。本特集では、渓流と森が一体化した圧倒的な露天風呂を誇る「山あいの宿 山みず木」、竹林と茅葺き門に迎えられる多彩な湯処の名宿「旅館 奥の湯」、そして名物「手掘り洞窟風呂」と風情ある川端通りのシンボル「山の宿 新明館」の3大名宿を厳選。熊本県南小国町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの黒川温泉ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -108,6 +108,77 @@ export default function FurusatoKurokawaOnsenYumeguriStayPage() {
           </ul>
         </div>
       </section>
+
+      {/* 📊 【楽天トラベル公式連携】黒川温泉・入湯手形 ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <div className="space-y-1 border-b border-slate-100 pb-3">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
+            RAKUTEN TRAVEL FURUSATO COUPON TABLE
+          </span>
+          <h3 className="text-lg md:text-xl font-black text-slate-900">
+            【寄付額別】熊本県南小国町（黒川温泉・入湯手形）ふるさと納税宿泊クーポン早見表
+          </h3>
+          <p className="text-xs text-slate-500">
+            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>熊本県南小国町</td>
+                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">
+          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
+        </p>
+
+        {/* 🔗 同一地名・関連記事への本文リンク */}
+        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+          <span className="text-xs font-bold text-slate-700">📍 黒川温泉・入湯手形 周辺のふるさと納税関連記事・おすすめ特集:</span>
+          <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
+            <li><Link href="/furusato-tax-kurokawa-autumn-leaves-stay/" className="underline hover:text-teal-900">黒川温泉 里山の静寂と絶景露天風呂特集 →</Link></li>
+            <li><Link href="/furusato-tax-kurokawa-onsen-satoyama-roten-stay/" className="underline hover:text-teal-900">阿蘇・黒川温泉の湯治宿ガイド →</Link></li>
+            <li><Link href="/furusato/coupon-table/" className="underline hover:text-teal-900">【主要20自治体横断】ふるさと納税旅行クーポン比較表 →</Link></li>
+            <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
+          </ul>
+        </div>
+      </section>
+  
 
       {/* 目次 */}
       <section className="bg-gray-50 rounded-xl p-5 mb-12 border border-gray-200">
@@ -351,6 +422,29 @@ export default function FurusatoKurokawaOnsenYumeguriStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-kurokawa-onsen-yumeguri-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
     </article>
   );
 }

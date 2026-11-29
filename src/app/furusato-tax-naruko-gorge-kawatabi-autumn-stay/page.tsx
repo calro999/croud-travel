@@ -149,7 +149,7 @@ export default function Page() {
             <div className="bg-amber-50/80 rounded-xl p-5 border-l-4 border-amber-500 mt-6 space-y-2">
               <div className="font-bold text-amber-900">✨ 秋旅行のハイライトポイント</div>
               <ul className="list-disc list-inside text-stone-700 text-xs sm:text-sm space-y-1">
-                <li><strong>紅葉の見頃ピーク：</strong> 10月中旬〜11月上旬（鳴子峡の断崖紅葉・鳴子温泉郷の湯めぐり下駄手形・仙台牛・新米）</li>
+                <li><strong>冬の温泉と観光ピーク：</strong> 10月中旬〜11月上旬（鳴子峡の断崖紅葉・鳴子温泉郷の湯めぐり下駄手形・仙台牛・新米）</li>
                 <li><strong>秋の味覚：</strong> 新米、旬の海鮮・ブランド牛、秋野菜や地酒の贅沢なマリアージュ</li>
                 <li><strong>温泉の贅沢：</strong> 澄んだ空気と秋風を感じる露天風呂で心身を解きほぐす至福のひととき</li>
               </ul>
@@ -164,7 +164,7 @@ export default function Page() {
             <div className="border-l-2 border-amber-400 pl-4 sm:pl-6 space-y-6">
               <div>
                 <span className="bg-amber-100 text-amber-900 text-xs font-bold px-2.5 py-1 rounded">1日目：絶景散策と夕暮れの湯浴み</span>
-                <h3 className="text-base sm:text-lg font-bold text-stone-900 mt-2">紅葉名所巡りと名湯チェックイン</h3>
+                <h3 className="text-base sm:text-lg font-bold text-stone-900 mt-2">冬の観光名所巡りと名湯チェックイン</h3>
                 <p className="text-stone-600 text-xs sm:text-sm mt-1 leading-relaxed">午前中に現地へ到着。秋色に染まる代表的な絶景スポットを散策し、ランチには地元名物グルメを堪能。午後は温泉街の散策やお土産選びを楽しみ、早めにお宿へチェックイン。夕暮れに染まる景色を眺めながら露天風呂で旅の疲れを癒やします。
                 </p>
               </div>

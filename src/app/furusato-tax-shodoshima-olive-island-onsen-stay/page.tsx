@@ -6,7 +6,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "小豆島をふるさと納税でお得に旅する！エンジェルロード＆オリーブの島！瀬戸内海一望の温泉宿特集",
-  description: '穏やかな瀬戸内海に浮かぶ癒やしの楽園・香川県小豆島（小豆島町・土庄町）を楽天ふるさと納税でお得に島旅！登録有形文化財と名物醤油会席の至高宿「島宿 真里」、夕陽百選を望む絶景露天風呂「オリビアン小豆島 夕陽ヶ丘ホテル」、全室オーシャンビュー＆オリーブ牛の「ベイリゾートホテル小豆島」を徹底比較。小豆島トラベルクーポン活用術を網羅。',
+  description: '穏やかな瀬戸内海に浮かぶ癒やしの楽園・香川県小豆島（小豆島町・土庄町）を楽天ふるさと納税でお得に島旅！登録有形文化財と名物醤油会席の至高宿「島宿 真里」、夕陽百選を望む絶景露天風呂「オリビアン小豆島 夕陽ヶ丘ホテル」、',
   keywords: '小豆島 ふるさと納税,島宿真里 クーポン,オリビアン小豆島 ふるさと納税,ベイリゾートホテル小豆島 宿泊,小豆島町 ふるさと納税 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shodoshima-olive-island-onsen-stay/",
@@ -211,7 +211,30 @@ export default function FurusatoArticlePage() {
                 </a>
               </div>
             </div>
-          </article>
+          
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    </article>
 
           {/* ホテル 2 */}
           <article className="bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/80 transition hover:shadow-md">

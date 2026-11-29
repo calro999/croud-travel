@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '朝霧煙る金鱗湖と由布岳の絶景！由布院温泉の露天風呂付き離れ＆憧れ名門旅館×ふるさと納税極上旅ガイド花由・秀峰館・梅園',
-  description: '女性やカップルに憧れNo.1の温泉リゾート・由布院温泉！幻想的な朝霧が立ちのぼる金鱗湖や湯の坪街道散策。「ゆふいん花由」「ゆふいんホテル秀峰館」「由布院 梅園 GARDEN RESORT」を、大分県由布市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。全室離れ露天風呂、由布岳一望展望大浴場、一万坪庭園を堪能。',
+  description: '冬の早朝、幻想的な朝霧が立ち込める由布院・金鱗湖！由布岳の絶景を望む静寂の離れ客室露天風呂と豊後牛。大分県由布市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["2026年最新", "花由", "秀峰館", "梅園", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yufuin-onsen-kinrinko-luxury-stay/",
   },
   openGraph: {
     title: '朝霧煙る金鱗湖と由布岳の絶景！由布院温泉の露天風呂付き離れ＆憧れ名門旅館×ふるさと納税極上旅ガイド花由・秀峰館・梅園',
-    description: '女性やカップルに憧れNo.1の温泉リゾート・由布院温泉！幻想的な朝霧が立ちのぼる金鱗湖や湯の坪街道散策。「ゆふいん花由」「ゆふいんホテル秀峰館」「由布院 梅園 GARDEN RESORT」を、大分県由布市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。全室離れ露天風呂、由布岳一望展望大浴場、一万坪庭園を堪能。',
+    description: '冬の早朝、幻想的な朝霧が立ち込める由布院・金鱗湖！由布岳の絶景を望む静寂の離れ客室露天風呂と豊後牛。大分県由布市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-yufuin-onsen-kinrinko-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -88,7 +88,7 @@ export default function FurusatoYufuinOnsenKinrinkoStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">由布岳の優美な山容と立ちのぼる幻想的な朝霧。自然とアート、極上湯に抱かれる由布院の贅沢な休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          豊後富士と称される秀峰「由布岳」の麓に広がる、日本屈指の憧れ温泉リゾート「由布院温泉（湯布院）」。澄んだ湧水と温泉水が混ざり合い、秋冬の早朝には幻想的な湯煙の朝霧が湖面を覆う「金鱗湖」をはじめ、お洒落なスイーツショップやギャラリーが軒を連ねる「湯の坪街道」など、散策するだけで心浮き立つ魅力に溢れています。豊かな湧出量を誇るアルカリ性単純温泉は、さらりとして刺激が少なく、肌をしっとりと包み込む極上の湯触り。静寂の森に点在するプライベート離れ客室、客室専用露天風呂から見上げる由布岳の稜線、そして大分が誇るブランド黒毛和牛「豊後牛（おおいた和牛）」や関アジ・関サバを取り入れた季節の創作会席料理は、旅人を至福の非日常へと誘います。本特集では、高台から由布岳と朝霧の雲海パノラマを一望する全室露天風呂付き離れ宿「ゆふいん花由」、金鱗湖や湯の坪街道へ徒歩圏内で最上階展望風呂が評判の「ゆふいんホテル秀峰館」、そして一万坪の広大な自然庭園の中に佇み名水と巨石露天風呂を誇る「由布院 梅園 GARDEN RESORT」の3大名宿を厳選。大分県由布市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの由布院温泉ステイをお得に予約しましょう。
+          豊後富士と称される秀峰「由布岳」の麓に広がる、日本屈指の憧れ温泉リゾート「由布院温泉（湯布院）」。澄んだ湧水と温泉水が混ざり合い、秋冬の早朝には幻想的な湯煙の朝霧が湖面を覆う「金鱗湖」をはじめ、お洒落なスイーツショップやギャラリーが軒を連ねる「湯の坪街道」など、散策するだけで心浮き立つ魅力に溢れています。豊かな湧出量を誇るアルカリ性単純温泉は、さらりとして刺激が少なく、肌をしっとりと包み込む極上の湯触り。静寂の森に点在するプライベート離れ客室、客室専用露天風呂から見上げる由布岳の稜線、そして大分が誇るブランド黒毛和牛「豊後牛（おおいた和牛）」や関アジ・関サバを取り入れた季節の創作会席料理は、旅人を至福の非日常へと誘います。本特集では、高台から由布岳と朝霧の雲海パノラマを一望する全室露天風呂付き離れ宿「ゆふいん花由」、金鱗湖や湯の坪街道へ徒歩圏内で最上階展望風呂が評判の「ゆふいんホテル秀峰館」、そして一万坪の広大な自然庭園の中に佇み名水と巨石露天風呂を誇る「由布院 梅園 GARDEN RESORT」の3大名宿を厳選。大分県由布市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの由布院温泉ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -108,6 +108,77 @@ export default function FurusatoYufuinOnsenKinrinkoStayPage() {
           </ul>
         </div>
       </section>
+
+      {/* 📊 【楽天トラベル公式連携】由布院温泉・金鱗湖 ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <div className="space-y-1 border-b border-slate-100 pb-3">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
+            RAKUTEN TRAVEL FURUSATO COUPON TABLE
+          </span>
+          <h3 className="text-lg md:text-xl font-black text-slate-900">
+            【寄付額別】大分県由布市（由布院温泉・金鱗湖）ふるさと納税宿泊クーポン早見表
+          </h3>
+          <p className="text-xs text-slate-500">
+            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>大分県由布市</td>
+                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">
+          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
+        </p>
+
+        {/* 🔗 同一地名・関連記事への本文リンク */}
+        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+          <span className="text-xs font-bold text-slate-700">📍 由布院温泉・金鱗湖 周辺のふるさと納税関連記事・おすすめ特集:</span>
+          <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
+            <li><Link href="/furusato-tax-yufuin-onsen-hanare-private-stay/" className="underline hover:text-teal-900">由布院温泉 離れ・プライベート露天宿特集 →</Link></li>
+            <li><Link href="/furusato-tax-beppu-kannawa-autumn-leaves-stay/" className="underline hover:text-teal-900">別府・由布院の九州名湯周遊ガイド →</Link></li>
+            <li><Link href="/furusato/coupon-table/" className="underline hover:text-teal-900">【主要20自治体横断】ふるさと納税旅行クーポン比較表 →</Link></li>
+            <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
+          </ul>
+        </div>
+      </section>
+  
 
       {/* 目次 */}
       <section className="bg-gray-50 rounded-xl p-5 mb-12 border border-gray-200">
@@ -352,6 +423,29 @@ export default function FurusatoYufuinOnsenKinrinkoStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-yufuin-onsen-kinrinko-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
     </article>
   );
 }

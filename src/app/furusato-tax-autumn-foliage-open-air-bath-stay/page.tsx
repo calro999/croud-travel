@@ -9,12 +9,12 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.
 
 export const metadata: Metadata = {
   title: '赤や黄金の山並みを愛でる絶景紅葉露天風呂名旅館×ふるさと納税厳選ガイド日光中禅寺湖・京都嵐山・箱根小涌谷',
-  description: '山一面が燃え盛るような錦秋の絶景！秋の日本を代表する紅葉名所で湯船から赤や黄色のグラデーションを愛でる贅沢ステイ。中禅寺湖畔の静寂と乳白色の天然硫黄泉「日光中禅寺金谷ホテル」、渡月橋たもとで嵐山の紅葉絵巻と伝統京懐石を満喫する「京都 嵐山温泉 渡月亭」、小涌谷の森に包まれ掛け流し温泉で寛ぐ「箱根小涌園 美山楓林」。早期満室となる紅葉シーズンの特等席宿に、楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで宿泊する完全ガイド。',
+  description: '山一面が燃え盛るような錦秋の絶景！秋の日本を代表する冬の観光名所で湯船から赤や黄色のグラデーションを愛でる贅沢ステイ。中禅寺湖畔の静寂と乳白色の天然硫黄泉「日光中禅寺金谷ホテル」、渡月橋たもとで嵐山の紅葉絵巻と伝統京懐石を満喫する「京都 嵐山温泉 渡月亭」、',
   keywords: ["2026年最新", "日光中禅寺湖", "京都嵐山", "箱根小涌谷", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-autumn-foliage-open-air-bath-stay/' },
   openGraph: {
     title: '赤や黄金の山並みを愛でる絶景紅葉露天風呂名旅館×ふるさと納税厳選ガイド日光中禅寺湖・京都嵐山・箱根小涌谷',
-    description: '山一面が燃え盛るような錦秋の絶景！秋の日本を代表する紅葉名所で湯船から赤や黄色のグラデーションを愛でる贅沢ステイ。中禅寺湖畔の静寂と乳白色の天然硫黄泉「日光中禅寺金谷ホテル」、渡月橋たもとで嵐山の紅葉絵巻と伝統京懐石を満喫する「京都 嵐山温泉 渡月亭」、小涌谷の森に包まれ掛け流し温泉で寛ぐ「箱根小涌園 美山楓林」。早期満室となる紅葉シーズンの特等席宿に、楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで宿泊する完全ガイド。',
+    description: '山一面が燃え盛るような錦秋の絶景！秋の日本を代表する冬の観光名所で湯船から赤や黄色のグラデーションを愛でる贅沢ステイ。中禅寺湖畔の静寂と乳白色の天然硫黄泉「日光中禅寺金谷ホテル」、渡月橋たもとで嵐山の紅葉絵巻と伝統京懐石を満喫する「京都 嵐山温泉 渡月亭」、小涌谷の森に包まれ掛け流し温泉で寛ぐ「箱根小涌園 美山楓林」。早期満室となる紅葉シーズンの特等席宿に、楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで宿泊する完全ガイド。',
     url: baseUrl + '/furusato-tax-autumn-foliage-open-air-bath-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -37,7 +37,7 @@ export default function FurusatoAutumnFoliageOpenAirStayPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "赤や黄金の山並みを愛でる絶景紅葉露天風呂名旅館×ふるさと納税完全ガイド【2026年最新】日光中禅寺湖・京都嵐山・箱根小涌谷",
-    "description": "山一面が燃え盛るような錦秋の絶景！秋の日本を代表する紅葉名所で湯船から赤や黄色のグラデーションを愛でる贅沢ステイ。中禅寺湖畔の静寂と乳白色の天然硫黄泉「日光中禅寺金谷ホテル」、渡月橋たもとで嵐山の紅葉絵巻と伝統京懐石を満喫する「京都 嵐山温泉 渡月亭」、小涌谷の森に包まれ掛け流し温泉で寛ぐ「箱根小涌園 美山楓林」。早期満室となる紅葉シーズンの特等席宿に、楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで宿泊する完全ガイド。",
+    "description": "山一面が燃え盛るような錦秋の絶景！秋の日本を代表する冬の観光名所で湯船から赤や黄色のグラデーションを愛でる贅沢ステイ。中禅寺湖畔の静寂と乳白色の天然硫黄泉「日光中禅寺金谷ホテル」、渡月橋たもとで嵐山の紅葉絵巻と伝統京懐石を満喫する「京都 嵐山温泉 渡月亭」、小涌谷の森に包まれ掛け流し温泉で寛ぐ「箱根小涌園 美山楓林」。早期満室となる紅葉シーズンの特等席宿に、楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで宿泊する完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-open-air-bath-stay/",
     "publisher": {
       "@type": "Organization",
@@ -73,7 +73,7 @@ export default function FurusatoAutumnFoliageOpenAirStayPage() {
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">赤や黄金の山並みを愛でる絶景紅葉露天風呂名旅館×ふるさと納税厳選ガイド日光中禅寺湖・京都嵐山・箱根小涌谷</h1>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
-            日本列島が北から南へと燃えるような色彩に染まりゆく「秋の紅葉シーズン」。山全体が赤・橙・黄色の鮮やかなグラデーションに包まれ、湯船の上にも色づいたモミジの葉が静かに舞い落ちる「紅葉露天風呂」は、日本の四季の美意識が凝縮された最高峰の情景です。男体山と中禅寺湖の湖畔に建ち紅葉の森に抱かれるクラシックリゾート「日光中禅寺温泉 中禅寺金谷ホテル」、大堰川と渡月橋のすぐそばで嵐山全体の紅葉絵巻を特等席で眺める京都の名門「渡月亭」、そして小涌谷の豊かな自然林に包まれ秋風を感じながら名湯を愉しめる「箱根小涌園 美山楓林」。紅葉の見頃となる10月〜11月の温泉旅館は全国から予約が殺到し、半年以上前から満室になることも珍しくありませんが、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期間3年）を活用すれば、実質自己負担2,000円で驚くほどお得に紅葉の名宿をリザーブ可能です。秋の息を呑む絶景と美食に出逢う、極上の紅葉温泉紀行へ出かけましょう。
+            日本列島が北から南へと燃えるような色彩に染まりゆく「冬の温泉シーズン＆年末駆け込み」。山全体が赤・橙・黄色の鮮やかなグラデーションに包まれ、湯船の上にも色づいたモミジの葉が静かに舞い落ちる「紅葉露天風呂」は、日本の四季の美意識が凝縮された最高峰の情景です。男体山と中禅寺湖の湖畔に建ち紅葉の森に抱かれるクラシックリゾート「日光中禅寺温泉 中禅寺金谷ホテル」、大堰川と渡月橋のすぐそばで嵐山全体の紅葉絵巻を特等席で眺める京都の名門「渡月亭」、そして小涌谷の豊かな自然林に包まれ秋風を感じながら名湯を愉しめる「箱根小涌園 美山楓林」。冬の温泉と観光となる10月〜11月の温泉旅館は全国から予約が殺到し、半年以上前から満室になることも珍しくありませんが、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期間3年）を活用すれば、実質自己負担2,000円で驚くほどお得に紅葉の名宿をリザーブ可能です。秋の息を呑む絶景と美食に出逢う、極上の紅葉温泉紀行へ出かけましょう。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
             <span>✓ 寄付額の最大30％相当が宿泊クーポンに</span>
@@ -115,7 +115,7 @@ export default function FurusatoAutumnFoliageOpenAirStayPage() {
                 <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">争奪戦の「紅葉特等席客室・展望露天」をふるさと納税クーポンでお得に確保</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                秋の紅葉シーズンは年間で最も宿泊料金が高騰するトップシーズンのひとつ。ふるさと納税クーポンを使えば、宿泊費の最大30％が控除補助されるため、普段は手の届きにくい紅葉ビュー客室や高級露天風呂付き客室も控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）お得に滞在できます。
+                冬の温泉シーズン＆年末駆け込みは年間で最も宿泊料金が高騰するトップシーズンのひとつ。ふるさと納税クーポンを使えば、宿泊費の最大30％が控除補助されるため、普段は手の届きにくい紅葉ビュー客室や高級露天風呂付き客室も控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）お得に滞在できます。
               </p>
             </div>
   
@@ -128,7 +128,7 @@ export default function FurusatoAutumnFoliageOpenAirStayPage() {
                 <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">日帰りの混雑を回避！夜の幻想的な紅葉ライトアップや早朝の朝露散策を独占</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                嵐山や日光、箱根などの紅葉名所は日中大変な混雑となりますが、現地に宿泊すれば日帰り客が去った後のライトアップされた幻想的な夜紅葉や、澄み切った朝の光に照らされる静かな散策道をゆったりと独占して楽しむことができます。
+                嵐山や日光、箱根などの冬の観光名所は日中大変な混雑となりますが、現地に宿泊すれば日帰り客が去った後のライトアップされた幻想的な夜紅葉や、澄み切った朝の光に照らされる静かな散策道をゆったりと独占して楽しむことができます。
               </p>
             </div>
   
@@ -153,7 +153,7 @@ export default function FurusatoAutumnFoliageOpenAirStayPage() {
           <div className="mb-8">
             <h2 className="text-2xl md:text-3xl font-bold font-serif text-stone-800 mb-3 flex items-center gap-3"><span className="text-amber-600 text-xl md:text-2xl">◆</span>
               ふるさと納税で泊まる厳選名宿</h2>
-            <p className="text-stone-600 text-sm leading-relaxed">楽天トラベル公式データから最新の実在宿データを取得。対象自治体のふるさと納税クーポンを利用して控除上限内で実質2,000円自己負担（最大30%クーポン還元）で泊まれる名宿です。
+            <p className="text-stone-600 text-sm leading-relaxed">楽天トラベル公式データから最新の実在宿データを取得。対象自治体のふるさと納税クーポンを利用して控除上限内で実質2,000円自己負担（最大30%寄付額の最大30%分のクーポン）で泊まれる名宿です。
             </p>
           </div>
 
@@ -215,7 +215,73 @@ export default function FurusatoAutumnFoliageOpenAirStayPage() {
                   </a>
                 </div>
               </div>
-            </article>
+            
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
+    </article>
     
 
             {/* ホテルカード 2 */}
@@ -238,11 +304,11 @@ export default function FurusatoAutumnFoliageOpenAirStayPage() {
               <div className="p-6 md:p-8 flex-1 flex flex-col justify-between">
                 <div>
                   <div className="inline-block text-xs text-amber-800 bg-amber-50 font-semibold px-2.5 py-1 rounded-md mb-2 border border-amber-200/60">
-                    京都府京都市・嵐山渡月橋たもとで愛でる錦秋の紅葉絵巻と伝統京懐石
+                    京都府京都市・嵐山渡月橋たもとで愛でる冬の絶景と名湯絵巻と伝統京懐石
                   </div>
                   <h3 className="text-xl md:text-2xl font-bold font-serif text-stone-900 mb-3 leading-snug">京都　嵐山温泉　渡月亭</h3>
                   <p className="text-stone-700 text-sm md:text-base leading-relaxed mb-4 font-normal">
-                    京都随一の紅葉名所・嵐山の大堰川にかかる渡月橋の南詰に位置し、創業百二十余年の伝統を誇る名門料理旅館。宿を一歩出れば、赤や黄に染まる嵐山全体のパノラマが目の前に広がり、天龍寺や竹林の小径への散策にも最高のロケーションです。客室や食事処でいただく京懐石は、秋の味覚である丹波栗や松茸、生麩や京野菜を美しく盛り込んだ職人技の極み。嵐山温泉の肌に優しい湯に浸かりながら、古都の雅な秋の風情に心ゆくまで浸ることができます。
+                    京都随一の冬の観光名所・嵐山の大堰川にかかる渡月橋の南詰に位置し、創業百二十余年の伝統を誇る名門料理旅館。宿を一歩出れば、赤や黄に染まる嵐山全体のパノラマが目の前に広がり、天龍寺や竹林の小径への散策にも最高のロケーションです。客室や食事処でいただく京懐石は、秋の味覚である丹波栗や松茸、生麩や京野菜を美しく盛り込んだ職人技の極み。嵐山温泉の肌に優しい湯に浸かりながら、古都の雅な秋の風情に心ゆくまで浸ることができます。
                   </p>
                   <p className="text-stone-500 text-xs italic bg-stone-50 p-3 rounded-xl border border-stone-100 mb-4 leading-relaxed">訪れるすべてのお客様に心安らぐ贅沢な寛ぎの時間を提供し、高い評価を獲得している極上宿です。
                   </p>

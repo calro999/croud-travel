@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: "エメラルドグリーンの海と満天の星！石垣島の天然ビーチ直結リゾート＆赤瓦プライベートヴィラ×ふるさと納税完全攻略ガイド【2026年最新】フサキ・ANAインターコンチネンタル・グランヴィリオ！石垣島の天然ビーチ直結リゾート＆赤瓦プライベートヴィラ×ふるさと納税完全攻略ガイド【2026年最新】フサキ・ANAインターコンチネンタル・グランヴィリオ",
-  description: '日本屈指の南国アイランド・沖縄県石垣島！エメラルドの川平湾、八重山諸島の絶景パノラマ。「フサキビーチリゾート」「ANAインターコンチネンタル石垣リゾート」「グランヴィリオリゾート石垣島」を、沖縄県石垣市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。天然ビーチ直結、県内最大級ウォータースライダー、石垣牛ステーキを満喫。',
+  description: '日本屈指の南国アイランド・沖縄県石垣島！エメラルドの川平湾、八重山諸島の絶景パノラマ。「フサキビーチリゾート」「ANAインターコンチネンタル石垣リゾート」「グランヴィリオリゾート石垣島」を、沖縄県石垣市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポン…',
   keywords: ["2026年最新", "フサキ", "ANAインターコンチネンタル", "グランヴィリオ", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ishigakijima-resort-villa-luxury-stay/",
@@ -88,7 +88,7 @@ export default function FurusatoIshigakijimaLuxuryStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">透き通るエメラルドグリーンの美ら海、夜空を埋め尽くす満天の天の川。南の楽園・石垣島で叶える極上リゾートステイへ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          八重山諸島の玄関口であり、世界屈指の透明度を誇る海に囲まれた南国の楽園「沖縄県・石垣島（いしがきじま）」。世界的ガイドブックで最高評価三ツ星を獲得した景勝地「川平湾」のエメラルドグリーンのグラデーションをはじめ、亜熱帯のマングローブ林、そして日本初の星空保護区に認定された満天の星空と南十字星——。五感のすべてを解き放つ大自然の魅力に溢れています。石垣島のリゾート滞在の醍醐味は、手付かずの天然白砂ビーチに直結した広大な敷地、沖縄伝統の赤瓦屋根が連なるプライベートヴィラ、そして水平線に沈む夕日を一望するインフィニティプール。日常の喧騒から完全に隔絶された南国時間が流れています。さらに食の感動も見逃せません。温暖な気候とミネラル豊富な牧草で育った幻の最高級黒毛和牛「石垣牛（いしがきぎゅう）」のジューシーな炭火ステーキや鉄板焼き、獲れたて新鮮な島魚のお造り、香り高い八重山そばや島野菜など、南国ならではの豊かな恵みを贅沢に堪能できます。本特集では、天然ビーチ直結で赤瓦ヴィラと県内最大級のスプラッシュパークがファミリー・カップルに絶大な人気を誇る「フサキビーチリゾート ホテル＆ヴィラズ」、マエサトビーチを望みワンランク上のクラブインターコンチネンタル棟を擁する世界水準の「ANAインターコンチネンタル石垣リゾート」、そして八重山諸島を見晴らすパノラマと充実の露天風呂・岩盤浴スパが魅力の「グランヴィリオリゾート石垣島」の3大リゾートを厳選。沖縄県石垣市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの石垣島リゾート旅をお得に予約しましょう。
+          八重山諸島の玄関口であり、世界屈指の透明度を誇る海に囲まれた南国の楽園「沖縄県・石垣島（いしがきじま）」。世界的ガイドブックで最高評価三ツ星を獲得した景勝地「川平湾」のエメラルドグリーンのグラデーションをはじめ、亜熱帯のマングローブ林、そして日本初の星空保護区に認定された満天の星空と南十字星——。五感のすべてを解き放つ大自然の魅力に溢れています。石垣島のリゾート滞在の醍醐味は、手付かずの天然白砂ビーチに直結した広大な敷地、沖縄伝統の赤瓦屋根が連なるプライベートヴィラ、そして水平線に沈む夕日を一望するインフィニティプール。日常の喧騒から完全に隔絶された南国時間が流れています。さらに食の感動も見逃せません。温暖な気候とミネラル豊富な牧草で育った幻の最高級黒毛和牛「石垣牛（いしがきぎゅう）」のジューシーな炭火ステーキや鉄板焼き、獲れたて新鮮な島魚のお造り、香り高い八重山そばや島野菜など、南国ならではの豊かな恵みを贅沢に堪能できます。本特集では、天然ビーチ直結で赤瓦ヴィラと県内最大級のスプラッシュパークがファミリー・カップルに絶大な人気を誇る「フサキビーチリゾート ホテル＆ヴィラズ」、マエサトビーチを望みワンランク上のクラブインターコンチネンタル棟を擁する世界水準の「ANAインターコンチネンタル石垣リゾート」、そして八重山諸島を見晴らすパノラマと充実の露天風呂・岩盤浴スパが魅力の「グランヴィリオリゾート石垣島」の3大リゾートを厳選。沖縄県石垣市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの石垣島リゾート旅をお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -139,7 +139,7 @@ export default function FurusatoIshigakijimaLuxuryStayPage() {
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
             <span className="text-3xl font-black text-amber-600 block mb-2">03</span>
             <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">石垣市ふるさと納税で最大30％OFF！3年間有効クーポンでオフシーズン・連休も自在に予約</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">宿泊料金が高騰しやすい南国リゾートもふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%クーポン還元）。寄付から3年間有効なので、ベストシーズンの夏休みや冬の避寒旅行に最適です。</p>
+            <p className="text-sm text-gray-600 leading-relaxed">宿泊料金が高騰しやすい南国リゾートもふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）。寄付から3年間有効なので、ベストシーズンの夏休みや冬の避寒旅行に最適です。</p>
           </div>
         </div>
       </section>
@@ -352,6 +352,72 @@ export default function FurusatoIshigakijimaLuxuryStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-ishigakijima-resort-villa-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

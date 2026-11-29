@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '源泉数・湧出量日本一！別府八湯＆地獄めぐりと大パノラマ露天風呂名門ホテル×ふるさと納税極上旅ガイド杉乃井・山水館・亀の井',
-  description: '源泉数・湧出量ともに日本一を誇るおんせん県おおいたの象徴・別府温泉！大迫力の地獄めぐりと湯けむり景観。「別府温泉 杉乃井ホテル」「別府鉄輪温泉 ホテル山水館」「亀の井ホテル 別府」を、大分県別府市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。大展望露天風呂棚湯、地獄蒸し、郷土料理バイキングを満喫。',
+  description: '湯けむり立ち込める世界屈指の温泉都市・別府！コバルトブルーの海地獄や血の池地獄観光と名湯リゾートホテル。大分県別府市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["源泉数", "湧出量日本一！別府八湯", "2026年最新", "杉乃井", "山水館", "亀の井", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-beppu-onsen-jigoku-meguri-stay/",
   },
   openGraph: {
     title: '源泉数・湧出量日本一！別府八湯＆地獄めぐりと大パノラマ露天風呂名門ホテル×ふるさと納税極上旅ガイド杉乃井・山水館・亀の井',
-    description: '源泉数・湧出量ともに日本一を誇るおんせん県おおいたの象徴・別府温泉！大迫力の地獄めぐりと湯けむり景観。「別府温泉 杉乃井ホテル」「別府鉄輪温泉 ホテル山水館」「亀の井ホテル 別府」を、大分県別府市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。大展望露天風呂棚湯、地獄蒸し、郷土料理バイキングを満喫。',
+    description: '湯けむり立ち込める世界屈指の温泉都市・別府！コバルトブルーの海地獄や血の池地獄観光と名湯リゾートホテル。大分県別府市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-beppu-onsen-jigoku-meguri-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -108,6 +108,77 @@ export default function FurusatoBeppuOnsenJigokuStayPage() {
           </ul>
         </div>
       </section>
+
+      {/* 📊 【楽天トラベル公式連携】別府温泉・地獄めぐり ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <div className="space-y-1 border-b border-slate-100 pb-3">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
+            RAKUTEN TRAVEL FURUSATO COUPON TABLE
+          </span>
+          <h3 className="text-lg md:text-xl font-black text-slate-900">
+            【寄付額別】大分県別府市（別府温泉・地獄めぐり）ふるさと納税宿泊クーポン早見表
+          </h3>
+          <p className="text-xs text-slate-500">
+            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>大分県別府市</td>
+                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">
+          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
+        </p>
+
+        {/* 🔗 同一地名・関連記事への本文リンク */}
+        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+          <span className="text-xs font-bold text-slate-700">📍 別府温泉・地獄めぐり 周辺のふるさと納税関連記事・おすすめ特集:</span>
+          <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
+            <li><Link href="/furusato-tax-beppu-kannawa-autumn-leaves-stay/" className="underline hover:text-teal-900">別府鉄輪温泉 湯けむりと地獄蒸し宿特集 →</Link></li>
+            <li><Link href="/furusato-tax-beppu-onsen-suginoi-jigoku-stay/" className="underline hover:text-teal-900">別府杉乃井ホテル＆展望露天風呂ガイド →</Link></li>
+            <li><Link href="/furusato/coupon-table/" className="underline hover:text-teal-900">【主要20自治体横断】ふるさと納税旅行クーポン比較表 →</Link></li>
+            <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
+          </ul>
+        </div>
+      </section>
+  
 
       {/* 目次 */}
       <section className="bg-gray-50 rounded-xl p-5 mb-12 border border-gray-200">
@@ -351,6 +422,29 @@ export default function FurusatoBeppuOnsenJigokuStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-beppu-onsen-jigoku-meguri-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
     </article>
   );
 }

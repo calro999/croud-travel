@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '宮島・紅葉谷公園の深紅のモミジ＆嚴島神社大鳥居！宮島温泉名旅館×ふるさと納税厳選ガイド広島',
-  description: '11月中旬〜下旬に約700本のもみじが燃え盛る日本三景・宮島の「紅葉谷公園」。世界遺産・嚴島神社の海に浮かぶ大鳥居と秋の夕景、島内に佇む「宮島温泉 滝乃荘」「宮島ホテルまこと」「宮島 ホテル菊乃家」で広島名物の焼き牡蠣や穴子飯・広島牛を堪能。ふるさと納税トラベルクーポンで実質2,000円。',
+  description: '世界遺産・安芸の宮島へ！冬の厳島神社初詣や雪化粧の大鳥居、名物牡蠣会席を味わう極上宿。広島県廿日市市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有期限3年・実質2,000円負担で予約する完全ガイド。',
   keywords: ["宮島", "紅葉谷公園の深紅のモミジ", "2026年末・冬休み対応", "広島", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-miyajima-momijidani-autumn-leaves-stay/"
   },
   openGraph: {
     title: '宮島・紅葉谷公園の深紅のモミジ＆嚴島神社大鳥居！宮島温泉名旅館×ふるさと納税厳選ガイド広島',
-    description: '11月中旬〜下旬に約700本のもみじが燃え盛る日本三景・宮島の「紅葉谷公園」。世界遺産・嚴島神社の海に浮かぶ大鳥居と秋の夕景、島内に佇む「宮島温泉 滝乃荘」「宮島ホテルまこと」「宮島 ホテル菊乃家」で広島名物の焼き牡蠣や穴子飯・広島牛を堪能。ふるさと納税トラベルクーポンで実質2,000円。',
+    description: '世界遺産・安芸の宮島へ！冬の厳島神社初詣や雪化粧の大鳥居、名物牡蠣会席を味わう極上宿。広島県廿日市市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有期限3年・実質2,000円負担で予約する完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-miyajima-momijidani-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -118,7 +118,7 @@ export default function FeatureArticlePage() {
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6">宮島・紅葉谷公園の深紅のモミジ＆嚴島神社大鳥居！宮島温泉名旅館×ふるさと納税厳選ガイド広島</h1>
           <p className="text-sm md:text-lg text-stone-200 max-w-3xl mx-auto leading-relaxed">
-            世界遺産・嚴島神社の秋景色と紅葉谷公園の深紅絵巻、焼き牡蠣と名物穴子飯ステイ。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%クーポン還元）で憧れの上質宿へ滞在できます。
+            世界遺産・嚴島神社の秋景色と紅葉谷公園の深紅絵巻、焼き牡蠣と名物穴子飯ステイ。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
           </p>
         </div>
       </header>
@@ -129,6 +129,77 @@ export default function FeatureArticlePage() {
       <div className="max-w-5xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* メインコンテンツ */}
         <article className="lg:col-span-2 space-y-10">
+
+      {/* 📊 【楽天トラベル公式連携】宮島・厳島神社 ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <div className="space-y-1 border-b border-slate-100 pb-3">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
+            RAKUTEN TRAVEL FURUSATO COUPON TABLE
+          </span>
+          <h3 className="text-lg md:text-xl font-black text-slate-900">
+            【寄付額別】広島県廿日市市（宮島・厳島神社）ふるさと納税宿泊クーポン早見表
+          </h3>
+          <p className="text-xs text-slate-500">
+            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>広島県廿日市市</td>
+                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">
+          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
+        </p>
+
+        {/* 🔗 同一地名・関連記事への本文リンク */}
+        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+          <span className="text-xs font-bold text-slate-700">📍 宮島・厳島神社 周辺のふるさと納税関連記事・おすすめ特集:</span>
+          <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
+            <li><Link href="/furusato-tax-miyajima-autumn-leaves-stay/" className="underline hover:text-teal-900">宮島のおすすめ厳選宿選びガイド →</Link></li>
+            <li><Link href="/furusato-tax-miyajima-itsukushima-shrine-luxury-stay/" className="underline hover:text-teal-900">厳島神社参拝と高級旅館特集 →</Link></li>
+            <li><Link href="/furusato/coupon-table/" className="underline hover:text-teal-900">【主要20自治体横断】ふるさと納税旅行クーポン比較表 →</Link></li>
+            <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
+          </ul>
+        </div>
+      </section>
+  
           {/* エリア概要セクション */}
           <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200/80">
             <h2 className="text-xl md:text-2xl font-bold text-stone-900 mb-4 pb-3 border-b border-stone-200 flex items-center gap-3">秋の風情と旬の味覚を堪能する特別な旅</h2>
@@ -140,7 +211,7 @@ export default function FeatureArticlePage() {
               <ul className="text-xs md:text-sm text-amber-900 space-y-2 list-disc list-inside">
                 <li><strong>見頃の紅葉パノラマ：</strong>標高や日当たりで刻一刻と変化するグラデーションを鑑賞</li>
                 <li><strong>極上の温泉と湯巡り：</strong>朝夕の冷え込む秋風の中で入る露天風呂は格別の贅沢</li>
-                <li><strong>控除上限内なら自己負担実質2,000円（最大30%クーポン還元）：</strong>楽天ふるさと納税トラベルクーポンで賢く予約</li>
+                <li><strong>控除上限内なら自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）：</strong>楽天ふるさと納税トラベルクーポンで賢く予約</li>
               </ul>
             </div>
           </section>
@@ -353,7 +424,30 @@ export default function FeatureArticlePage() {
               </div>
             </div>
           </section>
-        </article>
+        
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    </article>
 
         {/* サイドバー */}
         <aside className="space-y-6">

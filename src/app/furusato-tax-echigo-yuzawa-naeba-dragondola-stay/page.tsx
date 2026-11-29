@@ -113,6 +113,15 @@ export default function Page() {
           </div>
         </div>
       </header>
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>越後湯沢温泉</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-echigo-yuzawa-onsen-snow-country-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            越後湯沢温泉代表特集を見る →
+          </Link>
+        </div>
+        
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
         <ShareButtons title={"苗場ドラゴンドラの紅葉空中散歩と越後湯沢温泉！南魚沼産新米コシヒカリと地酒を味わう秋の新潟旅"} url={"https://croud-travel.pages.dev/furusato-tax-echigo-yuzawa-naeba-dragondola-stay/"} />
       </div>

@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州',
-  description: '10月下旬〜11月下旬に見頃を迎える日本三大奇勝「耶馬渓（大分）」と九州本土最高峰「九重連山」、そして全国屈指の人気温泉郷「黒川温泉（熊本）」。名物「入湯手形」で巡る大自然の絶景露天風呂！「旅館 奥の湯」「旅館 山河」「やまびこ旅館」。肥後あか牛と秋の山里会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+  description: '10月下旬〜11月下旬に見頃を迎える日本三大奇勝「耶馬渓（大分）」と九州本土最高峰「九重連山」、そして全国屈指の人気温泉郷「黒川温泉（熊本）」。名物「入湯手形」で巡る大自然の絶景露天風呂！「旅館 奥の湯」「旅館 山河」「やまびこ旅館」。肥後あか牛と秋の山里会席を、',
   keywords: ["九重連山", "2026年末・冬休み対応", "九州", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"
@@ -86,6 +86,15 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
           </div>
         </div>
       </header>
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>黒川温泉</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-kurokawa-onsen-yumeguri-luxury-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            黒川温泉代表特集を見る →
+          </Link>
+        </div>
+        
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
         <ShareButtons title={"奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州"} url={"https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"} />
       </div>
@@ -95,7 +104,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">奇岩そびえる耶馬渓の錦秋と、渓流沿いに湯煙たなびく黒川の里。九州が誇る大自然と名湯に抱かれる癒やしの休日へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            日本三大奇景の一つに数えられ、新日本三景でもある大分県中津市の「耶馬渓（やばけい）」。10月下旬から11月下旬にかけて、一目八景（いちもくはっけい）と呼ばれる展望台からは、夫婦岩や烏帽子岩などの奇岩群と色鮮やかなカエデ・イチョウが織りなすまるで山水画のような紅葉美が広がります。さらに九重連山の雄大なススキの草原「長者原」をドライブして辿り着くのが、熊本県南小国町の山あいに佇む憧れの温泉地「黒川温泉」です。黒川温泉の最大の魅力は、地域全体が一つの宿のように統一された木造の景観美と、名物「入湯手形」を使って巡る個性豊かな露天風呂の数々。渓流のせせらぎを聞きながら入る野天風呂や、森に包まれた洞窟風呂、竹林を望む露天風呂など、野趣あふれる湯浴みが楽しめます。田の原川の上流に佇み茅葺き屋根と多彩な湯船を誇る「旅館 奥の湯」、森の深閑とした静寂に包まれ二つの自家源泉を持つ名門「旅館 山河」、そして大仙人の湯など巨岩を配した名物大露天風呂を誇る「やまびこ旅館」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）賢く予約し、極上の九州秋旅へ出かけましょう。
+            日本三大奇景の一つに数えられ、新日本三景でもある大分県中津市の「耶馬渓（やばけい）」。10月下旬から11月下旬にかけて、一目八景（いちもくはっけい）と呼ばれる展望台からは、夫婦岩や烏帽子岩などの奇岩群と色鮮やかなカエデ・イチョウが織りなすまるで山水画のような紅葉美が広がります。さらに九重連山の雄大なススキの草原「長者原」をドライブして辿り着くのが、熊本県南小国町の山あいに佇む憧れの温泉地「黒川温泉」です。黒川温泉の最大の魅力は、地域全体が一つの宿のように統一された木造の景観美と、名物「入湯手形」を使って巡る個性豊かな露天風呂の数々。渓流のせせらぎを聞きながら入る野天風呂や、森に包まれた洞窟風呂、竹林を望む露天風呂など、野趣あふれる湯浴みが楽しめます。田の原川の上流に佇み茅葺き屋根と多彩な湯船を誇る「旅館 奥の湯」、森の深閑とした静寂に包まれ二つの自家源泉を持つ名門「旅館 山河」、そして大仙人の湯など巨岩を配した名物大露天風呂を誇る「やまびこ旅館」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）賢く予約し、極上の九州秋旅へ出かけましょう。
           </p>
         </section>
 
@@ -557,6 +566,51 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州"} url={"https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-yabakei-kurokawa-autumn-leaves-stay" />
 </div>
         </section>

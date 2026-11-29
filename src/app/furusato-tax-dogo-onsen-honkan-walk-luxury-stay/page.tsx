@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '三千年の歴史を誇る日本最古の名湯！道後温泉本館徒歩圏＆名門旅館×ふるさと納税極上旅ガイドふなや・道後御湯・道後プリンス',
-  description: '日本最古の温泉・道後温泉！重要文化財「道後温泉本館」の保存修理完了で賑わう温泉街へ徒歩すぐ。「道後温泉 ふなや」「道後御湯」「道後プリンスホテル」を、愛媛県松山市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。創業390余年の皇族御用達宿、全室客室露天風呂、8つの露天風呂とボンネットバスを堪能。',
+  description: '保存修理を終えた道後温泉本館へ徒歩すぐ！3000年の歴史を誇る美肌の湯と新鮮な瀬戸内鯛めし会席。愛媛県松山市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の道後温泉旅。',
   keywords: ["2026年最新", "ふなや", "道後御湯", "道後プリンス", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-dogo-onsen-honkan-walk-luxury-stay/",
   },
   openGraph: {
     title: '三千年の歴史を誇る日本最古の名湯！道後温泉本館徒歩圏＆名門旅館×ふるさと納税極上旅ガイドふなや・道後御湯・道後プリンス',
-    description: '日本最古の温泉・道後温泉！重要文化財「道後温泉本館」の保存修理完了で賑わう温泉街へ徒歩すぐ。「道後温泉 ふなや」「道後御湯」「道後プリンスホテル」を、愛媛県松山市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。創業390余年の皇族御用達宿、全室客室露天風呂、8つの露天風呂とボンネットバスを堪能。',
+    description: '保存修理を終えた道後温泉本館へ徒歩すぐ！3000年の歴史を誇る美肌の湯と新鮮な瀬戸内鯛めし会席。愛媛県松山市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の道後温泉旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-dogo-onsen-honkan-walk-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -108,6 +108,77 @@ export default function FurusatoDogoOnsenHonkanStayPage() {
           </ul>
         </div>
       </section>
+
+      {/* 📊 【楽天トラベル公式連携】道後温泉本館 ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <div className="space-y-1 border-b border-slate-100 pb-3">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
+            RAKUTEN TRAVEL FURUSATO COUPON TABLE
+          </span>
+          <h3 className="text-lg md:text-xl font-black text-slate-900">
+            【寄付額別】愛媛県松山市（道後温泉本館）ふるさと納税宿泊クーポン早見表
+          </h3>
+          <p className="text-xs text-slate-500">
+            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>愛媛県松山市</td>
+                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">
+          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
+        </p>
+
+        {/* 🔗 同一地名・関連記事への本文リンク */}
+        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+          <span className="text-xs font-bold text-slate-700">📍 道後温泉本館 周辺のふるさと納税関連記事・おすすめ特集:</span>
+          <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
+            <li><Link href="/furusato-tax-dogo-onsen-honkan-heritage-stay/" className="underline hover:text-teal-900">道後温泉 歴史の宿と本館周辺ホテル特集 →</Link></li>
+            <li><Link href="/furusato-tax-ishizuchi-omogo-dogo-autumn-stay/" className="underline hover:text-teal-900">四国の温泉リゾート完全ガイド →</Link></li>
+            <li><Link href="/furusato/coupon-table/" className="underline hover:text-teal-900">【主要20自治体横断】ふるさと納税旅行クーポン比較表 →</Link></li>
+            <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
+          </ul>
+        </div>
+      </section>
+  
 
       {/* 目次 */}
       <section className="bg-gray-50 rounded-xl p-5 mb-12 border border-gray-200">
@@ -352,6 +423,29 @@ export default function FurusatoDogoOnsenHonkanStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-dogo-onsen-honkan-walk-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
     </article>
   );
 }

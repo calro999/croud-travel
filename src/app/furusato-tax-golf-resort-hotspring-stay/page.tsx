@@ -82,7 +82,7 @@ export default function Page() {
             週末のゴルフ仲間とのラウンドや、夫婦でのリゾートゴルフ旅行。名門トーナメントコースでのプレー代、カート代、前泊・後泊の温泉ホテル宿泊費を合わせると、1回のトリップで1人あたり5万〜15万円、グループなら数十万円に達することも珍しくありません。高所得者層が多いゴルファーにこそ最強の味方となるのが、楽天ふるさと納税のトラベルクーポンです。自治体に寄付して獲得したクーポン（寄付額の最大30％相当）は、ゴルフ場併設の温泉リゾートホテルや提携ゴルフパックの宿泊代金にそのまま充当可能。世界のトッププロが挑んだ伊豆・川奈のフジサンケイレディスクラシック開催地、軽井沢の雄大な浅間山を望む高原コース、宮古島のエメラルドグリーンの海越えホールなど、ゴルファー垂涎の憧れリゾートをご紹介します。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
-            <span>✓ 寄付額の最大30％相当を宿泊クーポン還元</span>
+            <span>✓ 寄付額の最大30％相当を宿泊寄付額の最大30%分のクーポン</span>
             <span>✓ クーポンの有効期限はゆとりの3年間</span>
             <span>✓ 予約済みでも「あとから割引」対応</span>
           </div>
@@ -118,7 +118,7 @@ export default function Page() {
               </span>
               <span>ポイント①：高額になりがちな「ゴルフ旅行総額」をふるさと納税で一発圧縮</span></h3>
             <p className="text-stone-700 text-sm md:text-base leading-relaxed pl-11">
-              年収1,500万円で約40万円、年収2,000万円なら約50万円以上になるふるさと納税の控除上限額。宿泊とゴルフプレーがセットになったリゾートホテルプランにクーポンを適用すれば、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの名門コース合宿が実現します。
+              年収1,500万円で約40万円、年収2,000万円なら約50万円以上になるふるさと納税の控除上限額。宿泊とゴルフプレーがセットになったリゾートホテルプランにクーポンを適用すれば、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの名門コース合宿が実現します。
             </p>
           </div>
   
@@ -603,6 +603,51 @@ export default function Page() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"名門ゴルフをふるさと納税でお得に旅する！極上トーナメントコース＆温泉ホテル宿泊パック厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-golf-resort-hotspring-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-golf-resort-hotspring-stay" />
 </div>
         </section>

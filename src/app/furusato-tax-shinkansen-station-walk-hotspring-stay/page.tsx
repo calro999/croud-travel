@@ -82,7 +82,7 @@ export default function Page() {
             「地方の名湯に泊まりたいけれど、慣れない土地でのレンタカー運転が苦手」「冬の温泉に行きたいけれど、凍結した雪道を運転するのが怖い」「免許を返納した親を温泉に連れて行ってあげたい」。そんな旅行者から絶大な支持を集めているのが、新幹線の駅から徒歩圏内、または駅前から無料送迎が直結している駅近名湯宿です。移動中の渋滞や運転のプレッシャーが一切なく、駅弁をつまみながら地酒を飲み、新幹線を降りたらすぐに旅館の温かいお出迎えを受けられます。さらに楽天ふるさと納税のトラベルクーポンを活用すれば、新幹線停車駅を擁する湯沢町、熱海市、加賀市などの名門温泉旅館に実質30％割引でステイ可能。手軽さと贅沢を両立したスマートな温泉旅をご紹介します。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
-            <span>✓ 寄付額の最大30％相当を宿泊クーポン還元</span>
+            <span>✓ 寄付額の最大30％相当を宿泊寄付額の最大30%分のクーポン</span>
             <span>✓ クーポンの有効期限はゆとりの3年間</span>
             <span>✓ 予約済みでも「あとから割引」対応</span>
           </div>
@@ -603,6 +603,51 @@ export default function Page() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"車なし・雪道運転不要：新幹線駅直結＆駅徒歩圏内の名湯温泉旅館ふるさと納税ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-shinkansen-station-walk-hotspring-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-shinkansen-station-walk-hotspring-stay" />
 </div>
         </section>

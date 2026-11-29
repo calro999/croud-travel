@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '渡月橋と竹林の小径の静寂！京都嵐山温泉の保津川一望ラグジュアリー＆老舗料理旅館×ふるさと納税極上旅ガイド翠嵐・花伝抄・辨慶',
-  description: '四季折々の雅が息づく平安の保養地・京都嵐山！渡月橋の借景と竹林の小径散策。「翠嵐 ラグジュアリーコレクションホテル 京都」「京都 嵐山温泉 花伝抄」「嵐山温泉 嵐山辨慶」を、京都府京都市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。露天風呂付客室、五つの貸切風呂、本格京料理会席を満喫。',
+  description: '四季折々の雅が息づく平安の保養地・京都嵐山！渡月橋の借景と竹林の小径散策。「翠嵐 ラグジュアリーコレクションホテル 京都」「京都 嵐山温泉 花伝抄」「嵐山温泉 嵐山辨慶」を、京都府京都市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガ…',
   keywords: ["2026年最新", "翠嵐", "花伝抄", "辨慶", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-bamboo-luxury-stay/",
@@ -80,6 +80,15 @@ export default function FurusatoKyotoArashiyamaBambooStayPage() {
           <span className="bg-green-100 text-green-900 px-2 py-0.5 rounded font-medium">実質負担2,000円対象</span>
         </div>
       </header>
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>京都嵐山</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-arashiyama-togetsukyo-autumn-leaves-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            京都嵐山代表特集を見る →
+          </Link>
+        </div>
+        
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
         <ShareButtons title={"渡月橋と竹林の小径の静寂！京都嵐山温泉の保津川一望ラグジュアリー＆老舗料理旅館×ふるさと納税極上旅ガイド翠嵐・花伝抄・辨慶"} url={"https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-bamboo-luxury-stay/"} />
       </div>
@@ -88,7 +97,7 @@ export default function FurusatoKyotoArashiyamaBambooStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">保津川のせせらぎ、渡月橋を渡る風、青々と茂る竹林の小径。千年の雅に包まれる嵐山温泉の極上休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          かつて平安貴族たちが別荘を構え、風流を尽くした風光明媚の地「京都・嵐山（あらしやま）」。大堰川（保津川）に優美に架かる「渡月橋」、青竹が天を覆い涼やかな木漏れ日が降り注ぐ「竹林の小径」、そして世界遺産・天龍寺の壮大な回遊式庭園など、歩く先々で日本の美意識の粋に出会える古都屈指の観光名所です。この嵐山の奥座敷で愛され続けているのが、しっとりとした湯触りが心地よい「嵐山温泉」。弱アルカリ性の単純温泉は「美肌の湯」として親しまれ、観光で歩き疲れた体をやさしく包み込んで解きほぐしてくれます。夕暮れの保津川沿いで鵜飼の篝火を眺めたり、早朝の観光客が少ない竹林を散策したりできるのは、嵐山に宿泊する旅人だけに許された特別な贅沢。さらに食事は、京都の伝統工芸のような美しさを誇る本格京料理会席。旬の京野菜、湯葉、生麩、厳選された京都肉を、四季の彩りとともに器に映し出した料理の数々は、まさに五感で味わう芸術品です。本特集では、保津川のほとりに佇みプライベート温泉露天風呂付き客室と歴史的建造物カフェを誇る世界最高峰のラグジュアリーホテル「翠嵐 ラグジュアリーコレクションホテル 京都」、阪急嵐山駅徒歩1分・全館畳敷きで5つの趣異なる無料貸切風呂と四季の京会席が評判の「京都 嵐山温泉 花伝抄」、そして大堰川の清流を正面に望み伝統の京懐石と嵐山温泉の檜露天風呂を堪能できる老舗料理旅館「嵐山温泉 嵐山辨慶」の3宿を厳選。京都府京都市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの嵐山ステイをお得に予約しましょう。
+          かつて平安貴族たちが別荘を構え、風流を尽くした風光明媚の地「京都・嵐山（あらしやま）」。大堰川（保津川）に優美に架かる「渡月橋」、青竹が天を覆い涼やかな木漏れ日が降り注ぐ「竹林の小径」、そして世界遺産・天龍寺の壮大な回遊式庭園など、歩く先々で日本の美意識の粋に出会える古都屈指の観光名所です。この嵐山の奥座敷で愛され続けているのが、しっとりとした湯触りが心地よい「嵐山温泉」。弱アルカリ性の単純温泉は「美肌の湯」として親しまれ、観光で歩き疲れた体をやさしく包み込んで解きほぐしてくれます。夕暮れの保津川沿いで鵜飼の篝火を眺めたり、早朝の観光客が少ない竹林を散策したりできるのは、嵐山に宿泊する旅人だけに許された特別な贅沢。さらに食事は、京都の伝統工芸のような美しさを誇る本格京料理会席。旬の京野菜、湯葉、生麩、厳選された京都肉を、四季の彩りとともに器に映し出した料理の数々は、まさに五感で味わう芸術品です。本特集では、保津川のほとりに佇みプライベート温泉露天風呂付き客室と歴史的建造物カフェを誇る世界最高峰のラグジュアリーホテル「翠嵐 ラグジュアリーコレクションホテル 京都」、阪急嵐山駅徒歩1分・全館畳敷きで5つの趣異なる無料貸切風呂と四季の京会席が評判の「京都 嵐山温泉 花伝抄」、そして大堰川の清流を正面に望み伝統の京懐石と嵐山温泉の檜露天風呂を堪能できる老舗料理旅館「嵐山温泉 嵐山辨慶」の3宿を厳選。京都府京都市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの嵐山ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -351,6 +360,72 @@ export default function FurusatoKyotoArashiyamaBambooStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-kyoto-arashiyama-bamboo-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

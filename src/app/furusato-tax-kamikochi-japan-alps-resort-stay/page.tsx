@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: "神降ちる清流と穂高連峰の絶景！上高地の大正池・梓川温泉＆本格山岳フレンチ名宿×ふるさと納税完全攻略ガイド【2026年最新】ルミエスタ・大正池ホテル・上高地温泉ホテル！上高地の大正池・梓川温泉＆本格山岳フレンチ名宿×ふるさと納税完全攻略ガイド【2026年最新】ルミエスタ・大正池ホテル・上高地温泉ホテル",
-  description: '日本屈指の山岳景勝地・長野県上高地！河童橋、大正池、エメラルドに輝く梓川と穂高連峰のパノラマ。「上高地ルミエスタホテル」「上高地大正池ホテル」「上高地温泉ホテル」を、長野県松本市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。自家源泉天然温泉、朝霧の大正池、極上フレンチフルコースを満喫。',
+  description: '日本屈指の山岳景勝地・長野県上高地！河童橋、大正池、エメラルドに輝く梓川と穂高連峰のパノラマ。「上高地ルミエスタホテル」「上高地大正池ホテル」「上高地温泉ホテル」を、長野県松本市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。',
   keywords: ["梓川温泉", "2026年最新", "ルミエスタ", "大正池ホテル", "上高地温泉ホテル", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kamikochi-japan-alps-resort-stay/",
@@ -88,7 +88,7 @@ export default function FurusatoKamikochiLuxuryStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">梓川の清冽な流れ、朝霧に煙る大正池、聳え立つ穂高連峰の岩峰。マイカー規制に守られた静寂の上高地ステイへ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          標高約1,500メートル、北アルプスの麓に広がる日本を代表する山岳景勝地「長野県・上高地（かみこうち）」。国の特別名勝および特別天然記念物に指定され、一般車両の乗り入れが固く禁じられているからこそ保たれている清らかな空気と手付かずの大自然は、かつて「神降地」と称された神秘的な聖域です。朝日に照らされる雄大な穂高連峰の稜線、水草が揺れる透明度抜群の梓川、幻想的な立ち枯れの木々が湖面に映る「大正池」、そしてシンボルの「河童橋」など、歩を進めるごとに絵画のような絶景が広がります。日帰り観光客が去った夕暮れや、凛とした静寂が支配する早朝の散策を楽しめるのは、上高地エリアに宿泊する者だけに許された特権。上高地の夜空にはプラネタリウムのような満天の星空が広がり、澄み渡る夜の帳が旅人を包み込みます。さらに上高地は、日本における西洋式山岳リゾート発祥の地として、料理のレベルが極めて高いことでも有名。信州の大地が育んだ信州サーモンや信州プレミアム牛、契約農家の高原野菜をふんだんに使った正統派の本格フレンチフルコースや、自家源泉かけ流しの天然温泉は、登山の疲れを優雅に癒やしてくれます。本特集では、霞沢岳を望む梓川のほとりで天然温泉と本格フレンチフルコースを誇る名門「上高地ルミエスタホテル」、大正池の畔に佇む唯一のホテルで朝霧と満天の星が自慢の「星降るホテル 上高地大正池ホテル」、そして上高地で最初に湧出した自家源泉100％かけ流し名湯を持つ老舗「上高地温泉ホテル」の3宿を厳選。長野県松本市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの上高地ステイをお得に予約しましょう。
+          標高約1,500メートル、北アルプスの麓に広がる日本を代表する山岳景勝地「長野県・上高地（かみこうち）」。国の特別名勝および特別天然記念物に指定され、一般車両の乗り入れが固く禁じられているからこそ保たれている清らかな空気と手付かずの大自然は、かつて「神降地」と称された神秘的な聖域です。朝日に照らされる雄大な穂高連峰の稜線、水草が揺れる透明度抜群の梓川、幻想的な立ち枯れの木々が湖面に映る「大正池」、そしてシンボルの「河童橋」など、歩を進めるごとに絵画のような絶景が広がります。日帰り観光客が去った夕暮れや、凛とした静寂が支配する早朝の散策を楽しめるのは、上高地エリアに宿泊する者だけに許された特権。上高地の夜空にはプラネタリウムのような満天の星空が広がり、澄み渡る夜の帳が旅人を包み込みます。さらに上高地は、日本における西洋式山岳リゾート発祥の地として、料理のレベルが極めて高いことでも有名。信州の大地が育んだ信州サーモンや信州プレミアム牛、契約農家の高原野菜をふんだんに使った正統派の本格フレンチフルコースや、自家源泉かけ流しの天然温泉は、登山の疲れを優雅に癒やしてくれます。本特集では、霞沢岳を望む梓川のほとりで天然温泉と本格フレンチフルコースを誇る名門「上高地ルミエスタホテル」、大正池の畔に佇む唯一のホテルで朝霧と満天の星が自慢の「星降るホテル 上高地大正池ホテル」、そして上高地で最初に湧出した自家源泉100％かけ流し名湯を持つ老舗「上高地温泉ホテル」の3宿を厳選。長野県松本市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの上高地ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -139,7 +139,7 @@ export default function FurusatoKamikochiLuxuryStayPage() {
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
             <span className="text-3xl font-black text-amber-600 block mb-2">03</span>
             <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">松本市ふるさと納税で最大30％OFF！3年間有効クーポンで予約争奪戦の上高地を賢く予約</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">営業期間が限られ予約困難な上高地ホテルもふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%クーポン還元）。3年間の有効期間を活かして新緑や紅葉のベストシーズンを確保できます。</p>
+            <p className="text-sm text-gray-600 leading-relaxed">営業期間が限られ予約困難な上高地ホテルもふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）。3年間の有効期間を活かして新緑や紅葉のベストシーズンを確保できます。</p>
           </div>
         </div>
       </section>
@@ -352,6 +352,72 @@ export default function FurusatoKamikochiLuxuryStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-kamikochi-japan-alps-resort-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

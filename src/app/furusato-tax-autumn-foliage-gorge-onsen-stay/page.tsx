@@ -8,11 +8,11 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/" },
   title: '紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿',
-  description: '日本屈指の紅葉名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
+  description: '日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
   keywords: ["紅葉渓谷", "2026年最新", "定山渓", "奥日光", "京都嵐山の秋色名宿", "温泉宿", "宿泊予約"],
   openGraph: {
     title: '紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿',
-    description: '日本屈指の紅葉名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
+    description: '日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,7 +26,7 @@ export default function FurusatoTaxPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税完全ガイド【2026年最新】定山渓・奥日光・京都嵐山の秋色名宿",
-    "description": "日本屈指の紅葉名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。",
+    "description": "日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/",
     "publisher": {
       "@type": "Organization",
@@ -67,7 +67,7 @@ export default function FurusatoTaxPage() {
           </span>
           <h1 className="text-2xl md:text-5xl font-black text-white leading-tight tracking-tight mb-6">紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税ガイド</h1>
           <p className="text-sm md:text-lg text-slate-300 leading-relaxed font-medium">
-            日本屈指の紅葉名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。
+            日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
@@ -97,7 +97,7 @@ export default function FurusatoTaxPage() {
           <div className="absolute top-0 right-0 w-64 h-64 bg-amber-500/5 rounded-full blur-3xl -z-10" />
           <h2 className="text-xl md:text-2xl font-black text-amber-400 mb-4 flex items-center gap-2"><span>燃えるような赤と黄金のパノラマ。湯けむりに包まれて愛でる秋の最高峰リトリート</span></h2>
           <p className="text-slate-300 leading-relaxed text-sm md:text-base font-normal">
-            渓谷全体が赤や黄色、橙色のグラデーションに染まる日本の秋。湯船に身を沈めながら見上げる紅葉のトンネル、水面に浮かぶもみじ葉、そして澄み渡る秋空。季節限定の絶景露天風呂は、日本人の美意識を最も刺激する極上の癒やしです。楽天ふるさと納税を活用すれば、ハイシーズンで予約困難な名門紅葉宿も最大30%オフのトラベルクーポンで控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）優雅に滞在できます。
+            渓谷全体が赤や黄色、橙色のグラデーションに染まる日本の秋。湯船に身を沈めながら見上げる紅葉のトンネル、水面に浮かぶもみじ葉、そして澄み渡る秋空。季節限定の絶景露天風呂は、日本人の美意識を最も刺激する極上の癒やしです。楽天ふるさと納税を活用すれば、ハイシーズンで予約困難な名門紅葉宿も最大30%オフのトラベルクーポンで控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）優雅に滞在できます。
           </p>
         </section>
 
@@ -847,6 +847,51 @@ export default function FurusatoTaxPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿"} url={"https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-autumn-foliage-gorge-onsen-stay" />
 </div>
   );

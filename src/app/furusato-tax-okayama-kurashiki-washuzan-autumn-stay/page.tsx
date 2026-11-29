@@ -123,7 +123,7 @@ export default function Page() {
           <p className="text-stone-700 leading-relaxed">
             秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「岡山・倉敷＆児島・鷲羽山」は、倉敷美観地区の秋ライトアップ・鷲羽山夕景・由加山蓮台寺の紅葉など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
-          <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
+          <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
           <div className="bg-amber-50 border border-amber-200 p-4 rounded-lg mt-4">
             <h3 className="font-bold text-amber-900 text-sm mb-1">【秋旅のポイント】ふるさと納税トラベルクーポンの特徴</h3>
@@ -144,7 +144,7 @@ export default function Page() {
               <ul className="text-sm text-stone-600 space-y-2">
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>倉敷美観地区（大原美術館・倉敷川舟流し）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>鷲羽山展望台（瀬戸大橋パノラマ夕景）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>由加神社本宮・蓮台寺（紅葉名所）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>由加神社本宮・蓮台寺（冬の観光名所）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>児島ジーンズストリート</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>旧野﨑家住宅</li>
               </ul>
@@ -324,7 +324,7 @@ export default function Page() {
               <h3 className="font-bold text-stone-900 text-base">【2日目】朝の清涼な空気と名所・お土産巡り</h3>
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-emerald-700">07:30</span> - 朝風呂で爽やかな目覚め＆地場産食材が並ぶ和朝食</li>
-                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、由加神社本宮・蓮台寺（紅葉名所）を訪問</li>
+                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、由加神社本宮・蓮台寺（冬の観光名所）を訪問</li>
                 <li><span className="font-semibold text-emerald-700">11:30</span> - 児島ジーンズストリートにてお土産選びと散策</li>
                 <li><span className="font-semibold text-emerald-700">13:30</span> - 旅の締めくくりに地元の名物グルメを堪能し帰路へ</li>
               </ul>

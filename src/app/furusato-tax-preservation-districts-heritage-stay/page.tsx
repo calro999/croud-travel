@@ -111,7 +111,7 @@ export default function FurusatoUpgradedPage() {
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">重要伝統的建造物群保存地区（重伝建）の歴史町家宿×ふるさと納税厳選ガイド</h1>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
-            江戸・明治の風情を今に留め、国の重要伝統的建造物群保存地区に選定される美しい町並み。倉敷川沿いの白壁土蔵が美しい「倉敷美観地区」、維新の志士たちが駆け抜けた武家屋敷が残る「萩城下町」、そして中世の自治都市の面影を残す「橿原今井町」。夕暮れのガス灯や格子戸から漏れる灯りに包まれ、歴史ある町家や風情ある湯宿で過ごす大人の休日。楽天ふるさと納税の宿泊割引クーポンを活用して、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）叶える歴史浪漫ステイへご案内します。
+            江戸・明治の風情を今に留め、国の重要伝統的建造物群保存地区に選定される美しい町並み。倉敷川沿いの白壁土蔵が美しい「倉敷美観地区」、維新の志士たちが駆け抜けた武家屋敷が残る「萩城下町」、そして中世の自治都市の面影を残す「橿原今井町」。夕暮れのガス灯や格子戸から漏れる灯りに包まれ、歴史ある町家や風情ある湯宿で過ごす大人の休日。楽天ふるさと納税の宿泊割引クーポンを活用して、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）叶える歴史浪漫ステイへご案内します。
           </p>
 
           {/* 公式キャンペーンCTA */}
@@ -452,6 +452,65 @@ export default function FurusatoUpgradedPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"重要伝統的建造物群保存地区（重伝建）の歴史町家宿×ふるさと納税厳選ガイド倉敷・萩・橿原今井町"} url={"https://croud-travel.pages.dev/furusato-tax-preservation-districts-heritage-stay/"} />
       </div>
+      
+      {/* ❓ よくある質問 FAQ（構造化データ＆表示部） */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "ワンストップ特例申請の締め切りはいつですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "寄付完了日の翌々年同月末まで（実質約3年間）有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
+                }
+              }
+            ]
+          })
+        }}
+      />
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-4">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            よくある質問（FAQ）
+          </h3>
+          <div className="space-y-3 text-xs md:text-sm text-stone-300">
+            <div>
+              <div className="font-bold text-amber-200">Q. すでに予約している宿泊にもクーポンは使えますか？</div>
+              <p className="text-stone-400 mt-0.5">A. はい、チェックイン前日23:59までなら予約後にマイページから「あとからクーポン適用」が可能です。</p>
+            </div>
+            <div>
+              <div className="font-bold text-amber-200">Q. ワンストップ特例申請の提出期限はいつですか？</div>
+              <p className="text-stone-400 mt-0.5">A. 寄付した翌年の1月10日必着です。スマートフォンによるオンライン申請にも対応しています。</p>
+            </div>
+            <div>
+              <div className="font-bold text-amber-200">Q. 宿泊クーポンの有効期限はどのくらいありますか？</div>
+              <p className="text-stone-400 mt-0.5">A. 寄付完了日の翌々年同月末まで（最長3年間）利用可能です。年末に寄付して来年以降の旅行に使えます。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-preservation-districts-heritage-stay" />
 </div>
   );

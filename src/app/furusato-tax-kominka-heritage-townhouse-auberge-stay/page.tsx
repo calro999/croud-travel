@@ -82,7 +82,7 @@ export default function Page() {
             江戸・明治・大正期に建てられた重厚な土蔵や格式ある商家、武家屋敷を、現代の快適性を備えた極上リゾートとして蘇らせた「古民家再生ホテル（分散型ホテル）」。町全体をひとつのホテルに見立て、点在する歴史的建造物に宿泊しながら、石畳の小路を歩き、地元の商店や工房を巡る体験は、日本の本物の文化と人々の暮らしに深く触れる旅として熱い注目を集めています。黒豆や丹波栗で名高い兵庫・丹波篠山、木曽十一宿の風情が色濃く残る長野・奈良井宿、そして飛騨の匠の技が息づく岐阜・飛騨高山。太い梁や格天井、職人が手掛けた漆喰壁の温もりに包まれ、夕食にはその土地のテロワールを凝縮した創作フレンチや和モダン会席を堪能する――歴史的建造物の維持管理には多くの支援が必要ですが、楽天ふるさと納税のトラベルクーポンを活用すれば、自治体の町並み保存を応援しつつ実質30％割引で宿泊可能。時を超えて受け継がれる日本の美意識に泊まる、特別な文化財ステイへご案内します。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
-            <span>✓ 寄付額の最大30％相当を宿泊クーポン還元</span>
+            <span>✓ 寄付額の最大30％相当を宿泊寄付額の最大30%分のクーポン</span>
             <span>✓ クーポンの有効期限はゆとりの3年間</span>
             <span>✓ 予約済みでも「あとから割引」対応</span>
           </div>
@@ -603,6 +603,51 @@ export default function Page() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"古民家再生・町家オーベルジュをふるさと納税でお得に旅する！築100年の土蔵・重伝建商家に泊まる文化財ステイ厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-kominka-heritage-townhouse-auberge-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-kominka-heritage-townhouse-auberge-stay" />
 </div>
         </section>

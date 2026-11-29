@@ -141,7 +141,7 @@ export default function FurusatoTaxPage() {
                   </div>
                   <h3 className="font-bold text-white text-base md:text-lg mb-3">温泉やサウナ後の「最高の一杯」をふるさと納税でお得に</h3>
                   <p className="text-slate-400 text-xs md:text-sm leading-relaxed">
-                    天然温泉や本格ロウリュサウナでととのった直後に、キンと冷えたブルワリー直送ビールを喉に流し込む格別の快感。返礼クーポンで控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）贅沢旅が叶います。
+                    天然温泉や本格ロウリュサウナでととのった直後に、キンと冷えたブルワリー直送ビールを喉に流し込む格別の快感。返礼クーポンで控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）贅沢旅が叶います。
                   </p>
                 </div>
               </div>

@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: "木漏れ日の高原と洗練の森！軽井沢の温泉露天風呂付きラグジュアリーホテル＆本格フレンチ名宿×ふるさと納税完全攻略ガイド【2026年最新】マリオット・プリンスイースト・音羽ノ森！軽井沢の温泉露天風呂付きラグジュアリーホテル＆本格フレンチ名宿×ふるさと納税完全攻略ガイド【2026年最新】マリオット・プリンスイースト・音羽ノ森",
-  description: '日本を代表する最高峰の高原避暑地・軽井沢！白樺と落葉松の森、旧軽井沢銀座散策。「軽井沢マリオットホテル」「軽井沢プリンスホテル イースト」「旧軽井沢 ホテル音羽ノ森」を、長野県軽井沢町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。客室温泉露天風呂、天然温泉スパ、信州牛グリルを満喫。',
+  description: '日本を代表する最高峰の高原避暑地・軽井沢！白樺と落葉松の森、旧軽井沢銀座散策。「軽井沢マリオットホテル」「軽井沢プリンスホテル イースト」「旧軽井沢 ホテル音羽ノ森」を、長野県軽井沢町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイ…',
   keywords: ["2026年最新", "マリオット", "プリンスイースト", "音羽ノ森", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-karuizawa-luxury-resort-villa-stay/",
@@ -88,7 +88,7 @@ export default function FurusatoKaruizawaLuxuryStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">澄んだ高原の空気、風に揺れる白樺の木々。豊かな森と美食に抱かれる軽井沢の優雅なリゾートホリデーへ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          浅間山の南麓、標高約1,000メートルの高原に広がる日本最高峰のリゾート地「軽井沢（かるいざわ）」。明治時代に英国人宣教師A.C.ショーによってその冷涼で美しい自然が見出されて以来、政財界人や文化人、皇族方が愛する国際的な避暑地・別荘地として発展してきました。軽井沢の魅力は、木漏れ日が降り注ぐ白樺や落葉松の並木道、洗練されたカフェやブティックが並ぶ「旧軽井沢銀座通り」、豊かな自然に包まれた「雲場池」の散策など、どこを切り取っても絵になる上品な佇まいです。近年では、浅間山系の良質な天然温泉を引いたハイエンドホテルが続々と登場し、静寂の森を望む客室プライベート露天風呂や広大なスパでのリフレッシュが大人気。さらにディナーは、全国の食通を唸らせる軽井沢ならではの美食。信州の大地が育んだ極上の「信州牛（信州プレミアム牛肉）」のグリル、高原朝採れ野菜の甘み際立つサラダ、清流で育った信州サーモンなど、地元信州の恵みをフレンチや薪火グリルで味わう贅沢なコースが旅を彩ります。本特集では、中軽井沢の森に佇み温泉露天風呂付き客室と信州食材のグリルが評判の世界水準ホテル「軽井沢マリオットホテル」、ショッピングプラザやスキー場に直結し天然温泉スパと森のネイチャー体験が魅力の「軽井沢プリンスホテル イースト」、そして旧軽井沢銀座へ徒歩圏内で格式あるクラシックな洋館と本格フレンチが愛される「旧軽井沢 ホテル音羽ノ森」の3宿を厳選。長野県軽井沢町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの軽井沢ラグジュアリーステイをお得に予約しましょう。
+          浅間山の南麓、標高約1,000メートルの高原に広がる日本最高峰のリゾート地「軽井沢（かるいざわ）」。明治時代に英国人宣教師A.C.ショーによってその冷涼で美しい自然が見出されて以来、政財界人や文化人、皇族方が愛する国際的な避暑地・別荘地として発展してきました。軽井沢の魅力は、木漏れ日が降り注ぐ白樺や落葉松の並木道、洗練されたカフェやブティックが並ぶ「旧軽井沢銀座通り」、豊かな自然に包まれた「雲場池」の散策など、どこを切り取っても絵になる上品な佇まいです。近年では、浅間山系の良質な天然温泉を引いたハイエンドホテルが続々と登場し、静寂の森を望む客室プライベート露天風呂や広大なスパでのリフレッシュが大人気。さらにディナーは、全国の食通を唸らせる軽井沢ならではの美食。信州の大地が育んだ極上の「信州牛（信州プレミアム牛肉）」のグリル、高原朝採れ野菜の甘み際立つサラダ、清流で育った信州サーモンなど、地元信州の恵みをフレンチや薪火グリルで味わう贅沢なコースが旅を彩ります。本特集では、中軽井沢の森に佇み温泉露天風呂付き客室と信州食材のグリルが評判の世界水準ホテル「軽井沢マリオットホテル」、ショッピングプラザやスキー場に直結し天然温泉スパと森のネイチャー体験が魅力の「軽井沢プリンスホテル イースト」、そして旧軽井沢銀座へ徒歩圏内で格式あるクラシックな洋館と本格フレンチが愛される「旧軽井沢 ホテル音羽ノ森」の3宿を厳選。長野県軽井沢町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの軽井沢ラグジュアリーステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -139,7 +139,7 @@ export default function FurusatoKaruizawaLuxuryStayPage() {
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
             <span className="text-3xl font-black text-amber-600 block mb-2">03</span>
             <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">軽井沢町ふるさと納税で最大30％OFF！3年間有効クーポンで避暑や紅葉シーズンに予約</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">ハイシーズンに宿泊料が高騰しやすい軽井沢もふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%クーポン還元）。3年間の有効期間を活かして計画的に利用できます。</p>
+            <p className="text-sm text-gray-600 leading-relaxed">ハイシーズンに宿泊料が高騰しやすい軽井沢もふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）。3年間の有効期間を活かして計画的に利用できます。</p>
           </div>
         </div>
       </section>
@@ -351,6 +351,72 @@ export default function FurusatoKaruizawaLuxuryStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-karuizawa-luxury-resort-villa-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

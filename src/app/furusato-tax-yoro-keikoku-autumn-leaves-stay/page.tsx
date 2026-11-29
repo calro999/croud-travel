@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '関東で最も遅い紅葉！千葉・養老渓谷の粟又の滝＆房総黒湯温泉旅館×ふるさと納税厳選ガイド千葉',
-  description: '11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%クーポン還元）。',
+  description: '11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。',
   keywords: ["関東で最も遅い紅葉！千葉", "養老渓谷の粟又の滝", "房総黒湯温泉旅館×ふるさと納税", "2026年末・冬休み対応", "千葉", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yoro-keikoku-autumn-leaves-stay/"
   },
   openGraph: {
     title: '関東で最も遅い紅葉！千葉・養老渓谷の粟又の滝＆房総黒湯温泉旅館×ふるさと納税厳選ガイド千葉',
-    description: '11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%クーポン還元）。',
+    description: '11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-yoro-keikoku-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,7 +26,7 @@ export default function FeatureArticlePage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "関東で最も遅い紅葉！千葉・養老渓谷の粟又の滝＆房総黒湯温泉旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】千葉",
-    "description": "11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%クーポン還元）。",
+    "description": "11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-yoro-keikoku-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -69,7 +69,7 @@ export default function FeatureArticlePage() {
             </span>
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">関東で最も遅い紅葉！千葉・養老渓谷の粟又の滝＆房総黒湯温泉旅館×ふるさと納税厳選ガイド千葉</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%クーポン還元）。
+              11月下旬〜12月上旬に見頃を迎える関東で最も遅い紅葉スポット「養老渓谷（ようろうけいこく）」。落差30mの名瀑「粟又の滝」遊歩道と紅葉ライトアップ、美肌効果抜群の「養老温泉・黒湯」を愉しめる名宿「喜代元」「鶴乃家」「川の家」で房総の地魚やジビエ料理を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -79,7 +79,7 @@ export default function FeatureArticlePage() {
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
               </span>
               <span className="flex items-center gap-1.5">
-                <span>💰</span> 寄付額の最大30%クーポン還元（実質2,000円）
+                <span>💰</span> 寄付額の最大30%寄付額の最大30%分のクーポン（実質2,000円）
               </span>
             </div>
           </div>
@@ -96,7 +96,7 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">100mにわたり滑り落ちる粟又の滝！房総半島の大自然と神秘の黒湯温泉</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            都心から車やアクアラインで約1時間半、房総半島の中心部に位置する「養老渓谷」。温暖な気候のため本州で最も遅く見頃を迎える紅葉名所として知られ、11月下旬から12月上旬にかけて渓谷全体が黄金や真紅に染まりあがります。約100mにわたって岩肌を滑らかに流れる名瀑「粟又の滝（あわまたのたき）」沿いの遊歩道散策や、弘文洞跡のダイナミックな断崖は圧巻。散策後は、植物由来のフミン酸を豊富に含み「美肌の湯」として親しまれる養老渓谷独特の琥珀色・黒湯の温泉に浸かり、房総の旬の地魚や郷土料理をふるさと納税トラベルクーポンでお得に楽しみましょう。
+            都心から車やアクアラインで約1時間半、房総半島の中心部に位置する「養老渓谷」。温暖な気候のため本州で最も遅く見頃を迎える冬の観光名所として知られ、11月下旬から12月上旬にかけて渓谷全体が黄金や真紅に染まりあがります。約100mにわたって岩肌を滑らかに流れる名瀑「粟又の滝（あわまたのたき）」沿いの遊歩道散策や、弘文洞跡のダイナミックな断崖は圧巻。散策後は、植物由来のフミン酸を豊富に含み「美肌の湯」として親しまれる養老渓谷独特の琥珀色・黒湯の温泉に浸かり、房総の旬の地魚や郷土料理をふるさと納税トラベルクーポンでお得に楽しみましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
@@ -514,6 +514,51 @@ export default function FeatureArticlePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"関東で最も遅い紅葉！千葉・養老渓谷の粟又の滝＆房総黒湯温泉旅館×ふるさと納税厳選ガイド千葉"} url={"https://croud-travel.pages.dev/furusato-tax-yoro-keikoku-autumn-leaves-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-yoro-keikoku-autumn-leaves-stay" />
 </div>
         </section>

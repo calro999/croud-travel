@@ -82,7 +82,7 @@ export default function Page() {
             スマートフォンが絶え間なく通知を鳴らし、画面から目を離せない現代社会。情報過多に疲れた脳と身体を真に癒やしてくれるのは、電波の届かない山奥にぽつんと佇む「本物の秘湯宿」です。明治時代に建てられた総ヒバ造りの湯船の底から自然湧出する群馬・法師温泉、急峻な断崖絶壁をケーブルカーで下った谷底に湧く徳島・祖谷温泉、そして豪雪地帯の八甲田山中で湯治文化を守り続ける青森・酸ヶ湯温泉。夕暮れとともに灯されるランプのやわらかな炎を眺め、ブナの原生林を渡る風の音を聞きながら湯船に体を沈めれば、凝り固まった日常の緊張がすっと溶け出していくのを感じます。楽天ふるさと納税のトラベルクーポンを使えば、山奥の維持管理にコストがかかる秘湯宿に実質30％割引で宿泊可能。都会では決して味わえない、贅沢な静寂と素朴なおもてなしへご案内します。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
-            <span>✓ 寄付額の最大30％相当を宿泊クーポン還元</span>
+            <span>✓ 寄付額の最大30％相当を宿泊寄付額の最大30%分のクーポン</span>
             <span>✓ クーポンの有効期限はゆとりの3年間</span>
             <span>✓ 予約済みでも「あとから割引」対応</span>
           </div>
@@ -603,6 +603,51 @@ export default function Page() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス名湯旅"} url={"https://croud-travel.pages.dev/furusato-tax-secret-hotspring-lamp-retreat-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-secret-hotspring-lamp-retreat-stay" />
 </div>
         </section>

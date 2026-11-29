@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: "紫に染まるラベンダー畑と神秘の青い池！富良野・美瑛の十勝岳連峰一望リゾート＆源泉かけ流し名湯×ふるさと納税完全攻略ガイド【2026年最新】新富良野プリンス・オリカ・白金温泉ゆゆ！富良野・美瑛の十勝岳連峰一望リゾート＆源泉かけ流し名湯×ふるさと納税完全攻略ガイド【2026年最新】新富良野プリンス・オリカ・白金温泉ゆゆ",
-  description: '見渡す限りのパッチワークの丘と紫のラベンダー畑！北海道中央部・富良野と美瑛。「新富良野プリンスホテル」「富良野リゾート オリカ」「碧の美 ゆゆ（旧湯元白金温泉ホテル）」を、富良野市・中富良野町・美瑛町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。ニングルテラス、富良野温泉、美瑛青い池、ふらの和牛を満喫。',
+  description: '見渡す限りのパッチワークの丘と紫のラベンダー畑！北海道中央部・富良野と美瑛。「新富良野プリンスホテル」「富良野リゾート オリカ」「碧の美 ゆゆ（旧湯元白金温泉ホテル）」を、富良野市・中富良野町・美瑛町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで…',
   keywords: ["美瑛の十勝岳連峰一望リゾート", "2026年最新", "新富良野プリンス", "オリカ", "白金温泉ゆゆ", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-furano-biei-lavender-nature-stay/",
@@ -88,7 +88,7 @@ export default function FurusatoFuranoBieiLuxuryStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">風にそよぐ紫のラベンダー、美瑛の丘を彩る色彩のパレット。雄大な十勝岳連峰を望む富良野・美瑛の休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          北海道のほぼ中央に位置し、どこまでも続く波状丘陵と雄大な大雪山・十勝岳連峰のパノラマが広がる日本屈指の絶景地「富良野（ふらの）・美瑛（びえい）」。初夏から夏にかけて丘一面を鮮やかな紫色と甘い香りで染め上げるラベンダー畑をはじめ、四季折々の農作物が幾重にも重なる「パッチワークの丘」、そしてコバルトブルーの水面と枯れ木が神秘的な光景を描き出す「白金 青い池」など、世界中の旅人を魅了する奇跡の自然景観が広がります。富良野・美瑛の滞在は、大自然の静寂と澄んだ空気、そして大地から湧き出る良質な温泉が最大の魅力。森の中にログハウス風のクラフトショップが並ぶ「ニングルテラス」の幻想的なライトアップ散策や、十勝岳連峰を正面に望む絶景展望露天風呂での湯浴みは、日常を忘れさせてくれる至福のひとときです。さらに北海道屈指の食糧庫である富良野・美瑛はグルメの楽園。厳しい寒暖差が育んだ極上の黒毛和牛「ふらの和牛」のステーキ、甘みたっぷりの富良野メロンや美瑛産とうもろこし、濃厚な富良野チーズや搾りたて牛乳など、北海道の大地の恵みを五感で堪能できます。本特集では、富良野温泉「紫彩の湯」とニングルテラスを擁し十勝岳連峰を一望する一大リゾート「新富良野プリンスホテル」、ラベンダー畑と丘のパノラマを見晴らす丘の上に佇み全室展望風呂付き極上ホテル「富良野リゾート オリカ」、そして青い池や白ひげの滝のすぐそばで源泉100％かけ流し温泉を堪能できる老舗「碧の美 ゆゆ（旧：湯元白金温泉ホテル）」の3宿を厳選。北海道富良野市・美瑛町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの富良野・美瑛ステイをお得に予約しましょう。
+          北海道のほぼ中央に位置し、どこまでも続く波状丘陵と雄大な大雪山・十勝岳連峰のパノラマが広がる日本屈指の絶景地「富良野（ふらの）・美瑛（びえい）」。初夏から夏にかけて丘一面を鮮やかな紫色と甘い香りで染め上げるラベンダー畑をはじめ、四季折々の農作物が幾重にも重なる「パッチワークの丘」、そしてコバルトブルーの水面と枯れ木が神秘的な光景を描き出す「白金 青い池」など、世界中の旅人を魅了する奇跡の自然景観が広がります。富良野・美瑛の滞在は、大自然の静寂と澄んだ空気、そして大地から湧き出る良質な温泉が最大の魅力。森の中にログハウス風のクラフトショップが並ぶ「ニングルテラス」の幻想的なライトアップ散策や、十勝岳連峰を正面に望む絶景展望露天風呂での湯浴みは、日常を忘れさせてくれる至福のひとときです。さらに北海道屈指の食糧庫である富良野・美瑛はグルメの楽園。厳しい寒暖差が育んだ極上の黒毛和牛「ふらの和牛」のステーキ、甘みたっぷりの富良野メロンや美瑛産とうもろこし、濃厚な富良野チーズや搾りたて牛乳など、北海道の大地の恵みを五感で堪能できます。本特集では、富良野温泉「紫彩の湯」とニングルテラスを擁し十勝岳連峰を一望する一大リゾート「新富良野プリンスホテル」、ラベンダー畑と丘のパノラマを見晴らす丘の上に佇み全室展望風呂付き極上ホテル「富良野リゾート オリカ」、そして青い池や白ひげの滝のすぐそばで源泉100％かけ流し温泉を堪能できる老舗「碧の美 ゆゆ（旧：湯元白金温泉ホテル）」の3宿を厳選。北海道富良野市・美瑛町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの富良野・美瑛ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -139,7 +139,7 @@ export default function FurusatoFuranoBieiLuxuryStayPage() {
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
             <span className="text-3xl font-black text-amber-600 block mb-2">03</span>
             <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">富良野市・美瑛町ふるさと納税で最大30％OFF！3年間有効クーポンで夏のピーク時期に予約</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">夏期に大人気で予約が集中する富良野・美瑛のリゾートホテルもふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%クーポン還元）。3年間の有効期間で安心して計画できます。</p>
+            <p className="text-sm text-gray-600 leading-relaxed">夏期に大人気で予約が集中する富良野・美瑛のリゾートホテルもふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）。3年間の有効期間で安心して計画できます。</p>
           </div>
         </div>
       </section>
@@ -352,6 +352,72 @@ export default function FurusatoFuranoBieiLuxuryStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-furano-biei-lavender-nature-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

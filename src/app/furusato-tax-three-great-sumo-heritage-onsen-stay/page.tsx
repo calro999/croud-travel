@@ -73,7 +73,7 @@ export default function FurusatoRound65ArticlePage() {
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大相撲辻＆国技の歴史とちゃんこ鍋美食・伝統名門宿</h1>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
-            力士たちの激しいぶつかり合いの地響き、土俵を清める塩の舞、そして観衆の地鳴りのような歓声。古代の農作物の豊凶を占う神事から発祥し、千数百年にわたって受け継がれてきた日本の国技・相撲。その歴史を語る上で欠かせない聖地が「日本三大相撲ゆかりの地」です。江戸時代に勧進相撲が定着し現在も大相撲の聖地として君臨する東京・両国回向院と国技館、日本書紀に記された力くらべの勝者・野見宿禰（のみのすくね）を祀り相撲の祖の地として崇敬される島根・出雲、そして古代の宮中相撲節会（せちえ）に連なる奉納相撲の舞台となった大阪・住吉大社。土俵の神聖な空気に触れ、元力士が腕を振るう本場の出汁が効いた名物ちゃんこ鍋に舌鼓を打った後は、老舗の名門ホテルや出雲神話の美肌温泉旅館で寛ぐ時間。楽天ふるさと納税の宿泊割引クーポンを活用すれば、有効期限3年のゆとりを活かして、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）日本の伝統美と活力を五感でチャージする素晴らしい旅が叶います。
+            力士たちの激しいぶつかり合いの地響き、土俵を清める塩の舞、そして観衆の地鳴りのような歓声。古代の農作物の豊凶を占う神事から発祥し、千数百年にわたって受け継がれてきた日本の国技・相撲。その歴史を語る上で欠かせない聖地が「日本三大相撲ゆかりの地」です。江戸時代に勧進相撲が定着し現在も大相撲の聖地として君臨する東京・両国回向院と国技館、日本書紀に記された力くらべの勝者・野見宿禰（のみのすくね）を祀り相撲の祖の地として崇敬される島根・出雲、そして古代の宮中相撲節会（せちえ）に連なる奉納相撲の舞台となった大阪・住吉大社。土俵の神聖な空気に触れ、元力士が腕を振るう本場の出汁が効いた名物ちゃんこ鍋に舌鼓を打った後は、老舗の名門ホテルや出雲神話の美肌温泉旅館で寛ぐ時間。楽天ふるさと納税の宿泊割引クーポンを活用すれば、有効期限3年のゆとりを活かして、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）日本の伝統美と活力を五感でチャージする素晴らしい旅が叶います。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
             <span>✓ 寄付額の最大30％相当が宿泊クーポンに</span>
@@ -153,7 +153,7 @@ export default function FurusatoRound65ArticlePage() {
           <div className="mb-8">
             <h2 className="text-2xl md:text-3xl font-bold font-serif text-stone-800 mb-3 flex items-center gap-3"><span className="text-amber-600 text-xl md:text-2xl">◆</span>
               ふるさと納税で泊まる厳選名宿</h2>
-            <p className="text-stone-600 text-sm leading-relaxed">楽天トラベル公式データから最新の実在宿データを取得。対象自治体のふるさと納税クーポンを利用して控除上限内で実質2,000円自己負担（最大30%クーポン還元）で泊まれる名宿です。
+            <p className="text-stone-600 text-sm leading-relaxed">楽天トラベル公式データから最新の実在宿データを取得。対象自治体のふるさと納税クーポンを利用して控除上限内で実質2,000円自己負担（最大30%寄付額の最大30%分のクーポン）で泊まれる名宿です。
             </p>
           </div>
 
@@ -209,7 +209,73 @@ export default function FurusatoRound65ArticlePage() {
                   </a>
                 </div>
               </div>
-            </article>
+            
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
+    </article>
     
 
             {/* ホテルカード 2 */}

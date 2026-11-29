@@ -6,7 +6,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "箱根湯本温泉をふるさと納税でお得に旅する！玄関口の極上湯浴み＆老舗名宿特集！小田急ロマンスカーで行く名湯旅",
-  description: '都心からロマンスカー直通約85分！箱根十七湯の玄関口・神奈川県箱根町「箱根湯本温泉」を楽天ふるさと納税でお得に贅沢ステイ。全客室露天風呂付きの極上スパリゾート「はつはな」、一万坪の名園と六本の自家源泉かけ流しを誇る「吉池旅館」、駅徒歩3分の名門「箱根湯本温泉 湯本富士屋ホテル」を徹底比較。箱根町トラベルクーポン活用術を網羅。',
+  description: '都心からロマンスカー直通約85分！箱根十七湯の玄関口・神奈川県箱根町「箱根湯本温泉」を楽天ふるさと納税でお得に贅沢ステイ。全客室露天風呂付きの極上スパリゾート「はつはな」、一万坪の名園と六本の自家源泉かけ流しを誇る「吉池旅館」、',
   keywords: '箱根湯本温泉 ふるさと納税,はつはな クーポン 箱根,吉池旅館 ふるさと納税,湯本富士屋ホテル 宿泊,箱根町 ふるさと納税 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hakone-yumoto-gateway-luxury-stay/",
@@ -81,6 +81,15 @@ export default function FurusatoArticlePage() {
           都心からロマンスカー直通約85分！箱根十七湯の玄関口・神奈川県箱根町「箱根湯本温泉」を楽天ふるさと納税でお得に贅沢ステイ。全客室露天風呂付きの極上スパリゾート「はつはな」、一万坪の名園と六本の自家源泉かけ流しを誇る「吉池旅館」、駅徒歩3分の名門「箱根湯本温泉 湯本富士屋ホテル」を徹底比較。箱根町トラベルクーポン活用術を網羅。
         </p>
       </header>
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>箱根強羅温泉</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-hakone-gora-autumn-leaves-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            箱根強羅温泉代表特集を見る →
+          </Link>
+        </div>
+        
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
         <ShareButtons title={"箱根湯本温泉をふるさと納税でお得に旅する！玄関口の極上湯浴み＆老舗名宿特集！小田急ロマンスカーで行く名湯旅"} url={"https://croud-travel.pages.dev/furusato-tax-hakone-yumoto-gateway-luxury-stay/"} />
       </div>
@@ -211,7 +220,30 @@ export default function FurusatoArticlePage() {
                 </a>
               </div>
             </div>
-          </article>
+          
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    </article>
 
           {/* ホテル 2 */}
           <article className="bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/80 transition hover:shadow-md">

@@ -8,7 +8,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-washi-papers-stay/" },
   title: '日本三大和紙＆清流の里の手漉き体験・紙漉き文化の湯宿×ふるさと納税厳選ガイド越前・美濃・土佐',
-  description: '千年の時を超える手漉きの温もりと強靭さ！福井越前「越前和紙」1500年の技とホテルクラウンヒルズ武生駅前、岐阜美濃「美濃和紙」うだつの上がる町並みと長良川の恵み料理旅館いずみ荘、高知いの町「土佐和紙」奇跡の清流仁淀ブルーと土佐和紙工芸村くらうど。日本三大和紙の工房見学と清流温泉を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+  description: '千年の時を超える手漉きの温もりと強靭さ！福井越前「越前和紙」1500年の技とホテルクラウンヒルズ武生駅前、岐阜美濃「美濃和紙」うだつの上がる町並みと長良川の恵み料理旅館いずみ荘、高知いの町「土佐和紙」奇跡の清流仁淀ブルーと土佐和紙工芸村くらうど。',
   keywords: '日本三大和紙・伝統手漉き工芸特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大和紙＆清流の里の手漉き体験・紙漉き文化の湯宿×ふるさと納税厳選ガイド越前・美濃・土佐',
@@ -327,7 +327,7 @@ export default function Page() {
         <section className="bg-gradient-to-br from-slate-900 to-emerald-950 text-white rounded-2xl p-6 md:p-8 space-y-6">
           <div className="text-center space-y-2">
             <h2 className="text-xl md:text-2xl font-bold">楽天ふるさと納税×楽天トラベル 簡単3ステップ</h2>
-            <p className="text-xs md:text-sm text-slate-300">控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）憧れの高級宿・温泉旅館をお得に予約できます
+            <p className="text-xs md:text-sm text-slate-300">控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）憧れの高級宿・温泉旅館をお得に予約できます
             </p>
           </div>
 

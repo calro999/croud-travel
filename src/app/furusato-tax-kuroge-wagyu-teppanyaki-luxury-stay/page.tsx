@@ -434,7 +434,7 @@ export default function FurusatoFeaturePage() {
         <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-amber-600/30 via-orange-600/20 to-stone-900 border border-amber-500/40 text-center relative overflow-hidden">
           <div className="relative z-10">
             <h2 className="text-2xl sm:text-3xl font-black text-amber-100 mb-4">ふるさと納税の宿泊クーポンでお得に極上の旅へ</h2>
-            <p className="text-sm sm:text-base text-stone-300 max-w-2xl mx-auto mb-6 leading-relaxed">寄附上限額の範囲内なら、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの特等席宿やリゾートに宿泊可能。有効期限最長3年のクーポンを活用して、賢く贅沢なひとときをお過ごしください。
+            <p className="text-sm sm:text-base text-stone-300 max-w-2xl mx-auto mb-6 leading-relaxed">寄附上限額の範囲内なら、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの特等席宿やリゾートに宿泊可能。有効期限最長3年のクーポンを活用して、賢く贅沢なひとときをお過ごしください。
             </p>
             <a
               href={officialFurusatoAffUrl}
@@ -723,6 +723,65 @@ export default function FurusatoFeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"最高級黒毛和牛ステーキ＆鉄板焼きカウンター宿×ふるさと納税厳選ガイド松阪牛・近江牛・米沢牛の美食ホテル"} url={"https://croud-travel.pages.dev/furusato-tax-kuroge-wagyu-teppanyaki-luxury-stay/"} />
       </div>
+      
+      {/* ❓ よくある質問 FAQ（構造化データ＆表示部） */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "ワンストップ特例申請の締め切りはいつですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "寄付完了日の翌々年同月末まで（実質約3年間）有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
+                }
+              }
+            ]
+          })
+        }}
+      />
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-4">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            よくある質問（FAQ）
+          </h3>
+          <div className="space-y-3 text-xs md:text-sm text-stone-300">
+            <div>
+              <div className="font-bold text-amber-200">Q. すでに予約している宿泊にもクーポンは使えますか？</div>
+              <p className="text-stone-400 mt-0.5">A. はい、チェックイン前日23:59までなら予約後にマイページから「あとからクーポン適用」が可能です。</p>
+            </div>
+            <div>
+              <div className="font-bold text-amber-200">Q. ワンストップ特例申請の提出期限はいつですか？</div>
+              <p className="text-stone-400 mt-0.5">A. 寄付した翌年の1月10日必着です。スマートフォンによるオンライン申請にも対応しています。</p>
+            </div>
+            <div>
+              <div className="font-bold text-amber-200">Q. 宿泊クーポンの有効期限はどのくらいありますか？</div>
+              <p className="text-stone-400 mt-0.5">A. 寄付完了日の翌々年同月末まで（最長3年間）利用可能です。年末に寄付して来年以降の旅行に使えます。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-kuroge-wagyu-teppanyaki-luxury-stay" />
 </div>
   );

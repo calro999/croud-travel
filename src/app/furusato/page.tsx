@@ -240,6 +240,11 @@ export default function FurusatoPage() {
               宿泊クーポン完全活用ガイド
             </span></h1>
 
+          {/* 📢 ポイント付与終了と旅行クーポンの明記 */}
+          <div className="p-3 bg-white/10 rounded-xl border border-white/20 text-xs text-amber-100 leading-relaxed">
+            ※2025年10月の総務省告示施行に伴い、ふるさと納税ポータルサイトにおける独自のポイント付与は全面終了しました。現在は「寄付額の最大30%分の宿泊クーポン」が返礼品として付与されます。
+          </div>
+
           <p className="text-emerald-100/90 text-sm md:text-base leading-relaxed font-medium">
             「年末に控除枠が余っているけれど、お肉やお米を頼むと冷凍庫に入りきらない…」「旅行の予定がまだ決まっていない」と寄付先を後回しにしていませんか？
             楽天トラベルのふるさと納税クーポンなら、寄付金額の最大30%相当が宿泊割引として付与され、有効期限は最長3年間。すでに予約済みの宿泊にもあとから割引を適用できます。
@@ -247,6 +252,12 @@ export default function FurusatoPage() {
           </p>
 
           <div className="pt-3 flex flex-wrap items-center gap-3">
+            <Link
+              href="/furusato-tax-december-yearend-rush-guide/"
+              className="px-6 py-3 rounded-xl bg-red-600 text-white font-black text-xs md:text-sm hover:bg-red-700 transition shadow-lg flex items-center gap-1.5"
+            >
+              <span>🚨 12月駆け込み完全ガイド（31日締切）→</span>
+            </Link>
             <a
               href={AFFILIATE_FURUSATO_URL}
               target="_blank"

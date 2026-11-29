@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: "出格子の町家と宮川朝市！飛騨高山の古い町並み徒歩圏＆とろとろ美肌温泉・最高峰飛騨牛会席名宿×ふるさと納税完全攻略ガイド【2026年最新】花兆庵・花扇・光風館！飛騨高山の古い町並み徒歩圏＆とろとろ美肌温泉・最高峰飛騨牛会席名宿×ふるさと納税完全攻略ガイド【2026年最新】花兆庵・花扇・光風館",
-  description: 'ミシュラン三ツ星の小京都・岐阜県飛騨高山！出格子の古い町並み、赤い中橋、宮川朝市。「本陣平野屋 花兆庵」「飛騨亭 花扇」「本陣平野屋 光風館」を、岐阜県高山市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。古い町並み徒歩1分、神代欅の木造美、A5ランク飛騨牛づくし会席を満喫。',
+  description: 'ミシュラン三ツ星の小京都・岐阜県飛騨高山！出格子の古い町並み、赤い中橋、宮川朝市。「本陣平野屋 花兆庵」「飛騨亭 花扇」「本陣平野屋 光風館」を、岐阜県高山市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。古い町並み徒歩1分、',
   keywords: ["とろとろ美肌温泉", "2026年最新", "花兆庵", "花扇", "光風館", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hida-takayama-old-town-luxury-stay/",
@@ -88,7 +88,7 @@ export default function FurusatoHidaTakayamaStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">出格子の連なる商家、宮川に架かる赤い中橋。飛騨の匠が遺した小京都・高山で過ごす雅な休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          北アルプスの山々に抱かれ、江戸時代の城下町・商人町の面影を色濃く残す岐阜県「飛騨高山（ひだたかやま）」。世界的な観光ガイドブックで最高評価の三ツ星を獲得した「古い町並み（上三之町・上二之町）」には、黒い出格子が美しい商家が連なり、造り酒屋の杉玉や宮川沿いに立つ「宮川朝市」など、歩くだけで日本の伝統文化の粋に触れることができます。高山観光の拠点は、古い町並みや陣屋へ徒歩で行ける中心街、あるいは高台の静寂な温泉旅館。飛騨高山温泉は、肌にまとわりつくようなとろみのある美容液のような美肌泉質が自慢で、散策で歩き疲れた体を芯からやさしく包み込んでくれます。さらに高山を語る上で欠かせないのが、全国にその名を轟かせるブランド黒毛和牛の最高峰「飛騨牛（ひだぎゅう）」。きめ細やかな霜降りと芳醇な香りを誇る最高ランクA5飛騨牛を、名物朴葉味噌（ほおばみそ）焼き、炭火ステーキ、しゃぶしゃぶ、にぎり寿司で味わう歓びはまさに至福の極みです。本特集では、古い町並みまで徒歩1分の好立地で楽天トラベル口コミ総合4.9超を誇る最高峰旅館「飛騨高山 本陣平野屋 花兆庵」、樹齢数百年の神代欅を贅沢に配した木造美と自家源泉のトロトロ温泉が人気の「飛騨亭 花扇」、そして中橋のたもとに位置し最上階展望大浴場から町並みを一望できる「飛騨高山 本陣平野屋 光風館」の3大名宿を厳選。岐阜県高山市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの飛騨高山ステイをお得に予約しましょう。
+          北アルプスの山々に抱かれ、江戸時代の城下町・商人町の面影を色濃く残す岐阜県「飛騨高山（ひだたかやま）」。世界的な観光ガイドブックで最高評価の三ツ星を獲得した「古い町並み（上三之町・上二之町）」には、黒い出格子が美しい商家が連なり、造り酒屋の杉玉や宮川沿いに立つ「宮川朝市」など、歩くだけで日本の伝統文化の粋に触れることができます。高山観光の拠点は、古い町並みや陣屋へ徒歩で行ける中心街、あるいは高台の静寂な温泉旅館。飛騨高山温泉は、肌にまとわりつくようなとろみのある美容液のような美肌泉質が自慢で、散策で歩き疲れた体を芯からやさしく包み込んでくれます。さらに高山を語る上で欠かせないのが、全国にその名を轟かせるブランド黒毛和牛の最高峰「飛騨牛（ひだぎゅう）」。きめ細やかな霜降りと芳醇な香りを誇る最高ランクA5飛騨牛を、名物朴葉味噌（ほおばみそ）焼き、炭火ステーキ、しゃぶしゃぶ、にぎり寿司で味わう歓びはまさに至福の極みです。本特集では、古い町並みまで徒歩1分の好立地で楽天トラベル口コミ総合4.9超を誇る最高峰旅館「飛騨高山 本陣平野屋 花兆庵」、樹齢数百年の神代欅を贅沢に配した木造美と自家源泉のトロトロ温泉が人気の「飛騨亭 花扇」、そして中橋のたもとに位置し最上階展望大浴場から町並みを一望できる「飛騨高山 本陣平野屋 光風館」の3大名宿を厳選。岐阜県高山市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの飛騨高山ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -139,7 +139,7 @@ export default function FurusatoHidaTakayamaStayPage() {
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
             <span className="text-3xl font-black text-amber-600 block mb-2">03</span>
             <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">高山市ふるさと納税で最大30％OFF！3年間有効クーポンで高山祭や秋の紅葉に予約</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">国内外から大人気の飛騨高山の格式宿もふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%クーポン還元）。寄付から3年間有効なので、春・秋の高山祭や冬の白川郷観光にも最適です。</p>
+            <p className="text-sm text-gray-600 leading-relaxed">国内外から大人気の飛騨高山の格式宿もふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）。寄付から3年間有効なので、春・秋の高山祭や冬の白川郷観光にも最適です。</p>
           </div>
         </div>
       </section>
@@ -351,6 +351,72 @@ export default function FurusatoHidaTakayamaStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-hida-takayama-old-town-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

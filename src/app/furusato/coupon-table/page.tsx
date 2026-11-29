@@ -265,6 +265,118 @@ export default function CouponTablePage() {
         </div>
       </section>
 
+      {/* 🚀 主要ポータル別！ふるさと納税旅行クーポンの方式・有効期限徹底比較表 */}
+      <section className="bg-white rounded-3xl p-6 md:p-8 border border-emerald-950/10 shadow-sm space-y-6">
+        <div className="space-y-1">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2.5 py-1 rounded inline-block">
+            PORTAL COMPARISON TABLE
+          </span>
+          <h2 className="text-xl md:text-2xl font-black text-slate-900">
+            【方式・有効期限別】主要ふるさと納税旅行クーポンの違い徹底比較
+          </h2>
+          <p className="text-xs text-stone-500">
+            楽天トラベル、一休.com、Yahoo!トラベル、ふるなびトラベルなど、主要ポータルごとの有効期限、予約後適用可否、付与方式の違いを一覧で整理しました。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[640px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-3">ポータル / サービス名</th>
+                <th className="border border-slate-200 p-3">クーポン有効期限</th>
+                <th className="border border-slate-200 p-3">予約後の後から適用</th>
+                <th className="border border-slate-200 p-3">付与スピード</th>
+                <th className="border border-slate-200 p-3">特徴とメリット</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-3 font-bold text-teal-900 bg-slate-50/50">
+                  楽天トラベル<br/><span className="text-[10px] font-normal text-slate-500">ふるさと納税クーポン</span>
+                </td>
+                <td className="border border-slate-200 p-3 font-semibold text-slate-900">最大約3年間<br/><span className="text-[10px] font-normal text-slate-500">寄付翌々年同月末まで</span></td>
+                <td className="border border-slate-200 p-3 font-bold text-emerald-800 bg-emerald-50/50">◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">チェックイン前日まで</span></td>
+                <td className="border border-slate-200 p-3 font-mono text-slate-700">翌日〜数日</td>
+                <td className="border border-slate-200 p-3 text-slate-700 text-xs">対象宿数国内最大級。部屋を先に確保して後からクーポンを充当できるため年末駆け込みに最も安全。</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-3 font-bold text-slate-800 bg-slate-50/50">
+                  一休.com / Yahoo!トラベル<br/><span className="text-[10px] font-normal text-slate-500">宿泊補助券（ヤフートラベル）</span>
+                </td>
+                <td className="border border-slate-200 p-3 font-semibold text-slate-900">最長10年間<br/><span className="text-[10px] font-normal text-slate-500">自治体規約による</span></td>
+                <td className="border border-slate-200 p-3 text-slate-500">△ 原則不可<br/><span className="text-[10px] font-normal text-slate-500">予約時適用が基本</span></td>
+                <td className="border border-slate-200 p-3 font-mono text-slate-700">即時〜数日</td>
+                <td className="border border-slate-200 p-3 text-slate-700 text-xs">有効期限が非常に長く、高級旅館・ラグジュアリーリゾートホテルに特化。先々の記念日旅行に最適。</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-3 font-bold text-slate-800 bg-slate-50/50">
+                  ふるなびトラベル<br/><span className="text-[10px] font-normal text-slate-500">トラベルポイント</span>
+                </td>
+                <td className="border border-slate-200 p-3 font-semibold text-emerald-800">無期限<br/><span className="text-[10px] font-normal text-slate-500">失効リスクなし</span></td>
+                <td className="border border-slate-200 p-3 font-bold text-emerald-800 bg-emerald-50/50">◯ 現地決済時<br/><span className="text-[10px] font-normal text-slate-500">QRコード決済利用</span></td>
+                <td className="border border-slate-200 p-3 font-mono text-slate-700">即時付与</td>
+                <td className="border border-slate-200 p-3 text-slate-700 text-xs">ポイント有効期限が無期限。1円単位で現地決済時にQRコードで使えるため端数消化に強い。</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-3 font-bold text-slate-800 bg-slate-50/50">
+                  ふるさとチョイス<br/><span className="text-[10px] font-normal text-slate-500">チョイスPay</span>
+                </td>
+                <td className="border border-slate-200 p-3 font-semibold text-slate-900">約1年〜2年間<br/><span className="text-[10px] font-normal text-slate-500">自治体ごとに設定</span></td>
+                <td className="border border-slate-200 p-3 font-bold text-emerald-800 bg-emerald-50/50">◯ 現地決済時<br/><span className="text-[10px] font-normal text-slate-500">アプリ決済</span></td>
+                <td className="border border-slate-200 p-3 font-mono text-slate-700">即時付与</td>
+                <td className="border border-slate-200 p-3 text-slate-700 text-xs">宿泊代だけでなく、提携している現地の飲食店やお土産店、アクティビティ施設でも幅広く利用可能。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* 🧭 失敗しない自治体選びの3大判断軸 */}
+      <section className="bg-white rounded-3xl p-6 md:p-8 border border-emerald-950/10 shadow-sm space-y-6">
+        <div className="space-y-1">
+          <span className="text-[10px] font-black uppercase tracking-wider text-amber-800">HOW TO CHOOSE MUNICIPALITY</span>
+          <h2 className="text-xl md:text-2xl font-black text-slate-900">
+            失敗しない！ふるさと納税旅行クーポンの自治体選び 3大判断軸
+          </h2>
+          <p className="text-xs text-stone-500">
+            年末の駆け込みで「とりあえず寄付したけれど使い道に困った」を防ぐためのチェックポイントです。
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="bg-slate-50 rounded-2xl p-5 border border-slate-100 space-y-3">
+            <div className="text-2xl">🚗</div>
+            <h3 className="font-bold text-slate-900 text-sm md:text-base">
+              1. 自宅からのアクセス圏内か
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              いくらお得でも移動交通費が高額になっては本末転倒です。関東在住なら箱根・草津・伊豆・那須、関西在住なら有馬・城崎・白浜・淡路島など、車や新幹線で2〜3時間以内のエリアを選ぶのが基本です。
+            </p>
+          </div>
+
+          <div className="bg-slate-50 rounded-2xl p-5 border border-slate-100 space-y-3">
+            <div className="text-2xl">🏨</div>
+            <h3 className="font-bold text-slate-900 text-sm md:text-base">
+              2. 泊まりたい宿が対象施設に入っているか
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              自治体によって楽天トラベルクーポン対象宿のラインナップが異なります。寄付する前に「自分の泊まりたい宿・気になっている温泉旅館」が対象施設一覧に含まれているか必ず確認しましょう。
+            </p>
+          </div>
+
+          <div className="bg-slate-50 rounded-2xl p-5 border border-slate-100 space-y-3">
+            <div className="text-2xl">⏱️</div>
+            <h3 className="font-bold text-slate-900 text-sm md:text-base">
+              3. 有効期限内に旅行する計画が立つか
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              楽天トラベルのクーポンは最大3年間の有効期間があります。「来年のGW」「夏の家族旅行」「再来年の記念日」など、具体的な旅行計画を想定して寄付額面（1万円〜10万円）を決定しましょう。
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* ❓ 年末締切・ワンストップ特例FAQ */}
       <section className="bg-white rounded-3xl p-6 md:p-8 border border-emerald-950/10 shadow-sm space-y-6">
         <div className="space-y-1">

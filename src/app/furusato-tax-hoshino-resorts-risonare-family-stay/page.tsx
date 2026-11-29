@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '家族の最高の思い出を！星野リゾート「リゾナーレ」×ふるさと納税極上旅ガイド八ヶ岳・熱海・那須で洗練された非日常ステイ',
-  description: '洗練されたデザインと土地の恵みを体感するアクティビティが融合した星野リゾートのファミリーリゾートホテル「リゾナーレ」。「リゾナーレ八ヶ岳」「リゾナーレ熱海」「リゾナーレ那須」を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で賢く予約する完全ガイド。波の出る全天候型プール、絶景クライミング、森のアグリツーリズモを体験。',
+  description: '洗練されたデザインと土地の恵みを体感するアクティビティが融合した星野リゾートのファミリーリゾートホテル「リゾナーレ」。「リゾナーレ八ヶ岳」「リゾナーレ熱海」「リゾナーレ那須」を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で賢く予約する完全ガイド。波の出る全天候型プール、',
   keywords: ["2026年最新", "八ヶ岳", "熱海", "那須で洗練された非日常ステイ", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hoshino-resorts-risonare-family-stay/",
@@ -88,7 +88,7 @@ export default function FurusatoHoshinoRisonareStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">大人は優雅にワインや温泉に酔いしれ、子どもは自然と遊びに夢中になる。家族全員の笑顔を約束する星野リゾートの休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          「大人のためのファミリーリゾート」を掲げ、洗練された建築空間と土地の文化・自然を満喫できる多彩なアクティビティで全国の旅人を魅了する星野リゾートの「リゾナーレ（RISONARE）」。季節ごとのイベントで賑わうメインストリート、波の出る屋内温水プール、森の空中基地、本格的なキッズアクティビティ、そして地元食材を惜しみなく使ったメインダイニングの極上イタリアンやビュッフェ——。子ども向けサービスを妥協せず、大人の贅沢感も極限まで高めた唯一無二のリゾート体験は、記念日や連休の家族旅行で常に予約争奪戦となる圧倒的な人気を誇ります。本特集では、中世ヨーロッパの街並みを再現したピーマン通りや波の出るプール「イルマーレ」が有名な山梨県「リゾナーレ八ヶ岳」、相模湾を見下ろす高台に建ち、ツリーハウスや青い海を一望する絶景温泉が自慢の静岡県「リゾナーレ熱海」、そして那須の原生林の中で畑仕事や土の恵みに触れる日本初のアグリツーリズモリゾート「リゾナーレ那須」の3大名宿を厳選。北杜市・熱海市・那須町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れのリゾナーレステイをお得に実現しましょう。
+          「大人のためのファミリーリゾート」を掲げ、洗練された建築空間と土地の文化・自然を満喫できる多彩なアクティビティで全国の旅人を魅了する星野リゾートの「リゾナーレ（RISONARE）」。季節ごとのイベントで賑わうメインストリート、波の出る屋内温水プール、森の空中基地、本格的なキッズアクティビティ、そして地元食材を惜しみなく使ったメインダイニングの極上イタリアンやビュッフェ——。子ども向けサービスを妥協せず、大人の贅沢感も極限まで高めた唯一無二のリゾート体験は、記念日や連休の家族旅行で常に予約争奪戦となる圧倒的な人気を誇ります。本特集では、中世ヨーロッパの街並みを再現したピーマン通りや波の出るプール「イルマーレ」が有名な山梨県「リゾナーレ八ヶ岳」、相模湾を見下ろす高台に建ち、ツリーハウスや青い海を一望する絶景温泉が自慢の静岡県「リゾナーレ熱海」、そして那須の原生林の中で畑仕事や土の恵みに触れる日本初のアグリツーリズモリゾート「リゾナーレ那須」の3大名宿を厳選。北杜市・熱海市・那須町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れのリゾナーレステイをお得に実現しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -352,6 +352,72 @@ export default function FurusatoHoshinoRisonareStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-hoshino-resorts-risonare-family-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

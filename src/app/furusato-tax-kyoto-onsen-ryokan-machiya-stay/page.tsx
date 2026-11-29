@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '渡月橋と竹林の小径を巡る！京都・嵐山温泉の名門旅館＆客室露天×ふるさと納税極上旅ガイド渡月亭・翠嵐・花伝抄',
-  description: '世界遺産・天龍寺や渡月橋、嵯峨野の竹林に抱かれた京都随一の名勝・嵐山温泉！「京都 嵐山温泉 渡月亭」「翠嵐 ラグジュアリーコレクションホテル 京都」「京都 嵐山温泉 花伝抄」を、京都市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。伝統の京会席料理、保津川を望む天然温泉露天風呂、全館畳敷きの雅な和モダンステイを堪能。',
+  description: '観光客が落ち着く冬の京都をじっくり楽しむ！嵐山や大原の天然温泉旅館、一棟貸切の伝統京町家。京都市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の京都ステイ。',
   keywords: ["渡月橋と竹林の小径を巡る！京都", "嵐山温泉の名門旅館", "2026年最新", "渡月亭", "翠嵐", "花伝抄", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kyoto-onsen-ryokan-machiya-stay/",
   },
   openGraph: {
     title: '渡月橋と竹林の小径を巡る！京都・嵐山温泉の名門旅館＆客室露天×ふるさと納税極上旅ガイド渡月亭・翠嵐・花伝抄',
-    description: '世界遺産・天龍寺や渡月橋、嵯峨野の竹林に抱かれた京都随一の名勝・嵐山温泉！「京都 嵐山温泉 渡月亭」「翠嵐 ラグジュアリーコレクションホテル 京都」「京都 嵐山温泉 花伝抄」を、京都市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。伝統の京会席料理、保津川を望む天然温泉露天風呂、全館畳敷きの雅な和モダンステイを堪能。',
+    description: '観光客が落ち着く冬の京都をじっくり楽しむ！嵐山や大原の天然温泉旅館、一棟貸切の伝統京町家。京都市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の京都ステイ。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kyoto-onsen-ryokan-machiya-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -88,7 +88,7 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">川のせせらぎと竹林を渡る風。開湯以来愛される嵐山温泉の名湯と繊細な京料理に心酔する大人の京都旅へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          千年の都・京都の中でも、平安貴族たちが風流な別荘を構え舟遊びや紅葉狩りに興じた風光明媚の地「嵐山」。名勝・渡月橋のたもとを流れる桂川（保津川）、青々と天に伸びる竹林の小径、世界遺産・天龍寺の壮麗な庭園など、日本が世界に誇る美意識が凝縮されています。そして散策の疲れを優しく包み込んでくれるのが、まろやかな肌触りで「美肌の湯」として親しまれる嵐山温泉の天然温泉。数奇屋造りの静閑な空間でいただく出汁の利いた本格京会席、保津川の渓谷美を眺めながら浸かる客室露天風呂、そして全館畳敷きの素足の心地よさは、日常を忘れさせる至高の癒やしをもたらします。本特集では、明治30年創業・渡月橋の南詰に佇み歴代の文人墨客に愛された老舗「京都 嵐山温泉 渡月亭」、保津川の清流沿いに建ち世界的ラグジュアリーと和の伝統が融合した最高峰ホテル「翠嵐 ラグジュアリーコレクションホテル 京都」、そして阪急嵐山駅徒歩1分・全館畳敷きで5つの無料貸切風呂と京都旬会席ビュッフェが評判の「京都 嵐山温泉 花伝抄」の3宿を厳選。京都市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの嵐山名門ステイを叶えましょう。
+          千年の都・京都の中でも、平安貴族たちが風流な別荘を構え舟遊びや紅葉狩りに興じた風光明媚の地「嵐山」。名勝・渡月橋のたもとを流れる桂川（保津川）、青々と天に伸びる竹林の小径、世界遺産・天龍寺の壮麗な庭園など、日本が世界に誇る美意識が凝縮されています。そして散策の疲れを優しく包み込んでくれるのが、まろやかな肌触りで「美肌の湯」として親しまれる嵐山温泉の天然温泉。数奇屋造りの静閑な空間でいただく出汁の利いた本格京会席、保津川の渓谷美を眺めながら浸かる客室露天風呂、そして全館畳敷きの素足の心地よさは、日常を忘れさせる至高の癒やしをもたらします。本特集では、明治30年創業・渡月橋の南詰に佇み歴代の文人墨客に愛された老舗「京都 嵐山温泉 渡月亭」、保津川の清流沿いに建ち世界的ラグジュアリーと和の伝統が融合した最高峰ホテル「翠嵐 ラグジュアリーコレクションホテル 京都」、そして阪急嵐山駅徒歩1分・全館畳敷きで5つの無料貸切風呂と京都旬会席ビュッフェが評判の「京都 嵐山温泉 花伝抄」の3宿を厳選。京都市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの嵐山名門ステイを叶えましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -108,6 +108,77 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
           </ul>
         </div>
       </section>
+
+      {/* 📊 【楽天トラベル公式連携】京都温泉・京町家 ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <div className="space-y-1 border-b border-slate-100 pb-3">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
+            RAKUTEN TRAVEL FURUSATO COUPON TABLE
+          </span>
+          <h3 className="text-lg md:text-xl font-black text-slate-900">
+            【寄付額別】京都府京都市（京都温泉・京町家）ふるさと納税宿泊クーポン早見表
+          </h3>
+          <p className="text-xs text-slate-500">
+            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>京都府京都市</td>
+                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">
+          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
+        </p>
+
+        {/* 🔗 同一地名・関連記事への本文リンク */}
+        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+          <span className="text-xs font-bold text-slate-700">📍 京都温泉・京町家 周辺のふるさと納税関連記事・おすすめ特集:</span>
+          <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
+            <li><Link href="/furusato-tax-arashiyama-togetsukyo-autumn-leaves-stay/" className="underline hover:text-teal-900">京都嵐山 渡月橋と嵐山温泉おすすめ宿特集 →</Link></li>
+            <li><Link href="/furusato-tax-kyoto-arashiyama-bamboo-luxury-stay/" className="underline hover:text-teal-900">京都嵐山 竹林の小径とラグジュアリー宿ガイド →</Link></li>
+            <li><Link href="/furusato/coupon-table/" className="underline hover:text-teal-900">【主要20自治体横断】ふるさと納税旅行クーポン比較表 →</Link></li>
+            <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
+          </ul>
+        </div>
+      </section>
+  
 
       {/* 目次 */}
       <section className="bg-gray-50 rounded-xl p-5 mb-12 border border-gray-200">
@@ -352,6 +423,29 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-kyoto-onsen-ryokan-machiya-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
     </article>
   );
 }

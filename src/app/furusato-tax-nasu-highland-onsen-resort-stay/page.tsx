@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: "ロイヤルリゾート那須の自然と名湯！那須温泉の美肌露天風呂＆極上とちぎ和牛・豪華高原バイキング×ふるさと納税完全攻略ガイド【2026年最新】エピナール那須・山楽・グランドメルキュール！那須温泉の美肌露天風呂＆極上とちぎ和牛・豪華高原バイキング×ふるさと納税完全攻略ガイド【2026年最新】エピナール那須・山楽・グランドメルキュール",
-  description: '御用邸が置かれる日本屈指のロイヤルリゾート・栃木県那須高原！雄大な茶臼岳と豊かな森。「ホテルエピナール那須」「那須温泉 山楽」「グランドメルキュール那須高原リゾート＆スパ」を、栃木県那須町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。大型温泉大浴場、大正創業の昭和天皇ゆかり名門、とちぎ和牛を満喫。',
+  description: '御用邸が置かれる日本屈指のロイヤルリゾート・栃木県那須高原！雄大な茶臼岳と豊かな森。「ホテルエピナール那須」「那須温泉 山楽」「グランドメルキュール那須高原リゾート＆スパ」を、栃木県那須町の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全…',
   keywords: ["極上とちぎ和牛", "2026年最新", "エピナール那須", "山楽", "グランドメルキュール", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nasu-highland-onsen-resort-stay/",
@@ -80,6 +80,15 @@ export default function FurusatoNasuHighlandStayPage() {
           <span className="bg-green-100 text-green-900 px-2 py-0.5 rounded font-medium">実質負担2,000円対象</span>
         </div>
       </header>
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>那須温泉郷</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-nasu-chause-autumn-leaves-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            那須温泉郷代表特集を見る →
+          </Link>
+        </div>
+        
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
         <ShareButtons title={"ロイヤルリゾート那須の自然と名湯！那須温泉の美肌露天風呂＆極上とちぎ和牛・豪華高原バイキング×ふるさと納税完全攻略ガイド【2026年最新】エピナール那須・山楽・グランドメルキュール！那須温泉の美肌露天風呂＆極上とちぎ和牛・豪華高原バイキング×ふるさと納税完全攻略ガイド【2026年最新】エピナール那須・山楽・グランドメルキュール"} url={"https://croud-travel.pages.dev/furusato-tax-nasu-highland-onsen-resort-stay/"} />
       </div>
@@ -88,7 +97,7 @@ export default function FurusatoNasuHighlandStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">那須連山の雄大な稜線、緑あふれる木漏れ日の森。御用邸のある気品あふれる那須高原で過ごす優雅な休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          東京から東北新幹線で約70分、雄大な茶臼岳の山麓に広がる日本を代表する高原保養地「栃木県・那須高原（なすこうげん）」。大正時代に那須御用邸が造営されて以来、「ロイヤルリゾート」として皇族方や多くの文化人に愛されてきた気品と静寂に包まれたリゾート地です。那須高原の魅力は、標高によって異なる表情を見せる雄大な自然景観。清らかな渓流や滝、四季折々の野花が咲き乱れる牧場、お洒落なカフェやベーカリー、美術館が点在し、高原の澄んだ空気を吸い込みながらのドライブや散策は格別の爽快感をもたらします。さらに開湯千三百年を超える「那須温泉郷」は、効能豊かな天然温泉の宝庫。森の中に広がる広大な岩露天風呂や、檜の香りに包まれる大浴場に浸かれば、高原の涼やかな風とともに日頃の疲れが心地よく解きほぐされていきます。そしてディナーは、栃木の豊かな大地が育んだ最高峰の食材。日本屈指のブランド黒毛和牛「とちぎ和牛」のステーキ、那須の契約農家から毎朝届く甘みたっぷりの高原野菜、那須御養卵や新鮮な乳製品を使ったスイーツなど、贅を尽くした料理が食卓を彩ります。本特集では、那須高原最大級のスケールを誇り大型露天風呂と豪華バイキングがファミリー・カップルに絶大な人気を誇る「那須温泉 ホテルエピナール那須」、大正12年創業・昭和天皇ゆかりの格式高い自家源泉大露天風呂を誇る最高峰「那須温泉 山楽」、そして那須連山を一望する大パノラマと充実の温泉スパが自慢の「グランドメルキュール那須高原リゾート＆スパ」の3大名宿を厳選。栃木県那須町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの那須高原ステイをお得に予約しましょう。
+          東京から東北新幹線で約70分、雄大な茶臼岳の山麓に広がる日本を代表する高原保養地「栃木県・那須高原（なすこうげん）」。大正時代に那須御用邸が造営されて以来、「ロイヤルリゾート」として皇族方や多くの文化人に愛されてきた気品と静寂に包まれたリゾート地です。那須高原の魅力は、標高によって異なる表情を見せる雄大な自然景観。清らかな渓流や滝、四季折々の野花が咲き乱れる牧場、お洒落なカフェやベーカリー、美術館が点在し、高原の澄んだ空気を吸い込みながらのドライブや散策は格別の爽快感をもたらします。さらに開湯千三百年を超える「那須温泉郷」は、効能豊かな天然温泉の宝庫。森の中に広がる広大な岩露天風呂や、檜の香りに包まれる大浴場に浸かれば、高原の涼やかな風とともに日頃の疲れが心地よく解きほぐされていきます。そしてディナーは、栃木の豊かな大地が育んだ最高峰の食材。日本屈指のブランド黒毛和牛「とちぎ和牛」のステーキ、那須の契約農家から毎朝届く甘みたっぷりの高原野菜、那須御養卵や新鮮な乳製品を使ったスイーツなど、贅を尽くした料理が食卓を彩ります。本特集では、那須高原最大級のスケールを誇り大型露天風呂と豪華バイキングがファミリー・カップルに絶大な人気を誇る「那須温泉 ホテルエピナール那須」、大正12年創業・昭和天皇ゆかりの格式高い自家源泉大露天風呂を誇る最高峰「那須温泉 山楽」、そして那須連山を一望する大パノラマと充実の温泉スパが自慢の「グランドメルキュール那須高原リゾート＆スパ」の3大名宿を厳選。栃木県那須町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの那須高原ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -351,6 +360,72 @@ export default function FurusatoNasuHighlandStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-nasu-highland-onsen-resort-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

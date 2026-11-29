@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: '伊豆最古の小京都！修善寺温泉の竹林の小径散策＆桂川のせせらぎ望む老舗旅館×ふるさと納税極上旅ガイド湯回廊菊屋・宙SORA・桂川',
-  description: '弘法大師が開湯した伊豆最古の名湯・修善寺温泉！竹林の小径、桂川にかかる恋の橋巡り。「湯回廊 菊屋」「修善寺温泉 宙 SORA 渡月荘金龍」「修善寺温泉 桂川」を、静岡県伊豆市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。創業四百年の渡り廊下、一万五千坪日本庭園、伊豆名物金目鯛・天城わさび会席を満喫。',
+  description: '弘法大師が開湯した伊豆最古の名湯・修善寺温泉！竹林の小径、桂川にかかる恋の橋巡り。「湯回廊 菊屋」「修善寺温泉 宙 SORA 渡月荘金龍」「修善寺温泉 桂川」を、静岡県伊豆市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。',
   keywords: ["2026年最新", "湯回廊菊屋", "宙SORA", "桂川", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-izu-shuzenji-bamboo-luxury-stay/",
@@ -80,6 +80,15 @@ export default function FurusatoShuzenjiBambooStayPage() {
           <span className="bg-green-100 text-green-900 px-2 py-0.5 rounded font-medium">実質負担2,000円対象</span>
         </div>
       </header>
+
+        {/* 📍 同一エリア代表記事への案内リンク */}
+        <div className="my-4 p-3 bg-teal-50 border border-teal-200 rounded-xl text-xs text-teal-950 flex items-center justify-between gap-2">
+          <span>📍 <strong>修善寺温泉</strong>の総合ガイド・人気宿比較はこちら:</span>
+          <Link href="/furusato-tax-shuzenji-onsen-bamboo-heritage-stay/" className="font-bold underline text-teal-800 hover:text-teal-950 whitespace-nowrap">
+            修善寺温泉代表特集を見る →
+          </Link>
+        </div>
+        
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
         <ShareButtons title={"伊豆最古の小京都！修善寺温泉の竹林の小径散策＆桂川のせせらぎ望む老舗旅館×ふるさと納税極上旅ガイド湯回廊菊屋・宙SORA・桂川"} url={"https://croud-travel.pages.dev/furusato-tax-izu-shuzenji-bamboo-luxury-stay/"} />
       </div>
@@ -88,7 +97,7 @@ export default function FurusatoShuzenjiBambooStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">桂川のせせらぎ、青竹がそよぐ竹林の小径。夏目漱石や川端康成が愛した伊豆最古の小京都・修善寺の休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          平安時代初期の大同2年（807年）、弘法大師空海が独鈷（とっこ）で岩を打ち砕いて霊泉を湧出させた「独鈷の湯」から始まったと伝わる、伊豆半島最古の温泉地「修善寺温泉（しゅぜんじおんせん）」。中心を流れる桂川沿いには、しっとりとした情緒を醸し出す「竹林の小径」や朱塗りの橋が架かり、古くから夏目漱石、芥川龍之介、川端康成、岡本綺堂ら名だたる文人墨客が逗留し、数々の名作を執筆した日本屈指の文学ロマンあふれる温泉街です。修善寺温泉の湯は、さらりとして肌あたりの柔らかいアルカリ性単純温泉。体の芯からじんわりと温まり、湯上がりには肌がすべすべになると評判です。宿の渡り廊下を歩けば、川のせせらぎと四季の草花、虫の声が耳に心地よく響き、何もしない贅沢に心が洗われます。さらに食の楽しみも格別。清らかな天城の伏流水で育った本生わさびをおろして味わう刺身やステーキ、駿河湾や下田港から直送される高級魚「金目鯛（キンメダイ）」の姿煮やしゃぶしゃぶ、伊豆の旬の山の幸を取り入れた繊細な会席料理が旅の宵を華やかに彩ります。本特集では、桂川を跨ぐ渡り廊下と夏目漱石ゆかりの部屋を残す創業四百年の名門「湯回廊 菊屋（共立リゾート）」、一万五千坪もの壮大な日本庭園とドラマのロケ地としても名高い展望露天風呂が評判の「修善寺温泉 宙 SORA 渡月荘金龍」、そして七つの趣異なる無料貸切風呂と修禅寺への好立地を誇る「湯めぐりの宿 修善寺温泉 桂川」の3大名宿を厳選。静岡県伊豆市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの修善寺ステイをお得に予約しましょう。
+          平安時代初期の大同2年（807年）、弘法大師空海が独鈷（とっこ）で岩を打ち砕いて霊泉を湧出させた「独鈷の湯」から始まったと伝わる、伊豆半島最古の温泉地「修善寺温泉（しゅぜんじおんせん）」。中心を流れる桂川沿いには、しっとりとした情緒を醸し出す「竹林の小径」や朱塗りの橋が架かり、古くから夏目漱石、芥川龍之介、川端康成、岡本綺堂ら名だたる文人墨客が逗留し、数々の名作を執筆した日本屈指の文学ロマンあふれる温泉街です。修善寺温泉の湯は、さらりとして肌あたりの柔らかいアルカリ性単純温泉。体の芯からじんわりと温まり、湯上がりには肌がすべすべになると評判です。宿の渡り廊下を歩けば、川のせせらぎと四季の草花、虫の声が耳に心地よく響き、何もしない贅沢に心が洗われます。さらに食の楽しみも格別。清らかな天城の伏流水で育った本生わさびをおろして味わう刺身やステーキ、駿河湾や下田港から直送される高級魚「金目鯛（キンメダイ）」の姿煮やしゃぶしゃぶ、伊豆の旬の山の幸を取り入れた繊細な会席料理が旅の宵を華やかに彩ります。本特集では、桂川を跨ぐ渡り廊下と夏目漱石ゆかりの部屋を残す創業四百年の名門「湯回廊 菊屋（共立リゾート）」、一万五千坪もの壮大な日本庭園とドラマのロケ地としても名高い展望露天風呂が評判の「修善寺温泉 宙 SORA 渡月荘金龍」、そして七つの趣異なる無料貸切風呂と修禅寺への好立地を誇る「湯めぐりの宿 修善寺温泉 桂川」の3大名宿を厳選。静岡県伊豆市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの修善寺ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -139,7 +148,7 @@ export default function FurusatoShuzenjiBambooStayPage() {
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
             <span className="text-3xl font-black text-amber-600 block mb-2">03</span>
             <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">伊豆市ふるさと納税で最大30％OFF！3年間有効クーポンで記念日や週末温泉旅に最適</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">首都圏から踊り子号や新幹線でアクセスの良い修善寺温泉もふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%クーポン還元）。寄付から3年間有効なので、新緑や紅葉に合わせ計画できます。</p>
+            <p className="text-sm text-gray-600 leading-relaxed">首都圏から踊り子号や新幹線でアクセスの良い修善寺温泉もふるさと納税なら控除上限の範囲内で自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）。寄付から3年間有効なので、新緑や紅葉に合わせ計画できます。</p>
           </div>
         </div>
       </section>
@@ -351,6 +360,72 @@ export default function FurusatoShuzenjiBambooStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-izu-shuzenji-bamboo-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
+    
+      {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
+          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+        </h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+      </section>
+    
     </article>
   );
 }

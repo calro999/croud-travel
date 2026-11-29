@@ -6,7 +6,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '日本三名泉＆天下の名湯・格式ある老舗温泉旅館×ふるさと納税厳選ガイド有馬・草津・下呂',
-  description: '室町時代の詩僧・万里集九と江戸時代の儒学者・林羅山が絶賛した日本三名泉！兵庫「有馬温泉」太閤秀吉が愛した赤褐色の金泉と神戸牛会席、群馬「草津温泉」圧倒的湯量を誇る強酸性の名湯と湯畑の風情、岐阜「下呂温泉」絹のように滑らかなpH9.2の美肌湯と飛騨牛朴葉味噌。日本の温泉文化の頂点を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+  description: '室町時代の詩僧・万里集九と江戸時代の儒学者・林羅山が絶賛した日本三名泉！兵庫「有馬温泉」太閤秀吉が愛した赤褐色の金泉と神戸牛会席、群馬「草津温泉」圧倒的湯量を誇る強酸性の名湯と湯畑の風情、岐阜「下呂温泉」絹のように滑らかなpH9.2の美肌湯と飛騨牛朴葉味噌。',
   keywords: 'ふるさと納税, 楽天トラベル, 旅行クーポン, 宿泊記, ホテル予約, 国内旅行, おすすめ宿, 温泉旅館',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-japan-three-great-hot-springs-heritage-stay/",
@@ -82,7 +82,7 @@ export default function Page() {
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4 border-l-4 border-indigo-600 pl-4">はじめに</h2>
           <p className="text-slate-700 leading-relaxed text-base sm:text-lg">
-            日本各地に数千とある温泉地の中で、古より「日本三名泉」として揺るぎない名声を誇る三つのいで湯――神代の昔から湧き太閤秀吉が愛した兵庫の「有馬温泉」、日本一の自然湧出量を誇り万病を治すと言われる群馬の「草津温泉」、そして飛騨川のせせらぎとともに美肌の湯として名高い岐阜の「下呂温泉」。それぞれ泉質も風情も全く異なる三つの天下の名湯には、数奇屋造りの名建築や創業数百年の老舗旅館が佇み、極上の源泉かけ流し風呂とともに最高峰の会席料理でおもてなしをしてくれます。楽天ふるさと納税の宿泊クーポンを活用し、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）憧れの日本三名泉プレミアムステイをお楽しみください。
+            日本各地に数千とある温泉地の中で、古より「日本三名泉」として揺るぎない名声を誇る三つのいで湯――神代の昔から湧き太閤秀吉が愛した兵庫の「有馬温泉」、日本一の自然湧出量を誇り万病を治すと言われる群馬の「草津温泉」、そして飛騨川のせせらぎとともに美肌の湯として名高い岐阜の「下呂温泉」。それぞれ泉質も風情も全く異なる三つの天下の名湯には、数奇屋造りの名建築や創業数百年の老舗旅館が佇み、極上の源泉かけ流し風呂とともに最高峰の会席料理でおもてなしをしてくれます。楽天ふるさと納税の宿泊クーポンを活用し、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）憧れの日本三名泉プレミアムステイをお楽しみください。
           </p>
 
           <div className="mt-8 bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-xl p-5 sm:p-6">
@@ -90,7 +90,7 @@ export default function Page() {
               <span className="text-3xl">💡</span>
               <div>
                 <h3 className="text-base sm:text-lg font-bold text-amber-900 mb-1">楽天ふるさと納税「トラベルクーポン」賢い活用法</h3>
-                <p className="text-sm sm:text-base text-amber-800 leading-relaxed">寄付額の最大30%分の宿泊クーポンが付与され、寄付当日から予約に即時利用可能。既に予約済みの宿にも「あとから適用」できるため、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの高級リゾートや名湯旅館に泊まれる最強の制度です。
+                <p className="text-sm sm:text-base text-amber-800 leading-relaxed">寄付額の最大30%分の宿泊クーポンが付与され、寄付当日から予約に即時利用可能。既に予約済みの宿にも「あとから適用」できるため、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級リゾートや名湯旅館に泊まれる最強の制度です。
                 </p>
               </div>
             </div>
@@ -721,7 +721,7 @@ export default function Page() {
             <span>楽天ふるさと納税×楽天トラベル 公式連携</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold mb-4 leading-tight">ふるさと納税で賢くお得に、憧れの極上宿へ</h2>
-          <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed">返礼品の宿泊クーポンは最長3年間有効で、年末年始や翌年以降の旅行にもフル活用可能。控除上限内であれば自己負担実質2,000円で（寄付額の最大30%クーポン還元）ワンランク上の滞在をお楽しみください。
+          <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed">返礼品の宿泊クーポンは最長3年間有効で、年末年始や翌年以降の旅行にもフル活用可能。控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）ワンランク上の滞在をお楽しみください。
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 max-w-md mx-auto">
             <a
@@ -904,6 +904,51 @@ export default function Page() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三名泉＆天下の名湯・格式ある老舗温泉旅館×ふるさと納税厳選ガイド有馬・草津・下呂"} url={"https://croud-travel.pages.dev/furusato-tax-japan-three-great-hot-springs-heritage-stay/"} />
       </div>
+      
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
+          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
+            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
+          </h3>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+              <thead>
+                <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-stone-800 p-2.5">実質自己負担</th>
+                  <th className="border border-stone-800 p-2.5">有効期限</th>
+                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-800">
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
+                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+        </div>
+      </section>
+    
       <HubRelatedPosts currentSlug="furusato-tax-japan-three-great-hot-springs-heritage-stay" />
 </div>
   );

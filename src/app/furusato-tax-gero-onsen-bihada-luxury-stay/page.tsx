@@ -5,14 +5,14 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: "日本三名泉・天下の名湯！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館",
-  description: '有馬・草津と並ぶ日本三名泉・岐阜県下呂温泉！美容液のような滑らかなpH9.2アルカリ性単純温泉。「下呂温泉 水明館」「下呂温泉 望川館」「下呂温泉 湯之島館」を、岐阜県下呂市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。三大大浴場、千百坪日本庭園、昭和初期木造建築美、最高峰飛騨牛会席を満喫。',
+  description: '日本三名泉の一角・下呂温泉の代表名宿特集！肌に吸い付くようなとろとろの美肌湯と、A5飛騨牛の極上すき焼き会席。岐阜県下呂市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約。',
   keywords: ["日本三名泉", "国登録有形文化財", "2026年最新", "水明館", "望川館", "湯之島館", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-gero-onsen-bihada-luxury-stay/",
   },
   openGraph: {
     title: "日本三名泉・天下の名湯！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館",
-    description: '有馬・草津と並ぶ日本三名泉・岐阜県下呂温泉！美容液のような滑らかなpH9.2アルカリ性単純温泉。「下呂温泉 水明館」「下呂温泉 望川館」「下呂温泉 湯之島館」を、岐阜県下呂市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。三大大浴場、千百坪日本庭園、昭和初期木造建築美、最高峰飛騨牛会席を満喫。',
+    description: '日本三名泉の一角・下呂温泉の代表名宿特集！肌に吸い付くようなとろとろの美肌湯と、A5飛騨牛の極上すき焼き会席。岐阜県下呂市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約。',
     url: 'https://croud-travel.pages.dev/furusato-tax-gero-onsen-bihada-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -88,7 +88,7 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">飛騨川のせせらぎ、湯煙立ちのぼる白鷺の湯。絹のように滑らかな美肌の湯に包まれる下呂温泉の休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          室町時代の詩僧・万里集九や、江戸時代の儒学者・林羅山によって「有馬温泉」「草津温泉」とともに日本三名泉の一つとして天下に轟く岐阜県「下呂温泉（げろおんせん）」。傷ついた白鷺が泉源を教えたという伝説が残り、千有余年の長きにわたり旅人の心と体を癒やし続けてきました。下呂温泉の最大の誇りは、「天然の美肌液」と称される極上の泉質。pH9.2前後のアルカリ性単純温泉は、無色透明でほのかな硫黄の香りが漂い、肌に触れた瞬間にトロリとまとわりつくようなまろやかな感触が特徴です。古い角質を落とし肌をつるつるに整えるクレンジング効果と高い保湿効果を誇り、一度入浴すればその違いを実感できます。宿の露天風呂から飛騨川の清流や山々の稜線を眺めながら入る温泉は、まさに極楽の心地。さらに食事は、豊かな大自然と清流が育んだ最高峰のブランド黒毛和牛「飛騨牛（ひだぎゅう）」。美しい霜降りのサーロインステーキや陶板焼き、名物朴葉味噌（ほおばみそ）焼きなど、料理人が腕を振るう華やかな本格会席料理が旅を至高の歓びで満たしてくれます。本特集では、創業九十余年の歴史を誇り館内に三つの異なる大浴場を擁する象徴的宿「下呂温泉 水明館」、飛騨川沿いの一千百坪もの壮大な日本庭園と開放感あふれる大露天風呂が自慢の「下呂温泉 望川館」、そして昭和6年築の国登録有形文化財の木造建築美と五万坪の森林に佇む最高峰「下呂温泉 湯之島館」の3大名宿を厳選。岐阜県下呂市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの下呂温泉ステイをお得に予約しましょう。
+          室町時代の詩僧・万里集九や、江戸時代の儒学者・林羅山によって「有馬温泉」「草津温泉」とともに日本三名泉の一つとして天下に轟く岐阜県「下呂温泉（げろおんせん）」。傷ついた白鷺が泉源を教えたという伝説が残り、千有余年の長きにわたり旅人の心と体を癒やし続けてきました。下呂温泉の最大の誇りは、「天然の美肌液」と称される極上の泉質。pH9.2前後のアルカリ性単純温泉は、無色透明でほのかな硫黄の香りが漂い、肌に触れた瞬間にトロリとまとわりつくようなまろやかな感触が特徴です。古い角質を落とし肌をつるつるに整えるクレンジング効果と高い保湿効果を誇り、一度入浴すればその違いを実感できます。宿の露天風呂から飛騨川の清流や山々の稜線を眺めながら入る温泉は、まさに極楽の心地。さらに食事は、豊かな大自然と清流が育んだ最高峰のブランド黒毛和牛「飛騨牛（ひだぎゅう）」。美しい霜降りのサーロインステーキや陶板焼き、名物朴葉味噌（ほおばみそ）焼きなど、料理人が腕を振るう華やかな本格会席料理が旅を至高の歓びで満たしてくれます。本特集では、創業九十余年の歴史を誇り館内に三つの異なる大浴場を擁する象徴的宿「下呂温泉 水明館」、飛騨川沿いの一千百坪もの壮大な日本庭園と開放感あふれる大露天風呂が自慢の「下呂温泉 望川館」、そして昭和6年築の国登録有形文化財の木造建築美と五万坪の森林に佇む最高峰「下呂温泉 湯之島館」の3大名宿を厳選。岐阜県下呂市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの下呂温泉ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -108,6 +108,77 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
           </ul>
         </div>
       </section>
+
+      {/* 📊 【楽天トラベル公式連携】下呂温泉・美肌の湯 ふるさと納税宿泊クーポン早見表 */}
+      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <div className="space-y-1 border-b border-slate-100 pb-3">
+          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
+            RAKUTEN TRAVEL FURUSATO COUPON TABLE
+          </span>
+          <h3 className="text-lg md:text-xl font-black text-slate-900">
+            【寄付額別】岐阜県下呂市（下呂温泉・美肌の湯）ふるさと納税宿泊クーポン早見表
+          </h3>
+          <p className="text-xs text-slate-500">
+            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>岐阜県下呂市</td>
+                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr className="hover:bg-slate-50/80">
+                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">
+          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
+        </p>
+
+        {/* 🔗 同一地名・関連記事への本文リンク */}
+        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+          <span className="text-xs font-bold text-slate-700">📍 下呂温泉・美肌の湯 周辺のふるさと納税関連記事・おすすめ特集:</span>
+          <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
+            <li><Link href="/furusato-tax-gero-gassho-autumn-leaves-stay/" className="underline hover:text-teal-900">下呂温泉 合掌村と歴史情緒の宿特集 →</Link></li>
+            <li><Link href="/furusato-tax-gero-hidatakayama-autumn-beef-stay/" className="underline hover:text-teal-900">飛騨高山と下呂温泉の美食周遊ガイド →</Link></li>
+            <li><Link href="/furusato/coupon-table/" className="underline hover:text-teal-900">【主要20自治体横断】ふるさと納税旅行クーポン比較表 →</Link></li>
+            <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
+          </ul>
+        </div>
+      </section>
+  
 
       {/* 目次 */}
       <section className="bg-gray-50 rounded-xl p-5 mb-12 border border-gray-200">
@@ -351,6 +422,29 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
       <HubRelatedPosts currentSlug="furusato-tax-gero-onsen-bihada-luxury-stay" />
 </div>
       </section>
+    
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
+        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
+          <span>🚨</span>
+          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+        </h4>
+        <p className="text-slate-700 leading-relaxed">
+          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
+            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
+          </Link>
+          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
+          </Link>
+          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
+            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
+          </Link>
+        </div>
+      </section>
+    
     </article>
   );
 }

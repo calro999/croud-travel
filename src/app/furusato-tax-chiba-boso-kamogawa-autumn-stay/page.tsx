@@ -123,7 +123,7 @@ export default function Page() {
           <p className="text-stone-700 leading-relaxed">
             秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「千葉・鴨川＆南房総」は、大山千枚田の秋夕景・房総伊勢海老まつり・太平洋サンライズ温泉など、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
           </p>
-          <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%クーポン還元）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
+          <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
           <div className="bg-amber-50 border border-amber-200 p-4 rounded-lg mt-4">
             <h3 className="font-bold text-amber-900 text-sm mb-1">【秋旅のポイント】ふるさと納税トラベルクーポンの特徴</h3>
@@ -146,7 +146,7 @@ export default function Page() {
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>大山千枚田（日本で唯一雨水のみで耕作される美しい棚田）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>鯛の浦遊覧船（特別天然記念物のマダイ群息地）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>魚見塚展望台（誓いの丘・太平洋大パノラマ）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>誕生寺・清澄寺（日蓮聖人ゆかりの古刹・紅葉名所）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>誕生寺・清澄寺（日蓮聖人ゆかりの古刹・冬の観光名所）</li>
               </ul>
             </div>
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
