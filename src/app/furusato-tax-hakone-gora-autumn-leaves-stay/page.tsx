@@ -131,65 +131,7 @@ export default function FeatureArticlePage() {
         <article className="lg:col-span-2 space-y-10">
 
       {/* 📊 【楽天トラベル公式連携】箱根強羅温泉 ふるさと納税宿泊クーポン早見表 */}
-      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
-        <div className="space-y-1 border-b border-slate-100 pb-3">
-          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
-            RAKUTEN TRAVEL FURUSATO COUPON TABLE
-          </span>
-          <h3 className="text-lg md:text-xl font-black text-slate-900">
-            【寄付額別】神奈川県箱根町（箱根強羅温泉）ふるさと納税宿泊クーポン早見表
-          </h3>
-          <p className="text-xs text-slate-500">
-            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
-          </p>
-        </div>
-
-        <div className="overflow-x-auto">
-          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
-            <thead>
-              <tr className="bg-slate-100 text-slate-800 font-bold">
-                <th className="border border-slate-200 p-2.5">自治体名</th>
-                <th className="border border-slate-200 p-2.5">寄付金額</th>
-                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
-                <th className="border border-slate-200 p-2.5">実質自己負担</th>
-                <th className="border border-slate-200 p-2.5">有効期限</th>
-                <th className="border border-slate-200 p-2.5">あとから適用</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>神奈川県箱根町</td>
-                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
-                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
-                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
-                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p className="text-[11px] text-slate-500">
-          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
-        </p>
-
-        {/* 🔗 同一地名・関連記事への本文リンク */}
-        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+      <div className="my-6 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
           <span className="text-xs font-bold text-slate-700">📍 箱根強羅温泉 周辺のふるさと納税関連記事・おすすめ特集:</span>
           <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
             <li><Link href="/furusato-tax-hakone-onsen-open-air-bath-stay/" className="underline hover:text-teal-900">箱根温泉 絶景露天風呂付き客室の宿特集 →</Link></li>
@@ -198,7 +140,7 @@ export default function FeatureArticlePage() {
             <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
           </ul>
         </div>
-      </section>
+      </div>
   
           {/* エリア概要セクション */}
           <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200/80">

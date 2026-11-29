@@ -85,88 +85,7 @@ export default function FurusatoOkinawaBeachResortStayPage() {
       </div>
 
       {/* リード文ブロック */}
-      <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
-        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">真冬でも温暖な楽園！東シナ海を一望する最高峰ビーチリゾートホテル</h2>
-        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">真冬でも平均気温18度！本州の寒さと花粉を脱出して過ごす沖縄のラグジュアリーリゾートステイ。エメラルドブルーの東シナ海を一望するオーシャンビュー客室と極上スパ。恩納村や名護市の楽天ふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得し、有効期限3年で予約する冬の沖縄旅。</p>
-        <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
-          <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
-          <ul className="text-xs md:text-sm text-gray-700 space-y-1.5">
-            <li className="flex items-start gap-1">
-              <span className="text-amber-600 font-bold">✔</span>
-              <span><strong>寄付額の最大30％が宿泊クーポンとして即時付与</strong>され、最長3年間いつでも宿泊予約に使える</span>
-            （美ら海と白い砂浜が目の前）</li>
-            <li className="flex items-start gap-1">
-              <span className="text-amber-600 font-bold">✔</span>
-              <span><strong>有効期限はたっぷり3年間！</strong>寄付後に旅行時期や部屋タイプをじっくり選べる安心設計</span>
-            （美ら海と白い砂浜が目の前）</li>
-            <li className="flex items-start gap-1">
-              <span className="text-amber-600 font-bold">✔</span>
-              <span>予約済み日程への<strong>「あとからクーポン適用」</strong>にも対応（※条件あり）で直前でも安心</span>
-            （美ら海と白い砂浜が目の前）</li>
-          </ul>
-        </div>
-      </section>
-
-      {/* 📊 【楽天トラベル公式連携】沖縄ビーチリゾート ふるさと納税宿泊クーポン早見表 */}
-      <section className="my-10 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
-        <div className="space-y-1 border-b border-slate-100 pb-3">
-          <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded">
-            RAKUTEN TRAVEL FURUSATO COUPON TABLE
-          </span>
-          <h3 className="text-lg md:text-xl font-black text-slate-900">
-            【寄付額別】沖縄県恩納村など（沖縄ビーチリゾート）ふるさと納税宿泊クーポン早見表
-          </h3>
-          <p className="text-xs text-slate-500">
-            寄付額の最大30%分の宿泊クーポンが進呈されます。有効期限は最長3年間。予約完了後でもチェックイン前日23:59まで「あとから適用」が可能です。
-          </p>
-        </div>
-
-        <div className="overflow-x-auto">
-          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
-            <thead>
-              <tr className="bg-slate-100 text-slate-800 font-bold">
-                <th className="border border-slate-200 p-2.5">自治体名</th>
-                <th className="border border-slate-200 p-2.5">寄付金額</th>
-                <th className="border border-slate-200 p-2.5">クーポン額面（最大30%分）</th>
-                <th className="border border-slate-200 p-2.5">実質自己負担</th>
-                <th className="border border-slate-200 p-2.5">有効期限</th>
-                <th className="border border-slate-200 p-2.5">あとから適用</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-bold" rowSpan={5}>沖縄県恩納村など</td>
-                <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
-                <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
-                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
-                <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
-              </tr>
-              <tr className="hover:bg-slate-50/80">
-                <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
-                <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p className="text-[11px] text-slate-500">
-          ※控除上限額内の寄付であれば、年間何自治体に寄付しても実質自己負担は合計2,000円のみとなります。
-        </p>
-
-        {/* 🔗 同一地名・関連記事への本文リンク */}
-        <div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
+      <div className="my-6 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><div className="mt-4 pt-4 border-t border-slate-100 space-y-2">
           <span className="text-xs font-bold text-slate-700">📍 沖縄ビーチリゾート 周辺のふるさと納税関連記事・おすすめ特集:</span>
           <ul className="text-xs space-y-1 pl-4 list-disc text-teal-800 font-medium">
             <li><Link href="/posts/furusato-tax-luxury-ryokan-ranking-japan-hotels-guide/" className="underline hover:text-teal-900">全国の最高級旅館・ホテルランキングTOP12 →</Link></li>
@@ -175,7 +94,7 @@ export default function FurusatoOkinawaBeachResortStayPage() {
             <li><Link href="/furusato/simulator/" className="underline hover:text-teal-900">【年収別目安】控除上限額シミュレーターで残り枠を計算 →</Link></li>
           </ul>
         </div>
-      </section>
+      </div>
   
 
       {/* 目次 */}

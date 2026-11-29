@@ -270,46 +270,7 @@ export default function FurusatoFreshOysterFeastStayPage() {
     
     
       {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
-      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
-        <h3 className="text-base md:text-lg font-bold text-slate-900 border-b border-slate-100 pb-2">
-          【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-        </h3>
-        <div className="overflow-x-auto">
-          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
-            <thead>
-              <tr className="bg-slate-100 text-slate-800 font-bold">
-                <th className="border border-slate-200 p-2">寄付金額</th>
-                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
-                <th className="border border-slate-200 p-2">実質自己負担</th>
-                <th className="border border-slate-200 p-2">有効期限</th>
-                <th className="border border-slate-200 p-2">予約後適用</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              <tr>
-                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
-                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
-                <td className="border border-slate-200 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                <td className="border border-slate-200 p-2" rowSpan={4}>最大3年間</td>
-                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={4}>◯ 可能</td>
-              </tr>
-              <tr>
-                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
-                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
-              </tr>
-              <tr>
-                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
-                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
-              </tr>
-              <tr>
-                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
-                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。チェックイン前日まであとから割引適用可能です。</p>
-      </section>
+      
     
     </article>
     
