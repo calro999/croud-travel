@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '会津・大内宿の茅葺き宿場町紅葉＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島',
-  description: '10月中旬〜11月上旬に江戸時代の宿場町が錦秋に染まる国選定重要伝統的建造物群保存地区「会津・大内宿」。名物ねぎそばや奇岩怪石の塔のへつり紅葉散策と、大川渓谷沿いに湧く名湯「藤龍館」「ホテル大坂屋」「清水屋旅館」で源泉掛け流し渓谷露天風呂と会津牛・郷土料理を堪能。',
-  keywords: ["会津", "大内宿の茅葺き宿場町紅葉", "2026年末・冬休み対応", "福島", "温泉宿", "宿泊予約", "楽天トラベル"],
+  title: '【12/31締切】会津・大内宿の茅葺き宿場町冬景色と名湯＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島',
+  description: '10月中旬〜11月上旬に江戸時代の宿場町が錦秋に染まる国選定重要伝統的建造物群保存地区「会津・大内宿」。名物ねぎそばや奇岩怪石の塔のへつり冬の温泉情緒散策と、大川渓谷沿いに湧く名湯「藤龍館」「ホテル大坂屋」「清水屋旅館」で源泉掛け流し渓谷露天風呂と会津牛・郷土料理を堪能。',
+  keywords: ["会津", "大内宿の茅葺き宿場町冬の温泉情緒", "2026年末・冬休み対応", "福島", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '会津・大内宿の茅葺き宿場町紅葉＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島',
-    description: '10月中旬〜11月上旬に江戸時代の宿場町が錦秋に染まる国選定重要伝統的建造物群保存地区「会津・大内宿」。名物ねぎそばや奇岩怪石の塔のへつり紅葉散策と、大川渓谷沿いに湧く名湯「藤龍館」「ホテル大坂屋」「清水屋旅館」で源泉掛け流し渓谷露天風呂と会津牛・郷土料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】会津・大内宿の茅葺き宿場町冬景色と名湯＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島',
+    description: '10月中旬〜11月上旬に江戸時代の宿場町が錦秋に染まる国選定重要伝統的建造物群保存地区「会津・大内宿」。名物ねぎそばや奇岩怪石の塔のへつり冬の温泉情緒散策と、大川渓谷沿いに湧く名湯「藤龍館」「ホテル大坂屋」「清水屋旅館」で源泉掛け流し渓谷露天風呂と会津牛・郷土料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -73,8 +73,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "会津・大内宿の茅葺き宿場町紅葉＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】福島",
-    "description": "10月中旬〜11月上旬に江戸時代の宿場町が錦秋に染まる国選定重要伝統的建造物群保存地区「会津・大内宿」。名物ねぎそばや奇岩怪石の塔のへつり紅葉散策と、大川渓谷沿いに湧く名湯「藤龍館」「ホテル大坂屋」「清水屋旅館」で源泉掛け流し渓谷露天風呂と会津牛・郷土料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "会津・大内宿の茅葺き宿場町冬の温泉情緒＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】福島",
+    "description": "10月中旬〜11月上旬に江戸時代の宿場町が錦秋に染まる国選定重要伝統的建造物群保存地区「会津・大内宿」。名物ねぎそばや奇岩怪石の塔のへつり冬の温泉情緒散策と、大川渓谷沿いに湧く名湯「藤龍館」「ホテル大坂屋」「清水屋旅館」で源泉掛け流し渓谷露天風呂と会津牛・郷土料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -87,7 +87,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "会津・大内宿の茅葺き宿場町紅葉＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】福島", "item": "https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "会津・大内宿の茅葺き宿場町冬の温泉情緒＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】福島", "item": "https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/" }
     ]
   };
 
@@ -103,9 +103,9 @@ export default function FeatureArticlePage() {
       <nav className="max-w-6xl mx-auto px-4 py-4 text-xs md:text-sm text-stone-600 flex items-center gap-2 flex-wrap">
         <Link href="/" className="hover:underline text-stone-500">トップ</Link>
         <span>&gt;</span>
-        <Link href="/autumn-leaves/" className="hover:underline text-stone-500">秋・紅葉特集</Link>
+        <Link href="/autumn-leaves/" className="hover:underline text-stone-500">秋・冬の温泉情緒特集</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-medium">福島・会津下郷 / 大内宿茅葺き紅葉＆塔のへつり・湯野上温泉渓谷露天</span>
+        <span className="text-stone-800 font-medium">福島・会津下郷 / 大内宿茅葺き冬の温泉情緒＆塔のへつり・湯野上温泉渓谷露天</span>
       </nav>
 
       {/* ヒーローヘッダー */}
@@ -116,14 +116,14 @@ export default function FeatureArticlePage() {
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6">会津・大内宿の茅葺き宿場町紅葉＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】会津・大内宿の茅葺き宿場町冬景色と名湯＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島</h1>
           <p className="text-sm md:text-lg text-stone-200 max-w-3xl mx-auto leading-relaxed">
-            茅葺き屋根が並ぶ江戸の宿場町を彩る紅葉絵巻と、大川渓谷を見下ろす湯野上温泉。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
+            茅葺き屋根が並ぶ江戸の宿場町を彩る冬の温泉情緒絵巻と、大川渓谷を見下ろす湯野上温泉。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"会津・大内宿の茅葺き宿場町紅葉＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島"} url={"https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/"} />
+        <ShareButtons title={"会津・大内宿の茅葺き宿場町冬の温泉情緒＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島"} url={"https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -133,12 +133,12 @@ export default function FeatureArticlePage() {
           <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200/80">
             <h2 className="text-xl md:text-2xl font-bold text-stone-900 mb-4 pb-3 border-b border-stone-200 flex items-center gap-3">秋の風情と旬の味覚を堪能する特別な旅</h2>
             <p className="text-stone-700 leading-relaxed text-sm md:text-base mb-6">
-              福島県南会津に位置する下郷町は、江戸時代の宿場情緒を今に残す「大内宿」を抱く歴史の里。秋には茅葺き屋根の民家と周囲の山々が見事な紅葉に包まれ、一本のネギを箸代わりに食べる「高遠そば（ねぎそば）」が名物。百万年の浸食が生んだ奇岩の景勝地「塔のへつり」を巡り、大川渓谷沿いの湯野上温泉で湯量豊富な源泉掛け流し温泉と会津牛の美味を堪能できます。
+              福島県南会津に位置する下郷町は、江戸時代の宿場情緒を今に残す「大内宿」を抱く歴史の里。秋には茅葺き屋根の民家と周囲の山々が見事な冬の温泉情緒に包まれ、一本のネギを箸代わりに食べる「高遠そば（ねぎそば）」が名物。百万年の浸食が生んだ奇岩の景勝地「塔のへつり」を巡り、大川渓谷沿いの湯野上温泉で湯量豊富な源泉掛け流し温泉と会津牛の美味を堪能できます。
             </p>
             <div className="bg-amber-50/80 rounded-xl p-5 border border-amber-200/80">
               <h3 className="font-bold text-amber-950 text-sm md:text-base mb-2 flex items-center gap-2">年末〜冬休み・来春の旅を満喫する3大ポイント</h3>
               <ul className="text-xs md:text-sm text-amber-900 space-y-2 list-disc list-inside">
-                <li><strong>見頃の紅葉パノラマ：</strong>標高や日当たりで刻一刻と変化するグラデーションを鑑賞</li>
+                <li><strong>見頃の冬の温泉情緒パノラマ：</strong>標高や日当たりで刻一刻と変化するグラデーションを鑑賞</li>
                 <li><strong>極上の温泉と湯巡り：</strong>朝夕の冷え込む秋風の中で入る露天風呂は格別の贅沢</li>
                 <li><strong>控除上限内なら自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）：</strong>楽天ふるさと納税トラベルクーポンで賢く予約</li>
               </ul>
@@ -355,25 +355,55 @@ export default function FeatureArticlePage() {
           </section>
         
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <p className="text-xs text-slate-500 mt-1">
+            ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+          </p>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">代表的な寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     
@@ -602,7 +632,7 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"会津・大内宿の茅葺き宿場町紅葉＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島"} url={"https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/"} />
+        <ShareButtons title={"会津・大内宿の茅葺き宿場町冬の温泉情緒＆塔のへつり！湯野上温泉渓谷露天宿×ふるさと納税厳選ガイド福島"} url={"https://croud-travel.pages.dev/furusato-tax-ouchijuku-yunokami-autumn-leaves-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-ouchijuku-yunokami-autumn-leaves-stay" />
 </div>

@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州',
+  title: '【12/31締切】奇岩と冬景色と名湯が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州',
   description: '10月下旬〜11月下旬に見頃を迎える日本三大奇勝「耶馬渓（大分）」と九州本土最高峰「九重連山」、そして全国屈指の人気温泉郷「黒川温泉（熊本）」。名物「入湯手形」で巡る大自然の絶景露天風呂！「旅館 奥の湯」「旅館 山河」「やまびこ旅館」。肥後あか牛と秋の山里会席を、',
   keywords: ["九重連山", "2026年末・冬休み対応", "九州", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州',
+    title: '【12/31締切】奇岩と冬景色と名湯が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州',
     description: '10月下旬〜11月下旬に見頃を迎える日本三大奇勝「耶馬渓（大分）」と九州本土最高峰「九重連山」、そして全国屈指の人気温泉郷「黒川温泉（熊本）」。名物「入湯手形」で巡る大自然の絶景露天風呂！「旅館 奥の湯」「旅館 山河」「やまびこ旅館」。肥後あか牛と秋の山里会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -26,7 +26,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】九州 | 旅宿クラウド",
+    "headline": "奇岩と冬の温泉情緒が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】九州 | 旅宿クラウド",
     "description": "10月下旬〜11月下旬に見頃を迎える日本三大奇勝「耶馬渓（大分）」と九州本土最高峰「九重連山」、そして全国屈指の人気温泉郷「黒川温泉（熊本）」。名物「入湯手形」で巡る大自然の絶景露天風呂！「旅館 奥の湯」「旅館 山河」「やまびこ旅館」。肥後あか牛と秋の山里会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/",
     "publisher": {
@@ -40,7 +40,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】九州 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "奇岩と冬の温泉情緒が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】九州 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">耶馬渓紅葉＆黒川温泉露天名宿特集</span>
+        <span className="text-stone-800 font-bold">耶馬渓冬の温泉情緒＆黒川温泉露天名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,9 +66,9 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              耶馬渓・九重連山紅葉＆黒川温泉・露天風呂めぐり名宿特集
+              耶馬渓・九重連山冬の温泉情緒＆黒川温泉・露天風呂めぐり名宿特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】奇岩と冬景色と名湯が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月下旬〜11月下旬に見頃を迎える日本三大奇勝「耶馬渓（大分）」と九州本土最高峰「九重連山」、そして全国屈指の人気温泉郷「黒川温泉（熊本）」。名物「入湯手形」で巡る大自然の絶景露天風呂！「旅館 奥の湯」「旅館 山河」「やまびこ旅館」。肥後あか牛と秋の山里会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -96,7 +96,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州"} url={"https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"} />
+        <ShareButtons title={"奇岩と冬の温泉情緒が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州"} url={"https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
@@ -104,7 +104,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">奇岩そびえる耶馬渓の錦秋と、渓流沿いに湯煙たなびく黒川の里。九州が誇る大自然と名湯に抱かれる癒やしの休日へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            日本三大奇景の一つに数えられ、新日本三景でもある大分県中津市の「耶馬渓（やばけい）」。10月下旬から11月下旬にかけて、一目八景（いちもくはっけい）と呼ばれる展望台からは、夫婦岩や烏帽子岩などの奇岩群と色鮮やかなカエデ・イチョウが織りなすまるで山水画のような紅葉美が広がります。さらに九重連山の雄大なススキの草原「長者原」をドライブして辿り着くのが、熊本県南小国町の山あいに佇む憧れの温泉地「黒川温泉」です。黒川温泉の最大の魅力は、地域全体が一つの宿のように統一された木造の景観美と、名物「入湯手形」を使って巡る個性豊かな露天風呂の数々。渓流のせせらぎを聞きながら入る野天風呂や、森に包まれた洞窟風呂、竹林を望む露天風呂など、野趣あふれる湯浴みが楽しめます。田の原川の上流に佇み茅葺き屋根と多彩な湯船を誇る「旅館 奥の湯」、森の深閑とした静寂に包まれ二つの自家源泉を持つ名門「旅館 山河」、そして大仙人の湯など巨岩を配した名物大露天風呂を誇る「やまびこ旅館」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）賢く予約し、極上の九州秋旅へ出かけましょう。
+            日本三大奇景の一つに数えられ、新日本三景でもある大分県中津市の「耶馬渓（やばけい）」。10月下旬から11月下旬にかけて、一目八景（いちもくはっけい）と呼ばれる展望台からは、夫婦岩や烏帽子岩などの奇岩群と色鮮やかなカエデ・イチョウが織りなすまるで山水画のような冬の温泉情緒美が広がります。さらに九重連山の雄大なススキの草原「長者原」をドライブして辿り着くのが、熊本県南小国町の山あいに佇む憧れの温泉地「黒川温泉」です。黒川温泉の最大の魅力は、地域全体が一つの宿のように統一された木造の景観美と、名物「入湯手形」を使って巡る個性豊かな露天風呂の数々。渓流のせせらぎを聞きながら入る野天風呂や、森に包まれた洞窟風呂、竹林を望む露天風呂など、野趣あふれる湯浴みが楽しめます。田の原川の上流に佇み茅葺き屋根と多彩な湯船を誇る「旅館 奥の湯」、森の深閑とした静寂に包まれ二つの自家源泉を持つ名門「旅館 山河」、そして大仙人の湯など巨岩を配した名物大露天風呂を誇る「やまびこ旅館」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）賢く予約し、極上の九州秋旅へ出かけましょう。
           </p>
         </section>
 
@@ -118,10 +118,10 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">日本三大奇勝「耶馬渓・一目八景」＆九重やまなみハイウェイの紅葉ドライブ</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">日本三大奇勝「耶馬渓・一目八景」＆九重やまなみハイウェイの冬の温泉情緒ドライブ</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                八つの奇岩を一望できる耶馬渓の絶景ポイント。秋風が心地よい九重連山の黄金ススキと紅葉のパノラマロードを駆け抜ける爽快な旅が叶います。
+                八つの奇岩を一望できる耶馬渓の絶景ポイント。秋風が心地よい九重連山の黄金ススキと冬の温泉情緒のパノラマロードを駆け抜ける爽快な旅が叶います。
               </p>
             </div>
   
@@ -198,7 +198,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      黒川温泉街から少し離れた田の原川の上流、約二千坪の敷地に佇む静寂の温泉旅館。川のせせらぎを間近に感じる大露天風呂や洞窟風呂、もみじの湯、川風呂など趣の異なる多彩な湯船が揃い、宿にいながら黒川の湯力を堪能できます。客室は本館のほか、茅葺き屋根の離れや温泉付き客室が充実。夕食は肥後あか牛や地元の新鮮野菜、山菜を取り入れた手作りの山里会席膳をお部屋や個室食事処で心ゆくまで味わえます。
+                      黒川温泉街から少し離れた田の原川の上流、約二千坪の敷地に佇む静寂の温泉旅館。川のせせらぎを間近に感じる大露天風呂や洞窟風呂、冬景色の湯、川風呂など趣の異なる多彩な湯船が揃い、宿にいながら黒川の湯力を堪能できます。客室は本館のほか、茅葺き屋根の離れや温泉付き客室が充実。夕食は肥後あか牛や地元の新鮮野菜、山菜を取り入れた手作りの山里会席膳をお部屋や個室食事処で心ゆくまで味わえます。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 渓流沿いの混浴露天風呂をはじめ、全9種の湯巡りと3つの無料貸切風呂、温泉熱プールが楽しめる宿！</div>
@@ -391,7 +391,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【絶景紅葉露天風呂＆名所旅館×ふるさと納税】定山渓・日光・黒川の名宿
+                【絶景冬の温泉情緒露天風呂＆名所旅館×ふるさと納税】定山渓・日光・黒川の名宿
               </Link>
             </li>
   
@@ -415,7 +415,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （奇岩と紅葉が織りなす山水画の世界）</li>
+            （奇岩と冬の温泉情緒が織りなす山水画の世界）</li>
   
           </ul>
         </section>
@@ -435,7 +435,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「奇岩と紅葉が織りなす山水画の世界（耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「奇岩と冬の温泉情緒が織りなす山水画の世界（耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -564,20 +564,26 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"奇岩と紅葉が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州"} url={"https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"} />
+        <ShareButtons title={"奇岩と冬の温泉情緒が織りなす山水画の世界！耶馬渓・九重連山＆黒川温泉入湯手形露天名宿×ふるさと納税厳選ガイド九州"} url={"https://croud-travel.pages.dev/furusato-tax-yabakei-kurokawa-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -588,9 +594,13 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -607,7 +617,7 @@ export default function FurusatoYabakeiKurokawaAutumnLeavesStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

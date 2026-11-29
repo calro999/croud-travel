@@ -52,7 +52,7 @@ export default function FurusatoUSJOfficialPartnerHotelStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"複数人や家族での宿泊代金全体に対して割引されますか？","acceptedAnswer":{"@type":"Answer","text":"はい、1回の予約の「総宿泊代金」に対してクーポンが適用されますので、家族全員分やグループ旅行の宿泊費全体から割引を受けることが可能です。"}}]
+            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"複数人や家族での宿泊代金全体に対して割引されますか？","acceptedAnswer":{"@type":"Answer","text":"はい、1回の予約の「総宿泊代金」に対してクーポンが適用されますので、家族全員分やグループ旅行の宿泊費全体から割引を受けることが可能です。"}}]
           })
         }}
       />
@@ -301,7 +301,7 @@ export default function FurusatoUSJOfficialPartnerHotelStayPage() {
               <span>トラベルクーポンの有効期限はどれくらいですか？</span>
               <span className="text-amber-600 group-open:rotate-180 transition-transform">▼</span>
             </summary>
-            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。
+            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。
             </p>
           </details>
           <details className="bg-white p-5 rounded-xl border border-gray-200 shadow-xs group cursor-pointer">
@@ -354,25 +354,55 @@ export default function FurusatoUSJOfficialPartnerHotelStayPage() {
       </section>
     
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <p className="text-xs text-slate-500 mt-1">
+            ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+          </p>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">代表的な寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     

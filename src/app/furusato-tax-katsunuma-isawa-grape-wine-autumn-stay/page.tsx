@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '勝沼ぶどう郷のワイナリー巡りと石和温泉！山梨の新酒甲州ワイン・甲州牛＆ほうとうを味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】勝沼ぶどう郷のワイナリー巡りと石和温泉！山梨の新酒甲州ワイン・甲州牛＆ほうとうを味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の山梨・勝沼＆石和温泉特集！ブドウ畑が黄金に染まる勝沼ぶどう郷と11月3日解禁の「山梨ヌーボー（甲州新酒ワイン）」、山梨随一の湧出量を誇る石和温泉の美肌美人の湯、甲州牛ステーキや具だくさん名物ほうとうをふるさと納税で巡る大人の秋旅。',
   keywords: ["甲州牛", "ほうとうを味わう秋旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-katsunuma-isawa-grape-wine-autumn-stay/",
   },
   openGraph: {
-    title: '勝沼ぶどう郷のワイナリー巡りと石和温泉！山梨の新酒甲州ワイン・甲州牛＆ほうとうを味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】勝沼ぶどう郷のワイナリー巡りと石和温泉！山梨の新酒甲州ワイン・甲州牛＆ほうとうを味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の山梨・勝沼＆石和温泉特集！ブドウ畑が黄金に染まる勝沼ぶどう郷と11月3日解禁の「山梨ヌーボー（甲州新酒ワイン）」、山梨随一の湧出量を誇る石和温泉の美肌美人の湯、甲州牛ステーキや具だくさん名物ほうとうをふるさと納税で巡る大人の秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-katsunuma-isawa-grape-wine-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "笛吹・石和温泉・勝沼ぶどう郷の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月〜11月中旬（ぶどう狩り・11月3日山梨ヌーボー解禁・石和温泉紅葉・甲州牛・ほうとう）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月〜11月中旬（ぶどう狩り・11月3日山梨ヌーボー解禁・石和温泉冬の温泉情緒・甲州牛・ほうとう）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -102,12 +102,12 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">勝沼ぶどう郷のワイナリー巡りと石和温泉！山梨の新酒甲州ワイン・甲州牛＆ほうとうを味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】勝沼ぶどう郷のワイナリー巡りと石和温泉！山梨の新酒甲州ワイン・甲州牛＆ほうとうを味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             実りの甲州路を巡るワイナリー探訪と、名湯石和の美肌温泉・秋の味覚のマリアージュ
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月〜11月中旬（ぶどう狩り・11月3日山梨ヌーボー解禁・石和温泉紅葉・甲州牛・ほうとう）</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月〜11月中旬（ぶどう狩り・11月3日山梨ヌーボー解禁・石和温泉冬の温泉情緒・甲州牛・ほうとう）</span>
             <span className="flex items-center gap-1">♨️ 名湯温泉＆極上ご当地美食</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円でお得に宿泊</span>
           </div>
@@ -149,7 +149,7 @@ export default function Page() {
             <div className="bg-amber-50/80 rounded-xl p-5 border-l-4 border-amber-500 mt-6 space-y-2">
               <div className="font-bold text-amber-900">✨ 秋旅行のハイライトポイント</div>
               <ul className="list-disc list-inside text-stone-700 text-xs sm:text-sm space-y-1">
-                <li><strong>冬の温泉と観光ピーク：</strong> 10月〜11月中旬（ぶどう狩り・11月3日山梨ヌーボー解禁・石和温泉紅葉・甲州牛・ほうとう）</li>
+                <li><strong>冬の温泉と観光ピーク：</strong> 10月〜11月中旬（ぶどう狩り・11月3日山梨ヌーボー解禁・石和温泉冬の温泉情緒・甲州牛・ほうとう）</li>
                 <li><strong>秋の味覚：</strong> 新米、旬の海鮮・ブランド牛、秋野菜や地酒の贅沢なマリアージュ</li>
                 <li><strong>温泉の贅沢：</strong> 澄んだ空気と秋風を感じる露天風呂で心身を解きほぐす至福のひととき</li>
               </ul>
@@ -403,7 +403,7 @@ export default function Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 宿泊予約時は最安料金目安（例：「リブマックスリゾート石和温泉」は1名あたり¥3,803〜）や駐車場条件（有り　６０台　無料　予約不要）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
+                A. 宿泊予約時は最安料金目安（例：「リブマックスリゾート石和温泉」は1名あたり¥3,803〜）や駐車場条件（有り　６０台　無料　予約不要）を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
               </p>
             </details>
           </div>

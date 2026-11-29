@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '雲仙普賢岳の紅葉パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月下旬〜11月中旬に山肌一面が赤や黄に染まる雲仙普賢岳と仁田峠ロープウェイ紅葉。湯けむり立ち込める雲仙地獄の白濁硫黄泉と、日本一に輝いた長崎和牛・秋獲れ伊勢海老をふるさと納税で味わう秋の九州旅。',
+  title: '【12/31締切】雲仙普賢岳の冬景色と名湯パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月下旬〜11月中旬に山肌一面が赤や黄に染まる雲仙普賢岳と仁田峠ロープウェイ冬の温泉情緒。湯けむり立ち込める雲仙地獄の白濁硫黄泉と、日本一に輝いた長崎和牛・秋獲れ伊勢海老をふるさと納税で味わう秋の九州旅。',
   keywords: ["雲仙地獄の湯けむり白濁硫黄泉", "長崎和牛ステーキ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-unzen-autumn-leaves-stay/",
   },
   openGraph: {
-    title: '雲仙普賢岳の紅葉パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月下旬〜11月中旬に山肌一面が赤や黄に染まる雲仙普賢岳と仁田峠ロープウェイ紅葉。湯けむり立ち込める雲仙地獄の白濁硫黄泉と、日本一に輝いた長崎和牛・秋獲れ伊勢海老をふるさと納税で味わう秋の九州旅。',
+    title: '【12/31締切】雲仙普賢岳の冬景色と名湯パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月下旬〜11月中旬に山肌一面が赤や黄に染まる雲仙普賢岳と仁田峠ロープウェイ冬の温泉情緒。湯けむり立ち込める雲仙地獄の白濁硫黄泉と、日本一に輝いた長崎和牛・秋獲れ伊勢海老をふるさと納税で味わう秋の九州旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-unzen-jigoku-autumn-leaves-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "雲仙普賢岳の紅葉パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月下旬〜11月中旬に山肌一面が赤や黄に染まる雲仙普賢岳と仁田峠ロープウェイ紅葉。湯けむり立ち込める雲仙地獄の白濁硫黄泉と、日本一に輝いた長崎和牛・秋獲れ伊勢海老をふるさと納税で味わう秋の九州旅。",
+    "headline": "雲仙普賢岳の冬の温泉情緒パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月下旬〜11月中旬に山肌一面が赤や黄に染まる雲仙普賢岳と仁田峠ロープウェイ冬の温泉情緒。湯けむり立ち込める雲仙地獄の白濁硫黄泉と、日本一に輝いた長崎和牛・秋獲れ伊勢海老をふるさと納税で味わう秋の九州旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -102,9 +102,9 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">雲仙普賢岳の紅葉パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】雲仙普賢岳の冬景色と名湯パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            仁田峠ロープウェイから望む普賢岳の圧巻紅葉。雲仙地獄の白濁硫黄泉と極上長崎和牛を堪能する秋の長崎路。
+            仁田峠ロープウェイから望む普賢岳の圧巻冬の温泉情緒。雲仙地獄の白濁硫黄泉と極上長崎和牛を堪能する秋の長崎路。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
             <span className="flex items-center gap-1">📅 旬のシーズン：10月下旬〜11月中旬の仁田峠から見下ろす錦秋パノラマと白濁名湯</span>
@@ -123,14 +123,14 @@ export default function Page() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"雲仙普賢岳の紅葉パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ"} url={"https://croud-travel.pages.dev/furusato-tax-unzen-jigoku-autumn-leaves-stay/"} />
+        <ShareButtons title={"雲仙普賢岳の冬の温泉情緒パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ"} url={"https://croud-travel.pages.dev/furusato-tax-unzen-jigoku-autumn-leaves-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"雲仙普賢岳の紅葉パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-unzen-jigoku-autumn-leaves-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"雲仙普賢岳の冬の温泉情緒パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-unzen-jigoku-autumn-leaves-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
@@ -215,7 +215,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                湯けむりと木の香りに包まれる極上露天風呂。仁田峠の紅葉ロープウェイ散策や雲仙地獄めぐりに絶好のロケーション。
+                湯けむりと木の香りに包まれる極上露天風呂。仁田峠の冬の温泉情緒ロープウェイ散策や雲仙地獄めぐりに絶好のロケーション。
               </p>
             </div>
           </div>
@@ -280,7 +280,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                静かな湖面に映る紅葉の山々と夕景。美肌の湯に浸かり、九州屈指と称される東園の美食を堪能する記念日ステイ。
+                静かな湖面に映る冬の温泉情緒の山々と夕景。美肌の湯に浸かり、九州屈指と称される東園の美食を堪能する記念日ステイ。
               </p>
             </div>
           </div>
@@ -345,7 +345,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                4つの異なる源泉を館内で湯めぐりできる贅沢。雲仙地獄まで徒歩約3分で、立ち上る白煙と紅葉の幻想的なコントラストを満喫。
+                4つの異なる源泉を館内で湯めぐりできる贅沢。雲仙地獄まで徒歩約3分で、立ち上る白煙と冬の温泉情緒の幻想的なコントラストを満喫。
               </p>
             </div>
           </div>
@@ -519,20 +519,26 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"雲仙普賢岳の紅葉パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ"} url={"https://croud-travel.pages.dev/furusato-tax-unzen-jigoku-autumn-leaves-stay/"} />
+        <ShareButtons title={"雲仙普賢岳の冬の温泉情緒パノラマ（国天然記念物）＆雲仙地獄の湯けむり白濁硫黄泉・長崎和牛ステーキ"} url={"https://croud-travel.pages.dev/furusato-tax-unzen-jigoku-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -543,9 +549,13 @@ export default function Page() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -562,7 +572,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

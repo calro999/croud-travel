@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '松尾芭蕉ゆかりの山寺・立石寺の絶景紅葉＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形',
+  title: '【12/31締切】松尾芭蕉ゆかりの山寺・立石寺の絶景冬景色と名湯＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形',
   description: '10月下旬〜11月上旬に見頃を迎える名刹「山寺・宝珠山立石寺（りっしゃくじ）」。1015段の石段を登った五大堂からの錦秋大パノラマ、将棋駒の街・天童温泉の名門宿「天童ホテル」「松の湯」「あづま荘」で美肌温泉やA5山形牛・名物芋煮を堪能。楽天ふるさと納税で実質2,000円で泊まるみちのく秋旅ガイド。',
-  keywords: ["松尾芭蕉ゆかりの山寺", "立石寺の絶景紅葉", "2026年末・冬休み対応", "山形", "温泉宿", "宿泊予約", "楽天トラベル"],
+  keywords: ["松尾芭蕉ゆかりの山寺", "立石寺の絶景冬の温泉情緒", "2026年末・冬休み対応", "山形", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '松尾芭蕉ゆかりの山寺・立石寺の絶景紅葉＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形',
+    title: '【12/31締切】松尾芭蕉ゆかりの山寺・立石寺の絶景冬景色と名湯＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形',
     description: '10月下旬〜11月上旬に見頃を迎える名刹「山寺・宝珠山立石寺（りっしゃくじ）」。1015段の石段を登った五大堂からの錦秋大パノラマ、将棋駒の街・天童温泉の名門宿「天童ホテル」「松の湯」「あづま荘」で美肌温泉やA5山形牛・名物芋煮を堪能。楽天ふるさと納税で実質2,000円で泊まるみちのく秋旅ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "松尾芭蕉ゆかりの山寺・立石寺の絶景紅葉＆天童温泉！山形牛と名湯旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形",
+    "headline": "松尾芭蕉ゆかりの山寺・立石寺の絶景冬の温泉情緒＆天童温泉！山形牛と名湯旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形",
     "description": "10月下旬〜11月上旬に見頃を迎える名刹「山寺・宝珠山立石寺（りっしゃくじ）」。1015段の石段を登った五大堂からの錦秋大パノラマ、将棋駒の街・天童温泉の名門宿「天童ホテル」「松の湯」「あづま荘」で美肌温泉やA5山形牛・名物芋煮を堪能。楽天ふるさと納税で実質2,000円で泊まるみちのく秋旅ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "松尾芭蕉ゆかりの山寺・立石寺の絶景紅葉＆天童温泉！山形牛と名湯旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形", "item": "https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "松尾芭蕉ゆかりの山寺・立石寺の絶景冬の温泉情緒＆天童温泉！山形牛と名湯旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形", "item": "https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">山形・天童温泉 奇岩霊場山寺紅葉＆将棋の街名湯宿特集</span>
+        <span className="text-stone-800 font-bold">山形・天童温泉 奇岩霊場山寺冬の温泉情緒＆将棋の街名湯宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              山形・天童温泉＆宝珠山山寺紅葉特集
+              山形・天童温泉＆宝珠山山寺冬の温泉情緒特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">松尾芭蕉ゆかりの山寺・立石寺の絶景紅葉＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】松尾芭蕉ゆかりの山寺・立石寺の絶景冬景色と名湯＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月下旬〜11月上旬に見頃を迎える名刹「山寺・宝珠山立石寺（りっしゃくじ）」。1015段の石段を登った五大堂からの錦秋大パノラマ、将棋駒の街・天童温泉の名門宿「天童ホテル」「松の湯」「あづま荘」で美肌温泉やA5山形牛・名物芋煮を堪能。楽天ふるさと納税で実質2,000円で泊まるみちのく秋旅ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 10月下旬〜11月上旬（山寺立石寺紅葉ピーク期）
+                <span>🗓️</span> 10月下旬〜11月上旬（山寺立石寺冬の温泉情緒ピーク期）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,17 +86,17 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"松尾芭蕉ゆかりの山寺・立石寺の絶景紅葉＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/"} />
+        <ShareButtons title={"松尾芭蕉ゆかりの山寺・立石寺の絶景冬の温泉情緒＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 mb-12">
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">「閑さや岩にしみ入る蝉の声」の舞台！奇岩と紅葉が織りなす天空の霊場</h2>
+            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">「閑さや岩にしみ入る蝉の声」の舞台！奇岩と冬の温泉情緒が織りなす天空の霊場</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            松尾芭蕉が『おくのほそ道』で名句を詠んだことで知られる山形県の名刹「山寺（宝珠山立石寺）」。奇岩怪石がそそり立つ山肌に沿って1015段の石段を登りきると、断崖に突き出た「五大堂」から見下ろす山里一面の鮮やかな紅葉大パノラマが広がります。山寺散策の拠点は、車で約15分の名湯「天童温泉」。全国の将棋駒の9割以上を生産する歴史ある温泉街で、肌触り滑らかなナトリウム・カルシウム-硫酸塩温泉に浸かり、最高峰の「山形牛」や山形の秋の風物詩「芋煮」をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
+            松尾芭蕉が『おくのほそ道』で名句を詠んだことで知られる山形県の名刹「山寺（宝珠山立石寺）」。奇岩怪石がそそり立つ山肌に沿って1015段の石段を登りきると、断崖に突き出た「五大堂」から見下ろす山里一面の鮮やかな冬の温泉情緒大パノラマが広がります。山寺散策の拠点は、車で約15分の名湯「天童温泉」。全国の将棋駒の9割以上を生産する歴史ある温泉街で、肌触り滑らかなナトリウム・カルシウム-硫酸塩温泉に浸かり、最高峰の「山形牛」や山形の秋の風物詩「芋煮」をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
@@ -105,7 +105,7 @@ export default function FeatureArticlePage() {
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
                 山寺・立石寺 1015段の石段巡礼と五大堂からの絶景</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                根本中堂から奥の院まで、紅葉の木漏れ日を浴びながら進む石段の道。崖の上にせり出す五大堂の舞台からは、色づく山々とJR仙山線の走るのどかな風景を一望できます。
+                根本中堂から奥の院まで、冬の温泉情緒の木漏れ日を浴びながら進む石段の道。崖の上にせり出す五大堂の舞台からは、色づく山々とJR仙山線の走るのどかな風景を一望できます。
               </p>
             </div>
   
@@ -475,7 +475,7 @@ export default function FeatureArticlePage() {
             </a>
             <a href="/autumn-budget-yamagata-station-imoni-kajyo-castle-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「山形駅前」名物芋煮鍋＆霞城公園の紅葉！3,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「山形駅前」名物芋煮鍋＆霞城公園の冬の温泉情緒！3,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
             <a href="/furusato-tax-akayu-wine-grape-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"松尾芭蕉ゆかりの山寺・立石寺の絶景紅葉＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/"} />
+        <ShareButtons title={"松尾芭蕉ゆかりの山寺・立石寺の絶景冬の温泉情緒＆天童温泉！山形牛と名湯旅館×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-tendo-yamadera-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

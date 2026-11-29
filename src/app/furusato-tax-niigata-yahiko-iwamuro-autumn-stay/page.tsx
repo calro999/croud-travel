@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「もみじ谷」の紅葉ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。',
-  keywords: ["新潟", "越後一宮", "弥彦神社もみじ谷", "弥彦温泉！菊まつりと越後名物", "のどぐろ", "岩船米コシヒカリ", "旅宿クラウドふるさと納税"],
+  title: '【12/31締切】新潟・越後一宮 弥彦神社冬の温泉谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「冬景色谷」の冬の温泉情緒ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。',
+  keywords: ["新潟", "越後一宮", "弥彦神社冬景色谷", "弥彦温泉！菊まつりと越後名物", "のどぐろ", "岩船米コシヒカリ", "旅宿クラウドふるさと納税"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/",
   },
   openGraph: {
-    title: '新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「もみじ谷」の紅葉ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。',
+    title: '【12/31締切】新潟・越後一宮 弥彦神社冬の温泉谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「冬景色谷」の冬の温泉情緒ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「もみじ谷」の紅葉ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。",
+    "headline": "新潟・越後一宮 弥彦神社冬景色谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「冬景色谷」の冬の温泉情緒ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "新潟・弥彦＆岩室温泉の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月下旬〜11月下旬（もみじ谷紅葉ピーク・菊まつり会期・新米コシヒカリ）（弥彦公園もみじ谷紅葉ライトアップ・弥彦神社菊花大展覧会（菊まつり）・弥彦山ロープウェイ秋パノラマ）が見頃のピークとなります。山々や海岸・温泉街の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月下旬〜11月下旬（冬景色谷冬の温泉情緒ピーク・菊まつり会期・新米コシヒカリ）（弥彦公園冬景色谷冬の温泉情緒ライトアップ・弥彦神社菊花大展覧会（菊まつり）・弥彦山ロープウェイ秋パノラマ）が見頃のピークとなります。山々や海岸・温泉街の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "新潟・弥彦＆岩室温泉へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差や海風・山風があるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差や海風・山風があるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】新潟・越後一宮 弥彦神社冬の温泉谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「もみじ谷」の紅葉ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。
+            10月・11月の新潟・弥彦＆岩室温泉特集！朱塗りの観月橋を彩る弥彦公園「冬景色谷」の冬の温泉情緒ライトアップ、越後一宮・弥彦神社の全国屈指の「弥彦菊まつり」、開湯以来の美肌湯「弥彦温泉・岩室温泉」、日本海の高級魚のどぐろや新米コシヒカリ会席をふるさと納税トラベルでお得に楽しむ越後秋旅。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 新潟・弥彦＆岩室温泉</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（もみじ谷紅葉ピーク・菊まつり会期・新米コシヒカリ）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（冬景色谷冬の温泉情緒ピーク・菊まつり会期・新米コシヒカリ）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ"} url={"https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/"} />
+        <ShareButtons title={"新潟・越後一宮 弥彦神社冬景色谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ"} url={"https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"新潟・越後一宮 弥彦神社冬景色谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の新潟・弥彦＆岩室温泉を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「新潟・弥彦＆岩室温泉」は、弥彦公園もみじ谷紅葉ライトアップ・弥彦神社菊花大展覧会（菊まつり）・弥彦山ロープウェイ秋パノラマなど、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
+            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「新潟・弥彦＆岩室温泉」は、弥彦公園冬景色谷冬の温泉情緒ライトアップ・弥彦神社菊花大展覧会（菊まつり）・弥彦山ロープウェイ秋パノラマなど、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -142,7 +142,7 @@ export default function Page() {
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
               <ul className="text-sm text-stone-600 space-y-2">
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>弥彦公園 もみじ谷（観月橋のライトアップ紅葉）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>弥彦公園 冬景色谷（観月橋のライトアップ冬の温泉情緒）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>越後一宮 弥彦神社（菊まつり会場）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>弥彦山ロープウェイ（山頂から望む佐渡島と日本海夕日）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>岩室温泉街（歴史ある北国街道の宿場）</li>
@@ -313,7 +313,7 @@ export default function Page() {
             <div className="border-l-2 border-amber-500 pl-4 space-y-3">
               <h3 className="font-bold text-stone-900 text-base">【1日目】錦秋の絶景巡りと極上温泉チェックイン</h3>
               <ul className="text-sm text-stone-700 space-y-2">
-                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、弥彦公園 もみじ谷（観月橋のライトアップ紅葉）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
+                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、弥彦公園 冬景色谷（観月橋のライトアップ冬の温泉情緒）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（日本海産極上のどぐろ塩焼きなど）の贅沢ランチ</li>
                 <li><span className="font-semibold text-amber-700">14:30</span> - 越後一宮 弥彦神社（菊まつり会場）へ移動。午後の柔らかな木漏れ日の中で絶景散策・撮影</li>
                 <li><span className="font-semibold text-amber-700">16:30</span> - 厳選宿へチェックイン。名湯で旅の疲れを心地よく癒やす</li>
@@ -340,16 +340,16 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-mie-ise-matsusaka-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 三重・松阪（松阪城跡紅葉＆松阪牛会席）特集
+              → 三重・松阪（松阪城跡冬の温泉情緒＆松阪牛会席）特集
             </Link>
             <Link href="/furusato-tax-gifu-ena-nakatsugawa-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 岐阜・恵那峡＆中津川（紅葉遊覧船＆栗きんとん）特集
+              → 岐阜・恵那峡＆中津川（冬の温泉情緒遊覧船＆栗きんとん）特集
             </Link>
             <Link href="/furusato-tax-nagano-azumino-hotaka-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 長野・安曇野＆穂高温泉郷（北アルプス紅葉＆信州サーモン）特集
+              → 長野・安曇野＆穂高温泉郷（北アルプス冬の温泉情緒＆信州サーモン）特集
             </Link>
             <Link href="/autumn-aomori-oirase-gorge-towada-lake-momiji-hotels-stay/" className="text-emerald-800 hover:underline">
-              → 青森・奥入瀬渓流＆十和田湖（紅葉散策＆十和田湖ひめます）特集
+              → 青森・奥入瀬渓流＆十和田湖（冬の温泉情緒散策＆十和田湖ひめます）特集
             </Link>
           </div>
         </section>
@@ -411,7 +411,7 @@ export default function Page() {
             </a>
             <a href="/autumn-budget-niigata-yahiko-momiji-nodoguro-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「新潟」弥彦紅葉谷＆極上のどぐろを満喫！3,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「新潟」弥彦冬の温泉情緒谷＆極上のどぐろを満喫！3,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">新潟・越後一宮 弥彦神社冬景色谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「新潟・越後一宮 弥彦神社冬景色谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・アクセス・特徴データ一覧</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「新潟・越後一宮 弥彦神社冬景色谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・アクセス・特徴データ一覧</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"新潟・越後一宮 弥彦神社もみじ谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ"} url={"https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/"} />
+        <ShareButtons title={"新潟・越後一宮 弥彦神社冬景色谷＆弥彦温泉！菊まつりと越後名物・のどぐろ・岩船米コシヒカリ"} url={"https://croud-travel.pages.dev/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-niigata-yahiko-iwamuro-autumn-stay" />
 </div>

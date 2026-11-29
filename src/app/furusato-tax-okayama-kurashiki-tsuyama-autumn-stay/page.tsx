@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が紅葉に映える美観地区、日本三名城の石垣紅葉、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。',
+  title: '【12/31締切】岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が冬の温泉情緒に映える美観地区、日本三名城の石垣冬の温泉情緒、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。',
   keywords: ["岡山", "倉敷美観地区", "津山城！白壁の秋情景と美作三湯", "千屋牛", "瀬戸内鰆", "旅宿クラウドふるさと納税", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-okayama-kurashiki-tsuyama-autumn-stay/",
   },
   openGraph: {
-    title: '岡山・倉敷＆津山：白壁の町並み紅葉＆晴れの国の秋旅！名門ホテルと幻の千屋牛・瀬戸内海鮮',
-    description: '10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が紅葉に映える美観地区、日本三名城の石垣紅葉、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。',
+    title: '【12/31締切】岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が冬の温泉情緒に映える美観地区、日本三名城の石垣冬の温泉情緒、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。',
     url: 'https://croud-travel.pages.dev/furusato-tax-okayama-kurashiki-tsuyama-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【岡山・倉敷＆津山】白壁の町並み紅葉＆晴れの国の秋旅！名門ホテルと幻の千屋牛・瀬戸内海鮮",
-    "description": "10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が紅葉に映える美観地区、日本三名城の石垣紅葉、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。",
+    "headline": "【岡山・倉敷＆津山】白壁の町並み冬の温泉情緒＆晴れの国の秋旅！名門ホテルと幻の千屋牛・瀬戸内海鮮",
+    "description": "10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が冬の温泉情緒に映える美観地区、日本三名城の石垣冬の温泉情緒、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "岡山・倉敷＆津山の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年11月上旬〜11月下旬（倉敷美観地区の白壁と紅葉のコントラスト、津山城跡（鶴山公園）の石垣を彩る錦秋）が見頃のピークとなります。山々や高原・歴史ある町並みの鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年11月上旬〜11月下旬（倉敷美観地区の白壁と冬の温泉情緒のコントラスト、津山城跡（鶴山公園）の石垣を彩る錦秋）が見頃のピークとなります。山々や高原・歴史ある町並みの鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "岡山・倉敷＆津山へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差や高原・山間部の冷え込みがあるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差や高原・山間部の冷え込みがあるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,9 +96,9 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">「岡山・倉敷＆津山」白壁の町並み紅葉＆晴れの国の秋旅！名門ホテルと幻の千屋牛・瀬戸内海鮮</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が紅葉に映える美観地区、日本三名城の石垣紅葉、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。
+            10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が冬の温泉情緒に映える美観地区、日本三名城の石垣冬の温泉情緒、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 岡山・倉敷＆津山</span>
@@ -121,7 +121,7 @@ export default function Page() {
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の岡山・倉敷＆津山を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「岡山・倉敷＆津山」は、倉敷美観地区の白壁と紅葉のコントラスト、津山城跡（鶴山公園）の石垣を彩る錦秋など、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
+            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「岡山・倉敷＆津山」は、倉敷美観地区の白壁と冬の温泉情緒のコントラスト、津山城跡（鶴山公園）の石垣を彩る錦秋など、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -144,7 +144,7 @@ export default function Page() {
               <ul className="text-sm text-stone-600 space-y-2">
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>倉敷美観地区（白壁の蔵屋敷と倉敷川の舟流し）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>大原美術館（秋の名画鑑賞）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>津山城（鶴山公園の壮大な石垣と紅葉）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>津山城（鶴山公園の壮大な石垣と冬の温泉情緒）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>鷲羽山展望台（瀬戸内海の多島美と夕景）</li>
               </ul>
             </div>
@@ -323,7 +323,7 @@ export default function Page() {
               <h3 className="font-bold text-stone-900 text-base">【2日目】朝の清涼な空気と名所・お土産巡り</h3>
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-emerald-700">07:30</span> - 朝風呂で爽やかな目覚め＆地場産食材が並ぶ和朝食</li>
-                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、津山城（鶴山公園の壮大な石垣と紅葉）を訪問</li>
+                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、津山城（鶴山公園の壮大な石垣と冬の温泉情緒）を訪問</li>
                 <li><span className="font-semibold text-emerald-700">11:30</span> - 鷲羽山展望台（瀬戸内海の多島美と夕景）にてお土産選びと散策</li>
                 <li><span className="font-semibold text-emerald-700">13:30</span> - 旅の締めくくりに地元の名物グルメを堪能し帰路へ</li>
               </ul>
@@ -339,7 +339,7 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 新潟・弥彦神社もみじ谷＆岩室温泉（菊まつり＆のどぐろ）特集
+              → 新潟・弥彦神社冬景色谷＆岩室温泉（菊まつり＆のどぐろ）特集
             </Link>
             <Link href="/furusato-tax-hyogo-kobe-rokko-autumn-stay/" className="text-emerald-800 hover:underline">
               → 兵庫・神戸六甲山＆有馬温泉（金泉銀泉＆神戸牛）特集
@@ -398,7 +398,7 @@ export default function Page() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/furusato-tax-okayama-kurashiki-washuzan-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">岡山・倉敷美観地区の白壁紅葉＆鷲羽山！瀬戸内海多島美温泉と極上千屋牛・鰆会席｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">岡山・倉敷美観地区の白壁冬の温泉情緒＆鷲羽山！瀬戸内海多島美温泉と極上千屋牛・鰆会席｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/okayama-kurashiki-solo-retreat-bikan-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>

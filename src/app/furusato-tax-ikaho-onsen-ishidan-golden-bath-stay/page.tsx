@@ -5,14 +5,14 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '伊香保温泉をふるさと納税でお得に旅する！石段街の風情＆名湯「黄金の湯・白銀の湯」！老舗温泉宿特集｜福一・森秋旅館・千明仁泉亭',
+  title: '【12/31締切】伊香保温泉をふるさと納税でお得に旅する！石段街の風情＆名湯「黄金の湯・白銀の湯」！老舗温泉宿特集｜福一・森秋旅館・千明仁泉亭',
   description: '365段の石段街が有名な名湯・群馬県伊香保温泉を楽天ふるさと納税でお得に満喫！創業440年の最高峰老舗「福一」、石段街徒歩1分・黄金の湯掛け流しの「森秋旅館」、文豪徳富蘆花ゆかりの源泉宿「千明仁泉亭」を徹底比較。上州牛会席や渋川市トラベルクーポン活用術を網羅。',
   keywords: '伊香保温泉 ふるさと納税,伊香保温泉 石段街 宿 ふるさと納税,伊香保 福一 クーポン,森秋旅館 ふるさと納税,千明仁泉亭 宿泊',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ikaho-onsen-ishidan-golden-bath-stay/",
   },
   openGraph: {
-    title: '伊香保温泉をふるさと納税でお得に旅する！石段街の風情＆名湯「黄金の湯・白銀の湯」！老舗温泉宿特集｜福一・森秋旅館・千明仁泉亭',
+    title: '【12/31締切】伊香保温泉をふるさと納税でお得に旅する！石段街の風情＆名湯「黄金の湯・白銀の湯」！老舗温泉宿特集｜福一・森秋旅館・千明仁泉亭',
     description: '365段の石段街が有名な名湯・群馬県伊香保温泉を楽天ふるさと納税でお得に満喫！創業440年の最高峰老舗「福一」、石段街徒歩1分・黄金の湯掛け流しの「森秋旅館」、文豪徳富蘆花ゆかりの源泉宿「千明仁泉亭」を徹底比較。上州牛会席や渋川市トラベルクーポン活用術を網羅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-ikaho-onsen-ishidan-golden-bath-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -76,7 +76,7 @@ export default function FurusatoArticlePage() {
           <span>♨️</span>
           <span>群馬県渋川市 ふるさと納税・名湯宿特集</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">伊香保温泉をふるさと納税でお得に旅する！石段街の風情＆名湯「黄金の湯・白銀の湯」！老舗温泉宿特集｜福一・森秋旅館・千明仁泉亭</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】伊香保温泉をふるさと納税でお得に旅する！石段街の風情＆名湯「黄金の湯・白銀の湯」！老舗温泉宿特集｜福一・森秋旅館・千明仁泉亭</h1>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
           365段の石段街が有名な名湯・群馬県伊香保温泉を楽天ふるさと納税でお得に満喫！創業440年の最高峰老舗「福一」、石段街徒歩1分・黄金の湯掛け流しの「森秋旅館」、文豪徳富蘆花ゆかりの源泉宿「千明仁泉亭」を徹底比較。上州牛会席や渋川市トラベルクーポン活用術を網羅。
         </p>
@@ -399,9 +399,9 @@ export default function FurusatoArticlePage() {
             </div>
             <div className="bg-white p-5 rounded-2xl border border-stone-200/80 shadow-sm space-y-2">
               <h4 className="font-bold text-stone-900 text-sm sm:text-base font-serif flex items-center gap-2"><span className="w-6 h-6 rounded-full bg-amber-100 text-amber-900 flex items-center justify-center text-xs font-sans font-bold">2</span>
-                河鹿橋の紅葉と源泉湧出地の散策</h4>
+                河鹿橋の冬の温泉情緒と源泉湧出地の散策</h4>
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pl-8">
-                伊香保神社の奥、湯元付近にある朱塗りの太鼓橋「河鹿橋」。春の新緑、秋の鮮やかなモミジの紅葉ライトアップは息を呑む美しさです。隣接する飲泉所で鉄分を含む温泉の試飲もできます。
+                伊香保神社の奥、湯元付近にある朱塗りの太鼓橋「河鹿橋」。春の新緑、秋の鮮やかなモミジの冬の温泉情緒ライトアップは息を呑む美しさです。隣接する飲泉所で鉄分を含む温泉の試飲もできます。
               </p>
             </div>
             <div className="bg-white p-5 rounded-2xl border border-stone-200/80 shadow-sm space-y-2">
@@ -438,7 +438,7 @@ export default function FurusatoArticlePage() {
                 Step 2: 関越道やJR上越線・特急草津・四万号で快適アクセス
               </span>
               <p className="text-stone-300 text-xs sm:text-sm leading-relaxed">
-                上野駅から特急草津・四万号で渋川駅まで約1時間40分、そこから路線バスで約25分。3年間の有効期間内で、石段街の祭りや紅葉シーズンに合わせて計画できます。
+                上野駅から特急草津・四万号で渋川駅まで約1時間40分、そこから路線バスで約25分。3年間の有効期間内で、石段街の祭りや冬の温泉情緒シーズンに合わせて計画できます。
               </p>
             </div>
             <div className="bg-stone-900/60 p-4 rounded-2xl border border-amber-500/20 space-y-2">
@@ -573,7 +573,7 @@ export default function FurusatoArticlePage() {
             </a>
             <a href="/furusato-tax-minakami-tanigawadake-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">谷川岳一ノ倉沢の岩壁冬の温泉情緒と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/furusato-tax-shima-onsen-retro-sekizenkan-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>

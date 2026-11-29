@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '塩原渓谷「もみじ谷大吊橋」360度大パノラマ紅葉＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月下旬〜11月中旬に箒川沿いの渓谷が燃えるように色づく塩原温泉郷ともみじ谷大吊橋。開湯1200年の歴史を持つ多彩な泉質の名湯巡りと、とちぎ和牛・高原大根をふるさと納税でお得に味わう完全ガイド。',
+  title: '【12/31締切】塩原渓谷「冬の温泉谷大吊橋」360度大パノラマ冬景色と名湯＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月下旬〜11月中旬に箒川沿いの渓谷が燃えるように色づく塩原温泉郷と冬景色谷大吊橋。開湯1200年の歴史を持つ多彩な泉質の名湯巡りと、とちぎ和牛・高原大根をふるさと納税でお得に味わう完全ガイド。',
   keywords: ["塩原温泉郷", "とちぎ和牛と温泉粥ステイ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/",
   },
   openGraph: {
-    title: '塩原渓谷「もみじ谷大吊橋」360度大パノラマ紅葉＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月下旬〜11月中旬に箒川沿いの渓谷が燃えるように色づく塩原温泉郷ともみじ谷大吊橋。開湯1200年の歴史を持つ多彩な泉質の名湯巡りと、とちぎ和牛・高原大根をふるさと納税でお得に味わう完全ガイド。',
+    title: '【12/31締切】塩原渓谷「冬の温泉谷大吊橋」360度大パノラマ冬景色と名湯＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月下旬〜11月中旬に箒川沿いの渓谷が燃えるように色づく塩原温泉郷と冬景色谷大吊橋。開湯1200年の歴史を持つ多彩な泉質の名湯巡りと、とちぎ和牛・高原大根をふるさと納税でお得に味わう完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "塩原渓谷「もみじ谷大吊橋」360度大パノラマ紅葉＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月下旬〜11月中旬に箒川沿いの渓谷が燃えるように色づく塩原温泉郷ともみじ谷大吊橋。開湯1200年の歴史を持つ多彩な泉質の名湯巡りと、とちぎ和牛・高原大根をふるさと納税でお得に味わう完全ガイド。",
+    "headline": "塩原渓谷「冬景色谷大吊橋」360度大パノラマ冬の温泉情緒＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月下旬〜11月中旬に箒川沿いの渓谷が燃えるように色づく塩原温泉郷と冬景色谷大吊橋。開湯1200年の歴史を持つ多彩な泉質の名湯巡りと、とちぎ和牛・高原大根をふるさと納税でお得に味わう完全ガイド。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -51,10 +51,10 @@ export default function Page() {
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "那須塩原・塩原渓谷・もみじ谷大吊橋の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
+        "name": "那須塩原・塩原渓谷・冬景色谷大吊橋の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月下旬〜11月中旬の箒川渓谷美と吊橋からの絶景紅葉パノラマが見頃のピークとなります。山々や渓谷の美しいグラデーションとともに、旬を迎える地場食材を存分にお楽しみいただけます。"
+          "text": "例年10月下旬〜11月中旬の箒川渓谷美と吊橋からの絶景冬の温泉情緒パノラマが見頃のピークとなります。山々や渓谷の美しいグラデーションとともに、旬を迎える地場食材を存分にお楽しみいただけます。"
         }
       },
       {
@@ -67,10 +67,10 @@ export default function Page() {
       },
       {
         "@type": "Question",
-        "name": "秋の那須塩原・塩原渓谷・もみじ谷大吊橋旅行における服装や持ち物のポイントは？",
+        "name": "秋の那須塩原・塩原渓谷・冬景色谷大吊橋旅行における服装や持ち物のポイントは？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "10月〜11月の那須塩原・塩原渓谷・もみじ谷大吊橋は朝夕の冷え込みが強まります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
+          "text": "10月〜11月の那須塩原・塩原渓谷・冬景色谷大吊橋は朝夕の冷え込みが強まります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
         }
       }
     ]
@@ -93,7 +93,7 @@ export default function Page() {
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-wrap items-center gap-2 mb-4">
             <span className="bg-amber-500/30 text-amber-200 border border-amber-400/40 text-xs font-semibold px-3 py-1 rounded-full">
-              栃木県 / 那須塩原・塩原渓谷・もみじ谷大吊橋
+              栃木県 / 那須塩原・塩原渓谷・冬景色谷大吊橋
             </span>
             <span className="bg-orange-600/40 text-orange-200 border border-orange-400/40 text-xs font-semibold px-3 py-1 rounded-full">
               10月〜11月 秋限定特集
@@ -102,43 +102,43 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">塩原渓谷「もみじ谷大吊橋」360度大パノラマ紅葉＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】塩原渓谷「冬の温泉谷大吊橋」360度大パノラマ冬景色と名湯＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            箒川の清流を包み込む紅葉のトンネルともみじ谷大吊橋の絶景。開湯1200年の塩原温泉でとちぎ和牛に舌鼓。
+            箒川の清流を包み込む冬の温泉情緒のトンネルと冬景色谷大吊橋の絶景。開湯1200年の塩原温泉でとちぎ和牛に舌鼓。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月下旬〜11月中旬の箒川渓谷美と吊橋からの絶景紅葉パノラマ</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月下旬〜11月中旬の箒川渓谷美と吊橋からの絶景冬の温泉情緒パノラマ</span>
             <span className="flex items-center gap-1">♨️ 自慢の泉質＆旬の味覚会席</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円で高級宿ステイ</span>
           </div>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"塩原渓谷「もみじ谷大吊橋」360度大パノラマ紅葉＆塩原温泉郷・とちぎ和牛と温泉粥ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/"} />
+        <ShareButtons title={"塩原渓谷「冬景色谷大吊橋」360度大パノラマ冬の温泉情緒＆塩原温泉郷・とちぎ和牛と温泉粥ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"塩原渓谷「もみじ谷大吊橋」360度大パノラマ紅葉＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"塩原渓谷「冬景色谷大吊橋」360度大パノラマ冬の温泉情緒＆塩原温泉郷・とちぎ和牛と温泉粥ステイ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
-          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：秋の那須塩原・塩原渓谷・もみじ谷大吊橋で味わう絶景と至高の温泉時間</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：秋の那須塩原・塩原渓谷・冬景色谷大吊橋で味わう絶景と至高の温泉時間</h2>
           <p className="text-slate-700 leading-relaxed mb-4">
-            10月から11月にかけての栃木県・那須塩原・塩原渓谷・もみじ谷大吊橋は、豊かな自然美と歴史情緒が鮮やかに交差する特別なシーズンを迎えます。澄んだ秋空の下、山肌や渓谷が織りなす錦秋のパノラマは息をのむ美しさで、訪れる人々を魅了してやみません。
+            10月から11月にかけての栃木県・那須塩原・塩原渓谷・冬景色谷大吊橋は、豊かな自然美と歴史情緒が鮮やかに交差する特別なシーズンを迎えます。澄んだ秋空の下、山肌や渓谷が織りなす錦秋のパノラマは息をのむ美しさで、訪れる人々を魅了してやみません。
           </p>
           <p className="text-slate-700 leading-relaxed mb-4">心地よい秋風を感じながら名所を巡ったあとは、名湯に身を浸して日々の喧騒を忘れ、夜には秋の実りを凝縮した贅沢な郷土会席に舌鼓を打つ――これこそが大人の旅にふさわしい至高の贅沢です。
           </p>
           <p className="text-slate-700 leading-relaxed">
-            本記事では、那須塩原・塩原渓谷・もみじ谷大吊橋エリアで高い評価を誇るおすすめの名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館や温泉宿にお得に宿泊可能です。秋の特別な旅行プランをぜひご検討ください。
+            本記事では、那須塩原・塩原渓谷・冬景色谷大吊橋エリアで高い評価を誇るおすすめの名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館や温泉宿にお得に宿泊可能です。秋の特別な旅行プランをぜひご検討ください。
           </p>
         </section>
 
         {/* Highlight Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">
-          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">那須塩原・塩原渓谷・もみじ谷大吊橋 秋旅の3大魅力ポイント</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">那須塩原・塩原渓谷・冬景色谷大吊橋 秋旅の3大魅力ポイント</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">① 圧巻の秋色パノラマ絶景</div>
@@ -206,7 +206,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                もみじ谷大吊橋や塩原渓谷遊歩道への観光拠点に最適。気軽に良質な天然温泉とバイキングを楽しめるコストパフォーマンス抜群の宿。
+                冬景色谷大吊橋や塩原渓谷遊歩道への観光拠点に最適。気軽に良質な天然温泉とバイキングを楽しめるコストパフォーマンス抜群の宿。
               </p>
             </div>
           </div>
@@ -271,7 +271,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                湯花舞う乳白色の極上硫黄泉。秋には露天風呂から白樺と紅葉のコントラストを一望でき、大人の贅沢な湯治時間を過ごせます。
+                湯花舞う乳白色の極上硫黄泉。秋には露天風呂から白樺と冬の温泉情緒のコントラストを一望でき、大人の贅沢な湯治時間を過ごせます。
               </p>
             </div>
           </div>
@@ -389,9 +389,9 @@ export default function Page() {
           <h3 className="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-200 pb-3 mb-6">よくある質問（FAQ）</h3>
           <div className="space-y-6">
             <div className="border-b border-slate-100 pb-4">
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 那須塩原・塩原渓谷・もみじ谷大吊橋の秋の見頃時期はいつですか？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 那須塩原・塩原渓谷・冬景色谷大吊橋の秋の見頃時期はいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
-                例年10月下旬〜11月中旬の箒川渓谷美と吊橋からの絶景紅葉パノラマが見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。
+                例年10月下旬〜11月中旬の箒川渓谷美と吊橋からの絶景冬の温泉情緒パノラマが見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。
               </p>
             </div>
             <div className="border-b border-slate-100 pb-4">
@@ -402,7 +402,7 @@ export default function Page() {
             <div>
               <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 秋の旅行時に必要な服装や装備は？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
-                10月〜11月の那須塩原・塩原渓谷・もみじ谷大吊橋は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。
+                10月〜11月の那須塩原・塩原渓谷・冬景色谷大吊橋は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。
               </p>
             </div>
           </div>
@@ -469,11 +469,11 @@ export default function Page() {
             </a>
             <a href="/autumn-budget-tochigi-utsunomiya-gyoza-nikko-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宇都宮」日光紅葉の特等席拠点＆本場餃子！3,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宇都宮」日光冬の温泉情緒の特等席拠点＆本場餃子！3,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
             <a href="/autumn-tochigi-nasu-kougen-momiji-resort-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の那須岳紅葉＆高原ステイ！那須高原」茶臼岳ロープウェイと名湯・隠れ家リゾート宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の那須岳冬の温泉情緒＆高原ステイ！那須高原」茶臼岳ロープウェイと名湯・隠れ家リゾート宿5選</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -510,20 +510,26 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"塩原渓谷「もみじ谷大吊橋」360度大パノラマ紅葉＆塩原温泉郷・とちぎ和牛と温泉粥ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/"} />
+        <ShareButtons title={"塩原渓谷「冬景色谷大吊橋」360度大パノラマ冬の温泉情緒＆塩原温泉郷・とちぎ和牛と温泉粥ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shiobara-momijidani-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -534,9 +540,13 @@ export default function Page() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -553,7 +563,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

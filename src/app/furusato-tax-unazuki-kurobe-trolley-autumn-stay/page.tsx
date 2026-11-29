@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の富山・黒部峡谷＆宇奈月温泉特集！黒部川の深いV字峡谷を縫うトロッコ電車から見上げる鮮烈な紅葉絵巻、黒部川上流の黒薙から引く日本随一の透明度を誇る弱アルカリ性単純温泉、富山湾直送の紅ズワイガニ・白えび・寒ブリをふるさと納税で味わう秋旅。',
+  title: '【12/31締切】黒部峡谷トロッコ電車の冬景色と名湯パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の富山・黒部峡谷＆宇奈月温泉特集！黒部川の深いV字峡谷を縫うトロッコ電車から見上げる鮮烈な冬の温泉情緒絵巻、黒部川上流の黒薙から引く日本随一の透明度を誇る弱アルカリ性単純温泉、富山湾直送の紅ズワイガニ・白えび・寒ブリをふるさと納税で味わう秋旅。',
   keywords: ["白えびと日本屈指の透明美肌湯", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/",
   },
   openGraph: {
-    title: '黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月・11月の富山・黒部峡谷＆宇奈月温泉特集！黒部川の深いV字峡谷を縫うトロッコ電車から見上げる鮮烈な紅葉絵巻、黒部川上流の黒薙から引く日本随一の透明度を誇る弱アルカリ性単純温泉、富山湾直送の紅ズワイガニ・白えび・寒ブリをふるさと納税で味わう秋旅。',
+    title: '【12/31締切】黒部峡谷トロッコ電車の冬景色と名湯パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の富山・黒部峡谷＆宇奈月温泉特集！黒部川の深いV字峡谷を縫うトロッコ電車から見上げる鮮烈な冬の温泉情緒絵巻、黒部川上流の黒薙から引く日本随一の透明度を誇る弱アルカリ性単純温泉、富山湾直送の紅ズワイガニ・白えび・寒ブリをふるさと納税で味わう秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月・11月の富山・黒部峡谷＆宇奈月温泉特集！黒部川の深いV字峡谷を縫うトロッコ電車から見上げる鮮烈な紅葉絵巻、黒部川上流の黒薙から引く日本随一の透明度を誇る弱アルカリ性単純温泉、富山湾直送の紅ズワイガニ・白えび・寒ブリをふるさと納税で味わう秋旅。",
+    "headline": "黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月・11月の富山・黒部峡谷＆宇奈月温泉特集！黒部川の深いV字峡谷を縫うトロッコ電車から見上げる鮮烈な冬の温泉情緒絵巻、黒部川上流の黒薙から引く日本随一の透明度を誇る弱アルカリ性単純温泉、富山湾直送の紅ズワイガニ・白えび・寒ブリをふるさと納税で味わう秋旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "黒部・宇奈月温泉・黒部峡谷の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月中旬（黒部峡谷トロッコ電車紅葉ピーク・やまびこ遊歩道・富山湾紅ズワイガニ解禁・寒ブリ）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月中旬（黒部峡谷トロッコ電車冬の温泉情緒ピーク・やまびこ遊歩道・富山湾紅ズワイガニ解禁・寒ブリ）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -102,19 +102,19 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】黒部峡谷トロッコ電車の冬景色と名湯パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
-            V字峡を染める紅葉トロッコの旅と、富山湾の至宝・名湯宇奈月の透明美肌湯
+            V字峡を染める冬の温泉情緒トロッコの旅と、富山湾の至宝・名湯宇奈月の透明美肌湯
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月中旬（黒部峡谷トロッコ電車紅葉ピーク・やまびこ遊歩道・富山湾紅ズワイガニ解禁・寒ブリ）</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月中旬（黒部峡谷トロッコ電車冬の温泉情緒ピーク・やまびこ遊歩道・富山湾紅ズワイガニ解禁・寒ブリ）</span>
             <span className="flex items-center gap-1">♨️ 名湯温泉＆極上ご当地美食</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円でお得に宿泊</span>
           </div>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯"} url={"https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/"} />
+        <ShareButtons title={"黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯"} url={"https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/"} />
       </div>
 
       {/* Breadcrumb */}
@@ -132,7 +132,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/"}]}) }}
       />
 
         {/* Introduction */}
@@ -219,7 +219,7 @@ export default function Page() {
                 </div>
                 <div>
                   <div className="font-bold text-stone-900 flex items-center gap-1.5 mb-1">✨ 宿の魅力</div>
-                  <div className="text-stone-600">露天風呂の目の前を紅葉に包まれたトロッコ電車が走り抜ける唯一無二の絶景。宇奈月随一のロケーションで心洗われる滞在。</div>
+                  <div className="text-stone-600">露天風呂の目の前を冬の温泉情緒に包まれたトロッコ電車が走り抜ける唯一無二の絶景。宇奈月随一のロケーションで心洗われる滞在。</div>
                 </div>
                 <div>
                   <div className="font-bold text-stone-900 flex items-center gap-1.5 mb-1">📍 アクセス</div>
@@ -327,7 +327,7 @@ export default function Page() {
                 </div>
                 <div>
                   <div className="font-bold text-stone-900 flex items-center gap-1.5 mb-1">✨ 宿の魅力</div>
-                  <div className="text-stone-600">川端康成や与謝野晶子も愛した伝統の佇まい。紅葉に彩られた黒部峡谷を見下ろす露天風呂で、歴史と名湯に浸る贅沢な時間。</div>
+                  <div className="text-stone-600">川端康成や与謝野晶子も愛した伝統の佇まい。冬の温泉情緒に彩られた黒部峡谷を見下ろす露天風呂で、歴史と名湯に浸る贅沢な時間。</div>
                 </div>
                 <div>
                   <div className="font-bold text-stone-900 flex items-center gap-1.5 mb-1">📍 アクセス</div>
@@ -385,16 +385,16 @@ export default function Page() {
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
-            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドの旅ノウハウ</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドの旅ノウハウ</h2>
           </div>
           <div className="space-y-4">
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
               <summary className="font-bold text-stone-900 cursor-pointer flex items-center justify-between text-sm md:text-base">
-                <span>Q. 「黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド」を効率よく巡るコツは？</span>
+                <span>Q. 「黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド」を効率よく巡るコツは？</span>
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアでは、「黒部峡谷・宇奈月温泉　ホテル黒部」（楽天評価★4.55・クチコミ1226件、所在地：富山県黒部市宇奈月温泉７番地）をはじめとする宿を拠点にし、最寄り駅（宇奈月温泉）やアクセス条件（北陸新幹線黒部宇奈月温泉駅から富山地鉄乗り換え25分。 宇奈月温泉駅から歩10分／北陸道 黒部ＩＣから約20分。）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
+                A. 黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアでは、「黒部峡谷・宇奈月温泉　ホテル黒部」（楽天評価★4.55・クチコミ1226件、所在地：富山県黒部市宇奈月温泉７番地）をはじめとする宿を拠点にし、最寄り駅（宇奈月温泉）やアクセス条件（北陸新幹線黒部宇奈月温泉駅から富山地鉄乗り換え25分。 宇奈月温泉駅から歩10分／北陸道 黒部ＩＣから約20分。）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -403,7 +403,7 @@ export default function Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 宿泊予約時は最安料金目安（例：「黒部峡谷・宇奈月温泉　ホテル黒部」は1名あたり¥6,600〜）や駐車場条件（有り　40台　無料 （トロッコ観光中もお預かりいたします））を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
+                A. 宿泊予約時は最安料金目安（例：「黒部峡谷・宇奈月温泉　ホテル黒部」は1名あたり¥6,600〜）や駐車場条件（有り　40台　無料 （トロッコ観光中もお預かりいたします））を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
               </p>
             </details>
           </div>
@@ -416,9 +416,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -468,7 +468,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアの宿泊施設別スペック＆滞在チェックポイント</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアの宿泊施設別スペック＆滞在チェックポイント</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -508,7 +508,7 @@ export default function Page() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り（詳細はプラン画面参照）</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>人気の露天風呂客室と富山の旬菜美味　宇奈月温泉サン柳亭の滞在ポイント：</strong>「黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>人気の露天風呂客室と富山の旬菜美味　宇奈月温泉サン柳亭の滞在ポイント：</strong>「黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -530,7 +530,7 @@ export default function Page() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り（詳細はプラン画面参照）</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>宇奈月温泉の老舗旅館　延対寺荘の滞在ポイント：</strong>「黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>宇奈月温泉の老舗旅館　延対寺荘の滞在ポイント：</strong>「黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -552,7 +552,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"黒部峡谷トロッコ電車の紅葉パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯"} url={"https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/"} />
+        <ShareButtons title={"黒部峡谷トロッコ電車の冬の温泉情緒パノラマと宇奈月温泉！富山湾の紅ズワイガニ・白えびと日本屈指の透明美肌湯"} url={"https://croud-travel.pages.dev/furusato-tax-unazuki-kurobe-trolley-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-unazuki-kurobe-trolley-autumn-stay" />
 </div>

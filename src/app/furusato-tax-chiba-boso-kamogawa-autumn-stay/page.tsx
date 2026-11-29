@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆秋の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆秋の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の千葉・鴨川＆南房総特集！秋晴れの太平洋を一望する絶景オーシャンビュー客室と自家源泉「鴨川温泉 なぎさの湯」、房総秋解禁の活伊勢海老や名物金目鯛の姿煮、大山千枚田の里山秋風情と鴨川シーワールドをふるさと納税トラベルクーポンでお得に楽しむ房総リゾート滞在。',
   keywords: ["千葉", "南房総", "秋の鯛の浦！伊勢海老", "金目鯛と里山棚田", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-chiba-boso-kamogawa-autumn-stay/",
   },
   openGraph: {
-    title: '千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆秋の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆秋の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の千葉・鴨川＆南房総特集！秋晴れの太平洋を一望する絶景オーシャンビュー客室と自家源泉「鴨川温泉 なぎさの湯」、房総秋解禁の活伊勢海老や名物金目鯛の姿煮、大山千枚田の里山秋風情と鴨川シーワールドをふるさと納税トラベルクーポンでお得に楽しむ房総リゾート滞在。',
     url: 'https://croud-travel.pages.dev/furusato-tax-chiba-boso-kamogawa-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "千葉・鴨川＆南房総へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差や海風・山風があるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差や海風・山風があるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,7 +96,7 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆秋の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆秋の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の千葉・鴨川＆南房総特集！秋晴れの太平洋を一望する絶景オーシャンビュー客室と自家源泉「鴨川温泉 なぎさの湯」、房総秋解禁の活伊勢海老や名物金目鯛の姿煮、大山千枚田の里山秋風情と鴨川シーワールドをふるさと納税トラベルクーポンでお得に楽しむ房総リゾート滞在。
           </p>
@@ -340,16 +340,16 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-mie-ise-matsusaka-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 三重・松阪（松阪城跡紅葉＆松阪牛会席）特集
+              → 三重・松阪（松阪城跡冬の温泉情緒＆松阪牛会席）特集
             </Link>
             <Link href="/furusato-tax-gifu-ena-nakatsugawa-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 岐阜・恵那峡＆中津川（紅葉遊覧船＆栗きんとん）特集
+              → 岐阜・恵那峡＆中津川（冬の温泉情緒遊覧船＆栗きんとん）特集
             </Link>
             <Link href="/furusato-tax-nagano-azumino-hotaka-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 長野・安曇野＆穂高温泉郷（北アルプス紅葉＆信州サーモン）特集
+              → 長野・安曇野＆穂高温泉郷（北アルプス冬の温泉情緒＆信州サーモン）特集
             </Link>
             <Link href="/autumn-aomori-oirase-gorge-towada-lake-momiji-hotels-stay/" className="text-emerald-800 hover:underline">
-              → 青森・奥入瀬渓流＆十和田湖（紅葉散策＆十和田湖ひめます）特集
+              → 青森・奥入瀬渓流＆十和田湖（冬の温泉情緒散策＆十和田湖ひめます）特集
             </Link>
           </div>
         </section>

@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '海に浮かぶ大鳥居と紅葉谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド',
-  description: '11月中旬〜下旬、約700本のもみじが朱に染まる宮島屈指の名所「紅葉谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、',
+  title: '【12/31締切】海に浮かぶ大鳥居と冬景色と名湯谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド',
+  description: '11月中旬〜下旬、約700本の冬景色が朱に染まる宮島屈指の名所「冬の温泉情緒谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、',
   keywords: ["安芸の宮島", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/"
   },
   openGraph: {
-    title: '海に浮かぶ大鳥居と紅葉谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド',
-    description: '11月中旬〜下旬、約700本のもみじが朱に染まる宮島屈指の名所「紅葉谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】海に浮かぶ大鳥居と冬景色と名湯谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド',
+    description: '11月中旬〜下旬、約700本の冬景色が朱に染まる宮島屈指の名所「冬の温泉情緒谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "海に浮かぶ大鳥居と紅葉谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
-    "description": "11月中旬〜下旬、約700本のもみじが朱に染まる宮島屈指の名所「紅葉谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "海に浮かぶ大鳥居と冬の温泉情緒谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
+    "description": "11月中旬〜下旬、約700本の冬景色が朱に染まる宮島屈指の名所「冬の温泉情緒谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "海に浮かぶ大鳥居と紅葉谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "海に浮かぶ大鳥居と冬の温泉情緒谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">安芸の宮島・紅葉谷公園＆厳島神社名旅館特集</span>
+        <span className="text-stone-800 font-bold">安芸の宮島・冬の温泉情緒谷公園＆厳島神社名旅館特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,11 +66,11 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              世界遺産宮島・紅葉谷公園＆厳島神社秋詣名旅館特集
+              世界遺産宮島・冬の温泉情緒谷公園＆厳島神社秋詣名旅館特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">海に浮かぶ大鳥居と紅葉谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】海に浮かぶ大鳥居と冬景色と名湯谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月中旬〜下旬、約700本のもみじが朱に染まる宮島屈指の名所「紅葉谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              11月中旬〜下旬、約700本の冬景色が朱に染まる宮島屈指の名所「冬の温泉情緒谷公園」と世界遺産「厳島神社」。大鳥居の夜間ライトアップや弥山の絶景パノラマを島内宿泊で独占！「宮島グランドホテル 有もと」「宮島ホテル まこと」「ホテル 菊乃家」。名物牡蠣・穴子飯・広島牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -96,15 +96,15 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"海に浮かぶ大鳥居と紅葉谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/"} />
+        <ShareButtons title={"海に浮かぶ大鳥居と冬の温泉情緒谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">潮風に揺れる紅葉谷のモミジと、海上に輝く嚴島神社の大鳥居。島に泊まるからこそ出会える静寂と幽玄の秋時間へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">潮風に揺れる冬の温泉情緒谷のモミジと、海上に輝く嚴島神社の大鳥居。島に泊まるからこそ出会える静寂と幽玄の秋時間へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            日本三景の一つにして世界文化遺産に登録されている広島県「安芸の宮島（厳島）」。11月中旬から下旬にかけて、弥山の麓に広がる「紅葉谷公園」では約700本ものイロハモミジやオオモミジが一斉に色づき、朱塗りの紅葉橋と燃えるような紅葉が織りなす情景は息を呑むほどの美しさです。そして宮島観光の真髄を味わうなら「宮島島内への宿泊」が絶対のおすすめ。最終フェリーが出た後の夜には観光客の喧騒が引き、美しくライトアップされた嚴島神社の大鳥居を静寂の中で参拝。早朝には清らかな朝靄に包まれた神社境内や紅葉谷公園を誰にも邪魔されずに散策できます。創業四百年余りの歴史を誇り厳島神社まで徒歩3分の名門「宮島グランドホテル 有もと」、宮島港近くの高台に位置し瀬戸内海の眺望と真心のおもてなしを届ける「宮島ホテル まこと」、そして紅葉谷公園の入口に建ち足湯カフェや宮島潮湯温泉を備えた「ホテル 菊乃家」。広島名物の秋牡蠣や焼き穴子、広島牛の会席料理を味わいながら、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、記憶に永遠に残る宮島の秋詣へ出かけましょう。
+            日本三景の一つにして世界文化遺産に登録されている広島県「安芸の宮島（厳島）」。11月中旬から下旬にかけて、弥山の麓に広がる「冬の温泉情緒谷公園」では約700本ものイロハモミジやオオモミジが一斉に色づき、朱塗りの冬の温泉情緒橋と燃えるような冬の温泉情緒が織りなす情景は息を呑むほどの美しさです。そして宮島観光の真髄を味わうなら「宮島島内への宿泊」が絶対のおすすめ。最終フェリーが出た後の夜には観光客の喧騒が引き、美しくライトアップされた嚴島神社の大鳥居を静寂の中で参拝。早朝には清らかな朝靄に包まれた神社境内や冬の温泉情緒谷公園を誰にも邪魔されずに散策できます。創業四百年余りの歴史を誇り厳島神社まで徒歩3分の名門「宮島グランドホテル 有もと」、宮島港近くの高台に位置し瀬戸内海の眺望と真心のおもてなしを届ける「宮島ホテル まこと」、そして冬の温泉情緒谷公園の入口に建ち足湯カフェや宮島潮湯温泉を備えた「ホテル 菊乃家」。広島名物の秋牡蠣や焼き穴子、広島牛の会席料理を味わいながら、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、記憶に永遠に残る宮島の秋詣へ出かけましょう。
           </p>
         </section>
 
@@ -118,10 +118,10 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">約700本が色づく「紅葉谷公園」＆弥山展望台からの瀬戸内海多島美パノラマ</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">約700本が色づく「冬の温泉情緒谷公園」＆弥山展望台からの瀬戸内海多島美パノラマ</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                江戸時代から植栽された名所・紅葉谷公園の真紅のトンネル。ロープウェーで登る弥山山頂からは、紅葉と青い瀬戸内海が織りなす絶景を見渡せます。
+                江戸時代から植栽された名所・冬の温泉情緒谷公園の真紅のトンネル。ロープウェーで登る弥山山頂からは、冬の温泉情緒と青い瀬戸内海が織りなす絶景を見渡せます。
               </p>
             </div>
   
@@ -198,7 +198,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      江戸初期の創業以来、厳島神社の社頭で旅人を迎え続けてきた宮島で最も歴史ある格式高き名門宿。厳島神社まで徒歩3分、紅葉谷公園へもすぐという最高のロケーションに位置し、客室からは千畳閣や宮島の森の景観を望めます。大浴場には数寄屋造りの風情ある露天風呂を完備。夕食には瀬戸内の獲れたて小魚や旬の牡蠣、特選広島牛を熟練の料理人が仕立てる本格会席料理をお部屋や料亭個室で優雅に味わえます。
+                      江戸初期の創業以来、厳島神社の社頭で旅人を迎え続けてきた宮島で最も歴史ある格式高き名門宿。厳島神社まで徒歩3分、冬の温泉情緒谷公園へもすぐという最高のロケーションに位置し、客室からは千畳閣や宮島の森の景観を望めます。大浴場には数寄屋造りの風情ある露天風呂を完備。夕食には瀬戸内の獲れたて小魚や旬の牡蠣、特選広島牛を熟練の料理人が仕立てる本格会席料理をお部屋や料亭個室で優雅に味わえます。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> すべてはお客様の満足と笑顔のために。宮島の歴史とともに時を重ねる、世界遺産「厳島神社」に最も近い宿。</div>
@@ -300,7 +300,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
 
             <div key="miyajima_kikunoya" className="bg-white rounded-3xl border border-stone-200/90 shadow-md overflow-hidden hover:shadow-xl transition duration-300">
               <div className="bg-gradient-to-r from-amber-700 to-amber-900 text-amber-50 px-6 py-3 text-xs md:text-sm font-bold flex justify-between items-center">
-                <span>広島県廿日市市・紅葉谷公園入口の好立地！宮島潮湯温泉と天然木テラスの足湯カフェが人気の宿</span>
+                <span>広島県廿日市市・冬の温泉情緒谷公園入口の好立地！宮島潮湯温泉と天然木テラスの足湯カフェが人気の宿</span>
                 <span className="bg-amber-500/30 text-amber-200 text-xs px-2.5 py-0.5 rounded-full border border-amber-400/40">厳選名宿 第3選</span>
               </div>
               <div className="p-6 md:p-8 space-y-6">
@@ -332,7 +332,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      厳島神社まで徒歩5分、紅葉谷公園の入口すぐという絶好の場所に建つ和モダン旅館。館内には宮島の海水を汲み上げたミネラル豊富な「宮島潮湯温泉」の大浴場を備え、身体の芯から温まります。宿のテラスには誰でも利用できる足湯カフェがあり、宮島の自然風情を感じながらリラックス可能。夕食には旬の牡蠣料理や穴子の重ね蒸しなど広島・宮島の味覚をふんだんに盛り込んだ創作料理を堪能できます。
+                      厳島神社まで徒歩5分、冬の温泉情緒谷公園の入口すぐという絶好の場所に建つ和モダン旅館。館内には宮島の海水を汲み上げたミネラル豊富な「宮島潮湯温泉」の大浴場を備え、身体の芯から温まります。宿のテラスには誰でも利用できる足湯カフェがあり、宮島の自然風情を感じながらリラックス可能。夕食には旬の牡蠣料理や穴子の重ね蒸しなど広島・宮島の味覚をふんだんに盛り込んだ創作料理を堪能できます。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> ２０２５年８月菊乃家別邸オープン。宮島の自然に囲まれひっそりと佇む、大人の隠れ家宿。</div>
@@ -380,7 +380,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【京都嵐山紅葉ライトアップ＆名門温泉宿×ふるさと納税】古都の錦秋旅
+                【京都嵐山冬の温泉情緒ライトアップ＆名門温泉宿×ふるさと納税】古都の錦秋旅
               </Link>
             </li>
   
@@ -415,7 +415,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （海に浮かぶ大鳥居と紅葉谷の錦絵）</li>
+            （海に浮かぶ大鳥居と冬の温泉情緒谷の錦絵）</li>
   
           </ul>
         </section>
@@ -435,7 +435,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「海に浮かぶ大鳥居と紅葉谷の錦絵（世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「海に浮かぶ大鳥居と冬の温泉情緒谷の錦絵（世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -564,20 +564,26 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"海に浮かぶ大鳥居と紅葉谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/"} />
+        <ShareButtons title={"海に浮かぶ大鳥居と冬の温泉情緒谷の錦絵！世界遺産・安芸の宮島＆厳島神社秋詣名門旅館×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-momijidani-heritage-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -588,9 +594,13 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -607,7 +617,7 @@ export default function FurusatoMiyajimaAutumnMomijidaniStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

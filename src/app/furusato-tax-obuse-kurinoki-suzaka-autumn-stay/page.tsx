@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の長野・小布施＆須坂特集！葛飾北斎が晩年を過ごした小布施の「栗の小径」と秋限定の極上新栗モンブラン・栗おこわ、蔵の町・須坂の歴史散策、北信濃の名湯・須坂温泉や小布施温泉の美肌露天風呂、信州プレミアム牛と信州りんごをふるさと納税で堪能。',
   keywords: ["小布施", "りんご）", "信州牛を味わう極上温泉旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/",
   },
   openGraph: {
-    title: '小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の長野・小布施＆須坂特集！葛飾北斎が晩年を過ごした小布施の「栗の小径」と秋限定の極上新栗モンブラン・栗おこわ、蔵の町・須坂の歴史散策、北信濃の名湯・須坂温泉や小布施温泉の美肌露天風呂、信州プレミアム牛と信州りんごをふるさと納税で堪能。',
     url: 'https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "小布施・須坂・北信濃の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月〜11月中旬（小布施新栗まつり・栗おこわ・須坂蔵の街もみじ・信州りんご・ぶどう収穫）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月〜11月中旬（小布施新栗まつり・栗おこわ・須坂蔵の街冬景色・信州りんご・ぶどう収穫）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -102,12 +102,12 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             栗菓子の聖地を彩る新栗の芳醇な香りと、蔵の町に湧く名湯・北信濃の実りを愛でる旅
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月〜11月中旬（小布施新栗まつり・栗おこわ・須坂蔵の街もみじ・信州りんご・ぶどう収穫）</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月〜11月中旬（小布施新栗まつり・栗おこわ・須坂蔵の街冬景色・信州りんご・ぶどう収穫）</span>
             <span className="flex items-center gap-1">♨️ 名湯温泉＆極上ご当地美食</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円でお得に宿泊</span>
           </div>
@@ -149,7 +149,7 @@ export default function Page() {
             <div className="bg-amber-50/80 rounded-xl p-5 border-l-4 border-amber-500 mt-6 space-y-2">
               <div className="font-bold text-amber-900">✨ 秋旅行のハイライトポイント</div>
               <ul className="list-disc list-inside text-stone-700 text-xs sm:text-sm space-y-1">
-                <li><strong>冬の温泉と観光ピーク：</strong> 10月〜11月中旬（小布施新栗まつり・栗おこわ・須坂蔵の街もみじ・信州りんご・ぶどう収穫）</li>
+                <li><strong>冬の温泉と観光ピーク：</strong> 10月〜11月中旬（小布施新栗まつり・栗おこわ・須坂蔵の街冬景色・信州りんご・ぶどう収穫）</li>
                 <li><strong>秋の味覚：</strong> 新米、旬の海鮮・ブランド牛、秋野菜や地酒の贅沢なマリアージュ</li>
                 <li><strong>温泉の贅沢：</strong> 澄んだ空気と秋風を感じる露天風呂で心身を解きほぐす至福のひととき</li>
               </ul>
@@ -403,7 +403,7 @@ export default function Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 宿泊予約時は最安料金目安（例：「渋温泉　玉久旅館」は1名あたり¥8,800〜）や駐車場条件（無料・有料駐車場あり）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
+                A. 宿泊予約時は最安料金目安（例：「渋温泉　玉久旅館」は1名あたり¥8,800〜）や駐車場条件（無料・有料駐車場あり）を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
               </p>
             </details>
           </div>

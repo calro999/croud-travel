@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '渡月橋と竹林の小径を巡る！京都・嵐山温泉の名門旅館＆客室露天×ふるさと納税極上旅ガイド渡月亭・翠嵐・花伝抄',
+  title: '【12/31締切】冬の京都・温泉旅館と一棟貸切町家ステイ！京都市ふるさと納税宿泊クーポン',
   description: '観光客が落ち着く冬の京都をじっくり楽しむ！嵐山や大原の天然温泉旅館、一棟貸切の伝統京町家。京都市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の京都ステイ。',
   keywords: ["渡月橋と竹林の小径を巡る！京都", "嵐山温泉の名門旅館", "2026年最新", "渡月亭", "翠嵐", "花伝抄", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kyoto-onsen-ryokan-machiya-stay/",
   },
   openGraph: {
-    title: '渡月橋と竹林の小径を巡る！京都・嵐山温泉の名門旅館＆客室露天×ふるさと納税極上旅ガイド渡月亭・翠嵐・花伝抄',
+    title: '【12/31締切】冬の京都・温泉旅館と一棟貸切町家ステイ！京都市ふるさと納税宿泊クーポン',
     description: '観光客が落ち着く冬の京都をじっくり楽しむ！嵐山や大原の天然温泉旅館、一棟貸切の伝統京町家。京都市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の京都ステイ。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kyoto-onsen-ryokan-machiya-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -52,7 +52,7 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"花火大会や京都の紅葉・桜シーズンでも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、花火開催日や桜・紅葉のピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
+            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"花火大会や京都の紅葉・桜シーズンでも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、花火開催日や桜・紅葉のピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
           })
         }}
       />
@@ -71,7 +71,7 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           古都の最高峰！京都嵐山温泉名門宿特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">渡月橋と竹林の小径を巡る！京都・嵐山温泉の名門旅館＆客室露天×ふるさと納税極上旅ガイド渡月亭・翠嵐・花伝抄</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】冬の京都・温泉旅館と一棟貸切町家ステイ！京都市ふるさと納税宿泊クーポン</h1>
         <div className="flex flex-wrap items-center gap-4 text-xs md:text-sm text-gray-500">
           <time dateTime="">公開</time>
           <span>•</span>
@@ -86,10 +86,8 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
 
       {/* リード文ブロック */}
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
-        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">川のせせらぎと竹林を渡る風。開湯以来愛される嵐山温泉の名湯と繊細な京料理に心酔する大人の京都旅へ</h2>
-        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          千年の都・京都の中でも、平安貴族たちが風流な別荘を構え舟遊びや紅葉狩りに興じた風光明媚の地「嵐山」。名勝・渡月橋のたもとを流れる桂川（保津川）、青々と天に伸びる竹林の小径、世界遺産・天龍寺の壮麗な庭園など、日本が世界に誇る美意識が凝縮されています。そして散策の疲れを優しく包み込んでくれるのが、まろやかな肌触りで「美肌の湯」として親しまれる嵐山温泉の天然温泉。数奇屋造りの静閑な空間でいただく出汁の利いた本格京会席、保津川の渓谷美を眺めながら浸かる客室露天風呂、そして全館畳敷きの素足の心地よさは、日常を忘れさせる至高の癒やしをもたらします。本特集では、明治30年創業・渡月橋の南詰に佇み歴代の文人墨客に愛された老舗「京都 嵐山温泉 渡月亭」、保津川の清流沿いに建ち世界的ラグジュアリーと和の伝統が融合した最高峰ホテル「翠嵐 ラグジュアリーコレクションホテル 京都」、そして阪急嵐山駅徒歩1分・全館畳敷きで5つの無料貸切風呂と京都旬会席ビュッフェが評判の「京都 嵐山温泉 花伝抄」の3宿を厳選。京都市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの嵐山名門ステイを叶えましょう。
-        </p>
+        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">冬の静寂に包まれる古都の温泉旅館と伝統町家！情緒豊かな京都ステイ</h2>
+        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">観光客が落ち着く冬こそ京都の真髄を味わうベストシーズン！嵐山や大原の天然温泉旅館や、暮らすように泊まる一棟貸切の伝統京町家。京都市の楽天ふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得し、最長3年有効・実質2,000円負担で予約する冬の古都京都ステイ。</p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
           <ul className="text-xs md:text-sm text-gray-700 space-y-1.5">
@@ -141,7 +139,7 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
                 <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
                 <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
                 <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
-                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
                 <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
               </tr>
               <tr className="hover:bg-slate-50/80">
@@ -372,7 +370,7 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
               <span>トラベルクーポンの有効期限はどれくらいですか？</span>
               <span className="text-amber-600 group-open:rotate-180 transition-transform">▼</span>
             </summary>
-            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。
+            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。
             </p>
           </details>
           <details className="bg-white p-5 rounded-xl border border-gray-200 shadow-xs group cursor-pointer">
@@ -425,25 +423,52 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
       </section>
     
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【京都府京都市 実在区分一覧】ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <span className="text-xs text-teal-800 font-medium">※公式提供の主要区分を抜粋掲載</span>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-bold text-slate-900" rowSpan={4}>京都府京都市</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">10,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-700" rowSpan={4}>2,000円※</td>
+                  <td className="border border-slate-200 p-2.5 text-xs text-slate-700" rowSpan={4}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={4}>◯ 対応<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">20,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">50,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">100,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-600">※自己負担は年間寄付総額に対して計2,000円（控除上限内）。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     </article>

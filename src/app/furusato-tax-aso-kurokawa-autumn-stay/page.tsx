@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '阿蘇外輪山と大観峰の黄金ススキ！黒川温泉入湯手形露天めぐり・熊本あか牛＆馬刺しを味わう秋の九州旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】阿蘇外輪山と大観峰の黄金ススキ！黒川温泉入湯手形露天めぐり・熊本あか牛＆馬刺しを味わう秋の九州旅｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の熊本・阿蘇＆黒川温泉特集！阿蘇カルデラと大観峰に広がる一面の黄金ススキ、田の原川沿いに佇む風情ある黒川温泉の入湯手形・露天風呂めぐり、赤身の旨みが詰まった熊本あか牛ステーキと特選馬刺しをふるさと納税で満喫。',
   keywords: ["熊本あか牛", "馬刺しを味わう秋の九州旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-aso-kurokawa-autumn-stay/",
   },
   openGraph: {
-    title: '阿蘇外輪山と大観峰の黄金ススキ！黒川温泉入湯手形露天めぐり・熊本あか牛＆馬刺しを味わう秋の九州旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】阿蘇外輪山と大観峰の黄金ススキ！黒川温泉入湯手形露天めぐり・熊本あか牛＆馬刺しを味わう秋の九州旅｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の熊本・阿蘇＆黒川温泉特集！阿蘇カルデラと大観峰に広がる一面の黄金ススキ、田の原川沿いに佇む風情ある黒川温泉の入湯手形・露天風呂めぐり、赤身の旨みが詰まった熊本あか牛ステーキと特選馬刺しをふるさと納税で満喫。',
     url: 'https://croud-travel.pages.dev/furusato-tax-aso-kurokawa-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "阿蘇・南小国・黒川温泉の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬（阿蘇草千里・大観峰の黄金ススキ、黒川温泉もみじ紅葉・あか牛・新米）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月下旬（阿蘇草千里・大観峰の黄金ススキ、黒川温泉冬景色冬の温泉情緒・あか牛・新米）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -102,12 +102,12 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">阿蘇外輪山と大観峰の黄金ススキ！黒川温泉入湯手形露天めぐり・熊本あか牛＆馬刺しを味わう秋の九州旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】阿蘇外輪山と大観峰の黄金ススキ！黒川温泉入湯手形露天めぐり・熊本あか牛＆馬刺しを味わう秋の九州旅｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             カルデラを黄金に染めるススキの海と、渓谷の湯けむり漂う黒川の露天めぐり
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月下旬（阿蘇草千里・大観峰の黄金ススキ、黒川温泉もみじ紅葉・あか牛・新米）</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月下旬（阿蘇草千里・大観峰の黄金ススキ、黒川温泉冬景色冬の温泉情緒・あか牛・新米）</span>
             <span className="flex items-center gap-1">♨️ 名湯温泉＆極上ご当地美食</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円でお得に宿泊</span>
           </div>
@@ -158,7 +158,7 @@ export default function Page() {
             <div className="bg-amber-50/80 rounded-xl p-5 border-l-4 border-amber-500 mt-6 space-y-2">
               <div className="font-bold text-amber-900">✨ 秋旅行のハイライトポイント</div>
               <ul className="list-disc list-inside text-stone-700 text-xs sm:text-sm space-y-1">
-                <li><strong>冬の温泉と観光ピーク：</strong> 10月中旬〜11月下旬（阿蘇草千里・大観峰の黄金ススキ、黒川温泉もみじ紅葉・あか牛・新米）</li>
+                <li><strong>冬の温泉と観光ピーク：</strong> 10月中旬〜11月下旬（阿蘇草千里・大観峰の黄金ススキ、黒川温泉冬景色冬の温泉情緒・あか牛・新米）</li>
                 <li><strong>秋の味覚：</strong> 新米、旬の海鮮・ブランド牛、秋野菜や地酒の贅沢なマリアージュ</li>
                 <li><strong>温泉の贅沢：</strong> 澄んだ空気と秋風を感じる露天風呂で心身を解きほぐす至福のひととき</li>
               </ul>
@@ -336,7 +336,7 @@ export default function Page() {
                 </div>
                 <div>
                   <div className="font-bold text-stone-900 flex items-center gap-1.5 mb-1">✨ 宿の魅力</div>
-                  <div className="text-stone-600">川のせせらぎを間近に感じる大露天風呂。紅葉に彩られた渓流の景観を眺めながら、心解きほぐす極上の時間を過ごせます。</div>
+                  <div className="text-stone-600">川のせせらぎを間近に感じる大露天風呂。冬の温泉情緒に彩られた渓流の景観を眺めながら、心解きほぐす極上の時間を過ごせます。</div>
                 </div>
                 <div>
                   <div className="font-bold text-stone-900 flex items-center gap-1.5 mb-1">📍 アクセス</div>
@@ -412,7 +412,7 @@ export default function Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 宿泊予約時は最安料金目安（例：「黒川温泉　夢龍胆」は1名あたり¥8,800〜）や駐車場条件（有　５０台　無料）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
+                A. 宿泊予約時は最安料金目安（例：「黒川温泉　夢龍胆」は1名あたり¥8,800〜）や駐車場条件（有　５０台　無料）を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
               </p>
             </details>
           </div>

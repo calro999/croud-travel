@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '富士山と燃えるような紅葉の競演！富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税厳選ガイド',
-  description: '10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖紅葉まつり」。約60本の大古木モミジが織りなす「もみじ回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
-  keywords: ["もみじ回廊", "絶景温泉名宿×ふるさと納税", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
+  title: '【12/31締切】富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊＆絶景温泉名宿×ふるさと納税厳選ガイド',
+  description: '10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖冬の温泉情緒まつり」。約60本の大古木モミジが織りなす「冬景色回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+  keywords: ["冬景色回廊", "絶景温泉名宿×ふるさと納税", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/"
   },
   openGraph: {
-    title: '富士山と燃えるような紅葉の競演！富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税厳選ガイド',
-    description: '10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖紅葉まつり」。約60本の大古木モミジが織りなす「もみじ回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊＆絶景温泉名宿×ふるさと納税厳選ガイド',
+    description: '10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖冬の温泉情緒まつり」。約60本の大古木モミジが織りなす「冬景色回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "富士山と燃えるような紅葉の競演！富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
-    "description": "10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖紅葉まつり」。約60本の大古木モミジが織りなす「もみじ回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "富士山と燃えるような冬の温泉情緒の競演！富士河口湖冬の温泉情緒まつり・冬景色回廊＆絶景温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド",
+    "description": "10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖冬の温泉情緒まつり」。約60本の大古木モミジが織りなす「冬景色回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "富士山と燃えるような紅葉の競演！富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "富士山と燃えるような冬の温泉情緒の競演！富士河口湖冬の温泉情緒まつり・冬景色回廊＆絶景温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">富士河口湖もみじ回廊＆富士山絶景温泉宿特集</span>
+        <span className="text-stone-800 font-bold">富士河口湖冬景色回廊＆富士山絶景温泉宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,11 +66,11 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              富士河口湖紅葉まつり＆もみじ回廊・富士山絶景温泉宿特集
+              富士河口湖冬の温泉情緒まつり＆冬景色回廊・富士山絶景温泉宿特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">富士山と燃えるような紅葉の競演！富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊＆絶景温泉名宿×ふるさと納税厳選ガイド</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖紅葉まつり」。約60本の大古木モミジが織りなす「もみじ回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖冬の温泉情緒まつり」。約60本の大古木モミジが織りなす「冬景色回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -87,15 +87,15 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"富士山と燃えるような紅葉の競演！富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/"} />
+        <ShareButtons title={"富士山と燃えるような冬の温泉情緒の競演！富士河口湖冬の温泉情緒まつり・冬景色回廊＆絶景温泉名宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">夜の闇に浮かび上がる紅葉のトンネルと、雪化粧を始めた霊峰富士。圧倒的な日本の美を愛でる秋の湖畔旅へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">夜の闇に浮かび上がる冬の温泉情緒のトンネルと、雪化粧を始めた霊峰富士。圧倒的な日本の美を愛でる秋の湖畔旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            秋が深まる10月下旬から11月下旬、富士山麓の河口湖北岸で開催される「富士河口湖紅葉まつり」。梨川沿いに約150mにわたって続く「もみじ回廊」は、樹齢を重ねた巨木モミジが一斉に真紅や黄金に染まり、夜間のライトアップではまるで光のトンネルのような幽玄な絶景が広がります。さらに湖畔の各所からは、青く澄み渡る秋空と初冠雪の白いベールをまとった富士山、そして色づく紅葉が織りなす絵画のような大パノラマを堪能。そんな贅沢な秋のひとときをさらに格別なものにしてくれるのが、河口湖畔に湧き出る天然温泉と、富士山を真正面に望む展望露天風呂を誇る名宿の数々です。最上階の展望風呂や富士山ビュー露天風呂付き客室で名高い「大池ホテル」、リーズナブルに河口湖温泉の潤いを満喫できる「四季の宿 富士山」、そして二万坪の広大な日本庭園と三段露天風呂「きよみの湯」から富士山を一望する屈指の高級旅館「ホテル鐘山苑」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、感動に満ちた錦秋の富士山ステイへ出かけましょう。
+            秋が深まる10月下旬から11月下旬、富士山麓の河口湖北岸で開催される「富士河口湖冬の温泉情緒まつり」。梨川沿いに約150mにわたって続く「冬景色回廊」は、樹齢を重ねた巨木モミジが一斉に真紅や黄金に染まり、夜間のライトアップではまるで光のトンネルのような幽玄な絶景が広がります。さらに湖畔の各所からは、青く澄み渡る秋空と初冠雪の白いベールをまとった富士山、そして色づく冬の温泉情緒が織りなす絵画のような大パノラマを堪能。そんな贅沢な秋のひとときをさらに格別なものにしてくれるのが、河口湖畔に湧き出る天然温泉と、富士山を真正面に望む展望露天風呂を誇る名宿の数々です。最上階の展望風呂や富士山ビュー露天風呂付き客室で名高い「大池ホテル」、リーズナブルに河口湖温泉の潤いを満喫できる「四季の宿 富士山」、そして二万坪の広大な日本庭園と三段露天風呂「きよみの湯」から富士山を一望する屈指の高級旅館「ホテル鐘山苑」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、感動に満ちた錦秋の富士山ステイへ出かけましょう。
           </p>
         </section>
 
@@ -109,10 +109,10 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">幻想的な夜間ライトアップ！名所「もみじ回廊」と紅葉トンネルの散策</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">幻想的な夜間ライトアップ！名所「冬景色回廊」と冬の温泉情緒トンネルの散策</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                日没とともにライトアップされるもみじ回廊。足元を埋め尽くす落ち葉の赤い絨毯と、頭上に広がる鮮やかな紅葉のグラデーションは圧巻の美しさです。
+                日没とともにライトアップされる冬景色回廊。足元を埋め尽くす落ち葉の赤い絨毯と、頭上に広がる鮮やかな冬の温泉情緒のグラデーションは圧巻の美しさです。
               </p>
             </div>
   
@@ -189,7 +189,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      河口湖畔の中心に位置し、本館最上階の展望パノラマ大浴場や別館の庭園露天風呂から富士山を雄大に望む人気の温泉宿。富士山を一望できる客室露天風呂付きプランや多彩な和モダン客室が充実。夕食は甲州牛や季節の彩りを添えた本格和食会席膳をお部屋や個室ダイニングでゆったりと味わえます。河口湖駅からの無料送迎もあり、紅葉まつり会場へのアクセスも抜群のロケーションです。
+                      河口湖畔の中心に位置し、本館最上階の展望パノラマ大浴場や別館の庭園露天風呂から富士山を雄大に望む人気の温泉宿。富士山を一望できる客室露天風呂付きプランや多彩な和モダン客室が充実。夕食は甲州牛や季節の彩りを添えた本格和食会席膳をお部屋や個室ダイニングでゆったりと味わえます。河口湖駅からの無料送迎もあり、冬の温泉情緒まつり会場へのアクセスも抜群のロケーションです。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 山梨 富士山 河口湖 露天風呂 温泉 バイキング ブッフェ 温泉　貸切露天風呂</div>
@@ -256,7 +256,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      河口湖畔の静かなエリアに佇み、観光や紅葉散策の拠点として高い利便性を誇る温泉宿。富士河口湖温泉の天然温泉を引き込んだ大浴場では、清潔感あふれる空間で旅の疲れを心地よく癒やすことができます。落ち着きある客室と親しみやすいおもてなし、リーズナブルな価格設定が魅力で、紅葉巡りをアクティブに楽しみたいカップルやファミリー、一人旅に最適です。
+                      河口湖畔の静かなエリアに佇み、観光や冬の温泉情緒散策の拠点として高い利便性を誇る温泉宿。富士河口湖温泉の天然温泉を引き込んだ大浴場では、清潔感あふれる空間で旅の疲れを心地よく癒やすことができます。落ち着きある客室と親しみやすいおもてなし、リーズナブルな価格設定が魅力で、冬の温泉情緒巡りをアクティブに楽しみたいカップルやファミリー、一人旅に最適です。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 河口湖畔沿いにある富士山を望む温泉宿</div>
@@ -323,7 +323,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      富士の裾野、二万坪もの雄大な日本庭園を有する甲斐屈指の高級名門旅館。屋上に設けられた三段露天風呂「露天風呂 富士山」からは、遮るもののない大パノラマで霊峰富士を一望。秋には庭園内の木々が見事に紅葉し、夜には庭園ライトアップや迫力の霊峰太鼓ショーが催されます。旬の贅を尽くした極上会席料理と一流のおもてなしが、一生の思い出に残るプレミアムな滞在を約束します。
+                      富士の裾野、二万坪もの雄大な日本庭園を有する甲斐屈指の高級名門旅館。屋上に設けられた三段露天風呂「露天風呂 富士山」からは、遮るもののない大パノラマで霊峰富士を一望。秋には庭園内の木々が見事に冬の温泉情緒し、夜には庭園ライトアップや迫力の霊峰太鼓ショーが催されます。旬の贅を尽くした極上会席料理と一流のおもてなしが、一生の思い出に残るプレミアムな滞在を約束します。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 富士山の見える絶景露天風呂！【２０２４年プロが選んだ旅館１００選・全国総合８位】</div>
@@ -393,7 +393,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【絶景紅葉露天風呂＆名所旅館×ふるさと納税】定山渓・日光・黒川の名宿
+                【絶景冬の温泉情緒露天風呂＆名所旅館×ふるさと納税】定山渓・日光・黒川の名宿
               </Link>
             </li>
   
@@ -426,7 +426,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「富士山と燃えるような紅葉の競演（富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税厳選ガイド）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「富士山と燃えるような冬の温泉情緒の競演（富士河口湖冬の温泉情緒まつり・冬景色回廊＆絶景温泉名宿×ふるさと納税厳選ガイド）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -510,11 +510,11 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/autumn-budget-yamanashi-kofu-shosenkyo-koshu-wine-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「甲府」昇仙峡の渓谷紅葉＆甲州新酒ワイン！3,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「甲府」昇仙峡の渓谷冬の温泉情緒＆甲州新酒ワイン！3,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
             <a href="/autumn-yamanashi-kawaguchiko-momiji-corridor-fuji-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の河口湖」もみじ回廊の紅葉まつりと富士山絶景！レイクサイド温泉を満喫するおすすめ名宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の河口湖」冬景色回廊の冬の温泉情緒まつりと富士山絶景！レイクサイド温泉を満喫するおすすめ名宿5選</span>
             </a>
             <a href="/fuji-q-highland-fujigoko-activity-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -555,20 +555,26 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"富士山と燃えるような紅葉の競演！富士河口湖紅葉まつり・もみじ回廊＆絶景温泉名宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/"} />
+        <ShareButtons title={"富士山と燃えるような冬の温泉情緒の競演！富士河口湖冬の温泉情緒まつり・冬景色回廊＆絶景温泉名宿×ふるさと納税厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -579,9 +585,13 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -598,7 +608,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '世界遺産・安芸の宮島と紅葉谷公園の錦秋もみじ！厳島神社＆宮島温泉宿×ふるさと納税厳選ガイド広島',
+  title: '【12/31締切】宮島・厳島神社ナイトウォークと大鳥居！廿日市市ふるさと納税宿泊クーポン',
   description: '宮島での宿泊先選びを徹底比較！嚴島神社の大鳥居を望む展望露天風呂や静寂の厳島ナイトウォーク。広島県廿日市市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する宮島旅行。',
   keywords: ["世界遺産", "宮島温泉宿×ふるさと納税", "2026年末・冬休み対応", "広島", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '世界遺産・安芸の宮島と紅葉谷公園の錦秋もみじ！厳島神社＆宮島温泉宿×ふるさと納税厳選ガイド広島',
+    title: '【12/31締切】宮島・厳島神社ナイトウォークと大鳥居！廿日市市ふるさと納税宿泊クーポン',
     description: '宮島での宿泊先選びを徹底比較！嚴島神社の大鳥居を望む展望露天風呂や静寂の厳島ナイトウォーク。広島県廿日市市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する宮島旅行。',
     url: 'https://croud-travel.pages.dev/furusato-tax-miyajima-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -67,7 +67,7 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               安芸の宮島・紅葉谷公園＆厳島神社特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">世界遺産・安芸の宮島と紅葉谷公園の錦秋もみじ！厳島神社＆宮島温泉宿×ふるさと納税厳選ガイド広島</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】宮島・厳島神社ナイトウォークと大鳥居！廿日市市ふるさと納税宿泊クーポン</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月中旬〜11月下旬に見頃を迎える日本三景・安芸の宮島の「紅葉谷公園（もみじだにこうえん）」。大鳥居と社殿が浮かぶ厳島神社の夕景、宮島島内＆対岸の温泉宿「錦水館」「離れの宿 IBUKU」「グランヴィリオホテル宮島 和蔵」で旬の広島牡蠣や穴子飯・広島牛を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
@@ -516,46 +516,57 @@ export default function FeatureArticlePage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【広島県廿日市市 実在区分一覧】ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <span className="text-xs text-amber-400/90 font-medium">※公式提供の主要区分を抜粋掲載</span>
+          </div>
           <div className="overflow-x-auto">
-            <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
+            <table className="w-full text-xs md:text-sm text-left border-collapse border border-stone-800 min-w-[580px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
+                  <th className="border border-stone-800 p-2.5">自治体名</th>
                   <th className="border border-stone-800 p-2.5">寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
-                  <th className="border border-stone-800 p-2.5">予約後適用</th>
+                  <th className="border border-stone-800 p-2.5">あとから適用</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-800">
-                <tr>
-                  <td className="border border-stone-800 p-2 font-mono">10,000円</td>
-                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+
+                <tr className="hover:bg-stone-800/80">
+                  <td className="border border-stone-800 p-2.5 font-bold text-amber-200" rowSpan={5}>広島県廿日市市</td>
+                  <td className="border border-stone-800 p-2.5 font-mono text-stone-200">10,000円</td>
+                  <td className="border border-stone-800 p-2.5 font-mono font-bold text-amber-300">3,000円分</td>
+                  <td className="border border-stone-800 p-2.5 font-mono text-stone-300" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2.5 text-xs text-stone-300" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2.5 font-bold text-emerald-400" rowSpan={5}>◯ 対応<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
                 </tr>
-                <tr>
-                  <td className="border border-stone-800 p-2 font-mono">30,000円</td>
-                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">9,000円分</td>
+                <tr className="hover:bg-stone-800/80">
+                  <td className="border border-stone-800 p-2.5 font-mono text-stone-200">20,000円</td>
+                  <td className="border border-stone-800 p-2.5 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
-                <tr>
-                  <td className="border border-stone-800 p-2 font-mono">50,000円</td>
-                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">15,000円分</td>
+                <tr className="hover:bg-stone-800/80">
+                  <td className="border border-stone-800 p-2.5 font-mono text-stone-200">50,000円</td>
+                  <td className="border border-stone-800 p-2.5 font-mono font-bold text-amber-300">15,000円分</td>
                 </tr>
-                <tr>
-                  <td className="border border-stone-800 p-2 font-mono">100,000円</td>
-                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">30,000円分</td>
+                <tr className="hover:bg-stone-800/80">
+                  <td className="border border-stone-800 p-2.5 font-mono text-stone-200">100,000円</td>
+                  <td className="border border-stone-800 p-2.5 font-mono font-bold text-amber-300">30,000円分</td>
+                </tr>
+                <tr className="hover:bg-stone-800/80">
+                  <td className="border border-stone-800 p-2.5 font-mono text-stone-200">200,000円</td>
+                  <td className="border border-stone-800 p-2.5 font-mono font-bold text-amber-300">60,000円分</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-400">※自己負担は年間寄付総額に対して計2,000円（控除上限内）。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

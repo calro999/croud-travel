@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '黒川温泉の渓谷露天風呂紅葉＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本',
+  title: '【12/31締切】黒川温泉の渓谷露天風呂冬景色と名湯＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本',
   description: '10月下旬〜11月中旬に田の原川沿いの渓谷が錦秋に染まる熊本屈指の名湯「黒川温泉」。「入湯手形」で巡る個性豊かな野趣あふれる露天風呂と、自然に溶け込む極上宿「旅館 美里」「旅館 奥の湯」「旅館 壱の井」で肥後あか牛や馬刺し・阿蘇の恵みを堪能。ふるさと納税トラベルクーポンで実質2,000円。',
-  keywords: ["黒川温泉の渓谷露天風呂紅葉", "2026年末・冬休み対応", "熊本", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
+  keywords: ["黒川温泉の渓谷露天風呂冬の温泉情緒", "2026年末・冬休み対応", "熊本", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/"
   },
   openGraph: {
-    title: '黒川温泉の渓谷露天風呂紅葉＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本',
+    title: '【12/31締切】黒川温泉の渓谷露天風呂冬景色と名湯＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本',
     description: '10月下旬〜11月中旬に田の原川沿いの渓谷が錦秋に染まる熊本屈指の名湯「黒川温泉」。「入湯手形」で巡る個性豊かな野趣あふれる露天風呂と、自然に溶け込む極上宿「旅館 美里」「旅館 奥の湯」「旅館 壱の井」で肥後あか牛や馬刺し・阿蘇の恵みを堪能。ふるさと納税トラベルクーポンで実質2,000円。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/',
     siteName: '旅宿クラウド',
@@ -73,7 +73,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "黒川温泉の渓谷露天風呂紅葉＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本",
+    "headline": "黒川温泉の渓谷露天風呂冬の温泉情緒＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本",
     "description": "10月下旬〜11月中旬に田の原川沿いの渓谷が錦秋に染まる熊本屈指の名湯「黒川温泉」。「入湯手形」で巡る個性豊かな野趣あふれる露天風呂と、自然に溶け込む極上宿「旅館 美里」「旅館 奥の湯」「旅館 壱の井」で肥後あか牛や馬刺し・阿蘇の恵みを堪能。ふるさと納税トラベルクーポンで実質2,000円。",
     "url": "https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/",
     "publisher": {
@@ -87,7 +87,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "黒川温泉の渓谷露天風呂紅葉＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本", "item": "https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "黒川温泉の渓谷露天風呂冬の温泉情緒＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】熊本", "item": "https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/" }
     ]
   };
 
@@ -103,9 +103,9 @@ export default function FeatureArticlePage() {
       <nav className="max-w-6xl mx-auto px-4 py-4 text-xs md:text-sm text-stone-600 flex items-center gap-2 flex-wrap">
         <Link href="/" className="hover:underline text-stone-500">トップ</Link>
         <span>&gt;</span>
-        <Link href="/autumn-leaves/" className="hover:underline text-stone-500">秋・紅葉特集</Link>
+        <Link href="/autumn-leaves/" className="hover:underline text-stone-500">秋・冬の温泉情緒特集</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-medium">熊本・阿蘇 / 黒川温泉渓谷紅葉＆入湯手形露天風呂めぐり</span>
+        <span className="text-stone-800 font-medium">熊本・阿蘇 / 黒川温泉渓谷冬の温泉情緒＆入湯手形露天風呂めぐり</span>
       </nav>
 
       {/* ヒーローヘッダー */}
@@ -116,7 +116,7 @@ export default function FeatureArticlePage() {
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6">黒川温泉の渓谷露天風呂紅葉＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】黒川温泉の渓谷露天風呂冬景色と名湯＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本</h1>
           <p className="text-sm md:text-lg text-stone-200 max-w-3xl mx-auto leading-relaxed">
             木々が色づく田の原川のせせらぎと、手形を片手に巡る野趣満点の渓谷露天風呂。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
           </p>
@@ -132,7 +132,7 @@ export default function FeatureArticlePage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"黒川温泉の渓谷露天風呂紅葉＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/"} />
+        <ShareButtons title={"黒川温泉の渓谷露天風呂冬の温泉情緒＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -142,12 +142,12 @@ export default function FeatureArticlePage() {
           <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200/80">
             <h2 className="text-xl md:text-2xl font-bold text-stone-900 mb-4 pb-3 border-b border-stone-200 flex items-center gap-3">秋の風情と旬の味覚を堪能する特別な旅</h2>
             <p className="text-stone-700 leading-relaxed text-sm md:text-base mb-6">
-              阿蘇の山深くに佇む黒川温泉は、「街全体が一つの宿、通りは廊下、旅館は客室」という理念のもと統一された景観美を誇る全国屈指の人気温泉郷。秋になると田の原川沿いの木々が一斉に色づき、杉木立に囲まれた露天風呂から見上げる紅葉は格別の風情。名物の入湯手形を使って異なる源泉やユニークな洞窟風呂・立ち湯などを巡り、あか牛ステーキに舌鼓を打てます。
+              阿蘇の山深くに佇む黒川温泉は、「街全体が一つの宿、通りは廊下、旅館は客室」という理念のもと統一された景観美を誇る全国屈指の人気温泉郷。秋になると田の原川沿いの木々が一斉に色づき、杉木立に囲まれた露天風呂から見上げる冬の温泉情緒は格別の風情。名物の入湯手形を使って異なる源泉やユニークな洞窟風呂・立ち湯などを巡り、あか牛ステーキに舌鼓を打てます。
             </p>
             <div className="bg-amber-50/80 rounded-xl p-5 border border-amber-200/80">
               <h3 className="font-bold text-amber-950 text-sm md:text-base mb-2 flex items-center gap-2">年末〜冬休み・来春の旅を満喫する3大ポイント</h3>
               <ul className="text-xs md:text-sm text-amber-900 space-y-2 list-disc list-inside">
-                <li><strong>見頃の紅葉パノラマ：</strong>標高や日当たりで刻一刻と変化するグラデーションを鑑賞</li>
+                <li><strong>見頃の冬の温泉情緒パノラマ：</strong>標高や日当たりで刻一刻と変化するグラデーションを鑑賞</li>
                 <li><strong>極上の温泉と湯巡り：</strong>朝夕の冷え込む秋風の中で入る露天風呂は格別の贅沢</li>
                 <li><strong>控除上限内なら自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）：</strong>楽天ふるさと納税トラベルクーポンで賢く予約</li>
               </ul>
@@ -364,25 +364,55 @@ export default function FeatureArticlePage() {
           </section>
         
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <p className="text-xs text-slate-500 mt-1">
+            ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+          </p>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">代表的な寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     
@@ -461,7 +491,7 @@ export default function FeatureArticlePage() {
             <ul className="space-y-2 text-xs text-stone-600">
               <li>
                 <Link href="/furusato-tax-narukokyo-autumn-leaves-onsen-stay/" className="hover:text-amber-700 hover:underline block py-1">
-                  ・宮城・鳴子温泉郷＆鳴子峡紅葉
+                  ・宮城・鳴子温泉郷＆鳴子峡冬の温泉情緒
                 </Link>
               </li>
               <li>
@@ -476,7 +506,7 @@ export default function FeatureArticlePage() {
               </li>
               <li>
                 <Link href="/furusato-tax-yahiko-autumn-leaves-chrysanthemum-stay/" className="hover:text-amber-700 hover:underline block py-1">
-                  ・新潟・弥彦公園もみじ谷＆菊まつり
+                  ・新潟・弥彦公園冬景色谷＆菊まつり
                 </Link>
               </li>
               <li>
@@ -611,7 +641,7 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"黒川温泉の渓谷露天風呂紅葉＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/"} />
+        <ShareButtons title={"黒川温泉の渓谷露天風呂冬の温泉情緒＆入湯手形湯めぐり！肥後あか牛会席×ふるさと納税厳選ガイド熊本"} url={"https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-kurokawa-autumn-leaves-onsen-stay" />
 </div>

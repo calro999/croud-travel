@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: "日本三名泉・天下の名湯！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館",
+  title: '【12/31締切】下呂温泉・美人の湯名宿と飛騨川の絶景雪見露天！下呂市ふるさと納税宿泊クーポン',
   description: '日本三名泉の一角・下呂温泉の代表名宿特集！肌に吸い付くようなとろとろの美肌湯と、A5飛騨牛の極上すき焼き会席。岐阜県下呂市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約。',
   keywords: ["日本三名泉", "国登録有形文化財", "2026年最新", "水明館", "望川館", "湯之島館", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-gero-onsen-bihada-luxury-stay/",
   },
   openGraph: {
-    title: "日本三名泉・天下の名湯！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館",
+    title: '【12/31締切】下呂温泉・美人の湯名宿と飛騨川の絶景雪見露天！下呂市ふるさと納税宿泊クーポン',
     description: '日本三名泉の一角・下呂温泉の代表名宿特集！肌に吸い付くようなとろとろの美肌湯と、A5飛騨牛の極上すき焼き会席。岐阜県下呂市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約。',
     url: 'https://croud-travel.pages.dev/furusato-tax-gero-onsen-bihada-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -52,7 +52,7 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"ハイシーズンや週末でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、年末年始やゴールデンウィーク、お盆や紅葉・雪見シーズンのハイシーズンでも除外日なくクーポンをご利用いただけます。"}}]
+            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"ハイシーズンや週末でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、年末年始やゴールデンウィーク、お盆や紅葉・雪見シーズンのハイシーズンでも除外日なくクーポンをご利用いただけます。"}}]
           })
         }}
       />
@@ -71,7 +71,7 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           日本三名泉・美肌の湯！岐阜県下呂温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">日本三名泉・天下の名湯！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税完全攻略ガイド【2026年最新】水明館・望川館・湯之島館！下呂温泉の美肌の湯めぐり＆国登録有形文化財・極上飛騨牛会席×ふるさと納税極上旅ガイド水明館・望川館・湯之島館</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】下呂温泉・美人の湯名宿と飛騨川の絶景雪見露天！下呂市ふるさと納税宿泊クーポン</h1>
         <div className="flex flex-wrap items-center gap-4 text-xs md:text-sm text-gray-500">
           <time dateTime="">公開</time>
           <span>•</span>
@@ -86,10 +86,8 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
 
       {/* リード文ブロック */}
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
-        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">飛騨川のせせらぎ、湯煙立ちのぼる白鷺の湯。絹のように滑らかな美肌の湯に包まれる下呂温泉の休日へ</h2>
-        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          室町時代の詩僧・万里集九や、江戸時代の儒学者・林羅山によって「有馬温泉」「草津温泉」とともに日本三名泉の一つとして天下に轟く岐阜県「下呂温泉（げろおんせん）」。傷ついた白鷺が泉源を教えたという伝説が残り、千有余年の長きにわたり旅人の心と体を癒やし続けてきました。下呂温泉の最大の誇りは、「天然の美肌液」と称される極上の泉質。pH9.2前後のアルカリ性単純温泉は、無色透明でほのかな硫黄の香りが漂い、肌に触れた瞬間にトロリとまとわりつくようなまろやかな感触が特徴です。古い角質を落とし肌をつるつるに整えるクレンジング効果と高い保湿効果を誇り、一度入浴すればその違いを実感できます。宿の露天風呂から飛騨川の清流や山々の稜線を眺めながら入る温泉は、まさに極楽の心地。さらに食事は、豊かな大自然と清流が育んだ最高峰のブランド黒毛和牛「飛騨牛（ひだぎゅう）」。美しい霜降りのサーロインステーキや陶板焼き、名物朴葉味噌（ほおばみそ）焼きなど、料理人が腕を振るう華やかな本格会席料理が旅を至高の歓びで満たしてくれます。本特集では、創業九十余年の歴史を誇り館内に三つの異なる大浴場を擁する象徴的宿「下呂温泉 水明館」、飛騨川沿いの一千百坪もの壮大な日本庭園と開放感あふれる大露天風呂が自慢の「下呂温泉 望川館」、そして昭和6年築の国登録有形文化財の木造建築美と五万坪の森林に佇む最高峰「下呂温泉 湯之島館」の3大名宿を厳選。岐阜県下呂市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの下呂温泉ステイをお得に予約しましょう。
-        </p>
+        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">飛騨川のせせらぎととろとろの美肌湯！下呂温泉を代表する最高峰の老舗旅館</h2>
+        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">日本三名泉の一角・下呂温泉の代表名旅館特集！肌に吸い付くようなとろとろのアルカリ性単純温泉と、飛騨川のせせらぎを望む雪見露天風呂、とろけるA5飛騨牛会席。岐阜県下呂市の楽天ふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得し、有効期限最長3年で予約する冬の下呂名宿旅。</p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
           <ul className="text-xs md:text-sm text-gray-700 space-y-1.5">
@@ -141,7 +139,7 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
                 <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
                 <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
                 <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
-                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
                 <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
               </tr>
               <tr className="hover:bg-slate-50/80">
@@ -372,7 +370,7 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
               <span>トラベルクーポンの有効期限はどれくらいですか？</span>
               <span className="text-amber-600 group-open:rotate-180 transition-transform">▼</span>
             </summary>
-            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。
+            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。
             </p>
           </details>
           <details className="bg-white p-5 rounded-xl border border-gray-200 shadow-xs group cursor-pointer">
@@ -424,25 +422,56 @@ export default function FurusatoGeroOnsenBihadaStayPage() {
       </section>
     
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【岐阜県下呂市 実在区分一覧】ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <span className="text-xs text-teal-800 font-medium">※公式提供の主要区分を抜粋掲載</span>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-bold text-slate-900" rowSpan={5}>岐阜県下呂市</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">20,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-700" rowSpan={5}>2,000円※</td>
+                  <td className="border border-slate-200 p-2.5 text-xs text-slate-700" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">30,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">40,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">12,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">50,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">100,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-600">※自己負担は年間寄付総額に対して計2,000円（控除上限内）。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     </article>

@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西',
+  title: '【12/31締切】日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西',
   description: '11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
-  keywords: ["日本の滝百選", "箕面大滝の紅葉美", "日本最古の名湯", "2026年末・冬休み対応", "関西", "旅宿クラウド", "温泉宿"],
+  keywords: ["日本の滝百選", "箕面大滝の冬の温泉情緒美", "日本最古の名湯", "2026年末・冬休み対応", "関西", "旅宿クラウド", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西',
+    title: '【12/31締切】日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西',
     description: '11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -26,7 +26,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】関西 | 旅宿クラウド",
+    "headline": "日本の滝百選・箕面大滝の冬の温泉情緒美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】関西 | 旅宿クラウド",
     "description": "11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/",
     "publisher": {
@@ -40,7 +40,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】関西 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "日本の滝百選・箕面大滝の冬の温泉情緒美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】関西 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">箕面大滝紅葉＆有馬温泉金泉銀泉名宿特集</span>
+        <span className="text-stone-800 font-bold">箕面大滝冬の温泉情緒＆有馬温泉金泉銀泉名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,9 +66,9 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              箕面大滝紅葉＆有馬温泉・金泉銀泉極上名門旅館特集
+              箕面大滝冬の温泉情緒＆有馬温泉・金泉銀泉極上名門旅館特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -87,15 +87,15 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西"} url={"https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/"} />
+        <ShareButtons title={"日本の滝百選・箕面大滝の冬の温泉情緒美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西"} url={"https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">落差三十三メートルの瀑布を彩る燃えるような紅葉と、地球の恵み湧き出る濃厚な金泉。大人の極上関西秋旅へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">落差三十三メートルの瀑布を彩る燃えるような冬の温泉情緒と、地球の恵み湧き出る濃厚な金泉。大人の極上関西秋旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            大阪都心から電車でわずか約30分、日本の滝百選にも選ばれている「箕面大滝（明治の森箕面国定公園）」。11月中旬から12月上旬にかけて、落差33mの大滝を取り囲むモミジが一斉に真紅に染まり、轟音とともに流れ落ちる清流と紅葉のコントラストは圧巻の美しさを誇ります。箕面名物の「もみじの天ぷら」を片手に紅葉狩りを楽しんだ後は、六甲山を越えて日本最古の名湯「神戸・有馬温泉」へ。地底深くから湧き出る濃厚な含鉄ナトリウム塩化物強塩高温泉「金泉」は、冷え性や関節痛を和らげ身体の芯から温めてくれる世界屈指の泉質。さらにラドンや炭酸を含む「銀泉」との贅沢な入り比べが叶います。数寄屋造りの静寂とミシュラン掲載の京風創作懐石を誇る最高級料亭旅館「有馬温泉 欽山」、有馬の中心街に位置し金泉・銀泉の両方と神戸牛を堪能できる「有馬御苑」、そして創業七百年・三つの趣異なる大浴場「一の湯・二の湯・三の湯」を誇る老舗名門「兵衛向陽閣」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、贅沢至極の秋の有馬温泉ステイを満喫しましょう。
+            大阪都心から電車でわずか約30分、日本の滝百選にも選ばれている「箕面大滝（明治の森箕面国定公園）」。11月中旬から12月上旬にかけて、落差33mの大滝を取り囲むモミジが一斉に真紅に染まり、轟音とともに流れ落ちる清流と冬の温泉情緒のコントラストは圧巻の美しさを誇ります。箕面名物の「冬景色の天ぷら」を片手に冬の温泉情緒狩りを楽しんだ後は、六甲山を越えて日本最古の名湯「神戸・有馬温泉」へ。地底深くから湧き出る濃厚な含鉄ナトリウム塩化物強塩高温泉「金泉」は、冷え性や関節痛を和らげ身体の芯から温めてくれる世界屈指の泉質。さらにラドンや炭酸を含む「銀泉」との贅沢な入り比べが叶います。数寄屋造りの静寂とミシュラン掲載の京風創作懐石を誇る最高級料亭旅館「有馬温泉 欽山」、有馬の中心街に位置し金泉・銀泉の両方と神戸牛を堪能できる「有馬御苑」、そして創業七百年・三つの趣異なる大浴場「一の湯・二の湯・三の湯」を誇る老舗名門「兵衛向陽閣」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、贅沢至極の秋の有馬温泉ステイを満喫しましょう。
           </p>
         </section>
 
@@ -109,10 +109,10 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">日本の滝百選「箕面大滝」の紅葉ライトアップ＆伝統「もみじの天ぷら」散策</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">日本の滝百選「箕面大滝」の冬の温泉情緒ライトアップ＆伝統「冬景色の天ぷら」散策</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                滝道沿いに続く紅葉のアーチ。夜間にはライトアップされた箕面大滝が漆黒の闇に浮かび上がり、昼間とは一変した幽玄な美しさに包まれます。
+                滝道沿いに続く冬の温泉情緒のアーチ。夜間にはライトアップされた箕面大滝が漆黒の闇に浮かび上がり、昼間とは一変した幽玄な美しさに包まれます。
               </p>
             </div>
   
@@ -382,7 +382,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【京都嵐山紅葉ライトアップ＆名門温泉宿×ふるさと納税】古都の錦秋旅
+                【京都嵐山冬の温泉情緒ライトアップ＆名門温泉宿×ふるさと納税】古都の錦秋旅
               </Link>
             </li>
   
@@ -406,7 +406,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬）</li>
+            （日本の滝百選・箕面大滝の冬の温泉情緒美＆日本最古の名湯・有馬）</li>
   
           </ul>
         </section>
@@ -426,7 +426,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「日本の滝百選・箕面大滝の冬の温泉情緒美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -522,7 +522,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
             </a>
             <a href="/furusato-tax-hakone-gora-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">箱根強羅温泉の登山鉄道紅葉トンネル＆箱根美術館苔庭！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">箱根強羅温泉の登山鉄道冬の温泉情緒トンネル＆箱根美術館苔庭！白濁にごり湯宿×ふるさと納税厳選ガイド神奈川</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -555,20 +555,26 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本の滝百選・箕面大滝の紅葉美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西"} url={"https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/"} />
+        <ShareButtons title={"日本の滝百選・箕面大滝の冬の温泉情緒美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西"} url={"https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -579,9 +585,13 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -598,7 +608,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

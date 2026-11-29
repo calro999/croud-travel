@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '赤目四十八滝の渓谷もみじハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重',
+  title: '【12/31締切】赤目四十八滝の渓谷冬の散策と名湯＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重',
   description: '11月上旬〜11月下旬に見頃を迎える「赤目四十八滝（あかめしじゅうはちたき）」。名瀑「赤目五瀑」を彩るモミジと苔むした岩肌の渓谷美、幻想的な「竹あかり」ナイトウォーク、忍者の隠れ宿「対泉閣」「山水園」「滝本屋」で伊賀牛すき焼きや旬の松茸・山里会席を堪能。',
   keywords: ["2026年末・冬休み対応", "三重", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '赤目四十八滝の渓谷もみじハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重',
+    title: '【12/31締切】赤目四十八滝の渓谷冬の散策と名湯＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重',
     description: '11月上旬〜11月下旬に見頃を迎える「赤目四十八滝（あかめしじゅうはちたき）」。名瀑「赤目五瀑」を彩るモミジと苔むした岩肌の渓谷美、幻想的な「竹あかり」ナイトウォーク、忍者の隠れ宿「対泉閣」「山水園」「滝本屋」で伊賀牛すき焼きや旬の松茸・山里会席を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "赤目四十八滝の渓谷もみじハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】三重",
+    "headline": "赤目四十八滝の渓谷冬景色ハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】三重",
     "description": "11月上旬〜11月下旬に見頃を迎える「赤目四十八滝（あかめしじゅうはちたき）」。名瀑「赤目五瀑」を彩るモミジと苔むした岩肌の渓谷美、幻想的な「竹あかり」ナイトウォーク、忍者の隠れ宿「対泉閣」「山水園」「滝本屋」で伊賀牛すき焼きや旬の松茸・山里会席を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "赤目四十八滝の渓谷もみじハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】三重", "item": "https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "赤目四十八滝の渓谷冬景色ハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】三重", "item": "https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">三重・赤目四十八滝 渓谷紅葉散策＆忍者の里・赤目温泉宿特集</span>
+        <span className="text-stone-800 font-bold">三重・赤目四十八滝 渓谷冬の温泉情緒散策＆忍者の里・赤目温泉宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -67,13 +67,13 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               三重・赤目四十八滝＆忍者の里温泉特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">赤目四十八滝の渓谷もみじハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】赤目四十八滝の渓谷冬の散策と名湯＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月上旬〜11月下旬に見頃を迎える「赤目四十八滝（あかめしじゅうはちたき）」。名瀑「赤目五瀑」を彩るモミジと苔むした岩肌の渓谷美、幻想的な「竹あかり」ナイトウォーク、忍者の隠れ宿「対泉閣」「山水園」「滝本屋」で伊賀牛すき焼きや旬の松茸・山里会席を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 11月上旬〜11月下旬（赤目四十八滝渓谷紅葉＆竹灯り期）
+                <span>🗓️</span> 11月上旬〜11月下旬（赤目四十八滝渓谷冬の温泉情緒＆竹灯り期）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"赤目四十八滝の渓谷もみじハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重"} url={"https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/"} />
+        <ShareButtons title={"赤目四十八滝の渓谷冬景色ハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重"} url={"https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,14 +96,14 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">伊賀忍者が修行した秘境の滝めぐり！名瀑とモミジが織りなす錦秋の渓谷美</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            かつて伊賀忍者が修行の場としたと伝わる三重県名張市の「赤目四十八滝」。約4kmにわたる渓谷沿いに無数の滝が点在し、秋にはイロハモミジやカエデ、ヤマザクラが一斉に色づき、清流と深い緑の苔、真紅の紅葉が織りなす幽玄な世界が広がります。特に不動滝や千手滝、布曳滝など「赤目五瀑」のダイナミックな景観は必見。秋の夜には無数の竹筒から光が漏れる「竹あかり」ライトアップも開催。散策後は、美肌効果の高い弱アルカリ性単純温泉に癒やされ、幻のブランド肉「伊賀牛」や名物伊賀米をふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
+            かつて伊賀忍者が修行の場としたと伝わる三重県名張市の「赤目四十八滝」。約4kmにわたる渓谷沿いに無数の滝が点在し、秋にはイロハモミジやカエデ、ヤマザクラが一斉に色づき、清流と深い緑の苔、真紅の冬の温泉情緒が織りなす幽玄な世界が広がります。特に不動滝や千手滝、布曳滝など「赤目五瀑」のダイナミックな景観は必見。秋の夜には無数の竹筒から光が漏れる「竹あかり」ライトアップも開催。散策後は、美肌効果の高い弱アルカリ性単純温泉に癒やされ、幻のブランド肉「伊賀牛」や名物伊賀米をふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                赤目五瀑を巡る往復3時間の紅葉ハイキングコース</h3>
+                赤目五瀑を巡る往復3時間の冬の温泉情緒ハイキングコース</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
                 不動滝、千手滝、布曳滝、荷担滝、琵琶滝の赤目五瀑。マイナスイオンをたっぷり浴びながら、頭上を覆うモミジのトンネルを歩く爽快な散策ルートです。
               </p>
@@ -467,7 +467,7 @@ export default function FeatureArticlePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/furusato-tax-akame-48waterfalls-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">赤目四十八滝の渓谷美紅葉＆竹あかりライトアップ！伊賀牛会席温泉宿×ふるさと納税厳選ガイド三重</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">赤目四十八滝の渓谷美冬の温泉情緒＆竹あかりライトアップ！伊賀牛会席温泉宿×ふるさと納税厳選ガイド三重</span>
             </a>
             <a href="/furusato-tax-chiba-boso-kamogawa-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -479,7 +479,7 @@ export default function FeatureArticlePage() {
             </a>
             <a href="/furusato-tax-mie-ise-matsusaka-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">三重・松阪城跡の紅葉と本場松阪牛！伊勢神宮参拝の宿場町と松阪温泉・老舗すき焼き｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">三重・松阪城跡の冬の温泉情緒と本場松阪牛！伊勢神宮参拝の宿場町と松阪温泉・老舗すき焼き｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"赤目四十八滝の渓谷もみじハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重"} url={"https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/"} />
+        <ShareButtons title={"赤目四十八滝の渓谷冬景色ハイキング＆竹あかりライトアップ！赤目温泉名宿×ふるさと納税厳選ガイド三重"} url={"https://croud-travel.pages.dev/furusato-tax-akame48-waterfalls-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '鳥羽・伊勢志摩の秋味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】鳥羽・伊勢志摩の秋味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の三重・鳥羽＆伊勢志摩特集！10月に本場解禁を迎える活伊勢海老の姿造りや鬼殻焼き、伊勢湾・鳥羽湾を望む絶景オーシャンビュー露天風呂、伊勢神宮参拝とリアス式海岸の秋旅をふるさと納税トラベルクーポンでお得に満喫する贅沢ガイド。',
   keywords: ["鳥羽", "リアス海岸美", "絶景オーシャンビュー温泉", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-toba-ise-shima-iseebi-autumn-stay/",
   },
   openGraph: {
-    title: '鳥羽・伊勢志摩の秋味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】鳥羽・伊勢志摩の秋味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の三重・鳥羽＆伊勢志摩特集！10月に本場解禁を迎える活伊勢海老の姿造りや鬼殻焼き、伊勢湾・鳥羽湾を望む絶景オーシャンビュー露天風呂、伊勢神宮参拝とリアス式海岸の秋旅をふるさと納税トラベルクーポンでお得に満喫する贅沢ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-toba-ise-shima-iseebi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "三重・鳥羽＆伊勢志摩の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月上旬〜11月下旬（伊勢海老旬・秋晴れの海絶景・紅葉）（10月1日伊勢海老漁解禁・伊勢神宮秋季神楽祭・鳥羽湾サンセット＆リアス海岸美）が見頃のピークとなります。山々や海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月上旬〜11月下旬（伊勢海老旬・秋晴れの海絶景・冬の温泉情緒）（10月1日伊勢海老漁解禁・伊勢神宮秋季神楽祭・鳥羽湾サンセット＆リアス海岸美）が見頃のピークとなります。山々や海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "三重・鳥羽＆伊勢志摩へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,13 +96,13 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">鳥羽・伊勢志摩の秋味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】鳥羽・伊勢志摩の秋味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の三重・鳥羽＆伊勢志摩特集！10月に本場解禁を迎える活伊勢海老の姿造りや鬼殻焼き、伊勢湾・鳥羽湾を望む絶景オーシャンビュー露天風呂、伊勢神宮参拝とリアス式海岸の秋旅をふるさと納税トラベルクーポンでお得に満喫する贅沢ガイド。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 三重・鳥羽＆伊勢志摩</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月上旬〜11月下旬（伊勢海老旬・秋晴れの海絶景・紅葉）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月上旬〜11月下旬（伊勢海老旬・秋晴れの海絶景・冬の温泉情緒）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
@@ -343,10 +343,10 @@ export default function Page() {
               → 新潟・十日町星峠の棚田雲海＆松之山温泉特集
             </Link>
             <Link href="/furusato-tax-shirakawa-gokayama-gassho-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 富山・五箇山合掌造り＆庄川峡紅葉遊覧船特集
+              → 富山・五箇山合掌造り＆庄川峡冬の温泉情緒遊覧船特集
             </Link>
             <Link href="/furusato-tax-nasu-rindo-momiji-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 栃木・那須もみじ谷大吊橋＆那須温泉郷特集
+              → 栃木・那須冬景色谷大吊橋＆那須温泉郷特集
             </Link>
             <Link href="/furusato-tax-shodoshima-kankakei-olive-autumn-stay/" className="text-emerald-800 hover:underline">
               → 香川・小豆島寒霞渓＆オリーブ収穫祭特集
@@ -403,7 +403,7 @@ export default function Page() {
             </a>
             <a href="/furusato-tax-miyagi-matsushima-shiogama-kaki-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三景・松島＆塩竈の秋！松島湾の紅葉ライトアップ・解禁松島牡蠣＆極上三陸海鮮</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三景・松島＆塩竈の秋！松島湾の冬の温泉情緒ライトアップ・解禁松島牡蠣＆極上三陸海鮮</span>
             </a>
             <a href="/miyagi-matsushima-shiogama-bay-seafood-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>

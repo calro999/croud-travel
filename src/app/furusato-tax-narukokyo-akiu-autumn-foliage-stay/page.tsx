@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城',
-  description: '10月中旬〜11月上旬に見頃を迎える東北屈指の紅葉絶景「鳴子峡」。深さ約100mの大峡谷を彩る紅葉と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、',
+  title: '【12/31締切】深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大冬景色と名湯＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城',
+  description: '10月中旬〜11月上旬に見頃を迎える東北屈指の冬の温泉情緒絶景「鳴子峡」。深さ約100mの大峡谷を彩る冬の温泉情緒と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、',
   keywords: ["2026年末・冬休み対応", "宮城", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/"
   },
   openGraph: {
-    title: '深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城',
-    description: '10月中旬〜11月上旬に見頃を迎える東北屈指の紅葉絶景「鳴子峡」。深さ約100mの大峡谷を彩る紅葉と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大冬景色と名湯＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城',
+    description: '10月中旬〜11月上旬に見頃を迎える東北屈指の冬の温泉情緒絶景「鳴子峡」。深さ約100mの大峡谷を彩る冬の温泉情緒と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城 | 旅宿クラウド",
-    "description": "10月中旬〜11月上旬に見頃を迎える東北屈指の紅葉絶景「鳴子峡」。深さ約100mの大峡谷を彩る紅葉と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大冬の温泉情緒＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城 | 旅宿クラウド",
+    "description": "10月中旬〜11月上旬に見頃を迎える東北屈指の冬の温泉情緒絶景「鳴子峡」。深さ約100mの大峡谷を彩る冬の温泉情緒と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大冬の温泉情緒＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">鳴子峡大紅葉＆鳴子温泉郷名宿特集</span>
+        <span className="text-stone-800 font-bold">鳴子峡大冬の温泉情緒＆鳴子温泉郷名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,11 +66,11 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              鳴子峡大紅葉＆鳴子温泉郷・多彩な泉質湯めぐり名宿特集
+              鳴子峡大冬の温泉情緒＆鳴子温泉郷・多彩な泉質湯めぐり名宿特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大冬景色と名湯＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月中旬〜11月上旬に見頃を迎える東北屈指の紅葉絶景「鳴子峡」。深さ約100mの大峡谷を彩る紅葉と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              10月中旬〜11月上旬に見頃を迎える東北屈指の冬の温泉情緒絶景「鳴子峡」。深さ約100mの大峡谷を彩る冬の温泉情緒と大深沢橋を渡る列車の絶景、日本にある11の旧泉質のうち8種類が集まる奇跡の名湯「鳴子温泉郷」！「旅館大沼」「旅館すがわら」「旅館弁天閣」。仙台牛と宮城の秋の味覚を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -87,13 +87,13 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/"} />
+        <ShareButtons title={"深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大冬の温泉情緒＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">大峡谷を染め上げる紅葉のグラデーションと、立ちのぼる硫黄の湯煙。国内屈指の湯力を誇る名湯巡りの秋旅へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">大峡谷を染め上げる冬の温泉情緒のグラデーションと、立ちのぼる硫黄の湯煙。国内屈指の湯力を誇る名湯巡りの秋旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
             東北地方を代表する秋の絶景スポット、宮城県大崎市の「鳴子峡」。大谷川が削り出した深さ約100m、長さ約2.6kmにわたるV字峡谷の絶壁が、10月中旬から11月上旬にかけてブナ、カエデ、モミジなどで一面鮮やかに色づき、大深沢橋の上から見渡すパノラマやトンネルから姿を現すJR陸羽東線の列車が織りなす情景は絵画のように感動的です。そして峡谷美を堪能した後に訪れたいのが、千百年以上の歴史を刻む「鳴子温泉郷」。日本に存在する11の旧泉質のうち実に8種類もの泉質が集結する稀有な温泉地であり、白濁の硫黄泉から琥珀色の重曹泉、とろりとした美肌湯まで、宿ごとに異なる本物の源泉掛け流しを堪能できます。裏山の離れに佇むプライベート貸切露天風呂と現代湯治が評判の「旅館大沼」、純度100％の美肌自家源泉と貸切風呂を満喫できる「旅館すがわら」、そして鳴子名物のこけしと温かいおもてなしに心和む「旅館弁天閣」。仙台牛や宮城の秋鮭・新米会席とともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で予約し、心身が解き放たれる秋の湯治旅へ出かけましょう。
           </p>
@@ -112,7 +112,7 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
                 <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">深さ100mの断崖絶壁が赤や黄に染まる！鳴子峡レストハウスからの大パノラマ</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                大深沢橋から見下ろす紅葉の大峡谷と渓流。遊歩道の散策では、頭上を覆うモミジのトンネルと落ち葉の絨毯を踏みしめる贅沢な秋の自然美を体感できます。
+                大深沢橋から見下ろす冬の温泉情緒の大峡谷と渓流。遊歩道の散策では、頭上を覆うモミジのトンネルと落ち葉の絨毯を踏みしめる贅沢な秋の自然美を体感できます。
               </p>
             </div>
   
@@ -371,7 +371,7 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【紅葉渓谷美＆清流露天風呂×ふるさと納税】鬼怒川・鳴子・祖谷渓の隠れ宿
+                【冬の温泉情緒渓谷美＆清流露天風呂×ふるさと納税】鬼怒川・鳴子・祖谷渓の隠れ宿
               </Link>
             </li>
   
@@ -426,7 +426,7 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「深さ100mの絶壁が燃える錦秋絵巻（鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「深さ100mの絶壁が燃える錦秋絵巻（鳴子峡大冬の温泉情緒＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -514,7 +514,7 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
             </a>
             <a href="/autumn-miyagi-naruko-gorge-onsen-momiji-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【10月下旬〜11月上旬！宮城鳴子峡の紅葉】大深沢橋列車ビューと名湯鳴子温泉郷の宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【10月下旬〜11月上旬！宮城鳴子峡の冬の温泉情緒】大深沢橋列車ビューと名湯鳴子温泉郷の宿5選</span>
             </a>
             <a href="/miyagi-matsushima-bay-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -555,20 +555,26 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大紅葉＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/"} />
+        <ShareButtons title={"深さ100mの絶壁が燃える錦秋絵巻！鳴子峡大冬の温泉情緒＆鳴子温泉郷源泉かけ流し名宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-narukokyo-akiu-autumn-foliage-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -579,9 +585,13 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -598,7 +608,7 @@ export default function FurusatoNarukokyoAkiuAutumnFoliageStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

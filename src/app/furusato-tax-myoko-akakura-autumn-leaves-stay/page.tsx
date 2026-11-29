@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '妙高山と妙高スカイケーブルの紅葉空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟',
-  description: '10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす紅葉絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。',
+  title: '【12/31締切】妙高山と妙高スカイケーブルの冬景色と名湯空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟',
+  description: '10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす冬の温泉情緒絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。',
   keywords: ["2026年末・冬休み対応", "新潟", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '妙高山と妙高スカイケーブルの紅葉空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟',
-    description: '10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす紅葉絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】妙高山と妙高スカイケーブルの冬景色と名湯空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟',
+    description: '10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす冬の温泉情緒絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "妙高山と妙高スカイケーブルの紅葉空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】新潟",
-    "description": "10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす紅葉絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "妙高山と妙高スカイケーブルの冬の温泉情緒空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】新潟",
+    "description": "10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす冬の温泉情緒絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "妙高山と妙高スカイケーブルの紅葉空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】新潟", "item": "https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "妙高山と妙高スカイケーブルの冬の温泉情緒空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】新潟", "item": "https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">新潟・妙高高原 妙高サンシャイン紅葉＆赤倉温泉・燕温泉名宿特集</span>
+        <span className="text-stone-800 font-bold">新潟・妙高高原 妙高サンシャイン冬の温泉情緒＆赤倉温泉・燕温泉名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -67,13 +67,13 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               新潟・妙高高原＆赤倉観光ホテル特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">妙高山と妙高スカイケーブルの紅葉空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】妙高山と妙高スカイケーブルの冬景色と名湯空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす紅葉絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
+              10月上旬〜10月下旬に見頃を迎える名峰「妙高山（みょうこうさん）」と妙高高原。妙高スカイケーブルから見下ろす冬の温泉情緒絨毯と苗名滝の大迫力、標高1,000mの雲海に浮かぶ名門「赤倉観光ホテル」や白濁秘湯「花文」「みどりや旅館」で硫酸塩温泉と越後牛・日本海の紅ズワイガニ・新潟新米を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 10月上旬〜10月下旬（妙高スカイケーブル紅葉運行期）
+                <span>🗓️</span> 10月上旬〜10月下旬（妙高スカイケーブル冬の温泉情緒運行期）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"妙高山と妙高スカイケーブルの紅葉空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟"} url={"https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/"} />
+        <ShareButtons title={"妙高山と妙高スカイケーブルの冬の温泉情緒空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟"} url={"https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,14 +96,14 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">雲海に浮かぶ赤倉観光ホテルと黄金のブナ林！越後富士・妙高山の秋景色</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            「越後富士」と称される名峰・妙高山を主峰とする新潟県「妙高高原」。秋の最大のハイライトは、標高1,300mまでを一気に登る「妙高スカイケーブル」からの空中散歩です。山頂駅から見渡す志賀連山や野尻湖のパノラマ、日本の滝百選「苗名滝（地震滝）」を包む柱状節理と紅葉の轟音は圧巻。宿泊は、創業1937年の日本屈指の高原リゾート「赤倉観光ホテル」をはじめ、江戸時代開湯の赤倉温泉・燕温泉の源泉掛け流し湯宿へ。魚沼・頸城の炊き立て新米コシヒカリと日本海の海の幸、にいがた和牛をふるさと納税トラベルクーポンでお得に心ゆくまで満喫しましょう。
+            「越後富士」と称される名峰・妙高山を主峰とする新潟県「妙高高原」。秋の最大のハイライトは、標高1,300mまでを一気に登る「妙高スカイケーブル」からの空中散歩です。山頂駅から見渡す志賀連山や野尻湖のパノラマ、日本の滝百選「苗名滝（地震滝）」を包む柱状節理と冬の温泉情緒の轟音は圧巻。宿泊は、創業1937年の日本屈指の高原リゾート「赤倉観光ホテル」をはじめ、江戸時代開湯の赤倉温泉・燕温泉の源泉掛け流し湯宿へ。魚沼・頸城の炊き立て新米コシヒカリと日本海の海の幸、にいがた和牛をふるさと納税トラベルクーポンでお得に心ゆくまで満喫しましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                妙高スカイケーブルで行く標高1,300mの紅葉パノラマ</h3>
+                妙高スカイケーブルで行く標高1,300mの冬の温泉情緒パノラマ</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
                 約11分の空中散歩で眼下に広がるブナやカエデの黄金色の絨毯。山頂駅の展望デッキからは秋晴れの澄んだ空気の中に広がる絶景を一望できます。
               </p>
@@ -112,9 +112,9 @@ export default function FeatureArticlePage() {
 
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">2</span>
-                日本の滝百選「苗名滝」と妙高山麓の紅葉ドライブ</h3>
+                日本の滝百選「苗名滝」と妙高山麓の冬の温泉情緒ドライブ</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                落差55mの玄武岩の壁を一気に流れ落ちる苗名滝。紅葉の木立を抜けて滝壺へと向かう遊歩道散策や、いもり池の水面に映る「逆さ妙高」は必見です。
+                落差55mの玄武岩の壁を一気に流れ落ちる苗名滝。冬の温泉情緒の木立を抜けて滝壺へと向かう遊歩道散策や、いもり池の水面に映る「逆さ妙高」は必見です。
               </p>
             </div>
   
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"妙高山と妙高スカイケーブルの紅葉空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟"} url={"https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/"} />
+        <ShareButtons title={"妙高山と妙高スカイケーブルの冬の温泉情緒空中散歩＆赤倉温泉！絶景クラシックホテル×ふるさと納税厳選ガイド新潟"} url={"https://croud-travel.pages.dev/furusato-tax-myoko-akakura-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

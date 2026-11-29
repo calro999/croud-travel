@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月中旬〜11月上旬に見頃を迎える谷川岳ロープウェイ・一ノ倉沢の紅葉絶景。利根川の渓流を望む水上温泉郷の名旅館で、上州牛・川場サーモン・旬のキノコをふるさと納税でお得に味わう完全ガイド。',
+  title: '【12/31締切】谷川岳一ノ倉沢の岩壁冬景色と名湯と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月中旬〜11月上旬に見頃を迎える谷川岳ロープウェイ・一ノ倉沢の冬の温泉情緒絶景。利根川の渓流を望む水上温泉郷の名旅館で、上州牛・川場サーモン・旬のキノコをふるさと納税でお得に味わう完全ガイド。',
   keywords: ["みなかみ温泉郷の源泉湯宿", "上州牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/",
   },
   openGraph: {
-    title: '谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月中旬〜11月上旬に見頃を迎える谷川岳ロープウェイ・一ノ倉沢の紅葉絶景。利根川の渓流を望む水上温泉郷の名旅館で、上州牛・川場サーモン・旬のキノコをふるさと納税でお得に味わう完全ガイド。',
+    title: '【12/31締切】谷川岳一ノ倉沢の岩壁冬景色と名湯と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月中旬〜11月上旬に見頃を迎える谷川岳ロープウェイ・一ノ倉沢の冬の温泉情緒絶景。利根川の渓流を望む水上温泉郷の名旅館で、上州牛・川場サーモン・旬のキノコをふるさと納税でお得に味わう完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月中旬〜11月上旬に見頃を迎える谷川岳ロープウェイ・一ノ倉沢の紅葉絶景。利根川の渓流を望む水上温泉郷の名旅館で、上州牛・川場サーモン・旬のキノコをふるさと納税でお得に味わう完全ガイド。",
+    "headline": "谷川岳一ノ倉沢の岩壁冬の温泉情緒と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月中旬〜11月上旬に見頃を迎える谷川岳ロープウェイ・一ノ倉沢の冬の温泉情緒絶景。利根川の渓流を望む水上温泉郷の名旅館で、上州牛・川場サーモン・旬のキノコをふるさと納税でお得に味わう完全ガイド。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "みなかみ・谷川岳・水上温泉郷の秋（10月〜11月）の見どころや旬の味覚は？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月上旬の荒々しい岩壁を染める紅葉と渓谷美が最高のシーズンです。息をのむ秋の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
+          "text": "例年10月中旬〜11月上旬の荒々しい岩壁を染める冬の温泉情緒と渓谷美が最高のシーズンです。息をのむ秋の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
         }
       },
       {
@@ -102,26 +102,26 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】谷川岳一ノ倉沢の岩壁冬景色と名湯と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             天を突く谷川岳の岸壁に映える錦秋のグラデーション。利根川のせせらぎと名湯、上州牛会席に癒やされる秋旅。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月上旬の荒々しい岩壁を染める紅葉と渓谷美</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月上旬の荒々しい岩壁を染める冬の温泉情緒と渓谷美</span>
             <span className="flex items-center gap-1">♨️ 自慢の泉質＆贅沢秋会席</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円で高級宿ステイ</span>
           </div>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/"} />
+        <ShareButtons title={"谷川岳一ノ倉沢の岩壁冬の温泉情緒と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"谷川岳一ノ倉沢の岩壁冬の温泉情緒と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
@@ -210,7 +210,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                愛らしい看板犬との触れ合いと、温かなおもてなし。谷川岳の紅葉ハイキングの疲れを天然温泉と絶品ディナーで心地よく癒やせます。
+                愛らしい看板犬との触れ合いと、温かなおもてなし。谷川岳の冬の温泉情緒ハイキングの疲れを天然温泉と絶品ディナーで心地よく癒やせます。
               </p>
             </div>
           </div>
@@ -275,7 +275,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                洗練された北欧×和モダンのデザイン空間。テラスのソファに腰掛け、利根川沿いに広がる紅葉パノラマとせせらぎに身を委ねる極上ステイ。
+                洗練された北欧×和モダンのデザイン空間。テラスのソファに腰掛け、利根川沿いに広がる冬の温泉情緒パノラマとせせらぎに身を委ねる極上ステイ。
               </p>
             </div>
           </div>
@@ -395,7 +395,7 @@ export default function Page() {
             <div className="border-b border-slate-100 pb-4">
               <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> みなかみ・谷川岳・水上温泉郷の秋のベストシーズンはいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
-                例年10月中旬〜11月上旬の荒々しい岩壁を染める紅葉と渓谷美が最高の見頃となります。標高差や気候に合わせて色づきや食材の旬が移り変わり、10月から11月下旬まで長く楽しめます。
+                例年10月中旬〜11月上旬の荒々しい岩壁を染める冬の温泉情緒と渓谷美が最高の見頃となります。標高差や気候に合わせて色づきや食材の旬が移り変わり、10月から11月下旬まで長く楽しめます。
               </p>
             </div>
             <div className="border-b border-slate-100 pb-4">
@@ -514,20 +514,26 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"谷川岳一ノ倉沢の岩壁紅葉と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/"} />
+        <ShareButtons title={"谷川岳一ノ倉沢の岩壁冬の温泉情緒と利根川渓谷美＆みなかみ温泉郷の源泉湯宿・上州牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-minakami-tanigawadake-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -538,9 +544,13 @@ export default function Page() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -557,7 +567,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

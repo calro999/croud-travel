@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の鳥取・鳥取砂丘＆鳥取温泉特集！日本海に沈む夕日と風紋が美しい鳥取砂丘、世界最高峰の砂像アート「砂の美術館」、県庁所在地に湧く全国的にも珍しい鳥取温泉の自家源泉、11月6日解禁の山陰の冬の味覚「鳥取松葉がに」と鳥取和牛オレイン55をふるさと納税で堪能。',
   keywords: ["旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tottori-dune-sand-museum-stay/",
   },
   openGraph: {
-    title: '鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の鳥取・鳥取砂丘＆鳥取温泉特集！日本海に沈む夕日と風紋が美しい鳥取砂丘、世界最高峰の砂像アート「砂の美術館」、県庁所在地に湧く全国的にも珍しい鳥取温泉の自家源泉、11月6日解禁の山陰の冬の味覚「鳥取松葉がに」と鳥取和牛オレイン55をふるさと納税で堪能。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tottori-dune-sand-museum-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -102,7 +102,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             黄金の砂丘に沈む茜色の夕日と、街中に湧く自家源泉・冬の王様松葉がにの贅沢
           </p>
@@ -149,7 +149,7 @@ export default function Page() {
             <div className="bg-amber-50/80 rounded-xl p-5 border-l-4 border-amber-500 mt-6 space-y-2">
               <div className="font-bold text-amber-900">✨ 秋旅行のハイライトポイント</div>
               <ul className="list-disc list-inside text-stone-700 text-xs sm:text-sm space-y-1">
-                <li><strong>紅葉の見頃ピーク：</strong> 10月〜11月下旬（鳥取砂丘夕日と風紋・砂の美術館秋期展・11月6日松葉がに解禁・鳥取和牛）</li>
+                <li><strong>冬の温泉情緒の見頃ピーク：</strong> 10月〜11月下旬（鳥取砂丘夕日と風紋・砂の美術館秋期展・11月6日松葉がに解禁・鳥取和牛）</li>
                 <li><strong>秋の味覚：</strong> 新米、旬の海鮮・ブランド牛、秋野菜や地酒の贅沢なマリアージュ</li>
                 <li><strong>温泉の贅沢：</strong> 澄んだ空気と秋風を感じる露天風呂で心身を解きほぐす至福のひととき</li>
               </ul>
@@ -164,7 +164,7 @@ export default function Page() {
             <div className="border-l-2 border-amber-400 pl-4 sm:pl-6 space-y-6">
               <div>
                 <span className="bg-amber-100 text-amber-900 text-xs font-bold px-2.5 py-1 rounded">1日目：絶景散策と夕暮れの湯浴み</span>
-                <h3 className="text-base sm:text-lg font-bold text-stone-900 mt-2">紅葉名所巡りと名湯チェックイン</h3>
+                <h3 className="text-base sm:text-lg font-bold text-stone-900 mt-2">冬の温泉情緒名所巡りと名湯チェックイン</h3>
                 <p className="text-stone-600 text-xs sm:text-sm mt-1 leading-relaxed">午前中に現地へ到着。秋色に染まる代表的な絶景スポットを散策し、ランチには地元名物グルメを堪能。午後は温泉街の散策やお土産選びを楽しみ、早めにお宿へチェックイン。夕暮れに染まる景色を眺めながら露天風呂で旅の疲れを癒やします。
                 </p>
               </div>
@@ -403,7 +403,7 @@ export default function Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 宿泊予約時は最安料金目安（例：「鳥取温泉　白兎会館」は1名あたり¥4,100〜）や駐車場条件（70台（出し入れ自由）　普通車500円/1泊　二輪車500円/1泊　大型車2,000円/1泊）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
+                A. 宿泊予約時は最安料金目安（例：「鳥取温泉　白兎会館」は1名あたり¥4,100〜）や駐車場条件（70台（出し入れ自由）　普通車500円/1泊　二輪車500円/1泊　大型車2,000円/1泊）を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
               </p>
             </details>
           </div>

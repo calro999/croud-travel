@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '国指定天然記念物・長瀞岩畳の紅葉舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉',
-  description: '11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石もみじ公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、',
-  keywords: ["国指定天然記念物", "長瀞岩畳の紅葉舟下り！秩父夜祭", "錦秋ハイキング", "秩父七湯温泉宿×ふるさと納税", "2026年末・冬休み対応", "埼玉", "旅宿クラウド"],
+  title: '【12/31締切】国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉',
+  description: '11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、',
+  keywords: ["国指定天然記念物", "長瀞岩畳の冬の温泉情緒舟下り！秩父夜祭", "錦秋ハイキング", "秩父七湯温泉宿×ふるさと納税", "2026年末・冬休み対応", "埼玉", "旅宿クラウド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '国指定天然記念物・長瀞岩畳の紅葉舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉',
-    description: '11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石もみじ公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉',
+    description: '11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "国指定天然記念物・長瀞岩畳の紅葉舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】埼玉 | 旅宿クラウド",
-    "description": "11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石もみじ公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "国指定天然記念物・長瀞岩畳の冬の温泉情緒舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】埼玉 | 旅宿クラウド",
+    "description": "11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "国指定天然記念物・長瀞岩畳の紅葉舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】埼玉 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "国指定天然記念物・長瀞岩畳の冬の温泉情緒舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】埼玉 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">長瀞岩畳紅葉ライン下り＆秩父温泉名宿特集</span>
+        <span className="text-stone-800 font-bold">長瀞岩畳冬の温泉情緒ライン下り＆秩父温泉名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,11 +66,11 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              長瀞ライン下り岩畳紅葉＆秩父名湯鉱泉旅館特集
+              長瀞ライン下り岩畳冬の温泉情緒＆秩父名湯鉱泉旅館特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">国指定天然記念物・長瀞岩畳の紅葉舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石もみじ公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -87,15 +87,15 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"国指定天然記念物・長瀞岩畳の紅葉舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉"} url={"https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/"} />
+        <ShareButtons title={"国指定天然記念物・長瀞岩畳の冬の温泉情緒舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉"} url={"https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">荒川の清流に映る紅葉の岸壁を和舟で下るスリルと感動。ノスタルジックな秩父路と卵水の名湯に憩う秋の休日へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">荒川の清流に映る冬の温泉情緒の岸壁を和舟で下るスリルと感動。ノスタルジックな秩父路と卵水の名湯に憩う秋の休日へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            都心から特急ラビューでわずか約80分、豊かな山々と清流に抱かれた埼玉県「秩父・長瀞（ながとろ）」。11月上旬から下旬にかけて、国の天然記念物「岩畳」の周囲を取り囲む木々が一斉に赤や黄金に色づき、船頭が竿一本で操る和舟に乗って荒川を下る「長瀞ラインくだり」からは、水面すれすれの特等席からダイナミックな紅葉の断崖絶壁を仰ぎ見ることができます。さらに夜には「月の石もみじ公園」で幻想的な紅葉ライトアップが催され、秋の夜長をロマンチックに演出。そんな長瀞観光の拠点となるのが、古くから秩父札所巡りの旅人を癒やしてきた「秩父七湯・秩父温泉郷」の歴史ある名宿群です。創業約190年・江戸末期から湧くつるつるの「卵水（たまごみず）」を湛える老舗「新木鉱泉旅館」、小鹿野の自然林に佇み天然温泉と地元食材の囲炉裏料理が評判の「梁山泊」、そして元力士当主の土俵露天風呂と自家農園野菜が人気の「宮本の湯」。名物・豚肉の味噌漬けや新そばを味わいながら、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で予約し、心洗われる秩父路の秋旅へ出かけましょう。
+            都心から特急ラビューでわずか約80分、豊かな山々と清流に抱かれた埼玉県「秩父・長瀞（ながとろ）」。11月上旬から下旬にかけて、国の天然記念物「岩畳」の周囲を取り囲む木々が一斉に赤や黄金に色づき、船頭が竿一本で操る和舟に乗って荒川を下る「長瀞ラインくだり」からは、水面すれすれの特等席からダイナミックな冬の温泉情緒の断崖絶壁を仰ぎ見ることができます。さらに夜には「月の石冬景色公園」で幻想的な冬の温泉情緒ライトアップが催され、秋の夜長をロマンチックに演出。そんな長瀞観光の拠点となるのが、古くから秩父札所巡りの旅人を癒やしてきた「秩父七湯・秩父温泉郷」の歴史ある名宿群です。創業約190年・江戸末期から湧くつるつるの「卵水（たまごみず）」を湛える老舗「新木鉱泉旅館」、小鹿野の自然林に佇み天然温泉と地元食材の囲炉裏料理が評判の「梁山泊」、そして元力士当主の土俵露天風呂と自家農園野菜が人気の「宮本の湯」。名物・豚肉の味噌漬けや新そばを味わいながら、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で予約し、心洗われる秩父路の秋旅へ出かけましょう。
           </p>
         </section>
 
@@ -109,10 +109,10 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">国の天然記念物「長瀞岩畳」の紅葉ラインくだり＆月の石もみじ公園ライトアップ</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">国の天然記念物「長瀞岩畳」の冬の温泉情緒ラインくだり＆月の石冬景色公園ライトアップ</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                荒川沿いに広がる奇岩・岩畳と紅葉のコントラスト。夜間ライトアップでは、色鮮やかなモミジが光に照らされ幻想的な世界が広がります。
+                荒川沿いに広がる奇岩・岩畳と冬の温泉情緒のコントラスト。夜間ライトアップでは、色鮮やかなモミジが光に照らされ幻想的な世界が広がります。
               </p>
             </div>
   
@@ -406,7 +406,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （国指定天然記念物・長瀞岩畳の紅葉舟下り）</li>
+            （国指定天然記念物・長瀞岩畳の冬の温泉情緒舟下り）</li>
   
           </ul>
         </section>
@@ -426,7 +426,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「国指定天然記念物・長瀞岩畳の紅葉舟下り（秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「国指定天然記念物・長瀞岩畳の冬の温泉情緒舟下り（秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -514,7 +514,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
             </a>
             <a href="/furusato-tax-chichibu-nagatoro-line-kudari-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">長瀞ライン下りと岩畳の紅葉絵巻！秩父温泉郷の名湯・名物豚みそ丼＆わらじカツを味わう秋の埼玉旅</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">長瀞ライン下りと岩畳の冬の温泉情緒絵巻！秩父温泉郷の名湯・名物豚みそ丼＆わらじカツを味わう秋の埼玉旅</span>
             </a>
             <a href="/winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -555,20 +555,26 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"国指定天然記念物・長瀞岩畳の紅葉舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉"} url={"https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/"} />
+        <ShareButtons title={"国指定天然記念物・長瀞岩畳の冬の温泉情緒舟下り！秩父夜祭・錦秋ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉"} url={"https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -579,9 +585,13 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -598,7 +608,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

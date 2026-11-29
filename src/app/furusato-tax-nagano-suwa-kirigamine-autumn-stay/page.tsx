@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '長野・諏訪湖の秋風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】長野・諏訪湖の秋風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の長野・諏訪＆霧ヶ峰特集！黄金色に輝くススキが広がる霧ヶ峰高原の秋晴れパノラマ、夕陽に染まる諏訪湖を一望する上諏訪温泉の豊富な自家源泉、諏訪五蔵の銘酒と信州プレミアム牛をふるさと納税トラベルクーポンでお得に楽しむ信州秋旅。',
   keywords: ["長野", "諏訪湖の秋風情", "信州牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nagano-suwa-kirigamine-autumn-stay/",
   },
   openGraph: {
-    title: '長野・諏訪湖の秋風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】長野・諏訪湖の秋風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の長野・諏訪＆霧ヶ峰特集！黄金色に輝くススキが広がる霧ヶ峰高原の秋晴れパノラマ、夕陽に染まる諏訪湖を一望する上諏訪温泉の豊富な自家源泉、諏訪五蔵の銘酒と信州プレミアム牛をふるさと納税トラベルクーポンでお得に楽しむ信州秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-nagano-suwa-kirigamine-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "長野・諏訪＆霧ヶ峰高原の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬（霧ヶ峰ススキ・紅葉・秋の諏訪新酒）（霧ヶ峰高原ススキと八ヶ岳冠雪・諏訪湖サンセット・諏訪大社四社秋巡り）が見頃のピークとなります。山々や高原・湖畔の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月下旬（霧ヶ峰ススキ・冬の温泉情緒・秋の諏訪新酒）（霧ヶ峰高原ススキと八ヶ岳冠雪・諏訪湖サンセット・諏訪大社四社秋巡り）が見頃のピークとなります。山々や高原・湖畔の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "長野・諏訪＆霧ヶ峰高原へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,13 +96,13 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">長野・諏訪湖の秋風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】長野・諏訪湖の秋風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の長野・諏訪＆霧ヶ峰特集！黄金色に輝くススキが広がる霧ヶ峰高原の秋晴れパノラマ、夕陽に染まる諏訪湖を一望する上諏訪温泉の豊富な自家源泉、諏訪五蔵の銘酒と信州プレミアム牛をふるさと納税トラベルクーポンでお得に楽しむ信州秋旅。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 長野・諏訪＆霧ヶ峰高原</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（霧ヶ峰ススキ・紅葉・秋の諏訪新酒）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（霧ヶ峰ススキ・冬の温泉情緒・秋の諏訪新酒）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
@@ -145,7 +145,7 @@ export default function Page() {
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>諏訪大社（上社本宮・前宮・下社秋宮・春宮）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>霧ヶ峰高原・車山高原（ススキとパノラマ）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>立石公園（諏訪湖一望夕景名所）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>高島城（紅葉ライトアップ）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>高島城（冬の温泉情緒ライトアップ）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>諏訪五蔵酒蔵めぐり</li>
               </ul>
             </div>
@@ -325,7 +325,7 @@ export default function Page() {
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-emerald-700">07:30</span> - 朝風呂で爽やかな目覚め＆地場産食材が並ぶ和朝食</li>
                 <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、立石公園（諏訪湖一望夕景名所）を訪問</li>
-                <li><span className="font-semibold text-emerald-700">11:30</span> - 高島城（紅葉ライトアップ）にてお土産選びと散策</li>
+                <li><span className="font-semibold text-emerald-700">11:30</span> - 高島城（冬の温泉情緒ライトアップ）にてお土産選びと散策</li>
                 <li><span className="font-semibold text-emerald-700">13:30</span> - 旅の締めくくりに地元の名物グルメを堪能し帰路へ</li>
               </ul>
             </div>
@@ -340,7 +340,7 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 福島・裏磐梯五色沼＆桧原湖（五色沼紅葉＆会津牛）特集
+              → 福島・裏磐梯五色沼＆桧原湖（五色沼冬の温泉情緒＆会津牛）特集
             </Link>
             <Link href="/furusato-tax-saga-ureshino-takeo-autumn-stay/" className="text-emerald-800 hover:underline">
               → 佐賀・嬉野温泉＆武雄温泉（美肌の湯＆佐賀牛）特集

@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '日本三景・天橋立の松並木紅葉＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都',
-  description: '11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と紅葉の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。',
-  keywords: ["日本三景", "天橋立の松並木紅葉", "2026年末・冬休み対応", "京都", "温泉宿", "宿泊予約", "楽天トラベル"],
+  title: '【12/31締切】日本三景・天橋立の松並木の冬景色と名湯＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都',
+  description: '11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と冬の温泉情緒の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。',
+  keywords: ["日本三景", "天橋立の松並木冬の温泉情緒", "2026年末・冬休み対応", "京都", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '日本三景・天橋立の松並木紅葉＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都',
-    description: '11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と紅葉の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】日本三景・天橋立の松並木の冬景色と名湯＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都',
+    description: '11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と冬の温泉情緒の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "日本三景・天橋立の松並木紅葉＆西国札所成相寺！天橋立温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都",
-    "description": "11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と紅葉の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "日本三景・天橋立の松並木冬の温泉情緒＆西国札所成相寺！天橋立温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都",
+    "description": "11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と冬の温泉情緒の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "日本三景・天橋立の松並木紅葉＆西国札所成相寺！天橋立温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都", "item": "https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "日本三景・天橋立の松並木冬の温泉情緒＆西国札所成相寺！天橋立温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都", "item": "https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">京都・日本三景天橋立 股のぞき紅葉＆成相寺・天橋立温泉宿特集</span>
+        <span className="text-stone-800 font-bold">京都・日本三景天橋立 股のぞき冬の温泉情緒＆成相寺・天橋立温泉宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              京都・天橋立＆西国古刹成相寺紅葉特集
+              京都・天橋立＆西国古刹成相寺冬の温泉情緒特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">日本三景・天橋立の松並木紅葉＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三景・天橋立の松並木の冬景色と名湯＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と紅葉の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
+              11月上旬〜11月下旬に見頃を迎える日本三景「天橋立（あまのはしだて）」と冬の温泉情緒の名刹「成相寺（なりあいじ）」。傘松公園や天橋立ビューランドからの股のぞき絶景、茶褐色の美肌湯「天橋立温泉」の名宿「文珠荘」「天橋立ホテル」「対橋楼」で11月解禁の松葉ガニや丹後牛・寒ブリを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 11月上旬〜11月下旬（成相寺紅葉＆11月6日松葉ガニ解禁）
+                <span>🗓️</span> 11月上旬〜11月下旬（成相寺冬の温泉情緒＆11月6日松葉ガニ解禁）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,26 +86,26 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三景・天橋立の松並木紅葉＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/"} />
+        <ShareButtons title={"日本三景・天橋立の松並木冬の温泉情緒＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 mb-12">
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">天に架かる緑の橋と燃えるような成相寺の紅葉！海の京都が輝く秋</h2>
+            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">天に架かる緑の橋と燃えるような成相寺の冬の温泉情緒！海の京都が輝く秋</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            宮城の松島、広島の宮島と並び日本三景に数えられる京都府宮津市の「天橋立」。約3.6kmにわたる白砂青松の砂州を望む秋の景観は格別です。傘松公園からバスで向かう西国第二十八番札所「成相寺」は、五重塔を包む鮮やかなもみじのトンネルが広がる丹後屈指の冬の観光名所。成相寺パノラマ展望所から見下ろす宮津湾と天橋立の全景は言葉を失う美しさです。散策の後は、海を望む天橋立温泉に浸かり、11月6日に解禁される丹後・宮津港水揚げの松葉ガニや寒ブリ、丹後牛をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
+            宮城の松島、広島の宮島と並び日本三景に数えられる京都府宮津市の「天橋立」。約3.6kmにわたる白砂青松の砂州を望む秋の景観は格別です。傘松公園からバスで向かう西国第二十八番札所「成相寺」は、五重塔を包む鮮やかな冬景色のトンネルが広がる丹後屈指の冬の観光名所。成相寺パノラマ展望所から見下ろす宮津湾と天橋立の全景は言葉を失う美しさです。散策の後は、海を望む天橋立温泉に浸かり、11月6日に解禁される丹後・宮津港水揚げの松葉ガニや寒ブリ、丹後牛をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                成相寺（なりあいじ）の五重塔を彩る紅葉トンネル</h3>
+                成相寺（なりあいじ）の五重塔を彩る冬の温泉情緒トンネル</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                「願い事が成り相う」寺として知られる成相寺。秋には境内のモミジが一斉に色づき、朱塗りの五重塔や本堂を美しく引き立てる丹後随一の紅葉絵巻が広がります。
+                「願い事が成り相う」寺として知られる成相寺。秋には境内のモミジが一斉に色づき、朱塗りの五重塔や本堂を美しく引き立てる丹後随一の冬の温泉情緒絵巻が広がります。
               </p>
             </div>
   
@@ -475,7 +475,7 @@ export default function FeatureArticlePage() {
             </a>
             <a href="/shizuoka-shuzenji-autumn-solo-retreat-bamboo-momiji-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【10月・11月秋の伊豆修善寺温泉ひとり旅・竹林の小径と修善寺自然公園もみじ林おこもり】桂川のせせらぎ・伊豆最古の美肌湯・伊豆旬会席！小京都リトリート厳選3宿！桂川のせせらぎ・伊豆</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【10月・11月秋の伊豆修善寺温泉ひとり旅・竹林の小径と修善寺自然公園冬景色林おこもり】桂川のせせらぎ・伊豆最古の美肌湯・伊豆旬会席！小京都リトリート厳選3宿！桂川のせせらぎ・伊豆</span>
             </a>
             <a href="/tea-ceremony-authentic-chashitsu-matcha-ryokan-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三景・天橋立の松並木紅葉＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/"} />
+        <ShareButtons title={"日本三景・天橋立の松並木冬の温泉情緒＆西国札所成相寺！天橋立温泉名宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-amanohashidate-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

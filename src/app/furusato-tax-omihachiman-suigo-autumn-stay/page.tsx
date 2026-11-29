@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '近江八幡の水郷めぐり手漕ぎ舟紅葉＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀',
-  description: '10月〜11月にヨシ原と紅葉が水面に映える重要文化的景観「近江八幡の水郷めぐり」。八幡堀の白壁土蔵や情緒ある石畳の秋景色、琵琶湖畔と城下町に佇む「休暇村 近江八幡」「グリーンホテルYES近江八幡」「ＡＢホテル近江八幡」で日本三大和牛・近江牛のすき焼きステーキを堪能。',
+  title: '【12/31締切】近江八幡の水郷めぐり手漕ぎ舟冬景色と名湯＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀',
+  description: '10月〜11月にヨシ原と冬の温泉情緒が水面に映える重要文化的景観「近江八幡の水郷めぐり」。八幡堀の白壁土蔵や情緒ある石畳の秋景色、琵琶湖畔と城下町に佇む「休暇村 近江八幡」「グリーンホテルYES近江八幡」「ＡＢホテル近江八幡」で日本三大和牛・近江牛のすき焼きステーキを堪能。',
   keywords: ["2026年末・冬休み対応", "滋賀", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/"
   },
   openGraph: {
-    title: '近江八幡の水郷めぐり手漕ぎ舟紅葉＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀',
-    description: '10月〜11月にヨシ原と紅葉が水面に映える重要文化的景観「近江八幡の水郷めぐり」。八幡堀の白壁土蔵や情緒ある石畳の秋景色、琵琶湖畔と城下町に佇む「休暇村 近江八幡」「グリーンホテルYES近江八幡」「ＡＢホテル近江八幡」で日本三大和牛・近江牛のすき焼きステーキを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】近江八幡の水郷めぐり手漕ぎ舟冬景色と名湯＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀',
+    description: '10月〜11月にヨシ原と冬の温泉情緒が水面に映える重要文化的景観「近江八幡の水郷めぐり」。八幡堀の白壁土蔵や情緒ある石畳の秋景色、琵琶湖畔と城下町に佇む「休暇村 近江八幡」「グリーンホテルYES近江八幡」「ＡＢホテル近江八幡」で日本三大和牛・近江牛のすき焼きステーキを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -73,8 +73,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "近江八幡の水郷めぐり手漕ぎ舟紅葉＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】滋賀",
-    "description": "10月〜11月にヨシ原と紅葉が水面に映える重要文化的景観「近江八幡の水郷めぐり」。八幡堀の白壁土蔵や情緒ある石畳の秋景色、琵琶湖畔と城下町に佇む「休暇村 近江八幡」「グリーンホテルYES近江八幡」「ＡＢホテル近江八幡」で日本三大和牛・近江牛のすき焼きステーキを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "近江八幡の水郷めぐり手漕ぎ舟冬の温泉情緒＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】滋賀",
+    "description": "10月〜11月にヨシ原と冬の温泉情緒が水面に映える重要文化的景観「近江八幡の水郷めぐり」。八幡堀の白壁土蔵や情緒ある石畳の秋景色、琵琶湖畔と城下町に佇む「休暇村 近江八幡」「グリーンホテルYES近江八幡」「ＡＢホテル近江八幡」で日本三大和牛・近江牛のすき焼きステーキを堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/",
     "publisher": {
       "@type": "Organization",
@@ -87,7 +87,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "近江八幡の水郷めぐり手漕ぎ舟紅葉＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】滋賀", "item": "https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "近江八幡の水郷めぐり手漕ぎ舟冬の温泉情緒＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】滋賀", "item": "https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/" }
     ]
   };
 
@@ -103,9 +103,9 @@ export default function FeatureArticlePage() {
       <nav className="max-w-6xl mx-auto px-4 py-4 text-xs md:text-sm text-stone-600 flex items-center gap-2 flex-wrap">
         <Link href="/" className="hover:underline text-stone-500">トップ</Link>
         <span>&gt;</span>
-        <Link href="/autumn-leaves/" className="hover:underline text-stone-500">秋・紅葉特集</Link>
+        <Link href="/autumn-leaves/" className="hover:underline text-stone-500">秋・冬の温泉情緒特集</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-medium">滋賀・近江八幡 / 水郷めぐり紅葉＆八幡堀レトロ散策・近江牛</span>
+        <span className="text-stone-800 font-medium">滋賀・近江八幡 / 水郷めぐり冬の温泉情緒＆八幡堀レトロ散策・近江牛</span>
       </nav>
 
       {/* ヒーローヘッダー */}
@@ -116,14 +116,14 @@ export default function FeatureArticlePage() {
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6">近江八幡の水郷めぐり手漕ぎ舟紅葉＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】近江八幡の水郷めぐり手漕ぎ舟冬景色と名湯＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀</h1>
           <p className="text-sm md:text-lg text-stone-200 max-w-3xl mx-auto leading-relaxed">
             ゆったりと進む手漕ぎ舟から愛でる黄金色のヨシ原と、極上近江牛の美食ステイ。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"近江八幡の水郷めぐり手漕ぎ舟紅葉＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀"} url={"https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/"} />
+        <ShareButtons title={"近江八幡の水郷めぐり手漕ぎ舟冬の温泉情緒＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀"} url={"https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -133,12 +133,12 @@ export default function FeatureArticlePage() {
           <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200/80">
             <h2 className="text-xl md:text-2xl font-bold text-stone-900 mb-4 pb-3 border-b border-stone-200 flex items-center gap-3">秋の風情と旬の味覚を堪能する特別な旅</h2>
             <p className="text-stone-700 leading-relaxed text-sm md:text-base mb-6">
-              滋賀県・琵琶湖東岸に位置する近江八幡は、国の重要伝統的建造物群保存地区に選定された風情豊かな城下町。秋には水郷一帯のヨシ原が黄金色に輝き、船頭が操る手漕ぎ舟でのんびりと進む水郷めぐりが最高の季節を迎えます。八幡堀沿いの桜紅葉や白壁土蔵の情緒に浸りつつ、日本最古のブランド和牛・近江牛の極上会席や琵琶湖の湖魚料理を贅沢に味わえます。
+              滋賀県・琵琶湖東岸に位置する近江八幡は、国の重要伝統的建造物群保存地区に選定された風情豊かな城下町。秋には水郷一帯のヨシ原が黄金色に輝き、船頭が操る手漕ぎ舟でのんびりと進む水郷めぐりが最高の季節を迎えます。八幡堀沿いの桜冬の温泉情緒や白壁土蔵の情緒に浸りつつ、日本最古のブランド和牛・近江牛の極上会席や琵琶湖の湖魚料理を贅沢に味わえます。
             </p>
             <div className="bg-amber-50/80 rounded-xl p-5 border border-amber-200/80">
               <h3 className="font-bold text-amber-950 text-sm md:text-base mb-2 flex items-center gap-2">年末〜冬休み・来春の旅を満喫する3大ポイント</h3>
               <ul className="text-xs md:text-sm text-amber-900 space-y-2 list-disc list-inside">
-                <li><strong>見頃の紅葉パノラマ：</strong>標高や日当たりで刻一刻と変化するグラデーションを鑑賞</li>
+                <li><strong>見頃の冬の温泉情緒パノラマ：</strong>標高や日当たりで刻一刻と変化するグラデーションを鑑賞</li>
                 <li><strong>極上の温泉と湯巡り：</strong>朝夕の冷え込む秋風の中で入る露天風呂は格別の贅沢</li>
                 <li><strong>控除上限内なら自己負担実質2,000円（最大30%寄付額の最大30%分のクーポン）：</strong>楽天ふるさと納税トラベルクーポンで賢く予約</li>
               </ul>
@@ -355,25 +355,55 @@ export default function FeatureArticlePage() {
           </section>
         
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <p className="text-xs text-slate-500 mt-1">
+            ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+          </p>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">代表的な寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     
@@ -467,7 +497,7 @@ export default function FeatureArticlePage() {
               </li>
               <li>
                 <Link href="/furusato-tax-ohara-sanzenin-autumn-leaves-stay/" className="hover:text-amber-700 hover:underline block py-1">
-                  ・京都・大原三千院＆寂光院紅葉
+                  ・京都・大原三千院＆寂光院冬の温泉情緒
                 </Link>
               </li>
               <li>
@@ -602,7 +632,7 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"近江八幡の水郷めぐり手漕ぎ舟紅葉＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀"} url={"https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/"} />
+        <ShareButtons title={"近江八幡の水郷めぐり手漕ぎ舟冬の温泉情緒＆八幡堀の白壁土蔵！近江牛会席の宿×ふるさと納税厳選ガイド滋賀"} url={"https://croud-travel.pages.dev/furusato-tax-omihachiman-suigo-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-omihachiman-suigo-autumn-stay" />
 </div>

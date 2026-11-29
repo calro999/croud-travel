@@ -71,7 +71,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
         name: "年末に急いで宿泊クーポンを寄付した場合、いつまでに旅行すればいいですか？",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "楽天トラベルのふるさと納税クーポンは、寄付完了日の翌々年同月末まで（実質約3年間）有効です。年末に駆け込みで寄付したクーポンは、来年のゴールデンウィーク・夏休み・年末年始や、再来年の旅行まで長期間じっくり利用できます。"
+          text: "楽天トラベルのふるさと納税クーポンは、利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に駆け込みで寄付したクーポンは、来年のゴールデンウィーク・夏休み・年末年始や、再来年の旅行まで長期間じっくり利用できます。"
         }
       }
     ]
@@ -322,6 +322,213 @@ export default function FurusatoDecemberYearendRushGuidePage() {
             <span>👉 楽天ふるさと納税トラベル公式ページへ</span>
             <span>↗</span>
           </a>
+        </div>
+      </section>
+
+
+      {/* R2-2 増補セクション: スマホ完結オンラインワンストップ申請手順・金額帯別使い道・大晦日緊急対策 */}
+      <section className="mt-16 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-10 text-slate-800">
+        <div>
+          <span className="px-3 py-1 bg-red-100 text-red-800 font-bold text-xs rounded-full">
+            12月31日直前・失敗ゼロのための完全実務ガイド
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3 font-journal-serif">
+            スマホで完結するオンラインワンストップ申請手順と残り枠の最適配分ガイド
+          </h2>
+          <p className="text-sm text-slate-600 mt-2 leading-relaxed">
+            年末のふるさと納税駆け込みで最も多くの人が直面するトラブルが、「翌年1月10日のワンストップ特例申請書必着」の壁です。
+            大晦日の深夜に寄付した場合、自治体から紙の申請書が届くのを待っていては確実に期限（1月10日）に間に合いません。
+            ここでは、マイナンバーカードを使って郵便局へ行かずにスマホアプリで数分で完結できる「オンラインワンストップ申請」の具体的手順と、残り枠（あと1万・3万・5万・10万円）に応じた後悔しない返礼品・旅行クーポンの選び方を徹底整理しました。
+          </p>
+        </div>
+
+        {/* 1. オンラインワンストップ特例の具体的手順 */}
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-red-600 pl-3">
+            1. スマホで即日完了！オンラインワンストップ申請の2大プラットフォームと操作手順
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            従来の郵送方式（申請書を印刷し、マイナンバーカードの表裏コピーを糊付けして封筒に入れ、切手を貼って投函）は、年末年始の郵便休配も重なりリスクが非常に高いです。
+            現在、全国の大多数の自治体が以下の主要なオンライン申請サービスを導入しています。
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                <strong className="text-base font-bold text-slate-900">① 自治体マイページ（シフトプラス社）</strong>
+                <span className="px-2 py-0.5 bg-blue-100 text-blue-800 font-bold text-xs rounded">全国1,000自治体以上</span>
+              </div>
+              <p className="text-slate-600 leading-relaxed">
+                全国の多くの自治体が加盟している統一オンラインポータルです。寄付完了後に自治体から届く確認メールに記載された「寄付受付番号」を用意し、マイナンバーカードをスマートフォンで読み取るだけで申請が完了します。
+              </p>
+              <ol className="list-decimal pl-4 space-y-1 text-slate-700 text-xs">
+                <li>ブラウザで「自治体マイページ」にアクセスしアカウントを作成</li>
+                <li>「オンラインワンストップ特例申請」メニューを選択</li>
+                <li>寄付した自治体と寄付番号を入力して寄付情報を紐付け</li>
+                <li>スマホのマイナポータルアプリ等と連携し、マイナンバーカードをかざして電子署名完了</li>
+              </ol>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                <strong className="text-base font-bold text-slate-900">② IAM（アイアム）アプリ（シフトプラス社）</strong>
+                <span className="px-2 py-0.5 bg-emerald-100 text-emerald-800 font-bold text-xs rounded">アプリ完結型</span>
+              </div>
+              <p className="text-slate-600 leading-relaxed">
+                スマートフォンアプリ「IAM」単体で電子署名を行う方式です。自治体から届く申請用QRコードまたはURLを読み込み、カード暗証番号を入力してカードを読み取れば1〜2分で申請が受理されます。
+              </p>
+              <ol className="list-decimal pl-4 space-y-1 text-slate-700 text-xs">
+                <li>App StoreまたはGoogle Playから「IAM」アプリをインストール</li>
+                <li>自治体の案内メール記載の申請用URLをタップしてアプリ起動</li>
+                <li>マイナンバーカードの券面事項入力補助用パスワード（数字4桁）と署名用電子証明書暗証番号（英数6〜16桁）を入力</li>
+                <li>カードをスマートフォンのNFCリーダーにかざして申請送信</li>
+              </ol>
+            </div>
+          </div>
+          <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-950">
+            <strong>⚠️ オンライン申請非対応の自治体に寄付した場合：</strong>
+            自治体から送られてくる書類を待たず、総務省ポータルサイトや各ポータルサイトから「ワンストップ特例申請書（寄附金税額控除に係る申告特例申請書）」のPDFを自ら印刷・記入し、マイナンバーカードのコピーを同封のうえ「特定記録」または「簡易書留」など配達記録が残る方法で1月10日必着で郵送してください。
+          </div>
+        </div>
+
+        {/* 2. 残り枠の金額帯別おすすめ使い道 */}
+
+          {/* 残り枠3万・5万円ガイドへの相互リンク */}
+          <div className="p-4 rounded-2xl bg-teal-50 border border-teal-200 my-4 text-xs">
+            <span className="font-bold text-teal-900 block mb-1">💡 残り枠の消化に迷ったら：</span>
+            <Link href="/furusato-tax-remaining-allowance-30000-50000-guide/" className="text-teal-800 hover:text-teal-950 font-bold underline">
+              👉 【残り枠3万円・5万円】ふるさと納税で選ぶ宿泊券・ホテルクーポン活用ガイドを見る →
+            </Link>
+          </div>
+
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-red-600 pl-3">
+            2. 残り枠の金額帯別（あと1万・3万・5万・10万円）おすすめ使い道ガイド
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            「控除限度額を計算したら、微妙に枠が余っていた」という場合、金額帯に応じて最適な選択肢は異なります。
+            年末の駆け込み期に最も失敗しにくい配分パターンをご紹介します。
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-1.5">
+                <span className="font-bold text-slate-900 text-base">残り枠：あと10,000円前後</span>
+                <span className="px-2 py-0.5 bg-slate-200 text-slate-800 font-bold text-xs rounded">端数枠の消化</span>
+              </div>
+              <p className="text-slate-600 leading-relaxed">
+                食品ならお米5kg〜10kg、またはティッシュペーパーなどの日用品消耗品が手堅い選択です。
+                もし近場の温泉旅行を考えているなら、<strong>10,000円寄付で3,000円割引となるトラベルクーポン</strong>もおすすめ。ビジネスホテルや日帰り温泉プランにも充当できます。
+              </p>
+            </div>
+
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-1.5">
+                <span className="font-bold text-slate-900 text-base">残り枠：あと30,000円前後</span>
+                <span className="px-2 py-0.5 bg-teal-100 text-teal-800 font-bold text-xs rounded">最も使い勝手が良い帯</span>
+              </div>
+              <p className="text-slate-600 leading-relaxed">
+                旅行クーポンとして最もバランスが良い金額帯です。<strong>寄付額30,000円で9,000円の宿泊割引クーポン</strong>が獲得できます。
+                草津温泉や箱根、別府などの人気温泉街の1泊旅行で宿泊費の自己負担をグッと抑えることができます。
+              </p>
+            </div>
+
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-1.5">
+                <span className="font-bold text-slate-900 text-base">残り枠：あと50,000円前後</span>
+                <span className="px-2 py-0.5 bg-amber-100 text-amber-800 font-bold text-xs rounded">高級宿のアップグレード</span>
+              </div>
+              <p className="text-slate-600 leading-relaxed">
+                <strong>寄付額50,000円で15,000円の宿泊割引クーポン</strong>になります。1.5万円の補助があれば、通常は手が出にくい客室露天風呂付き客室や、夕食のお部屋食懐石プランへのアップグレードが実質2,000円の自己負担で実現します。
+              </p>
+            </div>
+
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-1.5">
+                <span className="font-bold text-slate-900 text-base">残り枠：あと100,000円以上</span>
+                <span className="px-2 py-0.5 bg-purple-100 text-purple-800 font-bold text-xs rounded">贅沢旅・複数自治体分散</span>
+              </div>
+              <p className="text-slate-600 leading-relaxed">
+                食品だけで10万円分を頼むと保管場所に困窮します。<strong>寄付額100,000円で30,000円の宿泊クーポン</strong>にするか、3万円×2箇所、5万円×2箇所など行きたい観光地へ分散してクーポンを確保するのが賢明です。有効期限3年間を活かして年明け以降の旅行計画をじっくり練りましょう。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        
+        {/* 実践アドバイス: 駆け込みで後悔しないための自治体選びと返礼品タイプ別比較 */}
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-red-600 pl-3">
+            3. 年末駆け込みで失敗しない自治体選びの3大基準と旅行クーポンの優位性
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            大晦日の限られた時間の中で寄付先を選ぶ際、焦って適当な返礼品を選んでしまうと「年明けに届いたものの保管場所がない」「不在時に届いて受け取れなかった」といったトラブルが発生しがちです。
+            特に12月25日〜31日のラストスパートにおいては、以下の3つの判断基準を持って選ぶことを強くおすすめします。
+          </p>
+          <div className="space-y-3 text-xs sm:text-sm">
+            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <strong className="text-slate-900 block font-bold mb-1">基準①：オンラインワンストップ申請（IAM・自治体マイページ）対応を最優先</strong>
+              <p className="text-slate-600 leading-relaxed">
+                12月31日の寄付の場合、自治体からのワンストップ申請書郵送は年明けの仕事始め（1月5日前後）以降になります。そこから手元に届いて記入し、返送していては1月10日必着に間に合わないリスクが極めて高くなります。寄付ページで「オンライン申請対応」と明記されている自治体を選ぶのが最も確実です。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <strong className="text-slate-900 block font-bold mb-1">基準②：食品を選ぶなら「配送時期指定」または「定期便」を活用</strong>
+              <p className="text-slate-600 leading-relaxed">
+                お肉や魚介類、アイスクリームなどの冷凍便は、年明けに一斉に届くと家庭用冷凍庫がパンクしてしまいます。どうしても食品を選びたい場合は、「来年3月以降発送」などの配送時期が指定できる品や、毎月少量ずつ届く定期便、常温保存できるお米や常備調味料を選びましょう。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <strong className="text-slate-900 block font-bold mb-1">基準③：保管場所ゼロ・失効リスクゼロなら「楽天トラベル宿泊クーポン」がベスト</strong>
+              <p className="text-slate-600 leading-relaxed">
+                旅行クーポンなら現物が届くのを待つ必要がなく、寄付完了後に楽天アカウントへ直接電子クーポンが付与されます。有効期限は公式定義で「利用開始日（原則寄付日の翌々日）から3年間」あるため、年末に慌てて旅行日を決める必要が一切ありません。春休みの家族旅行、GWの温泉旅行、秋の紅葉狩りなど、来年・再来年の旅行計画に合わせていつでも予約に使えます。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* よくある年末駆け込みの疑問と回答 */}
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-red-600 pl-3">
+            4. 駆け込み寄付に関するよくある疑問（Q&A）
+          </h3>
+          <div className="space-y-3 text-xs sm:text-sm">
+            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+              <strong className="text-slate-900 block font-bold">Q. 12月31日に寄付した場合、受領証明書はいつ届きますか？確定申告に間に合いますか？</strong>
+              <p className="text-slate-600 leading-relaxed">
+                A. 年末の寄付に対する「寄附金受領証明書」は、多くの自治体で1月中旬から下旬にかけて郵送されます。確定申告の受付期間は2月16日〜3月15日ですので、確定申告には十分間に合います。また、楽天ふるさと納税のマイページから「寄附金控除に関する証明書（xmlファイル）」を電子交付ダウンロードすれば、紙の証明書を待たずにe-Taxで即時申告も可能です。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+              <strong className="text-slate-900 block font-bold">Q. 寄付した後に引っ越しをする予定があるのですが、ワンストップ申請はどうなりますか？</strong>
+              <p className="text-slate-600 leading-relaxed">
+                A. 寄付した翌年の1月1日時点の住民票所在地と、ワンストップ申請書に記載した住所が異なる場合、「申告特例申請事項変更届出書」を寄付先自治体へ1月10日までに提出する必要があります。年明け早々に転居される予定がある方は、住所変更届の手間を避けるためにも、2月の確定申告で一括申告されることをおすすめします。
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+              <strong className="text-slate-900 block font-bold">Q. 獲得した宿泊クーポンは、1回の宿泊で複数枚同時に使えますか？</strong>
+              <p className="text-slate-600 leading-relaxed">
+                A. 楽天トラベルの宿泊予約では、異なる自治体のクーポン同士を併用することはできませんが、同一自治体かつ併用可能なクーポン種別であれば複数枚利用できる場合があります。また、楽天トラベルが独自に発行する「宿クーポン」や「5と0のつく日クーポン」とふるさと納税クーポンは併用可能ですので、予約時に組み合わせることでさらにお得に宿泊できます。
+              </p>
+            </div>
+          </div>
+        </div>
+
+{/* 3. 大晦日深夜の緊急トラブルシューティング */}
+        <div className="p-6 rounded-2xl bg-red-50 border border-red-200 space-y-3">
+          <h3 className="text-base font-bold text-red-950 flex items-center gap-2">
+            <span>🚨</span> 12月31日 23時台の決済混雑・システム障害に備える緊急チェックポイント
+          </h3>
+          <ul className="space-y-2 text-xs sm:text-sm text-stone-700 leading-relaxed list-disc pl-5">
+            <li>
+              <strong>クレジットカード会社の本人認証（3Dセキュア）エラー：</strong> 毎年大晦日の23時台はアクセス集中によりカード会社のワンタイムパスワードSMS配信が遅延したり、エラーで決済が落ちる事例が多発します。予備のクレジットカードを用意しておくか、22時前までに決済を完了させてください。
+            </li>
+            <li>
+              <strong>決済確定メールの受信時刻を確認：</strong> 寄付の年内判定は「ポータルサイトが決済完了を受け付けた日時（タイムスタンプ）」です。完了メールの受信日時が「12月31日 23:59:59」以内になっていることを必ず確認してください。
+            </li>
+            <li>
+              <strong>万が一1月10日のワンストップ必着に間に合わなかった場合：</strong> 慌てる必要はありません。ワンストップ特例が間に合わなくても、翌年2月16日〜3月15日の「確定申告」を行えば全額が所得税還付および住民税控除として手元に戻ります（※確定申告時は寄附金受領証明書の添付が必要です）。
+            </li>
+          </ul>
         </div>
       </section>
 

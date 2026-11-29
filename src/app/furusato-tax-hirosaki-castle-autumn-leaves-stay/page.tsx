@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森',
-  description: '10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡紅葉と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物り…',
-  keywords: ["弘前城の天守と水鏡紅葉", "2026年末・冬休み対応", "青森", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
+  title: '【12/31締切】弘前城の天守と水鏡冬景色と名湯＆弘前城菊と冬の味覚と名湯！津軽名湯ホテル×ふるさと納税厳選ガイド青森',
+  description: '10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡冬の温泉情緒と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物り…',
+  keywords: ["弘前城の天守と水鏡冬の温泉情緒", "2026年末・冬休み対応", "青森", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森',
-    description: '10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡紅葉と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物りんごスイーツ・倉石牛を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】弘前城の天守と水鏡冬景色と名湯＆弘前城菊と冬の味覚と名湯！津軽名湯ホテル×ふるさと納税厳選ガイド青森',
+    description: '10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡冬の温泉情緒と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物りんごスイーツ・倉石牛を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】青森",
-    "description": "10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡紅葉と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物りんごスイーツ・倉石牛を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "弘前城の天守と水鏡冬の温泉情緒＆弘前城菊と冬の温泉情緒まつり！津軽名湯ホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】青森",
+    "description": "10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡冬の温泉情緒と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物りんごスイーツ・倉石牛を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】青森", "item": "https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "弘前城の天守と水鏡冬の温泉情緒＆弘前城菊と冬の温泉情緒まつり！津軽名湯ホテル×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】青森", "item": "https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">青森・弘前城 菊と紅葉まつり＆津軽の奥座敷名湯ホテル特集</span>
+        <span className="text-stone-800 font-bold">青森・弘前城 菊と冬の温泉情緒まつり＆津軽の奥座敷名湯ホテル特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              青森・弘前城菊と紅葉まつり＆津軽特集
+              青森・弘前城菊と冬の温泉情緒まつり＆津軽特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】弘前城の天守と水鏡冬景色と名湯＆弘前城菊と冬の味覚と名湯！津軽名湯ホテル×ふるさと納税厳選ガイド青森</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡紅葉と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物りんごスイーツ・倉石牛を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
+              10月下旬〜11月上旬に約1,100本のモミジと2,600本の桜が色づく「弘前城（弘前公園）」。お堀の水鏡冬の温泉情緒と夜間ライトアップ、菊人形の華やかな競演、天然温泉大浴場を備える人気ホテル「ドーミーイン弘前」「アートホテル弘前シティ」「ルートイン弘前駅前」で津軽郷土料理バイキングや名物りんごスイーツ・倉石牛を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 10月下旬〜11月上旬（弘前城菊と紅葉まつり・ライトアップ）
+                <span>🗓️</span> 10月下旬〜11月上旬（弘前城菊と冬の温泉情緒まつり・ライトアップ）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森"} url={"https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/"} />
+        <ShareButtons title={"弘前城の天守と水鏡冬の温泉情緒＆弘前城菊と冬の温泉情緒まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森"} url={"https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,16 +96,16 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">春の桜が秋に真紅へ！約1,000本の古木モミジとお堀の水鏡ライトアップ</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            日本屈指の桜の名所として知られる青森県「弘前城（弘前公園）」。秋になると、園内の約2,600本の桜の葉が赤く色づき、さらに樹齢300年を超える古木を含む約1,100本ものカエデ・モミジが一斉に燃え上がるような錦秋の絶景へと変貌します。「弘前城 菊と紅葉まつり」では、豪華絢爛な菊人形や菊の誓約オブジェが飾られ、夜にはお堀の水面に映り込む紅葉が美しくライトアップ。散策の後は、岩木山を望む天然温泉大浴場付きのホテルに滞在し、津軽名物「けの汁」や「せんべい汁」、青森県産りんごスイーツ、倉石牛をふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
+            日本屈指の桜の名所として知られる青森県「弘前城（弘前公園）」。秋になると、園内の約2,600本の桜の葉が赤く色づき、さらに樹齢300年を超える古木を含む約1,100本ものカエデ・モミジが一斉に燃え上がるような錦秋の絶景へと変貌します。「弘前城 菊と冬の温泉情緒まつり」では、豪華絢爛な菊人形や菊の誓約オブジェが飾られ、夜にはお堀の水面に映り込む冬の温泉情緒が美しくライトアップ。散策の後は、岩木山を望む天然温泉大浴場付きのホテルに滞在し、津軽名物「けの汁」や「せんべい汁」、青森県産りんごスイーツ、倉石牛をふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                弘前城 菊と紅葉まつり＆中濠水鏡ライトアップ</h3>
+                弘前城 菊と冬の温泉情緒まつり＆中濠水鏡ライトアップ</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                天守や辰巳櫓を背景に広がる紅葉とお濠のリフレクション。夜のライトアップに照らされた朱塗りの杉の大橋と真紅のモミジのコントラストは息をのむ美しさです。
+                天守や辰巳櫓を背景に広がる冬の温泉情緒とお濠のリフレクション。夜のライトアップに照らされた朱塗りの杉の大橋と真紅のモミジのコントラストは息をのむ美しさです。
               </p>
             </div>
   
@@ -475,7 +475,7 @@ export default function FeatureArticlePage() {
             </a>
             <a href="/furusato-tax-aomori-towada-oirase-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">青森・奥入瀬渓流＆十和田湖の黄金紅葉！十和田湖畔温泉と蔦温泉・青森倉石牛会席</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">青森・奥入瀬渓流＆十和田湖の黄金冬の温泉情緒！十和田湖畔温泉と蔦温泉・青森倉石牛会席</span>
             </a>
             <a href="/furusato-tax-three-major-forest-therapy-retreat-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森"} url={"https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/"} />
+        <ShareButtons title={"弘前城の天守と水鏡冬の温泉情緒＆弘前城菊と冬の温泉情緒まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森"} url={"https://croud-travel.pages.dev/furusato-tax-hirosaki-castle-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

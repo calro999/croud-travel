@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '神話の渓谷を彩る真名井の滝と紅葉！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎',
-  description: '11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる紅葉の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+  title: '【12/31締切】神話の渓谷を彩る真名井の滝と冬景色と名湯！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎',
+  description: '11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる冬の温泉情緒の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
   keywords: ["天岩戸神社", "高千穂名宿×ふるさと納税", "2026年末・冬休み対応", "宮崎", "旅宿クラウド", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/"
   },
   openGraph: {
-    title: '神話の渓谷を彩る真名井の滝と紅葉！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎',
-    description: '11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる紅葉の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】神話の渓谷を彩る真名井の滝と冬景色と名湯！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎',
+    description: '11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる冬の温泉情緒の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "神話の渓谷を彩る真名井の滝と紅葉！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮崎 | 旅宿クラウド",
-    "description": "11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる紅葉の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "神話の渓谷を彩る真名井の滝と冬の温泉情緒！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮崎 | 旅宿クラウド",
+    "description": "11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる冬の温泉情緒の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "神話の渓谷を彩る真名井の滝と紅葉！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮崎 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "神話の渓谷を彩る真名井の滝と冬の温泉情緒！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮崎 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">高千穂峡真名井の滝紅葉＆高千穂名宿特集</span>
+        <span className="text-stone-800 font-bold">高千穂峡真名井の滝冬の温泉情緒＆高千穂名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,11 +66,11 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              神話の里・高千穂峡紅葉ボート＆高千穂最高峰名旅館特集
+              神話の里・高千穂峡冬の温泉情緒ボート＆高千穂最高峰名旅館特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">神話の渓谷を彩る真名井の滝と紅葉！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】神話の渓谷を彩る真名井の滝と冬景色と名湯！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる紅葉の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              11月上旬〜下旬に見頃を迎える日本屈指のパワースポット「高千穂峡（真名井の滝）」。貸しボートから見上げる冬の温泉情緒の柱状節理と、国見ヶ丘の奇跡の雲海、夜神楽が奉納される天岩戸神社！「旅館 神仙」「旅館 大和屋」「今国旅館」。日本一の高千穂牛を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -87,7 +87,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"神話の渓谷を彩る真名井の滝と紅葉！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎"} url={"https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/"} />
+        <ShareButtons title={"神話の渓谷を彩る真名井の滝と冬の温泉情緒！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎"} url={"https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
@@ -95,7 +95,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">エメラルドグリーンの水面に降り注ぐ真名井の滝と、柱状節理を彩る錦秋。神話の息づく聖地で魂を浄化する秋旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            天孫降臨の地として日本神話の舞台となった宮崎県西臼杵郡「高千穂（たかちほ）」。11月上旬から下旬にかけて、阿蘇の火山活動によって形成された高さ80〜100mの柱状節理が連なる「高千穂峡」では、名瀑「真名井の滝」を取り囲むモミジやツタが一斉に鮮やかな赤や黄に染まります。手漕ぎの貸しボートに乗って水面から見上げる滝と紅葉のパノラマは、息を呑むほど神聖で圧倒的な美しさ。さらに早朝には「国見ヶ丘」から阿蘇五岳や高千穂盆地を覆い尽くす奇跡の「雲海」に出会え、夜には高千穂神社境内で国の重要無形民俗文化財「高千穂の夜神楽」が毎夜奉納されるなど、秋の高千穂は一年で最も神秘的な輝きを放ちます。そんな神話の里で至高の滞在を約束するのが、数寄屋造りの離れとミシュラン掲載の本格京風懐石を誇る九州最高峰の高級旅館「旅館 神仙」、高千穂神社のすぐそばに佇み温かいおもてなしと郷土料理を届ける「旅館 大和屋」、そして高千穂観光の拠点として百年以上の歴史を刻む老舗「今国旅館」。内閣総理大臣賞を受賞した最高峰ブランド「高千穂牛」のステーキとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質2,000円で賢く予約し、一生の宝物となる神話紅葉の旅へ出かけましょう。
+            天孫降臨の地として日本神話の舞台となった宮崎県西臼杵郡「高千穂（たかちほ）」。11月上旬から下旬にかけて、阿蘇の火山活動によって形成された高さ80〜100mの柱状節理が連なる「高千穂峡」では、名瀑「真名井の滝」を取り囲むモミジやツタが一斉に鮮やかな赤や黄に染まります。手漕ぎの貸しボートに乗って水面から見上げる滝と冬の温泉情緒のパノラマは、息を呑むほど神聖で圧倒的な美しさ。さらに早朝には「国見ヶ丘」から阿蘇五岳や高千穂盆地を覆い尽くす奇跡の「雲海」に出会え、夜には高千穂神社境内で国の重要無形民俗文化財「高千穂の夜神楽」が毎夜奉納されるなど、秋の高千穂は一年で最も神秘的な輝きを放ちます。そんな神話の里で至高の滞在を約束するのが、数寄屋造りの離れとミシュラン掲載の本格京風懐石を誇る九州最高峰の高級旅館「旅館 神仙」、高千穂神社のすぐそばに佇み温かいおもてなしと郷土料理を届ける「旅館 大和屋」、そして高千穂観光の拠点として百年以上の歴史を刻む老舗「今国旅館」。内閣総理大臣賞を受賞した最高峰ブランド「高千穂牛」のステーキとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質2,000円で賢く予約し、一生の宝物となる神話冬の温泉情緒の旅へ出かけましょう。
           </p>
         </section>
 
@@ -109,7 +109,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">名瀑「真名井の滝」の紅葉貸しボート＆国見ヶ丘から望む奇跡の大雲海</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">名瀑「真名井の滝」の冬の温泉情緒貸しボート＆国見ヶ丘から望む奇跡の大雲海</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
                 柱状節理の渓谷美を間近に体感できるボートクルーズ。秋の早朝には、山々が海に浮かぶ島のように見える幻想的な国見ヶ丘の雲海が広がります。
@@ -371,7 +371,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【耶馬渓紅葉＆黒川温泉×ふるさと納税】奇岩絶景と露天風呂めぐり
+                【耶馬渓冬の温泉情緒＆黒川温泉×ふるさと納税】奇岩絶景と露天風呂めぐり
               </Link>
             </li>
   
@@ -406,7 +406,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （神話の渓谷を彩る真名井の滝と紅葉）</li>
+            （神話の渓谷を彩る真名井の滝と冬の温泉情緒）</li>
   
           </ul>
         </section>
@@ -426,7 +426,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「神話の渓谷を彩る真名井の滝と紅葉（国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「神話の渓谷を彩る真名井の滝と冬の温泉情緒（国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -555,20 +555,26 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"神話の渓谷を彩る真名井の滝と紅葉！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎"} url={"https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/"} />
+        <ShareButtons title={"神話の渓谷を彩る真名井の滝と冬の温泉情緒！国見ヶ丘雲海・天岩戸神社＆高千穂名宿×ふるさと納税厳選ガイド宮崎"} url={"https://croud-travel.pages.dev/furusato-tax-takachiho-autumn-leaves-gorge-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -579,9 +585,13 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -598,7 +608,7 @@ export default function FurusatoTakachihoAutumnLeavesGorgeStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

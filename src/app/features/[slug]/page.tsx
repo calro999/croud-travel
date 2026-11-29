@@ -694,7 +694,64 @@ export default async function MonthlyFeaturePage({
           </section>
         )}
 
-        {/* ＝＝＝＝＝ プロが教える専門ガイド ＝＝＝＝＝ */}
+        
+        {/* ＝＝＝＝＝ ふるさと納税 宿泊クーポン額面＆有効期限早見表 ＝＝＝＝＝ */}
+        <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
+          <div className="border-b border-slate-100 pb-3">
+            <span className="text-[11px] font-black text-amber-800 bg-amber-50 px-3 py-1 rounded-full border border-amber-200 uppercase tracking-wider inline-block">
+              COUPON SYSTEM GUIDE
+            </span>
+            <h2 className="text-xl sm:text-2xl font-black text-slate-900 mt-2">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面＆有効期限早見表
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs sm:text-sm text-left border-collapse border border-slate-200 min-w-[500px]">
+              <thead>
+                <tr className="bg-slate-100 text-slate-800 font-bold">
+                  <th className="border border-slate-200 p-2.5">代表的な寄付金額</th>
+                  <th className="border border-slate-200 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                  <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                  <th className="border border-slate-200 p-2.5">有効期限</th>
+                  <th className="border border-slate-200 p-2.5">予約後適用</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                <tr>
+                  <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-700" rowSpan={5}>2,000円※</td>
+                  <td className="border border-slate-200 p-2.5 text-xs text-slate-700" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-slate-200 p-2.5 font-mono">20,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-slate-200 p-2.5 font-mono">30,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-slate-200 p-2.5 font-mono">50,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+                </tr>
+                <tr>
+                  <td className="border border-slate-200 p-2.5 font-mono">100,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] text-slate-500">
+            ※控除上限額内であれば実質負担は年間計2,000円です。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外施設あり）。
+          </p>
+        </section>
+
+{/* ＝＝＝＝＝ プロが教える専門ガイド ＝＝＝＝＝ */}
         {theme.expertGuide && (
           <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
             <div className="border-b border-slate-100 pb-4 space-y-2">

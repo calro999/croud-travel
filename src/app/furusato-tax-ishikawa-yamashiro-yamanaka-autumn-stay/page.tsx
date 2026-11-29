@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の紅葉、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。',
+  title: '【12/31締切】石川・加賀温泉郷 山代温泉の総湯文化と冬景色と名湯！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の冬の温泉情緒、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。',
   keywords: ["石川", "加賀温泉郷", "11月加能ガニ", "橋立港寒魚", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/",
   },
   openGraph: {
-    title: '石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の紅葉、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。',
+    title: '【12/31締切】石川・加賀温泉郷 山代温泉の総湯文化と冬景色と名湯！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の冬の温泉情緒、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。',
     url: 'https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の紅葉、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。",
+    "headline": "石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の冬の温泉情緒、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "石川・加賀山代温泉の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月下旬〜11月下旬（山代温泉紅葉・加能ガニ初競り・寒ブリ）（薬王院温泉寺紅葉ライトアップ・鶴仙渓紅葉散策・11月加能ガニ解禁）が見頃のピークとなります。山々や渓谷・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月下旬〜11月下旬（山代温泉冬の温泉情緒・加能ガニ初競り・寒ブリ）（薬王院温泉寺冬の温泉情緒ライトアップ・鶴仙渓冬の温泉情緒散策・11月加能ガニ解禁）が見頃のピークとなります。山々や渓谷・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "石川・加賀山代温泉へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】石川・加賀温泉郷 山代温泉の総湯文化と冬景色と名湯！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の紅葉、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。
+            10月・11月の石川・加賀山代温泉特集！明治時代の総湯を復元した「古総湯」のステンドグラスと九谷焼タイルの美、薬王院温泉寺の冬の温泉情緒、ゆのくに天祥の多彩な自家源泉三湯めぐり、11月6日解禁の加能ガニ（越前・松葉ガニ）や橋立港直送の寒魚をふるさと納税トラベルで味わう贅沢プラン。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 石川・加賀山代温泉</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（山代温泉紅葉・加能ガニ初競り・寒ブリ）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（山代温泉冬の温泉情緒・加能ガニ初競り・寒ブリ）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚"} url={"https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/"} />
+        <ShareButtons title={"石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚"} url={"https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の石川・加賀山代温泉を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「石川・加賀山代温泉」は、薬王院温泉寺紅葉ライトアップ・鶴仙渓紅葉散策・11月加能ガニ解禁など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「石川・加賀山代温泉」は、薬王院温泉寺冬の温泉情緒ライトアップ・鶴仙渓冬の温泉情緒散策・11月加能ガニ解禁など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -143,7 +143,7 @@ export default function Page() {
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
               <ul className="text-sm text-stone-600 space-y-2">
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>山代温泉 古総湯・総湯（湯の曲輪のシンボル）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>薬王院温泉寺（紅葉の石段）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>薬王院温泉寺（冬の温泉情緒の石段）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>九谷焼窯跡展示館</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>魯山人寓居跡 いろは草庵</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>鶴仙渓遊歩道・あやとり橋（山中温泉隣接）</li>
@@ -315,7 +315,7 @@ export default function Page() {
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、山代温泉 古総湯・総湯（湯の曲輪のシンボル）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（解禁加能ガニ（茹で蟹など）の贅沢ランチ</li>
-                <li><span className="font-semibold text-amber-700">14:30</span> - 薬王院温泉寺（紅葉の石段）へ移動。午後の柔らかな木漏れ日の中で絶景撮影</li>
+                <li><span className="font-semibold text-amber-700">14:30</span> - 薬王院温泉寺（冬の温泉情緒の石段）へ移動。午後の柔らかな木漏れ日の中で絶景撮影</li>
                 <li><span className="font-semibold text-amber-700">16:30</span> - 厳選宿へチェックイン。名湯で旅の疲れを心地よく癒やす</li>
                 <li><span className="font-semibold text-amber-700">18:30</span> - 料理長特製の秋会席膳。地酒とともに旬の美味に舌鼓</li>
               </ul>
@@ -340,13 +340,13 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-akita-tazawako-nyuto-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 秋田・乳頭温泉郷＆田沢湖（秘湯紅葉＆きりたんぽ）特集
+              → 秋田・乳頭温泉郷＆田沢湖（秘湯冬の温泉情緒＆きりたんぽ）特集
             </Link>
             <Link href="/furusato-tax-nagano-komagane-senjojiki-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 長野・千畳敷カール＆早太郎温泉（黄金紅葉＆信州アルプス牛）特集
+              → 長野・千畳敷カール＆早太郎温泉（黄金冬の温泉情緒＆信州アルプス牛）特集
             </Link>
             <Link href="/furusato-tax-miyazaki-takachiho-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 宮崎・高千穂峡＆神話の里（真名井の滝紅葉＆高千穂牛）特集
+              → 宮崎・高千穂峡＆神話の里（真名井の滝冬の温泉情緒＆高千穂牛）特集
             </Link>
             <Link href="/furusato-tax-nara-yoshino-dorogawa-autumn-stay/" className="text-emerald-800 hover:underline">
               → 奈良・吉野＆洞川温泉（レトロ街並み＆ぼたん鍋）特集
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -517,7 +517,7 @@ export default function Page() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
                 <div className="aspect-video rounded-xl overflow-hidden bg-stone-200 border border-stone-300"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/1616/1616.jpg" alt="山代温泉　ゆのくに天祥 客室・施設イメージ" className="w-full h-full object-cover" loading="lazy" /></div>
                 <div className="md:col-span-2 space-y-2 text-xs text-stone-700 leading-relaxed">
-                  <p><strong>【宿の特徴・魅力】</strong>旅の目的に合わせて選ぶ「石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報は、周辺の観光巡りにも便利で快適な滞在環境が整った宿泊施設です。</p>
+                  <p><strong>【宿の特徴・魅力】</strong>旅の目的に合わせて選ぶ「石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報は、周辺の観光巡りにも便利で快適な滞在環境が整った宿泊施設です。</p>
                   <p><strong>【所在地・アクセス】</strong>交通案内：【車】北陸自動車道加賀IC、片山津ICより約15分【電車】JR・IRいしかわ鉄道加賀温泉駅より無料送迎 予約制</p>
                   <p><strong>【駐車場・マイカー利用】</strong>有り（詳細はプラン画面参照）</p>
                   
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"石川・加賀温泉郷 山代温泉の総湯文化と紅葉！三湯めぐり＆11月加能ガニ・橋立港寒魚"} url={"https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/"} />
+        <ShareButtons title={"石川・加賀温泉郷 山代温泉の総湯文化と冬の温泉情緒！三湯めぐり＆11月加能ガニ・橋立港寒魚"} url={"https://croud-travel.pages.dev/furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-ishikawa-yamashiro-yamanaka-autumn-stay" />
 </div>

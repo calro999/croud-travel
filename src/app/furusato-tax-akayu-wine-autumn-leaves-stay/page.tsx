@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税厳選ガイド山形',
-  description: '10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の紅葉ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。',
+  title: '【12/31締切】開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬景色と名湯！米沢牛と名湯宿×ふるさと納税厳選ガイド山形',
+  description: '10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の冬の温泉情緒ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。',
   keywords: ["2026年末・冬休み対応", "山形", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税厳選ガイド山形',
-    description: '10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の紅葉ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬景色と名湯！米沢牛と名湯宿×ふるさと納税厳選ガイド山形',
+    description: '10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の冬の温泉情緒ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形",
-    "description": "10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の紅葉ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬の温泉情緒！米沢牛と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形",
+    "description": "10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の冬の温泉情緒ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形", "item": "https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬の温泉情緒！米沢牛と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形", "item": "https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/" }
     ]
   };
 
@@ -67,13 +67,13 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               山形・赤湯温泉＆置賜盆地ワイン特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税厳選ガイド山形</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬景色と名湯！米沢牛と名湯宿×ふるさと納税厳選ガイド山形</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の紅葉ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
+              10月下旬〜11月中旬に見頃を迎える置賜盆地と「赤湯温泉（あかゆおんせん）」。烏帽子山公園の冬の温泉情緒ライトアップや十分一山からの雲海パノラマ、上杉家ゆかりの老舗旅館「御殿守」「森の湯」「丹波館」で日本三大和牛「米沢牛」すき焼きや赤湯ワイン・名物辛味噌ラーメンを堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 10月下旬〜11月中旬（烏帽子山公園紅葉＆ワイナリー収穫期）
+                <span>🗓️</span> 10月下旬〜11月中旬（烏帽子山公園冬の温泉情緒＆ワイナリー収穫期）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/"} />
+        <ShareButtons title={"開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬の温泉情緒！米沢牛と名湯宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,14 +96,14 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">上杉鷹山公も愛した名湯！赤湯ワインの故郷と最高峰「米沢牛」の贅</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            寛治7年（1093年）、源義綱が発見したと伝わる山形県南陽市の「赤湯温泉」。上杉藩の指定湯治場として栄えた歴史を誇り、温泉街のすぐ裏手にある「烏帽子山公園」は秋になると約千本のモミジやサクラが紅葉し、置賜盆地を見渡す絶景が広がります。南陽スカイパーク（十分一山）から眺める朝の雲海も秋の風物詩。赤湯は東北最古のワイナリーが点在するワインの郷でもあり、宿自慢の源泉掛け流し温泉に浸かった後は、日本三大和牛「米沢牛」のステーキや極上すき焼きを地元産赤湯ワインとともにふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
+            寛治7年（1093年）、源義綱が発見したと伝わる山形県南陽市の「赤湯温泉」。上杉藩の指定湯治場として栄えた歴史を誇り、温泉街のすぐ裏手にある「烏帽子山公園」は秋になると約千本のモミジやサクラが冬の温泉情緒し、置賜盆地を見渡す絶景が広がります。南陽スカイパーク（十分一山）から眺める朝の雲海も秋の風物詩。赤湯は東北最古のワイナリーが点在するワインの郷でもあり、宿自慢の源泉掛け流し温泉に浸かった後は、日本三大和牛「米沢牛」のステーキや極上すき焼きを地元産赤湯ワインとともにふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                烏帽子山公園の紅葉散策と十分一山（じゅうぶいちやま）の雲海</h3>
+                烏帽子山公園の冬の温泉情緒散策と十分一山（じゅうぶいちやま）の雲海</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
                 山形百名山を望む烏帽子山公園の錦秋パノラマ。早朝には置賜盆地全体を真っ白な霧が覆い尽くす幻想的な「雲海」の絶景に出会えます。
               </p>
@@ -467,7 +467,7 @@ export default function FeatureArticlePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/furusato-tax-zao-echoline-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">蔵王エコーラインの絶景ドライブ紅葉＆強酸性白濁名湯・蔵王温泉で味わう極上山形牛｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">蔵王エコーラインの絶景ドライブ冬の温泉情緒＆強酸性白濁名湯・蔵王温泉で味わう極上山形牛｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/japan-top-brand-wagyu-beef-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/"} />
+        <ShareButtons title={"開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬の温泉情緒！米沢牛と名湯宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-akayu-wine-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

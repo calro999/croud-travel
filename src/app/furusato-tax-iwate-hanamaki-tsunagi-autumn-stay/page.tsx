@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の紅葉渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる紅葉絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。',
+  title: '【12/31締切】岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる冬の温泉情緒絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。',
   keywords: ["岩手", "花巻温泉郷", "いわて牛", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/",
   },
   openGraph: {
-    title: '岩手・花巻温泉郷＆盛岡：錦秋の奥羽山脈＆名湯12湯！前沢牛・白金豚と渓谷露天風呂を巡る秋旅',
-    description: '10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる紅葉絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。',
+    title: '【12/31締切】岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる冬の温泉情緒絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。',
     url: 'https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -27,7 +27,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【岩手・花巻温泉郷＆盛岡】錦秋の奥羽山脈＆名湯12湯！前沢牛・白金豚と渓谷露天風呂を巡る秋旅",
-    "description": "10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる紅葉絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。",
+    "description": "10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる冬の温泉情緒絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "岩手・花巻温泉郷＆盛岡へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差や高原・山間部の冷え込みがあるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差や高原・山間部の冷え込みがあるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,9 +96,9 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">「岩手・花巻温泉郷＆盛岡」錦秋の奥羽山脈＆名湯12湯！前沢牛・白金豚と渓谷露天風呂を巡る秋旅</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる紅葉絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。
+            10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる冬の温泉情緒絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 岩手・花巻温泉郷＆盛岡</span>
@@ -108,14 +108,14 @@ export default function Page() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の紅葉渓谷と前沢牛・いわて牛"} url={"https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"} />
+        <ShareButtons title={"岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬の温泉情緒渓谷と前沢牛・いわて牛"} url={"https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の紅葉渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬の温泉情緒渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
@@ -142,10 +142,10 @@ export default function Page() {
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
               <ul className="text-sm text-stone-600 space-y-2">
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>花巻温泉郷・釜淵の滝（ライトアップ紅葉散策）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>花巻温泉郷・釜淵の滝（ライトアップ冬の温泉情緒散策）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>宮沢賢治記念館・童話村</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>盛岡城跡公園（石垣と紅葉の絶景）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>御所湖（岩手山を望む湖畔の紅葉）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>盛岡城跡公園（石垣と冬の温泉情緒の絶景）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>御所湖（岩手山を望む湖畔の冬の温泉情緒）</li>
               </ul>
             </div>
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
@@ -214,7 +214,7 @@ export default function Page() {
           <div className="flex flex-col md:flex-row md:items-center justify-between border-b pb-4">
             <div>
               <span className="text-xs font-bold text-amber-600 bg-amber-50 px-2.5 py-1 rounded border border-amber-200">厳選宿 2</span>
-              <h3 className="text-xl md:text-2xl font-bold text-stone-900 mt-2">花巻温泉　ホテル紅葉館</h3>
+              <h3 className="text-xl md:text-2xl font-bold text-stone-900 mt-2">花巻温泉　ホテル冬の温泉情緒館</h3>
               <p className="text-xs text-stone-500 mt-1">岩手県花巻市湯本第1地割125</p>
             </div>
             <div className="mt-3 md:mt-0 flex items-center space-x-2">
@@ -229,7 +229,7 @@ export default function Page() {
             <div className="relative h-64 rounded-lg overflow-hidden border border-stone-200 bg-stone-100">
               <img
                 src="https://img.travel.rakuten.co.jp/share/HOTEL/13483/13483.jpg"
-                alt="花巻温泉　ホテル紅葉館"
+                alt="花巻温泉　ホテル冬の温泉情緒館"
                 className="w-full h-full object-cover"
               loading="lazy" decoding="async" />
             </div>
@@ -312,7 +312,7 @@ export default function Page() {
             <div className="border-l-2 border-amber-500 pl-4 space-y-3">
               <h3 className="font-bold text-stone-900 text-base">【1日目】錦秋の絶景巡りと極上温泉チェックイン</h3>
               <ul className="text-sm text-stone-700 space-y-2">
-                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、花巻温泉郷・釜淵の滝（ライトアップ紅葉散策）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
+                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、花巻温泉郷・釜淵の滝（ライトアップ冬の温泉情緒散策）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（岩手が誇る極上ブランド牛「前沢牛」「いわて牛」、花巻名物「白金豚」、三陸直送の戻り鰹と秋刀魚など）の贅沢ランチ</li>
                 <li><span className="font-semibold text-amber-700">14:30</span> - 宮沢賢治記念館・童話村へ移動。午後の柔らかな木漏れ日の中で絶景散策・撮影</li>
                 <li><span className="font-semibold text-amber-700">16:30</span> - 厳選宿へチェックイン。名湯で旅の疲れを心地よく癒やす</li>
@@ -323,8 +323,8 @@ export default function Page() {
               <h3 className="font-bold text-stone-900 text-base">【2日目】朝の清涼な空気と名所・お土産巡り</h3>
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-emerald-700">07:30</span> - 朝風呂で爽やかな目覚め＆地場産食材が並ぶ和朝食</li>
-                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、盛岡城跡公園（石垣と紅葉の絶景）を訪問</li>
-                <li><span className="font-semibold text-emerald-700">11:30</span> - 御所湖（岩手山を望む湖畔の紅葉）にてお土産選びと散策</li>
+                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、盛岡城跡公園（石垣と冬の温泉情緒の絶景）を訪問</li>
+                <li><span className="font-semibold text-emerald-700">11:30</span> - 御所湖（岩手山を望む湖畔の冬の温泉情緒）にてお土産選びと散策</li>
                 <li><span className="font-semibold text-emerald-700">13:30</span> - 旅の締めくくりに地元の名物グルメを堪能し帰路へ</li>
               </ul>
             </div>
@@ -339,7 +339,7 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 新潟・弥彦神社もみじ谷＆岩室温泉（菊まつり＆のどぐろ）特集
+              → 新潟・弥彦神社冬景色谷＆岩室温泉（菊まつり＆のどぐろ）特集
             </Link>
             <Link href="/furusato-tax-hyogo-kobe-rokko-autumn-stay/" className="text-emerald-800 hover:underline">
               → 兵庫・神戸六甲山＆有馬温泉（金泉銀泉＆神戸牛）特集
@@ -383,7 +383,7 @@ export default function Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 「花巻温泉 佳松園」と「花巻温泉 ホテル紅葉館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。
+                A. 「花巻温泉 佳松園」と「花巻温泉 ホテル冬の温泉情緒館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。
               </p>
             </details>
           </div>
@@ -398,7 +398,7 @@ export default function Page() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/autumn-budget-iwate-morioka-station-noodle-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">盛岡駅前：秋の盛岡三大麺＆盛岡城跡紅葉！3,000円台〜泊まれる格安ホテル5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">盛岡駅前：秋の盛岡三大麺＆盛岡城跡冬の温泉情緒！3,000円台〜泊まれる格安ホテル5選</span>
             </a>
             <a href="/iwate-hanamaki-tono-ihatov-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -451,9 +451,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の紅葉渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬の温泉情緒渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の紅葉渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬の温泉情緒渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -481,7 +481,7 @@ export default function Page() {
                 <td className="p-3"><a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F13482%2F13482.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-700 font-bold underline">空室・料金</a></td>
               </tr>
               <tr className="hover:bg-amber-50/40 transition">
-                <td className="p-3 font-bold text-stone-900">2. 花巻温泉　ホテル紅葉館</td>
+                <td className="p-3 font-bold text-stone-900">2. 花巻温泉　ホテル冬の温泉情緒館</td>
                 <td className="p-3 text-stone-600">岩手県花巻市湯本第1地割125</td>
                 <td className="p-3 text-stone-600">花巻IC：右折後直進4km（5分）、JR新花巻駅・JR花巻駅：無料送迎バス20分（定時運行・完全予約制）</td>
                 <td className="p-3 text-stone-600">有り　600台　無料</td>
@@ -503,7 +503,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の紅葉渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬の温泉情緒渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -530,13 +530,13 @@ export default function Page() {
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
                   <span className="text-[11px] font-bold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-full mr-2">詳細データ #2</span>
-                  <h3 className="text-base md:text-lg font-bold text-stone-900 inline">花巻温泉　ホテル紅葉館</h3>
+                  <h3 className="text-base md:text-lg font-bold text-stone-900 inline">花巻温泉　ホテル冬の温泉情緒館</h3>
                   <span className="text-xs text-stone-400 ml-2">（はなまきおんせん　こうようかん）</span>
                 </div>
                 <span className="text-xs font-bold text-rose-700 bg-rose-50 px-3 py-1 rounded-lg border border-rose-200">参考最安料金: ¥9,900〜</span>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
-                <div className="aspect-video rounded-xl overflow-hidden bg-stone-200 border border-stone-300"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/13483/13483_w.jpg" alt="花巻温泉　ホテル紅葉館 客室・施設イメージ" className="w-full h-full object-cover" loading="lazy" /></div>
+                <div className="aspect-video rounded-xl overflow-hidden bg-stone-200 border border-stone-300"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/13483/13483_w.jpg" alt="花巻温泉　ホテル冬の温泉情緒館 客室・施設イメージ" className="w-full h-full object-cover" loading="lazy" /></div>
                 <div className="md:col-span-2 space-y-2 text-xs text-stone-700 leading-relaxed">
                   <p><strong>【宿の特徴・魅力】</strong>日本の宿アワード TOP47＆ブロンズアワード受賞！かに＆牛ステーキと天ぷら＆釜めしフェア開催中</p>
                   <p><strong>【所在地・アクセス】</strong>岩手県花巻市湯本第1地割125 ／ 最寄り駅：新花巻 ／ 交通案内：花巻IC：右折後直進4km（5分）、JR新花巻駅・JR花巻駅：無料送迎バス20分（定時運行・完全予約制）</p>
@@ -581,7 +581,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の紅葉渓谷と前沢牛・いわて牛"} url={"https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"} />
+        <ShareButtons title={"岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬の温泉情緒渓谷と前沢牛・いわて牛"} url={"https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-iwate-hanamaki-tsunagi-autumn-stay" />
 </div>

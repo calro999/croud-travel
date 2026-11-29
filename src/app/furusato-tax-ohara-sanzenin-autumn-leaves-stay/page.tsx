@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '京都大原・三千院の有清園苔庭紅葉＆寂光院もみじの階段！大原温泉宿×ふるさと納税厳選ガイド京都',
+  title: '【12/31締切】京都大原・三千院の有清園苔庭冬景色と名湯＆寂光院冬の温泉の階段！大原温泉宿×ふるさと納税厳選ガイド京都',
   description: '11月中旬〜11月下旬に見頃を迎える「京都大原・三千院（さんぜんいん）」と「寂光院」。有清園の杉苔とモミジのコントラスト、わらべ地蔵の愛らしい秋景色、名湯・大原温泉の料理宿「芹生」「大原山荘」「大原の里」で名物味噌鍋や地鶏鍋・京野菜懐石を堪能。',
-  keywords: ["京都大原", "三千院の有清園苔庭紅葉", "2026年末・冬休み対応", "京都", "温泉宿", "宿泊予約", "楽天トラベル"],
+  keywords: ["京都大原", "三千院の有清園苔庭冬の温泉情緒", "2026年末・冬休み対応", "京都", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '京都大原・三千院の有清園苔庭紅葉＆寂光院もみじの階段！大原温泉宿×ふるさと納税厳選ガイド京都',
+    title: '【12/31締切】京都大原・三千院の有清園苔庭冬景色と名湯＆寂光院冬の温泉の階段！大原温泉宿×ふるさと納税厳選ガイド京都',
     description: '11月中旬〜11月下旬に見頃を迎える「京都大原・三千院（さんぜんいん）」と「寂光院」。有清園の杉苔とモミジのコントラスト、わらべ地蔵の愛らしい秋景色、名湯・大原温泉の料理宿「芹生」「大原山荘」「大原の里」で名物味噌鍋や地鶏鍋・京野菜懐石を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "京都大原・三千院の有清園苔庭紅葉＆寂光院もみじの階段！大原温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都",
+    "headline": "京都大原・三千院の有清園苔庭冬の温泉情緒＆寂光院冬景色の階段！大原温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都",
     "description": "11月中旬〜11月下旬に見頃を迎える「京都大原・三千院（さんぜんいん）」と「寂光院」。有清園の杉苔とモミジのコントラスト、わらべ地蔵の愛らしい秋景色、名湯・大原温泉の料理宿「芹生」「大原山荘」「大原の里」で名物味噌鍋や地鶏鍋・京野菜懐石を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "京都大原・三千院の有清園苔庭紅葉＆寂光院もみじの階段！大原温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都", "item": "https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "京都大原・三千院の有清園苔庭冬の温泉情緒＆寂光院冬景色の階段！大原温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】京都", "item": "https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">京都大原・三千院名園紅葉＆大原温泉古民家宿特集</span>
+        <span className="text-stone-800 font-bold">京都大原・三千院名園冬の温泉情緒＆大原温泉古民家宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              京都大原・三千院＆寂光院紅葉特集
+              京都大原・三千院＆寂光院冬の温泉情緒特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">京都大原・三千院の有清園苔庭紅葉＆寂光院もみじの階段！大原温泉宿×ふるさと納税厳選ガイド京都</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】京都大原・三千院の有清園苔庭冬景色と名湯＆寂光院冬の温泉の階段！大原温泉宿×ふるさと納税厳選ガイド京都</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月中旬〜11月下旬に見頃を迎える「京都大原・三千院（さんぜんいん）」と「寂光院」。有清園の杉苔とモミジのコントラスト、わらべ地蔵の愛らしい秋景色、名湯・大原温泉の料理宿「芹生」「大原山荘」「大原の里」で名物味噌鍋や地鶏鍋・京野菜懐石を堪能。楽天ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 11月中旬〜11月下旬（三千院・寂光院紅葉見頃期）
+                <span>🗓️</span> 11月中旬〜11月下旬（三千院・寂光院冬の温泉情緒見頃期）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"京都大原・三千院の有清園苔庭紅葉＆寂光院もみじの階段！大原温泉宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/"} />
+        <ShareButtons title={"京都大原・三千院の有清園苔庭冬の温泉情緒＆寂光院冬景色の階段！大原温泉宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,25 +96,25 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">一面の緑苔を埋める真紅の落葉！わらべ地蔵が微笑む静寂の古都・大原</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            京都市内から少し足を延ばした比叡山麓の山里「大原」。秋の三千院では、樹齢数百年を数える杉やヒノキの木立の下、一面に広がる青苔の絨毯「有清園」に真っ赤なカエデが降り注ぎ、息をのむほど優雅な錦秋絵巻が広がります。苔の中から顔をのぞかせる愛らしい「わらべ地蔵」や、平家物語ゆかりの寂光院の石段を彩る紅葉トンネルは必見。散策の後は、肌触りのやわらかな単純温泉「大原温泉」に浸かり、100年受け継がれる秘伝の味噌を使った名物「味噌鍋」や京地鶏、朝採れ京野菜会席をふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
+            京都市内から少し足を延ばした比叡山麓の山里「大原」。秋の三千院では、樹齢数百年を数える杉やヒノキの木立の下、一面に広がる青苔の絨毯「有清園」に真っ赤なカエデが降り注ぎ、息をのむほど優雅な錦秋絵巻が広がります。苔の中から顔をのぞかせる愛らしい「わらべ地蔵」や、平家物語ゆかりの寂光院の石段を彩る冬の温泉情緒トンネルは必見。散策の後は、肌触りのやわらかな単純温泉「大原温泉」に浸かり、100年受け継がれる秘伝の味噌を使った名物「味噌鍋」や京地鶏、朝採れ京野菜会席をふるさと納税トラベルクーポンでお得に贅沢に味わいましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                三千院・有清園の苔庭紅葉とわらべ地蔵</h3>
+                三千院・有清園の苔庭冬の温泉情緒とわらべ地蔵</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                国宝・阿弥陀三尊像を安置する往生極楽院を包む紅葉。緑の苔の上に散り敷く紅葉の絨毯と、微笑むわらべ地蔵の姿は京都屈指の情緒を誇ります。
+                国宝・阿弥陀三尊像を安置する往生極楽院を包む冬の温泉情緒。緑の苔の上に散り敷く冬の温泉情緒の絨毯と、微笑むわらべ地蔵の姿は京都屈指の情緒を誇ります。
               </p>
             </div>
   
 
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">2</span>
-                平家物語ゆかりの古刹「寂光院」の紅葉石段アプローチ</h3>
+                平家物語ゆかりの古刹「寂光院」の冬の温泉情緒石段アプローチ</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                建礼門院が隠棲した寂光院。山門へと続く石段の両脇をもみじが覆い尽くし、秋の深まりとともに赤と黄のグラデーションに染まります。
+                建礼門院が隠棲した寂光院。山門へと続く石段の両脇を冬景色が覆い尽くし、秋の深まりとともに赤と黄のグラデーションに染まります。
               </p>
             </div>
   
@@ -467,19 +467,19 @@ export default function FeatureArticlePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/autumn-budget-kyoto-momiji-large-bath-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の京都×格安」紅葉狩りをお得に満喫！大浴場・サウナ付き1泊4,000円台〜のコスパ最強おすすめホテル5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の京都×格安」冬の温泉情緒狩りをお得に満喫！大浴場・サウナ付き1泊4,000円台〜のコスパ最強おすすめホテル5選</span>
             </a>
             <a href="/furusato-tax-arashiyama-hozugawa-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">名勝「嵐山・渡月橋」と保津川下り紅葉＆嵯峨野竹林の小径・嵐山温泉の湯浴みと本格京懐石｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">名勝「嵐山・渡月橋」と保津川下り冬の温泉情緒＆嵯峨野竹林の小径・嵐山温泉の湯浴みと本格京懐石｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/furusato-tax-kyoto-amanohashidate-tango-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">京都・日本三景 天橋立の松並木紅葉＆丹後！天橋立温泉の美肌湯と丹後ぐじ・寒ブリ会席｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">京都・日本三景 天橋立の松並木冬の温泉情緒＆丹後！天橋立温泉の美肌湯と丹後ぐじ・寒ブリ会席｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/furusato-tax-kyoto-kurama-kifune-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">京都・洛北 貴船神社＆鞍馬寺の紅葉トンネル！叡山電車もみじ狩りと名物川床・ぼたん鍋会席｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">京都・洛北 貴船神社＆鞍馬寺の冬の温泉情緒トンネル！叡山電車冬景色狩りと名物川床・ぼたん鍋会席｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"京都大原・三千院の有清園苔庭紅葉＆寂光院もみじの階段！大原温泉宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/"} />
+        <ShareButtons title={"京都大原・三千院の有清園苔庭冬の温泉情緒＆寂光院冬景色の階段！大原温泉宿×ふるさと納税厳選ガイド京都"} url={"https://croud-travel.pages.dev/furusato-tax-ohara-sanzenin-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

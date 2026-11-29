@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/" },
-  title: '紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿',
+  title: '【12/31締切】冬景色と名湯渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿',
   description: '日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
-  keywords: ["紅葉渓谷", "2026年最新", "定山渓", "奥日光", "京都嵐山の秋色名宿", "温泉宿", "宿泊予約"],
+  keywords: ["冬の温泉情緒渓谷", "2026年最新", "定山渓", "奥日光", "京都嵐山の秋色名宿", "温泉宿", "宿泊予約"],
   openGraph: {
-    title: '紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿',
+    title: '【12/31締切】冬景色と名湯渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿',
     description: '日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FurusatoTaxPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税完全ガイド【2026年最新】定山渓・奥日光・京都嵐山の秋色名宿",
+    "headline": "冬の温泉情緒渓谷＆錦秋の絶景露天風呂宿×ふるさと納税完全ガイド【2026年最新】定山渓・奥日光・京都嵐山の秋色名宿",
     "description": "日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FurusatoTaxPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税完全ガイド【2026年最新】定山渓・奥日光・京都嵐山の秋色名宿", "item": "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "冬の温泉情緒渓谷＆錦秋の絶景露天風呂宿×ふるさと納税完全ガイド【2026年最新】定山渓・奥日光・京都嵐山の秋色名宿", "item": "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/" }
     ]
   };
 
@@ -54,7 +54,7 @@ export default function FurusatoTaxPage() {
           <span>/</span>
           <Link href="/posts/" className="hover:text-amber-400 transition">宿泊ガイド一覧</Link>
           <span>/</span>
-          <span className="text-slate-200">紅葉渓谷・錦秋露天風呂特集</span>
+          <span className="text-slate-200">冬の温泉情緒渓谷・錦秋露天風呂特集</span>
         </div>
       </nav>
 
@@ -63,9 +63,9 @@ export default function FurusatoTaxPage() {
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <span className="inline-block px-4 py-1.5 rounded-full text-xs md:text-sm font-black bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 mb-5 shadow-lg shadow-amber-500/20">
-            紅葉渓谷・錦秋露天風呂特集
+            冬の温泉情緒渓谷・錦秋露天風呂特集
           </span>
-          <h1 className="text-2xl md:text-5xl font-black text-white leading-tight tracking-tight mb-6">紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】冬景色と名湯渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿</h1>
           <p className="text-sm md:text-lg text-slate-300 leading-relaxed font-medium">
             日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。
           </p>
@@ -83,7 +83,7 @@ export default function FurusatoTaxPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿"} url={"https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/"} />
+        <ShareButtons title={"冬の温泉情緒渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿"} url={"https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -97,7 +97,7 @@ export default function FurusatoTaxPage() {
           <div className="absolute top-0 right-0 w-64 h-64 bg-amber-500/5 rounded-full blur-3xl -z-10" />
           <h2 className="text-xl md:text-2xl font-black text-amber-400 mb-4 flex items-center gap-2"><span>燃えるような赤と黄金のパノラマ。湯けむりに包まれて愛でる秋の最高峰リトリート</span></h2>
           <p className="text-slate-300 leading-relaxed text-sm md:text-base font-normal">
-            渓谷全体が赤や黄色、橙色のグラデーションに染まる日本の秋。湯船に身を沈めながら見上げる紅葉のトンネル、水面に浮かぶもみじ葉、そして澄み渡る秋空。季節限定の絶景露天風呂は、日本人の美意識を最も刺激する極上の癒やしです。楽天ふるさと納税を活用すれば、ハイシーズンで予約困難な名門紅葉宿も最大30%オフのトラベルクーポンで控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）優雅に滞在できます。
+            渓谷全体が赤や黄色、橙色のグラデーションに染まる日本の秋。湯船に身を沈めながら見上げる冬の温泉情緒のトンネル、水面に浮かぶ冬景色葉、そして澄み渡る秋空。季節限定の絶景露天風呂は、日本人の美意識を最も刺激する極上の癒やしです。楽天ふるさと納税を活用すれば、ハイシーズンで予約困難な名門冬の温泉情緒宿も最大30%オフのトラベルクーポンで控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）優雅に滞在できます。
           </p>
         </section>
 
@@ -115,9 +115,9 @@ export default function FurusatoTaxPage() {
                   <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center font-black text-lg mb-4">
                     01
                   </div>
-                  <h3 className="font-bold text-white text-base md:text-lg mb-3">紅葉シーズン最盛期の渓谷ビュー客室や露天風呂を優先確保</h3>
+                  <h3 className="font-bold text-white text-base md:text-lg mb-3">冬の温泉情緒シーズン最盛期の渓谷ビュー客室や露天風呂を優先確保</h3>
                   <p className="text-slate-400 text-xs md:text-sm leading-relaxed">
-                    1年で最も予約が集中する10月〜11月の紅葉期。ふるさと納税クーポンなら3年間有効なため、早期予約や連泊のアップグレードにも柔軟に活用できます。
+                    1年で最も予約が集中する10月〜11月の冬の温泉情緒期。ふるさと納税クーポンなら3年間有効なため、早期予約や連泊のアップグレードにも柔軟に活用できます。
                   </p>
                 </div>
               </div>
@@ -161,9 +161,9 @@ export default function FurusatoTaxPage() {
             
                 <div key="jozankei_foliage" className="bg-slate-900/50 border border-slate-800/90 rounded-3xl p-6 md:p-8 space-y-6">
                   <div className="space-y-2">
-                    <h3 className="text-xl md:text-2xl font-black text-amber-300 flex items-center gap-2"><span>北海道札幌市ふるさと納税：定山渓温泉・豊平川の渓谷紅葉と支笏洞爺国立公園の森宿</span></h3>
+                    <h3 className="text-xl md:text-2xl font-black text-amber-300 flex items-center gap-2"><span>北海道札幌市ふるさと納税：定山渓温泉・豊平川の渓谷冬の温泉情緒と支笏洞爺国立公園の森宿</span></h3>
                     <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-                      「札幌の奥座敷」定山渓。豊平峡ダム周辺の燃えるような紅葉パノラマと、ナトリウム塩化物泉の温まりの湯。北海道の豊かな大地の恵みを取り入れた贅沢な会席料理を楽しめます。
+                      「札幌の奥座敷」定山渓。豊平峡ダム周辺の燃えるような冬の温泉情緒パノラマと、ナトリウム塩化物泉の温まりの湯。北海道の豊かな大地の恵みを取り入れた贅沢な会席料理を楽しめます。
                     </p>
                   </div>
 
@@ -326,7 +326,7 @@ export default function FurusatoTaxPage() {
                   <div className="space-y-2">
                     <h3 className="text-xl md:text-2xl font-black text-amber-300 flex items-center gap-2"><span>栃木県日光市ふるさと納税：奥日光中禅寺湖・男体山を映す錦秋の湖畔と乳白色硫黄泉</span></h3>
                     <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-                      標高1,200mを超える高冷地・奥日光。いろは坂の絶景ドライブを経てたどり着く中禅寺湖畔では、カエデやナナカマドの鮮やかな紅葉と、美肌効果抜群のにごり湯硫黄泉が旅人を癒やします。
+                      標高1,200mを超える高冷地・奥日光。いろは坂の絶景ドライブを経てたどり着く中禅寺湖畔では、カエデやナナカマドの鮮やかな冬の温泉情緒と、美肌効果抜群のにごり湯硫黄泉が旅人を癒やします。
                     </p>
                   </div>
 
@@ -487,9 +487,9 @@ export default function FurusatoTaxPage() {
               
                 <div key="arashiyama_foliage" className="bg-slate-900/50 border border-slate-800/90 rounded-3xl p-6 md:p-8 space-y-6">
                   <div className="space-y-2">
-                    <h3 className="text-xl md:text-2xl font-black text-amber-300 flex items-center gap-2"><span>京都府京都市ふるさと納税：京都嵐山・渡月橋と保津川渓谷の紅葉絵巻に抱かれる老舗料理旅館</span></h3>
+                    <h3 className="text-xl md:text-2xl font-black text-amber-300 flex items-center gap-2"><span>京都府京都市ふるさと納税：京都嵐山・渡月橋と保津川渓谷の冬の温泉情緒絵巻に抱かれる老舗料理旅館</span></h3>
                     <p className="text-slate-300 text-xs md:text-sm leading-relaxed">
-                      平安の貴族たちが愛した嵐山の紅葉。嵐峡の山肌が茜色に染まる絶景を望みながら、繊細な京料理と嵐山温泉の肌に優しい湯を味わう、日本最高峰の雅な秋ステイです。
+                      平安の貴族たちが愛した嵐山の冬の温泉情緒。嵐峡の山肌が茜色に染まる絶景を望みながら、繊細な京料理と嵐山温泉の肌に優しい湯を味わう、日本最高峰の雅な秋ステイです。
                     </p>
                   </div>
 
@@ -796,7 +796,7 @@ export default function FurusatoTaxPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/furusato-tax-kawayu-akan-mashu-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">阿寒摩周の秋霧と屈斜路湖の紅葉！川湯温泉の強酸性硫黄泉・秋サケ・イクラ＆北海道和牛を味わう道東旅</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">阿寒摩周の秋霧と屈斜路湖の冬の温泉情緒！川湯温泉の強酸性硫黄泉・秋サケ・イクラ＆北海道和牛を味わう道東旅</span>
             </a>
             <a href="/hokkaido-family-trip-zoo-nature-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -845,20 +845,26 @@ export default function FurusatoTaxPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"紅葉渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿"} url={"https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/"} />
+        <ShareButtons title={"冬の温泉情緒渓谷＆錦秋の絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の秋色名宿"} url={"https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -869,9 +875,13 @@ export default function FurusatoTaxPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -888,7 +898,7 @@ export default function FurusatoTaxPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

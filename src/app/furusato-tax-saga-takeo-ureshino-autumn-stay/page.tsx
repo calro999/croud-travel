@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '佐賀・武雄＆嬉野温泉！御船山楽園の紅葉ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の紅葉ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。',
+  title: '【12/31締切】佐賀・武雄＆嬉野温泉！御船山楽園の冬のライトアップと雪見風呂と美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の冬の温泉情緒ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。',
   keywords: ["佐賀", "武雄", "佐賀牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/",
   },
   openGraph: {
-    title: '佐賀・武雄＆嬉野温泉：御船山楽園の紅葉まつり＆日本三大美肌の湯！佐賀牛・温泉湯どうふと名宿特集',
-    description: '10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の紅葉ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。',
+    title: '【12/31締切】佐賀・武雄＆嬉野温泉！御船山楽園の冬のライトアップと雪見風呂と美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の冬の温泉情緒ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。',
     url: 'https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【佐賀・武雄＆嬉野温泉】御船山楽園の紅葉まつり＆日本三大美肌の湯！佐賀牛・温泉湯どうふと名宿特集",
-    "description": "10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の紅葉ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。",
+    "headline": "【佐賀・武雄＆嬉野温泉】御船山楽園の冬の温泉情緒まつり＆日本三大美肌の湯！佐賀牛・温泉湯どうふと名宿特集",
+    "description": "10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の冬の温泉情緒ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "佐賀・武雄＆嬉野温泉の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年11月上旬〜11月下旬（御船山楽園の秋の紅葉まつり・庭園ライトアップと日本三大美肌の湯）が見頃のピークとなります。山々や高原・歴史ある町並みの鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年11月上旬〜11月下旬（御船山楽園の秋の冬の温泉情緒まつり・庭園ライトアップと日本三大美肌の湯）が見頃のピークとなります。山々や高原・歴史ある町並みの鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "佐賀・武雄＆嬉野温泉へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差や高原・山間部の冷え込みがあるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差や高原・山間部の冷え込みがあるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,9 +96,9 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">「佐賀・武雄＆嬉野温泉」御船山楽園の紅葉まつり＆日本三大美肌の湯！佐賀牛・温泉湯どうふと名宿特集</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】佐賀・武雄＆嬉野温泉！御船山楽園の冬のライトアップと雪見風呂と美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の紅葉ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。
+            10月・11月の佐賀・武雄温泉＆嬉野温泉を特集。御船山楽園の壮大な秋の冬の温泉情緒ライトアップ、とろとろ美肌の湯、名物温泉湯どうふや極上佐賀牛を堪能できる厳選3宿とふるさと納税トラベルクーポンの賢い活用法を徹底解説。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 佐賀・武雄＆嬉野温泉</span>
@@ -108,20 +108,20 @@ export default function Page() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"佐賀・武雄＆嬉野温泉！御船山楽園の紅葉ライトアップと美肌の湯・佐賀牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/"} />
+        <ShareButtons title={"佐賀・武雄＆嬉野温泉！御船山楽園の冬の温泉情緒ライトアップと美肌の湯・佐賀牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"佐賀・武雄＆嬉野温泉！御船山楽園の紅葉ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"佐賀・武雄＆嬉野温泉！御船山楽園の冬の温泉情緒ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の佐賀・武雄＆嬉野温泉を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「佐賀・武雄＆嬉野温泉」は、御船山楽園の秋の紅葉まつり・庭園ライトアップと日本三大美肌の湯など、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
+            秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「佐賀・武雄＆嬉野温泉」は、御船山楽園の秋の冬の温泉情緒まつり・庭園ライトアップと日本三大美肌の湯など、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -142,10 +142,10 @@ export default function Page() {
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
               <ul className="text-sm text-stone-600 space-y-2">
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>御船山楽園（約50万平米の壮大な紅葉ライトアップ）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>御船山楽園（約50万平米の壮大な冬の温泉情緒ライトアップ）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>武雄温泉楼門（辰野金吾設計の国指定重要文化財）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>嬉野温泉本通り・足湯めぐり</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>轟の滝公園（渓流と紅葉のコラボレーション）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>轟の滝公園（渓流と冬の温泉情緒のコラボレーション）</li>
               </ul>
             </div>
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
@@ -312,7 +312,7 @@ export default function Page() {
             <div className="border-l-2 border-amber-500 pl-4 space-y-3">
               <h3 className="font-bold text-stone-900 text-base">【1日目】錦秋の絶景巡りと極上温泉チェックイン</h3>
               <ul className="text-sm text-stone-700 space-y-2">
-                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、御船山楽園（約50万平米の壮大な紅葉ライトアップ）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
+                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、御船山楽園（約50万平米の壮大な冬の温泉情緒ライトアップ）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（名物など）の贅沢ランチ</li>
                 <li><span className="font-semibold text-amber-700">14:30</span> - 武雄温泉楼門（辰野金吾設計の国指定重要文化財）へ移動。午後の柔らかな木漏れ日の中で絶景散策・撮影</li>
                 <li><span className="font-semibold text-amber-700">16:30</span> - 厳選宿へチェックイン。名湯で旅の疲れを心地よく癒やす</li>
@@ -324,7 +324,7 @@ export default function Page() {
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-emerald-700">07:30</span> - 朝風呂で爽やかな目覚め＆地場産食材が並ぶ和朝食</li>
                 <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、嬉野温泉本通り・足湯めぐりを訪問</li>
-                <li><span className="font-semibold text-emerald-700">11:30</span> - 轟の滝公園（渓流と紅葉のコラボレーション）にてお土産選びと散策</li>
+                <li><span className="font-semibold text-emerald-700">11:30</span> - 轟の滝公園（渓流と冬の温泉情緒のコラボレーション）にてお土産選びと散策</li>
                 <li><span className="font-semibold text-emerald-700">13:30</span> - 旅の締めくくりに地元の名物グルメを堪能し帰路へ</li>
               </ul>
             </div>
@@ -339,7 +339,7 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-niigata-yahiko-iwamuro-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 新潟・弥彦神社もみじ谷＆岩室温泉（菊まつり＆のどぐろ）特集
+              → 新潟・弥彦神社冬景色谷＆岩室温泉（菊まつり＆のどぐろ）特集
             </Link>
             <Link href="/furusato-tax-hyogo-kobe-rokko-autumn-stay/" className="text-emerald-800 hover:underline">
               → 兵庫・神戸六甲山＆有馬温泉（金泉銀泉＆神戸牛）特集
@@ -451,9 +451,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">佐賀・武雄＆嬉野温泉！御船山楽園の紅葉ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">佐賀・武雄＆嬉野温泉！御船山楽園の冬の温泉情緒ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「佐賀・武雄＆嬉野温泉！御船山楽園の紅葉ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「佐賀・武雄＆嬉野温泉！御船山楽園の冬の温泉情緒ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -503,7 +503,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「佐賀・武雄＆嬉野温泉！御船山楽園の紅葉ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「佐賀・武雄＆嬉野温泉！御船山楽園の冬の温泉情緒ライトアップと美肌の湯・佐賀牛会席｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -581,7 +581,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"佐賀・武雄＆嬉野温泉！御船山楽園の紅葉ライトアップと美肌の湯・佐賀牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/"} />
+        <ShareButtons title={"佐賀・武雄＆嬉野温泉！御船山楽園の冬の温泉情緒ライトアップと美肌の湯・佐賀牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-saga-takeo-ureshino-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-saga-takeo-ureshino-autumn-stay" />
 </div>

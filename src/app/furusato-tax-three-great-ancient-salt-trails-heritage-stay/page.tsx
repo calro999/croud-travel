@@ -8,12 +8,12 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉',
+  title: '【12/31締切】日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉',
   description: '海のない信州へと命の塩と海産物を運んだ険しくも美しい祈りと生活の道「日本三大塩の道」（新潟糸魚川〜長野松本・千国街道、愛知岡崎〜長野塩尻・三州街道、静岡相良〜長野茅野・秋葉街道）。石畳や杉木立の古道トレッキング、名湯白馬温泉や昼神温泉、炉端会席。',
   keywords: ["日本三大塩の道", "山の幸美食宿×ふるさと納税", "2026年最新", "千国", "三州", "秋葉", "温泉宿"],
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-ancient-salt-trails-heritage-stay/' },
   openGraph: {
-    title: '日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉',
+    title: '【12/31締切】日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉',
     description: '海のない信州へと命の塩と海産物を運んだ険しくも美しい祈りと生活の道「日本三大塩の道」（新潟糸魚川〜長野松本・千国街道、愛知岡崎〜長野塩尻・三州街道、静岡相良〜長野茅野・秋葉街道）。石畳や杉木立の古道トレッキング、名湯白馬温泉や昼神温泉、炉端会席。楽天ふるさと納税トラベルクーポンで実質2,000円負担で巡る歴史ロマン宿泊ガイド。',
     url: baseUrl + '/furusato-tax-three-great-ancient-salt-trails-heritage-stay',
     siteName: '旅宿クラウド',
@@ -71,7 +71,7 @@ export default function FurusatoRound64ArticlePage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             日本三大塩の道・歴史古道と名湯ステイ特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉</h1>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             山国・信州に暮らす人々にとって、塩は生命を維持するために何としても手に入れなければならない最も尊い宝でした。日本海や太平洋の塩田で焚かれた塩を、歩荷（ぼっか）や牛馬の背に揺られて険しい峠を越えて運んだ歴史古道、それが「塩の道」です。「敵に塩を送る」の故事でも名高い日本海糸魚川から北アルプス山麓を縫って松本へと至る千国街道（ちくにかいどう）。三河湾の塩を信州伊那谷へと運び中馬（ちゅうま）が行き交った三州街道（足助街道）。そして遠州灘の塩とともに火防の神・秋葉神社への信仰者が踏み固めた秋葉街道。杉木立の石畳、今も残る常夜灯や道祖神、そして峠の茶屋跡。自らの足で古道を歩き、先人たちの過酷な歩みに思いを馳せた後は、沿線に湧き出る美肌の名湯に浸かり、日本海の海の幸と信州の山の幸が出会う郷土料理を味わうひととき。楽天ふるさと納税トラベルクーポンを活用して、深い歴史ロマンと大自然に抱かれる心豊かな古道温泉旅へ出かけましょう。
           </p>
@@ -115,7 +115,7 @@ export default function FurusatoRound64ArticlePage() {
                 <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">北アルプスの絶景パノラマと石畳の古道が織りなす癒やしのウォーキング</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                日本三大塩の道のルートは、日本の屋根・北アルプスや南アルプスの大自然と見事に調和しています。千国街道の白馬山麓では、残雪輝く北アルプスの三山を正面に仰ぎながら清らかな雪解け水の小川沿いをトレッキング。三州街道では香嵐渓の紅葉や伊那谷ののどかな田園風景を抜け、秋葉街道では中央構造線の壮大な谷間を進みます。歴史のロマンに浸りながら歩くことで、心肺機能が高まり心地よい疲労感とともに頭がすっきりとリフレッシュされます。
+                日本三大塩の道のルートは、日本の屋根・北アルプスや南アルプスの大自然と見事に調和しています。千国街道の白馬山麓では、残雪輝く北アルプスの三山を正面に仰ぎながら清らかな雪解け水の小川沿いをトレッキング。三州街道では香嵐渓の冬の温泉情緒や伊那谷ののどかな田園風景を抜け、秋葉街道では中央構造線の壮大な谷間を進みます。歴史のロマンに浸りながら歩くことで、心肺機能が高まり心地よい疲労感とともに頭がすっきりとリフレッシュされます。
               </p>
             </div>
     
@@ -211,25 +211,55 @@ export default function FurusatoRound64ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <p className="text-xs text-slate-500 mt-1">
+            ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+          </p>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse border border-slate-200 min-w-[500px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2">代表的な寄付金額</th>
+                <th className="border border-slate-200 p-2">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2">実質自己負担</th>
+                <th className="border border-slate-200 p-2">有効期限</th>
+                <th className="border border-slate-200 p-2">予約後適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">10,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">3,000円分</td>
+                <td className="border border-slate-200 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                <td className="border border-slate-200 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                <td className="border border-slate-200 p-2 font-bold text-emerald-800" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">20,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">6,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">30,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">9,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">50,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">15,000円分</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 p-2 font-mono">100,000円</td>
+                <td className="border border-slate-200 p-2 font-mono font-bold text-teal-900">30,000円分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-500">※上限内なら自己負担は年間計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     
@@ -530,7 +560,7 @@ export default function FurusatoRound64ArticlePage() {
             </a>
             <a href="/furusato-tax-hirosaki-castle-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">弘前城の天守と水鏡紅葉＆弘前城菊と紅葉まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">弘前城の天守と水鏡冬の温泉情緒＆弘前城菊と冬の温泉情緒まつり！津軽名湯ホテル×ふるさと納税厳選ガイド青森</span>
             </a>
             <a href="/traditional-aomori-nebuta-craft-onsen-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>

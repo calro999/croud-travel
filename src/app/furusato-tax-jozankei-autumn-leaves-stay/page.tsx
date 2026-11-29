@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '札幌の奥座敷・定山渓温泉の錦秋渓谷紅葉！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道',
+  title: '【12/31締切】札幌の奥座敷・定山渓温泉の錦秋渓谷冬景色と名湯！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道',
   description: '10月上旬〜10月下旬に見頃を迎える北海道屈指の冬の観光名所「定山渓温泉」と「豊平峡ダム」。二見吊橋から望む渓谷美と定山渓ネイチャールミナリエ、名宿「ぬくもりの宿 ふる川」「章月グランドホテル」「翠蝶館」で道産ブランド牛や秋鮭・いくらを堪能。楽天ふるさと納税で実質2,000円で泊まる極上の秋旅ガイド。',
   keywords: ["札幌の奥座敷", "二見吊橋と名湯宿×ふるさと納税", "2026年末・冬休み対応", "北海道", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '札幌の奥座敷・定山渓温泉の錦秋渓谷紅葉！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道',
+    title: '【12/31締切】札幌の奥座敷・定山渓温泉の錦秋渓谷冬景色と名湯！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道',
     description: '10月上旬〜10月下旬に見頃を迎える北海道屈指の冬の観光名所「定山渓温泉」と「豊平峡ダム」。二見吊橋から望む渓谷美と定山渓ネイチャールミナリエ、名宿「ぬくもりの宿 ふる川」「章月グランドホテル」「翠蝶館」で道産ブランド牛や秋鮭・いくらを堪能。楽天ふるさと納税で実質2,000円で泊まる極上の秋旅ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "札幌の奥座敷・定山渓温泉の錦秋渓谷紅葉！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】北海道",
+    "headline": "札幌の奥座敷・定山渓温泉の錦秋渓谷冬の温泉情緒！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】北海道",
     "description": "10月上旬〜10月下旬に見頃を迎える北海道屈指の冬の観光名所「定山渓温泉」と「豊平峡ダム」。二見吊橋から望む渓谷美と定山渓ネイチャールミナリエ、名宿「ぬくもりの宿 ふる川」「章月グランドホテル」「翠蝶館」で道産ブランド牛や秋鮭・いくらを堪能。楽天ふるさと納税で実質2,000円で泊まる極上の秋旅ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "札幌の奥座敷・定山渓温泉の錦秋渓谷紅葉！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】北海道", "item": "https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "札幌の奥座敷・定山渓温泉の錦秋渓谷冬の温泉情緒！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】北海道", "item": "https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">札幌の奥座敷・定山渓温泉 錦秋紅葉めぐり＆名湯宿特集</span>
+        <span className="text-stone-800 font-bold">札幌の奥座敷・定山渓温泉 錦秋冬の温泉情緒めぐり＆名湯宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              北海道・定山渓温泉 錦秋紅葉散策特集
+              北海道・定山渓温泉 錦秋冬の温泉情緒散策特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">札幌の奥座敷・定山渓温泉の錦秋渓谷紅葉！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】札幌の奥座敷・定山渓温泉の錦秋渓谷冬景色と名湯！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月上旬〜10月下旬に見頃を迎える北海道屈指の冬の観光名所「定山渓温泉」と「豊平峡ダム」。二見吊橋から望む渓谷美と定山渓ネイチャールミナリエ、名宿「ぬくもりの宿 ふる川」「章月グランドホテル」「翠蝶館」で道産ブランド牛や秋鮭・いくらを堪能。楽天ふるさと納税で実質2,000円で泊まる極上の秋旅ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 10月上旬〜10月下旬（紅葉・豊平峡ダム観光ピーク期）
+                <span>🗓️</span> 10月上旬〜10月下旬（冬の温泉情緒・豊平峡ダム観光ピーク期）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -95,7 +95,7 @@ export default function FeatureArticlePage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"札幌の奥座敷・定山渓温泉の錦秋渓谷紅葉！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道"} url={"https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/"} />
+        <ShareButtons title={"札幌の奥座敷・定山渓温泉の錦秋渓谷冬の温泉情緒！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道"} url={"https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -105,25 +105,25 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">札幌市中心部から1時間！黄金色に染まる渓谷美と名湯・定山渓温泉</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            北海道・札幌の奥座敷として古くから親しまれる定山渓温泉。10月上旬から下旬にかけて、豊平川沿いの渓谷や断崖絶壁が赤や黄色のグラデーションに染まりあがり、道内屈指の紅葉パノラマが広がります。名所「二見吊橋」からの渓谷美や、紅葉シャトルバスで向かう「豊平峡ダム」のダイナミックな景観は必見。散策の後は、伝統ある名湯で心身を温め、北海道の秋の味覚（秋鮭、いくら、白老牛、蝦夷アワビなど）を贅沢に味わうひとときを、楽天ふるさと納税トラベルクーポンでお得に満喫しましょう。
+            北海道・札幌の奥座敷として古くから親しまれる定山渓温泉。10月上旬から下旬にかけて、豊平川沿いの渓谷や断崖絶壁が赤や黄色のグラデーションに染まりあがり、道内屈指の冬の温泉情緒パノラマが広がります。名所「二見吊橋」からの渓谷美や、冬の温泉情緒シャトルバスで向かう「豊平峡ダム」のダイナミックな景観は必見。散策の後は、伝統ある名湯で心身を温め、北海道の秋の味覚（秋鮭、いくら、白老牛、蝦夷アワビなど）を贅沢に味わうひとときを、楽天ふるさと納税トラベルクーポンでお得に満喫しましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                二見吊橋＆かっぱ淵から望む絶景紅葉渓谷</h3>
+                二見吊橋＆かっぱ淵から望む絶景冬の温泉情緒渓谷</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                豊平川にかかる赤い吊り橋「二見吊橋」から見下ろす二見岩や、澄んだ清流に映る紅葉のグラデーションは定山渓のシンボル。散策路も整備され気軽に紅葉ハイキングが楽しめます。
+                豊平川にかかる赤い吊り橋「二見吊橋」から見下ろす二見岩や、澄んだ清流に映る冬の温泉情緒のグラデーションは定山渓のシンボル。散策路も整備され気軽に冬の温泉情緒ハイキングが楽しめます。
               </p>
             </div>
   
 
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">2</span>
-                豊平峡ダムのダイナミックな放流と岩壁紅葉</h3>
+                豊平峡ダムのダイナミックな放流と岩壁冬の温泉情緒</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                電気バスで向かう「豊平峡（ほうへいきょう）ダム」。巨大なアーチ式コンクリートダムと千丈岩の切り立った岩肌を覆う紅葉の壮大なコントラストは圧巻です。
+                電気バスで向かう「豊平峡（ほうへいきょう）ダム」。巨大なアーチ式コンクリートダムと千丈岩の切り立った岩肌を覆う冬の温泉情緒の壮大なコントラストは圧巻です。
               </p>
             </div>
   
@@ -476,7 +476,7 @@ export default function FeatureArticlePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/autumn-budget-hokkaido-sapporo-gourmet-large-bath-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">秋の札幌×格安：紅葉散策とすすきのグルメ！大浴場付き1泊3,000円台〜のコスパ最強おすすめホテル5選「2026最新」</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">秋の札幌×格安：冬の温泉情緒散策とすすきのグルメ！大浴場付き1泊3,000円台〜のコスパ最強おすすめホテル5選「2026最新」</span>
             </a>
             <a href="/furusato-tax-noboribetsu-onsen-buffet-gourmet-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -521,20 +521,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"札幌の奥座敷・定山渓温泉の錦秋渓谷紅葉！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道"} url={"https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/"} />
+        <ShareButtons title={"札幌の奥座敷・定山渓温泉の錦秋渓谷冬の温泉情緒！豊平峡ダム＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道"} url={"https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -545,9 +551,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -564,7 +574,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

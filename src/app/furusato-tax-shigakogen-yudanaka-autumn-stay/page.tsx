@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '志賀高原横手山のパノラマ紅葉＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】志賀高原横手山のパノラマ冬景色と名湯＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月上旬〜10月下旬に白樺とダケカンバが黄金に輝く志賀高原・横手山。レトロな石畳が続く湯田中渋温泉郷の老舗宿で、外湯めぐりと旬の信州りんご・信州プレミアム牛をふるさと納税で楽しむ秋の信濃路。',
-  keywords: ["志賀高原横手山のパノラマ紅葉", "石畳の風情漂う湯田中渋温泉郷", "信州りんご", "信州牛ステイ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
+  keywords: ["志賀高原横手山のパノラマ冬の温泉情緒", "石畳の風情漂う湯田中渋温泉郷", "信州りんご", "信州牛ステイ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/",
   },
   openGraph: {
-    title: '志賀高原横手山のパノラマ紅葉＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】志賀高原横手山のパノラマ冬景色と名湯＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月上旬〜10月下旬に白樺とダケカンバが黄金に輝く志賀高原・横手山。レトロな石畳が続く湯田中渋温泉郷の老舗宿で、外湯めぐりと旬の信州りんご・信州プレミアム牛をふるさと納税で楽しむ秋の信濃路。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "志賀高原横手山のパノラマ紅葉＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "志賀高原横手山のパノラマ冬の温泉情緒＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月上旬〜10月下旬に白樺とダケカンバが黄金に輝く志賀高原・横手山。レトロな石畳が続く湯田中渋温泉郷の老舗宿で、外湯めぐりと旬の信州りんご・信州プレミアム牛をふるさと納税で楽しむ秋の信濃路。",
     "author": {
       "@type": "Organization",
@@ -102,7 +102,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">志賀高原横手山のパノラマ紅葉＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】志賀高原横手山のパノラマ冬景色と名湯＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             標高2,000mから見渡す黄金の志賀高原。レトロな湯煙の街・湯田中渋温泉郷で信州の秋の味覚に浸る贅沢ステイ。
           </p>
@@ -114,14 +114,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"志賀高原横手山のパノラマ紅葉＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/"} />
+        <ShareButtons title={"志賀高原横手山のパノラマ冬の温泉情緒＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"志賀高原横手山のパノラマ紅葉＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"志賀高原横手山のパノラマ冬の温泉情緒＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
@@ -210,7 +210,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                駅近でありながら本格的な源泉かけ流し温泉を堪能。志賀高原へのアクセス拠点としても抜群で、アクティブな紅葉ドライブに最適。
+                駅近でありながら本格的な源泉かけ流し温泉を堪能。志賀高原へのアクセス拠点としても抜群で、アクティブな冬の温泉情緒ドライブに最適。
               </p>
             </div>
           </div>
@@ -514,20 +514,26 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"志賀高原横手山のパノラマ紅葉＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/"} />
+        <ShareButtons title={"志賀高原横手山のパノラマ冬の温泉情緒＆石畳の風情漂う湯田中渋温泉郷・信州りんご＆信州牛ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-shigakogen-yudanaka-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -538,9 +544,13 @@ export default function Page() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -557,7 +567,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

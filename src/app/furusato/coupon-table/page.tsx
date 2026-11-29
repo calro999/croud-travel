@@ -230,7 +230,7 @@ export default function CouponTablePage() {
                   </td>
                   <td className="py-3.5 px-3 whitespace-nowrap">
                     <span className="text-slate-800 font-medium">寄付翌日〜約3年間</span>
-                    <span className="block text-[10px] text-slate-500">（翌々年同月末まで）</span>
+                    <span className="block text-[10px] text-slate-500">（利用開始日（原則寄付日の翌々日）から3年間）</span>
                   </td>
                   <td className="py-3.5 px-3 whitespace-nowrap">
                     <span className="text-emerald-700 font-bold">原則なし</span>
@@ -295,7 +295,7 @@ export default function CouponTablePage() {
                 <td className="border border-slate-200 p-3 font-bold text-teal-900 bg-slate-50/50">
                   楽天トラベル<br/><span className="text-[10px] font-normal text-slate-500">ふるさと納税クーポン</span>
                 </td>
-                <td className="border border-slate-200 p-3 font-semibold text-slate-900">最大約3年間<br/><span className="text-[10px] font-normal text-slate-500">寄付翌々年同月末まで</span></td>
+                <td className="border border-slate-200 p-3 font-semibold text-slate-900">最大約3年間<br/><span className="text-[10px] font-normal text-slate-500">寄付利用開始日（原則寄付日の翌々日）から3年間</span></td>
                 <td className="border border-slate-200 p-3 font-bold text-emerald-800 bg-emerald-50/50">◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">チェックイン前日まで</span></td>
                 <td className="border border-slate-200 p-3 font-mono text-slate-700">翌日〜数日</td>
                 <td className="border border-slate-200 p-3 text-slate-700 text-xs">対象宿数国内最大級。部屋を先に確保して後からクーポンを充当できるため年末駆け込みに最も安全。</td>
@@ -416,7 +416,7 @@ export default function CouponTablePage() {
               <span>年末に寄付した旅行クーポンは、いつ使えますか？</span>
             </h4>
             <p className="text-xs text-slate-700 leading-relaxed pl-5">
-              寄付完了後、通常翌日〜数日以内にお手持ちの楽天会員アカウントへ宿泊クーポンが自動付与されます。有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」あるため、年末に寄付して翌年のゴールデンウィークや夏休み、あるいは翌々年の旅行までじっくり使うことができます。
+              寄付完了後、通常翌日〜数日以内にお手持ちの楽天会員アカウントへ宿泊クーポンが自動付与されます。有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」あるため、年末に寄付して翌年のゴールデンウィークや夏休み、あるいは翌々年の旅行までじっくり使うことができます。
             </p>
           </div>
 

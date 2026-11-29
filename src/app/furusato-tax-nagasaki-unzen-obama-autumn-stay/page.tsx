@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳紅葉ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。',
+  title: '【12/31締切】長崎・雲仙地獄の冬景色と名湯とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳冬の温泉情緒ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。',
   keywords: ["長崎", "長崎和牛", "秋島原グルメ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/",
   },
   openGraph: {
-    title: '長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳紅葉ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。',
+    title: '【12/31締切】長崎・雲仙地獄の冬景色と名湯とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳冬の温泉情緒ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳紅葉ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。",
+    "headline": "長崎・雲仙地獄の冬の温泉情緒とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳冬の温泉情緒ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "長崎・雲仙＆島原半島の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月下旬〜11月中旬（仁田峠紅葉・雲仙山麓グラデーション・秋の味覚）（仁田峠・雲仙ロープウェイ紅葉・雲仙地獄ナイトウォーク・普賢岳眺望）が見頃のピークとなります。山々や高原・湖畔の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月下旬〜11月中旬（仁田峠冬の温泉情緒・雲仙山麓グラデーション・秋の味覚）（仁田峠・雲仙ロープウェイ冬の温泉情緒・雲仙地獄ナイトウォーク・普賢岳眺望）が見頃のピークとなります。山々や高原・湖畔の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "長崎・雲仙＆島原半島へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】長崎・雲仙地獄の冬景色と名湯とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳紅葉ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。
+            10月・11月の長崎・雲仙＆島原特集！国の名勝・雲仙地獄から立ち上る噴気と仁田峠の鮮やかな普賢岳冬の温泉情緒ロープウェイ、日本屈指の歴史を誇るクラシックリゾートホテルと乳白色の濃厚硫黄泉、長崎和牛ステーキや島原の秋の味覚をふるさと納税トラベルで堪能する贅沢旅。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 長崎・雲仙＆島原半島</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月中旬（仁田峠紅葉・雲仙山麓グラデーション・秋の味覚）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月中旬（仁田峠冬の温泉情緒・雲仙山麓グラデーション・秋の味覚）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ"} url={"https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/"} />
+        <ShareButtons title={"長崎・雲仙地獄の冬の温泉情緒とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ"} url={"https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"長崎・雲仙地獄の冬の温泉情緒とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の長崎・雲仙＆島原半島を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「長崎・雲仙＆島原半島」は、仁田峠・雲仙ロープウェイ紅葉・雲仙地獄ナイトウォーク・普賢岳眺望など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「長崎・雲仙＆島原半島」は、仁田峠・雲仙ロープウェイ冬の温泉情緒・雲仙地獄ナイトウォーク・普賢岳眺望など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -144,7 +144,7 @@ export default function Page() {
               <ul className="text-sm text-stone-600 space-y-2">
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>雲仙地獄（大叫喚地獄・お糸地獄）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>仁田峠展望台（雲仙ロープウェイ）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>島原城（紅葉と歴史遺産）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>島原城（冬の温泉情緒と歴史遺産）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>湧水庭園 四明荘</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>小浜温泉足湯ほっとふっと105</li>
               </ul>
@@ -324,7 +324,7 @@ export default function Page() {
               <h3 className="font-bold text-stone-900 text-base">【2日目】朝の清涼な空気と名所・お土産巡り</h3>
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-emerald-700">07:30</span> - 朝風呂で爽やかな目覚め＆地場産食材が並ぶ和朝食</li>
-                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、島原城（紅葉と歴史遺産）を訪問</li>
+                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、島原城（冬の温泉情緒と歴史遺産）を訪問</li>
                 <li><span className="font-semibold text-emerald-700">11:30</span> - 湧水庭園 四明荘にてお土産選びと散策</li>
                 <li><span className="font-semibold text-emerald-700">13:30</span> - 旅の締めくくりに地元の名物グルメを堪能し帰路へ</li>
               </ul>
@@ -340,7 +340,7 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 福島・裏磐梯五色沼＆桧原湖（五色沼紅葉＆会津牛）特集
+              → 福島・裏磐梯五色沼＆桧原湖（五色沼冬の温泉情緒＆会津牛）特集
             </Link>
             <Link href="/furusato-tax-saga-ureshino-takeo-autumn-stay/" className="text-emerald-800 hover:underline">
               → 佐賀・嬉野温泉＆武雄温泉（美肌の湯＆佐賀牛）特集
@@ -407,7 +407,7 @@ export default function Page() {
             </a>
             <a href="/autumn-budget-ibaraki-mito-kairakuen-momiji-ankou-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">水戸：偕楽園もみじ谷ライトアップと旬のあんこう鍋！2,000円台〜格安ホテル5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">水戸：偕楽園冬景色谷ライトアップと旬のあんこう鍋！2,000円台〜格安ホテル5選</span>
             </a>
             <a href="/winter-ibaraki-kashima-jingu-hatsumode-itako-hamaguri-hitachigyu-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">長崎・雲仙地獄の冬の温泉情緒とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「長崎・雲仙地獄の冬の温泉情緒とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">長崎・雲仙地獄の冬の温泉情緒とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"長崎・雲仙地獄の紅葉とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ"} url={"https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/"} />
+        <ShareButtons title={"長崎・雲仙地獄の冬の温泉情緒とクラシックリゾート！白濁硫黄泉の名湯＆長崎和牛・秋島原グルメ"} url={"https://croud-travel.pages.dev/furusato-tax-nagasaki-unzen-obama-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-nagasaki-unzen-obama-autumn-stay" />
 </div>

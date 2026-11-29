@@ -367,6 +367,186 @@ export default function SimulatorPage() {
           </div>
         </div>
       </section>
+
+      {/* R2-2 増補セクション: 給与明細・源泉徴収票の見方と控除併用の完全シミュレーション解説 */}
+      <section className="mt-16 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-10 text-slate-800">
+        <div>
+          <span className="px-3 py-1 bg-teal-100 text-teal-800 font-bold text-xs rounded-full">
+            総務省・国税庁公表資料に基づく実践解説
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3 font-journal-serif">
+            源泉徴収票の正しい見方から住宅ローン控除・iDeCo併用時の注意点まで徹底解説
+          </h2>
+          <p className="text-sm text-slate-600 mt-2 leading-relaxed">
+            ふるさと納税の実質負担2,000円ルールを活用するには、自分の「年間控除上限額」を正しく把握することが不可欠です。
+            特に12月の年末調整で勤務先から交付される「給与所得の源泉徴収票」は、年間の確定収入と各種所得控除がすべて記載された最も確実な根拠資料です。
+            ここでは、源泉徴収票のどの項目を本シミュレーターに当てはめればよいか、また住宅ローン控除やiDeCo（個人型確定拠出年金）、医療費控除がある場合に上限額がどう変動するかを詳しく整理しました。
+          </p>
+        </div>
+
+        {/* 1. 源泉徴収票のチェックポイント */}
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-teal-600 pl-3">
+            1. 給与所得の源泉徴収票で確認すべき3つの重要欄
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            源泉徴収票には多くの数字が印字されていますが、ふるさと納税上限額の試算に必要な情報は基本的に以下の3項目です。
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <strong className="text-teal-800 block text-base font-bold">① 支払金額（額面年収）</strong>
+              <p className="text-slate-600 leading-relaxed">
+                源泉徴収票の左上に記載されている総支給額です。基本給、残業手当、各種諸手当、賞与（ボーナス）を合算した金額で、所得税や社会保険料が差し引かれる前の数値です。当ツールの「年収」入力欄にはこの数値を入力します。
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <strong className="text-teal-800 block text-base font-bold">② 給与所得控除後の金額</strong>
+              <p className="text-slate-600 leading-relaxed">
+                支払金額から給与所得控除（会社員の必要経費に相当する公的控除）を差し引いた金額です。個人事業主でいう「売上から経費を引いた所得金額」にあたります。詳細計算において課税所得を導くベースとなります。
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <strong className="text-teal-800 block text-base font-bold">③ 所得控除の額の合計額</strong>
+              <p className="text-slate-600 leading-relaxed">
+                健康保険や厚生年金などの社会保険料控除、生命保険料控除、地震保険料控除、配偶者控除、扶養控除、基礎控除などの合計額です。この控除合計額が大きいほど課税所得が少なくなるため、算出される上限額はやや控えめになります。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* 2. 各種控除との併用ルール */}
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-teal-600 pl-3">
+            2. 住宅ローン控除・iDeCo・医療費控除との併用で上限額はどう変動する？
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            「住宅ローン控除を受けているとふるさと納税枠が減るのでは？」という疑問は非常に多く寄せられます。
+            制度上の結論としては、<strong>ワンストップ特例制度を利用するか、確定申告を行うかによって影響が大きく異なります。</strong>
+          </p>
+          <div className="overflow-x-auto my-4">
+            <table className="w-full text-left text-xs sm:text-sm border-collapse border border-slate-200">
+              <thead>
+                <tr className="bg-slate-100 text-slate-800 border-b border-slate-200">
+                  <th className="p-3 border-r border-slate-200 font-bold">併用する控除制度</th>
+                  <th className="p-3 border-r border-slate-200 font-bold">ワンストップ特例利用時の影響</th>
+                  <th className="p-3 font-bold">確定申告利用時の影響</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200 text-slate-700">
+                <tr>
+                  <td className="p-3 font-bold bg-slate-50 border-r border-slate-200">住宅ローン控除（住宅借入金等特別控除）</td>
+                  <td className="p-3 border-r border-slate-200">
+                    ふるさと納税による税金控除が全額「翌年度の住民税」から行われるため、所得税から控除される住宅ローン控除と枠の重複（食い合い）が基本的に発生しません。そのため、<strong>両方の控除メリットを最大限に享受できます。</strong>
+                  </td>
+                  <td className="p-3">
+                    ふるさと納税によって所得税額が先に減少するため、所得税から引ききれなかった住宅ローン控除額が住民税控除枠（前年度課税所得の5%・上限97,500円）に回り、住民税からも引ききれずに枠を余らせてしまうケースがあります。
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-bold bg-slate-50 border-r border-slate-200">iDeCo（個人型確定拠出年金）</td>
+                  <td className="p-3 border-r border-slate-200" colSpan={2}>
+                    拠出した掛金全額が「小規模企業共済等掛金控除」として課税所得から差し引かれます。その結果、課税対象所得が減少するため、ふるさと納税の年間上限額は<strong>年間で約2,000円〜5,000円程度下がります。</strong> シミュレーター利用時は少し余裕を持った金額に設定するのが安全です。
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-bold bg-slate-50 border-r border-slate-200">医療費控除</td>
+                  <td className="p-3 border-r border-slate-200" colSpan={2}>
+                    年間の自己負担医療費が10万円（総所得金額が200万円未満の場合はその5%）を超えて医療費控除を適用する場合、確定申告が必須となりワンストップ特例は利用できません。医療費控除によって課税所得が減額されるため、ふるさと納税上限額も数千円〜1万円程度下がる点に留意してください。
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* 3. 年収帯別の具体的な使い切りシミュレーション例 */}
+        <div className="space-y-6">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-teal-600 pl-3">
+            3. 年収帯別のふるさと納税上限目安と宿泊クーポン活用配分モデル
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            総務省「ふるさと納税ポータルサイト」の試算表（独身または共働き配偶者控除なし）を基準とした年収別の控除目安額と、旅行クーポンを組み合わせた実践的な枠の使い切り例です。
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                <span className="font-extrabold text-slate-900 text-base">年収300万円〜400万円（独身／共働き）</span>
+                <span className="px-2.5 py-0.5 bg-teal-600 text-white font-bold text-xs rounded-md">上限目安: 2.8万〜4.2万円</span>
+              </div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                年間の控除上限額が約3万〜4万円前後の場合、3万円の旅行クーポン1件で大きく宿泊補助を受けるのが最も使い勝手が良好です。
+              </p>
+              <div className="p-3 bg-white rounded-xl border border-slate-200 text-xs space-y-1.5">
+                <p className="font-bold text-teal-800">💡 賢い枠の配分例：</p>
+                <p>・<strong>草津温泉（群馬県草津町）または箱根町 旅行クーポン（寄付30,000円）</strong> → 宿泊クーポン9,000円分を獲得</p>
+                <p>・残り数千円枠：日用品（ボックスティッシュ等）や地域の名産スイーツ（寄付5,000円前後）</p>
+                <p className="text-slate-500 text-[11px]">※近場温泉地への週末1泊旅行に9,000円割引が充当でき、実質2,000円負担で上質な宿泊体験が可能です。</p>
+              </div>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                <span className="font-extrabold text-slate-900 text-base">年収500万円〜600万円（独身／共働き）</span>
+                <span className="px-2.5 py-0.5 bg-teal-600 text-white font-bold text-xs rounded-md">上限目安: 6.1万〜7.7万円</span>
+              </div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                約6万〜7万円のまとまった枠があるため、憧れの名門温泉旅館の宿泊費をしっかり補助するのに最適です。
+              </p>
+              <div className="p-3 bg-white rounded-xl border border-slate-200 text-xs space-y-1.5">
+                <p className="font-bold text-teal-800">💡 賢い枠の配分例：</p>
+                <p>・<strong>由布院温泉（大分県由布市）または熱海温泉 旅行クーポン（寄付50,000円）</strong> → 宿泊クーポン15,000円分を獲得</p>
+                <p>・残り枠（1.5万〜2万円）：寄付先自治体の名産海鮮や黒毛和牛グルメ（寄付15,000円前後）</p>
+                <p className="text-slate-500 text-[11px]">※宿泊費総額から15,000円が割り引かれることで、客室露天風呂付きグレードへのアップグレードがスムーズに行えます。</p>
+              </div>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                <span className="font-extrabold text-slate-900 text-base">年収700万円〜800万円（独身／共働き）</span>
+                <span className="px-2.5 py-0.5 bg-teal-600 text-white font-bold text-xs rounded-md">上限目安: 10.8万〜12.9万円</span>
+              </div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                年間10万円超の枠があるため、家族旅行や特別な記念日ステイの宿泊代金を大幅に削減できます。
+              </p>
+              <div className="p-3 bg-white rounded-xl border border-slate-200 text-xs space-y-1.5">
+                <p className="font-bold text-teal-800">💡 賢い枠の配分例：</p>
+                <p>・<strong>京都・嵐山または北海道登別温泉 旅行クーポン（寄付100,000円）</strong> → 宿泊クーポン30,000円分を獲得</p>
+                <p>・残り枠（1.5万〜2.5万円）：お米20kgやフルーツ定期便（寄付20,000円前後）</p>
+                <p className="text-slate-500 text-[11px]">※3万円の宿泊補助があれば、老舗旅館の離れやスイートルームでの贅沢ステイが実質負担2,000円で叶います。</p>
+              </div>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+                <span className="font-extrabold text-slate-900 text-base">年収1,000万円以上（独身／共働き）</span>
+                <span className="px-2.5 py-0.5 bg-teal-600 text-white font-bold text-xs rounded-md">上限目安: 17.6万円〜</span>
+              </div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                食品返礼品だけでは冷蔵庫に入り切らない高額枠。最長3年有効な旅行クーポンを複数の自治体で分散取得するのが王道です。
+              </p>
+              <div className="p-3 bg-white rounded-xl border border-slate-200 text-xs space-y-1.5">
+                <p className="font-bold text-teal-800">💡 賢い枠の配分例：</p>
+                <p>・<strong>沖縄リゾート・ヴィラ 旅行クーポン（寄付100,000円）</strong> → 宿泊クーポン30,000円分</p>
+                <p>・<strong>信州・白馬高原リゾートホテル 旅行クーポン（寄付50,000円）</strong> → 宿泊クーポン15,000円分</p>
+                <p>・残り枠：高級ワインやお取り寄せプレミアムギフトセットなど</p>
+                <p className="text-slate-500 text-[11px]">※複数自治体のクーポンを組み合わせて取得しておけば、季節ごとのリフレッシュ旅行を計画的に楽しめます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* 4. 出典および計算前提 */}
+        <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-600 space-y-2">
+          <p className="font-bold text-slate-800">📌 本シミュレーターおよび解説の計算根拠・出典：</p>
+          <ul className="list-disc pl-5 space-y-1 text-slate-600">
+            <li>総務省「ふるさと納税ポータルサイト」全額控除される寄附額の目安（給与所得者向け試算表）</li>
+            <li>国税庁「給与所得の源泉徴収票等の法定調書に関する手引き」所得控除及び税額控除の計算基準</li>
+            <li>地方税法第37条の2（寄附金税額控除）および所得税法第78条（寄附金控除）に基づく計算式</li>
+            <li>※個人住民税所得割額の20%を特例控除限度額として算出した概算値です。各自治体の条例や個別の控除状況により数千円程度の差異が生じる場合があります。</li>
+          </ul>
+        </div>
+      </section>
     </div>
   );
 }

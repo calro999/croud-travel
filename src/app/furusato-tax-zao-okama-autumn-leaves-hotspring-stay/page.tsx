@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '神秘の火口湖・御釜と三段紅葉！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形',
-  description: '10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の紅葉・山麓の緑が織りなす「三段紅葉」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、',
+  title: '【12/31締切】神秘の火口湖・御釜と三段冬景色と名湯！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形',
+  description: '10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の冬の温泉情緒・山麓の緑が織りなす「三段冬の温泉情緒」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、',
   keywords: ["神秘の火口湖", "2026年末・冬休み対応", "山形", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/"
   },
   openGraph: {
-    title: '神秘の火口湖・御釜と三段紅葉！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形',
-    description: '10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の紅葉・山麓の緑が織りなす「三段紅葉」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】神秘の火口湖・御釜と三段冬景色と名湯！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形',
+    description: '10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の冬の温泉情緒・山麓の緑が織りなす「三段冬の温泉情緒」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "神秘の火口湖・御釜と三段紅葉！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形 | 旅宿クラウド",
-    "description": "10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の紅葉・山麓の緑が織りなす「三段紅葉」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "神秘の火口湖・御釜と三段冬の温泉情緒！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形 | 旅宿クラウド",
+    "description": "10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の冬の温泉情緒・山麓の緑が織りなす「三段冬の温泉情緒」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "神秘の火口湖・御釜と三段紅葉！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "神秘の火口湖・御釜と三段冬の温泉情緒！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山形 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">蔵王御釜紅葉＆強酸性にごり湯名宿特集</span>
+        <span className="text-stone-800 font-bold">蔵王御釜冬の温泉情緒＆強酸性にごり湯名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,11 +66,11 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              蔵王エコーライン紅葉・御釜＆強酸性にごり湯温泉宿特集
+              蔵王エコーライン冬の温泉情緒・御釜＆強酸性にごり湯温泉宿特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">神秘の火口湖・御釜と三段紅葉！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】神秘の火口湖・御釜と三段冬景色と名湯！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の紅葉・山麓の緑が織りなす「三段紅葉」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              10月上旬〜11月上旬に見頃を迎える東北の山岳絶景「蔵王エコーライン・御釜（おかま）」。山頂の冠雪・中腹の冬の温泉情緒・山麓の緑が織りなす「三段冬の温泉情緒」と、開湯千九百年を誇る日本屈指の強酸性硫黄泉（美肌温泉）！「おおみや旅館」「善七乃湯」「季の里」。最高級山形牛と芋煮会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -96,7 +96,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"神秘の火口湖・御釜と三段紅葉！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/"} />
+        <ShareButtons title={"神秘の火口湖・御釜と三段冬の温泉情緒！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
@@ -104,7 +104,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">エメラルドグリーンの火口湖を抱く錦秋の大パノラマと、硫黄の香る白濁美肌湯。圧倒的な自然の息吹に包まれる蔵王秋旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            山形県と宮城県の県境にそびえる名峰・蔵王連峰。10月上旬から11月上旬にかけて、蔵王エコーラインやハイラインを走れば、山頂付近から順に山肌が燃えるような赤や黄金に染まり、天候によっては初冠雪の白と紅葉の朱、山麓の緑が同時に広がる奇跡の「三段紅葉」に出会えます。そして蔵王のシンボルである円形の火口湖「御釜（おかま）」は、太陽の光によってエメラルドグリーンから瑠璃色へと神秘的に色を変え、紅葉の岩肌との対比は息を呑む絶景です。そんなダイナミックな山岳観光の後に待っているのが、開湯約1,900年の歴史を誇る「蔵王温泉」。pH1.5〜2.0という日本屈指の強酸性硫黄泉は、高い殺菌作用と古い角質を洗い流すピーリング効果を持ち、肌を滑らかにする「美肌の湯」「美人の湯」として古くから湯治客を魅了してきました。大正ロマンあふれる木造数寄屋造りと自家源泉を誇る「おおみや旅館」、七つの貸切風呂やペット同伴対応の源泉宿「最上高湯 善七乃湯」、そして岩清水料理と木の温もり湯殿が心地よい「季の里」。極上の山形牛すき焼きや郷土名物・芋煮を味わいながら、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質2,000円で予約し、記憶に刻まれる蔵王の秋ステイを満喫しましょう。
+            山形県と宮城県の県境にそびえる名峰・蔵王連峰。10月上旬から11月上旬にかけて、蔵王エコーラインやハイラインを走れば、山頂付近から順に山肌が燃えるような赤や黄金に染まり、天候によっては初冠雪の白と冬の温泉情緒の朱、山麓の緑が同時に広がる奇跡の「三段冬の温泉情緒」に出会えます。そして蔵王のシンボルである円形の火口湖「御釜（おかま）」は、太陽の光によってエメラルドグリーンから瑠璃色へと神秘的に色を変え、冬の温泉情緒の岩肌との対比は息を呑む絶景です。そんなダイナミックな山岳観光の後に待っているのが、開湯約1,900年の歴史を誇る「蔵王温泉」。pH1.5〜2.0という日本屈指の強酸性硫黄泉は、高い殺菌作用と古い角質を洗い流すピーリング効果を持ち、肌を滑らかにする「美肌の湯」「美人の湯」として古くから湯治客を魅了してきました。大正ロマンあふれる木造数寄屋造りと自家源泉を誇る「おおみや旅館」、七つの貸切風呂やペット同伴対応の源泉宿「最上高湯 善七乃湯」、そして岩清水料理と木の温もり湯殿が心地よい「季の里」。極上の山形牛すき焼きや郷土名物・芋煮を味わいながら、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質2,000円で予約し、記憶に刻まれる蔵王の秋ステイを満喫しましょう。
           </p>
         </section>
 
@@ -118,7 +118,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">神秘の五色沼「蔵王の御釜」＆蔵王エコーラインの大パノラマ紅葉ドライブ</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">神秘の五色沼「蔵王の御釜」＆蔵王エコーラインの大パノラマ冬の温泉情緒ドライブ</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
                 標高約1,600mに位置する火口湖・御釜。蔵王ロープウェイからの空中散歩やエコーラインのドライブで、黄色や赤に染まる大自然のグラデーションを満喫できます。
@@ -380,7 +380,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【鳴子峡大紅葉＆鳴子温泉郷×ふるさと納税】深さ100m絶壁と名湯めぐり
+                【鳴子峡大冬の温泉情緒＆鳴子温泉郷×ふるさと納税】深さ100m絶壁と名湯めぐり
               </Link>
             </li>
   
@@ -415,7 +415,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （神秘の火口湖・御釜と三段紅葉）</li>
+            （神秘の火口湖・御釜と三段冬の温泉情緒）</li>
   
           </ul>
         </section>
@@ -435,7 +435,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「神秘の火口湖・御釜と三段紅葉（蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「神秘の火口湖・御釜と三段冬の温泉情緒（蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -564,20 +564,26 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"神秘の火口湖・御釜と三段紅葉！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/"} />
+        <ShareButtons title={"神秘の火口湖・御釜と三段冬の温泉情緒！蔵王エコーライン＆強酸性白濁にごり湯名宿×ふるさと納税厳選ガイド山形"} url={"https://croud-travel.pages.dev/furusato-tax-zao-okama-autumn-leaves-hotspring-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -588,9 +594,13 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -607,7 +617,7 @@ export default function FurusatoZaoOkamaAutumnLeavesStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

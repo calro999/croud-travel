@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と紅葉が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。',
-  keywords: ["宮崎", "神話の里", "高千穂峡の真名井の滝紅葉", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
+  title: '【12/31締切】宮崎・神話の里 高千穂峡の真名井の滝冬景色と名湯＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と冬の温泉情緒が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。',
+  keywords: ["宮崎", "神話の里", "高千穂峡の真名井の滝冬の温泉情緒", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/",
   },
   openGraph: {
-    title: '宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と紅葉が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。',
+    title: '【12/31締切】宮崎・神話の里 高千穂峡の真名井の滝冬景色と名湯＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と冬の温泉情緒が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と紅葉が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。",
+    "headline": "宮崎・神話の里 高千穂峡の真名井の滝冬の温泉情緒＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と冬の温泉情緒が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "宮崎・高千穂＆神話の里の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月下旬〜11月下旬（高千穂峡紅葉ピーク・雲海発生率ピーク・秋神楽）（高千穂峡真名井の滝紅葉・国見ケ丘の早朝雲海・高千穂神社夜神楽）が見頃のピークとなります。山々や高原・渓谷の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月下旬〜11月下旬（高千穂峡冬の温泉情緒ピーク・雲海発生率ピーク・秋神楽）（高千穂峡真名井の滝冬の温泉情緒・国見ケ丘の早朝雲海・高千穂神社夜神楽）が見頃のピークとなります。山々や高原・渓谷の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "宮崎・高千穂＆神話の里へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】宮崎・神話の里 高千穂峡の真名井の滝冬景色と名湯＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と紅葉が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。
+            10月・11月の宮崎・高千穂特集！柱状節理の渓谷にエメラルドグリーンの水面と冬の温泉情緒が映える「高千穂峡・真名井の滝」、国見ケ丘から望む奇跡の秋雲海、夜神楽の厳かな伝統、内閣総理大臣賞受賞の日本一「高千穂牛」をふるさと納税トラベルクーポンで堪能する神話の秋旅。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 宮崎・高千穂＆神話の里</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（高千穂峡紅葉ピーク・雲海発生率ピーク・秋神楽）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（高千穂峡冬の温泉情緒ピーク・雲海発生率ピーク・秋神楽）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/"} />
+        <ShareButtons title={"宮崎・神話の里 高千穂峡の真名井の滝冬の温泉情緒＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"宮崎・神話の里 高千穂峡の真名井の滝冬の温泉情緒＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の宮崎・高千穂＆神話の里を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「宮崎・高千穂＆神話の里」は、高千穂峡真名井の滝紅葉・国見ケ丘の早朝雲海・高千穂神社夜神楽など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「宮崎・高千穂＆神話の里」は、高千穂峡真名井の滝冬の温泉情緒・国見ケ丘の早朝雲海・高千穂神社夜神楽など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -340,13 +340,13 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-shizuoka-shuzenji-nakaizu-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 静岡・修善寺温泉＆中伊豆（竹林の小径紅葉＆伊豆牛）特集
+              → 静岡・修善寺温泉＆中伊豆（竹林の小径冬の温泉情緒＆伊豆牛）特集
             </Link>
             <Link href="/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/" className="text-emerald-800 hover:underline">
               → 山形・小野川温泉＆白布温泉（美肌の湯＆米沢牛）特集
             </Link>
             <Link href="/furusato-tax-hokkaido-kushiro-akan-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 北海道・阿寒湖温泉＆釧路湿原（紅葉クルーズ＆鶴雅リゾート）特集
+              → 北海道・阿寒湖温泉＆釧路湿原（冬の温泉情緒クルーズ＆鶴雅リゾート）特集
             </Link>
             <Link href="/furusato-tax-kochi-shimanto-ashizuri-autumn-stay/" className="text-emerald-800 hover:underline">
               → 高知・四万十川＆足摺岬（絶景温泉＆戻り鰹塩タタキ）特集
@@ -411,7 +411,7 @@ export default function Page() {
             </a>
             <a href="/autumn-budget-miyazaki-takachiho-gourmet-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宮崎」高千穂峡紅葉＆本場チキン南蛮を満喫！2,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宮崎」高千穂峡冬の温泉情緒＆本場チキン南蛮を満喫！2,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">宮崎・神話の里 高千穂峡の真名井の滝冬の温泉情緒＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「宮崎・神話の里 高千穂峡の真名井の滝冬の温泉情緒＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・アクセス・特徴データ一覧</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「宮崎・神話の里 高千穂峡の真名井の滝冬の温泉情緒＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・アクセス・特徴データ一覧</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"宮崎・神話の里 高千穂峡の真名井の滝紅葉＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/"} />
+        <ShareButtons title={"宮崎・神話の里 高千穂峡の真名井の滝冬の温泉情緒＆国見ケ丘雲海！神仙の美肌宿と極上高千穂牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-miyazaki-takachiho-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-miyazaki-takachiho-autumn-stay" />
 </div>

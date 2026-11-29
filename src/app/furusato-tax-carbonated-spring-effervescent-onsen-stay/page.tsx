@@ -885,7 +885,7 @@ export default function FurusatoFeaturePage() {
                 "name": "宿泊クーポンの有効期限はどのくらいありますか？",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "寄付完了日の翌々年同月末まで（実質約3年間）有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
+                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
                 }
               }
             ]
@@ -900,15 +900,19 @@ export default function FurusatoFeaturePage() {
           <div className="space-y-3 text-xs md:text-sm text-stone-300">
             <div>
               <div className="font-bold text-amber-200">Q. すでに予約している宿泊にもクーポンは使えますか？</div>
-              <p className="text-stone-400 mt-0.5">A. はい、チェックイン前日23:59までなら予約後にマイページから「あとからクーポン適用」が可能です。</p>
+              <p className="text-stone-400 mt-0.5">A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。</p>
             </div>
             <div>
               <div className="font-bold text-amber-200">Q. ワンストップ特例申請の提出期限はいつですか？</div>
-              <p className="text-stone-400 mt-0.5">A. 寄付した翌年の1月10日必着です。スマートフォンによるオンライン申請にも対応しています。</p>
+              <p className="text-stone-400 mt-0.5">A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。</p>
             </div>
             <div>
               <div className="font-bold text-amber-200">Q. 宿泊クーポンの有効期限はどのくらいありますか？</div>
-              <p className="text-stone-400 mt-0.5">A. 寄付完了日の翌々年同月末まで（最長3年間）利用可能です。年末に寄付して来年以降の旅行に使えます。</p>
+              <p className="text-stone-400 mt-0.5">A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。</p>
+            </div>
+            <div className="pt-2 border-t border-stone-800">
+              <div className="font-bold text-amber-300">Q. 天然炭酸泉＆シュワシュワ美肌の湯宿×ふるさと納税厳選ガイド長湯での宿泊クーポンは、年末年始や春の連休などの繁忙期でも除外日はありませんか？</div>
+              <p className="text-stone-300 mt-0.5">A. 楽天トラベルのふるさと納税宿泊クーポンは、原則として特定のお盆や年末年始などの除外日は設けられておらず、空室がある限り年中いつでも利用可能です（※有効期限は利用開始日の寄付翌々日から3年間）。ただしハイシーズンは客室自体が満室になりやすいため、早めの予約確保を推奨します。</p>
             </div>
           </div>
         </div>

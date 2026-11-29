@@ -1,0 +1,770 @@
+[
+  {
+    "slug": "furusato-tax-yufuin-onsen-kinrinko-luxury-stay",
+    "muni": "大分県由布市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-shuzenji-autumn-leaves-bamboo-stay",
+    "muni": "静岡県伊豆市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-okinawa-beach-resort-luxury-stay",
+    "muni": "沖縄県恩納村など",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-noboribetsu-jigokudani-onsen-luxury-stay",
+    "muni": "北海道登別市",
+    "tiers": [
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      },
+      {
+        "donation": "200,000円",
+        "coupon": "60,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-nasu-chause-autumn-leaves-stay",
+    "muni": "栃木県那須町",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-miyajima-momijidani-autumn-leaves-stay",
+    "muni": "広島県廿日市市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      },
+      {
+        "donation": "200,000円",
+        "coupon": "60,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-kyoto-onsen-ryokan-machiya-stay",
+    "muni": "京都府京都市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-kusatsu-onsen-yubatake-walk-luxury-stay",
+    "muni": "群馬県草津町",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "40,000円",
+        "coupon": "12,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-kurokawa-onsen-yumeguri-luxury-stay",
+    "muni": "熊本県南小国町",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-kinosaki-onsen-sotoyu-meguri-ryokan-stay",
+    "muni": "兵庫県豊岡市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-kinosaki-autumn-leaves-stay",
+    "muni": "兵庫県豊岡市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-karuizawa-kumobaike-autumn-leaves-stay",
+    "muni": "長野県軽井沢町",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-jozankei-hoheikyo-autumn-leaves-stay",
+    "muni": "北海道札幌市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-ikaho-kajikabashi-autumn-leaves-stay",
+    "muni": "群馬県渋川市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-hakone-onsen-open-air-bath-stay",
+    "muni": "神奈川県箱根町",
+    "tiers": [
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      },
+      {
+        "donation": "150,000円",
+        "coupon": "45,000円分"
+      },
+      {
+        "donation": "200,000円",
+        "coupon": "60,000円分"
+      },
+      {
+        "donation": "300,000円",
+        "coupon": "90,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-hakone-gora-autumn-leaves-stay",
+    "muni": "神奈川県箱根町",
+    "tiers": [
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      },
+      {
+        "donation": "150,000円",
+        "coupon": "45,000円分"
+      },
+      {
+        "donation": "200,000円",
+        "coupon": "60,000円分"
+      },
+      {
+        "donation": "300,000円",
+        "coupon": "90,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-ginzan-onsen-taisho-romantic-stay",
+    "muni": "山形県尾花沢市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-gero-onsen-bihada-luxury-stay",
+    "muni": "岐阜県下呂市",
+    "tiers": [
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "40,000円",
+        "coupon": "12,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-gero-gassho-autumn-leaves-stay",
+    "muni": "岐阜県下呂市",
+    "tiers": [
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "40,000円",
+        "coupon": "12,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-dogo-onsen-honkan-walk-luxury-stay",
+    "muni": "愛媛県松山市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-beppu-onsen-jigoku-meguri-stay",
+    "muni": "大分県別府市",
+    "tiers": [
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      },
+      {
+        "donation": "200,000円",
+        "coupon": "60,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-atami-ocean-view-fireworks-hotel-stay",
+    "muni": "静岡県熱海市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-atami-baien-autumn-leaves-stay",
+    "muni": "静岡県熱海市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-arima-zuihoji-autumn-leaves-stay",
+    "muni": "兵庫県神戸市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-arashiyama-togetsukyo-autumn-leaves-stay",
+    "muni": "京都府京都市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-kurokawa-autumn-leaves-stay",
+    "muni": "熊本県南小国町",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-miyajima-autumn-leaves-stay",
+    "muni": "広島県廿日市市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      },
+      {
+        "donation": "200,000円",
+        "coupon": "60,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-unzen-autumn-leaves-stay",
+    "muni": "長崎県雲仙市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-beppu-kannawa-autumn-leaves-stay",
+    "muni": "大分県別府市",
+    "tiers": [
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      },
+      {
+        "donation": "200,000円",
+        "coupon": "60,000円分"
+      }
+    ]
+  },
+  {
+    "slug": "furusato-tax-zao-echoline-autumn-leaves-stay",
+    "muni": "山形県山形市",
+    "tiers": [
+      {
+        "donation": "10,000円",
+        "coupon": "3,000円分"
+      },
+      {
+        "donation": "20,000円",
+        "coupon": "6,000円分"
+      },
+      {
+        "donation": "30,000円",
+        "coupon": "9,000円分"
+      },
+      {
+        "donation": "50,000円",
+        "coupon": "15,000円分"
+      },
+      {
+        "donation": "100,000円",
+        "coupon": "30,000円分"
+      }
+    ]
+  }
+]

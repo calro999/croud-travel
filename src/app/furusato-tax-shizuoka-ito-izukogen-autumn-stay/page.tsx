@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】静岡・伊豆高原の里山冬景色と名湯＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の静岡・伊豆高原特集！大室山の黄金色ススキと城ヶ崎海岸・門脇吊橋のダイナミックな秋絶景、古き良き日本の原風景が広がる里山温泉リゾート「杜の湯 きらの里」、名物金目鯛の姿煮や伊豆牛ステーキ・地魚舟盛りをふるさと納税トラベルクーポンでお得に楽しむ伊豆秋旅。',
-  keywords: ["静岡", "伊豆高原の里山紅葉", "伊豆牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
+  keywords: ["静岡", "伊豆高原の里山冬の温泉情緒", "伊豆牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/",
   },
   openGraph: {
-    title: '静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】静岡・伊豆高原の里山冬景色と名湯＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の静岡・伊豆高原特集！大室山の黄金色ススキと城ヶ崎海岸・門脇吊橋のダイナミックな秋絶景、古き良き日本の原風景が広がる里山温泉リゾート「杜の湯 きらの里」、名物金目鯛の姿煮や伊豆牛ステーキ・地魚舟盛りをふるさと納税トラベルクーポンでお得に楽しむ伊豆秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "静岡・伊豆高原の里山冬の温泉情緒＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月・11月の静岡・伊豆高原特集！大室山の黄金色ススキと城ヶ崎海岸・門脇吊橋のダイナミックな秋絶景、古き良き日本の原風景が広がる里山温泉リゾート「杜の湯 きらの里」、名物金目鯛の姿煮や伊豆牛ステーキ・地魚舟盛りをふるさと納税トラベルクーポンでお得に楽しむ伊豆秋旅。",
     "author": {
       "@type": "Organization",
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "静岡・伊豆高原＆城ヶ崎海岸の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬（一碧湖紅葉・大室山ススキ・秋の地魚旬）（大室山の黄金色ススキ・一碧湖紅葉まつり・城ヶ崎海岸の秋晴れパノラマ）が見頃のピークとなります。山々や高原・渓谷の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月下旬（一碧湖冬の温泉情緒・大室山ススキ・秋の地魚旬）（大室山の黄金色ススキ・一碧湖冬の温泉情緒まつり・城ヶ崎海岸の秋晴れパノラマ）が見頃のピークとなります。山々や高原・渓谷の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "静岡・伊豆高原＆城ヶ崎海岸へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】静岡・伊豆高原の里山冬景色と名湯＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の静岡・伊豆高原特集！大室山の黄金色ススキと城ヶ崎海岸・門脇吊橋のダイナミックな秋絶景、古き良き日本の原風景が広がる里山温泉リゾート「杜の湯 きらの里」、名物金目鯛の姿煮や伊豆牛ステーキ・地魚舟盛りをふるさと納税トラベルクーポンでお得に楽しむ伊豆秋旅。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 静岡・伊豆高原＆城ヶ崎海岸</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（一碧湖紅葉・大室山ススキ・秋の地魚旬）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（一碧湖冬の温泉情緒・大室山ススキ・秋の地魚旬）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/"} />
+        <ShareButtons title={"静岡・伊豆高原の里山冬の温泉情緒＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"静岡・伊豆高原の里山冬の温泉情緒＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の静岡・伊豆高原＆城ヶ崎海岸を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「静岡・伊豆高原＆城ヶ崎海岸」は、大室山の黄金色ススキ・一碧湖紅葉まつり・城ヶ崎海岸の秋晴れパノラマなど、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「静岡・伊豆高原＆城ヶ崎海岸」は、大室山の黄金色ススキ・一碧湖冬の温泉情緒まつり・城ヶ崎海岸の秋晴れパノラマなど、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -144,7 +144,7 @@ export default function Page() {
               <ul className="text-sm text-stone-600 space-y-2">
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>大室山（リフト山頂からの富士山・相模湾360度パノラマ）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>城ヶ崎海岸・門脇吊橋（断崖絶景）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>一碧湖（伊豆の瞳・紅葉の遊歩道）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>一碧湖（伊豆の瞳・冬の温泉情緒の遊歩道）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>伊豆シャボテン動物公園</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>伊豆ぐらんぱる公園（グランイルミ）</li>
               </ul>
@@ -324,7 +324,7 @@ export default function Page() {
               <h3 className="font-bold text-stone-900 text-base">【2日目】朝の清涼な空気と名所・お土産巡り</h3>
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-emerald-700">07:30</span> - 朝風呂で爽やかな目覚め＆地場産食材が並ぶ和朝食</li>
-                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、一碧湖（伊豆の瞳・紅葉の遊歩道）を訪問</li>
+                <li><span className="font-semibold text-emerald-700">09:30</span> - チェックアウト後、一碧湖（伊豆の瞳・冬の温泉情緒の遊歩道）を訪問</li>
                 <li><span className="font-semibold text-emerald-700">11:30</span> - 伊豆シャボテン動物公園にてお土産選びと散策</li>
                 <li><span className="font-semibold text-emerald-700">13:30</span> - 旅の締めくくりに地元の名物グルメを堪能し帰路へ</li>
               </ul>
@@ -340,13 +340,13 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-shizuoka-shuzenji-nakaizu-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 静岡・修善寺温泉＆中伊豆（竹林の小径紅葉＆伊豆牛）特集
+              → 静岡・修善寺温泉＆中伊豆（竹林の小径冬の温泉情緒＆伊豆牛）特集
             </Link>
             <Link href="/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/" className="text-emerald-800 hover:underline">
               → 山形・小野川温泉＆白布温泉（美肌の湯＆米沢牛）特集
             </Link>
             <Link href="/furusato-tax-hokkaido-kushiro-akan-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 北海道・阿寒湖温泉＆釧路湿原（紅葉クルーズ＆鶴雅リゾート）特集
+              → 北海道・阿寒湖温泉＆釧路湿原（冬の温泉情緒クルーズ＆鶴雅リゾート）特集
             </Link>
             <Link href="/furusato-tax-kochi-shimanto-ashizuri-autumn-stay/" className="text-emerald-800 hover:underline">
               → 高知・四万十川＆足摺岬（絶景温泉＆戻り鰹塩タタキ）特集
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">静岡・伊豆高原の里山冬の温泉情緒＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「静岡・伊豆高原の里山冬の温泉情緒＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・アクセス・特徴データ一覧</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「静岡・伊豆高原の里山冬の温泉情緒＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・アクセス・特徴データ一覧</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"静岡・伊豆高原の里山紅葉＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/"} />
+        <ShareButtons title={"静岡・伊豆高原の里山冬の温泉情緒＆城ヶ崎海岸！海を望む露天風呂と金目鯛姿煮・伊豆牛会席"} url={"https://croud-travel.pages.dev/furusato-tax-shizuoka-ito-izukogen-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-shizuoka-ito-izukogen-autumn-stay" />
 </div>

@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'ガス灯揺らめく大正ロマンの木造楼閣！銀山温泉の川沿い名門旅館＆極上尾花沢牛会席×ふるさと納税極上旅ガイド能登屋・銀山荘・古勢起屋',
+  title: '【12/31締切】銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン',
   description: '世界中の旅人を魅了する白銀の銀山温泉！雪化粧の木造多層建築とガス灯が織りなす大正ロマンの夜景。山形県尾花沢市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の銀山温泉旅。',
   keywords: ["2026年最新", "能登屋", "銀山荘", "古勢起屋", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ginzan-onsen-taisho-romantic-stay/",
   },
   openGraph: {
-    title: 'ガス灯揺らめく大正ロマンの木造楼閣！銀山温泉の川沿い名門旅館＆極上尾花沢牛会席×ふるさと納税極上旅ガイド能登屋・銀山荘・古勢起屋',
+    title: '【12/31締切】銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン',
     description: '世界中の旅人を魅了する白銀の銀山温泉！雪化粧の木造多層建築とガス灯が織りなす大正ロマンの夜景。山形県尾花沢市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の銀山温泉旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-ginzan-onsen-taisho-romantic-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -52,7 +52,7 @@ export default function FurusatoGinzanOnsenRomanticStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"ハイシーズンや週末でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、年末年始やゴールデンウィーク、お盆や紅葉・雪見シーズンのハイシーズンでも除外日なくクーポンをご利用いただけます。"}}]
+            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"ハイシーズンや週末でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、年末年始やゴールデンウィーク、お盆や紅葉・雪見シーズンのハイシーズンでも除外日なくクーポンをご利用いただけます。"}}]
           })
         }}
       />
@@ -71,7 +71,7 @@ export default function FurusatoGinzanOnsenRomanticStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           雪景色とガス灯の大正ロマン！山形県銀山温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">ガス灯揺らめく大正ロマンの木造楼閣！銀山温泉の川沿い名門旅館＆極上尾花沢牛会席×ふるさと納税極上旅ガイド能登屋・銀山荘・古勢起屋</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン</h1>
         <div className="flex flex-wrap items-center gap-4 text-xs md:text-sm text-gray-500">
           <time dateTime="">公開</time>
           <span>•</span>
@@ -86,10 +86,8 @@ export default function FurusatoGinzanOnsenRomanticStayPage() {
 
       {/* リード文ブロック */}
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
-        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">白粘土の鏝絵、ガス灯に照らされる銀山川。大正ロマンの風情が色濃く残る銀山温泉の幻想的な時間へ</h2>
-        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          山形県尾花沢市の山峡に位置し、かつて延沢銀山の鉱山として栄えた歴史を持つ「銀山温泉（ぎんざんおんせん）」。川を挟んで立ち並ぶ三層・四層の木造多層建築群、壁を彩る鮮やかな鏝絵（こてえ）、夕暮れとともに灯るガス灯の柔らかな光、そして石畳の歩道に舞い落ちる雪景色——。その圧倒的なノスタルジーと幻想的な景観は、国内外の旅行者を魅了してやみません。銀山温泉の湯は、古くから湯治場として親しまれてきた無色透明で硫黄の香りがほんのり漂うナトリウム-塩化物・硫酸塩温泉。体の芯からぽかぽかと温まり、湯冷めしにくい極上の泉質です。宿の客室から川面を眺めれば、まるで大正時代にタイムスリップしたかのような錯覚を覚えます。さらにグルメの魅力も見逃せません。山形が全国に誇る極上の黒毛和牛「尾花沢牛（おばなざわぎゅう）」の霜降りステーキやしゃぶしゃぶ、山形のブランド米「つや姫」、清らかな伏流水で打たれた名物尾花沢蕎麦など、地元の山海の恵みが食卓を華やかに彩ります。本特集では、国の登録有形文化財に指定され銀山温泉のシンボルとして圧倒的人気を誇る「能登屋旅館」、銀山川の絶景を望む広大な露天寝湯と開放的な大浴場が魅力の「仙峡の宿 銀山荘」、そして大正ロマン薫る木造四層構造の川側客室で街並みを一望できる「古勢起屋別館」の3宿を厳選。山形県尾花沢市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、実質自己負担2,000円で一生に一度は泊まりたい銀山温泉の憧れ旅を予約しましょう。
-        </p>
+        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">ガス灯揺らめく白銀の雪景色と大正ロマン！一度は泊まりたい銀山温泉の名宿</h2>
+        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">世界中から旅人が憧れる白銀の銀山温泉！雪化粧した木造多層建築の旅館群と、夕暮れの川沿いをオレンジ色に照らすガス灯の温かな光。山形県尾花沢市の楽天ふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得し、有効期限最長3年・実質自己負担2,000円で予約する冬の奇跡の銀山温泉ステイ。</p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
           <ul className="text-xs md:text-sm text-gray-700 space-y-1.5">
@@ -141,7 +139,7 @@ export default function FurusatoGinzanOnsenRomanticStayPage() {
                 <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
                 <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
                 <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
-                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
                 <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
               </tr>
               <tr className="hover:bg-slate-50/80">
@@ -372,7 +370,7 @@ export default function FurusatoGinzanOnsenRomanticStayPage() {
               <span>トラベルクーポンの有効期限はどれくらいですか？</span>
               <span className="text-amber-600 group-open:rotate-180 transition-transform">▼</span>
             </summary>
-            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。
+            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。
             </p>
           </details>
           <details className="bg-white p-5 rounded-xl border border-gray-200 shadow-xs group cursor-pointer">
@@ -424,25 +422,56 @@ export default function FurusatoGinzanOnsenRomanticStayPage() {
       </section>
     
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+      {/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【山形県尾花沢市 実在区分一覧】ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <span className="text-xs text-teal-800 font-medium">※公式提供の主要区分を抜粋掲載</span>
         </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-bold text-slate-900" rowSpan={5}>山形県尾花沢市</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">10,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-700" rowSpan={5}>2,000円※</td>
+                  <td className="border border-slate-200 p-2.5 text-xs text-slate-700" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">20,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">30,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">50,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">100,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-600">※自己負担は年間寄付総額に対して計2,000円（控除上限内）。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     </article>

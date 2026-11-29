@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '世界遺産・平泉中尊寺の月見坂紅葉＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手',
-  description: '10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の紅葉！月見坂を覆うもみじのトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。',
-  keywords: ["世界遺産", "平泉中尊寺の月見坂紅葉", "花巻温泉郷の名湯！佳松園", "藤三旅館", "廣美亭×ふるさと納税", "2026年末・冬休み対応", "岩手"],
+  title: '【12/31締切】世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手',
+  description: '10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の冬の温泉情緒！月見坂を覆う冬景色のトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。',
+  keywords: ["世界遺産", "平泉中尊寺の月見坂冬の温泉情緒", "花巻温泉郷の名湯！佳松園", "藤三旅館", "廣美亭×ふるさと納税", "2026年末・冬休み対応", "岩手"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"
   },
   openGraph: {
-    title: '世界遺産・平泉中尊寺の月見坂紅葉＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手',
-    description: '10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の紅葉！月見坂を覆うもみじのトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。',
+    title: '【12/31締切】世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手',
+    description: '10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の冬の温泉情緒！月見坂を覆う冬景色のトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "世界遺産・平泉中尊寺の月見坂紅葉＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岩手",
-    "description": "10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の紅葉！月見坂を覆うもみじのトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。",
+    "headline": "世界遺産・平泉中尊寺の月見坂冬の温泉情緒＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岩手",
+    "description": "10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の冬の温泉情緒！月見坂を覆う冬景色のトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "世界遺産・平泉中尊寺の月見坂紅葉＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岩手", "item": "https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "世界遺産・平泉中尊寺の月見坂冬の温泉情緒＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】岩手", "item": "https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">平泉・中尊寺金色堂紅葉＆花巻温泉郷名湯宿特集</span>
+        <span className="text-stone-800 font-bold">平泉・中尊寺金色堂冬の温泉情緒＆花巻温泉郷名湯宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              平泉中尊寺紅葉＆花巻温泉郷特集
+              平泉中尊寺冬の温泉情緒＆花巻温泉郷特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">世界遺産・平泉中尊寺の月見坂紅葉＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の紅葉！月見坂を覆うもみじのトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。
+              10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の冬の温泉情緒！月見坂を覆う冬景色のトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 10月下旬〜11月上旬（世界遺産紅葉まつり）
+                <span>🗓️</span> 10月下旬〜11月上旬（世界遺産冬の温泉情緒まつり）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"世界遺産・平泉中尊寺の月見坂紅葉＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手"} url={"https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/"} />
+        <ShareButtons title={"世界遺産・平泉中尊寺の月見坂冬の温泉情緒＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手"} url={"https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,25 +96,25 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">奥州藤原氏の黄金文化・中尊寺と宮沢賢治が愛した花巻の名湯</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            世界文化遺産に登録されている岩手県平泉。秋の中尊寺では、参道「月見坂」を覆う鮮やかなもみじのトンネルや、国宝・金色堂を包む錦秋の木々が訪れる人々を魅了します。浄土庭園の美しさを伝える毛越寺の紅葉と合わせて散策した後は、車で約40分の名湯・花巻温泉郷へ。宮沢賢治ゆかりの地に湧く歴史ある温泉、日本一深い自噴天然岩風呂「白猿の湯」や極上の割烹旅館で、岩手県産前沢牛や三陸の海の幸をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
+            世界文化遺産に登録されている岩手県平泉。秋の中尊寺では、参道「月見坂」を覆う鮮やかな冬景色のトンネルや、国宝・金色堂を包む錦秋の木々が訪れる人々を魅了します。浄土庭園の美しさを伝える毛越寺の冬の温泉情緒と合わせて散策した後は、車で約40分の名湯・花巻温泉郷へ。宮沢賢治ゆかりの地に湧く歴史ある温泉、日本一深い自噴天然岩風呂「白猿の湯」や極上の割烹旅館で、岩手県産前沢牛や三陸の海の幸をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                平泉・中尊寺 月見坂の紅葉トンネル＆金色堂の秋</h3>
+                平泉・中尊寺 月見坂の冬の温泉情緒トンネル＆金色堂の秋</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                樹齢数百年の杉並木と真っ赤に染まるもみじが織りなす「月見坂」。国宝・金色堂を囲む紅葉のグラデーションは、奥州藤原氏の栄華を今に伝える荘厳な美しさを放ちます。
+                樹齢数百年の杉並木と真っ赤に染まる冬景色が織りなす「月見坂」。国宝・金色堂を囲む冬の温泉情緒のグラデーションは、奥州藤原氏の栄華を今に伝える荘厳な美しさを放ちます。
               </p>
             </div>
   
 
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">2</span>
-                毛越寺（もうつうじ） 浄土庭園と大泉が池の水鏡紅葉</h3>
+                毛越寺（もうつうじ） 浄土庭園と大泉が池の水鏡冬の温泉情緒</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                平安時代の優雅な庭園美をそのまま残す毛越寺。広大な大泉が池の水面に映り込む木々の紅葉と州浜の景観は、平安貴族が描いた極楽浄土の世界そのものです。
+                平安時代の優雅な庭園美をそのまま残す毛越寺。広大な大泉が池の水面に映り込む木々の冬の温泉情緒と州浜の景観は、平安貴族が描いた極楽浄土の世界そのものです。
               </p>
             </div>
   
@@ -475,7 +475,7 @@ export default function FeatureArticlePage() {
             </a>
             <a href="/autumn-budget-iwate-morioka-castle-momiji-noodles-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">盛岡：盛岡城跡公園の紅葉絵巻と三大麺巡り！格安・高コスパホテル5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">盛岡：盛岡城跡公園の冬の温泉情緒絵巻と三大麺巡り！格安・高コスパホテル5選</span>
             </a>
             <a href="/furusato-tax-rare-wagyu-tankaku-akagyu-gourmet-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"世界遺産・平泉中尊寺の月見坂紅葉＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手"} url={"https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/"} />
+        <ShareButtons title={"世界遺産・平泉中尊寺の月見坂冬の温泉情緒＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手"} url={"https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

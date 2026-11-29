@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '日本三大美林の木漏れ日と森林セラピー・ウッドヴィラ宿×ふるさと納税厳選ガイド青森ヒバ・秋田杉・木曽檜',
+  title: '【12/31締切】日本三大美林の木漏れ日と森林セラピー・ウッドヴィラ宿×ふるさと納税厳選ガイド青森ヒバ・秋田杉・木曽檜',
   description: '神仏の建築や式年遷宮を支えてきた日本の誇る銘木林「日本三大美林」（青森ヒバ・秋田スギ・木曽ヒノキ）。芳醇な木の香りに満ちた大浴場や客室、フィトンチッド溢れる森林浴で究極の深呼吸リラクゼーション。楽天ふるさと納税完全活用。',
   keywords: ["ウッドヴィラ宿×ふるさと納税", "2026年最新", "青森ヒバ", "秋田杉", "木曽檜", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-forests-wood-villa-stay/",
   },
   openGraph: {
-    title: '日本三大美林の木漏れ日と森林セラピー・ウッドヴィラ宿×ふるさと納税厳選ガイド青森ヒバ・秋田杉・木曽檜',
+    title: '【12/31締切】日本三大美林の木漏れ日と森林セラピー・ウッドヴィラ宿×ふるさと納税厳選ガイド青森ヒバ・秋田杉・木曽檜',
     description: '神仏の建築や式年遷宮を支えてきた日本の誇る銘木林「日本三大美林」（青森ヒバ・秋田スギ・木曽ヒノキ）。芳醇な木の香りに満ちた大浴場や客室、フィトンチッド溢れる森林浴で究極の深呼吸リラクゼーション。楽天ふるさと納税完全活用。',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-forests-wood-villa-stay/',
     siteName: '旅宿クラウド',
@@ -109,7 +109,7 @@ export default function FurusatoUpgradedPage() {
             <span>✨</span>
             <span>日本三大美林・森林セラピーステイ特集</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">日本三大美林の木漏れ日と森林セラピー・ウッドヴィラ宿×ふるさと納税厳選ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大美林の木漏れ日と森林セラピー・ウッドヴィラ宿×ふるさと納税厳選ガイド青森ヒバ・秋田杉・木曽檜</h1>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             悠久の森が育んだ生命の息吹と、圧倒的な癒やしをもたらす「日本三大美林」。抗菌力と芳醇な香気を放つ黄金の木「青森ヒバ」、美しく均整のとれた木目が薫る「秋田スギ」、伊勢神宮の御用木として尊ばれる最高峰の「木曽ヒノキ」。木肌の温もりに包まれた総ヒノキ・ヒバ風呂に浸かり、森林セラピーの澄んだ空気を胸いっぱいに吸い込む休日。楽天ふるさと納税を活用して、五感すべてが解き放たれる美林温泉ステイへご案内します。
           </p>
@@ -482,7 +482,7 @@ export default function FurusatoUpgradedPage() {
                 "name": "宿泊クーポンの有効期限はどのくらいありますか？",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "寄付完了日の翌々年同月末まで（実質約3年間）有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
+                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
                 }
               }
             ]
@@ -497,15 +497,19 @@ export default function FurusatoUpgradedPage() {
           <div className="space-y-3 text-xs md:text-sm text-stone-300">
             <div>
               <div className="font-bold text-amber-200">Q. すでに予約している宿泊にもクーポンは使えますか？</div>
-              <p className="text-stone-400 mt-0.5">A. はい、チェックイン前日23:59までなら予約後にマイページから「あとからクーポン適用」が可能です。</p>
+              <p className="text-stone-400 mt-0.5">A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。</p>
             </div>
             <div>
               <div className="font-bold text-amber-200">Q. ワンストップ特例申請の提出期限はいつですか？</div>
-              <p className="text-stone-400 mt-0.5">A. 寄付した翌年の1月10日必着です。スマートフォンによるオンライン申請にも対応しています。</p>
+              <p className="text-stone-400 mt-0.5">A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。</p>
             </div>
             <div>
               <div className="font-bold text-amber-200">Q. 宿泊クーポンの有効期限はどのくらいありますか？</div>
-              <p className="text-stone-400 mt-0.5">A. 寄付完了日の翌々年同月末まで（最長3年間）利用可能です。年末に寄付して来年以降の旅行に使えます。</p>
+              <p className="text-stone-400 mt-0.5">A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。</p>
+            </div>
+            <div className="pt-2 border-t border-stone-800">
+              <div className="font-bold text-amber-300">Q. 日本三大美林の木漏れ日と森林セラピーでの宿泊クーポンは、年末年始や春の連休などの繁忙期でも除外日はありませんか？</div>
+              <p className="text-stone-300 mt-0.5">A. 楽天トラベルのふるさと納税宿泊クーポンは、原則として特定のお盆や年末年始などの除外日は設けられておらず、空室がある限り年中いつでも利用可能です（※有効期限は利用開始日の寄付翌々日から3年間）。ただしハイシーズンは客室自体が満室になりやすいため、早めの予約確保を推奨します。</p>
             </div>
           </div>
         </div>

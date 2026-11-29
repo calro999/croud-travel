@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '瀬の本高原の黄金ススキと杖立温泉蒸し湯！阿蘇カルデラ絶景・小国あか牛＆ジャージー乳を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】瀬の本高原の黄金ススキと杖立温泉蒸し湯！阿蘇カルデラ絶景・小国あか牛＆ジャージー乳を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の熊本・小国＆杖立温泉特集！くじゅう連山と阿蘇外輪山に挟まれた瀬の本高原の一面黄金ススキ野原、開湯1800年を誇る杖立温泉の天然サウナ「むし湯」と名物杖立プリン、熊本あか牛ステーキや小国ジャージー乳スイーツをふるさと納税で堪能。',
   keywords: ["小国あか牛", "ジャージー乳を味わう秋旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-minamioguni-senomoto-autumn-stay/",
   },
   openGraph: {
-    title: '瀬の本高原の黄金ススキと杖立温泉蒸し湯！阿蘇カルデラ絶景・小国あか牛＆ジャージー乳を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】瀬の本高原の黄金ススキと杖立温泉蒸し湯！阿蘇カルデラ絶景・小国あか牛＆ジャージー乳を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の熊本・小国＆杖立温泉特集！くじゅう連山と阿蘇外輪山に挟まれた瀬の本高原の一面黄金ススキ野原、開湯1800年を誇る杖立温泉の天然サウナ「むし湯」と名物杖立プリン、熊本あか牛ステーキや小国ジャージー乳スイーツをふるさと納税で堪能。',
     url: 'https://croud-travel.pages.dev/furusato-tax-minamioguni-senomoto-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "小国・杖立温泉・瀬の本高原の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬（瀬の本高原の黄金ススキ・杖立温泉もみじ紅葉・蒸し場体験・あか牛）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月下旬（瀬の本高原の黄金ススキ・杖立温泉冬景色冬の温泉情緒・蒸し場体験・あか牛）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -102,12 +102,12 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">瀬の本高原の黄金ススキと杖立温泉蒸し湯！阿蘇カルデラ絶景・小国あか牛＆ジャージー乳を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】瀬の本高原の黄金ススキと杖立温泉蒸し湯！阿蘇カルデラ絶景・小国あか牛＆ジャージー乳を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             見渡す限りの黄金ススキが揺れる高原と、立ち上る高温蒸気に包まれる杖立の極上湯治
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月下旬（瀬の本高原の黄金ススキ・杖立温泉もみじ紅葉・蒸し場体験・あか牛）</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月下旬（瀬の本高原の黄金ススキ・杖立温泉冬景色冬の温泉情緒・蒸し場体験・あか牛）</span>
             <span className="flex items-center gap-1">♨️ 名湯温泉＆極上ご当地美食</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円でお得に宿泊</span>
           </div>
@@ -403,7 +403,7 @@ export default function Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 宿泊予約時は最安料金目安（例：「杖立温泉　純和風旅館　泉屋」は1名あたり¥7,150〜）や駐車場条件（無料・有料駐車場あり）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
+                A. 宿泊予約時は最安料金目安（例：「杖立温泉　純和風旅館　泉屋」は1名あたり¥7,150〜）や駐車場条件（無料・有料駐車場あり）を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。
               </p>
             </details>
           </div>

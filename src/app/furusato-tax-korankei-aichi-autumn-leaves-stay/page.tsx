@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '4000本のもみじが燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知',
-  description: '11月上旬〜11月下旬に約4,000本のもみじが巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色もみじ、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・…',
+  title: '【12/31締切】4000本の冬の温泉が燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知',
+  description: '11月上旬〜11月下旬に約4,000本の冬景色が巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色冬景色、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・…',
   keywords: ["香嵐渓！巴川ライトアップ", "猿投温泉宿×ふるさと納税", "2026年末・冬休み対応", "愛知", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '4000本のもみじが燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知',
-    description: '11月上旬〜11月下旬に約4,000本のもみじが巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色もみじ、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・鮎料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】4000本の冬の温泉が燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知',
+    description: '11月上旬〜11月下旬に約4,000本の冬景色が巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色冬景色、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・鮎料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "4000本のもみじが燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】愛知",
-    "description": "11月上旬〜11月下旬に約4,000本のもみじが巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色もみじ、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・鮎料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "4000本の冬景色が燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】愛知",
+    "description": "11月上旬〜11月下旬に約4,000本の冬景色が巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色冬景色、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・鮎料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "4000本のもみじが燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】愛知", "item": "https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "4000本の冬景色が燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】愛知", "item": "https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">愛知・香嵐渓4000本のもみじ狩り＆猿投温泉名宿特集</span>
+        <span className="text-stone-800 font-bold">愛知・香嵐渓4000本の冬景色狩り＆猿投温泉名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              愛知・香嵐渓もみじまつり＆猿投温泉特集
+              愛知・香嵐渓冬景色まつり＆猿投温泉特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">4000本のもみじが燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】4000本の冬の温泉が燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月上旬〜11月下旬に約4,000本のもみじが巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色もみじ、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・鮎料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
+              11月上旬〜11月下旬に約4,000本の冬景色が巴川を彩る東海屈指の冬の観光名所「香嵐渓（こうらんけい）」。待月橋の朱塗りと五色冬景色、夜間ライトアップの幻想的な巴川、奇跡の天然ラドン温泉「猿投温泉 金泉閣」や快適シティホテル「名鉄トヨタホテル」「旅荘 みつい」で三河牛や名物五平餅・鮎料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 11月上旬〜11月下旬（香嵐渓もみじまつり・ライトアップ）
+                <span>🗓️</span> 11月上旬〜11月下旬（香嵐渓冬景色まつり・ライトアップ）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,35 +86,35 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"4000本のもみじが燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知"} url={"https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/"} />
+        <ShareButtons title={"4000本の冬景色が燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知"} url={"https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 mb-12">
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">飯盛山を埋め尽くす4,000本のもみじ！巴川の水面に輝く黄金のトンネル</h2>
+            <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">飯盛山を埋め尽くす4,000本の冬景色！巴川の水面に輝く黄金のトンネル</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            江戸時代初期に香積寺の三栄和尚が植樹したことに始まり、現在では約4,000本ものモミジが飯盛山を覆い尽くす愛知県豊田市の「香嵐渓（こうらんけい）」。11月になると、イロハモミジやオオモミジなど11種類のもみじが赤・橙・黄・緑の「五色もみじ」となって巴川（ともえがわ）沿いを染め上げます。朱塗りの「待月橋（たいげつきょう）」周辺の絶景や、巴川に映る夜間ライトアップは息をのむ美しさ。散策後は、飲泉もできる医学の湯「猿投温泉（さなげおんせん）」などの名宿で、三河牛や香ばしい名物五平餅、清流鮎の塩焼きをふるさと納税トラベルクーポンでお得に心ゆくまで満喫しましょう。
+            江戸時代初期に香積寺の三栄和尚が植樹したことに始まり、現在では約4,000本ものモミジが飯盛山を覆い尽くす愛知県豊田市の「香嵐渓（こうらんけい）」。11月になると、イロハモミジやオオモミジなど11種類の冬景色が赤・橙・黄・緑の「五色冬景色」となって巴川（ともえがわ）沿いを染め上げます。朱塗りの「待月橋（たいげつきょう）」周辺の絶景や、巴川に映る夜間ライトアップは息をのむ美しさ。散策後は、飲泉もできる医学の湯「猿投温泉（さなげおんせん）」などの名宿で、三河牛や香ばしい名物五平餅、清流鮎の塩焼きをふるさと納税トラベルクーポンでお得に心ゆくまで満喫しましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                香嵐渓のシンボル「待月橋」と巴川沿いの紅葉トンネル</h3>
+                香嵐渓のシンボル「待月橋」と巴川沿いの冬の温泉情緒トンネル</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                巴川にかかる朱塗りの待月橋から眺める紅葉のグラデーション。川面に映り込む木々と清流のせせらぎが織りなす景観は、東海地方屈指の紅葉スポットです。
+                巴川にかかる朱塗りの待月橋から眺める冬の温泉情緒のグラデーション。川面に映り込む木々と清流のせせらぎが織りなす景観は、東海地方屈指の冬の温泉情緒スポットです。
               </p>
             </div>
   
 
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">2</span>
-                夕暮れから始まる幻想的な巴川紅葉ライトアップ</h3>
+                夕暮れから始まる幻想的な巴川冬の温泉情緒ライトアップ</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                香嵐渓もみじまつり期間中の日没から21時まで実施されるライトアップ。黄金色に照らされた飯盛山と巴川の水鏡が創り出す幽玄な夜景は必見です。
+                香嵐渓冬景色まつり期間中の日没から21時まで実施されるライトアップ。黄金色に照らされた飯盛山と巴川の水鏡が創り出す幽玄な夜景は必見です。
               </p>
             </div>
   
@@ -467,11 +467,11 @@ export default function FeatureArticlePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/autumn-aichi-toyota-korankei-momiji-lightup-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の香嵐渓」4000本のもみじ狩りと巴川ライトアップ！三河の名湯と美食を味わうおすすめ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「秋の香嵐渓」4000本の冬景色狩りと巴川ライトアップ！三河の名湯と美食を味わうおすすめ宿5選</span>
             </a>
             <a href="/autumn-budget-aichi-toyohashi-houraijisan-curry-udon-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「豊橋」鳳来寺山紅葉拠点＆豊橋カレーうどん！2,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「豊橋」鳳来寺山冬の温泉情緒拠点＆豊橋カレーうどん！2,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
             <a href="/furusato-tax-book-library-hotel-retreat-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"4000本のもみじが燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知"} url={"https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/"} />
+        <ShareButtons title={"4000本の冬景色が燃える東海随一の名所・香嵐渓！巴川ライトアップ＆猿投温泉宿×ふるさと納税厳選ガイド愛知"} url={"https://croud-travel.pages.dev/furusato-tax-korankei-aichi-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

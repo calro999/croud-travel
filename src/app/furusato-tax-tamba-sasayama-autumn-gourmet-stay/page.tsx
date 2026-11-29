@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月中旬〜11月下旬に旬のピークを迎える丹波黒枝豆・丹波栗・松茸・本場ぼたん鍋（猪肉）。重要伝統的建造物群保存地区の篠山城下町で、風情ある宿と丹波篠山温泉をふるさと納税でお得に満喫。',
   keywords: ["丹波栗）", "丹波篠山城下町の古民家宿", "名物ぼたん鍋", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/",
   },
   openGraph: {
-    title: '丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月中旬〜11月下旬に旬のピークを迎える丹波黒枝豆・丹波栗・松茸・本場ぼたん鍋（猪肉）。重要伝統的建造物群保存地区の篠山城下町で、風情ある宿と丹波篠山温泉をふるさと納税でお得に満喫。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tamba-sasayama-autumn-gourmet-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "丹波篠山・篠山城下町・こんだの秋（10月〜11月）の見どころや旬の味覚は？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町紅葉が最高のシーズンです。息をのむ秋の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
+          "text": "例年10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町冬の温泉情緒が最高のシーズンです。息をのむ秋の絶景とともに、この時期にしか味わえない旬のブランド食材や名物鍋をご堪能いただけます。"
         }
       },
       {
@@ -102,12 +102,12 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】丹波篠山の秋の味覚狩り（丹波黒枝豆・丹波栗）＆丹波篠山城下町の古民家宿・名物ぼたん鍋｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             秋の味覚の王者「丹波黒枝豆」「丹波栗」「ぼたん鍋」が集結。歴史息づく城下町の隠れ宿で過ごす極上の美食旅。
           </p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
-            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町紅葉</span>
+            <span className="flex items-center gap-1">📅 旬のシーズン：10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町冬の温泉情緒</span>
             <span className="flex items-center gap-1">♨️ 自慢の泉質＆贅沢秋会席</span>
             <span className="flex items-center gap-1">🎁 実質自己負担2,000円で高級宿ステイ</span>
           </div>
@@ -210,7 +210,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                深山幽谷の静寂と川のせせらぎに包まれる秘湯の一軒宿。秋には山全体が紅葉に染まり、秘伝味噌で味わうぼたん鍋の深いコクが五臓六腑に染み渡ります。
+                深山幽谷の静寂と川のせせらぎに包まれる秘湯の一軒宿。秋には山全体が冬の温泉情緒に染まり、秘伝味噌で味わうぼたん鍋の深いコクが五臓六腑に染み渡ります。
               </p>
             </div>
           </div>
@@ -340,7 +340,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">おすすめの過ごし方・魅力</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                江戸・明治・大正の町家に泊まり、篠山の歴史と暮らすように滞在。地産地消の絶品フレンチと城下町の紅葉が心に深く刻まれます。
+                江戸・明治・大正の町家に泊まり、篠山の歴史と暮らすように滞在。地産地消の絶品フレンチと城下町の冬の温泉情緒が心に深く刻まれます。
               </p>
             </div>
           </div>
@@ -395,7 +395,7 @@ export default function Page() {
             <div className="border-b border-slate-100 pb-4">
               <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 丹波篠山・篠山城下町・こんだの秋のベストシーズンはいつですか？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
-                例年10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町紅葉が最高の見頃となります。標高差や気候に合わせて色づきや食材の旬が移り変わり、10月から11月下旬まで長く楽しめます。
+                例年10月中旬〜11月下旬の「味覚の宝庫」丹波篠山の黒枝豆解禁と城下町冬の温泉情緒が最高の見頃となります。標高差や気候に合わせて色づきや食材の旬が移り変わり、10月から11月下旬まで長く楽しめます。
               </p>
             </div>
             <div className="border-b border-slate-100 pb-4">
@@ -518,16 +518,22 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -538,9 +544,13 @@ export default function Page() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -557,7 +567,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
+  title: '【12/31締切】湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
   description: '10月中旬〜11月上旬に見頃を迎える関東屈指の冬の観光名所「日光・中禅寺湖・いろは坂・華厳の滝」。湖畔のクラシックリゾートや乳白色硫黄泉の湯元温泉宿「ホテル花庵」「中禅寺金谷ホテル」「湯元板屋」。とちぎ和牛と湯波会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
   keywords: ["いろは坂", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/"
   },
   openGraph: {
-    title: '湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
+    title: '【12/31締切】湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド',
     description: '10月中旬〜11月上旬に見頃を迎える関東屈指の冬の観光名所「日光・中禅寺湖・いろは坂・華厳の滝」。湖畔のクラシックリゾートや乳白色硫黄泉の湯元温泉宿「ホテル花庵」「中禅寺金谷ホテル」「湯元板屋」。とちぎ和牛と湯波会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-nikko-chuzenji-autumn-foliage-stay/',
     siteName: '旅宿クラウド',
@@ -58,7 +58,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">日光中禅寺湖・いろは坂紅葉＆にごり湯宿特集</span>
+        <span className="text-stone-800 font-bold">日光中禅寺湖・いろは坂冬の温泉情緒＆にごり湯宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,9 +66,9 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              日光中禅寺湖＆いろは坂 絶景紅葉・乳白色硫黄泉名宿特集
+              日光中禅寺湖＆いろは坂 絶景冬の温泉情緒・乳白色硫黄泉名宿特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】湖面に映える錦秋の男体山！日光中禅寺湖・いろは坂＆奥日光にごり湯温泉宿×ふるさと納税厳選ガイド</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月中旬〜11月上旬に見頃を迎える関東屈指の冬の観光名所「日光・中禅寺湖・いろは坂・華厳の滝」。湖畔のクラシックリゾートや乳白色硫黄泉の湯元温泉宿「ホテル花庵」「中禅寺金谷ホテル」「湯元板屋」。とちぎ和牛と湯波会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -93,9 +93,9 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
         {/* リード文セクション */}
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
-          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">標高千二百メートルの湖畔を彩るカエデとブナの紅葉。エメラルドグリーンの湖面と名湯硫黄泉に癒やされる秋旅へ</h2>
+          <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">標高千二百メートルの湖畔を彩るカエデとブナの冬の温泉情緒。エメラルドグリーンの湖面と名湯硫黄泉に癒やされる秋旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            標高約1,269mに位置し、日本屈指の高所湖として知られる栃木県・日光「中禅寺湖」。10月中旬から11月上旬にかけて、名峰・男体山の山肌や湖畔の原生林が一斉に朱・黄・橙の鮮烈なグラデーションに染まり、中禅寺湖クルーズの遊覧船や「いろは坂」「華厳の滝」から眺めるパノラマは息を呑む美しさです。さらに奥日光へと進めば、日本で4番目に濃いとされる名湯「日光湯元温泉（含硫黄-ナトリウム・カルシウム-硫酸塩・炭酸水素塩温泉）」の乳白色のにごり湯が旅人を温かく迎えてくれます。全客室から中禅寺湖を一望し二種の異なる源泉温泉を楽しめる和モダン宿「ホテル花庵」、木立の中に佇み日本最古のリゾートホテルの伝統と本格フレンチを継承する名門「中禅寺金谷ホテル」、そして開湯千二百年の濃厚なにごり湯を源泉かけ流しで守り続ける老舗旅館「奥日光湯元温泉 湯元板屋」。秋の日光ドライブ旅行を楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）でお得に予約し、歴史と大自然が調和する至高の紅葉ステイを満喫しましょう。
+            標高約1,269mに位置し、日本屈指の高所湖として知られる栃木県・日光「中禅寺湖」。10月中旬から11月上旬にかけて、名峰・男体山の山肌や湖畔の原生林が一斉に朱・黄・橙の鮮烈なグラデーションに染まり、中禅寺湖クルーズの遊覧船や「いろは坂」「華厳の滝」から眺めるパノラマは息を呑む美しさです。さらに奥日光へと進めば、日本で4番目に濃いとされる名湯「日光湯元温泉（含硫黄-ナトリウム・カルシウム-硫酸塩・炭酸水素塩温泉）」の乳白色のにごり湯が旅人を温かく迎えてくれます。全客室から中禅寺湖を一望し二種の異なる源泉温泉を楽しめる和モダン宿「ホテル花庵」、木立の中に佇み日本最古のリゾートホテルの伝統と本格フレンチを継承する名門「中禅寺金谷ホテル」、そして開湯千二百年の濃厚なにごり湯を源泉かけ流しで守り続ける老舗旅館「奥日光湯元温泉 湯元板屋」。秋の日光ドライブ旅行を楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）でお得に予約し、歴史と大自然が調和する至高の冬の温泉情緒ステイを満喫しましょう。
           </p>
         </section>
 
@@ -109,10 +109,10 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">いろは坂・華厳の滝・中禅寺湖遊覧船！関東屈指の紅葉ゴールデンルート</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">いろは坂・華厳の滝・中禅寺湖遊覧船！関東屈指の冬の温泉情緒ゴールデンルート</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                曲がりくねるいろは坂の絶景ドライブから、落差97mの華厳の滝、そして中禅寺湖の紅葉クルーズまで、秋の日光ならではのハイライトを凝縮して楽しめます。
+                曲がりくねるいろは坂の絶景ドライブから、落差97mの華厳の滝、そして中禅寺湖の冬の温泉情緒クルーズまで、秋の日光ならではのハイライトを凝縮して楽しめます。
               </p>
             </div>
   
@@ -256,7 +256,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      中禅寺湖の北岸、豊かなミズナラの原生林に囲まれた歴史あるリゾートホテル。館内の温泉露天風呂「空ぶろ（そらぶろ）」では、昼は木漏れ日と色づく紅葉を、夜は満天の星空を仰ぎながら日光湯元の濃厚なにごり湯を満喫できます。ダイニングでは金谷ホテル伝統の本格フランス料理フルコースを提供。洗練されたおもてなしと暖炉の温もりが、優雅で格調高い大人のリゾート休日を演出します。
+                      中禅寺湖の北岸、豊かなミズナラの原生林に囲まれた歴史あるリゾートホテル。館内の温泉露天風呂「空ぶろ（そらぶろ）」では、昼は木漏れ日と色づく冬の温泉情緒を、夜は満天の星空を仰ぎながら日光湯元の濃厚なにごり湯を満喫できます。ダイニングでは金谷ホテル伝統の本格フランス料理フルコースを提供。洗練されたおもてなしと暖炉の温もりが、優雅で格調高い大人のリゾート休日を演出します。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 日光国立公園内、中禅寺湖畔に建つログハウス風洋式ホテル。露天温泉「空ぶろ－ＳＯＲＡＢＵＲＯ－」有り。</div>
@@ -371,7 +371,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
-                【紅葉渓谷美＆清流露天風呂×ふるさと納税】鬼怒川・鳴子・祖谷渓の隠れ宿
+                【冬の温泉情緒渓谷美＆清流露天風呂×ふるさと納税】鬼怒川・鳴子・祖谷渓の隠れ宿
               </Link>
             </li>
   
@@ -518,7 +518,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
             </a>
             <a href="/autumn-budget-tochigi-utsunomiya-station-gyoza-oya-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宇都宮駅前」日光紅葉前泊＆名物宇都宮餃子！2,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宇都宮駅前」日光冬の温泉情緒前泊＆名物宇都宮餃子！2,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
             <a href="/dog-friendly-private-onsen-bath-resort-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -559,16 +559,22 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -579,9 +585,13 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -598,7 +608,7 @@ export default function FurusatoNikkoChuzenjiAutumnFoliageStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

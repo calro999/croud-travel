@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '仙台の奥座敷・秋保温泉と磊々峡の奇岩紅葉！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城',
-  description: '10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな紅葉、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。',
+  title: '【12/31締切】仙台の奥座敷・秋保温泉と磊々峡の奇岩の雪景色と名湯！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城',
+  description: '10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな冬の温泉情緒、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。',
   keywords: ["仙台の奥座敷", "篝火露天風呂宿×ふるさと納税", "2026年末・冬休み対応", "宮城", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '仙台の奥座敷・秋保温泉と磊々峡の奇岩紅葉！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城',
-    description: '10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな紅葉、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '【12/31締切】仙台の奥座敷・秋保温泉と磊々峡の奇岩の雪景色と名湯！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城',
+    description: '10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな冬の温泉情緒、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "仙台の奥座敷・秋保温泉と磊々峡の奇岩紅葉！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城",
-    "description": "10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな紅葉、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
+    "headline": "仙台の奥座敷・秋保温泉と磊々峡の奇岩冬の温泉情緒！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城",
+    "description": "10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな冬の温泉情緒、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "仙台の奥座敷・秋保温泉と磊々峡の奇岩紅葉！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城", "item": "https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "仙台の奥座敷・秋保温泉と磊々峡の奇岩冬の温泉情緒！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】宮城", "item": "https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">仙台の奥座敷・秋保温泉 磊々峡紅葉＆篝火の湯名湯宿特集</span>
+        <span className="text-stone-800 font-bold">仙台の奥座敷・秋保温泉 磊々峡冬の温泉情緒＆篝火の湯名湯宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              仙台・秋保温泉＆磊々峡紅葉特集
+              仙台・秋保温泉＆磊々峡冬の温泉情緒特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">仙台の奥座敷・秋保温泉と磊々峡の奇岩紅葉！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】仙台の奥座敷・秋保温泉と磊々峡の奇岩の雪景色と名湯！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな紅葉、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
+              10月中旬〜11月上旬に見頃を迎える伊達政宗公ゆかりの名湯「秋保温泉」と「磊々峡（らいらいきょう）」。ハートのくぼみ・覗橋や国指定名勝「秋保大滝」のダイナミックな冬の温泉情緒、名宿「篝火の湯 緑水亭」「茶寮宗園」「心和む名湯の宿 曽良一」で仙台牛ステーキや三陸の戻りカツオ・鮑を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 10月中旬〜11月上旬（磊々峡・秋保大滝紅葉ピーク）
+                <span>🗓️</span> 10月中旬〜11月上旬（磊々峡・秋保大滝冬の温泉情緒ピーク）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"仙台の奥座敷・秋保温泉と磊々峡の奇岩紅葉！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/"} />
+        <ShareButtons title={"仙台の奥座敷・秋保温泉と磊々峡の奇岩冬の温泉情緒！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,7 +96,7 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">名取川が削り出した奇岩の渓谷美！伊達の歴史薫る奥州三名湯・秋保</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            宮城県仙台市中心部から車で約30分、日本三御湯・奥州三名湯の一つに数えられる「秋保温泉（あきうおんせん）」。名取川沿いに約1kmにわたって巨岩・奇岩が続く「磊々峡（らいらいきょう）」は、10月中旬から11月上旬にかけて赤や黄色の木々に彩られ、遊歩道から覗く清流と紅葉のコントラストが見事です。覗橋から見下ろす自然の「ハートのくぼみ」や、日本三大名瀑の一つ「秋保大滝」の豪快な景観は必見。夜には幻想的な篝火が灯る露天風呂に浸かり、最高級ブランド「仙台牛」や三陸の海の幸をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
+            宮城県仙台市中心部から車で約30分、日本三御湯・奥州三名湯の一つに数えられる「秋保温泉（あきうおんせん）」。名取川沿いに約1kmにわたって巨岩・奇岩が続く「磊々峡（らいらいきょう）」は、10月中旬から11月上旬にかけて赤や黄色の木々に彩られ、遊歩道から覗く清流と冬の温泉情緒のコントラストが見事です。覗橋から見下ろす自然の「ハートのくぼみ」や、日本三大名瀑の一つ「秋保大滝」の豪快な景観は必見。夜には幻想的な篝火が灯る露天風呂に浸かり、最高級ブランド「仙台牛」や三陸の海の幸をふるさと納税トラベルクーポンでお得に味わい尽くしましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
@@ -105,7 +105,7 @@ export default function FeatureArticlePage() {
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
                 奇岩怪石が連なる「磊々峡」散策と恋人の聖地・覗橋</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                名取川の浸食によってできた深さ約20mの渓谷。岩肌を彩るもみじを眺めながら歩く遊歩道や、覗橋の上から見下ろすハート型のくぼみ岩は人気のスポットです。
+                名取川の浸食によってできた深さ約20mの渓谷。岩肌を彩る冬景色を眺めながら歩く遊歩道や、覗橋の上から見下ろすハート型のくぼみ岩は人気のスポットです。
               </p>
             </div>
   
@@ -114,7 +114,7 @@ export default function FeatureArticlePage() {
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">2</span>
                 幅6m・落差55mの豪快な名瀑「秋保大滝」の錦秋絵巻</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                国の名勝に指定され、日本の滝百選にも選ばれている秋保大滝。展望台からの大パノラマや滝壺まで降りて見上げる大迫力の水しぶきと紅葉の競演は息をのむ美しさです。
+                国の名勝に指定され、日本の滝百選にも選ばれている秋保大滝。展望台からの大パノラマや滝壺まで降りて見上げる大迫力の水しぶきと冬の温泉情緒の競演は息をのむ美しさです。
               </p>
             </div>
   
@@ -471,7 +471,7 @@ export default function FeatureArticlePage() {
             </a>
             <a href="/furusato-tax-miyagi-matsushima-shiogama-kaki-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三景・松島＆塩竈の秋！松島湾の紅葉ライトアップ・解禁松島牡蠣＆極上三陸海鮮</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三景・松島＆塩竈の秋！松島湾の冬の温泉情緒ライトアップ・解禁松島牡蠣＆極上三陸海鮮</span>
             </a>
             <a href="/miyagi-matsushima-shiogama-bay-seafood-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"仙台の奥座敷・秋保温泉と磊々峡の奇岩紅葉！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/"} />
+        <ShareButtons title={"仙台の奥座敷・秋保温泉と磊々峡の奇岩冬の温泉情緒！名瀑秋保大滝＆篝火露天風呂宿×ふるさと納税厳選ガイド宮城"} url={"https://croud-travel.pages.dev/furusato-tax-akiu-rairaikyo-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

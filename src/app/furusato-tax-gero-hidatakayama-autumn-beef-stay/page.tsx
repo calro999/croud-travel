@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
+  title: '【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
   description: '10月〜11月は日本三名泉「下呂温泉」と古い町並みが美しい「飛騨高山」のベストシーズン！pH9.2を誇る天然の化粧水のようなとろとろ美肌湯と、霜降り「A5等級飛騨牛」のすき焼き・しゃぶしゃぶ・ステーキを堪能。「小川屋」「冨岳」「菊半旅館」など厳選名宿を、',
   keywords: ["日本三名泉のとろとろ美肌湯", "とろける飛騨牛！下呂温泉", "2026年末・冬休み対応", "岐阜", "旅宿クラウド", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/"
   },
   openGraph: {
-    title: '日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
+    title: '【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜',
     description: '10月〜11月は日本三名泉「下呂温泉」と古い町並みが美しい「飛騨高山」のベストシーズン！pH9.2を誇る天然の化粧水のようなとろとろ美肌湯と、霜降り「A5等級飛騨牛」のすき焼き・しゃぶしゃぶ・ステーキを堪能。「小川屋」「冨岳」「菊半旅館」など厳選名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-gero-hidatakayama-autumn-beef-stay/',
     siteName: '旅宿クラウド',
@@ -68,7 +68,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               下呂温泉・日本三名泉＆飛騨高山・極上飛騨牛すき焼き美食宿特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三名泉のとろとろ美肌湯＆とろける飛騨牛！下呂温泉・飛騨高山秋の味覚プレミアム名宿×ふるさと納税厳選ガイド岐阜</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月〜11月は日本三名泉「下呂温泉」と古い町並みが美しい「飛騨高山」のベストシーズン！pH9.2を誇る天然の化粧水のようなとろとろ美肌湯と、霜降り「A5等級飛騨牛」のすき焼き・しゃぶしゃぶ・ステーキを堪能。「小川屋」「冨岳」「菊半旅館」など厳選名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -104,7 +104,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">美容液のように肌を包み込む日本屈指の美肌泉と、口の中でとろける極上飛騨牛。飛騨路の秋の贅を味わい尽くす温泉旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            草津・有馬と並び「日本三名泉」と称えられ、室町時代の僧・万里集九や江戸時代の儒学者・林羅山もその効能を絶賛した岐阜県「下呂温泉」。アルカリ性単純温泉（pH9.2）の源泉は、まるで天然の美容液のようにとろりとして滑らかで、湯船に浸かった瞬間に肌がつるつるすべすべになることから「美肌の湯」として全国の女性や温泉ファンを魅了し続けています。そして秋の下呂・飛騨高山を訪れる最大の歓びが、この地が誇る最高峰ブランド和牛「飛騨牛」の美食体験。きめ細やかな霜降りと上品な脂の甘みが特徴のA5ランク飛騨牛を、炭火焼きステーキ、濃厚な割り下で味わうすき焼き、または香ばしい朴葉味噌焼きで味わう贅沢は格別です。百帖空間の畳風呂やホワイトイオンバスなど多彩な湯殿を誇る名門「小川屋」、飛騨川のせせらぎを望む展望露天風呂とお部屋食で飛騨牛を堪能できる「冨岳」、そして下呂でも希少な源泉かけ流し100％を貫く老舗の湯宿「菊半旅館」。秋の高山祭やせせらぎ街道の紅葉ドライブとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して実質自己負担2,000円で賢く予約し、至高の飛騨温泉ステイを満喫しましょう。
+            草津・有馬と並び「日本三名泉」と称えられ、室町時代の僧・万里集九や江戸時代の儒学者・林羅山もその効能を絶賛した岐阜県「下呂温泉」。アルカリ性単純温泉（pH9.2）の源泉は、まるで天然の美容液のようにとろりとして滑らかで、湯船に浸かった瞬間に肌がつるつるすべすべになることから「美肌の湯」として全国の女性や温泉ファンを魅了し続けています。そして秋の下呂・飛騨高山を訪れる最大の歓びが、この地が誇る最高峰ブランド和牛「飛騨牛」の美食体験。きめ細やかな霜降りと上品な脂の甘みが特徴のA5ランク飛騨牛を、炭火焼きステーキ、濃厚な割り下で味わうすき焼き、または香ばしい朴葉味噌焼きで味わう贅沢は格別です。百帖空間の畳風呂やホワイトイオンバスなど多彩な湯殿を誇る名門「小川屋」、飛騨川のせせらぎを望む展望露天風呂とお部屋食で飛騨牛を堪能できる「冨岳」、そして下呂でも希少な源泉かけ流し100％を貫く老舗の湯宿「菊半旅館」。秋の高山祭やせせらぎ街道の冬の温泉情緒ドライブとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して実質自己負担2,000円で賢く予約し、至高の飛騨温泉ステイを満喫しましょう。
           </p>
         </section>
 
@@ -144,10 +144,10 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   03
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">せせらぎ街道の紅葉ドライブ＆飛騨高山「古い町並み」食べ歩き散策</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">せせらぎ街道の冬の温泉情緒ドライブ＆飛騨高山「古い町並み」食べ歩き散策</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                日本屈指の紅葉ドライブルート・せせらぎ街道を抜けて高山へ。出格子の町家が連なる古い町並みで、みたらし団子や飛騨牛握り寿司の散策を楽しめます。
+                日本屈指の冬の温泉情緒ドライブルート・せせらぎ街道を抜けて高山へ。出格子の町家が連なる古い町並みで、みたらし団子や飛騨牛握り寿司の散策を楽しめます。
               </p>
             </div>
   
@@ -265,7 +265,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      飛騨川沿いの絶好のロケーションに建ち、すべての客室から川のせせらぎと下呂温泉街の夜景を見渡せる落ち着きの温泉旅館。最上階5階にある展望大浴場や露天風呂からは、山々の紅葉と澄んだ秋空を眺めながらの名湯浴みが楽しめます。食事は朝夕ともにお部屋食を基本としており、選び抜かれた極上飛騨牛のステーキやしゃぶしゃぶ会席をプライベートな空間で心ゆくまで堪能できるのが最大の魅力です。
+                      飛騨川沿いの絶好のロケーションに建ち、すべての客室から川のせせらぎと下呂温泉街の夜景を見渡せる落ち着きの温泉旅館。最上階5階にある展望大浴場や露天風呂からは、山々の冬の温泉情緒と澄んだ秋空を眺めながらの名湯浴みが楽しめます。食事は朝夕ともにお部屋食を基本としており、選び抜かれた極上飛騨牛のステーキやしゃぶしゃぶ会席をプライベートな空間で心ゆくまで堪能できるのが最大の魅力です。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 【夕食・朝食ともにお部屋食！】★源泉掛流し貸切温泉あり★露天から飛騨川一望●温泉街近し●</div>
@@ -568,16 +568,22 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -588,9 +594,13 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -607,7 +617,7 @@ export default function FurusatoGeroHidaTakayamaAutumnBeefStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

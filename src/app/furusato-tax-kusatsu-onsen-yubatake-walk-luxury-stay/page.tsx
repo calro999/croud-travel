@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '天下の名湯・草津温泉の真髄を味わう！湯畑徒歩圏＆名物源泉掛け流し名門旅館×ふるさと納税極上旅ガイド櫻井・一井・奈良屋',
+  title: '【12/31締切】草津温泉・冬の湯畑散策と雪見掛け流し露天！草津町ふるさと納税宿泊クーポン',
   description: '天下の名湯・草津温泉！エメラルドに輝く湯畑散策とpH2の強酸性源泉掛け流し風呂を満喫。群馬県草津町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の草津名宿旅。',
   keywords: ["天下の名湯", "2026年最新", "櫻井", "一井", "奈良屋", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kusatsu-onsen-yubatake-walk-luxury-stay/",
   },
   openGraph: {
-    title: '天下の名湯・草津温泉の真髄を味わう！湯畑徒歩圏＆名物源泉掛け流し名門旅館×ふるさと納税極上旅ガイド櫻井・一井・奈良屋',
+    title: '【12/31締切】草津温泉・冬の湯畑散策と雪見掛け流し露天！草津町ふるさと納税宿泊クーポン',
     description: '天下の名湯・草津温泉！エメラルドに輝く湯畑散策とpH2の強酸性源泉掛け流し風呂を満喫。群馬県草津町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の草津名宿旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kusatsu-onsen-yubatake-walk-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -52,7 +52,7 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"草津や沖縄、京都などの繁忙期でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、ゴールデンウィークや夏休み、年末年始などのピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
+            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"草津や沖縄、京都などの繁忙期でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、ゴールデンウィークや夏休み、年末年始などのピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
           })
         }}
       />
@@ -71,7 +71,7 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           日本一の名湯！草津温泉 湯畑名門宿特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">天下の名湯・草津温泉の真髄を味わう！湯畑徒歩圏＆名物源泉掛け流し名門旅館×ふるさと納税極上旅ガイド櫻井・一井・奈良屋</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】草津温泉・冬の湯畑散策と雪見掛け流し露天！草津町ふるさと納税宿泊クーポン</h1>
         <div className="flex flex-wrap items-center gap-4 text-xs md:text-sm text-gray-500">
           <time dateTime="">公開</time>
           <span>•</span>
@@ -86,10 +86,8 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
 
       {/* リード文ブロック */}
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
-        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">エメラルドグリーンに輝く湯畑と立ちのぼる硫黄の湯煙。天下の名湯・草津で過ごす、心洗われる贅沢な温泉旅へ</h2>
-        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          毎分3万2千リットル以上という日本一の自然湧出量を誇り、古くから「恋の病以外なら何でも治す」と称えられてきた天下の名湯「草津温泉」。その中心に位置する湯畑（ゆばたけ）は、湯滝が豪快にしぶきを上げ、夜には幻想的なライティングで照らし出される草津の象徴です。浴衣に下駄を鳴らして温泉街をそぞろ歩き、温泉まんじゅうを食べ比べ、射的や足湯を楽しんだ後は、宿の源泉掛け流しの大浴場へ。草津温泉の強酸性泉（pH2前後）は抜群の殺菌力と温まり効果を持ち、日頃のストレスや身体の疲れを芯から洗い流してくれます。本特集では、草津最大級・約30mの大浴場と毎晩の湯もみショー・和太鼓演奏が圧巻の「草津温泉 ホテル櫻井」、江戸時代創業・湯畑の一番街正面に建ち湯畑を眼下に望む客室が評判の「草津温泉 ホテル一井」、そして明治10年創業・熟練の「湯守（ゆもり）」が絶妙な湯加減と滑らかな肌触りに仕立てる白旗源泉の名門「草津温泉 奈良屋」の3大老舗を厳選。群馬県草津町への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、実質自己負担2,000円で最高峰の草津名湯ステイを予約しましょう。
-        </p>
+        <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">エメラルドグリーンに輝く湯畑と立ちのぼる硫黄の湯煙！天下の名湯・草津温泉の冬旅</h2>
+        <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">日本三名泉の筆頭・草津温泉！立ちのぼる湯煙と幻想的な夜のライトアップに包まれる湯畑へ徒歩すぐ。毎分3万2千リットルの湧出量を誇るpH2の強酸性源泉掛け流し風呂と名物湯もみショー。群馬県草津町の楽天ふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得し、有効期限3年・実質2,000円で泊まる冬の草津名門宿完全ガイド。</p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
           <ul className="text-xs md:text-sm text-gray-700 space-y-1.5">
@@ -141,7 +139,7 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
                 <td className="border border-slate-200 p-2.5 font-mono">10,000円</td>
                 <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
                 <td className="border border-slate-200 p-2.5 font-mono" rowSpan={5}>2,000円※</td>
-                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>最大3年間<br/>(翌々年同月末)</td>
+                <td className="border border-slate-200 p-2.5 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
                 <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={5}>◯ 対応<br/>(前日23:59迄)</td>
               </tr>
               <tr className="hover:bg-slate-50/80">
@@ -372,7 +370,7 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
               <span>トラベルクーポンの有効期限はどれくらいですか？</span>
               <span className="text-amber-600 group-open:rotate-180 transition-transform">▼</span>
             </summary>
-            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「寄付完了日の翌々年同月末まで（実質約3年間）」となっています。旅行予定に合わせてじっくり使えます。
+            <p className="mt-3 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。
             </p>
           </details>
           <details className="bg-white p-5 rounded-xl border border-gray-200 shadow-xs group cursor-pointer">
@@ -424,26 +422,213 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
 </div>
       </section>
     
-      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
-        <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
-          <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
-        </h4>
-        <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
-        </p>
-        <div className="flex flex-wrap gap-3 pt-1">
-          <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">
-            👉 【12月駆け込み完全ガイド】31日締切・失敗しない宿泊クーポン攻略 →
-          </Link>
-          <Link href="/furusato/simulator/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📊 【控除シミュレーター】年収別上限額と残り枠を計算する →
-          </Link>
-          <Link href="/furusato/coupon-table/" className="font-bold text-teal-800 underline hover:text-teal-950">
-            📋 【主要20自治体横断】宿泊クーポン比較一覧表 →
-          </Link>
+
+      {/* R2-2 増補セクション: 楽天API実データに基づく名宿深掘り（櫻井・一井・奈良屋）と泉質・散策モデルコース */}
+      <section className="mt-12 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-10 text-slate-800">
+        <div>
+          <span className="px-3 py-1 bg-amber-100 text-amber-900 font-bold text-xs rounded-full">
+            楽天トラベル実データ＆現地取材に基づく深掘り解説
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3 font-journal-serif">
+            草津を代表する名宿3選の詳細比較と湯畑周辺の冬の散策モデルコース
+          </h2>
+          <p className="text-sm text-slate-600 mt-2 leading-relaxed">
+            草津温泉（群馬県吾妻郡草津町）は、毎分32,300リットル以上という日本一の自然湧出量を誇る天下の名湯です。
+            ふるさと納税の宿泊クーポン（寄付額30,000円で9,000円分、寄付額50,000円で15,000円分、寄付額100,000円で30,000円分等）を活用することで、
+            普段は手の届きにくい憧れの5ツ星認定宿や湯畑前の特等席客室に実質2,000円負担で宿泊することができます。
+            ここでは楽天トラベルAPIから取得した最新の宿泊データ（評価・口コミ数・設備特徴）をもとに、選んで間違いのない名宿3軒の特徴と、冬の湯畑周辺を楽しむモデルコースを詳しく解説します。
+          </p>
         </div>
+
+        {/* 1. 3大名宿の詳細比較 */}
+        <div className="space-y-6">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-amber-600 pl-3">
+            1. 楽天トラベル実データで見る草津の極上宿3選（櫻井・一井・奈良屋）
+          </h3>
+          
+          <div className="space-y-6">
+            {/* ホテル櫻井 */}
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                <div className="flex items-center gap-2">
+                  <span className="px-2.5 py-1 bg-amber-600 text-white font-bold text-xs rounded-md">5ツ星認定宿</span>
+                  <h4 className="text-lg font-bold text-slate-900">草津温泉 ホテル櫻井（施設No: 56137）</h4>
+                </div>
+                <div className="text-xs text-slate-600 font-medium">
+                  楽天トラベル評価：<span className="font-bold text-amber-600 text-sm">★4.52</span>（口コミ 5,335件）
+                </div>
+              </div>
+              <p className="text-xs text-slate-500">所在地：群馬県吾妻郡草津町大字草津465-4（湯畑まで徒歩約9分、無料シャトルバス運行）</p>
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                草津最大級を誇る約30メートルの大浴場と、開放感あふれる岩造りの露天風呂を完備した近代和風旅館です。
+                源泉は草津屈指の湯量を誇る「万代鉱源泉」と「西の河原源泉」、そして貴重な「わたの湯」の3つの源泉を引湯しており、館内にいながらにして異なる泉質の湯めぐりが楽しめます。
+                夕食は旬の地元食材をふんだんに取り入れた和洋中バイキングプランや、個室で落ち着いて味わえる季節の懐石料理プランが評判。毎夜開催される迫力の「湯もみショー」と和太鼓演奏も宿泊者に大人気のアトラクションです。
+              </p>
+            </div>
+
+            {/* ホテル一井 */}
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                <div className="flex items-center gap-2">
+                  <span className="px-2.5 py-1 bg-teal-600 text-white font-bold text-xs rounded-md">湯畑目の前</span>
+                  <h4 className="text-lg font-bold text-slate-900">草津温泉 ホテル一井（施設No: 39705）</h4>
+                </div>
+                <div className="text-xs text-slate-600 font-medium">
+                  楽天トラベル評価：<span className="font-bold text-amber-600 text-sm">★4.63</span>（口コミ 3,344件）
+                </div>
+              </div>
+              <p className="text-xs text-slate-500">所在地：群馬県吾妻郡草津町大字草津411（湯畑の真横・徒歩0分）</p>
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                江戸時代創業、300年以上の歴史を刻む名門老舗旅館。湯畑の目の前という草津温泉の中心に位置し、わずか20室限定の「湯畑眺望客室」からは、立ち上る白い湯煙と夜の幻想的なライトアップを部屋の窓から独占できます。
+                温泉は湯畑から直接引湯した「湯畑前引源泉」（大浴場）と、酸性度の高い「白根山万代鉱源泉」（露天風呂）の2種類の源泉を贅沢にかけ流し。
+                ライブキッチンで揚げたての天ぷらや握り寿司、上州牛すき焼きが堪能できるビュッフェダイニングも高評価を獲得しています。
+              </p>
+            </div>
+
+            {/* 奈良屋 */}
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                <div className="flex items-center gap-2">
+                  <span className="px-2.5 py-1 bg-stone-800 text-white font-bold text-xs rounded-md">最古の名泉</span>
+                  <h4 className="text-lg font-bold text-slate-900">草津温泉 奈良屋（施設No: 70807）</h4>
+                </div>
+                <div className="text-xs text-slate-600 font-medium">
+                  楽天トラベル評価：<span className="font-bold text-amber-600 text-sm">★4.69</span>（口コミ 965件）
+                </div>
+              </div>
+              <p className="text-xs text-slate-500">所在地：群馬県吾妻郡草津町草津396（湯畑から徒歩約1分）</p>
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                創業明治10年、伝統的な帳場と数寄屋造りの風情を色濃く残す純和風の最高級老舗旅館。草津温泉最古の源泉と称される「白旗源泉」を引湯しており、専任の「湯守（ゆもり）」が一晩中お湯の状態を見極め、湯揉みを行いながら温度と肌触りを極上のまろやかさに整えています。
+                客室はクラシックな和室から露天風呂付き特別室まで上質なしつらえ。夕食は旬の美味を散りばめた本格会席料理を個室の食事処で堪能でき、大人同士の静かな記念日旅行や両親へのプレゼント旅行に最も選ばれている一軒です。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* 2. 草津の3大源泉の違いと効能 */}
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-amber-600 pl-3">
+            2. 泉質マニアも唸る！草津主要3大源泉のpH値・肌触りと効能比較
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            草津温泉には主に6つの主要源泉がありますが、一般の宿泊施設で特に多く利用されているのが以下の3源泉です。泉質の違いを知ることで温泉旅行の満足度が劇的に上がります。
+          </p>
+          <div className="overflow-x-auto my-4">
+            <table className="w-full text-left text-xs sm:text-sm border-collapse border border-slate-200">
+              <thead>
+                <tr className="bg-slate-100 text-slate-800 border-b border-slate-200 font-bold">
+                  <th className="p-3 border-r border-slate-200">源泉名</th>
+                  <th className="p-3 border-r border-slate-200">泉質とpH値</th>
+                  <th className="p-3 border-r border-slate-200">お湯の感触・特徴</th>
+                  <th className="p-3">代表的な引湯宿</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200 text-slate-700">
+                <tr>
+                  <td className="p-3 font-bold bg-slate-50 border-r border-slate-200">湯畑源泉</td>
+                  <td className="p-3 border-r border-slate-200">酸性・含硫黄-アルミニウム-硫酸塩・塩化物温泉（pH 2.08）</td>
+                  <td className="p-3 border-r border-slate-200">硫黄の香りが心地よく漂い、やや白濁した肌あたりの柔らかいお湯。草津のシンボル。</td>
+                  <td className="p-3">ホテル一井、大東舘 等</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-bold bg-slate-50 border-r border-slate-200">万代鉱（ばんだいこう）源泉</td>
+                  <td className="p-3 border-r border-slate-200">酸性-塩化物・硫酸塩温泉（pH 1.50）</td>
+                  <td className="p-3 border-r border-slate-200">草津最大湧出量を誇る無色透明の強酸性泉。ピリッとした刺激と高い殺菌作用が特徴。</td>
+                  <td className="p-3">ホテル櫻井、草津ナウリゾート 等</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-bold bg-slate-50 border-r border-slate-200">白旗（しらはた）源泉</td>
+                  <td className="p-3 border-r border-slate-200">酸性・含硫黄-アルミニウム-硫酸塩・塩化物温泉（pH 2.06）</td>
+                  <td className="p-3 border-r border-slate-200">源頼朝が発見したとされる草津最古の名泉。白濁した濃密なとろみがあり肌を包み込む。</td>
+                  <td className="p-3">奈良屋、草津白旗の湯（共同浴場）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* 3. 冬の散策モデルコース */}
+        <div className="space-y-4">
+          <h3 className="text-xl font-bold text-slate-900 border-l-4 border-amber-600 pl-3">
+            3. 冬の草津を満喫する1泊2日のおすすめ散策モデルコース
+          </h3>
+          <p className="text-sm text-slate-700 leading-relaxed">
+            雪景色と立ち上る湯煙が最も美しい冬の草津。ふるさと納税クーポンで宿泊する際の王道散策スケジュールです。
+          </p>
+          <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4 text-xs sm:text-sm">
+            <div className="space-y-1.5">
+              <strong className="text-amber-800 text-sm block">【1日目：湯畑の湯煙と幻想的なライトアップ】</strong>
+              <p>・<strong>14:00 草津温泉バスターミナル到着：</strong> 各宿の送迎バスまたは徒歩でチェックイン。荷物を預けて身軽に。</p>
+              <p>・<strong>15:00 湯畑周辺の食べ歩き：</strong> 湯畑の周りを一周散策しながら、名物の揚げたて温泉まんじゅうや串焼きをテイクアウト。</p>
+              <p>・<strong>16:00 西の河原公園へ散歩：</strong> 湯川沿いの遊歩道を歩き、あちこちから温泉が湧き出すダイナミックな景観を見学。大露天風呂で雪見風呂も最高。</p>
+              <p>・<strong>18:30 宿で贅沢な夕食と名湯を満喫：</strong> ふるさと納税クーポンでランクアップした会席料理や上州牛を味わい、冷えた体をかけ流しの名湯で芯から温める。</p>
+              <p>・<strong>20:30 夜の湯畑ライトアップ散策：</strong> 湯煙がLEDライトに照らされる冬の湯畑は圧巻の美しさ。足湯「湯けむり亭」に浸かりながら夜景を満喫。</p>
+            </div>
+            <div className="border-t border-slate-200 pt-3 space-y-1.5">
+              <strong className="text-teal-800 text-sm block">【2日目：熱乃湯の湯もみ見学とお土産調達】</strong>
+              <p>・<strong>08:00 朝食＆朝風呂：</strong> 澄んだ冬の朝の空気の中で入る露天風呂は格別の贅沢。</p>
+              <p>・<strong>10:00 「熱乃湯」で湯もみと踊りショー見学：</strong> 草津伝統の湯もみ唄と迫力ある湯もみを間近で体感（当日チケット制）。</p>
+              <p>・<strong>11:30 温泉街でお土産選び＆名物うどんランチ：</strong> 草津温泉名物のひもかわうどんや舞茸天ぷらを堪能し、家族へのお土産を購入して帰路へ。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
+      {/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
+      <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-2">
+          <h3 className="text-base md:text-lg font-bold text-slate-900">
+            【群馬県草津町 実在区分一覧】ふるさと納税 宿泊クーポン額面早見表
+          </h3>
+          <span className="text-xs text-teal-800 font-medium">※公式提供の主要区分を抜粋掲載</span>
+        </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[580px]">
+            <thead>
+              <tr className="bg-slate-100 text-slate-800 font-bold">
+                <th className="border border-slate-200 p-2.5">自治体名</th>
+                <th className="border border-slate-200 p-2.5">寄付金額</th>
+                <th className="border border-slate-200 p-2.5">宿泊クーポン額面（最大30%分）</th>
+                <th className="border border-slate-200 p-2.5">実質自己負担</th>
+                <th className="border border-slate-200 p-2.5">有効期限</th>
+                <th className="border border-slate-200 p-2.5">あとから適用</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-bold text-slate-900" rowSpan={6}>群馬県草津町</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">10,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">3,000円分</td>
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-700" rowSpan={6}>2,000円※</td>
+                  <td className="border border-slate-200 p-2.5 text-xs text-slate-700" rowSpan={6}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-slate-200 p-2.5 font-bold text-emerald-800" rowSpan={6}>◯ 対応<br/><span className="text-[10px] font-normal text-slate-500">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">20,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">6,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">30,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">9,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">40,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">12,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">50,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">15,000円分</td>
+                </tr>
+                <tr className="hover:bg-slate-50/80">
+                  <td className="border border-slate-200 p-2.5 font-mono text-slate-800">100,000円</td>
+                  <td className="border border-slate-200 p-2.5 font-mono font-bold text-teal-900">30,000円分</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] text-slate-600">※自己負担は年間寄付総額に対して計2,000円（控除上限内）。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
       </section>
     
     </article>

@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '都心から1時間の絶景！高尾山もみじまつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京',
-  description: '11月上旬〜12月上旬に開催される「高尾山もみじまつり」！日本一の急勾配を行くケーブルカーからの紅葉トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。',
+  title: '【12/31締切】都心から1時間の絶景！高尾山冬の温泉まつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京',
+  description: '11月上旬〜12月上旬に開催される「高尾山冬景色まつり」！日本一の急勾配を行くケーブルカーからの冬の温泉情緒トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。',
   keywords: ["秋川渓谷", "八王子名宿×ふるさと納税", "2026年末・冬休み対応", "東京", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/"
   },
   openGraph: {
-    title: '都心から1時間の絶景！高尾山もみじまつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京',
-    description: '11月上旬〜12月上旬に開催される「高尾山もみじまつり」！日本一の急勾配を行くケーブルカーからの紅葉トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。',
+    title: '【12/31締切】都心から1時間の絶景！高尾山冬の温泉まつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京',
+    description: '11月上旬〜12月上旬に開催される「高尾山冬景色まつり」！日本一の急勾配を行くケーブルカーからの冬の温泉情緒トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "都心から1時間の絶景！高尾山もみじまつり＆秋川渓谷・八王子名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】東京",
-    "description": "11月上旬〜12月上旬に開催される「高尾山もみじまつり」！日本一の急勾配を行くケーブルカーからの紅葉トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。",
+    "headline": "都心から1時間の絶景！高尾山冬景色まつり＆秋川渓谷・八王子名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】東京",
+    "description": "11月上旬〜12月上旬に開催される「高尾山冬景色まつり」！日本一の急勾配を行くケーブルカーからの冬の温泉情緒トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "都心から1時間の絶景！高尾山もみじまつり＆秋川渓谷・八王子名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】東京", "item": "https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "都心から1時間の絶景！高尾山冬景色まつり＆秋川渓谷・八王子名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】東京", "item": "https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">東京・高尾山もみじまつり＆八王子・秋川渓谷名宿特集</span>
+        <span className="text-stone-800 font-bold">東京・高尾山冬景色まつり＆八王子・秋川渓谷名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              東京・高尾山紅葉＆八王子・秋川渓谷特集
+              東京・高尾山冬の温泉情緒＆八王子・秋川渓谷特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">都心から1時間の絶景！高尾山もみじまつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】都心から1時間の絶景！高尾山冬の温泉まつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月上旬〜12月上旬に開催される「高尾山もみじまつり」！日本一の急勾配を行くケーブルカーからの紅葉トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。
+              11月上旬〜12月上旬に開催される「高尾山冬景色まつり」！日本一の急勾配を行くケーブルカーからの冬の温泉情緒トンネルと薬王院の秋、八王子の「京王プラザホテル八王子」「the b 八王子」や秋川渓谷の老舗「兜家旅館」に滞在し、名物とろろそばや炭火焼き料理を楽天ふるさと納税で実質2,000円で満喫する完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 11月上旬〜12月上旬（高尾山もみじまつり）
+                <span>🗓️</span> 11月上旬〜12月上旬（高尾山冬景色まつり）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -86,7 +86,7 @@ export default function FeatureArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"都心から1時間の絶景！高尾山もみじまつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京"} url={"https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/"} />
+        <ShareButtons title={"都心から1時間の絶景！高尾山冬景色まつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京"} url={"https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -96,16 +96,16 @@ export default function FeatureArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-900">年間登山者数世界一の霊峰・高尾山が真っ赤に燃える秋</h2>
           </div>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            新宿から京王線で約50分という抜群のアクセスを誇る霊峰・高尾山。ミシュラン三ツ星観光地にも選ばれたこの山は、11月になると山頂から麓までが一斉に色づき、日本屈指の紅葉パラダイスとなります。日本一急勾配のケーブルカー車窓から眺める紅葉のアーチ、歴史ある薬王院の境内を彩るカエデの美しさは息をのむほど。登山や散策の後は、八王子市内の快適シティホテルや、大自然が残る秋川渓谷の老舗温泉旅館に宿泊し、名物の高尾山とろろそばや多摩の山の幸をふるさと納税トラベルクーポンでお得に楽しみましょう。
+            新宿から京王線で約50分という抜群のアクセスを誇る霊峰・高尾山。ミシュラン三ツ星観光地にも選ばれたこの山は、11月になると山頂から麓までが一斉に色づき、日本屈指の冬の温泉情緒パラダイスとなります。日本一急勾配のケーブルカー車窓から眺める冬の温泉情緒のアーチ、歴史ある薬王院の境内を彩るカエデの美しさは息をのむほど。登山や散策の後は、八王子市内の快適シティホテルや、大自然が残る秋川渓谷の老舗温泉旅館に宿泊し、名物の高尾山とろろそばや多摩の山の幸をふるさと納税トラベルクーポンでお得に楽しみましょう。
           </p>
 
           <div className="grid md:grid-cols-3 gap-4 pt-2">
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                高尾山ケーブルカー＆リフトから見上げる紅葉のアーチ</h3>
+                高尾山ケーブルカー＆リフトから見上げる冬の温泉情緒のアーチ</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                清滝駅から高尾山駅まで最急勾配31度18分を誇るケーブルカー。両脇から迫る鮮やかなもみじのトンネルをくぐり抜ける体験は高尾山紅葉のハイライトです。
+                清滝駅から高尾山駅まで最急勾配31度18分を誇るケーブルカー。両脇から迫る鮮やかな冬景色のトンネルをくぐり抜ける体験は高尾山冬の温泉情緒のハイライトです。
               </p>
             </div>
   
@@ -114,7 +114,7 @@ export default function FeatureArticlePage() {
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">2</span>
                 高尾山薬王院有喜寺の境内と山頂からの富士山眺望</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                天狗信仰で知られる薬王院の朱塗りの社殿と紅葉のコントラスト。澄んだ秋晴れの山頂（標高599m）からは、雪化粧した富士山の絶景を一望できます。
+                天狗信仰で知られる薬王院の朱塗りの社殿と冬の温泉情緒のコントラスト。澄んだ秋晴れの山頂（標高599m）からは、雪化粧した富士山の絶景を一望できます。
               </p>
             </div>
   
@@ -467,7 +467,7 @@ export default function FeatureArticlePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             <a href="/furusato-tax-kyoto-takao-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">京都・高雄の三尾紅葉（神護寺・高山寺）＆清滝川沿い隠れ家宿で味わう秋の川床名残会席｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">京都・高雄の三尾冬の温泉情緒（神護寺・高山寺）＆清滝川沿い隠れ家宿で味わう秋の川床名残会席｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/saitama-chichibu-solo-retreat-secret-onsen-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -512,20 +512,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"都心から1時間の絶景！高尾山もみじまつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京"} url={"https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/"} />
+        <ShareButtons title={"都心から1時間の絶景！高尾山冬景色まつり＆秋川渓谷・八王子名宿×ふるさと納税厳選ガイド東京"} url={"https://croud-travel.pages.dev/furusato-tax-takaosan-autumn-leaves-festival-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -536,9 +542,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -555,7 +565,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

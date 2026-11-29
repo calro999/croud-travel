@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '奇岩巨石と紅葉の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨',
-  description: '10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る紅葉の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、',
+  title: '【12/31締切】奇岩巨石と冬景色と名湯の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨',
+  description: '10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る冬の温泉情緒の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、',
   keywords: ["昇仙峡", "武田信玄公の隠し湯", "甲府湯村温泉名宿×ふるさと納税", "2026年末・冬休み対応", "山梨", "旅宿クラウド", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '奇岩巨石と紅葉の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨',
-    description: '10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る紅葉の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '【12/31締切】奇岩巨石と冬景色と名湯の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨',
+    description: '10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る冬の温泉情緒の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -26,8 +26,8 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "奇岩巨石と紅葉の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山梨 | 旅宿クラウド",
-    "description": "10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る紅葉の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "headline": "奇岩巨石と冬の温泉情緒の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山梨 | 旅宿クラウド",
+    "description": "10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る冬の温泉情緒の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -40,7 +40,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "奇岩巨石と紅葉の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山梨 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "奇岩巨石と冬の温泉情緒の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】山梨 | 旅宿クラウド", "item": "https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/" }
     ]
   };
 
@@ -58,7 +58,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">昇仙峡覚円峰紅葉＆甲府湯村温泉名宿特集</span>
+        <span className="text-stone-800 font-bold">昇仙峡覚円峰冬の温泉情緒＆甲府湯村温泉名宿特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -66,11 +66,11 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              日本一の渓谷美・昇仙峡紅葉＆甲府湯村温泉名門宿特集
+              日本一の渓谷美・昇仙峡冬の温泉情緒＆甲府湯村温泉名門宿特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">奇岩巨石と紅葉の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山形</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】奇岩巨石と冬景色と名湯の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る紅葉の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              10月下旬〜11月下旬に見頃を迎える「日本一の渓谷美」御岳昇仙峡（覚円峰・仙娥滝）！巨岩奇石と清流を彩る冬の温泉情緒の遊歩道と、開湯千二百年・武田信玄公の隠し湯「甲府湯村温泉」！皇族も宿泊する名門「常磐ホテル」、太宰治ゆかりの「旅館明治」、自家源泉の「柳屋」。甲州牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -87,7 +87,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"奇岩巨石と紅葉の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨"} url={"https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/"} />
+        <ShareButtons title={"奇岩巨石と冬の温泉情緒の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨"} url={"https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
@@ -95,7 +95,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">主峰・覚円峰の白い花崗岩に映える真紅のモミジ。武田信玄公が愛した名湯と甲州の秋の味覚に憩う歴史旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            国の特別名勝に指定され「日本一の渓谷美」と称される山梨県甲府市の「御岳昇仙峡（みたけしょうせんきょう）」。10月下旬から11月下旬にかけて、落差30mの壮大な「仙娥滝（せんがたき）」や高さ約180mの白く切り立つ主峰「覚円峰（かくえんぼう）」を取り囲む花崗岩の岸壁が一斉にモミジやカエデ、ナナカマドで鮮やかに色づき、清流沿いの遊歩道を歩けば大自然が創り出した彫刻美と紅葉の競演に息を呑みます。そして昇仙峡から車でわずか約20分、甲府の奥座敷に位置するのが、弘法大師が開湯し武田信玄公が陣中傷を癒やす隠し湯とした「甲府湯村温泉」です。弱アルカリ性単純温泉の源泉が毎分豊富に湧き出し、肌触りまろやかで神経痛や疲労回復に優れた効能を発揮。広大な日本庭園と数々の将棋名人戦の舞台として知られる名門「常磐ホテル」、太宰治が名作『パンドラの匣』を執筆した歴史を伝える老舗「旅館明治」、そして豊富な自家源泉を贅沢に掛け流す数寄屋造りの宿「柳屋」。極上の甲州牛溶岩焼きや旬の松茸・甲斐サーモンとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質2,000円で予約し、風情あふれる甲府の秋旅へ出かけましょう。
+            国の特別名勝に指定され「日本一の渓谷美」と称される山梨県甲府市の「御岳昇仙峡（みたけしょうせんきょう）」。10月下旬から11月下旬にかけて、落差30mの壮大な「仙娥滝（せんがたき）」や高さ約180mの白く切り立つ主峰「覚円峰（かくえんぼう）」を取り囲む花崗岩の岸壁が一斉にモミジやカエデ、ナナカマドで鮮やかに色づき、清流沿いの遊歩道を歩けば大自然が創り出した彫刻美と冬の温泉情緒の競演に息を呑みます。そして昇仙峡から車でわずか約20分、甲府の奥座敷に位置するのが、弘法大師が開湯し武田信玄公が陣中傷を癒やす隠し湯とした「甲府湯村温泉」です。弱アルカリ性単純温泉の源泉が毎分豊富に湧き出し、肌触りまろやかで神経痛や疲労回復に優れた効能を発揮。広大な日本庭園と数々の将棋名人戦の舞台として知られる名門「常磐ホテル」、太宰治が名作『パンドラの匣』を執筆した歴史を伝える老舗「旅館明治」、そして豊富な自家源泉を贅沢に掛け流す数寄屋造りの宿「柳屋」。極上の甲州牛溶岩焼きや旬の松茸・甲斐サーモンとともに、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質2,000円で予約し、風情あふれる甲府の秋旅へ出かけましょう。
           </p>
         </section>
 
@@ -112,7 +112,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
                 <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">特別名勝「昇仙峡」の覚円峰・仙娥滝＆昇仙峡ロープウェイからの富士山ビュー</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
-                花崗岩の絶壁と清流、紅葉が織りなす圧倒的な渓谷美。ロープウェイ山頂パノラマ台からは紅葉の山々と遠く富士山を望む大パノラマが広がります。
+                花崗岩の絶壁と清流、冬の温泉情緒が織りなす圧倒的な渓谷美。ロープウェイ山頂パノラマ台からは冬の温泉情緒の山々と遠く富士山を望む大パノラマが広がります。
               </p>
             </div>
   
@@ -406,7 +406,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
                 【最大30%還元・実質2,000円負担で泊まる名湯】高級温泉旅館＆憧れの老舗宿完全ガイド
               </Link>
-            （奇岩巨石と紅葉の断崖美）</li>
+            （奇岩巨石と冬の温泉情緒の断崖美）</li>
   
           </ul>
         </section>
@@ -426,7 +426,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「奇岩巨石と紅葉の断崖美（日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「奇岩巨石と冬の温泉情緒の断崖美（日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨）」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -514,7 +514,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
             </a>
             <a href="/furusato-tax-arima-zuihoji-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">有馬温泉・瑞宝寺公園の錦秋もみじ狩り＆太閤の金泉銀泉！極上神戸牛会席宿×ふるさと納税厳選ガイド兵庫</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">有馬温泉・瑞宝寺公園の錦秋冬景色狩り＆太閤の金泉銀泉！極上神戸牛会席宿×ふるさと納税厳選ガイド兵庫</span>
             </a>
             <a href="/furusato-tax-crab-all-you-can-eat-winter-buffet-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -522,7 +522,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
             </a>
             <a href="/furusato-tax-hyogo-kobe-rokko-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">兵庫・神戸 六甲山紅葉パノラマ＆日本三古湯 有馬温泉！金泉・銀泉の極上湯処と神戸牛会席｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">兵庫・神戸 六甲山冬の温泉情緒パノラマ＆日本三古湯 有馬温泉！金泉・銀泉の極上湯処と神戸牛会席｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -555,20 +555,26 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"奇岩巨石と紅葉の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨"} url={"https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/"} />
+        <ShareButtons title={"奇岩巨石と冬の温泉情緒の断崖美！日本五大渓谷・昇仙峡＆武田信玄公の隠し湯・甲府湯村温泉名宿×ふるさと納税厳選ガイド山梨"} url={"https://croud-travel.pages.dev/furusato-tax-shosenkyo-yumura-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -579,9 +585,13 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -598,7 +608,7 @@ export default function FurusatoShosenkyoYumuraAutumnLeavesStayPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

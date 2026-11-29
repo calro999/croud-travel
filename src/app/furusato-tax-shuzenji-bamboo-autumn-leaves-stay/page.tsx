@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税厳選ガイド静岡',
+  title: '【12/31締切】伊豆の小京都・修善寺温泉の竹林の小径冬景色と名湯＆桂川冬の温泉散策！登録文化財名宿×ふるさと納税厳選ガイド静岡',
   description: '11月中旬〜12月上旬に見頃を迎える伊豆随一の冬の観光名所「修善寺温泉（しゅぜんじおんせん）」。竹林の小径や桂川の朱塗りの橋を彩るモミジ、修禅寺庭園の特別公開、国の登録有形文化財の老舗宿「新井旅館」「瑞の里 〇久旅館」「柳生の庄」で伊豆の地魚・天城軍鶏・わさび会席を堪能。',
-  keywords: ["伊豆の小京都", "修善寺温泉の竹林の小径紅葉", "2026年末・冬休み対応", "静岡", "温泉宿", "宿泊予約", "楽天トラベル"],
+  keywords: ["伊豆の小京都", "修善寺温泉の竹林の小径冬の温泉情緒", "2026年末・冬休み対応", "静岡", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税厳選ガイド静岡',
+    title: '【12/31締切】伊豆の小京都・修善寺温泉の竹林の小径冬景色と名湯＆桂川冬の温泉散策！登録文化財名宿×ふるさと納税厳選ガイド静岡',
     description: '11月中旬〜12月上旬に見頃を迎える伊豆随一の冬の観光名所「修善寺温泉（しゅぜんじおんせん）」。竹林の小径や桂川の朱塗りの橋を彩るモミジ、修禅寺庭園の特別公開、国の登録有形文化財の老舗宿「新井旅館」「瑞の里 〇久旅館」「柳生の庄」で伊豆の地魚・天城軍鶏・わさび会席を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FeatureArticlePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】静岡",
+    "headline": "伊豆の小京都・修善寺温泉の竹林の小径冬の温泉情緒＆桂川冬景色散策！登録文化財名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】静岡",
     "description": "11月中旬〜12月上旬に見頃を迎える伊豆随一の冬の観光名所「修善寺温泉（しゅぜんじおんせん）」。竹林の小径や桂川の朱塗りの橋を彩るモミジ、修禅寺庭園の特別公開、国の登録有形文化財の老舗宿「新井旅館」「瑞の里 〇久旅館」「柳生の庄」で伊豆の地魚・天城軍鶏・わさび会席を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。",
     "url": "https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/",
     "publisher": {
@@ -39,7 +39,7 @@ export default function FeatureArticlePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】静岡", "item": "https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "伊豆の小京都・修善寺温泉の竹林の小径冬の温泉情緒＆桂川冬景色散策！登録文化財名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】静岡", "item": "https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/" }
     ]
   };
 
@@ -57,7 +57,7 @@ export default function FeatureArticlePage() {
         <span>&gt;</span>
         <Link href="/features/" className="hover:text-stone-800 underline">特集一覧</Link>
         <span>&gt;</span>
-        <span className="text-stone-800 font-bold">伊豆の小京都・修善寺温泉 竹林の小径紅葉＆文化財名湯旅館特集</span>
+        <span className="text-stone-800 font-bold">伊豆の小京都・修善寺温泉 竹林の小径冬の温泉情緒＆文化財名湯旅館特集</span>
       </nav>
 
       {/* ヒーローセクション */}
@@ -65,15 +65,15 @@ export default function FeatureArticlePage() {
         <div className="bg-gradient-to-br from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-amber-900/40 relative overflow-hidden">
           <div className="relative z-10 space-y-4">
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
-              伊豆・修善寺温泉＆竹林の小径紅葉特集
+              伊豆・修善寺温泉＆竹林の小径冬の温泉情緒特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税厳選ガイド静岡</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】伊豆の小京都・修善寺温泉の竹林の小径冬景色と名湯＆桂川冬の温泉散策！登録文化財名宿×ふるさと納税厳選ガイド静岡</h1>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月中旬〜12月上旬に見頃を迎える伊豆随一の冬の観光名所「修善寺温泉（しゅぜんじおんせん）」。竹林の小径や桂川の朱塗りの橋を彩るモミジ、修禅寺庭園の特別公開、国の登録有形文化財の老舗宿「新井旅館」「瑞の里 〇久旅館」「柳生の庄」で伊豆の地魚・天城軍鶏・わさび会席を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
-                <span>🗓️</span> 11月中旬〜12月上旬（修善寺温泉もみじまつり見頃期）
+                <span>🗓️</span> 11月中旬〜12月上旬（修善寺温泉冬景色まつり見頃期）
               </span>
               <span className="flex items-center gap-1.5">
                 <span>🎫</span> 楽天ふるさと納税トラベルクーポン対象
@@ -95,7 +95,7 @@ export default function FeatureArticlePage() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税厳選ガイド静岡"} url={"https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/"} />
+        <ShareButtons title={"伊豆の小京都・修善寺温泉の竹林の小径冬の温泉情緒＆桂川冬景色散策！登録文化財名宿×ふるさと納税厳選ガイド静岡"} url={"https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -112,9 +112,9 @@ export default function FeatureArticlePage() {
             
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-2">
               <h3 className="font-bold text-stone-900 text-lg flex items-center gap-2"><span className="w-7 h-7 rounded-full bg-amber-100 text-amber-800 text-sm font-bold flex items-center justify-center">1</span>
-                竹林の小径と桂川にかかる5つの朱塗り橋紅葉めぐり</h3>
+                竹林の小径と桂川にかかる5つの朱塗り橋冬の温泉情緒めぐり</h3>
               <p className="text-stone-700 text-sm leading-relaxed pl-9">
-                青々と茂る竹林の中央に設けられた円形ベンチから見上げる空と紅葉のコントラスト。渡月橋や虎渓橋など、恋が実ると伝わる朱塗りの橋を渡る散策路は風情満点です。
+                青々と茂る竹林の中央に設けられた円形ベンチから見上げる空と冬の温泉情緒のコントラスト。渡月橋や虎渓橋など、恋が実ると伝わる朱塗りの橋を渡る散策路は風情満点です。
               </p>
             </div>
   
@@ -521,20 +521,26 @@ export default function FeatureArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税厳選ガイド静岡"} url={"https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/"} />
+        <ShareButtons title={"伊豆の小京都・修善寺温泉の竹林の小径冬の温泉情緒＆桂川冬景色散策！登録文化財名宿×ふるさと納税厳選ガイド静岡"} url={"https://croud-travel.pages.dev/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
+      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
-          <h3 className="text-base md:text-lg font-bold text-amber-300 border-b border-stone-800 pb-2">
-            【寄付額別】ふるさと納税 宿泊クーポン額面＆有効期限早見表
-          </h3>
+          <div className="border-b border-stone-800 pb-2">
+            <h3 className="text-base md:text-lg font-bold text-amber-300">
+              【制度の仕組み】楽天ふるさと納税 宿泊クーポン額面早見表
+            </h3>
+            <p className="text-xs text-amber-400/90 mt-1">
+              ※これは楽天トラベルクーポンの一般的な仕組みの早見表です。実際の寄付額の区分・ラインナップは自治体ごとに異なります。
+            </p>
+          </div>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left border-collapse border border-stone-800 min-w-[500px] text-stone-300">
               <thead>
                 <tr className="bg-stone-950 text-amber-200 font-bold">
-                  <th className="border border-stone-800 p-2.5">寄付金額</th>
+                  <th className="border border-stone-800 p-2.5">代表的な寄付金額</th>
                   <th className="border border-stone-800 p-2.5">宿泊クーポン額面（最大30%分）</th>
                   <th className="border border-stone-800 p-2.5">実質自己負担</th>
                   <th className="border border-stone-800 p-2.5">有効期限</th>
@@ -545,9 +551,13 @@ export default function FeatureArticlePage() {
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">10,000円</td>
                   <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">3,000円分</td>
-                  <td className="border border-stone-800 p-2 font-mono" rowSpan={4}>2,000円※</td>
-                  <td className="border border-stone-800 p-2" rowSpan={4}>最大3年間</td>
-                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={4}>◯ 可能</td>
+                  <td className="border border-stone-800 p-2 font-mono" rowSpan={5}>2,000円※</td>
+                  <td className="border border-stone-800 p-2 text-xs" rowSpan={5}>利用開始日（寄付翌々日）から3年間</td>
+                  <td className="border border-stone-800 p-2 font-bold text-emerald-400" rowSpan={5}>◯ 可能<br/><span className="text-[10px] font-normal text-stone-400">（前日23:59迄・一部除外あり）</span></td>
+                </tr>
+                <tr>
+                  <td className="border border-stone-800 p-2 font-mono">20,000円</td>
+                  <td className="border border-stone-800 p-2 font-mono font-bold text-amber-300">6,000円分</td>
                 </tr>
                 <tr>
                   <td className="border border-stone-800 p-2 font-mono">30,000円</td>
@@ -564,7 +574,7 @@ export default function FeatureArticlePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。チェックイン前日まであとから割引適用可能です。</p>
+          <p className="text-[11px] text-stone-500">※上限内なら年間何自治体に寄付しても実質負担は合計2,000円。有効期限は楽天トラベル公式定義に基づき利用開始日（原則寄付日の翌々日）から3年間有効。チェックイン前日23:59まであとから割引適用可能です（東横インなど一部除外あり）。</p>
         </div>
       </section>
     

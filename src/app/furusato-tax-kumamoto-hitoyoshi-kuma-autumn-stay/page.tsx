@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬景色と名湯＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の熊本・人吉＆球磨特集！日本三大急流・球磨川を包む幻想的な秋の「人吉霧」、国宝・青井阿蘇神社の秋風情、開湯700年の歴史を誇る美肌名湯「人吉温泉」、球磨川の落ち鮎や黒毛和牛・500年の歴史を持つ本場球磨焼酎をふるさと納税トラベルで味わう南九州の歴史旅。',
   keywords: ["熊本", "球磨焼酎", "鮎の塩焼き会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/",
   },
   openGraph: {
-    title: '熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬景色と名湯＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の熊本・人吉＆球磨特集！日本三大急流・球磨川を包む幻想的な秋の「人吉霧」、国宝・青井阿蘇神社の秋風情、開湯700年の歴史を誇る美肌名湯「人吉温泉」、球磨川の落ち鮎や黒毛和牛・500年の歴史を持つ本場球磨焼酎をふるさと納税トラベルで味わう南九州の歴史旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月・11月の熊本・人吉＆球磨特集！日本三大急流・球磨川を包む幻想的な秋の「人吉霧」、国宝・青井阿蘇神社の秋風情、開湯700年の歴史を誇る美肌名湯「人吉温泉」、球磨川の落ち鮎や黒毛和牛・500年の歴史を持つ本場球磨焼酎をふるさと納税トラベルで味わう南九州の歴史旅。",
     "author": {
       "@type": "Organization",
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "熊本・人吉＆球磨川流域の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月下旬（人吉朝霧シーズン・落ち鮎旬・紅葉見頃）（人吉盆地の朝霧パノラマ・青井阿蘇神社おくんち祭り・球磨川紅葉下り）が見頃のピークとなります。山々や渓谷・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月下旬（人吉朝霧シーズン・落ち鮎旬・冬の温泉情緒見頃）（人吉盆地の朝霧パノラマ・青井阿蘇神社おくんち祭り・球磨川冬の温泉情緒下り）が見頃のピークとなります。山々や渓谷・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "熊本・人吉＆球磨川流域へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬景色と名湯＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の熊本・人吉＆球磨特集！日本三大急流・球磨川を包む幻想的な秋の「人吉霧」、国宝・青井阿蘇神社の秋風情、開湯700年の歴史を誇る美肌名湯「人吉温泉」、球磨川の落ち鮎や黒毛和牛・500年の歴史を持つ本場球磨焼酎をふるさと納税トラベルで味わう南九州の歴史旅。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 熊本・人吉＆球磨川流域</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（人吉朝霧シーズン・落ち鮎旬・紅葉見頃）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月下旬（人吉朝霧シーズン・落ち鮎旬・冬の温泉情緒見頃）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席"} url={"https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/"} />
+        <ShareButtons title={"熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席"} url={"https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の熊本・人吉＆球磨川流域を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「熊本・人吉＆球磨川流域」は、人吉盆地の朝霧パノラマ・青井阿蘇神社おくんち祭り・球磨川紅葉下りなど、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「熊本・人吉＆球磨川流域」は、人吉盆地の朝霧パノラマ・青井阿蘇神社おくんち祭り・球磨川冬の温泉情緒下りなど、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -143,7 +143,7 @@ export default function Page() {
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
               <ul className="text-sm text-stone-600 space-y-2">
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>国宝 青井阿蘇神社（茅葺き屋根の社殿）</li>
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>人吉城跡（繊月城・紅葉と石垣）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>人吉城跡（繊月城・冬の温泉情緒と石垣）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>球磨川下り（清流ラフティング＆舟下り）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>人吉温泉駅（からくり時計）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>球磨焼酎ミュージアム白岳伝承蔵</li>
@@ -315,7 +315,7 @@ export default function Page() {
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、国宝 青井阿蘇神社（茅葺き屋根の社殿）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（球磨川産落ち鮎の塩焼きなど）の贅沢ランチ</li>
-                <li><span className="font-semibold text-amber-700">14:30</span> - 人吉城跡（繊月城・紅葉と石垣）へ移動。午後の柔らかな木漏れ日の中で絶景撮影</li>
+                <li><span className="font-semibold text-amber-700">14:30</span> - 人吉城跡（繊月城・冬の温泉情緒と石垣）へ移動。午後の柔らかな木漏れ日の中で絶景撮影</li>
                 <li><span className="font-semibold text-amber-700">16:30</span> - 厳選宿へチェックイン。名湯で旅の疲れを心地よく癒やす</li>
                 <li><span className="font-semibold text-amber-700">18:30</span> - 料理長特製の秋会席膳。地酒とともに旬の美味に舌鼓</li>
               </ul>
@@ -340,13 +340,13 @@ export default function Page() {
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
             <Link href="/furusato-tax-akita-tazawako-nyuto-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 秋田・乳頭温泉郷＆田沢湖（秘湯紅葉＆きりたんぽ）特集
+              → 秋田・乳頭温泉郷＆田沢湖（秘湯冬の温泉情緒＆きりたんぽ）特集
             </Link>
             <Link href="/furusato-tax-nagano-komagane-senjojiki-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 長野・千畳敷カール＆早太郎温泉（黄金紅葉＆信州アルプス牛）特集
+              → 長野・千畳敷カール＆早太郎温泉（黄金冬の温泉情緒＆信州アルプス牛）特集
             </Link>
             <Link href="/furusato-tax-miyazaki-takachiho-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 宮崎・高千穂峡＆神話の里（真名井の滝紅葉＆高千穂牛）特集
+              → 宮崎・高千穂峡＆神話の里（真名井の滝冬の温泉情緒＆高千穂牛）特集
             </Link>
             <Link href="/furusato-tax-nara-yoshino-dorogawa-autumn-stay/" className="text-emerald-800 hover:underline">
               → 奈良・吉野＆洞川温泉（レトロ街並み＆ぼたん鍋）特集
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイド」各宿の強みと基本情報</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -522,7 +522,7 @@ export default function Page() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り　１５台　無料　予約不要</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>薬師の湯宿　龍乃榊の滞在ポイント：</strong>「熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>薬師の湯宿　龍乃榊の滞在ポイント：</strong>「熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社紅葉＆球磨焼酎・鮎の塩焼き会席"} url={"https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/"} />
+        <ShareButtons title={"熊本・人吉温泉と球磨川の秋霧！国宝青井阿蘇神社冬の温泉情緒＆球磨焼酎・鮎の塩焼き会席"} url={"https://croud-travel.pages.dev/furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-kumamoto-hitoyoshi-kuma-autumn-stay" />
 </div>

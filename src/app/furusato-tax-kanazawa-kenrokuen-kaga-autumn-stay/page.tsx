@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】金沢・兼六園の雪吊り冬景色と名湯と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の石川・金沢＆湯涌温泉特集！日本三名園・兼六園の伝統行事「雪吊り作業」と錦秋の庭園美、11月6日解禁の冬の王様「加能ガニ（越前・松葉蟹）」、竹久夢二ゆかりの金沢の奥座敷「湯涌温泉」の美肌湯をふるさと納税トラベルで楽しむ贅沢プラン。',
-  keywords: ["金沢", "兼六園の雪吊り紅葉と奥座敷", "湯涌温泉！加能ガニ解禁", "加賀百万石の秋会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
+  keywords: ["金沢", "兼六園の雪吊り冬の温泉情緒と奥座敷", "湯涌温泉！加能ガニ解禁", "加賀百万石の秋会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/",
   },
   openGraph: {
-    title: '金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】金沢・兼六園の雪吊り冬景色と名湯と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の石川・金沢＆湯涌温泉特集！日本三名園・兼六園の伝統行事「雪吊り作業」と錦秋の庭園美、11月6日解禁の冬の王様「加能ガニ（越前・松葉蟹）」、竹久夢二ゆかりの金沢の奥座敷「湯涌温泉」の美肌湯をふるさと納税トラベルで楽しむ贅沢プラン。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月・11月の石川・金沢＆湯涌温泉特集！日本三名園・兼六園の伝統行事「雪吊り作業」と錦秋の庭園美、11月6日解禁の冬の王様「加能ガニ（越前・松葉蟹）」、竹久夢二ゆかりの金沢の奥座敷「湯涌温泉」の美肌湯をふるさと納税トラベルで楽しむ贅沢プラン。",
     "author": {
       "@type": "Organization",
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "石川・金沢＆湯涌温泉の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月下旬〜11月下旬（兼六園雪吊り＆紅葉・加能ガニ初競り・寒ブリ）（兼六園の雪吊り作業と紅葉・ひがし茶屋街の秋風情・11月6日加能ガニ解禁）が見頃のピークとなります。山々や海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月下旬〜11月下旬（兼六園雪吊り＆冬の温泉情緒・加能ガニ初競り・寒ブリ）（兼六園の雪吊り作業と冬の温泉情緒・ひがし茶屋街の秋風情・11月6日加能ガニ解禁）が見頃のピークとなります。山々や海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "石川・金沢＆湯涌温泉へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】金沢・兼六園の雪吊り冬景色と名湯と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の石川・金沢＆湯涌温泉特集！日本三名園・兼六園の伝統行事「雪吊り作業」と錦秋の庭園美、11月6日解禁の冬の王様「加能ガニ（越前・松葉蟹）」、竹久夢二ゆかりの金沢の奥座敷「湯涌温泉」の美肌湯をふるさと納税トラベルで楽しむ贅沢プラン。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 石川・金沢＆湯涌温泉</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（兼六園雪吊り＆紅葉・加能ガニ初競り・寒ブリ）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月下旬〜11月下旬（兼六園雪吊り＆冬の温泉情緒・加能ガニ初競り・寒ブリ）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席"} url={"https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/"} />
+        <ShareButtons title={"金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席"} url={"https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の石川・金沢＆湯涌温泉を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「石川・金沢＆湯涌温泉」は、兼六園の雪吊り作業と紅葉・ひがし茶屋街の秋風情・11月6日加能ガニ解禁など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「石川・金沢＆湯涌温泉」は、兼六園の雪吊り作業と冬の温泉情緒・ひがし茶屋街の秋風情・11月6日加能ガニ解禁など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -343,10 +343,10 @@ export default function Page() {
               → 新潟・十日町星峠の棚田雲海＆松之山温泉特集
             </Link>
             <Link href="/furusato-tax-shirakawa-gokayama-gassho-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 富山・五箇山合掌造り＆庄川峡紅葉遊覧船特集
+              → 富山・五箇山合掌造り＆庄川峡冬の温泉情緒遊覧船特集
             </Link>
             <Link href="/furusato-tax-nasu-rindo-momiji-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 栃木・那須もみじ谷大吊橋＆那須温泉郷特集
+              → 栃木・那須冬景色谷大吊橋＆那須温泉郷特集
             </Link>
             <Link href="/furusato-tax-shodoshima-kankakei-olive-autumn-stay/" className="text-emerald-800 hover:underline">
               → 香川・小豆島寒霞渓＆オリーブ収穫祭特集
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの宿泊施設別スペック＆滞在チェックポイント</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの宿泊施設別スペック＆滞在チェックポイント</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -522,7 +522,7 @@ export default function Page() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り（詳細はプラン画面参照）</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>金沢湯涌温泉　百楽荘の滞在ポイント：</strong>「金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>金沢湯涌温泉　百楽荘の滞在ポイント：</strong>「金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -544,7 +544,7 @@ export default function Page() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り（詳細はプラン画面参照）</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>金沢湯涌温泉　湯の出旅館の滞在ポイント：</strong>「金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>金沢湯涌温泉　湯の出旅館の滞在ポイント：</strong>「金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -566,7 +566,7 @@ export default function Page() {
                   <p><strong>【駐車場・マイカー利用】</strong>あり　８台　無料　予約不要　　　金沢駅無料送迎開始します令和元年5月27日より　完全予約制</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>金沢湯涌温泉　古香里庵の滞在ポイント：</strong>「金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>金沢湯涌温泉　古香里庵の滞在ポイント：</strong>「金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイドエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"金沢・兼六園の雪吊り紅葉と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席"} url={"https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/"} />
+        <ShareButtons title={"金沢・兼六園の雪吊り冬の温泉情緒と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席"} url={"https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay" />
 </div>

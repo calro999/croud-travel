@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬景色と名湯｜ふるさと納税で泊まれる名宿ガイド',
   description: '10月・11月の山形・米沢＆小野川・白布温泉特集！平安の美女・小野小町が開湯した美肌の名湯「小野川温泉」と開湯700年の秘湯「白布温泉」、天元台高原の錦秋ロープウェイ、日本屈指のブランド牛「米沢牛」の極上すき焼き会席をふるさと納税トラベルで味わう贅沢プラン。',
   keywords: ["山形", "米沢牛のふるさと小野川温泉", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/",
   },
   openGraph: {
-    title: '山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬景色と名湯｜ふるさと納税で泊まれる名宿ガイド',
     description: '10月・11月の山形・米沢＆小野川・白布温泉特集！平安の美女・小野小町が開湯した美肌の名湯「小野川温泉」と開湯700年の秘湯「白布温泉」、天元台高原の錦秋ロープウェイ、日本屈指のブランド牛「米沢牛」の極上すき焼き会席をふるさと納税トラベルで味わう贅沢プラン。',
     url: 'https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬の温泉情緒｜ふるさと納税で泊まれる名宿ガイド",
     "description": "10月・11月の山形・米沢＆小野川・白布温泉特集！平安の美女・小野小町が開湯した美肌の名湯「小野川温泉」と開湯700年の秘湯「白布温泉」、天元台高原の錦秋ロープウェイ、日本屈指のブランド牛「米沢牛」の極上すき焼き会席をふるさと納税トラベルで味わう贅沢プラン。",
     "author": {
       "@type": "Organization",
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "山形・米沢＆小野川・白布温泉の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月上旬〜11月上旬（天元台高原から温泉街への紅葉前線・新米つや姫）（天元台高原紅葉ロープウェイ・西吾妻スカイバレー紅葉ドライブ・上杉神社紅葉）が見頃のピークとなります。山々や渓谷・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月上旬〜11月上旬（天元台高原から温泉街への冬の温泉情緒前線・新米つや姫）（天元台高原冬の温泉情緒ロープウェイ・西吾妻スカイバレー冬の温泉情緒ドライブ・上杉神社冬の温泉情緒）が見頃のピークとなります。山々や渓谷・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "山形・米沢＆小野川・白布温泉へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬景色と名湯｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の山形・米沢＆小野川・白布温泉特集！平安の美女・小野小町が開湯した美肌の名湯「小野川温泉」と開湯700年の秘湯「白布温泉」、天元台高原の錦秋ロープウェイ、日本屈指のブランド牛「米沢牛」の極上すき焼き会席をふるさと納税トラベルで味わう贅沢プラン。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 山形・米沢＆小野川・白布温泉</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月上旬〜11月上旬（天元台高原から温泉街への紅葉前線・新米つや姫）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月上旬〜11月上旬（天元台高原から温泉街への冬の温泉情緒前線・新米つや姫）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉"} url={"https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/"} />
+        <ShareButtons title={"山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬の温泉情緒"} url={"https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬の温泉情緒｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の山形・米沢＆小野川・白布温泉を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「山形・米沢＆小野川・白布温泉」は、天元台高原紅葉ロープウェイ・西吾妻スカイバレー紅葉ドライブ・上杉神社紅葉など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「山形・米沢＆小野川・白布温泉」は、天元台高原冬の温泉情緒ロープウェイ・西吾妻スカイバレー冬の温泉情緒ドライブ・上杉神社冬の温泉情緒など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -142,7 +142,7 @@ export default function Page() {
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
               <ul className="text-sm text-stone-600 space-y-2">
-                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>天元台高原（ロープウェイ紅葉パノラマ）</li>
+                <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>天元台高原（ロープウェイ冬の温泉情緒パノラマ）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>上杉神社・松が岬公園（上杉鷹山公ゆかり）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>西吾妻スカイバレー（絶景ドライブ）</li>
                 <li className="flex items-start"><span className="text-amber-500 mr-2">•</span>小野川温泉ほたる公園</li>
@@ -313,7 +313,7 @@ export default function Page() {
             <div className="border-l-2 border-amber-500 pl-4 space-y-3">
               <h3 className="font-bold text-stone-900 text-base">【1日目】錦秋の絶景巡りと極上温泉チェックイン</h3>
               <ul className="text-sm text-stone-700 space-y-2">
-                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、天元台高原（ロープウェイ紅葉パノラマ）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
+                <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、天元台高原（ロープウェイ冬の温泉情緒パノラマ）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（本場A5米沢牛すき焼きなど）の贅沢ランチ</li>
                 <li><span className="font-semibold text-amber-700">14:30</span> - 上杉神社・松が岬公園（上杉鷹山公ゆかり）へ移動。午後の柔らかな木漏れ日の中で絶景撮影</li>
                 <li><span className="font-semibold text-amber-700">16:30</span> - 厳選宿へチェックイン。名湯で旅の疲れを心地よく癒やす</li>
@@ -349,7 +349,7 @@ export default function Page() {
               → 長崎・雲仙地獄＆島原（クラシックリゾート＆白濁硫黄泉）特集
             </Link>
             <Link href="/furusato-tax-hakuba-happo-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 長野・白馬八方尾根（三段紅葉＆白馬八方温泉）特集
+              → 長野・白馬八方尾根（三段冬の温泉情緒＆白馬八方温泉）特集
             </Link>
           </div>
         </section>
@@ -407,11 +407,11 @@ export default function Page() {
             </a>
             <a href="/autumn-budget-yamagata-kajyo-park-momiji-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「山形」霞城公園の紅葉と本場芋煮を堪能！3,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「山形」霞城公園の冬の温泉情緒と本場芋煮を堪能！3,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
             <a href="/furusato-tax-akayu-wine-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">開湯930年の赤湯温泉と南陽スカイパーク南陽盆地紅葉！米沢牛と名湯宿×ふるさと納税厳選ガイド山形</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">開湯930年の赤湯温泉と南陽スカイパーク南陽盆地冬の温泉情緒！米沢牛と名湯宿×ふるさと納税厳選ガイド山形</span>
             </a>
           </div>
           <div className="pt-6 border-t border-stone-100">
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬の温泉情緒｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬の温泉情緒｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬の温泉情緒｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台紅葉"} url={"https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/"} />
+        <ShareButtons title={"山形・米沢牛のふるさと小野川温泉＆白布温泉！小野小町開湯の美肌湯と天元台冬の温泉情緒"} url={"https://croud-travel.pages.dev/furusato-tax-yamagata-yonezawa-onogawa-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-yamagata-yonezawa-onogawa-autumn-stay" />
 </div>

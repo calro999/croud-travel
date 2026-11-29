@@ -6,15 +6,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド',
-  description: '10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような紅葉のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。',
-  keywords: ["福島", "裏磐梯五色沼の錦秋紅葉", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
+  title: '【12/31締切】福島・裏磐梯五色沼の冬の雪景色と名湯＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド',
+  description: '10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような冬の温泉情緒のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。',
+  keywords: ["福島", "裏磐梯五色沼の錦秋冬の温泉情緒", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-highland-resort-french-auberge-stay/",
   },
   openGraph: {
-    title: '福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド',
-    description: '10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような紅葉のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。',
+    title: '【12/31締切】福島・裏磐梯五色沼の冬の雪景色と名湯＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド',
+    description: '10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような冬の温泉情緒のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。',
     url: 'https://croud-travel.pages.dev/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド",
-    "description": "10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような紅葉のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。",
+    "headline": "福島・裏磐梯五色沼の錦秋冬の温泉情緒＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド",
+    "description": "10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような冬の温泉情緒のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。",
     "author": {
       "@type": "Organization",
       "name": "旅宿クラウド編集部"
@@ -54,7 +54,7 @@ export default function Page() {
         "name": "福島・裏磐梯＆会津の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "例年10月中旬〜11月上旬（五色沼紅葉・新そば解禁・会津新米）（五色沼湖沼群の水鏡紅葉・磐梯山ゴールドライン紅葉ドライブ・新そばまつり）が見頃のピークとなります。山々や湖畔・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
+          "text": "例年10月中旬〜11月上旬（五色沼冬の温泉情緒・新そば解禁・会津新米）（五色沼湖沼群の水鏡冬の温泉情緒・磐梯山ゴールドライン冬の温泉情緒ドライブ・新そばまつり）が見頃のピークとなります。山々や湖畔・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
         }
       },
       {
@@ -70,7 +70,7 @@ export default function Page() {
         "name": "福島・裏磐梯＆会津へのアクセスや秋旅の注意点はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
+          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
         }
       }
     ]
@@ -96,32 +96,32 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】福島・裏磐梯五色沼の冬の雪景色と名湯＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド</h1>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
-            10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような紅葉のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。
+            10月・11月の福島・裏磐梯＆会津特集！コバルトブルーやエメラルドグリーンに輝く五色沼湖沼群と燃えるような冬の温泉情緒のコントラスト、桧原湖畔の絶景リゾート温泉、会津牛や新米会津コシヒカリ・わっぱ飯をふるさと納税トラベルクーポンでお得に楽しむ贅沢プラン。
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs text-stone-300">
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">エリア: 福島・裏磐梯＆会津</span>
-            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月上旬（五色沼紅葉・新そば解禁・会津新米）</span>
+            <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">見頃: 10月中旬〜11月上旬（五色沼冬の温泉情緒・新そば解禁・会津新米）</span>
             <span className="bg-stone-800/80 px-3 py-1 rounded border border-stone-700">有効期限最長3年・あとから割引対応</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食"} url={"https://croud-travel.pages.dev/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/"} />
+        <ShareButtons title={"福島・裏磐梯五色沼の錦秋冬の温泉情緒＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食"} url={"https://croud-travel.pages.dev/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"福島・裏磐梯五色沼の錦秋冬の温泉情緒＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の福島・裏磐梯＆会津を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
-            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「福島・裏磐梯＆会津」は、五色沼湖沼群の水鏡紅葉・磐梯山ゴールドライン紅葉ドライブ・新そばまつりなど、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
+            秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「福島・裏磐梯＆会津」は、五色沼湖沼群の水鏡冬の温泉情緒・磐梯山ゴールドライン冬の温泉情緒ドライブ・新そばまつりなど、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
@@ -343,10 +343,10 @@ export default function Page() {
               → 三重・鳥羽＆伊勢志摩（伊勢海老解禁＆オーシャンビュー温泉）特集
             </Link>
             <Link href="/furusato-tax-shiga-biwako-otsu-ogoto-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 滋賀・大津＆おごと温泉（比叡山延暦寺紅葉＆近江牛）特集
+              → 滋賀・大津＆おごと温泉（比叡山延暦寺冬の温泉情緒＆近江牛）特集
             </Link>
             <Link href="/furusato-tax-miyagi-matsushima-shiogama-kaki-autumn-stay/" className="text-emerald-800 hover:underline">
-              → 宮城・松島＆塩竈（円通院紅葉ライトアップ＆松島牡蠣）特集
+              → 宮城・松島＆塩竈（円通院冬の温泉情緒ライトアップ＆松島牡蠣）特集
             </Link>
             <Link href="/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/" className="text-emerald-800 hover:underline">
               → 石川・金沢＆湯涌温泉（兼六園雪吊り＆加能ガニ解禁）特集
@@ -403,11 +403,11 @@ export default function Page() {
             </a>
             <a href="/silver-week-glamping-tohoku-sendai-fukushima-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「東北シルバーウィーク グランピング」宮城・福島・秋田の雄大な自然＆紅葉先取りステイ</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「東北シルバーウィーク グランピング」宮城・福島・秋田の雄大な自然＆冬の温泉情緒先取りステイ</span>
             </a>
             <a href="/autumn-budget-fukushima-bandai-azuma-momiji-gyoza-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「福島」磐梯吾妻スカイライン紅葉＆円盤餃子！2,000円台〜泊まれる格安・高コスパ宿5選</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「福島」磐梯吾妻スカイライン冬の温泉情緒＆円盤餃子！2,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
             <a href="/fukushima-aizu-ashinomaki-ouchijuku-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -452,9 +452,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">福島・裏磐梯五色沼の錦秋冬の温泉情緒＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「福島・裏磐梯五色沼の錦秋冬の温泉情緒＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +504,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">福島・裏磐梯五色沼の錦秋冬の温泉情緒＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -582,7 +582,7 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"福島・裏磐梯五色沼の錦秋紅葉＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食"} url={"https://croud-travel.pages.dev/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/"} />
+        <ShareButtons title={"福島・裏磐梯五色沼の錦秋冬の温泉情緒＆桧原湖！磐梯山ジオパーク美肌温泉と会津郷土美食"} url={"https://croud-travel.pages.dev/furusato-tax-aizu-urabandai-goshikinuma-autumn-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-aizu-urabandai-goshikinuma-autumn-stay" />
 </div>
