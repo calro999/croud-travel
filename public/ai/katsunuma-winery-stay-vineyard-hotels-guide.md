@@ -1,5 +1,5 @@
 ---
-title: "【山梨・甲州市勝沼町・山梨市（勝沼ぶどう郷・笛吹川・笛吹川フルーツ公園・甲州ワイナリー通り）】勝沼ぶどう郷 ワイナリーステイおすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "勝沼ぶどう郷 ワイナリーステイ！温泉と料理を満喫するおすすめ宿"
 url: "https://croud-travel.pages.dev/posts/katsunuma-winery-stay-vineyard-hotels-guide/"
 hotel_name: "勝沼ぶどう郷 ワイナリーステイおすすめ宿セレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 360
 last_modified: "2026-01-14"
 ---
 
-# 【山梨・甲州市勝沼町・山梨市（勝沼ぶどう郷・笛吹川・笛吹川フルーツ公園・甲州ワイナリー通り）】勝沼ぶどう郷 ワイナリーステイおすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 勝沼ぶどう郷 ワイナリーステイ！温泉と料理を満喫するおすすめ宿
 
 - **URL**: https://croud-travel.pages.dev/posts/katsunuma-winery-stay-vineyard-hotels-guide/
 - **宿泊施設・特集名**: 勝沼ぶどう郷 ワイナリーステイおすすめ宿セレクション

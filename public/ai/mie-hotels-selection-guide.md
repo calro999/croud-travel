@@ -1,5 +1,5 @@
 ---
-title: "【三重の厳選ホテル・温泉旅館10選】志摩観光ホテル ザ ベイスイート（志摩・賢島）・伊勢外宮参道 伊勢神泉など鳥羽・伊勢志摩・賢島の名宿を徹底比較"
+title: "三重おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/mie-hotels-selection-guide/"
 hotel_name: "三重おすすめホテル・温泉旅館10選"
 prefecture: "三重県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-20"
 ---
 
-# 【三重の厳選ホテル・温泉旅館10選】志摩観光ホテル ザ ベイスイート（志摩・賢島）・伊勢外宮参道 伊勢神泉など鳥羽・伊勢志摩・賢島の名宿を徹底比較
+# 三重おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/mie-hotels-selection-guide/
 - **宿泊施設・特集名**: 三重おすすめホテル・温泉旅館10選

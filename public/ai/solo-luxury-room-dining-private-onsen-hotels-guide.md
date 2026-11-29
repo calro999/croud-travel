@@ -1,5 +1,5 @@
 ---
-title: "【一人旅におすすめの高級温泉宿10選】由布院ＳＴＡＹ玉の湯・金乃竹 塔ノ澤など楽天トラベル高評価の名宿を徹底比較"
+title: "一人旅におすすめの高級温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/solo-luxury-room-dining-private-onsen-hotels-guide/"
 hotel_name: "一人旅歓迎・客室露天お部屋食高級宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-08-23"
 ---
 
-# 【一人旅におすすめの高級温泉宿10選】由布院ＳＴＡＹ玉の湯・金乃竹 塔ノ澤など楽天トラベル高評価の名宿を徹底比較
+# 一人旅におすすめの高級温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/solo-luxury-room-dining-private-onsen-hotels-guide/
 - **宿泊施設・特集名**: 一人旅歓迎・客室露天お部屋食高級宿おすすめ10選

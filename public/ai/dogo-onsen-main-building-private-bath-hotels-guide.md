@@ -1,5 +1,5 @@
 ---
-title: "【愛媛・松山市】道後温泉本館周辺・客室露天風呂おすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "道後温泉本館周辺・客室露天風呂！温泉と料理を満喫するおすすめ宿"
 url: "https://croud-travel.pages.dev/posts/dogo-onsen-main-building-private-bath-hotels-guide/"
 hotel_name: "道後温泉本館周辺・客室露天風呂おすすめ宿セレクション"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 1517
 last_modified: "2026-07-17"
 ---
 
-# 【愛媛・松山市】道後温泉本館周辺・客室露天風呂おすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 道後温泉本館周辺・客室露天風呂！温泉と料理を満喫するおすすめ宿
 
 - **URL**: https://croud-travel.pages.dev/posts/dogo-onsen-main-building-private-bath-hotels-guide/
 - **宿泊施設・特集名**: 道後温泉本館周辺・客室露天風呂おすすめ宿セレクション

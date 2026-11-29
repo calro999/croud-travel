@@ -1,5 +1,5 @@
 ---
-title: "【熊本・水俣市】湯の児温泉＆水俣 海絶景夕日名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "熊本の湯の児温泉＆水俣 海絶景夕日名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/yunoko-onsen-sunset-ocean-view-tachiuo-hotels-guide/"
 hotel_name: "湯の児温泉＆水俣 海絶景夕日名宿セレクション"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 5
 last_modified: "2026-08-02"
 ---
 
-# 【熊本・水俣市】湯の児温泉＆水俣 海絶景夕日名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 熊本の湯の児温泉＆水俣 海絶景夕日名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoko-onsen-sunset-ocean-view-tachiuo-hotels-guide/
 - **宿泊施設・特集名**: 湯の児温泉＆水俣 海絶景夕日名宿セレクション

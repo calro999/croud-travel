@@ -1,5 +1,5 @@
 ---
-title: "【宮崎市街・青島おすすめ宿10選】ホテル 青島サンクマール・ANAホリデイ・インリゾート宮崎など楽天トラベル高評価の名宿を徹底比較"
+title: "宮崎市街・青島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/seagaia-miyazaki-city-aoshima-hotels-guide/"
 hotel_name: "宮崎市街・青島おすすめ宿10選"
 prefecture: "宮崎県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-22"
 ---
 
-# 【宮崎市街・青島おすすめ宿10選】ホテル 青島サンクマール・ANAホリデイ・インリゾート宮崎など楽天トラベル高評価の名宿を徹底比較
+# 宮崎市街・青島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/seagaia-miyazaki-city-aoshima-hotels-guide/
 - **宿泊施設・特集名**: 宮崎市街・青島おすすめ宿10選

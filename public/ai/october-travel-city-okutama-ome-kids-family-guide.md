@@ -1,5 +1,5 @@
 ---
-title: "【奥多摩・青梅（東京都）の子連れ旅行＆家族向けホテル厳選】民宿 かんづくり荘・奥多摩 清流リゾート 亀の井ホテル 青梅など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "奥多摩・青梅子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-okutama-ome-kids-family-guide/"
 hotel_name: "奥多摩・青梅のファミリー歓迎おすすめ宿"
 prefecture: "東京都"
@@ -10,7 +10,7 @@ review_count: 108
 last_modified: "2026-02-15"
 ---
 
-# 【奥多摩・青梅（東京都）の子連れ旅行＆家族向けホテル厳選】民宿 かんづくり荘・奥多摩 清流リゾート 亀の井ホテル 青梅など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 奥多摩・青梅子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-okutama-ome-kids-family-guide/
 - **宿泊施設・特集名**: 奥多摩・青梅のファミリー歓迎おすすめ宿

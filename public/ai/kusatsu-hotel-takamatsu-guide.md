@@ -1,5 +1,5 @@
 ---
-title: "【群馬・渋川市】草津温泉 ホテル高松の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【群馬】草津温泉 ホテル高松の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/kusatsu-hotel-takamatsu-guide/"
 hotel_name: "草津温泉 ホテル高松"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 2025
 last_modified: "2026-05-11"
 ---
 
-# 【群馬・渋川市】草津温泉 ホテル高松の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【群馬】草津温泉 ホテル高松の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-hotel-takamatsu-guide/
 - **宿泊施設・特集名**: 草津温泉 ホテル高松

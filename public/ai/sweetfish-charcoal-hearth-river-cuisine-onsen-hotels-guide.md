@@ -1,5 +1,5 @@
 ---
-title: "【鮎・川魚の塩焼きが美味しいおすすめ温泉宿10選】料理旅館 きぐすりや・隠庵ひだ路など楽天トラベル高評価の名宿を徹底比較"
+title: "鮎・川魚の塩焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/sweetfish-charcoal-hearth-river-cuisine-onsen-hotels-guide/"
 hotel_name: "鮎・岩魚炭火焼き・清流囲炉裏温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-23"
 ---
 
-# 【鮎・川魚の塩焼きが美味しいおすすめ温泉宿10選】料理旅館 きぐすりや・隠庵ひだ路など楽天トラベル高評価の名宿を徹底比較
+# 鮎・川魚の塩焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sweetfish-charcoal-hearth-river-cuisine-onsen-hotels-guide/
 - **宿泊施設・特集名**: 鮎・岩魚炭火焼き・清流囲炉裏温泉宿おすすめ10選

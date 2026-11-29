@@ -1,5 +1,5 @@
 ---
-title: "【泥パック＆美肌コスメが人気のおすすめ温泉宿10選】湯けむりとにごり湯の宿 霧島国際ホテル・月岡温泉 白玉の湯 泉慶など楽天トラベル高評価の名宿を徹底比較"
+title: "泥パック＆美肌コスメが人気のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/mud-pack-beauty-skin-cosmetic-onsen-hotels-guide/"
 hotel_name: "泥パック・美肌コスメ温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-19"
 ---
 
-# 【泥パック＆美肌コスメが人気のおすすめ温泉宿10選】湯けむりとにごり湯の宿 霧島国際ホテル・月岡温泉 白玉の湯 泉慶など楽天トラベル高評価の名宿を徹底比較
+# 泥パック＆美肌コスメが人気のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/mud-pack-beauty-skin-cosmetic-onsen-hotels-guide/
 - **宿泊施設・特集名**: 泥パック・美肌コスメ温泉宿おすすめ10選

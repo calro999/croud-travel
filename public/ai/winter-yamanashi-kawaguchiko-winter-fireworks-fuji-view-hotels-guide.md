@@ -1,5 +1,5 @@
 ---
-title: "【山梨・河口湖】「河口湖 冬花火2027」＆冬の富士山絶景完全攻略！澄み渡る夜空を彩る湖上花火と大池公園特等席、客室露天から眺める紅富士・名湯河口湖温泉＆甲州牛・名物ほうとうを味わう厳選宿5選"
+title: "山梨の河口湖 冬花火！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-yamanashi-kawaguchiko-winter-fireworks-fuji-view-hotels-guide/"
 hotel_name: "富士河口湖温泉 湖南荘・秀峰閣 湖月・THE KUKUNA ほか"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1826
 last_modified: "2026-10-22"
 ---
 
-# 【山梨・河口湖】「河口湖 冬花火2027」＆冬の富士山絶景完全攻略！澄み渡る夜空を彩る湖上花火と大池公園特等席、客室露天から眺める紅富士・名湯河口湖温泉＆甲州牛・名物ほうとうを味わう厳選宿5選
+# 山梨の河口湖 冬花火！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-yamanashi-kawaguchiko-winter-fireworks-fuji-view-hotels-guide/
 - **宿泊施設・特集名**: 富士河口湖温泉 湖南荘・秀峰閣 湖月・THE KUKUNA ほか

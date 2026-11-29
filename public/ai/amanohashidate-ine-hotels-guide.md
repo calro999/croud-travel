@@ -1,5 +1,5 @@
 ---
-title: "【天橋立・伊根の舟屋おすすめ宿10選】玄妙庵・客室露天風呂の宿 奥伊根温泉 油屋別館 和亭など楽天トラベル高評価の名宿を徹底比較"
+title: "天橋立・伊根の舟屋おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/amanohashidate-ine-hotels-guide/"
 hotel_name: "天橋立・伊根の舟屋おすすめ宿10選"
 prefecture: "京都府"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-13"
 ---
 
-# 【天橋立・伊根の舟屋おすすめ宿10選】玄妙庵・客室露天風呂の宿 奥伊根温泉 油屋別館 和亭など楽天トラベル高評価の名宿を徹底比較
+# 天橋立・伊根の舟屋おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/amanohashidate-ine-hotels-guide/
 - **宿泊施設・特集名**: 天橋立・伊根の舟屋おすすめ宿10選

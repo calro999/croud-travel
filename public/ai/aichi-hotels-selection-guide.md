@@ -1,5 +1,5 @@
 ---
-title: "【愛知の厳選ホテル・温泉旅館10選】名古屋マリオットアソシアホテル・ホテルインディゴ犬山有楽苑など南知多・蒲郡（三谷・西浦）の名宿を徹底比較"
+title: "愛知おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/aichi-hotels-selection-guide/"
 hotel_name: "愛知おすすめホテル・温泉旅館10選"
 prefecture: "愛知県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-10"
 ---
 
-# 【愛知の厳選ホテル・温泉旅館10選】名古屋マリオットアソシアホテル・ホテルインディゴ犬山有楽苑など南知多・蒲郡（三谷・西浦）の名宿を徹底比較
+# 愛知おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/aichi-hotels-selection-guide/
 - **宿泊施設・特集名**: 愛知おすすめホテル・温泉旅館10選

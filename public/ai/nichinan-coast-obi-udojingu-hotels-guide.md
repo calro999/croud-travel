@@ -1,5 +1,5 @@
 ---
-title: "【日南海岸・飫肥おすすめ宿10選】Nazuna 飫肥 城下町温泉・日南海岸 南郷プリンスホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "日南海岸・飫肥おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/nichinan-coast-obi-udojingu-hotels-guide/"
 hotel_name: "日南海岸・飫肥おすすめ宿10選"
 prefecture: "宮崎県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-17"
 ---
 
-# 【日南海岸・飫肥おすすめ宿10選】Nazuna 飫肥 城下町温泉・日南海岸 南郷プリンスホテルなど楽天トラベル高評価の名宿を徹底比較
+# 日南海岸・飫肥おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nichinan-coast-obi-udojingu-hotels-guide/
 - **宿泊施設・特集名**: 日南海岸・飫肥おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【神戸】神戸布引ハーブ園「古城のクリスマス2026」＆神戸港ウォーターフロント冬夜景完全攻略！標高400mの森の巨大ツリーとドイツ古城の市、神戸牛・絶景オーシャンビュー露天を堪能する名門ホテル5選"
+title: "神戸の神戸布引ハーブ園古城のクリスマス！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-hyogo-kobe-herb-gardens-christmas-waterfront-hotels-guide/"
 hotel_name: "ホテル　ラ・スイート神戸ハーバーランド・神戸メリケンパークオリエンタルホテル・神戸みなと温泉　蓮 ほか"
 prefecture: "兵庫県"
@@ -9,7 +9,7 @@ rating: 4.53
 last_modified: "2026-11-20"
 ---
 
-# 【神戸】神戸布引ハーブ園「古城のクリスマス2026」＆神戸港ウォーターフロント冬夜景完全攻略！標高400mの森の巨大ツリーとドイツ古城の市、神戸牛・絶景オーシャンビュー露天を堪能する名門ホテル5選
+# 神戸の神戸布引ハーブ園古城のクリスマス！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-hyogo-kobe-herb-gardens-christmas-waterfront-hotels-guide/
 - **宿泊施設・特集名**: ホテル　ラ・スイート神戸ハーバーランド・神戸メリケンパークオリエンタルホテル・神戸みなと温泉　蓮 ほか

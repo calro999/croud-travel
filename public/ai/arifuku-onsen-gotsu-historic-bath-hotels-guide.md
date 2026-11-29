@@ -1,5 +1,5 @@
 ---
-title: "【島根・江津市】有福温泉＆江津 美人の湯石段街名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "島根の有福温泉＆江津 美人の湯石段街名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/arifuku-onsen-gotsu-historic-bath-hotels-guide/"
 hotel_name: "有福温泉＆江津 美人の湯石段街名宿セレクション"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 283
 last_modified: "2026-08-18"
 ---
 
-# 【島根・江津市】有福温泉＆江津 美人の湯石段街名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 島根の有福温泉＆江津 美人の湯石段街名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/arifuku-onsen-gotsu-historic-bath-hotels-guide/
 - **宿泊施設・特集名**: 有福温泉＆江津 美人の湯石段街名宿セレクション

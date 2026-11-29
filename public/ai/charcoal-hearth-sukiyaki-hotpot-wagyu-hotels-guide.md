@@ -1,5 +1,5 @@
 ---
-title: "【すき焼き・牛鍋が美味しいおすすめ温泉宿10選】深山荘 高見屋・隠庵ひだ路など楽天トラベル高評価の名宿を徹底比較"
+title: "すき焼き・牛鍋が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-sukiyaki-hotpot-wagyu-hotels-guide/"
 hotel_name: "極上すき焼き・牛鍋・ブランド和牛会席おすすめ宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-17"
 ---
 
-# 【すき焼き・牛鍋が美味しいおすすめ温泉宿10選】深山荘 高見屋・隠庵ひだ路など楽天トラベル高評価の名宿を徹底比較
+# すき焼き・牛鍋が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-sukiyaki-hotpot-wagyu-hotels-guide/
 - **宿泊施設・特集名**: 極上すき焼き・牛鍋・ブランド和牛会席おすすめ宿10選

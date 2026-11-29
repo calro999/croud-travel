@@ -1,5 +1,5 @@
 ---
-title: "【福岡・宗像市】宗像大社＆福津 世界遺産参拝＆玄界灘海鮮名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "福岡の宗像大社＆福津 世界遺産参拝＆玄界灘海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/munakata-taisha-fukutsu-hikari-no-michi-hotels-guide/"
 hotel_name: "宗像大社＆福津 世界遺産参拝＆玄界灘海鮮名宿セレクション"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 3279
 last_modified: "2026-04-05"
 ---
 
-# 【福岡・宗像市】宗像大社＆福津 世界遺産参拝＆玄界灘海鮮名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 福岡の宗像大社＆福津 世界遺産参拝＆玄界灘海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/munakata-taisha-fukutsu-hikari-no-michi-hotels-guide/
 - **宿泊施設・特集名**: 宗像大社＆福津 世界遺産参拝＆玄界灘海鮮名宿セレクション

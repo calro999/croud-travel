@@ -1,5 +1,5 @@
 ---
-title: "【岩手・遠野市】遠野物語の里 民話＆郷土グルメ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "岩手の遠野物語の里 民話＆郷土グルメ名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/tono-kamaishi-folklore-doburoku-hotels-guide/"
 hotel_name: "遠野物語の里 民話＆郷土グルメ名宿セレクション"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 695
 last_modified: "2026-02-03"
 ---
 
-# 【岩手・遠野市】遠野物語の里 民話＆郷土グルメ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 岩手の遠野物語の里 民話＆郷土グルメ名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tono-kamaishi-folklore-doburoku-hotels-guide/
 - **宿泊施設・特集名**: 遠野物語の里 民話＆郷土グルメ名宿セレクション

@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【神奈川】箱根小涌園 天悠の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/hakone-onsen-rotenburo-room-guide/"
 hotel_name: "箱根小涌園 天悠（藤田観光リゾート）"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 905
 last_modified: "2026-01-20"
 ---
 
-# 【神奈川・足柄下】箱根小涌園 天悠（藤田観光リゾート）の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【神奈川】箱根小涌園 天悠の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-onsen-rotenburo-room-guide/
 - **宿泊施設・特集名**: 箱根小涌園 天悠（藤田観光リゾート）

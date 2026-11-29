@@ -1,5 +1,5 @@
 ---
-title: "【美波・海陽（徳島県）の子連れ旅行＆家族向けホテル厳選】ホテルたいよう農園 徳島県庁前・ロイヤルガーデンホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "美波・海陽子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-minami-kaiyo-kids-family-guide/"
 hotel_name: "美波・海陽のファミリー歓迎おすすめ宿"
 prefecture: "徳島県"
@@ -10,7 +10,7 @@ review_count: 1968
 last_modified: "2026-09-29"
 ---
 
-# 【美波・海陽（徳島県）の子連れ旅行＆家族向けホテル厳選】ホテルたいよう農園 徳島県庁前・ロイヤルガーデンホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 美波・海陽子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-minami-kaiyo-kids-family-guide/
 - **宿泊施設・特集名**: 美波・海陽のファミリー歓迎おすすめ宿

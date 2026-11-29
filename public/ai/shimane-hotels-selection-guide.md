@@ -1,5 +1,5 @@
 ---
-title: "【島根の厳選ホテル・温泉旅館10選】玉造温泉 佳翠苑 皆美・松江しんじ湖温泉 なにわ一水など玉造・松江しんじ湖・有福の名宿を徹底比較"
+title: "島根おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shimane-hotels-selection-guide/"
 hotel_name: "島根観光おすすめ温泉旅館・ホテル特集"
 prefecture: "島根県"
@@ -9,7 +9,7 @@ rating: 4.15
 last_modified: "2026-06-30"
 ---
 
-# 【島根の厳選ホテル・温泉旅館10選】玉造温泉 佳翠苑 皆美・松江しんじ湖温泉 なにわ一水など玉造・松江しんじ湖・有福の名宿を徹底比較
+# 島根おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shimane-hotels-selection-guide/
 - **宿泊施設・特集名**: 島根観光おすすめ温泉旅館・ホテル特集

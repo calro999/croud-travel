@@ -1,5 +1,5 @@
 ---
-title: "【【加賀温泉郷】一度は泊まりたい厳選ホテル・温泉旅館10選｜吉祥やまなか・ゆのくに天祥ほか徹底比較】一度は泊まりたい厳選ホテル・温泉旅館10選｜吉祥やまなか・ゆのくに天祥ほか徹底比較"
+title: "加賀温泉郷で一度は泊まりたい厳選ホテル＆温泉旅館10選"
 url: "https://croud-travel.pages.dev/posts/kaga-onsen-hotels-selection-guide/"
 hotel_name: "加賀温泉郷おすすめ温泉旅館10選"
 prefecture: "石川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-26"
 ---
 
-# 【【加賀温泉郷】一度は泊まりたい厳選ホテル・温泉旅館10選｜吉祥やまなか・ゆのくに天祥ほか徹底比較】一度は泊まりたい厳選ホテル・温泉旅館10選｜吉祥やまなか・ゆのくに天祥ほか徹底比較
+# 加賀温泉郷で一度は泊まりたい厳選ホテル＆温泉旅館10選
 
 - **URL**: https://croud-travel.pages.dev/posts/kaga-onsen-hotels-selection-guide/
 - **宿泊施設・特集名**: 加賀温泉郷おすすめ温泉旅館10選

@@ -1,5 +1,5 @@
 ---
-title: "【栃木・日光市】日光温泉 日光千姫物語の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【栃木】日光温泉 日光千姫物語の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/nikko-senhime-guide/"
 hotel_name: "日光温泉 日光千姫物語"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 862
 last_modified: "2026-09-26"
 ---
 
-# 【栃木・日光市】日光温泉 日光千姫物語の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【栃木】日光温泉 日光千姫物語の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/nikko-senhime-guide/
 - **宿泊施設・特集名**: 日光温泉 日光千姫物語

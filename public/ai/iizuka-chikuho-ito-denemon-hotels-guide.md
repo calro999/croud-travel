@@ -1,5 +1,5 @@
 ---
-title: "【福岡・飯塚市・嘉麻市・直方市（旧伊藤伝右衛門邸・嘉穂劇場・勝盛公園・遠賀川・嘉穂牛）】飯塚・筑豊 歴史観光＆嘉穂牛名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "福岡の飯塚おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/iizuka-chikuho-ito-denemon-hotels-guide/"
 hotel_name: "飯塚・筑豊 歴史観光＆嘉穂牛名宿セレクション"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 759
 last_modified: "2026-08-21"
 ---
 
-# 【福岡・飯塚市・嘉麻市・直方市（旧伊藤伝右衛門邸・嘉穂劇場・勝盛公園・遠賀川・嘉穂牛）】飯塚・筑豊 歴史観光＆嘉穂牛名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 福岡の飯塚おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/iizuka-chikuho-ito-denemon-hotels-guide/
 - **宿泊施設・特集名**: 飯塚・筑豊 歴史観光＆嘉穂牛名宿セレクション

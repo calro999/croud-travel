@@ -1,5 +1,5 @@
 ---
-title: "【小松・能美（石川県）の子連れ旅行＆家族向けホテル厳選】スーパーホテル徳島・小松島天・変なホテル 小松駅前など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "小松・能美子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-komatsu-nomi-kids-family-guide/"
 hotel_name: "小松・能美のファミリー歓迎おすすめ宿"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 389
 last_modified: "2026-05-03"
 ---
 
-# 【小松・能美（石川県）の子連れ旅行＆家族向けホテル厳選】スーパーホテル徳島・小松島天・変なホテル 小松駅前など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 小松・能美子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-komatsu-nomi-kids-family-guide/
 - **宿泊施設・特集名**: 小松・能美のファミリー歓迎おすすめ宿

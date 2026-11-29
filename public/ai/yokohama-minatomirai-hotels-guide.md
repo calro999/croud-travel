@@ -1,5 +1,5 @@
 ---
-title: "【横浜・みなとみらいおすすめホテル10選】横浜ベイホテル東急・インターコンチネンタル横浜 Pier 8（新港ふ頭）など楽天トラベル高評価の名宿を徹底比較"
+title: "横浜・みなとみらいおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yokohama-minatomirai-hotels-guide/"
 hotel_name: "横浜・みなとみらいおすすめホテル10選"
 prefecture: "神奈川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-02"
 ---
 
-# 【横浜・みなとみらいおすすめホテル10選】横浜ベイホテル東急・インターコンチネンタル横浜 Pier 8（新港ふ頭）など楽天トラベル高評価の名宿を徹底比較
+# 横浜・みなとみらいおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yokohama-minatomirai-hotels-guide/
 - **宿泊施設・特集名**: 横浜・みなとみらいおすすめホテル10選

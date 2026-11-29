@@ -1,5 +1,5 @@
 ---
-title: "【宮城・仙台市】作並温泉 ゆづくしの宿 一の坊の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【宮城】作並温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/sakunami-ichinobo-guide/"
 hotel_name: "作並温泉 ゆづくしの宿 一の坊"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 1860
 last_modified: "2026-01-13"
 ---
 
-# 【宮城・仙台市】作並温泉 ゆづくしの宿 一の坊の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【宮城】作並温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/sakunami-ichinobo-guide/
 - **宿泊施設・特集名**: 作並温泉 ゆづくしの宿 一の坊

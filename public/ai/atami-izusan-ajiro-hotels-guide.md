@@ -1,5 +1,5 @@
 ---
-title: "【熱海・伊豆山おすすめホテル10選】熱海後楽園ホテル・ホテルニューアカオなど楽天トラベル高評価の名宿を徹底比較"
+title: "熱海・伊豆山おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/atami-izusan-ajiro-hotels-guide/"
 hotel_name: "熱海・伊豆山おすすめホテル10選"
 prefecture: "静岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-14"
 ---
 
-# 【熱海・伊豆山おすすめホテル10選】熱海後楽園ホテル・ホテルニューアカオなど楽天トラベル高評価の名宿を徹底比較
+# 熱海・伊豆山おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/atami-izusan-ajiro-hotels-guide/
 - **宿泊施設・特集名**: 熱海・伊豆山おすすめホテル10選

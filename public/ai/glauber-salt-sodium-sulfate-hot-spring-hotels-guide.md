@@ -1,5 +1,5 @@
 ---
-title: "【芒硝泉おすすめ温泉宿10選】四万温泉 積善館・四万温泉 四万たむらなど楽天トラベル高評価の名宿を徹底比較"
+title: "芒硝泉おすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/glauber-salt-sodium-sulfate-hot-spring-hotels-guide/"
 hotel_name: "芒硝泉（ナトリウム-硫酸塩泉）高血圧予防・動脈硬化改善の美肌名湯宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-01-21"
 ---
 
-# 【芒硝泉おすすめ温泉宿10選】四万温泉 積善館・四万温泉 四万たむらなど楽天トラベル高評価の名宿を徹底比較
+# 芒硝泉おすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/glauber-salt-sodium-sulfate-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 芒硝泉（ナトリウム-硫酸塩泉）高血圧予防・動脈硬化改善の美肌名湯宿10選

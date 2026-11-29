@@ -1,5 +1,5 @@
 ---
-title: "【山形の厳選ホテル・温泉旅館10選】銀山温泉 仙峡の宿 銀山荘・蔵王温泉 蔵王国際ホテルなど銀山・蔵王・かみのやまの名宿を徹底比較"
+title: "山形おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yamagata-hotels-selection-guide/"
 hotel_name: "山形おすすめ温泉旅館・ホテル10選"
 prefecture: "山形県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-11"
 ---
 
-# 【山形の厳選ホテル・温泉旅館10選】銀山温泉 仙峡の宿 銀山荘・蔵王温泉 蔵王国際ホテルなど銀山・蔵王・かみのやまの名宿を徹底比較
+# 山形おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yamagata-hotels-selection-guide/
 - **宿泊施設・特集名**: 山形おすすめ温泉旅館・ホテル10選

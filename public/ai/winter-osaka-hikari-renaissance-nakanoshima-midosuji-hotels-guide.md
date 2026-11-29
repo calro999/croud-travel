@@ -1,5 +1,5 @@
 ---
-title: "【大阪・中之島】OSAKA光のルネサンス2026＆御堂筋イルミネーション完全攻略！大阪市中央公会堂プロジェクションマッピングと光のマルシェ、水都の天空パノラマ夜景＆クラシック名門ホテル5選"
+title: "大阪のOSAKA光のルネサンス！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-osaka-hikari-renaissance-nakanoshima-midosuji-hotels-guide/"
 hotel_name: "コンラッド大阪・リーガロイヤルホテル大阪・帝国ホテル大阪 ほか"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 14142
 last_modified: "2026-11-08"
 ---
 
-# 【大阪・中之島】OSAKA光のルネサンス2026＆御堂筋イルミネーション完全攻略！大阪市中央公会堂プロジェクションマッピングと光のマルシェ、水都の天空パノラマ夜景＆クラシック名門ホテル5選
+# 大阪のOSAKA光のルネサンス！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-osaka-hikari-renaissance-nakanoshima-midosuji-hotels-guide/
 - **宿泊施設・特集名**: コンラッド大阪・リーガロイヤルホテル大阪・帝国ホテル大阪 ほか

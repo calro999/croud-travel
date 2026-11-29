@@ -1,5 +1,5 @@
 ---
-title: "【尾道・しまなみ海道・鞆の浦おすすめ宿10選】ＨＯＴＥＬ ＣＹＣＬＥ・鞆の浦温泉 汀邸 遠音近音（福山・鞆の浦）など楽天トラベル高評価の名宿を徹底比較"
+title: "尾道・しまなみ海道・鞆の浦おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/onomichi-shimanami-tomonoura-hotels-guide/"
 hotel_name: "尾道・しまなみ・鞆の浦おすすめ宿10選"
 prefecture: "広島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-30"
 ---
 
-# 【尾道・しまなみ海道・鞆の浦おすすめ宿10選】ＨＯＴＥＬ ＣＹＣＬＥ・鞆の浦温泉 汀邸 遠音近音（福山・鞆の浦）など楽天トラベル高評価の名宿を徹底比較
+# 尾道・しまなみ海道・鞆の浦おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/onomichi-shimanami-tomonoura-hotels-guide/
 - **宿泊施設・特集名**: 尾道・しまなみ・鞆の浦おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【別府】べっぷクリスマスファンタジア2026＆鉄輪温泉湯けむり完全攻略！冬の夜空と海を焦がす1万発の音楽花火、別府湾一望の絶景露天風呂＆地獄蒸し・豊後牛・関アジ関サバを満喫する厳選宿5選"
+title: "別府のべっぷクリスマスファンタジア！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-oita-beppu-christmas-fantasia-fireworks-onsen-hotels-guide/"
 hotel_name: "別府温泉 杉乃井ホテル・AMANE RESORT SEIKAI・山荘 神和苑 ほか"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 13279
 last_modified: "2026-11-20"
 ---
 
-# 【別府】べっぷクリスマスファンタジア2026＆鉄輪温泉湯けむり完全攻略！冬の夜空と海を焦がす1万発の音楽花火、別府湾一望の絶景露天風呂＆地獄蒸し・豊後牛・関アジ関サバを満喫する厳選宿5選
+# 別府のべっぷクリスマスファンタジア！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-oita-beppu-christmas-fantasia-fireworks-onsen-hotels-guide/
 - **宿泊施設・特集名**: 別府温泉 杉乃井ホテル・AMANE RESORT SEIKAI・山荘 神和苑 ほか

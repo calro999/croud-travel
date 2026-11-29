@@ -1,5 +1,5 @@
 ---
-title: "【静岡の厳選ホテル・温泉旅館10選】熱海後楽園ホテル・ホテルニューアカオなど熱海・伊東・修善寺の名宿を徹底比較"
+title: "静岡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shizuoka-hotels-selection-guide/"
 hotel_name: "静岡おすすめホテル・温泉旅館10選"
 prefecture: "静岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-21"
 ---
 
-# 【静岡の厳選ホテル・温泉旅館10選】熱海後楽園ホテル・ホテルニューアカオなど熱海・伊東・修善寺の名宿を徹底比較
+# 静岡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shizuoka-hotels-selection-guide/
 - **宿泊施設・特集名**: 静岡おすすめホテル・温泉旅館10選

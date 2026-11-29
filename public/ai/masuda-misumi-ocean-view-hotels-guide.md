@@ -1,5 +1,5 @@
 ---
-title: "【島根・益田市】益田・三隅 日本海オーシャンビュー＆美食宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "島根の益田おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/masuda-misumi-ocean-view-hotels-guide/"
 hotel_name: "益田・三隅 日本海オーシャンビュー＆美食宿セレクション"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 889
 last_modified: "2026-07-26"
 ---
 
-# 【島根・益田市】益田・三隅 日本海オーシャンビュー＆美食宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 島根の益田おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/masuda-misumi-ocean-view-hotels-guide/
 - **宿泊施設・特集名**: 益田・三隅 日本海オーシャンビュー＆美食宿セレクション

@@ -1,5 +1,5 @@
 ---
-title: "【しまなみ海道・今治おすすめ宿10選】GLAMPROOKしまなみ（今治・馬島）・今治国際ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "しまなみ海道・今治おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shimanami-kaido-imabari-hotels-guide/"
 hotel_name: "しまなみ海道・今治おすすめ宿10選"
 prefecture: "愛媛県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-15"
 ---
 
-# 【しまなみ海道・今治おすすめ宿10選】GLAMPROOKしまなみ（今治・馬島）・今治国際ホテルなど楽天トラベル高評価の名宿を徹底比較
+# しまなみ海道・今治おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shimanami-kaido-imabari-hotels-guide/
 - **宿泊施設・特集名**: しまなみ海道・今治おすすめ宿10選

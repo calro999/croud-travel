@@ -1,5 +1,5 @@
 ---
-title: "【小豆島おすすめホテル・温泉旅館10選】島宿 真里・小豆島国際ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "小豆島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shodoshima-olive-kankakei-hotels-guide/"
 hotel_name: "小豆島おすすめ宿10選"
 prefecture: "香川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-19"
 ---
 
-# 【小豆島おすすめホテル・温泉旅館10選】島宿 真里・小豆島国際ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 小豆島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shodoshima-olive-kankakei-hotels-guide/
 - **宿泊施設・特集名**: 小豆島おすすめ宿10選

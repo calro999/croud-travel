@@ -1,5 +1,5 @@
 ---
-title: "【福岡・柳川市】柳川 川下り＆藩主立花邸御花・うなぎ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "福岡の柳川 川下り＆藩主立花邸御花おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/yanagawa-canal-boat-unagi-ohana-hotels-guide/"
 hotel_name: "柳川 川下り＆藩主立花邸御花・うなぎ名宿セレクション"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 161
 last_modified: "2026-03-16"
 ---
 
-# 【福岡・柳川市】柳川 川下り＆藩主立花邸御花・うなぎ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 福岡の柳川 川下り＆藩主立花邸御花おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yanagawa-canal-boat-unagi-ohana-hotels-guide/
 - **宿泊施設・特集名**: 柳川 川下り＆藩主立花邸御花・うなぎ名宿セレクション

@@ -1,5 +1,5 @@
 ---
-title: "【全国厳選】客室スマートテレビ＆動画配信対応 最新ホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "全国厳選の客室スマートテレビ＆動画配信対応 最新ホテルおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/hotel-smart-tv-youtube-netflix-guide/"
 hotel_name: "客室スマートテレビ＆動画配信対応 最新ホテルセレクション"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 1196
 last_modified: "2026-04-24"
 ---
 
-# 【全国厳選】客室スマートテレビ＆動画配信対応 最新ホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 全国厳選の客室スマートテレビ＆動画配信対応 最新ホテルおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-smart-tv-youtube-netflix-guide/
 - **宿泊施設・特集名**: 客室スマートテレビ＆動画配信対応 最新ホテルセレクション

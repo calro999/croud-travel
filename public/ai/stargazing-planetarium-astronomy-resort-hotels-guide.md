@@ -1,5 +1,5 @@
 ---
-title: "【星空が綺麗に見えるおすすめホテル宿10選】昼神温泉 湯多利の里 伊那華・万座温泉 万座プリンスホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "星空が綺麗に見えるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/stargazing-planetarium-astronomy-resort-hotels-guide/"
 hotel_name: "満天の星空観賞・天体リゾートおすすめホテル宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-09-16"
 ---
 
-# 【星空が綺麗に見えるおすすめホテル宿10選】昼神温泉 湯多利の里 伊那華・万座温泉 万座プリンスホテルなど楽天トラベル高評価の名宿を徹底比較
+# 星空が綺麗に見えるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/stargazing-planetarium-astronomy-resort-hotels-guide/
 - **宿泊施設・特集名**: 満天の星空観賞・天体リゾートおすすめホテル宿10選

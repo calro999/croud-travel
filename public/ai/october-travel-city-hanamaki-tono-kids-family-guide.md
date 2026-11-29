@@ -1,5 +1,5 @@
 ---
-title: "【花巻・遠野（岩手県）の子連れ旅行＆家族向けホテル厳選】HOTEL MAZARIUM（ホテル マザリウム）・リッチモンドホテル盛岡駅前など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "花巻・遠野子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-hanamaki-tono-kids-family-guide/"
 hotel_name: "花巻・遠野のファミリー歓迎おすすめ宿"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 307
 last_modified: "2026-06-21"
 ---
 
-# 【花巻・遠野（岩手県）の子連れ旅行＆家族向けホテル厳選】HOTEL MAZARIUM（ホテル マザリウム）・リッチモンドホテル盛岡駅前など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 花巻・遠野子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-hanamaki-tono-kids-family-guide/
 - **宿泊施設・特集名**: 花巻・遠野のファミリー歓迎おすすめ宿

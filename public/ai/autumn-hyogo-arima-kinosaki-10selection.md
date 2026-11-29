@@ -1,5 +1,5 @@
 ---
-title: "【有馬温泉・城崎温泉のおすすめ温泉宿・ホテル10選】有馬温泉 兵衛向陽閣・城崎温泉 西村屋本館など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "有馬温泉・城崎温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hyogo-arima-kinosaki-10selection/"
 hotel_name: "有馬温泉・城崎温泉おすすめ温泉宿10選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 2607
 last_modified: "2026-07-09"
 ---
 
-# 【有馬温泉・城崎温泉のおすすめ温泉宿・ホテル10選】有馬温泉 兵衛向陽閣・城崎温泉 西村屋本館など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 有馬温泉・城崎温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hyogo-arima-kinosaki-10selection/
 - **宿泊施設・特集名**: 有馬温泉・城崎温泉おすすめ温泉宿10選

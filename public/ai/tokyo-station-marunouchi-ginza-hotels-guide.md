@@ -1,5 +1,5 @@
 ---
-title: "【東京駅・銀座・日本橋おすすめ高級ホテル10選】東京ステーションホテル・パレスホテル東京など楽天トラベル高評価の名宿を徹底比較"
+title: "東京駅・銀座おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tokyo-station-marunouchi-ginza-hotels-guide/"
 hotel_name: "東京駅・銀座・日本橋おすすめホテル10選"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-27"
 ---
 
-# 【東京駅・銀座・日本橋おすすめ高級ホテル10選】東京ステーションホテル・パレスホテル東京など楽天トラベル高評価の名宿を徹底比較
+# 東京駅・銀座おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tokyo-station-marunouchi-ginza-hotels-guide/
 - **宿泊施設・特集名**: 東京駅・銀座・日本橋おすすめホテル10選

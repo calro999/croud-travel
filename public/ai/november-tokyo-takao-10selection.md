@@ -1,5 +1,5 @@
 ---
-title: "【八王子・高尾山のおすすめ温泉宿・ホテル10選】京王プラザホテル八王子・ワシントンR＆Bホテル八王子など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "八王子・高尾山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-tokyo-takao-10selection/"
 hotel_name: "八王子・高尾山おすすめ温泉宿10選"
 prefecture: "東京都"
@@ -10,7 +10,7 @@ review_count: 100
 last_modified: "2026-10-20"
 ---
 
-# 【八王子・高尾山のおすすめ温泉宿・ホテル10選】京王プラザホテル八王子・ワシントンR＆Bホテル八王子など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 八王子・高尾山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-tokyo-takao-10selection/
 - **宿泊施設・特集名**: 八王子・高尾山おすすめ温泉宿10選

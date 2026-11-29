@@ -1,5 +1,5 @@
 ---
-title: "【淡路島・洲本のおすすめ温泉宿・ホテル10選】Glamping Villa 鮫家 AWAJI・ちょこっとヴィラMaestroなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "淡路島・洲本おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hyogo-awaji-10selection/"
 hotel_name: "淡路島・洲本おすすめ温泉宿10選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 6
 last_modified: "2026-04-13"
 ---
 
-# 【淡路島・洲本のおすすめ温泉宿・ホテル10選】Glamping Villa 鮫家 AWAJI・ちょこっとヴィラMaestroなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 淡路島・洲本おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hyogo-awaji-10selection/
 - **宿泊施設・特集名**: 淡路島・洲本おすすめ温泉宿10選

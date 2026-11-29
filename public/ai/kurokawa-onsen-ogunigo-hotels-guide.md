@@ -1,5 +1,5 @@
 ---
-title: "【黒川温泉おすすめ旅館10選】黒川温泉 お宿 のし湯・黒川温泉 山あいの宿 山みず木（奥黒川）など楽天トラベル高評価の名宿を徹底比較"
+title: "黒川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kurokawa-onsen-ogunigo-hotels-guide/"
 hotel_name: "黒川温泉おすすめ旅館10選"
 prefecture: "熊本県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-07"
 ---
 
-# 【黒川温泉おすすめ旅館10選】黒川温泉 お宿 のし湯・黒川温泉 山あいの宿 山みず木（奥黒川）など楽天トラベル高評価の名宿を徹底比較
+# 黒川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kurokawa-onsen-ogunigo-hotels-guide/
 - **宿泊施設・特集名**: 黒川温泉おすすめ旅館10選

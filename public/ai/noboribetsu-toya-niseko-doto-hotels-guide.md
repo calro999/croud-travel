@@ -1,5 +1,5 @@
 ---
-title: "【登別・洞爺湖・ニセコ・道東おすすめ宿10選】登別温泉 第一滝本館・ザ・ウィンザーホテル洞爺 リゾート＆スパ（洞爺湖）など楽天トラベル高評価の名宿を徹底比較"
+title: "登別・洞爺湖・ニセコ・道東おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/noboribetsu-toya-niseko-doto-hotels-guide/"
 hotel_name: "登別・洞爺湖・ニセコ・道東おすすめ宿10選"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-18"
 ---
 
-# 【登別・洞爺湖・ニセコ・道東おすすめ宿10選】登別温泉 第一滝本館・ザ・ウィンザーホテル洞爺 リゾート＆スパ（洞爺湖）など楽天トラベル高評価の名宿を徹底比較
+# 登別・洞爺湖・ニセコ・道東おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/noboribetsu-toya-niseko-doto-hotels-guide/
 - **宿泊施設・特集名**: 登別・洞爺湖・ニセコ・道東おすすめ宿10選

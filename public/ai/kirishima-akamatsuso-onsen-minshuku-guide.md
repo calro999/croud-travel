@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・霧島・霧島神宮・妙見・指宿】霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【鹿児島】霧島温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/kirishima-akamatsuso-onsen-minshuku-guide/"
 hotel_name: "霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 238
 last_modified: "2026-03-28"
 ---
 
-# 【鹿児島・霧島・霧島神宮・妙見・指宿】霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【鹿児島】霧島温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/kirishima-akamatsuso-onsen-minshuku-guide/
 - **宿泊施設・特集名**: 霧島温泉 夫婦露天風呂の宿 天テラス（あまてらす）

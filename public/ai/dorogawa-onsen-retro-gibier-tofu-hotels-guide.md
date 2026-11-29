@@ -1,5 +1,5 @@
 ---
-title: "【奈良・吉野天川村（洞川温泉・大峯山・面不動鍾乳洞・みたらい渓谷・ごろごろ水）】洞川温泉 縁側レトロ＆名水グルメ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "奈良の洞川温泉 縁側レトロ＆名水グルメ名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/dorogawa-onsen-retro-gibier-tofu-hotels-guide/"
 hotel_name: "洞川温泉 縁側レトロ＆名水グルメ名宿セレクション"
 prefecture: "奈良県"
@@ -10,7 +10,7 @@ review_count: 224
 last_modified: "2026-05-01"
 ---
 
-# 【奈良・吉野天川村（洞川温泉・大峯山・面不動鍾乳洞・みたらい渓谷・ごろごろ水）】洞川温泉 縁側レトロ＆名水グルメ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 奈良の洞川温泉 縁側レトロ＆名水グルメ名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/dorogawa-onsen-retro-gibier-tofu-hotels-guide/
 - **宿泊施設・特集名**: 洞川温泉 縁側レトロ＆名水グルメ名宿セレクション

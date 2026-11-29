@@ -1,5 +1,5 @@
 ---
-title: "【茨城の厳選ホテル・温泉旅館10選】里海邸 －金波楼本邸－・筑波山温泉 筑波山江戸屋など大洗・袋田・筑波山の名宿を徹底比較"
+title: "茨城おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ibaraki-hotels-selection-guide/"
 hotel_name: "茨城おすすめ温泉旅館・ホテル10選"
 prefecture: "茨城県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-10"
 ---
 
-# 【茨城の厳選ホテル・温泉旅館10選】里海邸 －金波楼本邸－・筑波山温泉 筑波山江戸屋など大洗・袋田・筑波山の名宿を徹底比較
+# 茨城おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ibaraki-hotels-selection-guide/
 - **宿泊施設・特集名**: 茨城おすすめ温泉旅館・ホテル10選

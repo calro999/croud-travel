@@ -1,5 +1,5 @@
 ---
-title: "【神戸・六甲山のおすすめ温泉宿・ホテル10選】神戸メリケンパークオリエンタルホテル・有馬温泉 旅湯 アブリーゴなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "神戸・六甲山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hyogo-kobe-rokko-10selection/"
 hotel_name: "神戸・六甲山おすすめ温泉宿10選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 7305
 last_modified: "2026-08-30"
 ---
 
-# 【神戸・六甲山のおすすめ温泉宿・ホテル10選】神戸メリケンパークオリエンタルホテル・有馬温泉 旅湯 アブリーゴなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 神戸・六甲山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hyogo-kobe-rokko-10selection/
 - **宿泊施設・特集名**: 神戸・六甲山おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【吉野・飛鳥（奈良県）の子連れ旅行＆家族向けホテル厳選】いろはグランホテル近鉄奈良駅前・天然温泉 吉野桜の湯 御宿 野乃奈良（ドーミーイン・御宿野乃 ホテルズグループ）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "吉野・飛鳥子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-yoshino-asuka-kids-family-guide/"
 hotel_name: "吉野・飛鳥のファミリー歓迎おすすめ宿"
 prefecture: "奈良県"
@@ -10,7 +10,7 @@ review_count: 1199
 last_modified: "2026-04-06"
 ---
 
-# 【吉野・飛鳥（奈良県）の子連れ旅行＆家族向けホテル厳選】いろはグランホテル近鉄奈良駅前・天然温泉 吉野桜の湯 御宿 野乃奈良（ドーミーイン・御宿野乃 ホテルズグループ）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 吉野・飛鳥子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-yoshino-asuka-kids-family-guide/
 - **宿泊施設・特集名**: 吉野・飛鳥のファミリー歓迎おすすめ宿

@@ -1,5 +1,5 @@
 ---
-title: "【函館】はこだてクリスマスファンタジー2026＆五稜星の夢完全攻略！海上に浮かぶ巨大ツリー・点灯花火と函館山冬夜景、湯の川温泉海見え露天＆極上活イカ・津軽海峡マグロを満喫する厳選宿5選"
+title: "函館のはこだてクリスマスファンタジー！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-hokkaido-hakodate-christmas-fantasy-goryokaku-hotels-guide/"
 hotel_name: "センチュリーマリーナ函館・ラビスタ函館ベイANNEX・望楼NOGUCHI函館 ほか"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 4188
 last_modified: "2026-11-20"
 ---
 
-# 【函館】はこだてクリスマスファンタジー2026＆五稜星の夢完全攻略！海上に浮かぶ巨大ツリー・点灯花火と函館山冬夜景、湯の川温泉海見え露天＆極上活イカ・津軽海峡マグロを満喫する厳選宿5選
+# 函館のはこだてクリスマスファンタジー！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-hokkaido-hakodate-christmas-fantasy-goryokaku-hotels-guide/
 - **宿泊施設・特集名**: センチュリーマリーナ函館・ラビスタ函館ベイANNEX・望楼NOGUCHI函館 ほか

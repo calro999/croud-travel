@@ -1,5 +1,5 @@
 ---
-title: "【美作三湯（湯原・湯郷・奥津）おすすめ名旅館10選】湯原温泉 八景・登録有形文化財の宿 奥津温泉 名泉鍵湯 奥津荘など楽天トラベル高評価の名宿を徹底比較"
+title: "美作三湯（湯原・湯郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/mimasaka-santo-hotsprings-hotels-guide/"
 hotel_name: "美作三湯おすすめ宿10選"
 prefecture: "岡山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-07"
 ---
 
-# 【美作三湯（湯原・湯郷・奥津）おすすめ名旅館10選】湯原温泉 八景・登録有形文化財の宿 奥津温泉 名泉鍵湯 奥津荘など楽天トラベル高評価の名宿を徹底比較
+# 美作三湯（湯原・湯郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/mimasaka-santo-hotsprings-hotels-guide/
 - **宿泊施設・特集名**: 美作三湯おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【石和温泉のおすすめ温泉宿・ホテル10選】石和温泉 華やぎの章 慶山・石和温泉 糸柳こやど ゆわなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "石和温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-yamanashi-isawa-10selection/"
 hotel_name: "石和温泉おすすめ温泉宿10選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1997
 last_modified: "2026-02-13"
 ---
 
-# 【石和温泉のおすすめ温泉宿・ホテル10選】石和温泉 華やぎの章 慶山・石和温泉 糸柳こやど ゆわなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 石和温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamanashi-isawa-10selection/
 - **宿泊施設・特集名**: 石和温泉おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【廿日市・宮島（広島県）の子連れ旅行＆家族向けホテル厳選】宮島シーサイドホテル・グランヴィリオホテル宮島 和蔵 －ルートインホテルズ－など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "廿日市・宮島子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-miyajima-kids-family-guide/"
 hotel_name: "廿日市・宮島のファミリー歓迎おすすめ宿"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 584
 last_modified: "2026-05-23"
 ---
 
-# 【廿日市・宮島（広島県）の子連れ旅行＆家族向けホテル厳選】宮島シーサイドホテル・グランヴィリオホテル宮島 和蔵 －ルートインホテルズ－など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 廿日市・宮島子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-miyajima-kids-family-guide/
 - **宿泊施設・特集名**: 廿日市・宮島のファミリー歓迎おすすめ宿

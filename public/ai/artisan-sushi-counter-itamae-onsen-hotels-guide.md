@@ -1,5 +1,5 @@
 ---
-title: "【板前握り寿司が旨い温泉宿おすすめ10選】本格板前握り寿司＆カウンター寿司が自慢のおすすめ温泉旅館10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "板前握り寿司が旨い温泉宿おすすめ10！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/artisan-sushi-counter-itamae-onsen-hotels-guide/"
 hotel_name: "本格板前握り寿司＆カウンター寿司が自慢のおすすめ温泉旅館10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.97
 last_modified: "2026-01-10"
 ---
 
-# 【板前握り寿司が旨い温泉宿おすすめ10選】本格板前握り寿司＆カウンター寿司が自慢のおすすめ温泉旅館10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 板前握り寿司が旨い温泉宿おすすめ10！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/artisan-sushi-counter-itamae-onsen-hotels-guide/
 - **宿泊施設・特集名**: 本格板前握り寿司＆カウンター寿司が自慢のおすすめ温泉旅館10選

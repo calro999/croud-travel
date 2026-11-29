@@ -1,5 +1,5 @@
 ---
-title: "【岩手・西磐井平泉町・一関市（中尊寺金色堂・毛越寺・厳美渓・猊鼻渓）】平泉・中尊寺周辺 世界遺産＆前沢牛宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "岩手の平泉おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/hiraizumi-chusonji-world-heritage-hotels-guide/"
 hotel_name: "平泉・中尊寺周辺 世界遺産＆前沢牛宿セレクション"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 2
 last_modified: "2026-09-02"
 ---
 
-# 【岩手・西磐井平泉町・一関市（中尊寺金色堂・毛越寺・厳美渓・猊鼻渓）】平泉・中尊寺周辺 世界遺産＆前沢牛宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 岩手の平泉おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hiraizumi-chusonji-world-heritage-hotels-guide/
 - **宿泊施設・特集名**: 平泉・中尊寺周辺 世界遺産＆前沢牛宿セレクション

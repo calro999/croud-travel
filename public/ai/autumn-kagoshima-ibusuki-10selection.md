@@ -1,5 +1,5 @@
 ---
-title: "【指宿温泉のおすすめ温泉宿・ホテル10選】鹿児島 砂むし温泉 指宿白水館・指宿温泉 いぶすき秀水園など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "指宿温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kagoshima-ibusuki-10selection/"
 hotel_name: "指宿温泉おすすめ温泉宿10選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2456
 last_modified: "2026-05-31"
 ---
 
-# 【指宿温泉のおすすめ温泉宿・ホテル10選】鹿児島 砂むし温泉 指宿白水館・指宿温泉 いぶすき秀水園など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 指宿温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kagoshima-ibusuki-10selection/
 - **宿泊施設・特集名**: 指宿温泉おすすめ温泉宿10選

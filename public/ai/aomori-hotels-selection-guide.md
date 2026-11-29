@@ -1,5 +1,5 @@
 ---
-title: "【青森の厳選ホテル・温泉旅館10選】奥入瀬渓流ホテル by 星野リゾート・酸ヶ湯温泉 八甲田ホテルなど酸ヶ湯・浅虫・十和田湖の名宿を徹底比較"
+title: "青森おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/aomori-hotels-selection-guide/"
 hotel_name: "青森おすすめホテル・温泉旅館10選"
 prefecture: "青森県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-21"
 ---
 
-# 【青森の厳選ホテル・温泉旅館10選】奥入瀬渓流ホテル by 星野リゾート・酸ヶ湯温泉 八甲田ホテルなど酸ヶ湯・浅虫・十和田湖の名宿を徹底比較
+# 青森おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/aomori-hotels-selection-guide/
 - **宿泊施設・特集名**: 青森おすすめホテル・温泉旅館10選

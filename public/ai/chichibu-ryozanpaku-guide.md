@@ -1,5 +1,5 @@
 ---
-title: "【埼玉・秩父】秩父小鹿野温泉旅館 梁山泊の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【埼玉】秩父小鹿野温泉旅館 梁山泊の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/chichibu-ryozanpaku-guide/"
 hotel_name: "秩父小鹿野温泉旅館 梁山泊"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 787
 last_modified: "2026-01-28"
 ---
 
-# 【埼玉・秩父】秩父小鹿野温泉旅館 梁山泊の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【埼玉】秩父小鹿野温泉旅館 梁山泊の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/chichibu-ryozanpaku-guide/
 - **宿泊施設・特集名**: 秩父小鹿野温泉旅館 梁山泊

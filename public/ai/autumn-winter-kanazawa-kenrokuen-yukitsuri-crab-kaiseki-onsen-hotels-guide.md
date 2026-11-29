@@ -1,5 +1,5 @@
 ---
-title: "【石川・金沢/加賀】兼六園の雪吊り＆秋の段ライトアップ2026完全攻略！11月解禁の加能ガニ・香箱ガニと名湯・山中温泉・辰口温泉を巡る厳選極上宿5選"
+title: "石川の兼六園の雪吊り！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-winter-kanazawa-kenrokuen-yukitsuri-crab-kaiseki-onsen-hotels-guide/"
 hotel_name: "金沢辰口温泉 まつさき・山中温泉 花紫 ほか"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 3798
 last_modified: "2026-10-23"
 ---
 
-# 【石川・金沢/加賀】兼六園の雪吊り＆秋の段ライトアップ2026完全攻略！11月解禁の加能ガニ・香箱ガニと名湯・山中温泉・辰口温泉を巡る厳選極上宿5選
+# 石川の兼六園の雪吊り！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-winter-kanazawa-kenrokuen-yukitsuri-crab-kaiseki-onsen-hotels-guide/
 - **宿泊施設・特集名**: 金沢辰口温泉 まつさき・山中温泉 花紫 ほか

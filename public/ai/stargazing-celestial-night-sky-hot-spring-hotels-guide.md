@@ -1,5 +1,5 @@
 ---
-title: "【星空が絶景のおすすめ温泉宿10選】昼神温泉 石苔亭いしだ・清里高原リゾートなど楽天トラベル高評価の名宿を徹底比較"
+title: "星空が絶景のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/stargazing-celestial-night-sky-hot-spring-hotels-guide/"
 hotel_name: "星空観賞・満天の星が見える絶景温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-08-05"
 ---
 
-# 【星空が絶景のおすすめ温泉宿10選】昼神温泉 石苔亭いしだ・清里高原リゾートなど楽天トラベル高評価の名宿を徹底比較
+# 星空が絶景のおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/stargazing-celestial-night-sky-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 星空観賞・満天の星が見える絶景温泉宿10選

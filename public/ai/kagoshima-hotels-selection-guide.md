@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島の厳選ホテル・温泉旅館10選】SHIROYAMA HOTEL kagoshima・鹿児島 砂むし温泉 指宿白水館など指宿・霧島・妙見の名宿を徹底比較"
+title: "鹿児島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kagoshima-hotels-selection-guide/"
 hotel_name: "鹿児島おすすめホテル・温泉旅館10選"
 prefecture: "鹿児島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-28"
 ---
 
-# 【鹿児島の厳選ホテル・温泉旅館10選】SHIROYAMA HOTEL kagoshima・鹿児島 砂むし温泉 指宿白水館など指宿・霧島・妙見の名宿を徹底比較
+# 鹿児島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kagoshima-hotels-selection-guide/
 - **宿泊施設・特集名**: 鹿児島おすすめホテル・温泉旅館10選

@@ -1,5 +1,5 @@
 ---
-title: "【勝浦・那智勝浦のおすすめ温泉宿・ホテル10選】南紀勝浦温泉 ホテル浦島・南紀勝浦温泉 くつろぎの宿 料理旅館 万清楼など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "勝浦・那智勝浦おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-wakayama-nachi-10selection/"
 hotel_name: "勝浦・那智勝浦おすすめ温泉宿10選"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 6497
 last_modified: "2026-10-18"
 ---
 
-# 【勝浦・那智勝浦のおすすめ温泉宿・ホテル10選】南紀勝浦温泉 ホテル浦島・南紀勝浦温泉 くつろぎの宿 料理旅館 万清楼など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 勝浦・那智勝浦おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-wakayama-nachi-10selection/
 - **宿泊施設・特集名**: 勝浦・那智勝浦おすすめ温泉宿10選

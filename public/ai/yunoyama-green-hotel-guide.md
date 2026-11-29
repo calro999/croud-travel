@@ -1,5 +1,5 @@
 ---
-title: "【三重・三重郡】湯の山温泉 湯の山グリーンホテルの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【三重】湯の山温泉の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/yunoyama-green-hotel-guide/"
 hotel_name: "湯の山温泉 湯の山グリーンホテル"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 822
 last_modified: "2026-08-01"
 ---
 
-# 【三重・三重郡】湯の山温泉 湯の山グリーンホテルの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【三重】湯の山温泉の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-green-hotel-guide/
 - **宿泊施設・特集名**: 湯の山温泉 湯の山グリーンホテル

@@ -1,5 +1,5 @@
 ---
-title: "【難波・心斎橋のおすすめ温泉宿・ホテル10選】スイスホテル南海大阪・ザ・ゲートホテル大阪 by HULIC （2026年6月15日開業）など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "難波・心斎橋おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-osaka-minami-10selection/"
 hotel_name: "難波・心斎橋おすすめ温泉宿10選"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 2142
 last_modified: "2026-07-12"
 ---
 
-# 【難波・心斎橋のおすすめ温泉宿・ホテル10選】スイスホテル南海大阪・ザ・ゲートホテル大阪 by HULIC （2026年6月15日開業）など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 難波・心斎橋おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-osaka-minami-10selection/
 - **宿泊施設・特集名**: 難波・心斎橋おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【伊東・伊豆高原・東伊豆おすすめ宿10選】伊豆稲取温泉 食べるお宿 浜の湯・杜の湯 きらの里など楽天トラベル高評価の名宿を徹底比較"
+title: "伊東・伊豆高原・東伊豆おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ito-izukogen-higashiizu-hotels-guide/"
 hotel_name: "伊東・伊豆高原おすすめ宿10選"
 prefecture: "静岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-04"
 ---
 
-# 【伊東・伊豆高原・東伊豆おすすめ宿10選】伊豆稲取温泉 食べるお宿 浜の湯・杜の湯 きらの里など楽天トラベル高評価の名宿を徹底比較
+# 伊東・伊豆高原・東伊豆おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ito-izukogen-higashiizu-hotels-guide/
 - **宿泊施設・特集名**: 伊東・伊豆高原おすすめ宿10選

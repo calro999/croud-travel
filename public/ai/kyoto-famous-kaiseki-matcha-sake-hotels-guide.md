@@ -1,5 +1,5 @@
 ---
-title: "【京都・京都市】京都府 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "京都の京都府おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kyoto-famous-kaiseki-matcha-sake-hotels-guide/"
 hotel_name: "京都府 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 1986
 last_modified: "2026-01-15"
 ---
 
-# 【京都・京都市】京都府 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 京都の京都府おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kyoto-famous-kaiseki-matcha-sake-hotels-guide/
 - **宿泊施設・特集名**: 京都府 おすすめ名門ホテル・温泉旅館セレクション

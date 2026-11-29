@@ -1,5 +1,5 @@
 ---
-title: "【酸ヶ湯・八甲田のおすすめ温泉宿・ホテル10選】酸ヶ湯温泉旅館・ペンション ワンダーランドなど高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）"
+title: "酸ヶ湯・八甲田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/january-aomori-sukayu-10selection/"
 hotel_name: "酸ヶ湯・八甲田おすすめ温泉宿10選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 1535
 last_modified: "2026-11-20"
 ---
 
-# 【酸ヶ湯・八甲田のおすすめ温泉宿・ホテル10選】酸ヶ湯温泉旅館・ペンション ワンダーランドなど高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）
+# 酸ヶ湯・八甲田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-aomori-sukayu-10selection/
 - **宿泊施設・特集名**: 酸ヶ湯・八甲田おすすめ温泉宿10選

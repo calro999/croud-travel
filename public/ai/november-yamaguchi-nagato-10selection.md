@@ -1,5 +1,5 @@
 ---
-title: "【長門湯本温泉のおすすめ温泉宿・ホテル10選】山口県 長門湯本温泉 大谷山荘・長門湯本温泉 別邸 音信など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "長門湯本温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-yamaguchi-nagato-10selection/"
 hotel_name: "長門湯本温泉おすすめ温泉宿10選"
 prefecture: "山口県"
@@ -10,7 +10,7 @@ review_count: 1481
 last_modified: "2026-10-19"
 ---
 
-# 【長門湯本温泉のおすすめ温泉宿・ホテル10選】山口県 長門湯本温泉 大谷山荘・長門湯本温泉 別邸 音信など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 長門湯本温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-yamaguchi-nagato-10selection/
 - **宿泊施設・特集名**: 長門湯本温泉おすすめ温泉宿10選

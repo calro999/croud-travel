@@ -1,5 +1,5 @@
 ---
-title: "【滋賀・湖東】湖東三山＆永源寺「錦秋の紅葉曼荼羅」完全攻略！日本紅葉名所100選と近江牛懐石、名湯・おごと温泉の絶景露天風呂を巡る厳選宿5選"
+title: "滋賀の湖東三山！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-koto-sanzan-eigenji-momiji-ogoto-onsen-hotels-guide/"
 hotel_name: "湖東三山＆永源寺錦秋紅葉周辺 厳選宿5選"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 4017
 last_modified: "2026-07-23"
 ---
 
-# 【滋賀・湖東】湖東三山＆永源寺「錦秋の紅葉曼荼羅」完全攻略！日本紅葉名所100選と近江牛懐石、名湯・おごと温泉の絶景露天風呂を巡る厳選宿5選
+# 滋賀の湖東三山！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-koto-sanzan-eigenji-momiji-ogoto-onsen-hotels-guide/
 - **宿泊施設・特集名**: 湖東三山＆永源寺錦秋紅葉周辺 厳選宿5選

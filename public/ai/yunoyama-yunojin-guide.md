@@ -1,5 +1,5 @@
 ---
-title: "【三重・四日市・鈴鹿・湯の山】湯の山温泉 ホテル湯の陣の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【三重】湯の山温泉 ホテル湯の陣の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/yunoyama-yunojin-guide/"
 hotel_name: "湯の山温泉 ホテル湯の陣"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 778
 last_modified: "2026-06-22"
 ---
 
-# 【三重・四日市・鈴鹿・湯の山】湯の山温泉 ホテル湯の陣の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【三重】湯の山温泉 ホテル湯の陣の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/yunoyama-yunojin-guide/
 - **宿泊施設・特集名**: 湯の山温泉 ホテル湯の陣

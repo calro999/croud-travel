@@ -1,5 +1,5 @@
 ---
-title: "【伊東温泉のおすすめ温泉宿・ホテル10選】伊東温泉 やまだ屋・伊東温泉 横浜藤よし伊豆店など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "伊東温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-shizuoka-ito-atami-10selection/"
 hotel_name: "伊東温泉おすすめ温泉宿10選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 15
 last_modified: "2026-03-04"
 ---
 
-# 【伊東温泉のおすすめ温泉宿・ホテル10選】伊東温泉 やまだ屋・伊東温泉 横浜藤よし伊豆店など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 伊東温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shizuoka-ito-atami-10selection/
 - **宿泊施設・特集名**: 伊東温泉おすすめ温泉宿10選

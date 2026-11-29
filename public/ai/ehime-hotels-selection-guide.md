@@ -1,5 +1,5 @@
 ---
-title: "【愛媛の厳選ホテル・温泉旅館10選】道後温泉 ふなや・道後御湯など道後・奥道後・鈍川の名宿を徹底比較"
+title: "愛媛おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ehime-hotels-selection-guide/"
 hotel_name: "愛媛おすすめホテル・名湯温泉旅館10選"
 prefecture: "愛媛県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-04"
 ---
 
-# 【愛媛の厳選ホテル・温泉旅館10選】道後温泉 ふなや・道後御湯など道後・奥道後・鈍川の名宿を徹底比較
+# 愛媛おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ehime-hotels-selection-guide/
 - **宿泊施設・特集名**: 愛媛おすすめホテル・名湯温泉旅館10選

@@ -1,5 +1,5 @@
 ---
-title: "【小林・高原（宮崎県）の子連れ旅行＆家族向けホテル厳選】ベッセルホテル都城・宮崎第一ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "小林・高原子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kobayashi-takaharu-kids-family-guide/"
 hotel_name: "小林・高原のファミリー歓迎おすすめ宿"
 prefecture: "宮崎県"
@@ -10,7 +10,7 @@ review_count: 2286
 last_modified: "2026-05-27"
 ---
 
-# 【小林・高原（宮崎県）の子連れ旅行＆家族向けホテル厳選】ベッセルホテル都城・宮崎第一ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 小林・高原子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kobayashi-takaharu-kids-family-guide/
 - **宿泊施設・特集名**: 小林・高原のファミリー歓迎おすすめ宿

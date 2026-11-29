@@ -1,5 +1,5 @@
 ---
-title: "【和歌山・田辺市】熊野本宮・湯の峰温泉＆川湯温泉名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "和歌山の熊野本宮おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/yunomine-kawayu-kumano-hongu-onsen-hotels-guide/"
 hotel_name: "熊野本宮・湯の峰温泉＆川湯温泉名宿セレクション"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 152
 last_modified: "2026-08-01"
 ---
 
-# 【和歌山・田辺市】熊野本宮・湯の峰温泉＆川湯温泉名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 和歌山の熊野本宮おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yunomine-kawayu-kumano-hongu-onsen-hotels-guide/
 - **宿泊施設・特集名**: 熊野本宮・湯の峰温泉＆川湯温泉名宿セレクション

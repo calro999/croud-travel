@@ -1,5 +1,5 @@
 ---
-title: "【草津・大津・信楽おすすめ宿10選】ホテルボストンプラザ草津 びわ湖・琵琶湖ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "草津・大津・信楽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kusatsu-otsu-ishiyamadera-shigaraki-hotels-guide/"
 hotel_name: "草津・大津・信楽おすすめ宿10選"
 prefecture: "滋賀県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-02"
 ---
 
-# 【草津・大津・信楽おすすめ宿10選】ホテルボストンプラザ草津 びわ湖・琵琶湖ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 草津・大津・信楽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-otsu-ishiyamadera-shigaraki-hotels-guide/
 - **宿泊施設・特集名**: 草津・大津・信楽おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【大阪・大阪府全域（名物グルメ・地酒・絶景・代表温泉宿）】大阪府 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "大阪の大阪府おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/osaka-famous-takoyaki-kushikatsu-hotels-guide/"
 hotel_name: "大阪府 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 1189
 last_modified: "2026-03-07"
 ---
 
-# 【大阪・大阪府全域（名物グルメ・地酒・絶景・代表温泉宿）】大阪府 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 大阪の大阪府おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/osaka-famous-takoyaki-kushikatsu-hotels-guide/
 - **宿泊施設・特集名**: 大阪府 おすすめ名門ホテル・温泉旅館セレクション

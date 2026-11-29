@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】ウミガメ＆マンタと泳ぐ！ダイビング・シュノーケリング直結リゾートホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "ウミガメ＆マンタと泳ぐを満喫する人気ホテル10選！極上体験プラン"
 url: "https://croud-travel.pages.dev/posts/scuba-diving-snorkeling-sea-turtle-beach-hotels-guide/"
 hotel_name: "ウミガメ＆マンタと泳ぐ！ダイビング・シュノーケリング直結リゾートホテルおすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-09-06"
 ---
 
-# 【2026最新】ウミガメ＆マンタと泳ぐ！ダイビング・シュノーケリング直結リゾートホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# ウミガメ＆マンタと泳ぐを満喫する人気ホテル10選！極上体験プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/scuba-diving-snorkeling-sea-turtle-beach-hotels-guide/
 - **宿泊施設・特集名**: ウミガメ＆マンタと泳ぐ！ダイビング・シュノーケリング直結リゾートホテルおすすめ10選

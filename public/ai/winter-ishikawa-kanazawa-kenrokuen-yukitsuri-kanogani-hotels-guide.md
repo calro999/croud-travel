@@ -1,5 +1,5 @@
 ---
-title: "【石川・金沢】兼六園「雪吊り」ライトアップ2026-2027＆冬の味覚の頂点「加能ガニ・香箱ガニ」完全攻略！12月末まで限定の贅沢カニ会席と金沢城・ひがし茶屋街散策、名湯を愉しむ名門宿5選"
+title: "石川の兼六園雪吊りライトアップ！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-ishikawa-kanazawa-kenrokuen-yukitsuri-kanogani-hotels-guide/"
 hotel_name: "金沢白鳥路 ホテル山楽・天然温泉 加賀の宝泉 御宿 野乃金沢 ほか"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 2893
 last_modified: "2026-11-20"
 ---
 
-# 【石川・金沢】兼六園「雪吊り」ライトアップ2026-2027＆冬の味覚の頂点「加能ガニ・香箱ガニ」完全攻略！12月末まで限定の贅沢カニ会席と金沢城・ひがし茶屋街散策、名湯を愉しむ名門宿5選
+# 石川の兼六園雪吊りライトアップ！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-ishikawa-kanazawa-kenrokuen-yukitsuri-kanogani-hotels-guide/
 - **宿泊施設・特集名**: 金沢白鳥路 ホテル山楽・天然温泉 加賀の宝泉 御宿 野乃金沢 ほか

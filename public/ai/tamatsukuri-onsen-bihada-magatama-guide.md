@@ -1,5 +1,5 @@
 ---
-title: "【島根・松江市】玉造温泉 源泉かけ流しの宿 湯陣 千代の湯の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【島根】玉造温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/tamatsukuri-onsen-bihada-magatama-guide/"
 hotel_name: "玉造温泉 源泉かけ流しの宿 湯陣 千代の湯"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 886
 last_modified: "2026-08-07"
 ---
 
-# 【島根・松江市】玉造温泉 源泉かけ流しの宿 湯陣 千代の湯の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【島根】玉造温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/tamatsukuri-onsen-bihada-magatama-guide/
 - **宿泊施設・特集名**: 玉造温泉 源泉かけ流しの宿 湯陣 千代の湯

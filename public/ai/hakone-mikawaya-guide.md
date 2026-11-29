@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】箱根小涌園 三河屋旅館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【神奈川】箱根小涌園 三河屋旅館の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/hakone-mikawaya-guide/"
 hotel_name: "箱根小涌園 三河屋旅館"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 63
 last_modified: "2026-07-05"
 ---
 
-# 【神奈川・足柄下】箱根小涌園 三河屋旅館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【神奈川】箱根小涌園 三河屋旅館の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/hakone-mikawaya-guide/
 - **宿泊施設・特集名**: 箱根小涌園 三河屋旅館

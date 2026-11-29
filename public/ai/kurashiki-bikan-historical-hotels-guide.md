@@ -1,5 +1,5 @@
 ---
-title: "【倉敷美観地区・児島おすすめ高級宿10選】料理旅館 鶴形・倉敷アイビースクエアなど楽天トラベル高評価の名宿を徹底比較"
+title: "倉敷美観地区・児島おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kurashiki-bikan-historical-hotels-guide/"
 hotel_name: "倉敷美観地区おすすめ宿10選"
 prefecture: "岡山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-17"
 ---
 
-# 【倉敷美観地区・児島おすすめ高級宿10選】料理旅館 鶴形・倉敷アイビースクエアなど楽天トラベル高評価の名宿を徹底比較
+# 倉敷美観地区・児島おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kurashiki-bikan-historical-hotels-guide/
 - **宿泊施設・特集名**: 倉敷美観地区おすすめ宿10選

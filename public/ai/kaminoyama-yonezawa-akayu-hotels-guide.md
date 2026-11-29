@@ -1,5 +1,5 @@
 ---
-title: "【かみのやま温泉・米沢・赤湯おすすめ宿10選】かみのやま温泉 日本の宿 古窯・山形座 瀧波など楽天トラベル高評価の名宿を徹底比較"
+title: "かみのやま温泉・米沢・赤湯おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kaminoyama-yonezawa-akayu-hotels-guide/"
 hotel_name: "かみのやま・米沢・赤湯おすすめ宿10選"
 prefecture: "山形県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-16"
 ---
 
-# 【かみのやま温泉・米沢・赤湯おすすめ宿10選】かみのやま温泉 日本の宿 古窯・山形座 瀧波など楽天トラベル高評価の名宿を徹底比較
+# かみのやま温泉・米沢・赤湯おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kaminoyama-yonezawa-akayu-hotels-guide/
 - **宿泊施設・特集名**: かみのやま・米沢・赤湯おすすめ宿10選

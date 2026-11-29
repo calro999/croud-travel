@@ -1,5 +1,5 @@
 ---
-title: "【焼き蟹・炭火甲羅焼きが美味しいおすすめ温泉宿10選】城崎温泉 西村屋本館・北陸 あわら温泉 まつや千千など楽天トラベル高評価の名宿を徹底比較"
+title: "焼き蟹・炭火甲羅焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-matsuba-crab-onsen-hotels-guide/"
 hotel_name: "炭火焼き蟹・特選松葉ガニ・越前ガニおすすめ温泉宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-19"
 ---
 
-# 【焼き蟹・炭火甲羅焼きが美味しいおすすめ温泉宿10選】城崎温泉 西村屋本館・北陸 あわら温泉 まつや千千など楽天トラベル高評価の名宿を徹底比較
+# 焼き蟹・炭火甲羅焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-matsuba-crab-onsen-hotels-guide/
 - **宿泊施設・特集名**: 炭火焼き蟹・特選松葉ガニ・越前ガニおすすめ温泉宿10選

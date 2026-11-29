@@ -1,5 +1,5 @@
 ---
-title: "【米沢・赤湯（山形県）の子連れ旅行＆家族向けホテル厳選】ホテルフォルクローロ高畠・赤湯温泉 丹泉ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "米沢・赤湯子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-yonezawa-akayu-kids-family-guide/"
 hotel_name: "米沢・赤湯のファミリー歓迎おすすめ宿"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1445
 last_modified: "2026-01-16"
 ---
 
-# 【米沢・赤湯（山形県）の子連れ旅行＆家族向けホテル厳選】ホテルフォルクローロ高畠・赤湯温泉 丹泉ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 米沢・赤湯子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-yonezawa-akayu-kids-family-guide/
 - **宿泊施設・特集名**: 米沢・赤湯のファミリー歓迎おすすめ宿

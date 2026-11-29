@@ -1,5 +1,5 @@
 ---
-title: "【下呂温泉おすすめ高級旅館10選】下呂温泉 湯之島館・下呂温泉 水明館など楽天トラベル高評価の名宿を徹底比較"
+title: "下呂温泉おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/gero-onsen-hotspring-hotels-guide/"
 hotel_name: "下呂温泉おすすめ宿10選"
 prefecture: "岐阜県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-16"
 ---
 
-# 【下呂温泉おすすめ高級旅館10選】下呂温泉 湯之島館・下呂温泉 水明館など楽天トラベル高評価の名宿を徹底比較
+# 下呂温泉おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/gero-onsen-hotspring-hotels-guide/
 - **宿泊施設・特集名**: 下呂温泉おすすめ宿10選

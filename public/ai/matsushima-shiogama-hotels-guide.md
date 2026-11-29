@@ -1,5 +1,5 @@
 ---
-title: "【松島・塩竈おすすめ宿10選】松島温泉 松島一の坊・松島温泉 小松館 好風亭（松島海岸）など楽天トラベル高評価の名宿を徹底比較"
+title: "松島・塩竈おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/matsushima-shiogama-hotels-guide/"
 hotel_name: "松島・塩竈おすすめ宿10選"
 prefecture: "宮城県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-14"
 ---
 
-# 【松島・塩竈おすすめ宿10選】松島温泉 松島一の坊・松島温泉 小松館 好風亭（松島海岸）など楽天トラベル高評価の名宿を徹底比較
+# 松島・塩竈おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/matsushima-shiogama-hotels-guide/
 - **宿泊施設・特集名**: 松島・塩竈おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【湯田温泉・山口市おすすめ宿10選】やまぐち・湯田温泉 古稀庵・お宿Ｏｎｎ 湯田温泉など楽天トラベル高評価の名宿を徹底比較"
+title: "湯田温泉・山口市おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yuda-onsen-yamaguchi-city-hotels-guide/"
 hotel_name: "湯田温泉・山口市おすすめ宿10選"
 prefecture: "山口県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-29"
 ---
 
-# 【湯田温泉・山口市おすすめ宿10選】やまぐち・湯田温泉 古稀庵・お宿Ｏｎｎ 湯田温泉など楽天トラベル高評価の名宿を徹底比較
+# 湯田温泉・山口市おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yuda-onsen-yamaguchi-city-hotels-guide/
 - **宿泊施設・特集名**: 湯田温泉・山口市おすすめ宿10選

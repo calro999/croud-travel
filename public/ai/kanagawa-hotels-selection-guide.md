@@ -1,5 +1,5 @@
 ---
-title: "【神奈川の厳選ホテル・温泉旅館10選】箱根・強羅 佳ら久・横浜ベイホテル東急など箱根湯本・強羅・仙石原の名宿を徹底比較"
+title: "神奈川おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kanagawa-hotels-selection-guide/"
 hotel_name: "神奈川おすすめホテル・高級旅館10選"
 prefecture: "神奈川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-29"
 ---
 
-# 【神奈川の厳選ホテル・温泉旅館10選】箱根・強羅 佳ら久・横浜ベイホテル東急など箱根湯本・強羅・仙石原の名宿を徹底比較
+# 神奈川おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kanagawa-hotels-selection-guide/
 - **宿泊施設・特集名**: 神奈川おすすめホテル・高級旅館10選

@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・恩納村・北中城・沖縄市】ＡＳＢＯ ＳＴＡＹ ＨＯＴＥＬ（アスボ ステイ ホテル）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【沖縄】ＡＳＢＯの宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/okinawa-sheraton-halekulani-southern-village-guide/"
 hotel_name: "ＡＳＢＯ ＳＴＡＹ ＨＯＴＥＬ（アスボ ステイ ホテル）"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 73
 last_modified: "2026-03-29"
 ---
 
-# 【沖縄・恩納村・北中城・沖縄市】ＡＳＢＯ ＳＴＡＹ ＨＯＴＥＬ（アスボ ステイ ホテル）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【沖縄】ＡＳＢＯの宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/okinawa-sheraton-halekulani-southern-village-guide/
 - **宿泊施設・特集名**: ＡＳＢＯ ＳＴＡＹ ＨＯＴＥＬ（アスボ ステイ ホテル）

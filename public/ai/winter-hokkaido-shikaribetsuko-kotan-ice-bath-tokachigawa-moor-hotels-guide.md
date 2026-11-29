@@ -1,5 +1,5 @@
 ---
-title: "【北海道・十勝/然別湖】極寒が生む奇跡「しかりべつ湖コタン2027」幻の氷上露天風呂＆十勝川モール温泉完全攻略！完全結氷の湖上アイスバーと世界屈指の植物性美肌湯、十勝牛グリルを愉しむ極上宿5選"
+title: "北海道の極寒が生む奇跡しかりべつ湖コタン！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-hokkaido-shikaribetsuko-kotan-ice-bath-tokachigawa-moor-hotels-guide/"
 hotel_name: "然別湖畔温泉 然別湖畔温泉ホテル風水・十勝川温泉 第一ホテル ほか"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1493
 last_modified: "2026-10-21"
 ---
 
-# 【北海道・十勝/然別湖】極寒が生む奇跡「しかりべつ湖コタン2027」幻の氷上露天風呂＆十勝川モール温泉完全攻略！完全結氷の湖上アイスバーと世界屈指の植物性美肌湯、十勝牛グリルを愉しむ極上宿5選
+# 北海道の極寒が生む奇跡しかりべつ湖コタン！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-hokkaido-shikaribetsuko-kotan-ice-bath-tokachigawa-moor-hotels-guide/
 - **宿泊施設・特集名**: 然別湖畔温泉 然別湖畔温泉ホテル風水・十勝川温泉 第一ホテル ほか

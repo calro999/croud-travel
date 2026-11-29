@@ -1,5 +1,5 @@
 ---
-title: "【金沢・兼六園のおすすめ温泉宿・ホテル10選】ホテル らしく金沢・礎 旅音など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "金沢・兼六園おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-ishikawa-kanazawa-10selection/"
 hotel_name: "金沢・兼六園おすすめ温泉宿10選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 19
 last_modified: "2026-11-20"
 ---
 
-# 【金沢・兼六園のおすすめ温泉宿・ホテル10選】ホテル らしく金沢・礎 旅音など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 金沢・兼六園おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-ishikawa-kanazawa-10selection/
 - **宿泊施設・特集名**: 金沢・兼六園おすすめ温泉宿10選

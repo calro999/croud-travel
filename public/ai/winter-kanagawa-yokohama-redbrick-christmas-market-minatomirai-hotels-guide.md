@@ -1,5 +1,5 @@
 ---
-title: "【横浜】クリスマスマーケット in 横浜赤レンガ倉庫2026＆ヨコハマミライト完全攻略！本場ドイツのヒュッテ・巨大ツリーとみなとみらい100万ドルの冬夜景、バルコニー付き海見え客室＆豪華ディナーを満喫する厳選名ホテル5選"
+title: "横浜のクリスマスマーケット in 横浜！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-kanagawa-yokohama-redbrick-christmas-market-minatomirai-hotels-guide/"
 hotel_name: "横浜ベイホテル東急・インターコンチネンタル横浜Pier 8・ホテルニューグランド ほか"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 9614
 last_modified: "2026-11-20"
 ---
 
-# 【横浜】クリスマスマーケット in 横浜赤レンガ倉庫2026＆ヨコハマミライト完全攻略！本場ドイツのヒュッテ・巨大ツリーとみなとみらい100万ドルの冬夜景、バルコニー付き海見え客室＆豪華ディナーを満喫する厳選名ホテル5選
+# 横浜のクリスマスマーケット in 横浜！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-kanagawa-yokohama-redbrick-christmas-market-minatomirai-hotels-guide/
 - **宿泊施設・特集名**: 横浜ベイホテル東急・インターコンチネンタル横浜Pier 8・ホテルニューグランド ほか

@@ -1,5 +1,5 @@
 ---
-title: "【雲海が見えるおすすめホテル宿10選】星野リゾート リゾナーレトマム・赤倉温泉 赤倉観光ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "雲海が見えるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/sea-of-clouds-sky-terrace-resort-hotels-guide/"
 hotel_name: "雲海が見える絶景ホテル宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-05-12"
 ---
 
-# 【雲海が見えるおすすめホテル宿10選】星野リゾート リゾナーレトマム・赤倉温泉 赤倉観光ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 雲海が見えるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sea-of-clouds-sky-terrace-resort-hotels-guide/
 - **宿泊施設・特集名**: 雲海が見える絶景ホテル宿おすすめ10選

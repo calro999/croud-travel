@@ -1,5 +1,5 @@
 ---
-title: "【大山・伯耆富士おすすめ宿10選】オーベルジュ 天空・HOTEL＆RESORT 狗賓など楽天トラベル高評価の名宿を徹底比較"
+title: "大山・伯耆富士おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/daisen-hokki-fuji-hotels-guide/"
 hotel_name: "大山・伯耆富士おすすめ宿10選"
 prefecture: "鳥取県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-01"
 ---
 
-# 【大山・伯耆富士おすすめ宿10選】オーベルジュ 天空・HOTEL＆RESORT 狗賓など楽天トラベル高評価の名宿を徹底比較
+# 大山・伯耆富士おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/daisen-hokki-fuji-hotels-guide/
 - **宿泊施設・特集名**: 大山・伯耆富士おすすめ宿10選

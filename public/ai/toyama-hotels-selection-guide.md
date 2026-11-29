@@ -1,5 +1,5 @@
 ---
-title: "【富山の厳選ホテル・温泉旅館10選】ダブルツリーbyヒルトン富山・黒部・宇奈月温泉 やまのはなど宇奈月・氷見・庄川の名宿を徹底比較"
+title: "富山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/toyama-hotels-selection-guide/"
 hotel_name: "富山県おすすめホテル・温泉旅館10選"
 prefecture: "富山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-31"
 ---
 
-# 【富山の厳選ホテル・温泉旅館10選】ダブルツリーbyヒルトン富山・黒部・宇奈月温泉 やまのはなど宇奈月・氷見・庄川の名宿を徹底比較
+# 富山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/toyama-hotels-selection-guide/
 - **宿泊施設・特集名**: 富山県おすすめホテル・温泉旅館10選

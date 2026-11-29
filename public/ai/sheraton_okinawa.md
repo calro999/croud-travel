@@ -1,5 +1,5 @@
 ---
-title: "シェラトン沖縄サンマリーナリゾート（Sheraton Okinawa Sunmarina Resort）：シェラトン沖縄サンマリーナリゾートが選ばれる5つの理由を満喫する旅ガイド｜沖縄県"
+title: "シェラトン沖縄サンマリーナリゾート宿泊ガイド！観光・食事・おすすめ宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/sheraton_okinawa/"
 hotel_name: "シェラトン沖縄サンマリーナリゾート（Sheraton Okinawa Sunmarina Resort）"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 64
 last_modified: "2026-02-10"
 ---
 
-# シェラトン沖縄サンマリーナリゾート（Sheraton Okinawa Sunmarina Resort）：シェラトン沖縄サンマリーナリゾートが選ばれる5つの理由を満喫する旅ガイド｜沖縄県
+# シェラトン沖縄サンマリーナリゾート宿泊ガイド！観光・食事・おすすめ宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sheraton_okinawa/
 - **宿泊施設・特集名**: シェラトン沖縄サンマリーナリゾート（Sheraton Okinawa Sunmarina Resort）

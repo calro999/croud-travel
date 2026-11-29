@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】本格陶芸・木工・ガラス工芸！ものづくりクラフト体験リゾートホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "本格陶芸・木工・ガラス工芸を満喫する人気ホテル10選！極上体験プラン"
 url: "https://croud-travel.pages.dev/posts/pottery-craft-woodwork-artisan-retreat-hotels-guide/"
 hotel_name: "本格陶芸・木工・ガラス工芸！ものづくりクラフト体験リゾートホテルおすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-03-24"
 ---
 
-# 【2026最新】本格陶芸・木工・ガラス工芸！ものづくりクラフト体験リゾートホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# 本格陶芸・木工・ガラス工芸を満喫する人気ホテル10選！極上体験プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/pottery-craft-woodwork-artisan-retreat-hotels-guide/
 - **宿泊施設・特集名**: 本格陶芸・木工・ガラス工芸！ものづくりクラフト体験リゾートホテルおすすめ10選

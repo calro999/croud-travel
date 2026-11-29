@@ -1,5 +1,5 @@
 ---
-title: "【静岡県の子連れ旅行＆家族向けホテル厳選】体験型古民家宿 旅ノ舎・ホテルプリヴェ静岡など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "静岡県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-shizuoka-kids-family-guide/"
 hotel_name: "静岡県のファミリー歓迎おすすめ宿"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 7
 last_modified: "2026-09-08"
 ---
 
-# 【静岡県の子連れ旅行＆家族向けホテル厳選】体験型古民家宿 旅ノ舎・ホテルプリヴェ静岡など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 静岡県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-shizuoka-kids-family-guide/
 - **宿泊施設・特集名**: 静岡県のファミリー歓迎おすすめ宿

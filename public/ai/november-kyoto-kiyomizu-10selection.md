@@ -1,5 +1,5 @@
 ---
-title: "【清水寺・東山のおすすめ温泉宿・ホテル10選】南禅寺 八千代・京都グランベルホテルなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "清水寺・東山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-kyoto-kiyomizu-10selection/"
 hotel_name: "清水寺・東山おすすめ温泉宿10選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 321
 last_modified: "2026-10-25"
 ---
 
-# 【清水寺・東山のおすすめ温泉宿・ホテル10選】南禅寺 八千代・京都グランベルホテルなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 清水寺・東山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-kyoto-kiyomizu-10selection/
 - **宿泊施設・特集名**: 清水寺・東山おすすめ温泉宿10選

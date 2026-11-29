@@ -1,5 +1,5 @@
 ---
-title: "【岩手・久慈市】久慈・北三陸 あまちゃん観光＆短角牛名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "岩手の久慈おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kuji-amachan-short-horn-beef-hotels-guide/"
 hotel_name: "久慈・北三陸 あまちゃん観光＆短角牛名宿セレクション"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 455
 last_modified: "2026-06-06"
 ---
 
-# 【岩手・久慈市】久慈・北三陸 あまちゃん観光＆短角牛名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 岩手の久慈おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kuji-amachan-short-horn-beef-hotels-guide/
 - **宿泊施設・特集名**: 久慈・北三陸 あまちゃん観光＆短角牛名宿セレクション

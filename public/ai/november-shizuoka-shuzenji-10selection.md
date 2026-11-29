@@ -1,5 +1,5 @@
 ---
-title: "【修善寺温泉のおすすめ温泉宿・ホテル10選】湯回廊 菊屋・修善寺温泉 柳生の庄など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "修善寺温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-shizuoka-shuzenji-10selection/"
 hotel_name: "修善寺温泉おすすめ温泉宿10選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1710
 last_modified: "2026-10-21"
 ---
 
-# 【修善寺温泉のおすすめ温泉宿・ホテル10選】湯回廊 菊屋・修善寺温泉 柳生の庄など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 修善寺温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-shizuoka-shuzenji-10selection/
 - **宿泊施設・特集名**: 修善寺温泉おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【朝食バイキングが美味しいおすすめホテル10選】ラビスタ函館ベイ・ホテルピエナ神戸など楽天トラベル高評価の名宿を徹底比較"
+title: "朝食バイキングが美味しいおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/best-breakfast-buffet-seafood-ikura-hotels-guide/"
 hotel_name: "日本一の朝食バイキングホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-03-22"
 ---
 
-# 【朝食バイキングが美味しいおすすめホテル10選】ラビスタ函館ベイ・ホテルピエナ神戸など楽天トラベル高評価の名宿を徹底比較
+# 朝食バイキングが美味しいおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/best-breakfast-buffet-seafood-ikura-hotels-guide/
 - **宿泊施設・特集名**: 日本一の朝食バイキングホテルおすすめ10選

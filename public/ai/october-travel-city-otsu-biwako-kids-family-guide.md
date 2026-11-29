@@ -1,5 +1,5 @@
 ---
-title: "【大津・琵琶湖（滋賀県）の子連れ旅行＆家族向けホテル厳選】琵琶湖ホテル・びわ湖大津プリンスホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "大津・琵琶湖子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-otsu-biwako-kids-family-guide/"
 hotel_name: "大津・琵琶湖のファミリー歓迎おすすめ宿"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 2672
 last_modified: "2026-04-10"
 ---
 
-# 【大津・琵琶湖（滋賀県）の子連れ旅行＆家族向けホテル厳選】琵琶湖ホテル・びわ湖大津プリンスホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 大津・琵琶湖子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-otsu-biwako-kids-family-guide/
 - **宿泊施設・特集名**: 大津・琵琶湖のファミリー歓迎おすすめ宿

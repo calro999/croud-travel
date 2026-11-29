@@ -1,5 +1,5 @@
 ---
-title: "【熊本の厳選ホテル・温泉旅館10選】黒川温泉 お宿 のし湯・黒川温泉 山あいの宿 山みず木など黒川・阿蘇内牧・杖立の名宿を徹底比較"
+title: "熊本おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kumamoto-hotels-selection-guide/"
 hotel_name: "熊本おすすめホテル・名湯温泉旅館10選"
 prefecture: "熊本県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-11"
 ---
 
-# 【熊本の厳選ホテル・温泉旅館10選】黒川温泉 お宿 のし湯・黒川温泉 山あいの宿 山みず木など黒川・阿蘇内牧・杖立の名宿を徹底比較
+# 熊本おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kumamoto-hotels-selection-guide/
 - **宿泊施設・特集名**: 熊本おすすめホテル・名湯温泉旅館10選

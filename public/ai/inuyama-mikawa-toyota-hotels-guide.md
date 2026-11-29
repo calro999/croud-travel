@@ -1,5 +1,5 @@
 ---
-title: "【犬山・豊田・奥三河おすすめ宿10選】ホテルインディゴ犬山有楽苑・ホテルミュースタイル犬山エクスなど楽天トラベル高評価の名宿を徹底比較"
+title: "犬山・豊田・奥三河おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/inuyama-mikawa-toyota-hotels-guide/"
 hotel_name: "犬山・豊田・奥三河おすすめ宿10選"
 prefecture: "愛知県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-02"
 ---
 
-# 【犬山・豊田・奥三河おすすめ宿10選】ホテルインディゴ犬山有楽苑・ホテルミュースタイル犬山エクスなど楽天トラベル高評価の名宿を徹底比較
+# 犬山・豊田・奥三河おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/inuyama-mikawa-toyota-hotels-guide/
 - **宿泊施設・特集名**: 犬山・豊田・奥三河おすすめ宿10選

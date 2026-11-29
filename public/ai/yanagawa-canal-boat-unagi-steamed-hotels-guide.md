@@ -1,5 +1,5 @@
 ---
-title: "【福岡・柳川市】柳川川下り＆うなぎのせいろ蒸しおすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "柳川川下りとうなぎのせいろ蒸し！温泉と料理を満喫するおすすめ宿"
 url: "https://croud-travel.pages.dev/posts/yanagawa-canal-boat-unagi-steamed-hotels-guide/"
 hotel_name: "柳川川下り＆うなぎのせいろ蒸しおすすめ宿セレクション"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 161
 last_modified: "2026-09-03"
 ---
 
-# 【福岡・柳川市】柳川川下り＆うなぎのせいろ蒸しおすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 柳川川下りとうなぎのせいろ蒸し！温泉と料理を満喫するおすすめ宿
 
 - **URL**: https://croud-travel.pages.dev/posts/yanagawa-canal-boat-unagi-steamed-hotels-guide/
 - **宿泊施設・特集名**: 柳川川下り＆うなぎのせいろ蒸しおすすめ宿セレクション

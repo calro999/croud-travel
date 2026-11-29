@@ -1,5 +1,5 @@
 ---
-title: "【徳島・鳴門市】四国 オーシャンビュー温泉プール＆絶景リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "徳島の四国 オーシャンビュー温泉プール＆絶景リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/shikoku-naruto-imabari-onsen-pool-hotels-guide/"
 hotel_name: "四国 オーシャンビュー温泉プール＆絶景リゾートセレクション"
 prefecture: "徳島県"
@@ -10,7 +10,7 @@ review_count: 4331
 last_modified: "2026-01-29"
 ---
 
-# 【徳島・鳴門市】四国 オーシャンビュー温泉プール＆絶景リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 徳島の四国 オーシャンビュー温泉プール＆絶景リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shikoku-naruto-imabari-onsen-pool-hotels-guide/
 - **宿泊施設・特集名**: 四国 オーシャンビュー温泉プール＆絶景リゾートセレクション

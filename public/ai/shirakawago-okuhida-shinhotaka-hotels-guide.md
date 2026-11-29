@@ -1,5 +1,5 @@
 ---
-title: "【白川郷・奥飛騨温泉郷おすすめ宿10選】隠庵 ひだ路・御宿 結の庄など楽天トラベル高評価の名宿を徹底比較"
+title: "白川郷・奥飛騨温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shirakawago-okuhida-shinhotaka-hotels-guide/"
 hotel_name: "白川郷・奥飛騨おすすめ宿10選"
 prefecture: "岐阜県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-07"
 ---
 
-# 【白川郷・奥飛騨温泉郷おすすめ宿10選】隠庵 ひだ路・御宿 結の庄など楽天トラベル高評価の名宿を徹底比較
+# 白川郷・奥飛騨温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shirakawago-okuhida-shinhotaka-hotels-guide/
 - **宿泊施設・特集名**: 白川郷・奥飛騨おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【京都府の子連れ旅行＆家族向けホテル厳選】南禅寺 八千代・ホテルオークラ京都など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "京都府子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-kyoto-kids-family-guide/"
 hotel_name: "京都府のファミリー歓迎おすすめ宿"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 321
 last_modified: "2026-08-13"
 ---
 
-# 【京都府の子連れ旅行＆家族向けホテル厳選】南禅寺 八千代・ホテルオークラ京都など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 京都府子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-kyoto-kids-family-guide/
 - **宿泊施設・特集名**: 京都府のファミリー歓迎おすすめ宿

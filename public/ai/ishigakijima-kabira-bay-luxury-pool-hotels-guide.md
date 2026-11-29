@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・石垣市（ミシュラン川平湾・底地ビーチ・フサキビーチ・石垣島天文台・米原ビーチ）】石垣島 川平湾＆ラグジュアリープールリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "沖縄の石垣島 川平湾＆ラグジュアリープールリゾートおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/ishigakijima-kabira-bay-luxury-pool-hotels-guide/"
 hotel_name: "石垣島 川平湾＆ラグジュアリープールリゾートセレクション"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 283
 last_modified: "2026-06-27"
 ---
 
-# 【沖縄・石垣市（ミシュラン川平湾・底地ビーチ・フサキビーチ・石垣島天文台・米原ビーチ）】石垣島 川平湾＆ラグジュアリープールリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 沖縄の石垣島 川平湾＆ラグジュアリープールリゾートおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ishigakijima-kabira-bay-luxury-pool-hotels-guide/
 - **宿泊施設・特集名**: 石垣島 川平湾＆ラグジュアリープールリゾートセレクション

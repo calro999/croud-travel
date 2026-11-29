@@ -1,5 +1,5 @@
 ---
-title: "【栃木・足利】あしかがフラワーパーク「光の花の庭」＆日本遺産・史跡足利学校ライトアップ完全攻略！日本三大イルミネーションと名湯・ご当地グルメを満喫する厳選宿5選"
+title: "栃木のあしかがフラワーパーク光の花の庭！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-winter-ashikaga-flower-park-illumination-hotels-guide/"
 hotel_name: "あしかがフラワーパーク＆足利学校周辺 厳選宿5選"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 1469
 last_modified: "2026-11-03"
 ---
 
-# 【栃木・足利】あしかがフラワーパーク「光の花の庭」＆日本遺産・史跡足利学校ライトアップ完全攻略！日本三大イルミネーションと名湯・ご当地グルメを満喫する厳選宿5選
+# 栃木のあしかがフラワーパーク光の花の庭！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-winter-ashikaga-flower-park-illumination-hotels-guide/
 - **宿泊施設・特集名**: あしかがフラワーパーク＆足利学校周辺 厳選宿5選

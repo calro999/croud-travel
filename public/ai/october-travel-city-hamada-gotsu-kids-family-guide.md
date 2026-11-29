@@ -1,5 +1,5 @@
 ---
-title: "【浜田・江津（島根県）の子連れ旅行＆家族向けホテル厳選】Showcase Hotel KASANE 有福温泉・浜田ニューキャッスルホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "浜田・江津子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-hamada-gotsu-kids-family-guide/"
 hotel_name: "浜田・江津のファミリー歓迎おすすめ宿"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 49
 last_modified: "2026-03-17"
 ---
 
-# 【浜田・江津（島根県）の子連れ旅行＆家族向けホテル厳選】Showcase Hotel KASANE 有福温泉・浜田ニューキャッスルホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 浜田・江津子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-hamada-gotsu-kids-family-guide/
 - **宿泊施設・特集名**: 浜田・江津のファミリー歓迎おすすめ宿

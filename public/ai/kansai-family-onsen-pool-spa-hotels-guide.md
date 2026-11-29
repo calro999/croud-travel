@@ -1,5 +1,5 @@
 ---
-title: "【和歌山・西牟婁】関西近郊 温泉プール＆スパ付きリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "和歌山の関西近郊 温泉プール＆スパ付きリゾートおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kansai-family-onsen-pool-spa-hotels-guide/"
 hotel_name: "関西近郊 温泉プール＆スパ付きリゾートセレクション"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 310
 last_modified: "2026-02-08"
 ---
 
-# 【和歌山・西牟婁】関西近郊 温泉プール＆スパ付きリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 和歌山の関西近郊 温泉プール＆スパ付きリゾートおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kansai-family-onsen-pool-spa-hotels-guide/
 - **宿泊施設・特集名**: 関西近郊 温泉プール＆スパ付きリゾートセレクション

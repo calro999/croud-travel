@@ -1,5 +1,5 @@
 ---
-title: "【山寺・天童温泉のおすすめ温泉宿・ホテル10選】天童温泉 美味求真の宿 天童ホテル・天童温泉 湯の香 松の湯など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "山寺・天童温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-yamagata-yamadera-10selection/"
 hotel_name: "山寺・天童温泉おすすめ温泉宿10選"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1849
 last_modified: "2026-10-28"
 ---
 
-# 【山寺・天童温泉のおすすめ温泉宿・ホテル10選】天童温泉 美味求真の宿 天童ホテル・天童温泉 湯の香 松の湯など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 山寺・天童温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-yamagata-yamadera-10selection/
 - **宿泊施設・特集名**: 山寺・天童温泉おすすめ温泉宿10選

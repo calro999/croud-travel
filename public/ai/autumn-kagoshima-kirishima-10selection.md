@@ -1,5 +1,5 @@
 ---
-title: "【霧島温泉のおすすめ温泉宿・ホテル10選】霧島温泉郷 霧島ホテル・霧島温泉 摘み草の宿 こまつなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "霧島温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kagoshima-kirishima-10selection/"
 hotel_name: "霧島温泉おすすめ温泉宿10選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2156
 last_modified: "2026-03-04"
 ---
 
-# 【霧島温泉のおすすめ温泉宿・ホテル10選】霧島温泉郷 霧島ホテル・霧島温泉 摘み草の宿 こまつなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 霧島温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kagoshima-kirishima-10selection/
 - **宿泊施設・特集名**: 霧島温泉おすすめ温泉宿10選

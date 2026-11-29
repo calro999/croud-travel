@@ -1,5 +1,5 @@
 ---
-title: "【香川県の子連れ旅行＆家族向けホテル厳選】坂出プラザホテル・高松国際ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "香川県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-kagawa-kids-family-guide/"
 hotel_name: "香川県のファミリー歓迎おすすめ宿"
 prefecture: "香川県"
@@ -10,7 +10,7 @@ review_count: 2561
 last_modified: "2026-03-09"
 ---
 
-# 【香川県の子連れ旅行＆家族向けホテル厳選】坂出プラザホテル・高松国際ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 香川県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-kagawa-kids-family-guide/
 - **宿泊施設・特集名**: 香川県のファミリー歓迎おすすめ宿

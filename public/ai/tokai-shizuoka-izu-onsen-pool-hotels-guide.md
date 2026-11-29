@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】東海・静岡・伊豆 温泉プール付きリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "静岡の東海おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/tokai-shizuoka-izu-onsen-pool-hotels-guide/"
 hotel_name: "東海・静岡・伊豆 温泉プール付きリゾートセレクション"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1655
 last_modified: "2026-02-23"
 ---
 
-# 【静岡・賀茂】東海・静岡・伊豆 温泉プール付きリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 静岡の東海おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tokai-shizuoka-izu-onsen-pool-hotels-guide/
 - **宿泊施設・特集名**: 東海・静岡・伊豆 温泉プール付きリゾートセレクション

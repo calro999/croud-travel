@@ -1,5 +1,5 @@
 ---
-title: "【広島・廿日市】宮島潮湯温泉 錦水館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【広島】宮島潮湯温泉 錦水館の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/miyajima-kinsuikan-guide/"
 hotel_name: "宮島潮湯温泉 錦水館"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 1062
 last_modified: "2026-06-04"
 ---
 
-# 【広島・廿日市】宮島潮湯温泉 錦水館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【広島】宮島潮湯温泉 錦水館の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/miyajima-kinsuikan-guide/
 - **宿泊施設・特集名**: 宮島潮湯温泉 錦水館

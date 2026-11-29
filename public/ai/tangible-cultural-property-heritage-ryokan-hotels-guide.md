@@ -1,5 +1,5 @@
 ---
-title: "【登録有形文化財に泊まるおすすめ名旅館10選】修善寺温泉 国の登録文化財の宿 新井旅館・城崎温泉 西村屋本館など楽天トラベル高評価の名宿を徹底比較"
+title: "登録有形文化財に泊まるおすすめ名旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tangible-cultural-property-heritage-ryokan-hotels-guide/"
 hotel_name: "有形文化財・数寄屋造り名旅館おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-08"
 ---
 
-# 【登録有形文化財に泊まるおすすめ名旅館10選】修善寺温泉 国の登録文化財の宿 新井旅館・城崎温泉 西村屋本館など楽天トラベル高評価の名宿を徹底比較
+# 登録有形文化財に泊まるおすすめ名旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tangible-cultural-property-heritage-ryokan-hotels-guide/
 - **宿泊施設・特集名**: 有形文化財・数寄屋造り名旅館おすすめ10選

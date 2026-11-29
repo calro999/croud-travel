@@ -1,5 +1,5 @@
 ---
-title: "【大分・由布市】由布院温泉 ゆふいん月燈庵の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【大分】由布院温泉 ゆふいん月燈庵の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/autumn-kyushu-yufuin-bungogyu-hanare-guide/"
 hotel_name: "由布院温泉 ゆふいん月燈庵"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 172
 last_modified: "2026-06-23"
 ---
 
-# 【大分・由布市】由布院温泉 ゆふいん月燈庵の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【大分】由布院温泉 ゆふいん月燈庵の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyushu-yufuin-bungogyu-hanare-guide/
 - **宿泊施設・特集名**: 由布院温泉 ゆふいん月燈庵

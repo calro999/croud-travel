@@ -1,5 +1,5 @@
 ---
-title: "【越前・鯖江（福井県）の子連れ旅行＆家族向けホテル厳選】越前カニ 北陸の海鮮と貸切風呂 さかな遊びの宿 やまちょう・天然温泉 蓬莱山の湯 スーパーホテル越前・武生など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "越前・鯖江子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-echizen-sabae-kids-family-guide/"
 hotel_name: "越前・鯖江のファミリー歓迎おすすめ宿"
 prefecture: "福井県"
@@ -10,7 +10,7 @@ review_count: 25
 last_modified: "2026-09-10"
 ---
 
-# 【越前・鯖江（福井県）の子連れ旅行＆家族向けホテル厳選】越前カニ 北陸の海鮮と貸切風呂 さかな遊びの宿 やまちょう・天然温泉 蓬莱山の湯 スーパーホテル越前・武生など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 越前・鯖江子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-echizen-sabae-kids-family-guide/
 - **宿泊施設・特集名**: 越前・鯖江のファミリー歓迎おすすめ宿

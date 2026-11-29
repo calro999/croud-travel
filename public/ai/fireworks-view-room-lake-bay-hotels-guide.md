@@ -1,5 +1,5 @@
 ---
-title: "【花火が見える部屋・宿おすすめホテル10選】熱海温泉 熱海後楽園ホテル・熱海パールスターホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "花火が見える部屋・宿おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/fireworks-view-room-lake-bay-hotels-guide/"
 hotel_name: "花火が見える部屋・絶景ホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-30"
 ---
 
-# 【花火が見える部屋・宿おすすめホテル10選】熱海温泉 熱海後楽園ホテル・熱海パールスターホテルなど楽天トラベル高評価の名宿を徹底比較
+# 花火が見える部屋・宿おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/fireworks-view-room-lake-bay-hotels-guide/
 - **宿泊施設・特集名**: 花火が見える部屋・絶景ホテルおすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【おごと温泉・比叡山おすすめ高級宿10選】おごと温泉 びわこ緑水亭・おごと温泉 琵琶湖グランドホテル・京近江など楽天トラベル高評価の名宿を徹底比較"
+title: "おごと温泉・比叡山おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ogoto-onsen-lake-biwa-hieizan-hotels-guide/"
 hotel_name: "おごと温泉・比叡山おすすめ宿10選"
 prefecture: "滋賀県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-28"
 ---
 
-# 【おごと温泉・比叡山おすすめ高級宿10選】おごと温泉 びわこ緑水亭・おごと温泉 琵琶湖グランドホテル・京近江など楽天トラベル高評価の名宿を徹底比較
+# おごと温泉・比叡山おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ogoto-onsen-lake-biwa-hieizan-hotels-guide/
 - **宿泊施設・特集名**: おごと温泉・比叡山おすすめ宿10選

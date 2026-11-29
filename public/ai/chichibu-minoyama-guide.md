@@ -1,5 +1,5 @@
 ---
-title: "【埼玉・秩父】いこいの村ヘリテイジ美の山の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【埼玉】いこいの村ヘリテイジ美の山の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/chichibu-minoyama-guide/"
 hotel_name: "いこいの村ヘリテイジ美の山"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 324
 last_modified: "2026-05-10"
 ---
 
-# 【埼玉・秩父】いこいの村ヘリテイジ美の山の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【埼玉】いこいの村ヘリテイジ美の山の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/chichibu-minoyama-guide/
 - **宿泊施設・特集名**: いこいの村ヘリテイジ美の山

@@ -1,5 +1,5 @@
 ---
-title: "【宇奈月温泉のおすすめ温泉宿・ホテル10選】宇奈月温泉の老舗旅館 延対寺荘・人気の露天風呂客室と富山の旬菜美味 宇奈月温泉サン柳亭など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "宇奈月温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-toyama-unazuki-10selection/"
 hotel_name: "宇奈月温泉おすすめ温泉宿10選"
 prefecture: "富山県"
@@ -10,7 +10,7 @@ review_count: 1562
 last_modified: "2026-09-06"
 ---
 
-# 【宇奈月温泉のおすすめ温泉宿・ホテル10選】宇奈月温泉の老舗旅館 延対寺荘・人気の露天風呂客室と富山の旬菜美味 宇奈月温泉サン柳亭など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 宇奈月温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-toyama-unazuki-10selection/
 - **宿泊施設・特集名**: 宇奈月温泉おすすめ温泉宿10選

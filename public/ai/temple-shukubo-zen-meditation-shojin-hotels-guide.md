@@ -1,5 +1,5 @@
 ---
-title: "【一度は泊まりたい宿坊・寺社体験おすすめ宿10選】宿坊 不動院・高野山温泉 福智院など楽天トラベル高評価の名宿を徹底比較"
+title: "一度は泊まりたい宿坊・寺社体験おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/temple-shukubo-zen-meditation-shojin-hotels-guide/"
 hotel_name: "宿坊・寺社仏閣体験宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-13"
 ---
 
-# 【一度は泊まりたい宿坊・寺社体験おすすめ宿10選】宿坊 不動院・高野山温泉 福智院など楽天トラベル高評価の名宿を徹底比較
+# 一度は泊まりたい宿坊・寺社体験おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/temple-shukubo-zen-meditation-shojin-hotels-guide/
 - **宿泊施設・特集名**: 宿坊・寺社仏閣体験宿おすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【南紀白浜・勝浦のおすすめ温泉宿・ホテル10選】白浜温泉 ホテル川久・川湯温泉 旅の宿 しばなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "南紀白浜・勝浦おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-wakayama-shirahama-10selection/"
 hotel_name: "南紀白浜・勝浦おすすめ温泉宿10選"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 3727
 last_modified: "2026-10-04"
 ---
 
-# 【南紀白浜・勝浦のおすすめ温泉宿・ホテル10選】白浜温泉 ホテル川久・川湯温泉 旅の宿 しばなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 南紀白浜・勝浦おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-wakayama-shirahama-10selection/
 - **宿泊施設・特集名**: 南紀白浜・勝浦おすすめ温泉宿10選

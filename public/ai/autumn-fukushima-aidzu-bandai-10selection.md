@@ -1,5 +1,5 @@
 ---
-title: "【会津若松・東山・磐梯熱海のおすすめ温泉宿・ホテル10選】会津東山温泉 向瀧・磐梯熱海温泉 離れの隠れ宿 オーベルジュ鈴鐘など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "会津若松・東山・磐梯熱海おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-fukushima-aidzu-bandai-10selection/"
 hotel_name: "会津若松・東山・磐梯熱海おすすめ温泉宿10選"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 157
 last_modified: "2026-02-08"
 ---
 
-# 【会津若松・東山・磐梯熱海のおすすめ温泉宿・ホテル10選】会津東山温泉 向瀧・磐梯熱海温泉 離れの隠れ宿 オーベルジュ鈴鐘など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 会津若松・東山・磐梯熱海おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-fukushima-aidzu-bandai-10selection/
 - **宿泊施設・特集名**: 会津若松・東山・磐梯熱海おすすめ温泉宿10選

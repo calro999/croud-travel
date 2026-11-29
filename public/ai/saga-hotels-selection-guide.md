@@ -1,5 +1,5 @@
 ---
-title: "【佐賀の厳選ホテル・温泉旅館10選】嬉野温泉 大正屋・武雄温泉 御船山楽園ホテルなど嬉野・武雄・古湯の名宿を徹底比較"
+title: "佐賀おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/saga-hotels-selection-guide/"
 hotel_name: "佐賀おすすめ温泉旅館・ホテル10選"
 prefecture: "佐賀県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-04"
 ---
 
-# 【佐賀の厳選ホテル・温泉旅館10選】嬉野温泉 大正屋・武雄温泉 御船山楽園ホテルなど嬉野・武雄・古湯の名宿を徹底比較
+# 佐賀おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/saga-hotels-selection-guide/
 - **宿泊施設・特集名**: 佐賀おすすめ温泉旅館・ホテル10選

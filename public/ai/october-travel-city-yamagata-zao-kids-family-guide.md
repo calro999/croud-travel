@@ -1,5 +1,5 @@
 ---
-title: "【山形・蔵王（山形県）の子連れ旅行＆家族向けホテル厳選】蔵王温泉 蔵王四季のホテル・蔵王温泉 蔵王国際ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "山形・蔵王子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-yamagata-zao-kids-family-guide/"
 hotel_name: "山形・蔵王のファミリー歓迎おすすめ宿"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1621
 last_modified: "2026-07-01"
 ---
 
-# 【山形・蔵王（山形県）の子連れ旅行＆家族向けホテル厳選】蔵王温泉 蔵王四季のホテル・蔵王温泉 蔵王国際ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 山形・蔵王子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-yamagata-zao-kids-family-guide/
 - **宿泊施設・特集名**: 山形・蔵王のファミリー歓迎おすすめ宿

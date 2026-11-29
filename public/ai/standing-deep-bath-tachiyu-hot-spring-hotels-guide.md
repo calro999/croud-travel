@@ -1,5 +1,5 @@
 ---
-title: "【立ち湯・深湯温泉おすすめ宿10選】水深100cm以上の立ち湯・深湯温泉が自慢のおすすめ宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "立ち湯・深湯温泉おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/standing-deep-bath-tachiyu-hot-spring-hotels-guide/"
 hotel_name: "水深100cm以上の立ち湯・深湯温泉が自慢のおすすめ宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.96
 last_modified: "2026-05-20"
 ---
 
-# 【立ち湯・深湯温泉おすすめ宿10選】水深100cm以上の立ち湯・深湯温泉が自慢のおすすめ宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 立ち湯・深湯温泉おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/standing-deep-bath-tachiyu-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 水深100cm以上の立ち湯・深湯温泉が自慢のおすすめ宿10選

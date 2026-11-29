@@ -1,5 +1,5 @@
 ---
-title: "【大洗・ひたちなかおすすめ宿10選】里海邸 －金波楼本邸－・大洗ホテルANNEX魚来庵（大洗海岸・神磯の鳥居すぐ）など楽天トラベル高評価の名宿を徹底比較"
+title: "大洗・ひたちなかおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/oarai-hitachinaka-seaside-park-hotels-guide/"
 hotel_name: "大洗・ひたちなかおすすめ宿10選"
 prefecture: "茨城県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-07"
 ---
 
-# 【大洗・ひたちなかおすすめ宿10選】里海邸 －金波楼本邸－・大洗ホテルANNEX魚来庵（大洗海岸・神磯の鳥居すぐ）など楽天トラベル高評価の名宿を徹底比較
+# 大洗・ひたちなかおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/oarai-hitachinaka-seaside-park-hotels-guide/
 - **宿泊施設・特集名**: 大洗・ひたちなかおすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【山梨・大月市】大月・猿橋 名勝渓谷＆富士山眺望宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "山梨の大月おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/otsuki-saruhashi-fuji-valley-hotels-guide/"
 hotel_name: "大月・猿橋 名勝渓谷＆富士山眺望宿セレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 500
 last_modified: "2026-02-26"
 ---
 
-# 【山梨・大月市】大月・猿橋 名勝渓谷＆富士山眺望宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 山梨の大月おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/otsuki-saruhashi-fuji-valley-hotels-guide/
 - **宿泊施設・特集名**: 大月・猿橋 名勝渓谷＆富士山眺望宿セレクション

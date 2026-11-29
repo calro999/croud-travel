@@ -1,5 +1,5 @@
 ---
-title: "【新潟・長岡市蓬平町（商売繁盛高龍神社・蓬平温泉・山古志錦鯉・国営越後丘陵公園・長岡花火）】長岡・蓬平温泉 高龍神社参拝＆奥座敷美肌湯名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "新潟の長岡おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/nagaoka-yomogihira-onsen-koryu-shrine-hotels-guide/"
 hotel_name: "長岡・蓬平温泉 高龍神社参拝＆奥座敷美肌湯名宿セレクション"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 208
 last_modified: "2026-04-29"
 ---
 
-# 【新潟・長岡市蓬平町（商売繁盛高龍神社・蓬平温泉・山古志錦鯉・国営越後丘陵公園・長岡花火）】長岡・蓬平温泉 高龍神社参拝＆奥座敷美肌湯名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 新潟の長岡おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nagaoka-yomogihira-onsen-koryu-shrine-hotels-guide/
 - **宿泊施設・特集名**: 長岡・蓬平温泉 高龍神社参拝＆奥座敷美肌湯名宿セレクション

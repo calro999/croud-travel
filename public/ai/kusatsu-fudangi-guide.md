@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】草津温泉 ｒｅｃｏｒｄ ＆ ｓｐａ お宿ふだんぎの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【群馬】草津温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/kusatsu-fudangi-guide/"
 hotel_name: "草津温泉 ｒｅｃｏｒｄ ＆ ｓｐａ お宿ふだんぎ"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 5104
 last_modified: "2026-09-08"
 ---
 
-# 【群馬・吾妻】草津温泉 ｒｅｃｏｒｄ ＆ ｓｐａ お宿ふだんぎの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【群馬】草津温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-fudangi-guide/
 - **宿泊施設・特集名**: 草津温泉 ｒｅｃｏｒｄ ＆ ｓｐａ お宿ふだんぎ

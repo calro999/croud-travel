@@ -1,5 +1,5 @@
 ---
-title: "【館山・南房総のおすすめ温泉宿・ホテル10選】鏡ヶ浦温泉 rokuza・THE DOG DEPT GARDEN RESORT 館山犬石など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "館山・南房総おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-chiba-tateyama-10selection/"
 hotel_name: "館山・南房総おすすめ温泉宿10選"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 21
 last_modified: "2026-06-30"
 ---
 
-# 【館山・南房総のおすすめ温泉宿・ホテル10選】鏡ヶ浦温泉 rokuza・THE DOG DEPT GARDEN RESORT 館山犬石など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 館山・南房総おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-chiba-tateyama-10selection/
 - **宿泊施設・特集名**: 館山・南房総おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【北海道・釧路市】阿寒湖温泉 阿寒湖荘の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【北海道】阿寒湖温泉 阿寒湖荘の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/akan-akankoso-guide/"
 hotel_name: "阿寒湖温泉 阿寒湖荘"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 246
 last_modified: "2026-06-28"
 ---
 
-# 【北海道・釧路市】阿寒湖温泉 阿寒湖荘の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【北海道】阿寒湖温泉 阿寒湖荘の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/akan-akankoso-guide/
 - **宿泊施設・特集名**: 阿寒湖温泉 阿寒湖荘

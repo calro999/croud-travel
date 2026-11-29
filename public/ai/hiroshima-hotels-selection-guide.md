@@ -1,5 +1,5 @@
 ---
-title: "【広島の厳選ホテル・温泉旅館10選】宮島潮湯温泉 錦水館・ヒルトン広島など宮島・宮浜・鞆の浦の名宿を徹底比較"
+title: "広島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hiroshima-hotels-selection-guide/"
 hotel_name: "広島おすすめホテル・名旅館10選"
 prefecture: "広島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-03"
 ---
 
-# 【広島の厳選ホテル・温泉旅館10選】宮島潮湯温泉 錦水館・ヒルトン広島など宮島・宮浜・鞆の浦の名宿を徹底比較
+# 広島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hiroshima-hotels-selection-guide/
 - **宿泊施設・特集名**: 広島おすすめホテル・名旅館10選

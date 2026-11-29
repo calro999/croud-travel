@@ -1,5 +1,5 @@
 ---
-title: "【山形・蔵王・銀山・秋保・松島・鳴子】湯野浜温泉 竹屋ホテル（鶴岡・酒田）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【山形】湯野浜温泉 竹屋ホテルの宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/zao-ginzan-akyu-matsushima-naruko-tohoku-onsen-guide/"
 hotel_name: "湯野浜温泉 竹屋ホテル（鶴岡・酒田）"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 479
 last_modified: "2026-06-06"
 ---
 
-# 【山形・蔵王・銀山・秋保・松島・鳴子】湯野浜温泉 竹屋ホテル（鶴岡・酒田）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【山形】湯野浜温泉 竹屋ホテルの宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/zao-ginzan-akyu-matsushima-naruko-tohoku-onsen-guide/
 - **宿泊施設・特集名**: 湯野浜温泉 竹屋ホテル（鶴岡・酒田）

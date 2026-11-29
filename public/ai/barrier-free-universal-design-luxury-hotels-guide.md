@@ -1,5 +1,5 @@
 ---
-title: "【バリアフリー対応おすすめ高級温泉旅館10選】神戸みなと温泉 蓮・鴨川館など楽天トラベル高評価の名宿を徹底比較"
+title: "バリアフリー対応おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/barrier-free-universal-design-luxury-hotels-guide/"
 hotel_name: "バリアフリー・ユニバーサルデザイン高級温泉旅館おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-06"
 ---
 
-# 【バリアフリー対応おすすめ高級温泉旅館10選】神戸みなと温泉 蓮・鴨川館など楽天トラベル高評価の名宿を徹底比較
+# バリアフリー対応おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/barrier-free-universal-design-luxury-hotels-guide/
 - **宿泊施設・特集名**: バリアフリー・ユニバーサルデザイン高級温泉旅館おすすめ10選

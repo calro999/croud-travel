@@ -1,5 +1,5 @@
 ---
-title: "【すっぽん料理が美味しい温泉宿10選】嬉野温泉 大正屋・南紀白浜温泉 ホテル川久など楽天トラベル高評価の名宿を徹底比較"
+title: "すっぽん料理が美味しい温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/suppon-turtle-cuisine-hot-spring-hotels-guide/"
 hotel_name: "名物すっぽん料理・極上すっぽん鍋が絶品の温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-04-03"
 ---
 
-# 【すっぽん料理が美味しい温泉宿10選】嬉野温泉 大正屋・南紀白浜温泉 ホテル川久など楽天トラベル高評価の名宿を徹底比較
+# すっぽん料理が美味しい温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/suppon-turtle-cuisine-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 名物すっぽん料理・極上すっぽん鍋が絶品の温泉宿10選

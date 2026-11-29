@@ -1,5 +1,5 @@
 ---
-title: "【川床料理が旨い温泉宿おすすめ10選】川床・納涼床料理が自慢の京都＆全国の清流温泉旅館おすすめ10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "川床料理が旨い温泉宿おすすめ10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/kawadoko-riverbed-dining-onsen-hotels-guide/"
 hotel_name: "川床・納涼床料理が自慢の京都＆全国の清流温泉旅館おすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.97
 last_modified: "2026-06-17"
 ---
 
-# 【川床料理が旨い温泉宿おすすめ10選】川床・納涼床料理が自慢の京都＆全国の清流温泉旅館おすすめ10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 川床料理が旨い温泉宿おすすめ10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/kawadoko-riverbed-dining-onsen-hotels-guide/
 - **宿泊施設・特集名**: 川床・納涼床料理が自慢の京都＆全国の清流温泉旅館おすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・国頭】恩納村オーシャンビュー高級リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "沖縄の恩納村オーシャンビュー高級リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/onna-village-ocean-view-luxury-resort-hotels-guide/"
 hotel_name: "恩納村オーシャンビュー高級リゾートセレクション"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 808
 last_modified: "2026-08-29"
 ---
 
-# 【沖縄・国頭】恩納村オーシャンビュー高級リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 沖縄の恩納村オーシャンビュー高級リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/onna-village-ocean-view-luxury-resort-hotels-guide/
 - **宿泊施設・特集名**: 恩納村オーシャンビュー高級リゾートセレクション

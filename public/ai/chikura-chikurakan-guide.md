@@ -1,5 +1,5 @@
 ---
-title: "【千葉・南房総市】千倉温泉 千倉館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【千葉】千倉温泉 千倉館の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/chikura-chikurakan-guide/"
 hotel_name: "千倉温泉 千倉館"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 187
 last_modified: "2026-06-20"
 ---
 
-# 【千葉・南房総市】千倉温泉 千倉館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【千葉】千倉温泉 千倉館の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/chikura-chikurakan-guide/
 - **宿泊施設・特集名**: 千倉温泉 千倉館

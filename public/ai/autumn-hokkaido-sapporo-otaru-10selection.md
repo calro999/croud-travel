@@ -1,5 +1,5 @@
 ---
-title: "【小樽・朝里川温泉のおすすめ温泉宿・ホテル10選】小樽朝里川温泉 ホテル武蔵亭・旅館 美国観光ハウスなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "小樽・朝里川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-sapporo-otaru-10selection/"
 hotel_name: "小樽・朝里川温泉おすすめ温泉宿10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 297
 last_modified: "2026-08-30"
 ---
 
-# 【小樽・朝里川温泉のおすすめ温泉宿・ホテル10選】小樽朝里川温泉 ホテル武蔵亭・旅館 美国観光ハウスなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 小樽・朝里川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-sapporo-otaru-10selection/
 - **宿泊施設・特集名**: 小樽・朝里川温泉おすすめ温泉宿10選

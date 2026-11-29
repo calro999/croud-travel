@@ -1,5 +1,5 @@
 ---
-title: "【高松市街おすすめホテル10選】JRホテルクレメント高松・夕凪の湯 HOTEL花樹海など楽天トラベル高評価の名宿を徹底比較"
+title: "高松市街おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/takamatsu-city-ritsuringarden-hotels-guide/"
 hotel_name: "高松市街おすすめ宿10選"
 prefecture: "香川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-30"
 ---
 
-# 【高松市街おすすめホテル10選】JRホテルクレメント高松・夕凪の湯 HOTEL花樹海など楽天トラベル高評価の名宿を徹底比較
+# 高松市街おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/takamatsu-city-ritsuringarden-hotels-guide/
 - **宿泊施設・特集名**: 高松市街おすすめ宿10選

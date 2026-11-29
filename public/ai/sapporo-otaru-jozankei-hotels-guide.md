@@ -1,5 +1,5 @@
 ---
-title: "【札幌・定山渓・小樽おすすめホテル・旅館10選】JRタワーホテル日航札幌・運河の宿 おたる ふる川（小樽運河前）など楽天トラベル高評価の名宿を徹底比較"
+title: "札幌・定山渓・小樽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/sapporo-otaru-jozankei-hotels-guide/"
 hotel_name: "札幌・定山渓・小樽おすすめホテル・旅館10選"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-08"
 ---
 
-# 【札幌・定山渓・小樽おすすめホテル・旅館10選】JRタワーホテル日航札幌・運河の宿 おたる ふる川（小樽運河前）など楽天トラベル高評価の名宿を徹底比較
+# 札幌・定山渓・小樽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sapporo-otaru-jozankei-hotels-guide/
 - **宿泊施設・特集名**: 札幌・定山渓・小樽おすすめホテル・旅館10選

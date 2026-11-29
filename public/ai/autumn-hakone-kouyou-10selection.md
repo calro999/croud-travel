@@ -1,5 +1,5 @@
 ---
-title: "【箱根のおすすめ温泉宿・ホテル10選】SYLA HOTEL 箱根強羅 EAST・金乃竹 仙石原など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "箱根おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hakone-kouyou-10selection/"
 hotel_name: "箱根（強羅・仙石原・小涌園・箱根湯本）おすすめ温泉宿10選"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 6
 last_modified: "2026-05-21"
 ---
 
-# 【箱根のおすすめ温泉宿・ホテル10選】SYLA HOTEL 箱根強羅 EAST・金乃竹 仙石原など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 箱根おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hakone-kouyou-10selection/
 - **宿泊施設・特集名**: 箱根（強羅・仙石原・小涌園・箱根湯本）おすすめ温泉宿10選

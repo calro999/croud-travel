@@ -1,5 +1,5 @@
 ---
-title: "【和倉温泉・七尾のおすすめ温泉宿・ホテル10選】加賀屋グループ 料理旅館 金沢茶屋・和倉温泉奥田屋など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "和倉温泉・七尾おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-ishikawa-wakura-10selection/"
 hotel_name: "和倉温泉・七尾おすすめ温泉宿10選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 100
 last_modified: "2026-11-20"
 ---
 
-# 【和倉温泉・七尾のおすすめ温泉宿・ホテル10選】加賀屋グループ 料理旅館 金沢茶屋・和倉温泉奥田屋など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 和倉温泉・七尾おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-ishikawa-wakura-10selection/
 - **宿泊施設・特集名**: 和倉温泉・七尾おすすめ温泉宿10選

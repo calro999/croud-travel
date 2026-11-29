@@ -1,5 +1,5 @@
 ---
-title: "【栃木・日光市】奥日光湯元温泉 ゆの森の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【栃木】奥日光湯元温泉 ゆの森の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/okunikko-yumoto-onsen-sulfur-springs-guide/"
 hotel_name: "奥日光湯元温泉 ゆの森"
 prefecture: "栃木県"
@@ -10,7 +10,7 @@ review_count: 116
 last_modified: "2026-10-20"
 ---
 
-# 【栃木・日光市】奥日光湯元温泉 ゆの森の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【栃木】奥日光湯元温泉 ゆの森の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/okunikko-yumoto-onsen-sulfur-springs-guide/
 - **宿泊施設・特集名**: 奥日光湯元温泉 ゆの森

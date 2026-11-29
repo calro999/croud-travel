@@ -1,5 +1,5 @@
 ---
-title: "【2026年11月】洋々閣・金沢湯涌温泉 百楽荘 ほか｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "2026年11月！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/autumn-november-karatsu-kunchi-kenrokuen-shodoshima-kankakei-shimabara-guide/"
 hotel_name: "洋々閣・金沢湯涌温泉 百楽荘 ほか"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 160
 last_modified: "2026-10-26"
 ---
 
-# 【2026年11月】洋々閣・金沢湯涌温泉 百楽荘 ほか｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 2026年11月！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-karatsu-kunchi-kenrokuen-shodoshima-kankakei-shimabara-guide/
 - **宿泊施設・特集名**: 洋々閣・金沢湯涌温泉 百楽荘 ほか

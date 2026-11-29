@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】群馬県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "群馬の群馬県おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/gunma-famous-kusatsu-mizusawa-sake-hotels-guide/"
 hotel_name: "群馬県 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 5033
 last_modified: "2026-03-09"
 ---
 
-# 【群馬・吾妻】群馬県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 群馬の群馬県おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/gunma-famous-kusatsu-mizusawa-sake-hotels-guide/
 - **宿泊施設・特集名**: 群馬県 おすすめ名門ホテル・温泉旅館セレクション

@@ -1,5 +1,5 @@
 ---
-title: "【北海道・釧路市】阿寒湖温泉 阿寒の宿ひさごの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【北海道】阿寒湖温泉 阿寒の宿ひさごの宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/akan-hisago-guide/"
 hotel_name: "阿寒湖温泉 阿寒の宿ひさご"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 2571
 last_modified: "2026-02-23"
 ---
 
-# 【北海道・釧路市】阿寒湖温泉 阿寒の宿ひさごの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【北海道】阿寒湖温泉 阿寒の宿ひさごの宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/akan-hisago-guide/
 - **宿泊施設・特集名**: 阿寒湖温泉 阿寒の宿ひさご

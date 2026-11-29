@@ -1,5 +1,5 @@
 ---
-title: "【平戸のおすすめ温泉宿・ホテル10選】平戸温泉 国際観光ホテル 旗松亭・一棟貸し平戸よこたなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "平戸おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nagasaki-hirado-10selection/"
 hotel_name: "平戸おすすめ温泉宿10選"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 596
 last_modified: "2026-02-18"
 ---
 
-# 【平戸のおすすめ温泉宿・ホテル10選】平戸温泉 国際観光ホテル 旗松亭・一棟貸し平戸よこたなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 平戸おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nagasaki-hirado-10selection/
 - **宿泊施設・特集名**: 平戸おすすめ温泉宿10選

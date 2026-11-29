@@ -1,5 +1,5 @@
 ---
-title: "【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【高知】高知城下の天然温泉 三翠園の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/kochi-sansuien-guide/"
 hotel_name: "高知城下の天然温泉 三翠園（さんすいえん）"
 prefecture: "高知県"
@@ -10,7 +10,7 @@ review_count: 2569
 last_modified: "2026-06-25"
 ---
 
-# 【高知・高知市】高知城下の天然温泉 三翠園（さんすいえん）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【高知】高知城下の天然温泉 三翠園の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/kochi-sansuien-guide/
 - **宿泊施設・特集名**: 高知城下の天然温泉 三翠園（さんすいえん）

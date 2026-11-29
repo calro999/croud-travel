@@ -1,5 +1,5 @@
 ---
-title: "【大津・おごと温泉のおすすめ温泉宿・ホテル10選】おごと温泉 びわこ緑水亭・おごと温泉 暖灯館 きくのやなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "大津・おごと温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-shiga-otsu-10selection/"
 hotel_name: "大津・おごと温泉おすすめ温泉宿10選"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 2505
 last_modified: "2026-10-29"
 ---
 
-# 【大津・おごと温泉のおすすめ温泉宿・ホテル10選】おごと温泉 びわこ緑水亭・おごと温泉 暖灯館 きくのやなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 大津・おごと温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-shiga-otsu-10selection/
 - **宿泊施設・特集名**: 大津・おごと温泉おすすめ温泉宿10選

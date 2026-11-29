@@ -1,5 +1,5 @@
 ---
-title: "【松阪牛が美味しいおすすめ温泉宿10選】松阪牛・ブランド黒毛和牛の炭火ステーキが絶品の温泉宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "松阪牛が美味しいおすすめ温泉宿10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/matsusaka-wagyu-beef-charcoal-steak-hotels-guide/"
 hotel_name: "松阪牛・ブランド黒毛和牛の炭火ステーキが絶品の温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-02-09"
 ---
 
-# 【松阪牛が美味しいおすすめ温泉宿10選】松阪牛・ブランド黒毛和牛の炭火ステーキが絶品の温泉宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 松阪牛が美味しいおすすめ温泉宿10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/matsusaka-wagyu-beef-charcoal-steak-hotels-guide/
 - **宿泊施設・特集名**: 松阪牛・ブランド黒毛和牛の炭火ステーキが絶品の温泉宿10選

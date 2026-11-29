@@ -1,5 +1,5 @@
 ---
-title: "【鎌倉・江の島・湘南おすすめホテル10選】鎌倉プリンスホテル・KAMAKURA HOTELなど楽天トラベル高評価の名宿を徹底比較"
+title: "鎌倉・江の島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kamakura-enoshima-shonan-hotels-guide/"
 hotel_name: "鎌倉・江の島おすすめホテル10選"
 prefecture: "神奈川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-04"
 ---
 
-# 【鎌倉・江の島・湘南おすすめホテル10選】鎌倉プリンスホテル・KAMAKURA HOTELなど楽天トラベル高評価の名宿を徹底比較
+# 鎌倉・江の島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kamakura-enoshima-shonan-hotels-guide/
 - **宿泊施設・特集名**: 鎌倉・江の島おすすめホテル10選

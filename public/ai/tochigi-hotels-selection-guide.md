@@ -1,5 +1,5 @@
 ---
-title: "【栃木の厳選ホテル・温泉旅館10選】鬼怒川温泉 あさや・ザ・リッツ・カールトン日光（中禅寺湖畔）など鬼怒川・日光湯元・那須の名宿を徹底比較"
+title: "栃木おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tochigi-hotels-selection-guide/"
 hotel_name: "栃木おすすめホテル・名湯温泉旅館10選"
 prefecture: "栃木県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-14"
 ---
 
-# 【栃木の厳選ホテル・温泉旅館10選】鬼怒川温泉 あさや・ザ・リッツ・カールトン日光（中禅寺湖畔）など鬼怒川・日光湯元・那須の名宿を徹底比較
+# 栃木おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tochigi-hotels-selection-guide/
 - **宿泊施設・特集名**: 栃木おすすめホテル・名湯温泉旅館10選

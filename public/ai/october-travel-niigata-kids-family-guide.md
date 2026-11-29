@@ -1,5 +1,5 @@
 ---
-title: "【新潟県の子連れ旅行＆家族向けホテル厳選】あてま温泉 当間高原リゾート ベルナティオ・津南駅前温泉 花とほたる 湯のさと 雪国など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "新潟県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-niigata-kids-family-guide/"
 hotel_name: "新潟県のファミリー歓迎おすすめ宿"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 4295
 last_modified: "2026-01-24"
 ---
 
-# 【新潟県の子連れ旅行＆家族向けホテル厳選】あてま温泉 当間高原リゾート ベルナティオ・津南駅前温泉 花とほたる 湯のさと 雪国など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 新潟県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-niigata-kids-family-guide/
 - **宿泊施設・特集名**: 新潟県のファミリー歓迎おすすめ宿

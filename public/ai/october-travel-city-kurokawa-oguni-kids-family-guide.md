@@ -1,5 +1,5 @@
 ---
-title: "【黒川温泉・小国（熊本県）の子連れ旅行＆家族向けホテル厳選】阿蘇黒川の湯 たびのホテル阿蘇熊本空港・久住温泉 フリューゲル久住 など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "黒川温泉・小国子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kurokawa-oguni-kids-family-guide/"
 hotel_name: "黒川温泉・小国のファミリー歓迎おすすめ宿"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 212
 last_modified: "2026-10-05"
 ---
 
-# 【黒川温泉・小国（熊本県）の子連れ旅行＆家族向けホテル厳選】阿蘇黒川の湯 たびのホテル阿蘇熊本空港・久住温泉 フリューゲル久住 など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 黒川温泉・小国子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kurokawa-oguni-kids-family-guide/
 - **宿泊施設・特集名**: 黒川温泉・小国のファミリー歓迎おすすめ宿

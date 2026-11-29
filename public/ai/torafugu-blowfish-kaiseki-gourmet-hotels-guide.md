@@ -1,5 +1,5 @@
 ---
-title: "【とらふぐフルコース温泉宿おすすめ10選】本場天然とらふぐフルコースが絶品のおすすめ温泉宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "とらふぐフルコース温泉宿おすすめ10！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/torafugu-blowfish-kaiseki-gourmet-hotels-guide/"
 hotel_name: "本場天然とらふぐフルコースが絶品のおすすめ温泉宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-05-04"
 ---
 
-# 【とらふぐフルコース温泉宿おすすめ10選】本場天然とらふぐフルコースが絶品のおすすめ温泉宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# とらふぐフルコース温泉宿おすすめ10！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/torafugu-blowfish-kaiseki-gourmet-hotels-guide/
 - **宿泊施設・特集名**: 本場天然とらふぐフルコースが絶品のおすすめ温泉宿10選

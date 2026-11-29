@@ -1,5 +1,5 @@
 ---
-title: "【薬湯・生薬温泉おすすめ宿10選】薬効豊かな薬湯・生薬温泉が自慢のおすすめ湯治宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "薬湯・生薬温泉おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/medicinal-herb-hot-spring-toji-hotels-guide/"
 hotel_name: "薬効豊かな薬湯・生薬温泉が自慢のおすすめ湯治宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.97
 last_modified: "2026-10-06"
 ---
 
-# 【薬湯・生薬温泉おすすめ宿10選】薬効豊かな薬湯・生薬温泉が自慢のおすすめ湯治宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 薬湯・生薬温泉おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/medicinal-herb-hot-spring-toji-hotels-guide/
 - **宿泊施設・特集名**: 薬効豊かな薬湯・生薬温泉が自慢のおすすめ湯治宿10選

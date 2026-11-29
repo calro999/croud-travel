@@ -1,5 +1,5 @@
 ---
-title: "【黒川温泉のおすすめ温泉宿・ホテル10選】黒川温泉 やまびこ旅館・黒川温泉 歴史の宿 御客屋など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "黒川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-kumamoto-kurokawa-10selection/"
 hotel_name: "黒川温泉おすすめ温泉宿10選"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 365
 last_modified: "2026-11-20"
 ---
 
-# 【黒川温泉のおすすめ温泉宿・ホテル10選】黒川温泉 やまびこ旅館・黒川温泉 歴史の宿 御客屋など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 黒川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-kumamoto-kurokawa-10selection/
 - **宿泊施設・特集名**: 黒川温泉おすすめ温泉宿10選

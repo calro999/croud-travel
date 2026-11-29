@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇】黒川温泉 ふじ屋の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【熊本】黒川温泉 ふじ屋の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/kurokawa-fujiya-guide/"
 hotel_name: "黒川温泉 ふじ屋"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 489
 last_modified: "2026-04-26"
 ---
 
-# 【熊本・阿蘇】黒川温泉 ふじ屋の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【熊本】黒川温泉 ふじ屋の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kurokawa-fujiya-guide/
 - **宿泊施設・特集名**: 黒川温泉 ふじ屋

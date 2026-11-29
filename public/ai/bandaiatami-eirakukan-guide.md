@@ -1,5 +1,5 @@
 ---
-title: "【福島・東白川】磐梯熱海温泉 ホテル栄楽館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【福島】磐梯熱海温泉 ホテル栄楽館の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/bandaiatami-eirakukan-guide/"
 hotel_name: "磐梯熱海温泉 ホテル栄楽館"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 110
 last_modified: "2026-06-06"
 ---
 
-# 【福島・東白川】磐梯熱海温泉 ホテル栄楽館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【福島】磐梯熱海温泉 ホテル栄楽館の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/bandaiatami-eirakukan-guide/
 - **宿泊施設・特集名**: 磐梯熱海温泉 ホテル栄楽館

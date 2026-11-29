@@ -1,5 +1,5 @@
 ---
-title: "【鳥取・東伯】鳥取県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "鳥取の鳥取県おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/tottori-famous-crab-sand-dunes-sake-hotels-guide/"
 hotel_name: "鳥取県 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 281
 last_modified: "2026-06-21"
 ---
 
-# 【鳥取・東伯】鳥取県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 鳥取の鳥取県おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tottori-famous-crab-sand-dunes-sake-hotels-guide/
 - **宿泊施設・特集名**: 鳥取県 おすすめ名門ホテル・温泉旅館セレクション

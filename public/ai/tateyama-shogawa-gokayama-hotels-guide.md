@@ -1,5 +1,5 @@
 ---
-title: "【立山アルペンルート・庄川峡・五箇山おすすめ宿10選】ホテル立山・みくりが池温泉など楽天トラベル高評価の名宿を徹底比較"
+title: "立山アルペンルート・庄川峡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tateyama-shogawa-gokayama-hotels-guide/"
 hotel_name: "立山・庄川峡・五箇山おすすめ宿10選"
 prefecture: "富山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-20"
 ---
 
-# 【立山アルペンルート・庄川峡・五箇山おすすめ宿10選】ホテル立山・みくりが池温泉など楽天トラベル高評価の名宿を徹底比較
+# 立山アルペンルート・庄川峡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tateyama-shogawa-gokayama-hotels-guide/
 - **宿泊施設・特集名**: 立山・庄川峡・五箇山おすすめ宿10選

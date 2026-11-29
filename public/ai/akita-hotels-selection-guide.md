@@ -1,5 +1,5 @@
 ---
-title: "【秋田の厳選ホテル・温泉旅館10選】鶴の湯温泉・夏瀬温泉 都わすれなど乳頭温泉郷・玉川・男鹿の名宿を徹底比較"
+title: "秋田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/akita-hotels-selection-guide/"
 hotel_name: "秋田おすすめ温泉旅館・ホテル10選"
 prefecture: "秋田県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-21"
 ---
 
-# 【秋田の厳選ホテル・温泉旅館10選】鶴の湯温泉・夏瀬温泉 都わすれなど乳頭温泉郷・玉川・男鹿の名宿を徹底比較
+# 秋田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/akita-hotels-selection-guide/
 - **宿泊施設・特集名**: 秋田おすすめ温泉旅館・ホテル10選

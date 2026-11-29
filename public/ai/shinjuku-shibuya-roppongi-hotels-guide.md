@@ -1,5 +1,5 @@
 ---
-title: "【新宿・渋谷・六本木おすすめ高級ホテル10選】キンプトン新宿東京 by IHG（西新宿）・アンダーズ 東京など楽天トラベル高評価の名宿を徹底比較"
+title: "新宿・渋谷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shinjuku-shibuya-roppongi-hotels-guide/"
 hotel_name: "新宿・渋谷・六本木おすすめホテル10選"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-19"
 ---
 
-# 【新宿・渋谷・六本木おすすめ高級ホテル10選】キンプトン新宿東京 by IHG（西新宿）・アンダーズ 東京など楽天トラベル高評価の名宿を徹底比較
+# 新宿・渋谷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shinjuku-shibuya-roppongi-hotels-guide/
 - **宿泊施設・特集名**: 新宿・渋谷・六本木おすすめホテル10選

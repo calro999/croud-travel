@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・城崎温泉外湯めぐり・大谿川柳並木・玄武洞】城崎温泉 外湯めぐり＆松葉ガニおすすめ名旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "兵庫の城崎温泉 外湯めぐり＆松葉ガニおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kinosaki-famous-things-gourmet-hotels-guide/"
 hotel_name: "城崎温泉 外湯めぐり＆松葉ガニおすすめ名旅館セレクション"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 1190
 last_modified: "2026-11-07"
 ---
 
-# 【兵庫・城崎温泉外湯めぐり・大谿川柳並木・玄武洞】城崎温泉 外湯めぐり＆松葉ガニおすすめ名旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 兵庫の城崎温泉 外湯めぐり＆松葉ガニおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kinosaki-famous-things-gourmet-hotels-guide/
 - **宿泊施設・特集名**: 城崎温泉 外湯めぐり＆松葉ガニおすすめ名旅館セレクション

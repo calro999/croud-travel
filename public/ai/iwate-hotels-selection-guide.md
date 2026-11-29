@@ -1,5 +1,5 @@
 ---
-title: "【岩手の厳選ホテル・温泉旅館10選】花巻温泉 佳松園・岩手 花巻温泉郷 鉛温泉 藤三旅館など花巻・つなぎ・鶯宿の名宿を徹底比較"
+title: "岩手おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/iwate-hotels-selection-guide/"
 hotel_name: "岩手おすすめ温泉旅館・ホテル特集"
 prefecture: "岩手県"
@@ -9,7 +9,7 @@ rating: 4.15
 last_modified: "2026-05-11"
 ---
 
-# 【岩手の厳選ホテル・温泉旅館10選】花巻温泉 佳松園・岩手 花巻温泉郷 鉛温泉 藤三旅館など花巻・つなぎ・鶯宿の名宿を徹底比較
+# 岩手おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/iwate-hotels-selection-guide/
 - **宿泊施設・特集名**: 岩手おすすめ温泉旅館・ホテル特集

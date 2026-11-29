@@ -1,5 +1,5 @@
 ---
-title: "【都城・えびの（宮崎県）の子連れ旅行＆家族向けホテル厳選】たまゆら温泉＆サウナ完備の宿 宮崎ライオンズホテル・ホテルマリックスラグーンなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "都城・えびの子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-miyakonojo-ebino-kids-family-guide/"
 hotel_name: "都城・えびののファミリー歓迎おすすめ宿"
 prefecture: "宮崎県"
@@ -10,7 +10,7 @@ review_count: 1030
 last_modified: "2026-09-30"
 ---
 
-# 【都城・えびの（宮崎県）の子連れ旅行＆家族向けホテル厳選】たまゆら温泉＆サウナ完備の宿 宮崎ライオンズホテル・ホテルマリックスラグーンなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 都城・えびの子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-miyakonojo-ebino-kids-family-guide/
 - **宿泊施設・特集名**: 都城・えびののファミリー歓迎おすすめ宿

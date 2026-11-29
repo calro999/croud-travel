@@ -1,5 +1,5 @@
 ---
-title: "【本部・今帰仁・古宇利島おすすめ宿10選】オリオンホテル モトブリゾート＆スパ（本部・美ら海前）・One Suite THE GRAND（古宇利島）など楽天トラベル高評価の名宿を徹底比較"
+title: "本部・今帰仁・古宇利島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/motobu-nakijin-kouri-hotels-guide/"
 hotel_name: "本部・今帰仁・古宇利島おすすめ宿10選"
 prefecture: "沖縄県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-27"
 ---
 
-# 【本部・今帰仁・古宇利島おすすめ宿10選】オリオンホテル モトブリゾート＆スパ（本部・美ら海前）・One Suite THE GRAND（古宇利島）など楽天トラベル高評価の名宿を徹底比較
+# 本部・今帰仁・古宇利島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/motobu-nakijin-kouri-hotels-guide/
 - **宿泊施設・特集名**: 本部・今帰仁・古宇利島おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【神奈川・足柄下】神奈川県 箱根名湯＆横浜夜景おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "神奈川の神奈川県 箱根名湯＆横浜夜景おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kanagawa-famous-shonan-shirasu-sake-hotels-guide/"
 hotel_name: "神奈川県 箱根名湯＆横浜夜景おすすめ名宿セレクション"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 1836
 last_modified: "2026-02-25"
 ---
 
-# 【神奈川・足柄下】神奈川県 箱根名湯＆横浜夜景おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 神奈川の神奈川県 箱根名湯＆横浜夜景おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kanagawa-famous-shonan-shirasu-sake-hotels-guide/
 - **宿泊施設・特集名**: 神奈川県 箱根名湯＆横浜夜景おすすめ名宿セレクション

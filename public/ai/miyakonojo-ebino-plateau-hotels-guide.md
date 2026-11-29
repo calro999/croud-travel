@@ -1,5 +1,5 @@
 ---
-title: "【都城・えびの高原おすすめ宿10選】常盤荘・ベッセルホテル都城など楽天トラベル高評価の名宿を徹底比較"
+title: "都城・えびの高原おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/miyakonojo-ebino-plateau-hotels-guide/"
 hotel_name: "都城・えびの高原おすすめ宿10選"
 prefecture: "宮崎県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-02"
 ---
 
-# 【都城・えびの高原おすすめ宿10選】常盤荘・ベッセルホテル都城など楽天トラベル高評価の名宿を徹底比較
+# 都城・えびの高原おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/miyakonojo-ebino-plateau-hotels-guide/
 - **宿泊施設・特集名**: 都城・えびの高原おすすめ宿10選

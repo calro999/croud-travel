@@ -1,5 +1,5 @@
 ---
-title: "【由布院温泉おすすめ高級旅館10選】由布院温泉 朝霧のみえる宿 ゆふいん花由・由布院温泉 ゆふいん月燈庵（奥湯の坪）など楽天トラベル高評価の名宿を徹底比較"
+title: "由布院温泉おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yufuin-onsen-yunotsubo-hotels-guide/"
 hotel_name: "由布院温泉おすすめ高級旅館10選"
 prefecture: "大分県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-21"
 ---
 
-# 【由布院温泉おすすめ高級旅館10選】由布院温泉 朝霧のみえる宿 ゆふいん花由・由布院温泉 ゆふいん月燈庵（奥湯の坪）など楽天トラベル高評価の名宿を徹底比較
+# 由布院温泉おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yufuin-onsen-yunotsubo-hotels-guide/
 - **宿泊施設・特集名**: 由布院温泉おすすめ高級旅館10選

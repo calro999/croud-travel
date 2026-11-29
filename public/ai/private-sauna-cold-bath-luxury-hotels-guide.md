@@ -1,5 +1,5 @@
 ---
-title: "【客室専用サウナ・水風呂付きおすすめホテル宿10選】Rakuten STAY VILLA 富士河口湖の森・Rakuten STAY VILLA 鴨川など楽天トラベル高評価の名宿を徹底比較"
+title: "客室専用サウナ・水風呂付きおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/private-sauna-cold-bath-luxury-hotels-guide/"
 hotel_name: "客室専用サウナ・水風呂付き高級ホテル宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-05"
 ---
 
-# 【客室専用サウナ・水風呂付きおすすめホテル宿10選】Rakuten STAY VILLA 富士河口湖の森・Rakuten STAY VILLA 鴨川など楽天トラベル高評価の名宿を徹底比較
+# 客室専用サウナ・水風呂付きおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/private-sauna-cold-bath-luxury-hotels-guide/
 - **宿泊施設・特集名**: 客室専用サウナ・水風呂付き高級ホテル宿おすすめ10選

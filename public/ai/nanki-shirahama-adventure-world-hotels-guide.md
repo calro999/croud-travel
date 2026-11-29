@@ -1,5 +1,5 @@
 ---
-title: "【南紀白浜おすすめ高級宿10選】白浜温泉 ホテル川久・浜千鳥の湯 海舟など楽天トラベル高評価の名宿を徹底比較"
+title: "南紀白浜おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/nanki-shirahama-adventure-world-hotels-guide/"
 hotel_name: "南紀白浜おすすめ宿10選"
 prefecture: "和歌山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-16"
 ---
 
-# 【南紀白浜おすすめ高級宿10選】白浜温泉 ホテル川久・浜千鳥の湯 海舟など楽天トラベル高評価の名宿を徹底比較
+# 南紀白浜おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nanki-shirahama-adventure-world-hotels-guide/
 - **宿泊施設・特集名**: 南紀白浜おすすめ宿10選

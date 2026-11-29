@@ -1,5 +1,5 @@
 ---
-title: "【北茨城・高萩（茨城県）の子連れ旅行＆家族向けホテル厳選】ホテルルートイン古河駅前（こがえきまえ）・ホテル新東など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "北茨城・高萩子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kitaibaraki-takahagi-kids-family-guide/"
 hotel_name: "北茨城・高萩のファミリー歓迎おすすめ宿"
 prefecture: "茨城県"
@@ -10,7 +10,7 @@ review_count: 1298
 last_modified: "2026-02-12"
 ---
 
-# 【北茨城・高萩（茨城県）の子連れ旅行＆家族向けホテル厳選】ホテルルートイン古河駅前（こがえきまえ）・ホテル新東など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 北茨城・高萩子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kitaibaraki-takahagi-kids-family-guide/
 - **宿泊施設・特集名**: 北茨城・高萩のファミリー歓迎おすすめ宿

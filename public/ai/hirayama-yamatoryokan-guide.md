@@ -1,5 +1,5 @@
 ---
-title: "【熊本・山鹿市】平山温泉 やまと旅館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【熊本】平山温泉 やまと旅館の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/hirayama-yamatoryokan-guide/"
 hotel_name: "平山温泉 やまと旅館"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 345
 last_modified: "2026-03-16"
 ---
 
-# 【熊本・山鹿市】平山温泉 やまと旅館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【熊本】平山温泉 やまと旅館の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/hirayama-yamatoryokan-guide/
 - **宿泊施設・特集名**: 平山温泉 やまと旅館

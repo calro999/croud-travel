@@ -1,5 +1,5 @@
 ---
-title: "【吉野山・洞川温泉のおすすめ温泉宿・ホテル10選】プチホテル＆中華料理 彰武・洞川温泉 光緑園西清など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "吉野山・洞川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nara-yoshino-10selection/"
 hotel_name: "吉野山・洞川温泉おすすめ温泉宿10選"
 prefecture: "奈良県"
@@ -10,7 +10,7 @@ review_count: 185
 last_modified: "2026-10-01"
 ---
 
-# 【吉野山・洞川温泉のおすすめ温泉宿・ホテル10選】プチホテル＆中華料理 彰武・洞川温泉 光緑園西清など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 吉野山・洞川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nara-yoshino-10selection/
 - **宿泊施設・特集名**: 吉野山・洞川温泉おすすめ温泉宿10選

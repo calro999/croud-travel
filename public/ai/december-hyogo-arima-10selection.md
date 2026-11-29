@@ -1,5 +1,5 @@
 ---
-title: "【有馬温泉のおすすめ温泉宿・ホテル10選】有馬温泉 兵衛向陽閣・有馬温泉 旅湯 アブリーゴなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "有馬温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-hyogo-arima-10selection/"
 hotel_name: "有馬温泉おすすめ温泉宿10選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 2607
 last_modified: "2026-11-20"
 ---
 
-# 【有馬温泉のおすすめ温泉宿・ホテル10選】有馬温泉 兵衛向陽閣・有馬温泉 旅湯 アブリーゴなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 有馬温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-hyogo-arima-10selection/
 - **宿泊施設・特集名**: 有馬温泉おすすめ温泉宿10選

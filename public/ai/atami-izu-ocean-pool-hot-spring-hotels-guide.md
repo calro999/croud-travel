@@ -1,5 +1,5 @@
 ---
-title: "【静岡・熱海市】熱海＆伊豆 オーシャンビュー温泉プール名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "静岡の熱海＆伊豆 オーシャンビュー温泉プール名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/atami-izu-ocean-pool-hot-spring-hotels-guide/"
 hotel_name: "熱海＆伊豆 オーシャンビュー温泉プール名宿セレクション"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3572
 last_modified: "2026-09-21"
 ---
 
-# 【静岡・熱海市】熱海＆伊豆 オーシャンビュー温泉プール名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 静岡の熱海＆伊豆 オーシャンビュー温泉プール名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/atami-izu-ocean-pool-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 熱海＆伊豆 オーシャンビュー温泉プール名宿セレクション

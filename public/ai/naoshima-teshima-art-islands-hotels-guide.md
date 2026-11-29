@@ -1,5 +1,5 @@
 ---
-title: "【直島・豊島おすすめアートホテル10選】ベネッセハウス・MY LODGE naoshimaなど楽天トラベル高評価の名宿を徹底比較"
+title: "直島・豊島おすすめアートホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/naoshima-teshima-art-islands-hotels-guide/"
 hotel_name: "直島・豊島おすすめ宿10選"
 prefecture: "香川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-22"
 ---
 
-# 【直島・豊島おすすめアートホテル10選】ベネッセハウス・MY LODGE naoshimaなど楽天トラベル高評価の名宿を徹底比較
+# 直島・豊島おすすめアートホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/naoshima-teshima-art-islands-hotels-guide/
 - **宿泊施設・特集名**: 直島・豊島おすすめ宿10選

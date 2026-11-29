@@ -1,5 +1,5 @@
 ---
-title: "【三浦・横須賀（神奈川県）の子連れ旅行＆家族向けホテル厳選】富士急ハイランド公式ホテル ・箱根湯本温泉 ホテル河鹿荘など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "三浦・横須賀子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-miura-yokosuka-kids-family-guide/"
 hotel_name: "三浦・横須賀のファミリー歓迎おすすめ宿"
 prefecture: "神奈川県"
@@ -10,7 +10,7 @@ review_count: 1251
 last_modified: "2026-10-19"
 ---
 
-# 【三浦・横須賀（神奈川県）の子連れ旅行＆家族向けホテル厳選】富士急ハイランド公式ホテル ・箱根湯本温泉 ホテル河鹿荘など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 三浦・横須賀子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-miura-yokosuka-kids-family-guide/
 - **宿泊施設・特集名**: 三浦・横須賀のファミリー歓迎おすすめ宿

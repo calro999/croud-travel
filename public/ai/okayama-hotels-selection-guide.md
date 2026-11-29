@@ -1,5 +1,5 @@
 ---
-title: "【岡山の厳選ホテル・温泉旅館10選】料理旅館 鶴形・倉敷アイビースクエアなど湯原・湯郷・奥津の名宿を徹底比較"
+title: "岡山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/okayama-hotels-selection-guide/"
 hotel_name: "岡山おすすめホテル・温泉旅館10選"
 prefecture: "岡山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-10"
 ---
 
-# 【岡山の厳選ホテル・温泉旅館10選】料理旅館 鶴形・倉敷アイビースクエアなど湯原・湯郷・奥津の名宿を徹底比較
+# 岡山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/okayama-hotels-selection-guide/
 - **宿泊施設・特集名**: 岡山おすすめホテル・温泉旅館10選

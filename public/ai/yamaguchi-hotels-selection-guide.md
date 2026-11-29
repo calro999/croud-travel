@@ -1,5 +1,5 @@
 ---
-title: "【山口の厳選ホテル・温泉旅館10選】山口県 長門湯本温泉 大谷山荘・やまぐち・湯田温泉 古稀庵など長門湯本・川棚・湯田の名宿を徹底比較"
+title: "山口おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yamaguchi-hotels-selection-guide/"
 hotel_name: "山口おすすめ温泉旅館・ホテル10選"
 prefecture: "山口県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-16"
 ---
 
-# 【山口の厳選ホテル・温泉旅館10選】山口県 長門湯本温泉 大谷山荘・やまぐち・湯田温泉 古稀庵など長門湯本・川棚・湯田の名宿を徹底比較
+# 山口おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yamaguchi-hotels-selection-guide/
 - **宿泊施設・特集名**: 山口おすすめ温泉旅館・ホテル10選

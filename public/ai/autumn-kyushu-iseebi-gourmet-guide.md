@@ -1,5 +1,5 @@
 ---
-title: "【宮崎・宮崎市】天然温泉”たまゆらの湯” 宮崎観光ホテルの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【宮崎】天然温泉”たまゆらの湯”の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/autumn-kyushu-iseebi-gourmet-guide/"
 hotel_name: "天然温泉”たまゆらの湯” 宮崎観光ホテル"
 prefecture: "宮崎県"
@@ -10,7 +10,7 @@ review_count: 2718
 last_modified: "2026-04-05"
 ---
 
-# 【宮崎・宮崎市】天然温泉”たまゆらの湯” 宮崎観光ホテルの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【宮崎】天然温泉”たまゆらの湯”の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyushu-iseebi-gourmet-guide/
 - **宿泊施設・特集名**: 天然温泉”たまゆらの湯” 宮崎観光ホテル

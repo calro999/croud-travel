@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊豆市】天城湯ヶ島温泉 白壁 和とモダンが織りなす里山の古民家の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【静岡】天城湯ヶ島温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/theme-kominka-hidden-luxury-onsen-guide/"
 hotel_name: "天城湯ヶ島温泉 白壁 和とモダンが織りなす里山の古民家"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 566
 last_modified: "2026-07-15"
 ---
 
-# 【静岡・伊豆市】天城湯ヶ島温泉 白壁 和とモダンが織りなす里山の古民家の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【静岡】天城湯ヶ島温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/theme-kominka-hidden-luxury-onsen-guide/
 - **宿泊施設・特集名**: 天城湯ヶ島温泉 白壁 和とモダンが織りなす里山の古民家

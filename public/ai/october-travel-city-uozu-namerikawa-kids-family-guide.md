@@ -1,5 +1,5 @@
 ---
-title: "【魚津・滑川（富山県）の子連れ旅行＆家族向けホテル厳選】魚津マンテンホテル駅前・HOTEL R9 The Yard 魚津など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "魚津・滑川子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-uozu-namerikawa-kids-family-guide/"
 hotel_name: "魚津・滑川のファミリー歓迎おすすめ宿"
 prefecture: "富山県"
@@ -10,7 +10,7 @@ review_count: 2065
 last_modified: "2026-10-09"
 ---
 
-# 【魚津・滑川（富山県）の子連れ旅行＆家族向けホテル厳選】魚津マンテンホテル駅前・HOTEL R9 The Yard 魚津など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 魚津・滑川子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-uozu-namerikawa-kids-family-guide/
 - **宿泊施設・特集名**: 魚津・滑川のファミリー歓迎おすすめ宿

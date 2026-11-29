@@ -1,5 +1,5 @@
 ---
-title: "【鳥取・鳥取砂丘/皆生/三朝】鳥取砂丘「光の祭典」＆11月解禁・幻のとっとり松葉がに完全攻略！白砂青松の海中温泉と世界屈指のラドン泉で温まる山陰極上宿5選"
+title: "鳥取の鳥取砂丘光の祭典！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-tottori-sand-dunes-illusion-matsubagani-misasa-kaike-guide/"
 hotel_name: "皆生温泉 華水亭・三朝温泉 依山楼 岩崎 ほか"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 2245
 last_modified: "2026-11-06"
 ---
 
-# 【鳥取・鳥取砂丘/皆生/三朝】鳥取砂丘「光の祭典」＆11月解禁・幻のとっとり松葉がに完全攻略！白砂青松の海中温泉と世界屈指のラドン泉で温まる山陰極上宿5選
+# 鳥取の鳥取砂丘光の祭典！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-tottori-sand-dunes-illusion-matsubagani-misasa-kaike-guide/
 - **宿泊施設・特集名**: 皆生温泉 華水亭・三朝温泉 依山楼 岩崎 ほか

@@ -1,5 +1,5 @@
 ---
-title: "【日本庭園が美しいおすすめ高級旅館10選】金沢辰口温泉 まつさき・庭園と感動の宿 富士山温泉 ホテル鐘山苑など楽天トラベル高評価の名宿を徹底比較"
+title: "日本庭園が美しいおすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/japanese-garden-heritage-ryokan-hotels-guide/"
 hotel_name: "日本庭園・登録有形文化財おすすめ名旅館10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-07"
 ---
 
-# 【日本庭園が美しいおすすめ高級旅館10選】金沢辰口温泉 まつさき・庭園と感動の宿 富士山温泉 ホテル鐘山苑など楽天トラベル高評価の名宿を徹底比較
+# 日本庭園が美しいおすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/japanese-garden-heritage-ryokan-hotels-guide/
 - **宿泊施設・特集名**: 日本庭園・登録有形文化財おすすめ名旅館10選

@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇】南阿蘇俵山温泉 旅館 竹楽亭の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【熊本】南阿蘇俵山温泉 旅館 竹楽亭の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/minamiaso-chikurakutei-guide/"
 hotel_name: "南阿蘇俵山温泉 旅館 竹楽亭"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 1377
 last_modified: "2026-10-03"
 ---
 
-# 【熊本・阿蘇】南阿蘇俵山温泉 旅館 竹楽亭の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【熊本】南阿蘇俵山温泉 旅館 竹楽亭の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/minamiaso-chikurakutei-guide/
 - **宿泊施設・特集名**: 南阿蘇俵山温泉 旅館 竹楽亭

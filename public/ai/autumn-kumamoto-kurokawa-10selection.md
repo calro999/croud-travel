@@ -1,5 +1,5 @@
 ---
-title: "【黒川温泉のおすすめ温泉宿・ホテル10選】黒川温泉 黒川荘・黒川温泉 山あいの宿 山みず木など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "黒川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kumamoto-kurokawa-10selection/"
 hotel_name: "黒川温泉おすすめ温泉宿10選"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 295
 last_modified: "2026-07-06"
 ---
 
-# 【黒川温泉のおすすめ温泉宿・ホテル10選】黒川温泉 黒川荘・黒川温泉 山あいの宿 山みず木など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 黒川温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kumamoto-kurokawa-10selection/
 - **宿泊施設・特集名**: 黒川温泉おすすめ温泉宿10選

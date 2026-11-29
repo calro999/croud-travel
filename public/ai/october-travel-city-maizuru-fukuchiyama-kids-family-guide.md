@@ -1,5 +1,5 @@
 ---
-title: "【舞鶴・福知山（京都府）の子連れ旅行＆家族向けホテル厳選】天然温泉 「旅人の湯」ホテルルートイン京都舞鶴 ー西舞鶴駅前ー・舞鶴カントリークラブ ホテル ロージュなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "舞鶴・福知山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-maizuru-fukuchiyama-kids-family-guide/"
 hotel_name: "舞鶴・福知山のファミリー歓迎おすすめ宿"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 572
 last_modified: "2026-09-25"
 ---
 
-# 【舞鶴・福知山（京都府）の子連れ旅行＆家族向けホテル厳選】天然温泉 「旅人の湯」ホテルルートイン京都舞鶴 ー西舞鶴駅前ー・舞鶴カントリークラブ ホテル ロージュなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 舞鶴・福知山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-maizuru-fukuchiyama-kids-family-guide/
 - **宿泊施設・特集名**: 舞鶴・福知山のファミリー歓迎おすすめ宿

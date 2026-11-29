@@ -1,5 +1,5 @@
 ---
-title: "【北海道・斜里】ＫＩＫＩ知床 ナチュラルリゾートの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【北海道】ＫＩＫＩ知床の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/kiki-shiretoko-guide/"
 hotel_name: "ＫＩＫＩ知床 ナチュラルリゾート"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1698
 last_modified: "2026-08-12"
 ---
 
-# 【北海道・斜里】ＫＩＫＩ知床 ナチュラルリゾートの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【北海道】ＫＩＫＩ知床の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kiki-shiretoko-guide/
 - **宿泊施設・特集名**: ＫＩＫＩ知床 ナチュラルリゾート

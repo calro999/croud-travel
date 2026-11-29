@@ -1,5 +1,5 @@
 ---
-title: "【登別温泉のおすすめ温泉宿・ホテル10選】登別温泉 第一滝本館・登別温泉 登別グランドホテルなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "登別温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-hokkaido-noboribetsu-10selection/"
 hotel_name: "登別温泉おすすめ温泉宿10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 3942
 last_modified: "2026-11-20"
 ---
 
-# 【登別温泉のおすすめ温泉宿・ホテル10選】登別温泉 第一滝本館・登別温泉 登別グランドホテルなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 登別温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-hokkaido-noboribetsu-10selection/
 - **宿泊施設・特集名**: 登別温泉おすすめ温泉宿10選

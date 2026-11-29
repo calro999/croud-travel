@@ -1,5 +1,5 @@
 ---
-title: "【お台場】お台場レインボー花火2026＆レインボーブリッジスペシャルライトアップ完全攻略！冬の夜空を焦がす1100発の海上花火と100万ドルの湾岸パノラマ夜景、全室バルコニー海見え＆特等席ホテル5選"
+title: "お台場のお台場レインボー花火！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-tokyo-odaiba-rainbow-fireworks-bayview-hotels-guide/"
 hotel_name: "ヒルトン東京お台場・グランドニッコー東京　台場・ラビスタ東京ベイ（共立リゾート） ほか"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.36
 last_modified: "2026-11-10"
 ---
 
-# 【お台場】お台場レインボー花火2026＆レインボーブリッジスペシャルライトアップ完全攻略！冬の夜空を焦がす1100発の海上花火と100万ドルの湾岸パノラマ夜景、全室バルコニー海見え＆特等席ホテル5選
+# お台場のお台場レインボー花火！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-tokyo-odaiba-rainbow-fireworks-bayview-hotels-guide/
 - **宿泊施設・特集名**: ヒルトン東京お台場・グランドニッコー東京　台場・ラビスタ東京ベイ（共立リゾート） ほか

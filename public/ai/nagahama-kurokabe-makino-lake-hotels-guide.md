@@ -1,5 +1,5 @@
 ---
-title: "【長浜・奥琵琶湖おすすめ宿10選】びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月・ロテル・デュ・ラクなど楽天トラベル高評価の名宿を徹底比較"
+title: "長浜・奥琵琶湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/nagahama-kurokabe-makino-lake-hotels-guide/"
 hotel_name: "長浜・奥琵琶湖おすすめ宿10選"
 prefecture: "滋賀県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-16"
 ---
 
-# 【長浜・奥琵琶湖おすすめ宿10選】びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月・ロテル・デュ・ラクなど楽天トラベル高評価の名宿を徹底比較
+# 長浜・奥琵琶湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nagahama-kurokabe-makino-lake-hotels-guide/
 - **宿泊施設・特集名**: 長浜・奥琵琶湖おすすめ宿10選

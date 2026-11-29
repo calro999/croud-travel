@@ -1,5 +1,5 @@
 ---
-title: "【香川・仲多度】香川県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "香川の香川県おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kagawa-famous-sanuki-udon-olive-sake-hotels-guide/"
 hotel_name: "香川県 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "香川県"
@@ -10,7 +10,7 @@ review_count: 3227
 last_modified: "2026-03-06"
 ---
 
-# 【香川・仲多度】香川県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 香川の香川県おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kagawa-famous-sanuki-udon-olive-sake-hotels-guide/
 - **宿泊施設・特集名**: 香川県 おすすめ名門ホテル・温泉旅館セレクション

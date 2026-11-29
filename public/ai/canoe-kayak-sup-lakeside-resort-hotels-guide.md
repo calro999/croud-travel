@@ -1,5 +1,5 @@
 ---
-title: "【2026最新】湖畔・清流カヌー＆SUPクルーズ体験！リバーサイド・レイクサイドリゾートホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較"
+title: "湖畔・清流カヌー＆SUPクルーズ体験を満喫する人気ホテル10選！極上体験プラン"
 url: "https://croud-travel.pages.dev/posts/canoe-kayak-sup-lakeside-resort-hotels-guide/"
 hotel_name: "湖畔・清流カヌー＆SUPクルーズ体験！リバーサイド・レイクサイドリゾートホテルおすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-02-09"
 ---
 
-# 【2026最新】湖畔・清流カヌー＆SUPクルーズ体験！リバーサイド・レイクサイドリゾートホテルおすすめ10選｜楽天トラベル高評価の人気宿・温泉・体験プラン徹底比較
+# 湖畔・清流カヌー＆SUPクルーズ体験を満喫する人気ホテル10選！極上体験プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/canoe-kayak-sup-lakeside-resort-hotels-guide/
 - **宿泊施設・特集名**: 湖畔・清流カヌー＆SUPクルーズ体験！リバーサイド・レイクサイドリゾートホテルおすすめ10選

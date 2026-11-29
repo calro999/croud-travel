@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・国頭】今帰仁＆屋我地島 世界遺産城跡＆オーシャンヴィラおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "沖縄の今帰仁＆屋我地島 世界遺産城跡＆オーシャンヴィラおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/nakijin-castle-yagaji-island-villa-hotels-guide/"
 hotel_name: "今帰仁＆屋我地島 世界遺産城跡＆オーシャンヴィラセレクション"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 970
 last_modified: "2026-07-29"
 ---
 
-# 【沖縄・国頭】今帰仁＆屋我地島 世界遺産城跡＆オーシャンヴィラおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 沖縄の今帰仁＆屋我地島 世界遺産城跡＆オーシャンヴィラおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nakijin-castle-yagaji-island-villa-hotels-guide/
 - **宿泊施設・特集名**: 今帰仁＆屋我地島 世界遺産城跡＆オーシャンヴィラセレクション

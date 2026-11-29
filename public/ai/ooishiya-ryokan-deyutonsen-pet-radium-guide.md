@@ -1,5 +1,5 @@
 ---
-title: "【新潟・五頭温泉郷・阿賀野・出湯温泉・月岡近郊】五頭温泉郷 出湯温泉 郷愁の宿 大石屋旅館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【新潟】五頭温泉郷の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/ooishiya-ryokan-deyutonsen-pet-radium-guide/"
 hotel_name: "五頭温泉郷 出湯温泉 郷愁の宿 大石屋旅館"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 25
 last_modified: "2026-04-15"
 ---
 
-# 【新潟・五頭温泉郷・阿賀野・出湯温泉・月岡近郊】五頭温泉郷 出湯温泉 郷愁の宿 大石屋旅館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【新潟】五頭温泉郷の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/ooishiya-ryokan-deyutonsen-pet-radium-guide/
 - **宿泊施設・特集名**: 五頭温泉郷 出湯温泉 郷愁の宿 大石屋旅館

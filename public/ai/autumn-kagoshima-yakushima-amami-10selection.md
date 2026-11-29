@@ -1,5 +1,5 @@
 ---
-title: "【屋久島・奄美大島のおすすめ温泉宿・ホテル10選】屋久島いわさきホテル・奄美海族塾など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "屋久島・奄美大島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kagoshima-yakushima-amami-10selection/"
 hotel_name: "屋久島・奄美大島おすすめ温泉宿10選"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 145
 last_modified: "2026-06-29"
 ---
 
-# 【屋久島・奄美大島のおすすめ温泉宿・ホテル10選】屋久島いわさきホテル・奄美海族塾など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 屋久島・奄美大島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kagoshima-yakushima-amami-10selection/
 - **宿泊施設・特集名**: 屋久島・奄美大島おすすめ温泉宿10選

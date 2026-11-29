@@ -1,5 +1,5 @@
 ---
-title: "【囲炉裏料理が美味しいおすすめ温泉宿10選】隠庵ひだ路・白川郷 飯島温泉 湯の里 結の庄など楽天トラベル高評価の名宿を徹底比較"
+title: "囲炉裏料理が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/traditional-irori-charcoal-hearth-mountain-onsen-hotels-guide/"
 hotel_name: "囲炉裏料理・炭火焼き温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-09-23"
 ---
 
-# 【囲炉裏料理が美味しいおすすめ温泉宿10選】隠庵ひだ路・白川郷 飯島温泉 湯の里 結の庄など楽天トラベル高評価の名宿を徹底比較
+# 囲炉裏料理が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/traditional-irori-charcoal-hearth-mountain-onsen-hotels-guide/
 - **宿泊施設・特集名**: 囲炉裏料理・炭火焼き温泉宿おすすめ10選

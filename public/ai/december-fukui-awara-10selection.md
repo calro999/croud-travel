@@ -1,5 +1,5 @@
 ---
-title: "【あわら温泉のおすすめ温泉宿・ホテル10選】あわら温泉グランドホテル 湯めぐりの宿・越前あわら温泉 つるやなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "あわら温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-fukui-awara-10selection/"
 hotel_name: "あわら温泉おすすめ温泉宿10選"
 prefecture: "福井県"
@@ -10,7 +10,7 @@ review_count: 891
 last_modified: "2026-11-20"
 ---
 
-# 【あわら温泉のおすすめ温泉宿・ホテル10選】あわら温泉グランドホテル 湯めぐりの宿・越前あわら温泉 つるやなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# あわら温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-fukui-awara-10selection/
 - **宿泊施設・特集名**: あわら温泉おすすめ温泉宿10選

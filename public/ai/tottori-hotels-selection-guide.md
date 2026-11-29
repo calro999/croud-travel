@@ -1,5 +1,5 @@
 ---
-title: "【鳥取の厳選ホテル・温泉旅館10選】皆生 游月・三朝温泉 依山楼 岩崎など皆生・三朝・はわいの名宿を徹底比較"
+title: "鳥取おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tottori-hotels-selection-guide/"
 hotel_name: "鳥取おすすめ温泉旅館・ホテル10選"
 prefecture: "鳥取県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-30"
 ---
 
-# 【鳥取の厳選ホテル・温泉旅館10選】皆生 游月・三朝温泉 依山楼 岩崎など皆生・三朝・はわいの名宿を徹底比較
+# 鳥取おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tottori-hotels-selection-guide/
 - **宿泊施設・特集名**: 鳥取おすすめ温泉旅館・ホテル10選

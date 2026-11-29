@@ -1,5 +1,5 @@
 ---
-title: "【五島列島・壱岐・対馬おすすめ宿10選】五島リトリート ray by温故知新（五島・福江島）・カラリト五島列島など楽天トラベル高評価の名宿を徹底比較"
+title: "五島列島・壱岐・対馬おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/goto-islands-iki-tsushima-hotels-guide/"
 hotel_name: "五島列島・壱岐・対馬おすすめ宿10選"
 prefecture: "長崎県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-22"
 ---
 
-# 【五島列島・壱岐・対馬おすすめ宿10選】五島リトリート ray by温故知新（五島・福江島）・カラリト五島列島など楽天トラベル高評価の名宿を徹底比較
+# 五島列島・壱岐・対馬おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/goto-islands-iki-tsushima-hotels-guide/
 - **宿泊施設・特集名**: 五島列島・壱岐・対馬おすすめ宿10選

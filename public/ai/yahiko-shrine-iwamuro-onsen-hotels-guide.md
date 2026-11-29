@@ -1,5 +1,5 @@
 ---
-title: "【新潟・新潟市】弥彦神社＆岩室温泉 開運パワースポット名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "新潟の弥彦神社＆岩室温泉 開運パワースポット名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/yahiko-shrine-iwamuro-onsen-hotels-guide/"
 hotel_name: "弥彦神社＆岩室温泉 開運パワースポット名宿セレクション"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 783
 last_modified: "2026-02-23"
 ---
 
-# 【新潟・新潟市】弥彦神社＆岩室温泉 開運パワースポット名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 新潟の弥彦神社＆岩室温泉 開運パワースポット名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yahiko-shrine-iwamuro-onsen-hotels-guide/
 - **宿泊施設・特集名**: 弥彦神社＆岩室温泉 開運パワースポット名宿セレクション

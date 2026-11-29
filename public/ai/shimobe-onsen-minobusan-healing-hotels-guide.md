@@ -1,5 +1,5 @@
 ---
-title: "【山梨・南巨摩】下部温泉＆身延山 湯治・ぬる湯名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "山梨の下部温泉＆身延山 湯治おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/shimobe-onsen-minobusan-healing-hotels-guide/"
 hotel_name: "下部温泉＆身延山 湯治・ぬる湯名宿セレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1307
 last_modified: "2026-07-19"
 ---
 
-# 【山梨・南巨摩】下部温泉＆身延山 湯治・ぬる湯名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 山梨の下部温泉＆身延山 湯治おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shimobe-onsen-minobusan-healing-hotels-guide/
 - **宿泊施設・特集名**: 下部温泉＆身延山 湯治・ぬる湯名宿セレクション

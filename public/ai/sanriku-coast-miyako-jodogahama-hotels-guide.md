@@ -1,5 +1,5 @@
 ---
-title: "【三陸海岸・宮古おすすめ宿10選】浄土ヶ浜パークホテル・渚亭たろう庵など楽天トラベル高評価の名宿を徹底比較"
+title: "三陸海岸・宮古おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/sanriku-coast-miyako-jodogahama-hotels-guide/"
 hotel_name: "三陸海岸・宮古おすすめ宿10選"
 prefecture: "岩手県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-27"
 ---
 
-# 【三陸海岸・宮古おすすめ宿10選】浄土ヶ浜パークホテル・渚亭たろう庵など楽天トラベル高評価の名宿を徹底比較
+# 三陸海岸・宮古おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sanriku-coast-miyako-jodogahama-hotels-guide/
 - **宿泊施設・特集名**: 三陸海岸・宮古おすすめ宿10選

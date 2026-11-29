@@ -1,5 +1,5 @@
 ---
-title: "【古河・結城（茨城県）の子連れ旅行＆家族向けホテル厳選】ホテルグリーンコア プラスワ・アパホテル〈茨城古河駅前〉など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "古河・結城子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-koga-yuki-kids-family-guide/"
 hotel_name: "古河・結城のファミリー歓迎おすすめ宿"
 prefecture: "茨城県"
@@ -10,7 +10,7 @@ review_count: 1142
 last_modified: "2026-09-19"
 ---
 
-# 【古河・結城（茨城県）の子連れ旅行＆家族向けホテル厳選】ホテルグリーンコア プラスワ・アパホテル〈茨城古河駅前〉など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 古河・結城子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-koga-yuki-kids-family-guide/
 - **宿泊施設・特集名**: 古河・結城のファミリー歓迎おすすめ宿

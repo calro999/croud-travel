@@ -1,5 +1,5 @@
 ---
-title: "【高原の避暑地おすすめ高級リゾートホテル10選】万平ホテル・ザ・リッツ・カールトン日光など楽天トラベル高評価の名宿を徹底比較"
+title: "高原の避暑地おすすめ高級リゾートホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/luxury-highland-mountain-summer-resort-hotels-guide/"
 hotel_name: "高原避暑地・マウンテンリゾートホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-06"
 ---
 
-# 【高原の避暑地おすすめ高級リゾートホテル10選】万平ホテル・ザ・リッツ・カールトン日光など楽天トラベル高評価の名宿を徹底比較
+# 高原の避暑地おすすめ高級リゾートホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/luxury-highland-mountain-summer-resort-hotels-guide/
 - **宿泊施設・特集名**: 高原避暑地・マウンテンリゾートホテルおすすめ10選

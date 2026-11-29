@@ -1,5 +1,5 @@
 ---
-title: "【全国厳選】コインランドリー・洗濯乾燥機完備 連泊快適ホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "全国厳選のコインランドリーおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/hotel-coin-laundry-dryer-packing-guide/"
 hotel_name: "コインランドリー・洗濯乾燥機完備 連泊快適ホテルセレクション"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 134
 last_modified: "2026-09-22"
 ---
 
-# 【全国厳選】コインランドリー・洗濯乾燥機完備 連泊快適ホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 全国厳選のコインランドリーおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-coin-laundry-dryer-packing-guide/
 - **宿泊施設・特集名**: コインランドリー・洗濯乾燥機完備 連泊快適ホテルセレクション

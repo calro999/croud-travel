@@ -1,5 +1,5 @@
 ---
-title: "【鳥取・米子市】皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "鳥取の皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/chugoku-sanin-kaike-onsen-pool-hotels-guide/"
 hotel_name: "皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿セレクション"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 1195
 last_modified: "2026-03-16"
 ---
 
-# 【鳥取・米子市】皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 鳥取の皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/chugoku-sanin-kaike-onsen-pool-hotels-guide/
 - **宿泊施設・特集名**: 皆生温泉 オーシャンビュー温泉プール＆日本海海鮮名宿セレクション

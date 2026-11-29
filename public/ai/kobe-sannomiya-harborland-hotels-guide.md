@@ -1,5 +1,5 @@
 ---
-title: "【神戸・三宮・ハーバーランドおすすめホテル10選】神戸みなと温泉 蓮・ホテル ラ・スイート神戸ハーバーランド（ハーバーランド）など楽天トラベル高評価の名宿を徹底比較"
+title: "神戸・三宮おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kobe-sannomiya-harborland-hotels-guide/"
 hotel_name: "神戸・三宮おすすめホテル10選"
 prefecture: "兵庫県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-21"
 ---
 
-# 【神戸・三宮・ハーバーランドおすすめホテル10選】神戸みなと温泉 蓮・ホテル ラ・スイート神戸ハーバーランド（ハーバーランド）など楽天トラベル高評価の名宿を徹底比較
+# 神戸・三宮おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kobe-sannomiya-harborland-hotels-guide/
 - **宿泊施設・特集名**: 神戸・三宮おすすめホテル10選

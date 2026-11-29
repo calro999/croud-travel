@@ -1,5 +1,5 @@
 ---
-title: "【津和野・益田おすすめ宿10選】MASCOS HOTEL・若さぎの宿など楽天トラベル高評価の名宿を徹底比較"
+title: "津和野・益田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tsuwano-masuda-sanin-kyoto-hotels-guide/"
 hotel_name: "津和野・益田おすすめ宿10選"
 prefecture: "島根県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-02"
 ---
 
-# 【津和野・益田おすすめ宿10選】MASCOS HOTEL・若さぎの宿など楽天トラベル高評価の名宿を徹底比較
+# 津和野・益田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tsuwano-masuda-sanin-kyoto-hotels-guide/
 - **宿泊施設・特集名**: 津和野・益田おすすめ宿10選

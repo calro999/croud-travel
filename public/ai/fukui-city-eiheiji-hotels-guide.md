@@ -1,5 +1,5 @@
 ---
-title: "【福井駅前・永平寺おすすめホテル・旅館10選】コートヤード・バイ・マリオット・永平寺 親禅の宿 柏樹關など楽天トラベル高評価の名宿を徹底比較"
+title: "福井駅前・永平寺おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/fukui-city-eiheiji-hotels-guide/"
 hotel_name: "福井駅前・永平寺おすすめホテル・旅館10選"
 prefecture: "福井県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-13"
 ---
 
-# 【福井駅前・永平寺おすすめホテル・旅館10選】コートヤード・バイ・マリオット・永平寺 親禅の宿 柏樹關など楽天トラベル高評価の名宿を徹底比較
+# 福井駅前・永平寺おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/fukui-city-eiheiji-hotels-guide/
 - **宿泊施設・特集名**: 福井駅前・永平寺おすすめホテル・旅館10選

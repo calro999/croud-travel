@@ -1,5 +1,5 @@
 ---
-title: "【和歌山・田辺市】民謡の宿 あづまやの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【和歌山】民謡の宿 あづまやの宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/yunomine-azumaya-guide/"
 hotel_name: "民謡の宿 あづまや"
 prefecture: "和歌山県"
@@ -10,7 +10,7 @@ review_count: 152
 last_modified: "2026-07-17"
 ---
 
-# 【和歌山・田辺市】民謡の宿 あづまやの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【和歌山】民謡の宿 あづまやの宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/yunomine-azumaya-guide/
 - **宿泊施設・特集名**: 民謡の宿 あづまや

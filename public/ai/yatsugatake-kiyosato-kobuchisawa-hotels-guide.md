@@ -1,5 +1,5 @@
 ---
-title: "【八ヶ岳・清里・小淵沢おすすめ高原ホテル10選】星野リゾート リゾナーレ八ヶ岳（小淵沢）・1000Mのおもてなし 八ヶ岳 ホテル風かなど楽天トラベル高評価の名宿を徹底比較"
+title: "八ヶ岳・清里おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yatsugatake-kiyosato-kobuchisawa-hotels-guide/"
 hotel_name: "八ヶ岳・清里おすすめ宿10選"
 prefecture: "山梨県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-27"
 ---
 
-# 【八ヶ岳・清里・小淵沢おすすめ高原ホテル10選】星野リゾート リゾナーレ八ヶ岳（小淵沢）・1000Mのおもてなし 八ヶ岳 ホテル風かなど楽天トラベル高評価の名宿を徹底比較
+# 八ヶ岳・清里おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yatsugatake-kiyosato-kobuchisawa-hotels-guide/
 - **宿泊施設・特集名**: 八ヶ岳・清里おすすめ宿10選

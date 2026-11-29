@@ -1,5 +1,5 @@
 ---
-title: "【八ヶ岳・清里（山梨県）の子連れ旅行＆家族向けホテル厳選】信玄の湯 湯村温泉 常磐ホテル・山梨県の温泉旅館 下部温泉郷 下部ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "八ヶ岳・清里子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-yatsugatake-kiyosato-kids-family-guide/"
 hotel_name: "八ヶ岳・清里のファミリー歓迎おすすめ宿"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1562
 last_modified: "2026-09-20"
 ---
 
-# 【八ヶ岳・清里（山梨県）の子連れ旅行＆家族向けホテル厳選】信玄の湯 湯村温泉 常磐ホテル・山梨県の温泉旅館 下部温泉郷 下部ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 八ヶ岳・清里子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-yatsugatake-kiyosato-kids-family-guide/
 - **宿泊施設・特集名**: 八ヶ岳・清里のファミリー歓迎おすすめ宿

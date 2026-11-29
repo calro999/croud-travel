@@ -1,5 +1,5 @@
 ---
-title: "【天童・寒河江（山形県）の子連れ旅行＆家族向けホテル厳選】天童温泉 美味求真の宿 天童ホテル・ビジネスホテル いずくらなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "天童・寒河江子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-tendo-sagae-kids-family-guide/"
 hotel_name: "天童・寒河江のファミリー歓迎おすすめ宿"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1812
 last_modified: "2026-07-08"
 ---
 
-# 【天童・寒河江（山形県）の子連れ旅行＆家族向けホテル厳選】天童温泉 美味求真の宿 天童ホテル・ビジネスホテル いずくらなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 天童・寒河江子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-tendo-sagae-kids-family-guide/
 - **宿泊施設・特集名**: 天童・寒河江のファミリー歓迎おすすめ宿

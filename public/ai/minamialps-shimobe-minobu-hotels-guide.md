@@ -1,5 +1,5 @@
 ---
-title: "【下部温泉・身延・南アルプスおすすめ宿10選】世界最古の宿・ギネス認定 西山温泉 慶雲館・山梨県の温泉旅館 下部温泉郷 下部ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "下部温泉・身延・南アルプスおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/minamialps-shimobe-minobu-hotels-guide/"
 hotel_name: "下部温泉・身延・南アルプスおすすめ宿10選"
 prefecture: "山梨県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-10"
 ---
 
-# 【下部温泉・身延・南アルプスおすすめ宿10選】世界最古の宿・ギネス認定 西山温泉 慶雲館・山梨県の温泉旅館 下部温泉郷 下部ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 下部温泉・身延・南アルプスおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/minamialps-shimobe-minobu-hotels-guide/
 - **宿泊施設・特集名**: 下部温泉・身延・南アルプスおすすめ宿10選

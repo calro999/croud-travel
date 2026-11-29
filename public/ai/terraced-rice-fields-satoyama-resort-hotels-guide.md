@@ -1,5 +1,5 @@
 ---
-title: "【棚田・里山風景に癒されるおすすめ温泉宿10選】まつだい芝峠温泉 雲海・金沢辰口温泉 まつさきなど楽天トラベル高評価の名宿を徹底比較"
+title: "棚田・里山風景に癒されるおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/terraced-rice-fields-satoyama-resort-hotels-guide/"
 hotel_name: "棚田・里山風景おすすめ温泉宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-07"
 ---
 
-# 【棚田・里山風景に癒されるおすすめ温泉宿10選】まつだい芝峠温泉 雲海・金沢辰口温泉 まつさきなど楽天トラベル高評価の名宿を徹底比較
+# 棚田・里山風景に癒されるおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/terraced-rice-fields-satoyama-resort-hotels-guide/
 - **宿泊施設・特集名**: 棚田・里山風景おすすめ温泉宿10選

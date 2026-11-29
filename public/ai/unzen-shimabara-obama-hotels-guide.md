@@ -1,5 +1,5 @@
 ---
-title: "【雲仙温泉・島原・小浜おすすめ宿10選】雲仙温泉 雲仙宮崎旅館・雲仙観光ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "雲仙温泉・島原・小浜おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/unzen-shimabara-obama-hotels-guide/"
 hotel_name: "雲仙・島原・小浜温泉おすすめ宿10選"
 prefecture: "長崎県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-23"
 ---
 
-# 【雲仙温泉・島原・小浜おすすめ宿10選】雲仙温泉 雲仙宮崎旅館・雲仙観光ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 雲仙温泉・島原・小浜おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/unzen-shimabara-obama-hotels-guide/
 - **宿泊施設・特集名**: 雲仙・島原・小浜温泉おすすめ宿10選

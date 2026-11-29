@@ -1,5 +1,5 @@
 ---
-title: "【有馬温泉・六甲山（兵庫県）の子連れ旅行＆家族向けホテル厳選】有馬温泉 天地の宿 奥の細道・有馬温泉 有馬グランドホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "有馬温泉・六甲山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-arima-rokkosan-kids-family-guide/"
 hotel_name: "有馬温泉・六甲山のファミリー歓迎おすすめ宿"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 312
 last_modified: "2026-07-26"
 ---
 
-# 【有馬温泉・六甲山（兵庫県）の子連れ旅行＆家族向けホテル厳選】有馬温泉 天地の宿 奥の細道・有馬温泉 有馬グランドホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 有馬温泉・六甲山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-arima-rokkosan-kids-family-guide/
 - **宿泊施設・特集名**: 有馬温泉・六甲山のファミリー歓迎おすすめ宿

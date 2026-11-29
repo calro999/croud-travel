@@ -1,5 +1,5 @@
 ---
-title: "【山梨の厳選ホテル・温泉旅館10選】ふふ 河口湖・庭園と感動の宿 富士山温泉 ホテル鐘山苑（富士吉田）など河口湖・富士五湖・石和の名宿を徹底比較"
+title: "山梨おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yamanashi-hotels-selection-guide/"
 hotel_name: "山梨おすすめホテル・温泉旅館特集"
 prefecture: "山梨県"
@@ -9,7 +9,7 @@ rating: 4.95
 last_modified: "2026-05-18"
 ---
 
-# 【山梨の厳選ホテル・温泉旅館10選】ふふ 河口湖・庭園と感動の宿 富士山温泉 ホテル鐘山苑（富士吉田）など河口湖・富士五湖・石和の名宿を徹底比較
+# 山梨おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yamanashi-hotels-selection-guide/
 - **宿泊施設・特集名**: 山梨おすすめホテル・温泉旅館特集

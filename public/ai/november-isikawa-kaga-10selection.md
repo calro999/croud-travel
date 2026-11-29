@@ -1,5 +1,5 @@
 ---
-title: "【加賀・山中温泉のおすすめ温泉宿・ホテル10選】山中温泉 かがり吉祥亭・山中温泉 花紫など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "加賀・山中温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-isikawa-kaga-10selection/"
 hotel_name: "加賀・山中温泉おすすめ温泉宿10選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 1890
 last_modified: "2026-10-30"
 ---
 
-# 【加賀・山中温泉のおすすめ温泉宿・ホテル10選】山中温泉 かがり吉祥亭・山中温泉 花紫など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 加賀・山中温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-isikawa-kaga-10selection/
 - **宿泊施設・特集名**: 加賀・山中温泉おすすめ温泉宿10選

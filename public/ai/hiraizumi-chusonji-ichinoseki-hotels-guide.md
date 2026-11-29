@@ -1,5 +1,5 @@
 ---
-title: "【平泉・一関おすすめ宿10選】奥州平泉温泉 そば庵 しづか亭・平泉ホテル武蔵坊など楽天トラベル高評価の名宿を徹底比較"
+title: "平泉・一関おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hiraizumi-chusonji-ichinoseki-hotels-guide/"
 hotel_name: "平泉・一関おすすめ宿10選"
 prefecture: "岩手県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-22"
 ---
 
-# 【平泉・一関おすすめ宿10選】奥州平泉温泉 そば庵 しづか亭・平泉ホテル武蔵坊など楽天トラベル高評価の名宿を徹底比較
+# 平泉・一関おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hiraizumi-chusonji-ichinoseki-hotels-guide/
 - **宿泊施設・特集名**: 平泉・一関おすすめ宿10選

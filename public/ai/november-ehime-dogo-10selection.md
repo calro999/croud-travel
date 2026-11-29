@@ -1,5 +1,5 @@
 ---
-title: "【道後温泉のおすすめ温泉宿・ホテル10選】道後温泉 ふなや・道後温泉 大和屋本店など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "道後温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-ehime-dogo-10selection/"
 hotel_name: "道後温泉おすすめ温泉宿10選"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 2040
 last_modified: "2026-10-24"
 ---
 
-# 【道後温泉のおすすめ温泉宿・ホテル10選】道後温泉 ふなや・道後温泉 大和屋本店など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 道後温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-ehime-dogo-10selection/
 - **宿泊施設・特集名**: 道後温泉おすすめ温泉宿10選

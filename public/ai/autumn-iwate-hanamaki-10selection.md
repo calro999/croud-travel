@@ -1,5 +1,5 @@
 ---
-title: "【花巻温泉郷のおすすめ温泉宿・ホテル10選】花巻温泉 ホテル千秋閣・花巻温泉郷 山の神温泉 優香苑など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "花巻温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-iwate-hanamaki-10selection/"
 hotel_name: "花巻温泉郷おすすめ温泉宿10選"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 2152
 last_modified: "2026-10-17"
 ---
 
-# 【花巻温泉郷のおすすめ温泉宿・ホテル10選】花巻温泉 ホテル千秋閣・花巻温泉郷 山の神温泉 優香苑など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 花巻温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-iwate-hanamaki-10selection/
 - **宿泊施設・特集名**: 花巻温泉郷おすすめ温泉宿10選

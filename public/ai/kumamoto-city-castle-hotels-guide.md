@@ -1,5 +1,5 @@
 ---
-title: "【熊本市街・熊本城おすすめホテル10選】THE BLOSSOM KUMAMOTO・ホテル日航熊本など楽天トラベル高評価の名宿を徹底比較"
+title: "熊本市街・熊本城おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kumamoto-city-castle-hotels-guide/"
 hotel_name: "熊本市街おすすめホテル10選"
 prefecture: "熊本県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-13"
 ---
 
-# 【熊本市街・熊本城おすすめホテル10選】THE BLOSSOM KUMAMOTO・ホテル日航熊本など楽天トラベル高評価の名宿を徹底比較
+# 熊本市街・熊本城おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kumamoto-city-castle-hotels-guide/
 - **宿泊施設・特集名**: 熊本市街おすすめホテル10選

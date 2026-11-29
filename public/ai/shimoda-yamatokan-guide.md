@@ -1,5 +1,5 @@
 ---
-title: "【静岡・下田市】下田温泉 下田大和館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【静岡】下田温泉 下田大和館の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/shimoda-yamatokan-guide/"
 hotel_name: "下田温泉 下田大和館"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1823
 last_modified: "2026-06-12"
 ---
 
-# 【静岡・下田市】下田温泉 下田大和館の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【静岡】下田温泉 下田大和館の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/shimoda-yamatokan-guide/
 - **宿泊施設・特集名**: 下田温泉 下田大和館

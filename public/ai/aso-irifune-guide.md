@@ -1,5 +1,5 @@
 ---
-title: "【熊本・阿蘇市】阿蘇内牧温泉 湯の宿 入船の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【熊本】阿蘇内牧温泉 湯の宿 入船の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/aso-irifune-guide/"
 hotel_name: "阿蘇内牧温泉 湯の宿 入船"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 312
 last_modified: "2026-02-05"
 ---
 
-# 【熊本・阿蘇市】阿蘇内牧温泉 湯の宿 入船の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【熊本】阿蘇内牧温泉 湯の宿 入船の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/aso-irifune-guide/
 - **宿泊施設・特集名**: 阿蘇内牧温泉 湯の宿 入船

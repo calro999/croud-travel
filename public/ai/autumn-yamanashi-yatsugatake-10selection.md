@@ -1,5 +1,5 @@
 ---
-title: "【八ヶ岳・清里のおすすめ温泉宿・ホテル10選】八ヶ岳南麓 バーク清里・八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "八ヶ岳・清里おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-yamanashi-yatsugatake-10selection/"
 hotel_name: "八ヶ岳・清里おすすめ温泉宿10選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 322
 last_modified: "2026-10-18"
 ---
 
-# 【八ヶ岳・清里のおすすめ温泉宿・ホテル10選】八ヶ岳南麓 バーク清里・八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 八ヶ岳・清里おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamanashi-yatsugatake-10selection/
 - **宿泊施設・特集名**: 八ヶ岳・清里おすすめ温泉宿10選

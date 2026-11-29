@@ -1,5 +1,5 @@
 ---
-title: "【北海道の厳選ホテル・温泉旅館10選】JRタワーホテル日航札幌・センチュリーマリーナ函館など登別・定山渓・湯の川の名宿を徹底比較"
+title: "北海道おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hokkaido-hotels-selection-guide/"
 hotel_name: "北海道おすすめホテル・温泉旅館10選"
 prefecture: "北海道"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-03"
 ---
 
-# 【北海道の厳選ホテル・温泉旅館10選】JRタワーホテル日航札幌・センチュリーマリーナ函館など登別・定山渓・湯の川の名宿を徹底比較
+# 北海道おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hokkaido-hotels-selection-guide/
 - **宿泊施設・特集名**: 北海道おすすめホテル・温泉旅館10選

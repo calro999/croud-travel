@@ -1,5 +1,5 @@
 ---
-title: "【浜名湖・舘山寺（静岡県）の子連れ旅行＆家族向けホテル厳選】SEVEN SEAS HOTEL ITO（セブンシーズホテル）・リッチモンドホテル浜松など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "浜名湖・舘山寺子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-hamanako-kanzanji-kids-family-guide/"
 hotel_name: "浜名湖・舘山寺のファミリー歓迎おすすめ宿"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 664
 last_modified: "2026-02-04"
 ---
 
-# 【浜名湖・舘山寺（静岡県）の子連れ旅行＆家族向けホテル厳選】SEVEN SEAS HOTEL ITO（セブンシーズホテル）・リッチモンドホテル浜松など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 浜名湖・舘山寺子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-hamanako-kanzanji-kids-family-guide/
 - **宿泊施設・特集名**: 浜名湖・舘山寺のファミリー歓迎おすすめ宿

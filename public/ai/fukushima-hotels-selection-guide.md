@@ -1,5 +1,5 @@
 ---
-title: "【福島の厳選ホテル・温泉旅館10選】会津東山温泉 向瀧・会津芦ノ牧温泉 大川荘など会津東山・芦ノ牧・飯坂の名宿を徹底比較"
+title: "福島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/fukushima-hotels-selection-guide/"
 hotel_name: "福島おすすめホテル・名湯温泉旅館10選"
 prefecture: "福島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-02"
 ---
 
-# 【福島の厳選ホテル・温泉旅館10選】会津東山温泉 向瀧・会津芦ノ牧温泉 大川荘など会津東山・芦ノ牧・飯坂の名宿を徹底比較
+# 福島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/fukushima-hotels-selection-guide/
 - **宿泊施設・特集名**: 福島おすすめホテル・名湯温泉旅館10選

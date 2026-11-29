@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 美味求真の宿 天童ホテルの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【山形】天童温泉の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/tendo-hotel-guide/"
 hotel_name: "天童温泉 美味求真の宿 天童ホテル"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1912
 last_modified: "2026-04-06"
 ---
 
-# 【山形・天童市】天童温泉 美味求真の宿 天童ホテルの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【山形】天童温泉の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-hotel-guide/
 - **宿泊施設・特集名**: 天童温泉 美味求真の宿 天童ホテル

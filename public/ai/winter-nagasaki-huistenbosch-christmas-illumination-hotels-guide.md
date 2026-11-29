@@ -1,5 +1,5 @@
 ---
-title: "【長崎・ハウステンボス】光の街のクリスマス＆白銀の世界2026-2027完全攻略！世界最大1300万球イルミネーション・運河アイススケートと直営クラシックホテル＆長崎和牛・地魚会席を満喫する厳選宿5選"
+title: "長崎の光の街のクリスマス！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-nagasaki-huistenbosch-christmas-illumination-hotels-guide/"
 hotel_name: "ホテルヨーロッパ ハウステンボス・ホテルアムステルダム ほか"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 2590
 last_modified: "2026-11-20"
 ---
 
-# 【長崎・ハウステンボス】光の街のクリスマス＆白銀の世界2026-2027完全攻略！世界最大1300万球イルミネーション・運河アイススケートと直営クラシックホテル＆長崎和牛・地魚会席を満喫する厳選宿5選
+# 長崎の光の街のクリスマス！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-nagasaki-huistenbosch-christmas-illumination-hotels-guide/
 - **宿泊施設・特集名**: ホテルヨーロッパ ハウステンボス・ホテルアムステルダム ほか

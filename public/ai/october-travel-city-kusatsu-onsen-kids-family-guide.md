@@ -1,5 +1,5 @@
 ---
-title: "【草津温泉・吾妻（群馬県）の子連れ旅行＆家族向けホテル厳選】草津温泉 ホテル櫻井・草津温泉 草津ナウリゾートホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "草津温泉・吾妻子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kusatsu-onsen-kids-family-guide/"
 hotel_name: "草津温泉・吾妻のファミリー歓迎おすすめ宿"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 5001
 last_modified: "2026-04-25"
 ---
 
-# 【草津温泉・吾妻（群馬県）の子連れ旅行＆家族向けホテル厳選】草津温泉 ホテル櫻井・草津温泉 草津ナウリゾートホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 草津温泉・吾妻子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kusatsu-onsen-kids-family-guide/
 - **宿泊施設・特集名**: 草津温泉・吾妻のファミリー歓迎おすすめ宿

@@ -1,5 +1,5 @@
 ---
-title: "【鳥取砂丘・鳥取駅前おすすめ宿10選】鳥取温泉 観水庭こぜにや・鳥取温泉 ホテルモナーク鳥取など楽天トラベル高評価の名宿を徹底比較"
+title: "鳥取砂丘・鳥取駅前おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tottori-sand-dunes-city-hotels-guide/"
 hotel_name: "鳥取砂丘・鳥取市おすすめ宿10選"
 prefecture: "鳥取県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-25"
 ---
 
-# 【鳥取砂丘・鳥取駅前おすすめ宿10選】鳥取温泉 観水庭こぜにや・鳥取温泉 ホテルモナーク鳥取など楽天トラベル高評価の名宿を徹底比較
+# 鳥取砂丘・鳥取駅前おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tottori-sand-dunes-city-hotels-guide/
 - **宿泊施設・特集名**: 鳥取砂丘・鳥取市おすすめ宿10選

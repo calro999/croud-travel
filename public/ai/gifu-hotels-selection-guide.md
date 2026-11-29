@@ -1,5 +1,5 @@
 ---
-title: "【岐阜の厳選ホテル・温泉旅館10選】飛騨高山 本陣平野屋 花兆庵・下呂温泉 湯之島館など下呂・奥飛騨（平湯・福地）の名宿を徹底比較"
+title: "岐阜おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/gifu-hotels-selection-guide/"
 hotel_name: "岐阜おすすめ温泉旅館・ホテル10選"
 prefecture: "岐阜県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-25"
 ---
 
-# 【岐阜の厳選ホテル・温泉旅館10選】飛騨高山 本陣平野屋 花兆庵・下呂温泉 湯之島館など下呂・奥飛騨（平湯・福地）の名宿を徹底比較
+# 岐阜おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/gifu-hotels-selection-guide/
 - **宿泊施設・特集名**: 岐阜おすすめ温泉旅館・ホテル10選

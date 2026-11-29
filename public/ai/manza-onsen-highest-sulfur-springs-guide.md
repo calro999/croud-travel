@@ -1,5 +1,5 @@
 ---
-title: "【群馬・万座温泉・草津・嬬恋・北軽井沢】万座温泉 湯の花旅館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【群馬】万座温泉 湯の花旅館の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/manza-onsen-highest-sulfur-springs-guide/"
 hotel_name: "万座温泉 湯の花旅館"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 77
 last_modified: "2026-06-13"
 ---
 
-# 【群馬・万座温泉・草津・嬬恋・北軽井沢】万座温泉 湯の花旅館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【群馬】万座温泉 湯の花旅館の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/manza-onsen-highest-sulfur-springs-guide/
 - **宿泊施設・特集名**: 万座温泉 湯の花旅館

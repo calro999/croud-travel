@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】天童温泉 松伯亭 あづま荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【山形】天童温泉 松伯亭 あづま荘の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/tendo-azumasou-guide/"
 hotel_name: "天童温泉 松伯亭 あづま荘"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 628
 last_modified: "2026-07-27"
 ---
 
-# 【山形・天童市】天童温泉 松伯亭 あづま荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【山形】天童温泉 松伯亭 あづま荘の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-azumasou-guide/
 - **宿泊施設・特集名**: 天童温泉 松伯亭 あづま荘

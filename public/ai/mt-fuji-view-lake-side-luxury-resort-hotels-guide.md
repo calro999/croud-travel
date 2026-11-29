@@ -1,5 +1,5 @@
 ---
-title: "【富士山が見える絶景ホテル・湖畔宿おすすめ10選】ふふ 河口湖・河口湖温泉 うぶやなど楽天トラベル高評価の名宿を徹底比較"
+title: "富士山が見える絶景ホテル・湖畔宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/mt-fuji-view-lake-side-luxury-resort-hotels-guide/"
 hotel_name: "富士山ビュー・湖畔絶景ホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-01-26"
 ---
 
-# 【富士山が見える絶景ホテル・湖畔宿おすすめ10選】ふふ 河口湖・河口湖温泉 うぶやなど楽天トラベル高評価の名宿を徹底比較
+# 富士山が見える絶景ホテル・湖畔宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/mt-fuji-view-lake-side-luxury-resort-hotels-guide/
 - **宿泊施設・特集名**: 富士山ビュー・湖畔絶景ホテルおすすめ10選

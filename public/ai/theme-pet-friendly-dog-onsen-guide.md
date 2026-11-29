@@ -1,5 +1,5 @@
 ---
-title: "【静岡・伊東市】別邸 石の家 伊豆高原 ペットと泊まれる全室露天付き客室の宿の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【静岡】別邸の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/theme-pet-friendly-dog-onsen-guide/"
 hotel_name: "別邸 石の家 伊豆高原 ペットと泊まれる全室露天付き客室の宿"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 1063
 last_modified: "2026-03-03"
 ---
 
-# 【静岡・伊東市】別邸 石の家 伊豆高原 ペットと泊まれる全室露天付き客室の宿の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【静岡】別邸の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/theme-pet-friendly-dog-onsen-guide/
 - **宿泊施設・特集名**: 別邸 石の家 伊豆高原 ペットと泊まれる全室露天付き客室の宿

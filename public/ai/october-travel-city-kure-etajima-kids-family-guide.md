@@ -1,5 +1,5 @@
 ---
-title: "【呉・江田島（広島県）の子連れ旅行＆家族向けホテル厳選】呉阪急ホテル・ベッセルホテル東広島など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "呉・江田島子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kure-etajima-kids-family-guide/"
 hotel_name: "呉・江田島のファミリー歓迎おすすめ宿"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 2203
 last_modified: "2026-05-18"
 ---
 
-# 【呉・江田島（広島県）の子連れ旅行＆家族向けホテル厳選】呉阪急ホテル・ベッセルホテル東広島など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 呉・江田島子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kure-etajima-kids-family-guide/
 - **宿泊施設・特集名**: 呉・江田島のファミリー歓迎おすすめ宿

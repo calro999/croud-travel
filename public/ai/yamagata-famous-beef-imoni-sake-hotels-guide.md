@@ -1,5 +1,5 @@
 ---
-title: "【山形・山形市】山形県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "山形の山形県おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/yamagata-famous-beef-imoni-sake-hotels-guide/"
 hotel_name: "山形県 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 1564
 last_modified: "2026-05-31"
 ---
 
-# 【山形・山形市】山形県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 山形の山形県おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yamagata-famous-beef-imoni-sake-hotels-guide/
 - **宿泊施設・特集名**: 山形県 おすすめ名門ホテル・温泉旅館セレクション

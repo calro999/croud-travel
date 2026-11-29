@@ -1,5 +1,5 @@
 ---
-title: "【北海道・余市】キロロリゾート＆小樽近郊ホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "北海道のキロロリゾート＆小樽近郊ホテルおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kiroro-resort-condominium-hotels-guide/"
 hotel_name: "キロロリゾート＆小樽近郊ホテルセレクション"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 23
 last_modified: "2026-02-01"
 ---
 
-# 【北海道・余市】キロロリゾート＆小樽近郊ホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 北海道のキロロリゾート＆小樽近郊ホテルおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kiroro-resort-condominium-hotels-guide/
 - **宿泊施設・特集名**: キロロリゾート＆小樽近郊ホテルセレクション

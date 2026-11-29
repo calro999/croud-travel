@@ -1,5 +1,5 @@
 ---
-title: "【京都・嵐山（京都府）の子連れ旅行＆家族向けホテル厳選】四条河原町温泉 空庭テラス京都 別邸・天然温泉 「旅人の湯」ホテルルートイン京都舞鶴 ー西舞鶴駅前ーなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "京都・嵐山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kyoto-arashiyama-kids-family-guide/"
 hotel_name: "京都・嵐山のファミリー歓迎おすすめ宿"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 136
 last_modified: "2026-10-17"
 ---
 
-# 【京都・嵐山（京都府）の子連れ旅行＆家族向けホテル厳選】四条河原町温泉 空庭テラス京都 別邸・天然温泉 「旅人の湯」ホテルルートイン京都舞鶴 ー西舞鶴駅前ーなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 京都・嵐山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kyoto-arashiyama-kids-family-guide/
 - **宿泊施設・特集名**: 京都・嵐山のファミリー歓迎おすすめ宿

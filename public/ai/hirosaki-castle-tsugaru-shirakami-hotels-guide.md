@@ -1,5 +1,5 @@
 ---
-title: "【弘前・津軽おすすめ宿10選】ロックウッド・ホテル＆スパ・天然温泉 岩木桜の湯 ドーミーイン弘前など楽天トラベル高評価の名宿を徹底比較"
+title: "弘前・津軽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hirosaki-castle-tsugaru-shirakami-hotels-guide/"
 hotel_name: "弘前・津軽おすすめ宿10選"
 prefecture: "青森県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-16"
 ---
 
-# 【弘前・津軽おすすめ宿10選】ロックウッド・ホテル＆スパ・天然温泉 岩木桜の湯 ドーミーイン弘前など楽天トラベル高評価の名宿を徹底比較
+# 弘前・津軽おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hirosaki-castle-tsugaru-shirakami-hotels-guide/
 - **宿泊施設・特集名**: 弘前・津軽おすすめ宿10選

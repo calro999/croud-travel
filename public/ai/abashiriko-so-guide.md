@@ -1,5 +1,5 @@
 ---
-title: "【北海道・網走市】網走湖畔温泉 ホテル網走湖荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【北海道】網走湖畔温泉 ホテル網走湖荘の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/abashiriko-so-guide/"
 hotel_name: "網走湖畔温泉 ホテル網走湖荘"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 1070
 last_modified: "2026-05-13"
 ---
 
-# 【北海道・網走市】網走湖畔温泉 ホテル網走湖荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【北海道】網走湖畔温泉 ホテル網走湖荘の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/abashiriko-so-guide/
 - **宿泊施設・特集名**: 網走湖畔温泉 ホテル網走湖荘

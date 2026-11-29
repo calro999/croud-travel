@@ -1,5 +1,5 @@
 ---
-title: "【地鶏炭火焼きが美味しいおすすめ温泉宿10選】忘れの里 雅叙苑・新祖谷温泉 ホテルかずら橋など楽天トラベル高評価の名宿を徹底比較"
+title: "地鶏炭火焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-brand-free-range-chicken-hotels-guide/"
 hotel_name: "薩摩地鶏・阿波尾鶏・奥美濃古地鶏囲炉裏炭火宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-23"
 ---
 
-# 【地鶏炭火焼きが美味しいおすすめ温泉宿10選】忘れの里 雅叙苑・新祖谷温泉 ホテルかずら橋など楽天トラベル高評価の名宿を徹底比較
+# 地鶏炭火焼きが美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-brand-free-range-chicken-hotels-guide/
 - **宿泊施設・特集名**: 薩摩地鶏・阿波尾鶏・奥美濃古地鶏囲炉裏炭火宿おすすめ10選

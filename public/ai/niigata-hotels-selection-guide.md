@@ -1,5 +1,5 @@
 ---
-title: "【新潟の厳選ホテル・温泉旅館10選】月岡温泉 白玉の湯 華鳳・赤倉観光ホテルなど越後湯沢・月岡・瀬波の名宿を徹底比較"
+title: "新潟おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/niigata-hotels-selection-guide/"
 hotel_name: "新潟県おすすめホテル・温泉旅館10選"
 prefecture: "新潟県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-27"
 ---
 
-# 【新潟の厳選ホテル・温泉旅館10選】月岡温泉 白玉の湯 華鳳・赤倉観光ホテルなど越後湯沢・月岡・瀬波の名宿を徹底比較
+# 新潟おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/niigata-hotels-selection-guide/
 - **宿泊施設・特集名**: 新潟県おすすめホテル・温泉旅館10選

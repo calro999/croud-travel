@@ -1,5 +1,5 @@
 ---
-title: "【山形・天童市】湯坊いちらく ＴＥＮＤＯ ＳＰＡ ＆ ＢＲＥＷＥＲＹの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【山形】湯坊いちらくの宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/tendo-ichiraku-guide/"
 hotel_name: "湯坊いちらく ＴＥＮＤＯ ＳＰＡ ＆ ＢＲＥＷＥＲＹ"
 prefecture: "山形県"
@@ -10,7 +10,7 @@ review_count: 767
 last_modified: "2026-07-21"
 ---
 
-# 【山形・天童市】湯坊いちらく ＴＥＮＤＯ ＳＰＡ ＆ ＢＲＥＷＥＲＹの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【山形】湯坊いちらくの宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/tendo-ichiraku-guide/
 - **宿泊施設・特集名**: 湯坊いちらく ＴＥＮＤＯ ＳＰＡ ＆ ＢＲＥＷＥＲＹ

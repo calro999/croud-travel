@@ -1,5 +1,5 @@
 ---
-title: "【鬼怒川・川治温泉おすすめ宿10選】鬼怒川温泉 あさや・鬼怒川金谷ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "鬼怒川・川治温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kinugawa-kawaji-onsen-hotels-guide/"
 hotel_name: "鬼怒川・川治温泉おすすめ宿10選"
 prefecture: "栃木県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-06"
 ---
 
-# 【鬼怒川・川治温泉おすすめ宿10選】鬼怒川温泉 あさや・鬼怒川金谷ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 鬼怒川・川治温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kinugawa-kawaji-onsen-hotels-guide/
 - **宿泊施設・特集名**: 鬼怒川・川治温泉おすすめ宿10選

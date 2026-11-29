@@ -1,5 +1,5 @@
 ---
-title: "【長野・北安曇】白馬姫川温泉 北アルプスを一望 ホテル白馬＜長野県＞の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【長野】白馬姫川温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/hakuba-hotel-hakuba-guide/"
 hotel_name: "白馬姫川温泉 北アルプスを一望 ホテル白馬＜長野県＞"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 1317
 last_modified: "2026-06-10"
 ---
 
-# 【長野・北安曇】白馬姫川温泉 北アルプスを一望 ホテル白馬＜長野県＞の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【長野】白馬姫川温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-hotel-hakuba-guide/
 - **宿泊施設・特集名**: 白馬姫川温泉 北アルプスを一望 ホテル白馬＜長野県＞

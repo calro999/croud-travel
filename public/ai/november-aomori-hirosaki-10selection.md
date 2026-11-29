@@ -1,5 +1,5 @@
 ---
-title: "【弘前のおすすめ温泉宿・ホテル10選】ペンション ワンダーランド・大鰐温泉 民宿 河鹿荘など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "弘前おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-aomori-hirosaki-10selection/"
 hotel_name: "弘前おすすめ温泉宿10選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 33
 last_modified: "2026-10-31"
 ---
 
-# 【弘前のおすすめ温泉宿・ホテル10選】ペンション ワンダーランド・大鰐温泉 民宿 河鹿荘など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 弘前おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-aomori-hirosaki-10selection/
 - **宿泊施設・特集名**: 弘前おすすめ温泉宿10選

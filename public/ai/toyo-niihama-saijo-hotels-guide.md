@@ -1,5 +1,5 @@
 ---
-title: "【東予・新居浜・西条おすすめ宿10選】リーガロイヤルホテル新居浜・休暇村 瀬戸内東予など楽天トラベル高評価の名宿を徹底比較"
+title: "東予・新居浜・西条おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/toyo-niihama-saijo-hotels-guide/"
 hotel_name: "東予・新居浜・西条おすすめ宿10選"
 prefecture: "愛媛県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-01"
 ---
 
-# 【東予・新居浜・西条おすすめ宿10選】リーガロイヤルホテル新居浜・休暇村 瀬戸内東予など楽天トラベル高評価の名宿を徹底比較
+# 東予・新居浜・西条おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/toyo-niihama-saijo-hotels-guide/
 - **宿泊施設・特集名**: 東予・新居浜・西条おすすめ宿10選

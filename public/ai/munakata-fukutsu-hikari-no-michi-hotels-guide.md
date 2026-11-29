@@ -1,5 +1,5 @@
 ---
-title: "【福岡・宗像市・福津市（世界遺産宗像大社・宮地嶽神社光の道・玄海国定公園・大島）】宗像・福津 世界遺産＆玄界灘活イカ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "福岡の宗像おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/munakata-fukutsu-hikari-no-michi-hotels-guide/"
 hotel_name: "宗像・福津 世界遺産＆玄界灘活イカ名宿セレクション"
 prefecture: "福岡県"
@@ -10,7 +10,7 @@ review_count: 198
 last_modified: "2026-03-26"
 ---
 
-# 【福岡・宗像市・福津市（世界遺産宗像大社・宮地嶽神社光の道・玄海国定公園・大島）】宗像・福津 世界遺産＆玄界灘活イカ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 福岡の宗像おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/munakata-fukutsu-hikari-no-michi-hotels-guide/
 - **宿泊施設・特集名**: 宗像・福津 世界遺産＆玄界灘活イカ名宿セレクション

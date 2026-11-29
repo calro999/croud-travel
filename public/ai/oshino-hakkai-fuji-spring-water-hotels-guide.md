@@ -1,5 +1,5 @@
 ---
-title: "【山梨・富士吉田市】忍野八海＆鳴沢 富士山湧水＆富士絶景名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "山梨の忍野八海＆鳴沢 富士山湧水＆富士絶景名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/oshino-hakkai-fuji-spring-water-hotels-guide/"
 hotel_name: "忍野八海＆鳴沢 富士山湧水＆富士絶景名宿セレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1165
 last_modified: "2026-03-14"
 ---
 
-# 【山梨・富士吉田市】忍野八海＆鳴沢 富士山湧水＆富士絶景名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 山梨の忍野八海＆鳴沢 富士山湧水＆富士絶景名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/oshino-hakkai-fuji-spring-water-hotels-guide/
 - **宿泊施設・特集名**: 忍野八海＆鳴沢 富士山湧水＆富士絶景名宿セレクション

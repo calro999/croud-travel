@@ -1,5 +1,5 @@
 ---
-title: "【長崎の厳選ホテル・温泉旅館10選】ガーデンテラス長崎ホテル＆リゾート・ホテルヨーロッパ ハウステンボス（ハウステンボス場内）など雲仙・小浜・島原の名宿を徹底比較"
+title: "長崎おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/nagasaki-hotels-selection-guide/"
 hotel_name: "長崎おすすめホテル・温泉旅館10選"
 prefecture: "長崎県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-04"
 ---
 
-# 【長崎の厳選ホテル・温泉旅館10選】ガーデンテラス長崎ホテル＆リゾート・ホテルヨーロッパ ハウステンボス（ハウステンボス場内）など雲仙・小浜・島原の名宿を徹底比較
+# 長崎おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nagasaki-hotels-selection-guide/
 - **宿泊施設・特集名**: 長崎おすすめホテル・温泉旅館10選

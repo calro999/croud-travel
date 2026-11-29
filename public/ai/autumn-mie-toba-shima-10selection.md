@@ -1,5 +1,5 @@
 ---
-title: "【鳥羽・志摩・英虞湾のおすすめ温泉宿・ホテル10選】志摩観光ホテル ザ ベイスイート・THE HIRAMATSU HOTELS ＆ RESORTS 賢島など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "鳥羽・志摩・英虞湾おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-mie-toba-shima-10selection/"
 hotel_name: "鳥羽・志摩・英虞湾おすすめ温泉宿10選"
 prefecture: "三重県"
@@ -10,7 +10,7 @@ review_count: 298
 last_modified: "2026-03-26"
 ---
 
-# 【鳥羽・志摩・英虞湾のおすすめ温泉宿・ホテル10選】志摩観光ホテル ザ ベイスイート・THE HIRAMATSU HOTELS ＆ RESORTS 賢島など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 鳥羽・志摩・英虞湾おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-mie-toba-shima-10selection/
 - **宿泊施設・特集名**: 鳥羽・志摩・英虞湾おすすめ温泉宿10選

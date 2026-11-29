@@ -1,5 +1,5 @@
 ---
-title: "【屋久島・奄美大島おすすめリゾート宿10選】sankara hotel＆spa 屋久島（屋久島・麦生）・ＴＨＥ ＳＣＥＮＥなど楽天トラベル高評価の名宿を徹底比較"
+title: "屋久島・奄美大島おすすめリゾート宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yakushima-amami-islands-hotels-guide/"
 hotel_name: "屋久島・奄美大島おすすめ宿10選"
 prefecture: "鹿児島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-11"
 ---
 
-# 【屋久島・奄美大島おすすめリゾート宿10選】sankara hotel＆spa 屋久島（屋久島・麦生）・ＴＨＥ ＳＣＥＮＥなど楽天トラベル高評価の名宿を徹底比較
+# 屋久島・奄美大島おすすめリゾート宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yakushima-amami-islands-hotels-guide/
 - **宿泊施設・特集名**: 屋久島・奄美大島おすすめ宿10選

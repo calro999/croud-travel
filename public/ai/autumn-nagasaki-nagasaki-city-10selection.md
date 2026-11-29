@@ -1,5 +1,5 @@
 ---
-title: "【長崎市・稲佐山のおすすめ温泉宿・ホテル10選】スタジアムシティホテル長崎・長崎マリオットホテルなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "長崎市・稲佐山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-nagasaki-nagasaki-city-10selection/"
 hotel_name: "長崎市・稲佐山おすすめ温泉宿10選"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 739
 last_modified: "2026-10-14"
 ---
 
-# 【長崎市・稲佐山のおすすめ温泉宿・ホテル10選】スタジアムシティホテル長崎・長崎マリオットホテルなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 長崎市・稲佐山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-nagasaki-nagasaki-city-10selection/
 - **宿泊施設・特集名**: 長崎市・稲佐山おすすめ温泉宿10選

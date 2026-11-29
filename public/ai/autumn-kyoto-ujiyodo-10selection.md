@@ -1,5 +1,5 @@
 ---
-title: "【宇治のおすすめ温泉宿・ホテル10選】ビジネスホテル宇治・宇治・茶宿など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "宇治おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-kyoto-ujiyodo-10selection/"
 hotel_name: "宇治おすすめ温泉宿10選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 159
 last_modified: "2026-06-23"
 ---
 
-# 【宇治のおすすめ温泉宿・ホテル10選】ビジネスホテル宇治・宇治・茶宿など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 宇治おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyoto-ujiyodo-10selection/
 - **宿泊施設・特集名**: 宇治おすすめ温泉宿10選

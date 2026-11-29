@@ -1,5 +1,5 @@
 ---
-title: "【ジビエ料理が美味しいおすすめ温泉宿10選】料理旅館 きぐすりや・隠庵ひだ路など楽天トラベル高評価の名宿を徹底比較"
+title: "ジビエ料理が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/authentic-wild-gibier-mountain-cuisine-onsen-hotels-guide/"
 hotel_name: "天然ジビエ・山の幸秘境温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-26"
 ---
 
-# 【ジビエ料理が美味しいおすすめ温泉宿10選】料理旅館 きぐすりや・隠庵ひだ路など楽天トラベル高評価の名宿を徹底比較
+# ジビエ料理が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/authentic-wild-gibier-mountain-cuisine-onsen-hotels-guide/
 - **宿泊施設・特集名**: 天然ジビエ・山の幸秘境温泉宿おすすめ10選

@@ -1,5 +1,5 @@
 ---
-title: "【加賀温泉郷のおすすめ温泉宿・ホテル10選】山代温泉 ゆのくに天祥・山中温泉 花紫など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "加賀温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-ishikawa-kaga-10selection/"
 hotel_name: "加賀温泉郷おすすめ温泉宿10選"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 3744
 last_modified: "2026-09-25"
 ---
 
-# 【加賀温泉郷のおすすめ温泉宿・ホテル10選】山代温泉 ゆのくに天祥・山中温泉 花紫など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 加賀温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-ishikawa-kaga-10selection/
 - **宿泊施設・特集名**: 加賀温泉郷おすすめ温泉宿10選

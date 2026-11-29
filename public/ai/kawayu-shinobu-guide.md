@@ -1,5 +1,5 @@
 ---
-title: "【北海道・川上】川湯温泉Base＆温泉 川湯第一ホテル忍の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【北海道】川湯温泉Base＆温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/kawayu-shinobu-guide/"
 hotel_name: "川湯温泉Base＆温泉 川湯第一ホテル忍"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 778
 last_modified: "2026-05-16"
 ---
 
-# 【北海道・川上】川湯温泉Base＆温泉 川湯第一ホテル忍の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【北海道】川湯温泉Base＆温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/kawayu-shinobu-guide/
 - **宿泊施設・特集名**: 川湯温泉Base＆温泉 川湯第一ホテル忍

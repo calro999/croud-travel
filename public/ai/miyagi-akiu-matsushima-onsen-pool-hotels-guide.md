@@ -1,5 +1,5 @@
 ---
-title: "【宮城・仙台市】宮城・秋保温泉＆松島 温泉プール＆絶景リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "宮城の宮城おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/miyagi-akiu-matsushima-onsen-pool-hotels-guide/"
 hotel_name: "宮城・秋保温泉＆松島 温泉プール＆絶景リゾートセレクション"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 7117
 last_modified: "2026-05-20"
 ---
 
-# 【宮城・仙台市】宮城・秋保温泉＆松島 温泉プール＆絶景リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 宮城の宮城おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/miyagi-akiu-matsushima-onsen-pool-hotels-guide/
 - **宿泊施設・特集名**: 宮城・秋保温泉＆松島 温泉プール＆絶景リゾートセレクション

@@ -1,5 +1,5 @@
 ---
-title: "【会津若松・東山温泉のおすすめ温泉宿・ホテル10選】会津東山温泉 庄助の宿 瀧の湯・会津湯野上温泉 花鳥華やか風月の宿 藤龍館など高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）"
+title: "会津若松・東山温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/january-fukushima-aizu-10selection/"
 hotel_name: "会津若松・東山温泉おすすめ温泉宿10選"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 4212
 last_modified: "2026-11-20"
 ---
 
-# 【会津若松・東山温泉のおすすめ温泉宿・ホテル10選】会津東山温泉 庄助の宿 瀧の湯・会津湯野上温泉 花鳥華やか風月の宿 藤龍館など高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）
+# 会津若松・東山温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-fukushima-aizu-10selection/
 - **宿泊施設・特集名**: 会津若松・東山温泉おすすめ温泉宿10選

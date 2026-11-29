@@ -1,5 +1,5 @@
 ---
-title: "【石川・金沢市】石川県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "石川の石川県おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/ishikawa-famous-nodoguro-notogyu-sake-hotels-guide/"
 hotel_name: "石川県 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 188
 last_modified: "2026-04-19"
 ---
 
-# 【石川・金沢市】石川県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 石川の石川県おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ishikawa-famous-nodoguro-notogyu-sake-hotels-guide/
 - **宿泊施設・特集名**: 石川県 おすすめ名門ホテル・温泉旅館セレクション

@@ -1,5 +1,5 @@
 ---
-title: "【インフィニティ温泉宿おすすめ10選】海や湖と一体化するインフィニティ温泉露天風呂おすすめ宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "インフィニティ温泉宿おすすめ10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/infinity-hot-spring-ocean-view-baths-hotels-guide/"
 hotel_name: "海や湖と一体化するインフィニティ温泉露天風呂おすすめ宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-04-27"
 ---
 
-# 【インフィニティ温泉宿おすすめ10選】海や湖と一体化するインフィニティ温泉露天風呂おすすめ宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# インフィニティ温泉宿おすすめ10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/infinity-hot-spring-ocean-view-baths-hotels-guide/
 - **宿泊施設・特集名**: 海や湖と一体化するインフィニティ温泉露天風呂おすすめ宿10選

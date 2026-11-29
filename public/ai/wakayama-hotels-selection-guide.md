@@ -1,5 +1,5 @@
 ---
-title: "【和歌山の厳選ホテル・温泉旅館10選】白浜温泉 ホテル川久・碧き島の宿 熊野別邸 中の島など南紀白浜・南紀勝浦・川湯の名宿を徹底比較"
+title: "和歌山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/wakayama-hotels-selection-guide/"
 hotel_name: "和歌山おすすめ温泉旅館・ホテル10選"
 prefecture: "和歌山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-18"
 ---
 
-# 【和歌山の厳選ホテル・温泉旅館10選】白浜温泉 ホテル川久・碧き島の宿 熊野別邸 中の島など南紀白浜・南紀勝浦・川湯の名宿を徹底比較
+# 和歌山おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/wakayama-hotels-selection-guide/
 - **宿泊施設・特集名**: 和歌山おすすめ温泉旅館・ホテル10選

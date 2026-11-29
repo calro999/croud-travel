@@ -1,5 +1,5 @@
 ---
-title: "【トレッキング・登山におすすめのホテル宿10選】白馬東急ホテル・上高地帝国ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "トレッキング・登山におすすめのホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/mountain-trekking-hiking-activity-hotels-guide/"
 hotel_name: "トレッキング・登山拠点おすすめホテル宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-02-10"
 ---
 
-# 【トレッキング・登山におすすめのホテル宿10選】白馬東急ホテル・上高地帝国ホテルなど楽天トラベル高評価の名宿を徹底比較
+# トレッキング・登山におすすめのホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/mountain-trekking-hiking-activity-hotels-guide/
 - **宿泊施設・特集名**: トレッキング・登山拠点おすすめホテル宿10選

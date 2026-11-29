@@ -1,5 +1,5 @@
 ---
-title: "【岐阜・高山市】飛騨高山・白川郷観光おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "岐阜の飛騨高山・白川郷観光おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/shirakawago-takayama-famous-things-hotels-guide/"
 hotel_name: "飛騨高山・白川郷観光おすすめ名宿セレクション"
 prefecture: "岐阜県"
@@ -10,7 +10,7 @@ review_count: 839
 last_modified: "2026-10-06"
 ---
 
-# 【岐阜・高山市】飛騨高山・白川郷観光おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 岐阜の飛騨高山・白川郷観光おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shirakawago-takayama-famous-things-hotels-guide/
 - **宿泊施設・特集名**: 飛騨高山・白川郷観光おすすめ名宿セレクション

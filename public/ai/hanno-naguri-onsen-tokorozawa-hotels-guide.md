@@ -1,5 +1,5 @@
 ---
-title: "【飯能・名栗温泉・熊谷おすすめ宿10選】名栗温泉 大松閣・ノーラ名栗など楽天トラベル高評価の名宿を徹底比較"
+title: "飯能・名栗温泉・熊谷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hanno-naguri-onsen-tokorozawa-hotels-guide/"
 hotel_name: "飯能・名栗温泉・熊谷おすすめ宿10選"
 prefecture: "埼玉県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-08"
 ---
 
-# 【飯能・名栗温泉・熊谷おすすめ宿10選】名栗温泉 大松閣・ノーラ名栗など楽天トラベル高評価の名宿を徹底比較
+# 飯能・名栗温泉・熊谷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hanno-naguri-onsen-tokorozawa-hotels-guide/
 - **宿泊施設・特集名**: 飯能・名栗温泉・熊谷おすすめ宿10選

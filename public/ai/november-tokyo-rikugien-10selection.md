@@ -1,5 +1,5 @@
 ---
-title: "【文京・駒込のおすすめ温泉宿・ホテル10選】ホテル椿山荘東京・東京ドームホテルなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "文京・駒込おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-tokyo-rikugien-10selection/"
 hotel_name: "文京・駒込おすすめ温泉宿10選"
 prefecture: "東京都"
@@ -10,7 +10,7 @@ review_count: 1336
 last_modified: "2026-10-22"
 ---
 
-# 【文京・駒込のおすすめ温泉宿・ホテル10選】ホテル椿山荘東京・東京ドームホテルなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 文京・駒込おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-tokyo-rikugien-10selection/
 - **宿泊施設・特集名**: 文京・駒込おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【層雲峡温泉のおすすめ温泉宿・ホテル10選】層雲峡温泉 温泉ペンション銀河・ホテル大雪 ONSEN＆CANYON RESORTなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "層雲峡温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-hokkaido-soukyo-10selection/"
 hotel_name: "層雲峡温泉おすすめ温泉宿10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 112
 last_modified: "2026-09-07"
 ---
 
-# 【層雲峡温泉のおすすめ温泉宿・ホテル10選】層雲峡温泉 温泉ペンション銀河・ホテル大雪 ONSEN＆CANYON RESORTなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 層雲峡温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-hokkaido-soukyo-10selection/
 - **宿泊施設・特集名**: 層雲峡温泉おすすめ温泉宿10選

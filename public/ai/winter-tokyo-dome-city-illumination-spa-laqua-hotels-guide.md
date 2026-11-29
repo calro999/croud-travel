@@ -1,5 +1,5 @@
 ---
-title: "【東京ドームシティ】ウィンターイルミネーション2026-2027＆都心天然温泉「スパ ラクーア」完全攻略！極上サウナと東京夜景を満喫する名門ホテル5選"
+title: "東京ドームシティのウィンターイルミネーション！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-tokyo-dome-city-illumination-spa-laqua-hotels-guide/"
 hotel_name: "東京ドームホテル・庭のホテル　東京・ホテルメトロポリタン　エドモント ほか"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.54
 last_modified: "2026-11-11"
 ---
 
-# 【東京ドームシティ】ウィンターイルミネーション2026-2027＆都心天然温泉「スパ ラクーア」完全攻略！極上サウナと東京夜景を満喫する名門ホテル5選
+# 東京ドームシティのウィンターイルミネーション！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-tokyo-dome-city-illumination-spa-laqua-hotels-guide/
 - **宿泊施設・特集名**: 東京ドームホテル・庭のホテル　東京・ホテルメトロポリタン　エドモント ほか

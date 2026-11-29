@@ -1,5 +1,5 @@
 ---
-title: "【宮島おすすめ旅館・ホテル10選】宮島潮湯温泉 錦水館・みやじまの宿 岩惣など楽天トラベル高評価の名宿を徹底比較"
+title: "宮島おすすめ旅館・ホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/miyajima-hatsukaichi-hotels-guide/"
 hotel_name: "宮島おすすめ旅館10選"
 prefecture: "広島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-09"
 ---
 
-# 【宮島おすすめ旅館・ホテル10選】宮島潮湯温泉 錦水館・みやじまの宿 岩惣など楽天トラベル高評価の名宿を徹底比較
+# 宮島おすすめ旅館・ホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/miyajima-hatsukaichi-hotels-guide/
 - **宿泊施設・特集名**: 宮島おすすめ旅館10選

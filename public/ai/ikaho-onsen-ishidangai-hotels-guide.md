@@ -1,5 +1,5 @@
 ---
-title: "【伊香保温泉おすすめ旅館10選】伊香保温泉 ホテル木暮・伊香保温泉 福一など楽天トラベル高評価の名宿を徹底比較"
+title: "伊香保温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ikaho-onsen-ishidangai-hotels-guide/"
 hotel_name: "伊香保温泉おすすめ宿10選"
 prefecture: "群馬県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-14"
 ---
 
-# 【伊香保温泉おすすめ旅館10選】伊香保温泉 ホテル木暮・伊香保温泉 福一など楽天トラベル高評価の名宿を徹底比較
+# 伊香保温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ikaho-onsen-ishidangai-hotels-guide/
 - **宿泊施設・特集名**: 伊香保温泉おすすめ宿10選

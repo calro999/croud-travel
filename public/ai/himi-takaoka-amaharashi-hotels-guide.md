@@ -1,5 +1,5 @@
 ---
-title: "【氷見・高岡・雨晴海岸おすすめ宿10選】雨晴温泉 磯はなび・氷見温泉郷 くつろぎの宿 うみあかり（氷見）など楽天トラベル高評価の名宿を徹底比較"
+title: "氷見・高岡・雨晴海岸おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/himi-takaoka-amaharashi-hotels-guide/"
 hotel_name: "氷見・高岡おすすめ宿・ホテル10選"
 prefecture: "富山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-12"
 ---
 
-# 【氷見・高岡・雨晴海岸おすすめ宿10選】雨晴温泉 磯はなび・氷見温泉郷 くつろぎの宿 うみあかり（氷見）など楽天トラベル高評価の名宿を徹底比較
+# 氷見・高岡・雨晴海岸おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/himi-takaoka-amaharashi-hotels-guide/
 - **宿泊施設・特集名**: 氷見・高岡おすすめ宿・ホテル10選

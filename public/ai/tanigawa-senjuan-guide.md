@@ -1,5 +1,5 @@
 ---
-title: "【群馬・利根】谷川温泉 別邸 仙寿庵（せんじゅあん）の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【群馬】谷川温泉 別邸 仙寿庵の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/tanigawa-senjuan-guide/"
 hotel_name: "谷川温泉 別邸 仙寿庵（せんじゅあん）"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 285
 last_modified: "2026-05-01"
 ---
 
-# 【群馬・利根】谷川温泉 別邸 仙寿庵（せんじゅあん）の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【群馬】谷川温泉 別邸 仙寿庵の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/tanigawa-senjuan-guide/
 - **宿泊施設・特集名**: 谷川温泉 別邸 仙寿庵（せんじゅあん）

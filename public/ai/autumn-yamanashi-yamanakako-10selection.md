@@ -1,5 +1,5 @@
 ---
-title: "【山中湖のおすすめ温泉宿・ホテル10選】富士マリオットホテル山中湖・全室富士山ビュー 鉄板焼き＆ワインの旬宿 夢野樹 ～山中湖～など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "山中湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-yamanashi-yamanakako-10selection/"
 hotel_name: "山中湖おすすめ温泉宿10選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 141
 last_modified: "2026-04-28"
 ---
 
-# 【山中湖のおすすめ温泉宿・ホテル10選】富士マリオットホテル山中湖・全室富士山ビュー 鉄板焼き＆ワインの旬宿 夢野樹 ～山中湖～など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 山中湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamanashi-yamanakako-10selection/
 - **宿泊施設・特集名**: 山中湖おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【石膏泉おすすめ温泉宿10選】石膏泉（カルシウム-硫酸塩泉）切り傷・火傷・肌再生の鎮静美肌名湯宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "石膏泉おすすめ温泉宿10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/gypsum-calcium-sulfate-hot-spring-hotels-guide/"
 hotel_name: "石膏泉（カルシウム-硫酸塩泉）切り傷・火傷・肌再生の鎮静美肌名湯宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-09-21"
 ---
 
-# 【石膏泉おすすめ温泉宿10選】石膏泉（カルシウム-硫酸塩泉）切り傷・火傷・肌再生の鎮静美肌名湯宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 石膏泉おすすめ温泉宿10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/gypsum-calcium-sulfate-hot-spring-hotels-guide/
 - **宿泊施設・特集名**: 石膏泉（カルシウム-硫酸塩泉）切り傷・火傷・肌再生の鎮静美肌名湯宿10選

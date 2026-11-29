@@ -1,5 +1,5 @@
 ---
-title: "【古民家一棟貸し＆分散型ホテルおすすめ10選】篠山城下町ホテルNIPPONIA・NIPPONIA HOTEL 大洲 城下町など楽天トラベル高評価の名宿を徹底比較"
+title: "古民家一棟貸し＆分散型ホテルおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kominka-machiya-nipponia-heritage-hotels-guide/"
 hotel_name: "古民家一棟貸し・町家ホテルおすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-08-24"
 ---
 
-# 【古民家一棟貸し＆分散型ホテルおすすめ10選】篠山城下町ホテルNIPPONIA・NIPPONIA HOTEL 大洲 城下町など楽天トラベル高評価の名宿を徹底比較
+# 古民家一棟貸し＆分散型ホテルおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kominka-machiya-nipponia-heritage-hotels-guide/
 - **宿泊施設・特集名**: 古民家一棟貸し・町家ホテルおすすめ10選

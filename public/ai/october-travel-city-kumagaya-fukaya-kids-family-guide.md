@@ -1,5 +1,5 @@
 ---
-title: "【熊谷・深谷（埼玉県）の子連れ旅行＆家族向けホテル厳選】熊谷天然温泉 ハナホテル籠原・アパホテル〈熊谷駅前北〉（2026年6月OPEN）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "熊谷・深谷子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kumagaya-fukaya-kids-family-guide/"
 hotel_name: "熊谷・深谷のファミリー歓迎おすすめ宿"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 613
 last_modified: "2026-04-09"
 ---
 
-# 【熊谷・深谷（埼玉県）の子連れ旅行＆家族向けホテル厳選】熊谷天然温泉 ハナホテル籠原・アパホテル〈熊谷駅前北〉（2026年6月OPEN）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 熊谷・深谷子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kumagaya-fukaya-kids-family-guide/
 - **宿泊施設・特集名**: 熊谷・深谷のファミリー歓迎おすすめ宿

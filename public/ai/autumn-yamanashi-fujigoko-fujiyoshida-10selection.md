@@ -1,5 +1,5 @@
 ---
-title: "【富士五湖・富士吉田のおすすめ温泉宿・ホテル10選】全室富士山ビュー 鉄板焼き＆ワインの旬宿 夢野樹 ～山中湖～・全室富士山＆山中湖ビュー ラコストリ山中湖など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "富士五湖・富士吉田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-yamanashi-fujigoko-fujiyoshida-10selection/"
 hotel_name: "富士五湖・富士吉田おすすめ温泉宿10選"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 164
 last_modified: "2026-05-21"
 ---
 
-# 【富士五湖・富士吉田のおすすめ温泉宿・ホテル10選】全室富士山ビュー 鉄板焼き＆ワインの旬宿 夢野樹 ～山中湖～・全室富士山＆山中湖ビュー ラコストリ山中湖など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 富士五湖・富士吉田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-yamanashi-fujigoko-fujiyoshida-10selection/
 - **宿泊施設・特集名**: 富士五湖・富士吉田おすすめ温泉宿10選

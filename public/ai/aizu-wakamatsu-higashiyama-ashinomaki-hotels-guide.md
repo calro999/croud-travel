@@ -1,5 +1,5 @@
 ---
-title: "【会津若松・東山・芦ノ牧温泉おすすめ旅館10選】会津東山温泉 向瀧・会津芦ノ牧温泉 大川荘など楽天トラベル高評価の名宿を徹底比較"
+title: "会津若松・東山・芦ノ牧温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/aizu-wakamatsu-higashiyama-ashinomaki-hotels-guide/"
 hotel_name: "会津若松・東山・芦ノ牧おすすめ宿10選"
 prefecture: "福島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-16"
 ---
 
-# 【会津若松・東山・芦ノ牧温泉おすすめ旅館10選】会津東山温泉 向瀧・会津芦ノ牧温泉 大川荘など楽天トラベル高評価の名宿を徹底比較
+# 会津若松・東山・芦ノ牧温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/aizu-wakamatsu-higashiyama-ashinomaki-hotels-guide/
 - **宿泊施設・特集名**: 会津若松・東山・芦ノ牧おすすめ宿10選

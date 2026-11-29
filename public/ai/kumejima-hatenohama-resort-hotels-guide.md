@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・島尻久米島町（はての浜・イーフビーチ・シンリ浜・ミーフガー・畳石）】久米島 はての浜＆海洋深層水リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "沖縄の久米島 はての浜＆海洋深層水リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/kumejima-hatenohama-resort-hotels-guide/"
 hotel_name: "久米島 はての浜＆海洋深層水リゾートセレクション"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 298
 last_modified: "2026-04-23"
 ---
 
-# 【沖縄・島尻久米島町（はての浜・イーフビーチ・シンリ浜・ミーフガー・畳石）】久米島 はての浜＆海洋深層水リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 沖縄の久米島 はての浜＆海洋深層水リゾートおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kumejima-hatenohama-resort-hotels-guide/
 - **宿泊施設・特集名**: 久米島 はての浜＆海洋深層水リゾートセレクション

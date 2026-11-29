@@ -1,5 +1,5 @@
 ---
-title: "【彦根・近江八幡おすすめ宿10選】彦根キャッスル リゾート＆スパ（彦根城中堀前）・ホテルニューオウミなど楽天トラベル高評価の名宿を徹底比較"
+title: "彦根・近江八幡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hikone-castle-omihachiman-hotels-guide/"
 hotel_name: "彦根・近江八幡おすすめ宿10選"
 prefecture: "滋賀県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-03-31"
 ---
 
-# 【彦根・近江八幡おすすめ宿10選】彦根キャッスル リゾート＆スパ（彦根城中堀前）・ホテルニューオウミなど楽天トラベル高評価の名宿を徹底比較
+# 彦根・近江八幡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hikone-castle-omihachiman-hotels-guide/
 - **宿泊施設・特集名**: 彦根・近江八幡おすすめ宿10選

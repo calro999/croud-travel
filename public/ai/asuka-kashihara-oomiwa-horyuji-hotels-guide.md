@@ -1,5 +1,5 @@
 ---
-title: "【飛鳥・橿原・法隆寺おすすめ宿10選】門前宿 和空 法隆寺・ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良など楽天トラベル高評価の名宿を徹底比較"
+title: "飛鳥・橿原・法隆寺おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/asuka-kashihara-oomiwa-horyuji-hotels-guide/"
 hotel_name: "飛鳥・橿原・法隆寺おすすめ宿10選"
 prefecture: "奈良県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-03"
 ---
 
-# 【飛鳥・橿原・法隆寺おすすめ宿10選】門前宿 和空 法隆寺・ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良など楽天トラベル高評価の名宿を徹底比較
+# 飛鳥・橿原・法隆寺おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/asuka-kashihara-oomiwa-horyuji-hotels-guide/
 - **宿泊施設・特集名**: 飛鳥・橿原・法隆寺おすすめ宿10選

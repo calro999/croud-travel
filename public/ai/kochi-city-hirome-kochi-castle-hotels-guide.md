@@ -1,5 +1,5 @@
 ---
-title: "【高知市街・ひろめ市場おすすめ宿10選】城西館・天然温泉 紺碧の湯 ドーミーイン高知など楽天トラベル高評価の名宿を徹底比較"
+title: "高知市街・ひろめ市場おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kochi-city-hirome-kochi-castle-hotels-guide/"
 hotel_name: "高知市街・ひろめ市場おすすめ宿10選"
 prefecture: "高知県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-13"
 ---
 
-# 【高知市街・ひろめ市場おすすめ宿10選】城西館・天然温泉 紺碧の湯 ドーミーイン高知など楽天トラベル高評価の名宿を徹底比較
+# 高知市街・ひろめ市場おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kochi-city-hirome-kochi-castle-hotels-guide/
 - **宿泊施設・特集名**: 高知市街・ひろめ市場おすすめ宿10選

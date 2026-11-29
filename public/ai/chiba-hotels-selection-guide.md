@@ -1,5 +1,5 @@
 ---
-title: "【千葉の厳選ホテル・温泉旅館10選】グランドニッコー東京ベイ 舞浜（舞浜・TDRオフィシャルホテル）・鴨川館など鴨川・勝浦・南房総白浜の名宿を徹底比較"
+title: "千葉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/chiba-hotels-selection-guide/"
 hotel_name: "千葉おすすめホテル・温泉リゾート10選"
 prefecture: "千葉県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-15"
 ---
 
-# 【千葉の厳選ホテル・温泉旅館10選】グランドニッコー東京ベイ 舞浜（舞浜・TDRオフィシャルホテル）・鴨川館など鴨川・勝浦・南房総白浜の名宿を徹底比較
+# 千葉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/chiba-hotels-selection-guide/
 - **宿泊施設・特集名**: 千葉おすすめホテル・温泉リゾート10選

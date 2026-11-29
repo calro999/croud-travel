@@ -1,5 +1,5 @@
 ---
-title: "【秋田市街おすすめ宿10選】ホテルメトロポリタン秋田・中通温泉 こまちの湯 ドーミーイン秋田など楽天トラベル高評価の名宿を徹底比較"
+title: "秋田市街おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/akita-city-kanto-kiritanpo-hotels-guide/"
 hotel_name: "秋田市街おすすめ宿10選"
 prefecture: "秋田県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-17"
 ---
 
-# 【秋田市街おすすめ宿10選】ホテルメトロポリタン秋田・中通温泉 こまちの湯 ドーミーイン秋田など楽天トラベル高評価の名宿を徹底比較
+# 秋田市街おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/akita-city-kanto-kiritanpo-hotels-guide/
 - **宿泊施設・特集名**: 秋田市街おすすめ宿10選

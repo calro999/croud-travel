@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島・指宿市】指宿温泉 砂むし風呂＆オーシャンビューおすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "鹿児島の指宿温泉 砂むし風呂＆オーシャンビューおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/ibusuki-famous-things-gourmet-hotels-guide/"
 hotel_name: "指宿温泉 砂むし風呂＆オーシャンビューおすすめ名宿セレクション"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 2482
 last_modified: "2026-08-12"
 ---
 
-# 【鹿児島・指宿市】指宿温泉 砂むし風呂＆オーシャンビューおすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 鹿児島の指宿温泉 砂むし風呂＆オーシャンビューおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ibusuki-famous-things-gourmet-hotels-guide/
 - **宿泊施設・特集名**: 指宿温泉 砂むし風呂＆オーシャンビューおすすめ名宿セレクション

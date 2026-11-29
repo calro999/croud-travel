@@ -1,5 +1,5 @@
 ---
-title: "【福島市・郡山・高湯・飯坂おすすめ宿10選】高湯温泉 旅館 玉子湯・磐梯熱海温泉 離れの宿 よもぎ埜など楽天トラベル高評価の名宿を徹底比較"
+title: "福島市・郡山・高湯・飯坂おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/koriyama-fukushima-iizaka-takayu-hotels-guide/"
 hotel_name: "福島市・郡山・高湯・飯坂おすすめ宿10選"
 prefecture: "福島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-04"
 ---
 
-# 【福島市・郡山・高湯・飯坂おすすめ宿10選】高湯温泉 旅館 玉子湯・磐梯熱海温泉 離れの宿 よもぎ埜など楽天トラベル高評価の名宿を徹底比較
+# 福島市・郡山・高湯・飯坂おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/koriyama-fukushima-iizaka-takayu-hotels-guide/
 - **宿泊施設・特集名**: 福島市・郡山・高湯・飯坂おすすめ宿10選

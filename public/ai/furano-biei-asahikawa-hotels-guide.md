@@ -1,5 +1,5 @@
 ---
-title: "【富良野・美瑛・旭川おすすめホテル10選】新富良野プリンスホテル・美瑛白金温泉 ホテルパークヒルズなど楽天トラベル高評価の名宿を徹底比較"
+title: "富良野・美瑛おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/furano-biei-asahikawa-hotels-guide/"
 hotel_name: "富良野・美瑛・旭川おすすめホテル10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 724
 last_modified: "2026-04-14"
 ---
 
-# 【富良野・美瑛・旭川おすすめホテル10選】新富良野プリンスホテル・美瑛白金温泉 ホテルパークヒルズなど楽天トラベル高評価の名宿を徹底比較
+# 富良野・美瑛おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/furano-biei-asahikawa-hotels-guide/
 - **宿泊施設・特集名**: 富良野・美瑛・旭川おすすめホテル10選

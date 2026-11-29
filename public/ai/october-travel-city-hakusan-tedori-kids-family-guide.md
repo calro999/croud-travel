@@ -1,5 +1,5 @@
 ---
-title: "【白山・手取峡谷（石川県）の子連れ旅行＆家族向けホテル厳選】満天の湯・道の宿・ホテル金沢など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "白山・手取峡谷子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-hakusan-tedori-kids-family-guide/"
 hotel_name: "白山・手取峡谷のファミリー歓迎おすすめ宿"
 prefecture: "石川県"
@@ -10,7 +10,7 @@ review_count: 627
 last_modified: "2026-04-21"
 ---
 
-# 【白山・手取峡谷（石川県）の子連れ旅行＆家族向けホテル厳選】満天の湯・道の宿・ホテル金沢など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 白山・手取峡谷子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-hakusan-tedori-kids-family-guide/
 - **宿泊施設・特集名**: 白山・手取峡谷のファミリー歓迎おすすめ宿

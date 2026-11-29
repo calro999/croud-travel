@@ -1,5 +1,5 @@
 ---
-title: "【ぬる湯温泉おすすめ宿10選】35℃〜38℃のぬる湯・不感温度温泉が自慢のおすすめ宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "ぬる湯温泉おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/tepid-bath-nuruyu-fukan-onsen-hotels-guide/"
 hotel_name: "35℃〜38℃のぬる湯・不感温度温泉が自慢のおすすめ宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.96
 last_modified: "2026-06-01"
 ---
 
-# 【ぬる湯温泉おすすめ宿10選】35℃〜38℃のぬる湯・不感温度温泉が自慢のおすすめ宿10選｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# ぬる湯温泉おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/tepid-bath-nuruyu-fukan-onsen-hotels-guide/
 - **宿泊施設・特集名**: 35℃〜38℃のぬる湯・不感温度温泉が自慢のおすすめ宿10選

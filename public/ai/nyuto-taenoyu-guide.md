@@ -1,5 +1,5 @@
 ---
-title: "【秋田・仙北市】乳頭温泉郷 妙乃湯の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【秋田】乳頭温泉郷 妙乃湯の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/nyuto-taenoyu-guide/"
 hotel_name: "乳頭温泉郷 妙乃湯"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 1977
 last_modified: "2026-09-16"
 ---
 
-# 【秋田・仙北市】乳頭温泉郷 妙乃湯の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【秋田】乳頭温泉郷 妙乃湯の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/nyuto-taenoyu-guide/
 - **宿泊施設・特集名**: 乳頭温泉郷 妙乃湯

@@ -1,5 +1,5 @@
 ---
-title: "【日田・天瀬温泉おすすめ宿10選】奥日田温泉 うめひびき・天ヶ瀬温泉 山荘 天水など楽天トラベル高評価の名宿を徹底比較"
+title: "日田・天瀬温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hita-amagase-yabakei-hotels-guide/"
 hotel_name: "日田・天瀬おすすめ宿10選"
 prefecture: "大分県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-29"
 ---
 
-# 【日田・天瀬温泉おすすめ宿10選】奥日田温泉 うめひびき・天ヶ瀬温泉 山荘 天水など楽天トラベル高評価の名宿を徹底比較
+# 日田・天瀬温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hita-amagase-yabakei-hotels-guide/
 - **宿泊施設・特集名**: 日田・天瀬おすすめ宿10選

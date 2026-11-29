@@ -1,5 +1,5 @@
 ---
-title: "【長野・諏訪湖/上諏訪】諏訪大社四社めぐり新春初詣＆御神渡り祈願完全攻略！日本最古の聖地と諏訪湖畔の自家源泉かけ流し露天・諏訪五蔵地酒を味わう名門宿5選"
+title: "長野の諏訪大社四社めぐり新春初詣！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-nagano-suwa-taisha-hatsumode-omiwatari-kamisuwa-onsen-hotels-guide/"
 hotel_name: "上諏訪温泉 しんゆ（親湯）・上諏訪温泉 浜の湯 ほか"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 2184
 last_modified: "2026-11-20"
 ---
 
-# 【長野・諏訪湖/上諏訪】諏訪大社四社めぐり新春初詣＆御神渡り祈願完全攻略！日本最古の聖地と諏訪湖畔の自家源泉かけ流し露天・諏訪五蔵地酒を味わう名門宿5選
+# 長野の諏訪大社四社めぐり新春初詣！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-nagano-suwa-taisha-hatsumode-omiwatari-kamisuwa-onsen-hotels-guide/
 - **宿泊施設・特集名**: 上諏訪温泉 しんゆ（親湯）・上諏訪温泉 浜の湯 ほか

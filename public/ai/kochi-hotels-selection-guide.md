@@ -1,5 +1,5 @@
 ---
-title: "【高知の厳選ホテル・温泉旅館10選】城西館・四万十の宿など足摺・三翠園（高知城下）・松葉川の名宿を徹底比較"
+title: "高知おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kochi-hotels-selection-guide/"
 hotel_name: "高知おすすめホテル・温泉宿10選"
 prefecture: "高知県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-24"
 ---
 
-# 【高知の厳選ホテル・温泉旅館10選】城西館・四万十の宿など足摺・三翠園（高知城下）・松葉川の名宿を徹底比較
+# 高知おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kochi-hotels-selection-guide/
 - **宿泊施設・特集名**: 高知おすすめホテル・温泉宿10選

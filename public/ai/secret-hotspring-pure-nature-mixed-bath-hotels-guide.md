@@ -1,5 +1,5 @@
 ---
-title: "【本物の秘湯・源泉かけ流しおすすめ宿10選】法師温泉 長寿館・酸ヶ湯温泉旅館など楽天トラベル高評価の名宿を徹底比較"
+title: "本物の秘湯・源泉かけ流しおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/secret-hotspring-pure-nature-mixed-bath-hotels-guide/"
 hotel_name: "秘湯・源泉かけ流し温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-03-31"
 ---
 
-# 【本物の秘湯・源泉かけ流しおすすめ宿10選】法師温泉 長寿館・酸ヶ湯温泉旅館など楽天トラベル高評価の名宿を徹底比較
+# 本物の秘湯・源泉かけ流しおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/secret-hotspring-pure-nature-mixed-bath-hotels-guide/
 - **宿泊施設・特集名**: 秘湯・源泉かけ流し温泉宿おすすめ10選

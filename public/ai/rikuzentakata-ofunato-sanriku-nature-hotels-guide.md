@@ -1,5 +1,5 @@
 ---
-title: "【岩手・大船渡市】陸前高田＆大船渡 奇跡の一本松＆三陸海鮮名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "岩手の陸前高田＆大船渡 奇跡の一本松＆三陸海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/rikuzentakata-ofunato-sanriku-nature-hotels-guide/"
 hotel_name: "陸前高田＆大船渡 奇跡の一本松＆三陸海鮮名宿セレクション"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 1179
 last_modified: "2026-06-24"
 ---
 
-# 【岩手・大船渡市】陸前高田＆大船渡 奇跡の一本松＆三陸海鮮名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 岩手の陸前高田＆大船渡 奇跡の一本松＆三陸海鮮名宿おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/rikuzentakata-ofunato-sanriku-nature-hotels-guide/
 - **宿泊施設・特集名**: 陸前高田＆大船渡 奇跡の一本松＆三陸海鮮名宿セレクション

@@ -1,5 +1,5 @@
 ---
-title: "【博多】光の街・博多2026＆福岡クリスマスアドベント完全攻略！JR博多前広場62万球の壮大イルミ・本場ヒュッテと中洲・天神の冬夜景、博多もつ鍋・水炊き・極上客室を満喫する厳選名ホテル5選"
+title: "博多の光の街・博多！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-fukuoka-hakata-christmas-advent-illumination-hotels-guide/"
 hotel_name: "都ホテル 博多・ホテル日航福岡・グランドハイアット福岡 ほか"
 prefecture: "福岡県"
@@ -9,7 +9,7 @@ rating: 4.49
 last_modified: "2026-11-20"
 ---
 
-# 【博多】光の街・博多2026＆福岡クリスマスアドベント完全攻略！JR博多前広場62万球の壮大イルミ・本場ヒュッテと中洲・天神の冬夜景、博多もつ鍋・水炊き・極上客室を満喫する厳選名ホテル5選
+# 博多の光の街・博多！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-fukuoka-hakata-christmas-advent-illumination-hotels-guide/
 - **宿泊施設・特集名**: 都ホテル 博多・ホテル日航福岡・グランドハイアット福岡 ほか

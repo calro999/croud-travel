@@ -1,5 +1,5 @@
 ---
-title: "【鹿児島県の子連れ旅行＆家族向けホテル厳選】指宿温泉 いぶすき秀水園・全室源泉かけ流し温泉付き旅館＆グランピング 美肌の湯 こしかの温泉など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "鹿児島県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-kagoshima-kids-family-guide/"
 hotel_name: "鹿児島県のファミリー歓迎おすすめ宿"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 532
 last_modified: "2026-08-22"
 ---
 
-# 【鹿児島県の子連れ旅行＆家族向けホテル厳選】指宿温泉 いぶすき秀水園・全室源泉かけ流し温泉付き旅館＆グランピング 美肌の湯 こしかの温泉など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 鹿児島県子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-kagoshima-kids-family-guide/
 - **宿泊施設・特集名**: 鹿児島県のファミリー歓迎おすすめ宿

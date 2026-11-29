@@ -1,5 +1,5 @@
 ---
-title: "【広島・廿日市】広島県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "広島の広島県おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/hiroshima-famous-oyster-okonomiyaki-sake-hotels-guide/"
 hotel_name: "広島県 おすすめ名門ホテル・温泉旅館セレクション"
 prefecture: "広島県"
@@ -10,7 +10,7 @@ review_count: 1299
 last_modified: "2026-10-15"
 ---
 
-# 【広島・廿日市】広島県 おすすめ名門ホテル・温泉旅館おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 広島の広島県おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hiroshima-famous-oyster-okonomiyaki-sake-hotels-guide/
 - **宿泊施設・特集名**: 広島県 おすすめ名門ホテル・温泉旅館セレクション

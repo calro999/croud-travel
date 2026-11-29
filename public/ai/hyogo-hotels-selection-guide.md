@@ -1,5 +1,5 @@
 ---
-title: "【兵庫の厳選ホテル・温泉旅館10選】神戸みなと温泉 蓮・有馬温泉 兵衛向陽閣など有馬・城崎・洲本（淡路島）の名宿を徹底比較"
+title: "兵庫おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hyogo-hotels-selection-guide/"
 hotel_name: "兵庫おすすめホテル・名湯旅館10選"
 prefecture: "兵庫県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-21"
 ---
 
-# 【兵庫の厳選ホテル・温泉旅館10選】神戸みなと温泉 蓮・有馬温泉 兵衛向陽閣など有馬・城崎・洲本（淡路島）の名宿を徹底比較
+# 兵庫おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hyogo-hotels-selection-guide/
 - **宿泊施設・特集名**: 兵庫おすすめホテル・名湯旅館10選

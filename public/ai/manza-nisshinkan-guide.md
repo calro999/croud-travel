@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】万座温泉 日進舘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【群馬】万座温泉 日進舘の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/manza-nisshinkan-guide/"
 hotel_name: "万座温泉 日進舘"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 2592
 last_modified: "2026-09-27"
 ---
 
-# 【群馬・吾妻】万座温泉 日進舘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【群馬】万座温泉 日進舘の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/manza-nisshinkan-guide/
 - **宿泊施設・特集名**: 万座温泉 日進舘

@@ -1,5 +1,5 @@
 ---
-title: "【天王寺・新大阪おすすめ宿10選】大阪マリオット都ホテル・コートヤード・バイ・マリオット新大阪ステーションなど楽天トラベル高評価の名宿を徹底比較"
+title: "天王寺・新大阪おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tennoji-abenoharukas-shin-osaka-hotels-guide/"
 hotel_name: "天王寺・新大阪おすすめホテル10選"
 prefecture: "大阪府"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-02"
 ---
 
-# 【天王寺・新大阪おすすめ宿10選】大阪マリオット都ホテル・コートヤード・バイ・マリオット新大阪ステーションなど楽天トラベル高評価の名宿を徹底比較
+# 天王寺・新大阪おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tennoji-abenoharukas-shin-osaka-hotels-guide/
 - **宿泊施設・特集名**: 天王寺・新大阪おすすめホテル10選

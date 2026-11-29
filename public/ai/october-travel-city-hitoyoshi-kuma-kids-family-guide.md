@@ -1,5 +1,5 @@
 ---
-title: "【人吉・球磨（熊本県）の子連れ旅行＆家族向けホテル厳選】人吉温泉 ホテル朝陽館・ホテルサン人吉など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "人吉・球磨子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-hitoyoshi-kuma-kids-family-guide/"
 hotel_name: "人吉・球磨のファミリー歓迎おすすめ宿"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 903
 last_modified: "2026-05-17"
 ---
 
-# 【人吉・球磨（熊本県）の子連れ旅行＆家族向けホテル厳選】人吉温泉 ホテル朝陽館・ホテルサン人吉など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 人吉・球磨子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-hitoyoshi-kuma-kids-family-guide/
 - **宿泊施設・特集名**: 人吉・球磨のファミリー歓迎おすすめ宿

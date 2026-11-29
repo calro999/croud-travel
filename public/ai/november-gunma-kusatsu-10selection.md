@@ -1,5 +1,5 @@
 ---
-title: "【草津温泉のおすすめ温泉宿・ホテル10選】草津温泉 ホテル一井・草津温泉 奈良屋など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "草津温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-gunma-kusatsu-10selection/"
 hotel_name: "草津温泉おすすめ温泉宿10選"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 3274
 last_modified: "2026-11-06"
 ---
 
-# 【草津温泉のおすすめ温泉宿・ホテル10選】草津温泉 ホテル一井・草津温泉 奈良屋など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 草津温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-gunma-kusatsu-10selection/
 - **宿泊施設・特集名**: 草津温泉おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【奈良の厳選ホテル・温泉旅館10選】奈良ホテル・ふふ 奈良など十津川・洞川・吉野の名宿を徹底比較"
+title: "奈良おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/nara-hotels-selection-guide/"
 hotel_name: "奈良おすすめ温泉旅館・ホテル10選"
 prefecture: "奈良県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-25"
 ---
 
-# 【奈良の厳選ホテル・温泉旅館10選】奈良ホテル・ふふ 奈良など十津川・洞川・吉野の名宿を徹底比較
+# 奈良おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nara-hotels-selection-guide/
 - **宿泊施設・特集名**: 奈良おすすめ温泉旅館・ホテル10選

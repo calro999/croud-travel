@@ -1,5 +1,5 @@
 ---
-title: "【仙台市街・秋保温泉おすすめ宿10選】伝承千年の宿 佐勘・ウェスティンホテル仙台など楽天トラベル高評価の名宿を徹底比較"
+title: "仙台市街・秋保温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/sendai-akiu-onsen-hotels-guide/"
 hotel_name: "仙台市街・秋保温泉おすすめ宿10選"
 prefecture: "宮城県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-24"
 ---
 
-# 【仙台市街・秋保温泉おすすめ宿10選】伝承千年の宿 佐勘・ウェスティンホテル仙台など楽天トラベル高評価の名宿を徹底比較
+# 仙台市街・秋保温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sendai-akiu-onsen-hotels-guide/
 - **宿泊施設・特集名**: 仙台市街・秋保温泉おすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【有馬温泉おすすめ高級旅館10選】有馬温泉 兵衛向陽閣・有馬温泉 有馬グランドホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "有馬温泉おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/arima-onsen-hotels-guide/"
 hotel_name: "有馬温泉おすすめ高級旅館10選"
 prefecture: "兵庫県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-28"
 ---
 
-# 【有馬温泉おすすめ高級旅館10選】有馬温泉 兵衛向陽閣・有馬温泉 有馬グランドホテルなど楽天トラベル高評価の名宿を徹底比較
+# 有馬温泉おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/arima-onsen-hotels-guide/
 - **宿泊施設・特集名**: 有馬温泉おすすめ高級旅館10選

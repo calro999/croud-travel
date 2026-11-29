@@ -1,5 +1,5 @@
 ---
-title: "【新幹線・主要駅直結のおすすめ高級ホテル10選】ホテル日航金沢・ホテルグランヴィア京都など楽天トラベル高評価の名宿を徹底比較"
+title: "新幹線・主要駅直結のおすすめ高級ホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shinkansen-station-direct-luxury-hotels-guide/"
 hotel_name: "駅直結・新幹線駅前ホテルおすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.92
 last_modified: "2026-04-26"
 ---
 
-# 【新幹線・主要駅直結のおすすめ高級ホテル10選】ホテル日航金沢・ホテルグランヴィア京都など楽天トラベル高評価の名宿を徹底比較
+# 新幹線・主要駅直結のおすすめ高級ホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shinkansen-station-direct-luxury-hotels-guide/
 - **宿泊施設・特集名**: 駅直結・新幹線駅前ホテルおすすめ10選

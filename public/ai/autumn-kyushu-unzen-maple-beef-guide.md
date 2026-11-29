@@ -1,5 +1,5 @@
 ---
-title: "【長崎・雲仙市】雲仙温泉 旅亭 半水盧の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【長崎】雲仙温泉 旅亭 半水盧の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/autumn-kyushu-unzen-maple-beef-guide/"
 hotel_name: "雲仙温泉 旅亭 半水盧"
 prefecture: "長崎県"
@@ -10,7 +10,7 @@ review_count: 32
 last_modified: "2026-06-03"
 ---
 
-# 【長崎・雲仙市】雲仙温泉 旅亭 半水盧の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【長崎】雲仙温泉 旅亭 半水盧の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-kyushu-unzen-maple-beef-guide/
 - **宿泊施設・特集名**: 雲仙温泉 旅亭 半水盧

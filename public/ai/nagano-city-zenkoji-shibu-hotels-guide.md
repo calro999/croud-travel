@@ -1,5 +1,5 @@
 ---
-title: "【長野市・善光寺・渋温泉おすすめ宿10選】渋温泉 歴史の宿 金具屋・善光寺宿坊 淵之坊など楽天トラベル高評価の名宿を徹底比較"
+title: "長野市・善光寺・渋温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/nagano-city-zenkoji-shibu-hotels-guide/"
 hotel_name: "長野市・善光寺・渋温泉おすすめ宿10選"
 prefecture: "長野県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-12"
 ---
 
-# 【長野市・善光寺・渋温泉おすすめ宿10選】渋温泉 歴史の宿 金具屋・善光寺宿坊 淵之坊など楽天トラベル高評価の名宿を徹底比較
+# 長野市・善光寺・渋温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nagano-city-zenkoji-shibu-hotels-guide/
 - **宿泊施設・特集名**: 長野市・善光寺・渋温泉おすすめ宿10選

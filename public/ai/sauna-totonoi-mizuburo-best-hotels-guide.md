@@ -1,5 +1,5 @@
 ---
-title: "【サウナ旅・ととのいにおすすめの極上サウナ宿10選】武雄温泉 御船山楽園ホテル・Guesthouse LAMP 野尻湖 / The Saunaなど楽天トラベル高評価の名宿を徹底比較"
+title: "サウナ旅・ととのいにおすすめの極上サウナ宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/sauna-totonoi-mizuburo-best-hotels-guide/"
 hotel_name: "サウナ旅・ととのいおすすめ宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-16"
 ---
 
-# 【サウナ旅・ととのいにおすすめの極上サウナ宿10選】武雄温泉 御船山楽園ホテル・Guesthouse LAMP 野尻湖 / The Saunaなど楽天トラベル高評価の名宿を徹底比較
+# サウナ旅・ととのいにおすすめの極上サウナ宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/sauna-totonoi-mizuburo-best-hotels-guide/
 - **宿泊施設・特集名**: サウナ旅・ととのいおすすめ宿10選

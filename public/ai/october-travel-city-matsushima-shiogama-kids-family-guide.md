@@ -1,5 +1,5 @@
 ---
-title: "【松島・塩釜（宮城県）の子連れ旅行＆家族向けホテル厳選】松島プチホテル びすとろアバロン・松島温泉 ホテル絶景の館など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "松島・塩釜子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-matsushima-shiogama-kids-family-guide/"
 hotel_name: "松島・塩釜のファミリー歓迎おすすめ宿"
 prefecture: "宮城県"
@@ -10,7 +10,7 @@ review_count: 316
 last_modified: "2026-04-27"
 ---
 
-# 【松島・塩釜（宮城県）の子連れ旅行＆家族向けホテル厳選】松島プチホテル びすとろアバロン・松島温泉 ホテル絶景の館など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 松島・塩釜子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-matsushima-shiogama-kids-family-guide/
 - **宿泊施設・特集名**: 松島・塩釜のファミリー歓迎おすすめ宿

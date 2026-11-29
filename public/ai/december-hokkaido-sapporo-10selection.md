@@ -1,5 +1,5 @@
 ---
-title: "【札幌・定山渓のおすすめ温泉宿・ホテル10選】定山渓万世閣ホテルミリオーネ・東山ニセコビレッジ・リッツ・カールトン・リザーブなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "札幌・定山渓おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-hokkaido-sapporo-10selection/"
 hotel_name: "札幌・定山渓おすすめ温泉宿10選"
 prefecture: "北海道"
@@ -10,7 +10,7 @@ review_count: 2503
 last_modified: "2026-11-20"
 ---
 
-# 【札幌・定山渓のおすすめ温泉宿・ホテル10選】定山渓万世閣ホテルミリオーネ・東山ニセコビレッジ・リッツ・カールトン・リザーブなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 札幌・定山渓おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-hokkaido-sapporo-10selection/
 - **宿泊施設・特集名**: 札幌・定山渓おすすめ温泉宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【伊東・伊豆高原のおすすめ温泉宿・ホテル10選】愛犬憩い宿 GLUCK 伊豆高原・小さなホテル 花いかだなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "伊東・伊豆高原おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-shizuka-ito-10selection/"
 hotel_name: "伊東・伊豆高原おすすめ温泉宿10選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 58
 last_modified: "2026-11-20"
 ---
 
-# 【伊東・伊豆高原のおすすめ温泉宿・ホテル10選】愛犬憩い宿 GLUCK 伊豆高原・小さなホテル 花いかだなど高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 伊東・伊豆高原おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-shizuka-ito-10selection/
 - **宿泊施設・特集名**: 伊東・伊豆高原おすすめ温泉宿10選

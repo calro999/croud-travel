@@ -1,5 +1,5 @@
 ---
-title: "【大田・石見銀山（島根県）の子連れ旅行＆家族向けホテル厳選】ツインリーブスホテル出雲 (一畑グループ)・出雲ロイヤルホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "大田・石見銀山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-oda-iwamiginzan-kids-family-guide/"
 hotel_name: "大田・石見銀山のファミリー歓迎おすすめ宿"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 3725
 last_modified: "2026-02-03"
 ---
 
-# 【大田・石見銀山（島根県）の子連れ旅行＆家族向けホテル厳選】ツインリーブスホテル出雲 (一畑グループ)・出雲ロイヤルホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 大田・石見銀山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-oda-iwamiginzan-kids-family-guide/
 - **宿泊施設・特集名**: 大田・石見銀山のファミリー歓迎おすすめ宿

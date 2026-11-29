@@ -1,5 +1,5 @@
 ---
-title: "【阿波・美馬（徳島県）の子連れ旅行＆家族向けホテル厳選】湯山荘 阿讃琴南・PAYSAGE MORIGUCHI（ペイサージュモリグチ）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "阿波・美馬子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-awa-mima-kids-family-guide/"
 hotel_name: "阿波・美馬のファミリー歓迎おすすめ宿"
 prefecture: "徳島県"
@@ -10,7 +10,7 @@ review_count: 523
 last_modified: "2026-04-20"
 ---
 
-# 【阿波・美馬（徳島県）の子連れ旅行＆家族向けホテル厳選】湯山荘 阿讃琴南・PAYSAGE MORIGUCHI（ペイサージュモリグチ）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 阿波・美馬子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-awa-mima-kids-family-guide/
 - **宿泊施設・特集名**: 阿波・美馬のファミリー歓迎おすすめ宿

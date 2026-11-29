@@ -1,5 +1,5 @@
 ---
-title: "【箕面・能勢のおすすめ温泉宿・ホテル10選】能勢温泉・山辺離宮など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "箕面・能勢おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-osaka-mino-10selection/"
 hotel_name: "箕面・能勢おすすめ温泉宿10選"
 prefecture: "大阪府"
@@ -10,7 +10,7 @@ review_count: 245
 last_modified: "2026-03-07"
 ---
 
-# 【箕面・能勢のおすすめ温泉宿・ホテル10選】能勢温泉・山辺離宮など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 箕面・能勢おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-osaka-mino-10selection/
 - **宿泊施設・特集名**: 箕面・能勢おすすめ温泉宿10選

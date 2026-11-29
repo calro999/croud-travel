@@ -1,5 +1,5 @@
 ---
-title: "【博多駅・中洲・天神おすすめホテル10選】都ホテル 博多・グランド ハイアット 福岡など楽天トラベル高評価の名宿を徹底比較"
+title: "博多駅・中洲おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hakata-nakasu-tenjin-hotels-guide/"
 hotel_name: "博多駅・中洲・天神おすすめホテル10選"
 prefecture: "福岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-23"
 ---
 
-# 【博多駅・中洲・天神おすすめホテル10選】都ホテル 博多・グランド ハイアット 福岡など楽天トラベル高評価の名宿を徹底比較
+# 博多駅・中洲おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hakata-nakasu-tenjin-hotels-guide/
 - **宿泊施設・特集名**: 博多駅・中洲・天神おすすめホテル10選

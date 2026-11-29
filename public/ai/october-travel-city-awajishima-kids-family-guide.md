@@ -1,5 +1,5 @@
 ---
-title: "【淡路島・洲本（兵庫県）の子連れ旅行＆家族向けホテル厳選】洲本温泉 ホテルニューアワジ別亭 淡路夢泉景・洲本温泉 ホテルニューアワジなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "淡路島・洲本子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-awajishima-kids-family-guide/"
 hotel_name: "淡路島・洲本のファミリー歓迎おすすめ宿"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 1572
 last_modified: "2026-11-15"
 ---
 
-# 【淡路島・洲本（兵庫県）の子連れ旅行＆家族向けホテル厳選】洲本温泉 ホテルニューアワジ別亭 淡路夢泉景・洲本温泉 ホテルニューアワジなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 淡路島・洲本子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-awajishima-kids-family-guide/
 - **宿泊施設・特集名**: 淡路島・洲本のファミリー歓迎おすすめ宿

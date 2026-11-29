@@ -1,5 +1,5 @@
 ---
-title: "【由布院温泉のおすすめ温泉宿・ホテル10選】由布院温泉 旅館光の家・由布院温泉 ゆふいんホテル秀峰館など高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）"
+title: "由布院温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/january-oita-yufuin-10selection/"
 hotel_name: "由布院温泉おすすめ温泉宿10選"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 121
 last_modified: "2026-11-20"
 ---
 
-# 【由布院温泉のおすすめ温泉宿・ホテル10選】由布院温泉 旅館光の家・由布院温泉 ゆふいんホテル秀峰館など高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）
+# 由布院温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-oita-yufuin-10selection/
 - **宿泊施設・特集名**: 由布院温泉おすすめ温泉宿10選

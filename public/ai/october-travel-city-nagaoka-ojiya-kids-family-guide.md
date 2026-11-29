@@ -1,5 +1,5 @@
 ---
-title: "【長岡・小千谷（新潟県）の子連れ旅行＆家族向けホテル厳選】越後湯沢温泉 湯沢グランドホテル・ホテルサンローラなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "長岡・小千谷子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-nagaoka-ojiya-kids-family-guide/"
 hotel_name: "長岡・小千谷のファミリー歓迎おすすめ宿"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 2438
 last_modified: "2026-03-11"
 ---
 
-# 【長岡・小千谷（新潟県）の子連れ旅行＆家族向けホテル厳選】越後湯沢温泉 湯沢グランドホテル・ホテルサンローラなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 長岡・小千谷子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-nagaoka-ojiya-kids-family-guide/
 - **宿泊施設・特集名**: 長岡・小千谷のファミリー歓迎おすすめ宿

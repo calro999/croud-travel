@@ -1,5 +1,5 @@
 ---
-title: "【高千穂おすすめ高級宿10選】高千穂 旅館 神仙・ホテル高千穂など楽天トラベル高評価の名宿を徹底比較"
+title: "高千穂おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/takachiho-gorge-amanoiwayato-hotels-guide/"
 hotel_name: "高千穂・神話の郷おすすめ宿10選"
 prefecture: "宮崎県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-02"
 ---
 
-# 【高千穂おすすめ高級宿10選】高千穂 旅館 神仙・ホテル高千穂など楽天トラベル高評価の名宿を徹底比較
+# 高千穂おすすめ高級宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/takachiho-gorge-amanoiwayato-hotels-guide/
 - **宿泊施設・特集名**: 高千穂・神話の郷おすすめ宿10選

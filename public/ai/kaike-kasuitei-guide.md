@@ -1,5 +1,5 @@
 ---
-title: "【鳥取・米子市】皆生温泉 華水亭の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【鳥取】皆生温泉 華水亭の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/kaike-kasuitei-guide/"
 hotel_name: "皆生温泉 華水亭"
 prefecture: "鳥取県"
@@ -10,7 +10,7 @@ review_count: 957
 last_modified: "2026-09-14"
 ---
 
-# 【鳥取・米子市】皆生温泉 華水亭の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【鳥取】皆生温泉 華水亭の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kaike-kasuitei-guide/
 - **宿泊施設・特集名**: 皆生温泉 華水亭

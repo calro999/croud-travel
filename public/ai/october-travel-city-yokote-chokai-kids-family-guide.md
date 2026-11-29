@@ -1,5 +1,5 @@
 ---
-title: "【横手・鳥海（秋田県）の子連れ旅行＆家族向けホテル厳選】横手温泉 ホテルプラザ迎賓・ホテルプラザアネックス横手など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "横手・鳥海子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-yokote-chokai-kids-family-guide/"
 hotel_name: "横手・鳥海のファミリー歓迎おすすめ宿"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 708
 last_modified: "2026-05-15"
 ---
 
-# 【横手・鳥海（秋田県）の子連れ旅行＆家族向けホテル厳選】横手温泉 ホテルプラザ迎賓・ホテルプラザアネックス横手など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 横手・鳥海子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-yokote-chokai-kids-family-guide/
 - **宿泊施設・特集名**: 横手・鳥海のファミリー歓迎おすすめ宿

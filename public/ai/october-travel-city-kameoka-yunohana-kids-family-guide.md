@@ -1,5 +1,5 @@
 ---
-title: "【亀岡・湯の花温泉（京都府）の子連れ旅行＆家族向けホテル厳選】旅館あづまや・京都駅 元祖駅前 松本旅館など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "亀岡・湯の花温泉子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kameoka-yunohana-kids-family-guide/"
 hotel_name: "亀岡・湯の花温泉のファミリー歓迎おすすめ宿"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 408
 last_modified: "2026-07-17"
 ---
 
-# 【亀岡・湯の花温泉（京都府）の子連れ旅行＆家族向けホテル厳選】旅館あづまや・京都駅 元祖駅前 松本旅館など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 亀岡・湯の花温泉子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kameoka-yunohana-kids-family-guide/
 - **宿泊施設・特集名**: 亀岡・湯の花温泉のファミリー歓迎おすすめ宿

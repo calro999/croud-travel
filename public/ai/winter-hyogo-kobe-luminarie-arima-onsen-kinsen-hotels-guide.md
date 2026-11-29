@@ -1,5 +1,5 @@
 ---
-title: "【兵庫・神戸/有馬温泉】「神戸ルミナリエ2027」先行対策＆冬の有馬温泉「金泉・銀泉」完全攻略！鎮魂と希望の光の彫刻と日本最古泉の濃厚赤湯、最高峰神戸牛を堪能する名門宿5選"
+title: "兵庫の神戸ルミナリエ先行対策！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/winter-hyogo-kobe-luminarie-arima-onsen-kinsen-hotels-guide/"
 hotel_name: "有馬温泉 兵衛向陽閣・有馬温泉 欽山 ほか"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 2668
 last_modified: "2026-10-19"
 ---
 
-# 【兵庫・神戸/有馬温泉】「神戸ルミナリエ2027」先行対策＆冬の有馬温泉「金泉・銀泉」完全攻略！鎮魂と希望の光の彫刻と日本最古泉の濃厚赤湯、最高峰神戸牛を堪能する名門宿5選
+# 兵庫の神戸ルミナリエ先行対策！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/winter-hyogo-kobe-luminarie-arima-onsen-kinsen-hotels-guide/
 - **宿泊施設・特集名**: 有馬温泉 兵衛向陽閣・有馬温泉 欽山 ほか

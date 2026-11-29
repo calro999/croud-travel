@@ -1,5 +1,5 @@
 ---
-title: "【インフィニティ温泉プールがあるおすすめホテル宿10選】鴨川館・神戸みなと温泉 蓮など楽天トラベル高評価の名宿を徹底比較"
+title: "インフィニティ温泉プールがあるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/heated-infinity-pool-spa-resort-hotels-guide/"
 hotel_name: "インフィニティ温泉プール・温水SPAおすすめ宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-19"
 ---
 
-# 【インフィニティ温泉プールがあるおすすめホテル宿10選】鴨川館・神戸みなと温泉 蓮など楽天トラベル高評価の名宿を徹底比較
+# インフィニティ温泉プールがあるおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/heated-infinity-pool-spa-resort-hotels-guide/
 - **宿泊施設・特集名**: インフィニティ温泉プール・温水SPAおすすめ宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【湯河原温泉・小田原おすすめ宿10選】湯河原温泉 万葉の里 白雲荘・湯河原温泉 ふきやなど楽天トラベル高評価の名宿を徹底比較"
+title: "湯河原温泉・小田原おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/yugawara-odawara-manazuru-hotels-guide/"
 hotel_name: "湯河原温泉・小田原おすすめ宿10選"
 prefecture: "神奈川県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-17"
 ---
 
-# 【湯河原温泉・小田原おすすめ宿10選】湯河原温泉 万葉の里 白雲荘・湯河原温泉 ふきやなど楽天トラベル高評価の名宿を徹底比較
+# 湯河原温泉・小田原おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yugawara-odawara-manazuru-hotels-guide/
 - **宿泊施設・特集名**: 湯河原温泉・小田原おすすめ宿10選

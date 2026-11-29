@@ -1,5 +1,5 @@
 ---
-title: "【彦根・長浜（滋賀県）の子連れ旅行＆家族向けホテル厳選】彦根キャッスル リゾート＆スパ・ベッセルイン滋賀守山駅前（守山・栗東・草津）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "彦根・長浜子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-hikone-nagahama-kids-family-guide/"
 hotel_name: "彦根・長浜のファミリー歓迎おすすめ宿"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 1405
 last_modified: "2026-06-12"
 ---
 
-# 【彦根・長浜（滋賀県）の子連れ旅行＆家族向けホテル厳選】彦根キャッスル リゾート＆スパ・ベッセルイン滋賀守山駅前（守山・栗東・草津）など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 彦根・長浜子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-hikone-nagahama-kids-family-guide/
 - **宿泊施設・特集名**: 彦根・長浜のファミリー歓迎おすすめ宿

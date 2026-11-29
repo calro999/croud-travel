@@ -1,5 +1,5 @@
 ---
-title: "【群馬・吾妻】草津温泉 草津ナウリゾートホテルの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【群馬】草津温泉の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/kusatsu-now-resort/"
 hotel_name: "草津温泉 草津ナウリゾートホテル"
 prefecture: "群馬県"
@@ -10,7 +10,7 @@ review_count: 3324
 last_modified: "2026-07-06"
 ---
 
-# 【群馬・吾妻】草津温泉 草津ナウリゾートホテルの宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【群馬】草津温泉の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/kusatsu-now-resort/
 - **宿泊施設・特集名**: 草津温泉 草津ナウリゾートホテル

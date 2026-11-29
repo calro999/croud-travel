@@ -1,5 +1,5 @@
 ---
-title: "【静岡・賀茂】全室オーシャンフロントの宿 河津温泉郷 海遊亭の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【静岡】全室オーシャンフロントの宿の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/spring-kawazu-sakura-early-bloom-onsen-guide/"
 hotel_name: "全室オーシャンフロントの宿 河津温泉郷 海遊亭"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 350
 last_modified: "2026-03-01"
 ---
 
-# 【静岡・賀茂】全室オーシャンフロントの宿 河津温泉郷 海遊亭の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【静岡】全室オーシャンフロントの宿の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/spring-kawazu-sakura-early-bloom-onsen-guide/
 - **宿泊施設・特集名**: 全室オーシャンフロントの宿 河津温泉郷 海遊亭

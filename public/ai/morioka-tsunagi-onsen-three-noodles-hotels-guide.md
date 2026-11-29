@@ -1,5 +1,5 @@
 ---
-title: "【岩手・盛岡市】盛岡駅前＆繋温泉 三大麺グルメおすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "盛岡駅前と繋温泉 三大麺グルメ！温泉と料理を満喫するおすすめ宿"
 url: "https://croud-travel.pages.dev/posts/morioka-tsunagi-onsen-three-noodles-hotels-guide/"
 hotel_name: "盛岡駅前＆繋温泉 三大麺グルメおすすめ宿セレクション"
 prefecture: "岩手県"
@@ -10,7 +10,7 @@ review_count: 537
 last_modified: "2026-09-18"
 ---
 
-# 【岩手・盛岡市】盛岡駅前＆繋温泉 三大麺グルメおすすめ宿厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 盛岡駅前と繋温泉 三大麺グルメ！温泉と料理を満喫するおすすめ宿
 
 - **URL**: https://croud-travel.pages.dev/posts/morioka-tsunagi-onsen-three-noodles-hotels-guide/
 - **宿泊施設・特集名**: 盛岡駅前＆繋温泉 三大麺グルメおすすめ宿セレクション

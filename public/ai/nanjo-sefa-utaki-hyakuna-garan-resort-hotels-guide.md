@@ -1,5 +1,5 @@
 ---
-title: "【沖縄・南城市知念・玉城（世界遺産斎場御嶽・ニライカナイ橋・知念岬公園・百名ビーチ・神の島久高島）】南城・知念 斎場御嶽＆百名ビーチ最高峰リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "沖縄の南城おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/nanjo-sefa-utaki-hyakuna-garan-resort-hotels-guide/"
 hotel_name: "南城・知念 斎場御嶽＆百名ビーチ最高峰リゾートセレクション"
 prefecture: "沖縄県"
@@ -10,7 +10,7 @@ review_count: 30
 last_modified: "2026-09-13"
 ---
 
-# 【沖縄・南城市知念・玉城（世界遺産斎場御嶽・ニライカナイ橋・知念岬公園・百名ビーチ・神の島久高島）】南城・知念 斎場御嶽＆百名ビーチ最高峰リゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 沖縄の南城おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/nanjo-sefa-utaki-hyakuna-garan-resort-hotels-guide/
 - **宿泊施設・特集名**: 南城・知念 斎場御嶽＆百名ビーチ最高峰リゾートセレクション

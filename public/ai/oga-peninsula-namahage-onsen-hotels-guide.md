@@ -1,5 +1,5 @@
 ---
-title: "【男鹿半島おすすめ宿10選】男鹿温泉 結いの宿 別邸 つばき・男鹿温泉郷 元湯雄山閣など楽天トラベル高評価の名宿を徹底比較"
+title: "男鹿半島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/oga-peninsula-namahage-onsen-hotels-guide/"
 hotel_name: "男鹿半島・男鹿温泉おすすめ宿10選"
 prefecture: "秋田県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-23"
 ---
 
-# 【男鹿半島おすすめ宿10選】男鹿温泉 結いの宿 別邸 つばき・男鹿温泉郷 元湯雄山閣など楽天トラベル高評価の名宿を徹底比較
+# 男鹿半島おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-peninsula-namahage-onsen-hotels-guide/
 - **宿泊施設・特集名**: 男鹿半島・男鹿温泉おすすめ宿10選

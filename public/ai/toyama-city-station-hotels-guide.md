@@ -1,5 +1,5 @@
 ---
-title: "【富山駅前おすすめホテル10選】ダブルツリーbyヒルトン富山・天然温泉 富山 剱の湯 御宿 野乃（総曲輪エリア） など楽天トラベル高評価の名宿を徹底比較"
+title: "富山駅前おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/toyama-city-station-hotels-guide/"
 hotel_name: "富山駅前おすすめホテル10選"
 prefecture: "富山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-25"
 ---
 
-# 【富山駅前おすすめホテル10選】ダブルツリーbyヒルトン富山・天然温泉 富山 剱の湯 御宿 野乃（総曲輪エリア） など楽天トラベル高評価の名宿を徹底比較
+# 富山駅前おすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/toyama-city-station-hotels-guide/
 - **宿泊施設・特集名**: 富山駅前おすすめホテル10選

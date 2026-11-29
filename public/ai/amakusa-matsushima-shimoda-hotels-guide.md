@@ -1,5 +1,5 @@
 ---
-title: "【天草・松島温泉おすすめ宿10選】天草 天空の船・松島温泉 海のやすらぎ ホテル竜宮など楽天トラベル高評価の名宿を徹底比較"
+title: "天草・松島温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/amakusa-matsushima-shimoda-hotels-guide/"
 hotel_name: "天草おすすめ宿10選"
 prefecture: "熊本県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-02-08"
 ---
 
-# 【天草・松島温泉おすすめ宿10選】天草 天空の船・松島温泉 海のやすらぎ ホテル竜宮など楽天トラベル高評価の名宿を徹底比較
+# 天草・松島温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/amakusa-matsushima-shimoda-hotels-guide/
 - **宿泊施設・特集名**: 天草おすすめ宿10選

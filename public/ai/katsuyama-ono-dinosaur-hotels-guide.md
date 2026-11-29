@@ -1,5 +1,5 @@
 ---
-title: "【勝山・大野おすすめホテル・旅館10選】ホテルハーヴェストスキージャム・勝山ニューホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "勝山・大野おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/katsuyama-ono-dinosaur-hotels-guide/"
 hotel_name: "勝山・大野おすすめホテル・旅館10選"
 prefecture: "福井県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-16"
 ---
 
-# 【勝山・大野おすすめホテル・旅館10選】ホテルハーヴェストスキージャム・勝山ニューホテルなど楽天トラベル高評価の名宿を徹底比較
+# 勝山・大野おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/katsuyama-ono-dinosaur-hotels-guide/
 - **宿泊施設・特集名**: 勝山・大野おすすめホテル・旅館10選

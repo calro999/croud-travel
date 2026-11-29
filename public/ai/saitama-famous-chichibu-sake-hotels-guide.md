@@ -1,5 +1,5 @@
 ---
-title: "【埼玉・秩父市】埼玉県 秩父名物グルメ＆地酒おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "埼玉の埼玉県 秩父名物グルメ＆地酒おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/saitama-famous-chichibu-sake-hotels-guide/"
 hotel_name: "埼玉県 秩父名物グルメ＆地酒おすすめ名宿セレクション"
 prefecture: "埼玉県"
@@ -10,7 +10,7 @@ review_count: 1041
 last_modified: "2026-09-10"
 ---
 
-# 【埼玉・秩父市】埼玉県 秩父名物グルメ＆地酒おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 埼玉の埼玉県 秩父名物グルメ＆地酒おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/saitama-famous-chichibu-sake-hotels-guide/
 - **宿泊施設・特集名**: 埼玉県 秩父名物グルメ＆地酒おすすめ名宿セレクション

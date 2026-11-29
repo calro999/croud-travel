@@ -1,5 +1,5 @@
 ---
-title: "【室戸・東洋町（高知県）の子連れ旅行＆家族向けホテル厳選】ゆのごう温泉 ホテル湯の杜・新安並温泉 なごみ宿 安住庵など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "室戸・東洋町子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-muroto-toyo-kids-family-guide/"
 hotel_name: "室戸・東洋町のファミリー歓迎おすすめ宿"
 prefecture: "高知県"
@@ -10,7 +10,7 @@ review_count: 1175
 last_modified: "2026-03-04"
 ---
 
-# 【室戸・東洋町（高知県）の子連れ旅行＆家族向けホテル厳選】ゆのごう温泉 ホテル湯の杜・新安並温泉 なごみ宿 安住庵など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 室戸・東洋町子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-muroto-toyo-kids-family-guide/
 - **宿泊施設・特集名**: 室戸・東洋町のファミリー歓迎おすすめ宿

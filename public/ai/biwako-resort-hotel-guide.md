@@ -1,5 +1,5 @@
 ---
-title: "【滋賀・長浜市】グランドメルキュール琵琶湖リゾート＆スパの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【滋賀】グランドメルキュール琵琶湖リゾート＆スパの宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/biwako-resort-hotel-guide/"
 hotel_name: "グランドメルキュール琵琶湖リゾート＆スパ"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 5705
 last_modified: "2026-06-10"
 ---
 
-# 【滋賀・長浜市】グランドメルキュール琵琶湖リゾート＆スパの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【滋賀】グランドメルキュール琵琶湖リゾート＆スパの宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/biwako-resort-hotel-guide/
 - **宿泊施設・特集名**: グランドメルキュール琵琶湖リゾート＆スパ

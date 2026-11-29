@@ -1,5 +1,5 @@
 ---
-title: "【南房総・館山（千葉県）の子連れ旅行＆家族向けホテル厳選】ホテルクレイドルキャビン館山【ReFa／トゥルースリーパー完備】・館山温泉 ホテル川端など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "南房総・館山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-minamiboso-tateyama-kids-family-guide/"
 hotel_name: "南房総・館山のファミリー歓迎おすすめ宿"
 prefecture: "千葉県"
@@ -10,7 +10,7 @@ review_count: 462
 last_modified: "2026-04-09"
 ---
 
-# 【南房総・館山（千葉県）の子連れ旅行＆家族向けホテル厳選】ホテルクレイドルキャビン館山【ReFa／トゥルースリーパー完備】・館山温泉 ホテル川端など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 南房総・館山子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-minamiboso-tateyama-kids-family-guide/
 - **宿泊施設・特集名**: 南房総・館山のファミリー歓迎おすすめ宿

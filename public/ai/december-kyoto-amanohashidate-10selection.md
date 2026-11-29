@@ -1,5 +1,5 @@
 ---
-title: "【天橋立・宮津のおすすめ温泉宿・ホテル10選】天橋立温泉 天橋立ホテル・玄妙庵など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）"
+title: "天橋立・宮津おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/december-kyoto-amanohashidate-10selection/"
 hotel_name: "天橋立・宮津おすすめ温泉宿10選"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 1073
 last_modified: "2026-11-20"
 ---
 
-# 【天橋立・宮津のおすすめ温泉宿・ホテル10選】天橋立温泉 天橋立ホテル・玄妙庵など高評価宿を厳選比較（12月・冬絶景＆年末年始ステイ）
+# 天橋立・宮津おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-kyoto-amanohashidate-10selection/
 - **宿泊施設・特集名**: 天橋立・宮津おすすめ温泉宿10選

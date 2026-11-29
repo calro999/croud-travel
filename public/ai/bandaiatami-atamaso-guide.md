@@ -1,5 +1,5 @@
 ---
-title: "【福島・山市】磐梯熱海温泉 熱海荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【福島】磐梯熱海温泉 熱海荘の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/bandaiatami-atamaso-guide/"
 hotel_name: "磐梯熱海温泉 熱海荘"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 3475
 last_modified: "2026-07-11"
 ---
 
-# 【福島・山市】磐梯熱海温泉 熱海荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【福島】磐梯熱海温泉 熱海荘の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/bandaiatami-atamaso-guide/
 - **宿泊施設・特集名**: 磐梯熱海温泉 熱海荘

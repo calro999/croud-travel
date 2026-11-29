@@ -1,5 +1,5 @@
 ---
-title: "【みなかみ温泉郷おすすめ宿10選】谷川温泉 別邸 仙寿庵・宝川温泉 汪泉閣など楽天トラベル高評価の名宿を徹底比較"
+title: "みなかみ温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/minakami-onsen-tanigawadake-hotels-guide/"
 hotel_name: "みなかみ温泉郷おすすめ宿10選"
 prefecture: "群馬県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-31"
 ---
 
-# 【みなかみ温泉郷おすすめ宿10選】谷川温泉 別邸 仙寿庵・宝川温泉 汪泉閣など楽天トラベル高評価の名宿を徹底比較
+# みなかみ温泉郷おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/minakami-onsen-tanigawadake-hotels-guide/
 - **宿泊施設・特集名**: みなかみ温泉郷おすすめ宿10選

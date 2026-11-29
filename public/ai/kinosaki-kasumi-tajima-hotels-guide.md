@@ -1,5 +1,5 @@
 ---
-title: "【城崎温泉・香住おすすめ宿10選】城崎温泉 西村屋本館・城崎温泉 西村屋ホテル招月庭（城崎・森林庭園）など楽天トラベル高評価の名宿を徹底比較"
+title: "城崎温泉・香住おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/kinosaki-kasumi-tajima-hotels-guide/"
 hotel_name: "城崎温泉・香住おすすめ宿10選"
 prefecture: "兵庫県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-01-11"
 ---
 
-# 【城崎温泉・香住おすすめ宿10選】城崎温泉 西村屋本館・城崎温泉 西村屋ホテル招月庭（城崎・森林庭園）など楽天トラベル高評価の名宿を徹底比較
+# 城崎温泉・香住おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/kinosaki-kasumi-tajima-hotels-guide/
 - **宿泊施設・特集名**: 城崎温泉・香住おすすめ宿10選

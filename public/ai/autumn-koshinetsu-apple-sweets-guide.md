@@ -1,5 +1,5 @@
 ---
-title: "【長野・下高井】湯田中温泉 燈火、旬遊の宿 あぶらや燈千の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【長野】湯田中温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/autumn-koshinetsu-apple-sweets-guide/"
 hotel_name: "湯田中温泉 燈火、旬遊の宿 あぶらや燈千"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 1506
 last_modified: "2026-01-22"
 ---
 
-# 【長野・下高井】湯田中温泉 燈火、旬遊の宿 あぶらや燈千の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【長野】湯田中温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-koshinetsu-apple-sweets-guide/
 - **宿泊施設・特集名**: 湯田中温泉 燈火、旬遊の宿 あぶらや燈千

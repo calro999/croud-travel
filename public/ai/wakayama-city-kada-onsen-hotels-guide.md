@@ -1,5 +1,5 @@
 ---
-title: "【和歌山市・加太おすすめ宿10選】加太淡嶋温泉 大阪屋 ひいなの湯・ダイワロイネットホテル和歌山（和歌山城前）など楽天トラベル高評価の名宿を徹底比較"
+title: "和歌山市・加太おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/wakayama-city-kada-onsen-hotels-guide/"
 hotel_name: "和歌山市・加太おすすめ宿10選"
 prefecture: "和歌山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-11"
 ---
 
-# 【和歌山市・加太おすすめ宿10選】加太淡嶋温泉 大阪屋 ひいなの湯・ダイワロイネットホテル和歌山（和歌山城前）など楽天トラベル高評価の名宿を徹底比較
+# 和歌山市・加太おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/wakayama-city-kada-onsen-hotels-guide/
 - **宿泊施設・特集名**: 和歌山市・加太おすすめ宿10選

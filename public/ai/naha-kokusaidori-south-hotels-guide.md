@@ -1,5 +1,5 @@
 ---
-title: "【那覇・国際通り・南部おすすめホテル10選】琉球温泉 瀬長島ホテル・ハイアット リージェンシー 那覇 沖縄など楽天トラベル高評価の名宿を徹底比較"
+title: "那覇・国際通りおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/naha-kokusaidori-south-hotels-guide/"
 hotel_name: "那覇・南部おすすめホテル10選"
 prefecture: "沖縄県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-08-20"
 ---
 
-# 【那覇・国際通り・南部おすすめホテル10選】琉球温泉 瀬長島ホテル・ハイアット リージェンシー 那覇 沖縄など楽天トラベル高評価の名宿を徹底比較
+# 那覇・国際通りおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/naha-kokusaidori-south-hotels-guide/
 - **宿泊施設・特集名**: 那覇・南部おすすめホテル10選

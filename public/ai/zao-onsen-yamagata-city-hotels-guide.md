@@ -1,5 +1,5 @@
 ---
-title: "【蔵王温泉・山形市おすすめ宿10選】蔵王温泉 蔵王国際ホテル・深山荘 高見屋など楽天トラベル高評価の名宿を徹底比較"
+title: "蔵王温泉・山形市おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/zao-onsen-yamagata-city-hotels-guide/"
 hotel_name: "蔵王温泉・山形市おすすめ宿10選"
 prefecture: "山形県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-26"
 ---
 
-# 【蔵王温泉・山形市おすすめ宿10選】蔵王温泉 蔵王国際ホテル・深山荘 高見屋など楽天トラベル高評価の名宿を徹底比較
+# 蔵王温泉・山形市おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/zao-onsen-yamagata-city-hotels-guide/
 - **宿泊施設・特集名**: 蔵王温泉・山形市おすすめ宿10選

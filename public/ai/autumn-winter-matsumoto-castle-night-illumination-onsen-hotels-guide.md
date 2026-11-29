@@ -1,5 +1,5 @@
 ---
-title: "【長野・松本】国宝松本城 天守ナイトイルミネーション＆晩秋の信州アルプス完全攻略！漆黒の名城を彩る光のレーザーと浅間温泉・美ヶ原温泉の名湯巡る厳選宿5選"
+title: "長野の国宝松本城 天守ナイトイルミネー！冬の夜景とグルメを満喫するおすすめ宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-winter-matsumoto-castle-night-illumination-onsen-hotels-guide/"
 hotel_name: "国宝松本城ナイトイルミネーション周辺 厳選宿5選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 4625
 last_modified: "2026-10-27"
 ---
 
-# 【長野・松本】国宝松本城 天守ナイトイルミネーション＆晩秋の信州アルプス完全攻略！漆黒の名城を彩る光のレーザーと浅間温泉・美ヶ原温泉の名湯巡る厳選宿5選
+# 長野の国宝松本城 天守ナイトイルミネー！冬の夜景とグルメを満喫するおすすめ宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-winter-matsumoto-castle-night-illumination-onsen-hotels-guide/
 - **宿泊施設・特集名**: 国宝松本城ナイトイルミネーション周辺 厳選宿5選

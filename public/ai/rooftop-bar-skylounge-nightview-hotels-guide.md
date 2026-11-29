@@ -1,5 +1,5 @@
 ---
-title: "【ルーフトップバー・夜景ラウンジが凄いおすすめホテル10選】セルリアンタワー東急ホテル・コンラッド大阪など楽天トラベル高評価の名宿を徹底比較"
+title: "ルーフトップバー・夜景ラウンジが凄いおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/rooftop-bar-skylounge-nightview-hotels-guide/"
 hotel_name: "ルーフトップバー・スカイラウンジ夜景おすすめ高級ホテル10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-05-05"
 ---
 
-# 【ルーフトップバー・夜景ラウンジが凄いおすすめホテル10選】セルリアンタワー東急ホテル・コンラッド大阪など楽天トラベル高評価の名宿を徹底比較
+# ルーフトップバー・夜景ラウンジが凄いおすすめホテル10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/rooftop-bar-skylounge-nightview-hotels-guide/
 - **宿泊施設・特集名**: ルーフトップバー・スカイラウンジ夜景おすすめ高級ホテル10選

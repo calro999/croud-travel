@@ -1,5 +1,5 @@
 ---
-title: "【富士山・御殿場・静岡市・浜名湖おすすめ宿10選】ＨＯＴＥＬ ＣＬＡＤ・日本平ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "富士山・御殿場・静岡市・浜名湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/fuji-gotemba-shizuoka-hamanako-hotels-guide/"
 hotel_name: "富士山・御殿場・浜名湖おすすめ宿10選"
 prefecture: "静岡県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-05-14"
 ---
 
-# 【富士山・御殿場・静岡市・浜名湖おすすめ宿10選】ＨＯＴＥＬ ＣＬＡＤ・日本平ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 富士山・御殿場・静岡市・浜名湖おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/fuji-gotemba-shizuoka-hamanako-hotels-guide/
 - **宿泊施設・特集名**: 富士山・御殿場・浜名湖おすすめ宿10選

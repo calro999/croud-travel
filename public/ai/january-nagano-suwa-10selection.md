@@ -1,5 +1,5 @@
 ---
-title: "【諏訪湖・上諏訪のおすすめ温泉宿・ホテル10選】上諏訪温泉 しんゆ・上諏訪温泉 湖畔の洋館 かたくらシルクホテルなど高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）"
+title: "諏訪湖・上諏訪おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/january-nagano-suwa-10selection/"
 hotel_name: "諏訪湖・上諏訪おすすめ温泉宿10選"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 2129
 last_modified: "2026-11-20"
 ---
 
-# 【諏訪湖・上諏訪のおすすめ温泉宿・ホテル10選】上諏訪温泉 しんゆ・上諏訪温泉 湖畔の洋館 かたくらシルクホテルなど高評価宿を厳選比較（1月・雪見露天＆冬の味覚旅）
+# 諏訪湖・上諏訪おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/january-nagano-suwa-10selection/
 - **宿泊施設・特集名**: 諏訪湖・上諏訪おすすめ温泉宿10選

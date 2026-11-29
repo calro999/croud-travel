@@ -1,5 +1,5 @@
 ---
-title: "【絶景足湯カフェ・足湯テラスが人気のおすすめホテル宿10選】伊豆北川温泉 お祝いの宿 吉祥CAREN・堂ヶ島温泉 堂ヶ島ニュー銀水など楽天トラベル高評価の名宿を徹底比較"
+title: "絶景足湯カフェ・足湯テラスが人気のおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ocean-footbath-cafe-bar-hotels-guide/"
 hotel_name: "絶景足湯カフェ・足湯バーおすすめホテル宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-07-21"
 ---
 
-# 【絶景足湯カフェ・足湯テラスが人気のおすすめホテル宿10選】伊豆北川温泉 お祝いの宿 吉祥CAREN・堂ヶ島温泉 堂ヶ島ニュー銀水など楽天トラベル高評価の名宿を徹底比較
+# 絶景足湯カフェ・足湯テラスが人気のおすすめホテル宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ocean-footbath-cafe-bar-hotels-guide/
 - **宿泊施設・特集名**: 絶景足湯カフェ・足湯バーおすすめホテル宿10選

@@ -1,5 +1,5 @@
 ---
-title: "【浅草・上野・スカイツリーおすすめ宿10選】浅草ビューホテル アネックス 六区・ＴＨＥ ＧＡＴＥ ＨＯＴＥＬ など楽天トラベル高評価の名宿を徹底比較"
+title: "浅草・上野・スカイツリーおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/asakusa-skytree-ueno-hotels-guide/"
 hotel_name: "浅草・上野・スカイツリーおすすめ宿10選"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-27"
 ---
 
-# 【浅草・上野・スカイツリーおすすめ宿10選】浅草ビューホテル アネックス 六区・ＴＨＥ ＧＡＴＥ ＨＯＴＥＬ など楽天トラベル高評価の名宿を徹底比較
+# 浅草・上野・スカイツリーおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/asakusa-skytree-ueno-hotels-guide/
 - **宿泊施設・特集名**: 浅草・上野・スカイツリーおすすめ宿10選

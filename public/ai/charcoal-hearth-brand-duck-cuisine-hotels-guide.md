@@ -1,5 +1,5 @@
 ---
-title: "【鴨料理・鴨鍋が美味しいおすすめ温泉宿10選】料理旅館 きぐすりや・法師温泉 長寿館など楽天トラベル高評価の名宿を徹底比較"
+title: "鴨料理・鴨鍋が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/charcoal-hearth-brand-duck-cuisine-hotels-guide/"
 hotel_name: "京鴨・上州合鴨・日光鴨囲炉裏炭火料理おすすめ宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-04-12"
 ---
 
-# 【鴨料理・鴨鍋が美味しいおすすめ温泉宿10選】料理旅館 きぐすりや・法師温泉 長寿館など楽天トラベル高評価の名宿を徹底比較
+# 鴨料理・鴨鍋が美味しいおすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/charcoal-hearth-brand-duck-cuisine-hotels-guide/
 - **宿泊施設・特集名**: 京鴨・上州合鴨・日光鴨囲炉裏炭火料理おすすめ宿10選

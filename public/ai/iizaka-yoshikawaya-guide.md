@@ -1,5 +1,5 @@
 ---
-title: "【福島・福島市】奥飯坂 穴原温泉 匠のこころ 吉川屋の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【福島】奥飯坂の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/iizaka-yoshikawaya-guide/"
 hotel_name: "奥飯坂 穴原温泉 匠のこころ 吉川屋"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 1828
 last_modified: "2026-02-09"
 ---
 
-# 【福島・福島市】奥飯坂 穴原温泉 匠のこころ 吉川屋の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【福島】奥飯坂の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/iizaka-yoshikawaya-guide/
 - **宿泊施設・特集名**: 奥飯坂 穴原温泉 匠のこころ 吉川屋

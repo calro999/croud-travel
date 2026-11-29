@@ -1,5 +1,5 @@
 ---
-title: "【歴史あるクラシックホテルおすすめ10選】日光金谷ホテル・富士屋ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "歴史あるクラシックホテルおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/historic-classic-cultural-heritage-hotels-guide/"
 hotel_name: "クラシックホテル＆文化財宿おすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.91
 last_modified: "2026-08-10"
 ---
 
-# 【歴史あるクラシックホテルおすすめ10選】日光金谷ホテル・富士屋ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 歴史あるクラシックホテルおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/historic-classic-cultural-heritage-hotels-guide/
 - **宿泊施設・特集名**: クラシックホテル＆文化財宿おすすめ10選

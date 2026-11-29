@@ -1,5 +1,5 @@
 ---
-title: "【倉敷美観地区のおすすめ温泉宿・ホテル10選】倉敷アイビースクエア・あぶと倉敷館など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "倉敷美観地区おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-okayama-kurashiki-10selection/"
 hotel_name: "倉敷美観地区おすすめ温泉宿10選"
 prefecture: "岡山県"
@@ -10,7 +10,7 @@ review_count: 2690
 last_modified: "2026-09-04"
 ---
 
-# 【倉敷美観地区のおすすめ温泉宿・ホテル10選】倉敷アイビースクエア・あぶと倉敷館など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 倉敷美観地区おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-okayama-kurashiki-10selection/
 - **宿泊施設・特集名**: 倉敷美観地区おすすめ温泉宿10選

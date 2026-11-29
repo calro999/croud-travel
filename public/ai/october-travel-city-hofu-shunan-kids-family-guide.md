@@ -1,5 +1,5 @@
 ---
-title: "【防府・周南（山口県）の子連れ旅行＆家族向けホテル厳選】油谷湾温泉 ホテル楊貴館・萩温泉郷 日本海を一望する絶景の宿 萩観光ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "防府・周南子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-hofu-shunan-kids-family-guide/"
 hotel_name: "防府・周南のファミリー歓迎おすすめ宿"
 prefecture: "山口県"
@@ -10,7 +10,7 @@ review_count: 1231
 last_modified: "2026-04-20"
 ---
 
-# 【防府・周南（山口県）の子連れ旅行＆家族向けホテル厳選】油谷湾温泉 ホテル楊貴館・萩温泉郷 日本海を一望する絶景の宿 萩観光ホテルなど赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 防府・周南子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-hofu-shunan-kids-family-guide/
 - **宿泊施設・特集名**: 防府・周南のファミリー歓迎おすすめ宿

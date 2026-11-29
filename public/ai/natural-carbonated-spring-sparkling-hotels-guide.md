@@ -1,5 +1,5 @@
 ---
-title: "【天然炭酸泉・泡付きラムネ温泉宿おすすめ10選】長湯温泉 大丸旅館・白骨温泉 小梨の湯 笹屋など楽天トラベル高評価の名宿を徹底比較"
+title: "天然炭酸泉・泡付きラムネ温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/natural-carbonated-spring-sparkling-hotels-guide/"
 hotel_name: "天然炭酸泉・高濃度ラムネ温泉（泡付きぬる湯）おすすめ宿10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.98
 last_modified: "2026-01-15"
 ---
 
-# 【天然炭酸泉・泡付きラムネ温泉宿おすすめ10選】長湯温泉 大丸旅館・白骨温泉 小梨の湯 笹屋など楽天トラベル高評価の名宿を徹底比較
+# 天然炭酸泉・泡付きラムネ温泉宿おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/natural-carbonated-spring-sparkling-hotels-guide/
 - **宿泊施設・特集名**: 天然炭酸泉・高濃度ラムネ温泉（泡付きぬる湯）おすすめ宿10選

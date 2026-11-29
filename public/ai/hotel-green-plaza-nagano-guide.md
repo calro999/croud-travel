@@ -1,5 +1,5 @@
 ---
-title: "【長野・北安曇】ホテルグリーンプラザ長野・白馬（長野県）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【長野】ホテルグリーンプラザ長野・白馬の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/hotel-green-plaza-nagano-guide/"
 hotel_name: "ホテルグリーンプラザ長野・白馬（長野県）"
 prefecture: "長野県"
@@ -10,7 +10,7 @@ review_count: 73
 last_modified: "2026-06-17"
 ---
 
-# 【長野・北安曇】ホテルグリーンプラザ長野・白馬（長野県）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【長野】ホテルグリーンプラザ長野・白馬の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-green-plaza-nagano-guide/
 - **宿泊施設・特集名**: ホテルグリーンプラザ長野・白馬（長野県）

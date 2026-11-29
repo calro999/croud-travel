@@ -1,5 +1,5 @@
 ---
-title: "【新潟・村上市】瀬波温泉＆村上 夕日絶景＆鮭・村上牛名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "新潟の瀬波温泉＆村上 夕日絶景＆鮭おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/senami-onsen-murakami-sunset-salmon-hotels-guide/"
 hotel_name: "瀬波温泉＆村上 夕日絶景＆鮭・村上牛名宿セレクション"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 1868
 last_modified: "2026-04-11"
 ---
 
-# 【新潟・村上市】瀬波温泉＆村上 夕日絶景＆鮭・村上牛名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 新潟の瀬波温泉＆村上 夕日絶景＆鮭おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/senami-onsen-murakami-sunset-salmon-hotels-guide/
 - **宿泊施設・特集名**: 瀬波温泉＆村上 夕日絶景＆鮭・村上牛名宿セレクション

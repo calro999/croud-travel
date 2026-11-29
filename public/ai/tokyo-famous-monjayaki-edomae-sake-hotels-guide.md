@@ -1,5 +1,5 @@
 ---
-title: "【東京・千代田区】東京都 最高峰ラグジュアリー＆スパホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "東京の東京都 最高峰ラグジュアリー＆スパホテルおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/tokyo-famous-monjayaki-edomae-sake-hotels-guide/"
 hotel_name: "東京都 最高峰ラグジュアリー＆スパホテルセレクション"
 prefecture: "東京都"
@@ -10,7 +10,7 @@ review_count: 2870
 last_modified: "2026-06-21"
 ---
 
-# 【東京・千代田区】東京都 最高峰ラグジュアリー＆スパホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 東京の東京都 最高峰ラグジュアリー＆スパホテルおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tokyo-famous-monjayaki-edomae-sake-hotels-guide/
 - **宿泊施設・特集名**: 東京都 最高峰ラグジュアリー＆スパホテルセレクション

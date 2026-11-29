@@ -1,5 +1,5 @@
 ---
-title: "【熱海温泉のおすすめ温泉宿・ホテル10選】熱海温泉 熱海後楽園ホテル・熱海温泉 秀花園湯の花膳など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "熱海温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-shizuoka-atami-10selection/"
 hotel_name: "熱海温泉おすすめ温泉宿10選"
 prefecture: "静岡県"
@@ -10,7 +10,7 @@ review_count: 3173
 last_modified: "2026-05-17"
 ---
 
-# 【熱海温泉のおすすめ温泉宿・ホテル10選】熱海温泉 熱海後楽園ホテル・熱海温泉 秀花園湯の花膳など高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 熱海温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-shizuoka-atami-10selection/
 - **宿泊施設・特集名**: 熱海温泉おすすめ温泉宿10選

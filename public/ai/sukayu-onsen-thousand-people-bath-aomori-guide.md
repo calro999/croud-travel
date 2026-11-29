@@ -1,5 +1,5 @@
 ---
-title: "【酸ヶ湯温泉旅館（青森 八甲田）】千人風呂の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【酸ヶ湯温泉旅館（青森 八甲田）】千人風呂の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/sukayu-onsen-thousand-people-bath-aomori-guide/"
 hotel_name: "酸ヶ湯温泉旅館"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 1560
 last_modified: "2026-05-12"
 ---
 
-# 【酸ヶ湯温泉旅館（青森 八甲田）】千人風呂の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【酸ヶ湯温泉旅館（青森 八甲田）】千人風呂の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/sukayu-onsen-thousand-people-bath-aomori-guide/
 - **宿泊施設・特集名**: 酸ヶ湯温泉旅館

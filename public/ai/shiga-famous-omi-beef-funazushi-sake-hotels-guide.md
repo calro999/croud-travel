@@ -1,5 +1,5 @@
 ---
-title: "【滋賀・大津市】滋賀県 近江牛＆おごと温泉おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "滋賀の滋賀県 近江牛＆おごと温泉おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/shiga-famous-omi-beef-funazushi-sake-hotels-guide/"
 hotel_name: "滋賀県 近江牛＆おごと温泉おすすめ名宿セレクション"
 prefecture: "滋賀県"
@@ -10,7 +10,7 @@ review_count: 695
 last_modified: "2026-09-12"
 ---
 
-# 【滋賀・大津市】滋賀県 近江牛＆おごと温泉おすすめ名宿おすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 滋賀の滋賀県 近江牛＆おごと温泉おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shiga-famous-omi-beef-funazushi-sake-hotels-guide/
 - **宿泊施設・特集名**: 滋賀県 近江牛＆おごと温泉おすすめ名宿セレクション

@@ -1,5 +1,5 @@
 ---
-title: "【くじゅう・竹田（大分県）の子連れ旅行＆家族向けホテル厳選】竹田まちホテル・久住温泉 フリューゲル久住 輝く星の大地など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "くじゅう・竹田子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kuju-taketa-kids-family-guide/"
 hotel_name: "くじゅう・竹田のファミリー歓迎おすすめ宿"
 prefecture: "大分県"
@@ -10,7 +10,7 @@ review_count: 10
 last_modified: "2026-07-13"
 ---
 
-# 【くじゅう・竹田（大分県）の子連れ旅行＆家族向けホテル厳選】竹田まちホテル・久住温泉 フリューゲル久住 輝く星の大地など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# くじゅう・竹田子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kuju-taketa-kids-family-guide/
 - **宿泊施設・特集名**: くじゅう・竹田のファミリー歓迎おすすめ宿

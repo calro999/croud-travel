@@ -1,5 +1,5 @@
 ---
-title: "【飛騨高山おすすめ高級旅館10選】飛騨高山 本陣平野屋 花兆庵・飛騨亭 花扇など楽天トラベル高評価の名宿を徹底比較"
+title: "飛騨高山おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/hida-takayama-old-town-hotels-guide/"
 hotel_name: "飛騨高山おすすめ宿10選"
 prefecture: "岐阜県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-07"
 ---
 
-# 【飛騨高山おすすめ高級旅館10選】飛騨高山 本陣平野屋 花兆庵・飛騨亭 花扇など楽天トラベル高評価の名宿を徹底比較
+# 飛騨高山おすすめ高級旅館10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hida-takayama-old-town-hotels-guide/
 - **宿泊施設・特集名**: 飛騨高山おすすめ宿10選

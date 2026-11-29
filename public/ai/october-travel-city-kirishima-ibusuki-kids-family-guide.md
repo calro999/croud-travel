@@ -1,5 +1,5 @@
 ---
-title: "【霧島・指宿（鹿児島県）の子連れ旅行＆家族向けホテル厳選】指宿温泉 指宿ロイヤルホテル ～すべての女性へ美と健康を楽しむホテル～・指宿温泉 こらんの湯 錦江楼など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "霧島・指宿子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-kirishima-ibusuki-kids-family-guide/"
 hotel_name: "霧島・指宿のファミリー歓迎おすすめ宿"
 prefecture: "鹿児島県"
@@ -10,7 +10,7 @@ review_count: 1614
 last_modified: "2026-01-27"
 ---
 
-# 【霧島・指宿（鹿児島県）の子連れ旅行＆家族向けホテル厳選】指宿温泉 指宿ロイヤルホテル ～すべての女性へ美と健康を楽しむホテル～・指宿温泉 こらんの湯 錦江楼など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 霧島・指宿子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-kirishima-ibusuki-kids-family-guide/
 - **宿泊施設・特集名**: 霧島・指宿のファミリー歓迎おすすめ宿

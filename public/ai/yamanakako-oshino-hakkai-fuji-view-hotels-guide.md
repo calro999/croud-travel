@@ -1,5 +1,5 @@
 ---
-title: "【山梨・南都留】山中湖・忍野八海 富士山ビューリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "山梨の山中湖おすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/yamanakako-oshino-hakkai-fuji-view-hotels-guide/"
 hotel_name: "山中湖・忍野八海 富士山ビューリゾートセレクション"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 1472
 last_modified: "2026-02-18"
 ---
 
-# 【山梨・南都留】山中湖・忍野八海 富士山ビューリゾートおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 山梨の山中湖おすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/yamanakako-oshino-hakkai-fuji-view-hotels-guide/
 - **宿泊施設・特集名**: 山中湖・忍野八海 富士山ビューリゾートセレクション

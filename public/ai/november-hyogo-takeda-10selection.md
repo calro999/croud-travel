@@ -1,5 +1,5 @@
 ---
-title: "【朝来・竹田城跡のおすすめ温泉宿・ホテル10選】竹田城 城下町 ホテルEN（えん）・山東カントリークラブ CREST ASAGOなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "朝来・竹田城跡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-hyogo-takeda-10selection/"
 hotel_name: "朝来・竹田城跡おすすめ温泉宿10選"
 prefecture: "兵庫県"
@@ -10,7 +10,7 @@ review_count: 218
 last_modified: "2026-10-31"
 ---
 
-# 【朝来・竹田城跡のおすすめ温泉宿・ホテル10選】竹田城 城下町 ホテルEN（えん）・山東カントリークラブ CREST ASAGOなど高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 朝来・竹田城跡おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-hyogo-takeda-10selection/
 - **宿泊施設・特集名**: 朝来・竹田城跡おすすめ温泉宿10選

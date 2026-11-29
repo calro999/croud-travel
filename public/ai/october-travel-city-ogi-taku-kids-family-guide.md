@@ -1,5 +1,5 @@
 ---
-title: "【小城・多久（佐賀県）の子連れ旅行＆家族向けホテル厳選】ガーデンテラス佐賀ホテル＆リゾート・ホテルニューオータニ佐賀など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "小城・多久子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-ogi-taku-kids-family-guide/"
 hotel_name: "小城・多久のファミリー歓迎おすすめ宿"
 prefecture: "佐賀県"
@@ -10,7 +10,7 @@ review_count: 387
 last_modified: "2026-03-04"
 ---
 
-# 【小城・多久（佐賀県）の子連れ旅行＆家族向けホテル厳選】ガーデンテラス佐賀ホテル＆リゾート・ホテルニューオータニ佐賀など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 小城・多久子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-ogi-taku-kids-family-guide/
 - **宿泊施設・特集名**: 小城・多久のファミリー歓迎おすすめ宿

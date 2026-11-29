@@ -1,5 +1,5 @@
 ---
-title: "【東京の厳選ホテル・温泉旅館10選】東京ステーションホテル・パレスホテル東京など奥多摩・豊洲・有明の名宿を徹底比較"
+title: "東京おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/tokyo-hotels-selection-guide/"
 hotel_name: "東京おすすめ高級ホテル・旅館10選"
 prefecture: "東京都"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-10"
 ---
 
-# 【東京の厳選ホテル・温泉旅館10選】東京ステーションホテル・パレスホテル東京など奥多摩・豊洲・有明の名宿を徹底比較
+# 東京おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/tokyo-hotels-selection-guide/
 - **宿泊施設・特集名**: 東京おすすめ高級ホテル・旅館10選

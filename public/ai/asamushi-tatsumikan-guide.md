@@ -1,5 +1,5 @@
 ---
-title: "【青森・青森市】浅虫温泉 辰巳館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【青森】浅虫温泉 辰巳館の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/asamushi-tatsumikan-guide/"
 hotel_name: "浅虫温泉 辰巳館"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 659
 last_modified: "2026-03-11"
 ---
 
-# 【青森・青森市】浅虫温泉 辰巳館の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【青森】浅虫温泉 辰巳館の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/asamushi-tatsumikan-guide/
 - **宿泊施設・特集名**: 浅虫温泉 辰巳館

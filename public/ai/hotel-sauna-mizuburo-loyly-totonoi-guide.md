@@ -1,5 +1,5 @@
 ---
-title: "【全国厳選】本格サウナ＆水風呂完備 ととのうホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較"
+title: "全国厳選の本格サウナ＆水風呂完備 ととのうホテルおすすめ宿！温泉と客室を楽しむ厳選プラン"
 url: "https://croud-travel.pages.dev/posts/hotel-sauna-mizuburo-loyly-totonoi-guide/"
 hotel_name: "本格サウナ＆水風呂完備 ととのうホテルセレクション"
 prefecture: "京都府"
@@ -10,7 +10,7 @@ review_count: 5092
 last_modified: "2026-02-10"
 ---
 
-# 【全国厳選】本格サウナ＆水風呂完備 ととのうホテルおすすめ厳選ガイド｜人気宿の温泉・客室・料理・料金徹底比較
+# 全国厳選の本格サウナ＆水風呂完備 ととのうホテルおすすめ宿！温泉と客室を楽しむ厳選プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/hotel-sauna-mizuburo-loyly-totonoi-guide/
 - **宿泊施設・特集名**: 本格サウナ＆水風呂完備 ととのうホテルセレクション

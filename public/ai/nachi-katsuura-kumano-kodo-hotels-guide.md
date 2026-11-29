@@ -1,5 +1,5 @@
 ---
-title: "【那智勝浦おすすめ宿10選】那智勝浦・熊野古道おすすめ宿特集｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "那智勝浦おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/nachi-katsuura-kumano-kodo-hotels-guide/"
 hotel_name: "那智勝浦・熊野古道おすすめ宿特集"
 prefecture: "和歌山県"
@@ -9,7 +9,7 @@ rating: 4.15
 last_modified: "2026-10-18"
 ---
 
-# 【那智勝浦おすすめ宿10選】那智勝浦・熊野古道おすすめ宿特集｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 那智勝浦おすすめ宿10選！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/nachi-katsuura-kumano-kodo-hotels-guide/
 - **宿泊施設・特集名**: 那智勝浦・熊野古道おすすめ宿特集

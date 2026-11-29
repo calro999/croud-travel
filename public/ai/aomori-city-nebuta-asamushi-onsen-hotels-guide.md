@@ -1,5 +1,5 @@
 ---
-title: "【青森市街・浅虫温泉おすすめ宿10選】浅虫温泉 南部屋・海扇閣・割烹旅館 さつきなど楽天トラベル高評価の名宿を徹底比較"
+title: "青森市街・浅虫温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/aomori-city-nebuta-asamushi-onsen-hotels-guide/"
 hotel_name: "青森市街・浅虫温泉おすすめ宿10選"
 prefecture: "青森県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-07-29"
 ---
 
-# 【青森市街・浅虫温泉おすすめ宿10選】浅虫温泉 南部屋・海扇閣・割烹旅館 さつきなど楽天トラベル高評価の名宿を徹底比較
+# 青森市街・浅虫温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/aomori-city-nebuta-asamushi-onsen-hotels-guide/
 - **宿泊施設・特集名**: 青森市街・浅虫温泉おすすめ宿10選

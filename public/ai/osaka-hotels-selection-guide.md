@@ -1,5 +1,5 @@
 ---
-title: "【大阪の厳選ホテル・温泉旅館10選】大阪マリオット都ホテル・インターコンチネンタルホテル大阪 by IHGなど犬鳴山・伏尾・箕面の名宿を徹底比較"
+title: "大阪おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/osaka-hotels-selection-guide/"
 hotel_name: "大阪おすすめ高級ホテル・旅館10選"
 prefecture: "大阪府"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-06-03"
 ---
 
-# 【大阪の厳選ホテル・温泉旅館10選】大阪マリオット都ホテル・インターコンチネンタルホテル大阪 by IHGなど犬鳴山・伏尾・箕面の名宿を徹底比較
+# 大阪おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/osaka-hotels-selection-guide/
 - **宿泊施設・特集名**: 大阪おすすめ高級ホテル・旅館10選

@@ -1,5 +1,5 @@
 ---
-title: "【棚湯・段々畑露天風呂が凄いおすすめ宿10選】別府温泉 杉乃井ホテル・会津芦ノ牧温泉 大川荘など楽天トラベル高評価の名宿を徹底比較"
+title: "棚湯・段々畑露天風呂が凄いおすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/terraced-infinity-tanayu-onsen-hotels-guide/"
 hotel_name: "棚湯・段々畑露天風呂おすすめ温泉宿10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-05"
 ---
 
-# 【棚湯・段々畑露天風呂が凄いおすすめ宿10選】別府温泉 杉乃井ホテル・会津芦ノ牧温泉 大川荘など楽天トラベル高評価の名宿を徹底比較
+# 棚湯・段々畑露天風呂が凄いおすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/terraced-infinity-tanayu-onsen-hotels-guide/
 - **宿泊施設・特集名**: 棚湯・段々畑露天風呂おすすめ温泉宿10選

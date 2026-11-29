@@ -1,5 +1,5 @@
 ---
-title: "【西条・新居浜（愛媛県）の子連れ旅行＆家族向けホテル厳選】HOTEL AZ 愛媛松山西店・レフ松山市駅 by ベッセルホテルズ｜REF松山市駅｜サウナ付大浴場など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース"
+title: "西条・新居浜子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース"
 url: "https://croud-travel.pages.dev/posts/october-travel-city-saijo-niihama-kids-family-guide/"
 hotel_name: "西条・新居浜のファミリー歓迎おすすめ宿"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 321
 last_modified: "2026-04-20"
 ---
 
-# 【西条・新居浜（愛媛県）の子連れ旅行＆家族向けホテル厳選】HOTEL AZ 愛媛松山西店・レフ松山市駅 by ベッセルホテルズ｜REF松山市駅｜サウナ付大浴場など赤ちゃん・小学生歓迎宿と2026秋冬モデルコース
+# 西条・新居浜子連れ家族旅行！赤ちゃん・小学生歓迎の温泉宿＆モデルコース
 
 - **URL**: https://croud-travel.pages.dev/posts/october-travel-city-saijo-niihama-kids-family-guide/
 - **宿泊施設・特集名**: 西条・新居浜のファミリー歓迎おすすめ宿

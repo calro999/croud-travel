@@ -1,5 +1,5 @@
 ---
-title: "【黒川温泉・南小国のおすすめ温泉宿・ホテル10選】黒川温泉 やまびこ旅館・白川温泉 華匠庵など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）"
+title: "黒川温泉・南小国おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/november-kumamoto-kurokawa-10selection/"
 hotel_name: "黒川温泉・南小国おすすめ温泉宿10選"
 prefecture: "熊本県"
@@ -10,7 +10,7 @@ review_count: 365
 last_modified: "2026-10-28"
 ---
 
-# 【黒川温泉・南小国のおすすめ温泉宿・ホテル10選】黒川温泉 やまびこ旅館・白川温泉 華匠庵など高評価宿を厳選比較（11月・錦秋の紅葉露天＆旬味覚）
+# 黒川温泉・南小国おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/november-kumamoto-kurokawa-10selection/
 - **宿泊施設・特集名**: 黒川温泉・南小国おすすめ温泉宿10選

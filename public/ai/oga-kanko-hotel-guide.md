@@ -1,5 +1,5 @@
 ---
-title: "【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿観光ホテルの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【秋田】男鹿温泉の宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/oga-kanko-hotel-guide/"
 hotel_name: "男鹿温泉 湯けむりリゾート 男鹿観光ホテル"
 prefecture: "秋田県"
@@ -10,7 +10,7 @@ review_count: 632
 last_modified: "2026-03-27"
 ---
 
-# 【秋田・男鹿市】男鹿温泉 湯けむりリゾート 男鹿観光ホテルの口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【秋田】男鹿温泉の宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/oga-kanko-hotel-guide/
 - **宿泊施設・特集名**: 男鹿温泉 湯けむりリゾート 男鹿観光ホテル

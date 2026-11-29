@@ -1,5 +1,5 @@
 ---
-title: "【高野山宿坊・龍神温泉おすすめ宿10選】宿坊 不動院・一乗院など楽天トラベル高評価の名宿を徹底比較"
+title: "高野山宿坊・龍神温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/koyasan-shukubo-ryujin-onsen-hotels-guide/"
 hotel_name: "高野山宿坊・龍神温泉おすすめ宿10選"
 prefecture: "和歌山県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-11"
 ---
 
-# 【高野山宿坊・龍神温泉おすすめ宿10選】宿坊 不動院・一乗院など楽天トラベル高評価の名宿を徹底比較
+# 高野山宿坊・龍神温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/koyasan-shukubo-ryujin-onsen-hotels-guide/
 - **宿泊施設・特集名**: 高野山宿坊・龍神温泉おすすめ宿10選

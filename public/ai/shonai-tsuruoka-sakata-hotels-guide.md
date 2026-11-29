@@ -1,5 +1,5 @@
 ---
-title: "【庄内・鶴岡・酒田おすすめ宿10選】SHONAI HOTEL SUIDEN TERRASSE・温海温泉 萬国屋など楽天トラベル高評価の名宿を徹底比較"
+title: "庄内・鶴岡・酒田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/shonai-tsuruoka-sakata-hotels-guide/"
 hotel_name: "庄内・鶴岡・酒田おすすめ宿10選"
 prefecture: "山形県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-10-10"
 ---
 
-# 【庄内・鶴岡・酒田おすすめ宿10選】SHONAI HOTEL SUIDEN TERRASSE・温海温泉 萬国屋など楽天トラベル高評価の名宿を徹底比較
+# 庄内・鶴岡・酒田おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/shonai-tsuruoka-sakata-hotels-guide/
 - **宿泊施設・特集名**: 庄内・鶴岡・酒田おすすめ宿10選

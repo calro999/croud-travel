@@ -1,5 +1,5 @@
 ---
-title: "【今治・しまなみ海道のおすすめ温泉宿・ホテル10選】GLAMPROOKしまなみ（グランルーク）・料理旅館せとなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）"
+title: "今治・しまなみ海道おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/autumn-ehime-imabari-10selection/"
 hotel_name: "今治・しまなみ海道おすすめ温泉宿10選"
 prefecture: "愛媛県"
@@ -10,7 +10,7 @@ review_count: 332
 last_modified: "2026-01-20"
 ---
 
-# 【今治・しまなみ海道のおすすめ温泉宿・ホテル10選】GLAMPROOKしまなみ（グランルーク）・料理旅館せとなど高評価宿を厳選比較（2026秋〜初冬・紅葉＆名湯特集）
+# 今治・しまなみ海道おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-ehime-imabari-10selection/
 - **宿泊施設・特集名**: 今治・しまなみ海道おすすめ温泉宿10選

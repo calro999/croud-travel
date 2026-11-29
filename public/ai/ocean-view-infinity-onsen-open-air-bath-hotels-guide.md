@@ -1,5 +1,5 @@
 ---
-title: "【絶景インフィニティ温泉おすすめ10選】赤穂温泉 絶景露天風呂の宿 銀波荘・伊豆高原温泉 赤沢温泉ホテルなど楽天トラベル高評価の名宿を徹底比較"
+title: "絶景インフィニティ温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ocean-view-infinity-onsen-open-air-bath-hotels-guide/"
 hotel_name: "絶景インフィニティ温泉おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-06-22"
 ---
 
-# 【絶景インフィニティ温泉おすすめ10選】赤穂温泉 絶景露天風呂の宿 銀波荘・伊豆高原温泉 赤沢温泉ホテルなど楽天トラベル高評価の名宿を徹底比較
+# 絶景インフィニティ温泉おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ocean-view-infinity-onsen-open-air-bath-hotels-guide/
 - **宿泊施設・特集名**: 絶景インフィニティ温泉おすすめ10選

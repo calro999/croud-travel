@@ -1,5 +1,5 @@
 ---
-title: "【日本三大名湯おすすめ温泉宿10選】草津温泉 奈良屋・有馬温泉 欽山など楽天トラベル高評価の名宿を徹底比較"
+title: "日本三大名湯おすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/three-famous-onsen-kusatsu-arima-gero-hotels-guide/"
 hotel_name: "日本三大名湯（草津・有馬・下呂）名宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-08-13"
 ---
 
-# 【日本三大名湯おすすめ温泉宿10選】草津温泉 奈良屋・有馬温泉 欽山など楽天トラベル高評価の名宿を徹底比較
+# 日本三大名湯おすすめ温泉宿10選おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/three-famous-onsen-kusatsu-arima-gero-hotels-guide/
 - **宿泊施設・特集名**: 日本三大名湯（草津・有馬・下呂）名宿おすすめ10選

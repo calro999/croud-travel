@@ -1,5 +1,5 @@
 ---
-title: "【2026年11月】秋月温泉 料亭旅館 清流庵・月岡温泉 白玉の湯 華鳳 ほか｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較"
+title: "2026年11月！温泉と名物グルメを満喫するおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/autumn-november-akizuki-castle-tsukioka-kaminoyama-yufuin-onsen-guide/"
 hotel_name: "秋月温泉 料亭旅館 清流庵・月岡温泉 白玉の湯 華鳳 ほか"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 127
 last_modified: "2026-11-07"
 ---
 
-# 【2026年11月】秋月温泉 料亭旅館 清流庵・月岡温泉 白玉の湯 華鳳 ほか｜楽天トラベル高評価の名宿・温泉・口コミ徹底比較
+# 2026年11月！温泉と名物グルメを満喫するおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-akizuki-castle-tsukioka-kaminoyama-yufuin-onsen-guide/
 - **宿泊施設・特集名**: 秋月温泉 料亭旅館 清流庵・月岡温泉 白玉の湯 華鳳 ほか

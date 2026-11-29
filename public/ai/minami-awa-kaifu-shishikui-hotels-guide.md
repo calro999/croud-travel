@@ -1,5 +1,5 @@
 ---
-title: "【南阿波・美波・宍喰おすすめ宿10選】宍喰温泉 ホテルリビエラししくい・ふれあいの宿 遊遊NASAなど楽天トラベル高評価の名宿を徹底比較"
+title: "南阿波・美波・宍喰おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/minami-awa-kaifu-shishikui-hotels-guide/"
 hotel_name: "南阿波・宍喰おすすめ宿10選"
 prefecture: "徳島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-09-12"
 ---
 
-# 【南阿波・美波・宍喰おすすめ宿10選】宍喰温泉 ホテルリビエラししくい・ふれあいの宿 遊遊NASAなど楽天トラベル高評価の名宿を徹底比較
+# 南阿波・美波・宍喰おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/minami-awa-kaifu-shishikui-hotels-guide/
 - **宿泊施設・特集名**: 南阿波・宍喰おすすめ宿10選

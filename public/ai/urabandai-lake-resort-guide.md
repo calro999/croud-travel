@@ -1,5 +1,5 @@
 ---
-title: "【福島・耶麻】裏磐梯レイクリゾート 迎賓館 猫魔離宮（旧：裏磐梯猫魔ホテル）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ"
+title: "【福島】裏磐梯レイクリゾートの宿泊ガイド！温泉・食事・アクセスまとめ"
 url: "https://croud-travel.pages.dev/posts/urabandai-lake-resort-guide/"
 hotel_name: "裏磐梯レイクリゾート 迎賓館 猫魔離宮（旧：裏磐梯猫魔ホテル）"
 prefecture: "福島県"
@@ -10,7 +10,7 @@ review_count: 854
 last_modified: "2026-02-12"
 ---
 
-# 【福島・耶麻】裏磐梯レイクリゾート 迎賓館 猫魔離宮（旧：裏磐梯猫魔ホテル）の口コミ評判と施設案内｜宿泊ポイント・アクセス・設備まとめ
+# 【福島】裏磐梯レイクリゾートの宿泊ガイド！温泉・食事・アクセスまとめ
 
 - **URL**: https://croud-travel.pages.dev/posts/urabandai-lake-resort-guide/
 - **宿泊施設・特集名**: 裏磐梯レイクリゾート 迎賓館 猫魔離宮（旧：裏磐梯猫魔ホテル）

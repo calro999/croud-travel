@@ -1,5 +1,5 @@
 ---
-title: "【松阪牛・米沢牛・飛騨牛が美味しいおすすめ温泉宿10選】THE HIRAMATSU HOTELS ＆ RESORTS 賢島・深山荘 高見屋など楽天トラベル高評価の名宿を徹底比較"
+title: "松阪牛・米沢牛おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/premium-wagyu-beef-gourmet-onsen-hotels-guide/"
 hotel_name: "銘柄和牛・肉尽くし会席温泉宿おすすめ10選"
 prefecture: "全国"
@@ -10,7 +10,7 @@ review_count: 492
 last_modified: "2026-10-04"
 ---
 
-# 【松阪牛・米沢牛・飛騨牛が美味しいおすすめ温泉宿10選】THE HIRAMATSU HOTELS ＆ RESORTS 賢島・深山荘 高見屋など楽天トラベル高評価の名宿を徹底比較
+# 松阪牛・米沢牛おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/premium-wagyu-beef-gourmet-onsen-hotels-guide/
 - **宿泊施設・特集名**: 銘柄和牛・肉尽くし会席温泉宿おすすめ10選

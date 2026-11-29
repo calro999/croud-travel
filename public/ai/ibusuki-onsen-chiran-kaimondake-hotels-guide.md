@@ -1,5 +1,5 @@
 ---
-title: "【指宿温泉・知覧おすすめ宿10選】鹿児島 砂むし温泉 指宿白水館・指宿温泉 夫婦露天風呂の宿 吟松（摺ヶ浜海岸）など楽天トラベル高評価の名宿を徹底比較"
+title: "指宿温泉・知覧おすすめ名宿10選！温泉と料理を満喫する宿泊プラン"
 url: "https://croud-travel.pages.dev/posts/ibusuki-onsen-chiran-kaimondake-hotels-guide/"
 hotel_name: "指宿温泉・知覧おすすめ宿10選"
 prefecture: "鹿児島県"
@@ -9,7 +9,7 @@ rating: 4.88
 last_modified: "2026-04-10"
 ---
 
-# 【指宿温泉・知覧おすすめ宿10選】鹿児島 砂むし温泉 指宿白水館・指宿温泉 夫婦露天風呂の宿 吟松（摺ヶ浜海岸）など楽天トラベル高評価の名宿を徹底比較
+# 指宿温泉・知覧おすすめ名宿10選！温泉と料理を満喫する宿泊プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/ibusuki-onsen-chiran-kaimondake-hotels-guide/
 - **宿泊施設・特集名**: 指宿温泉・知覧おすすめ宿10選

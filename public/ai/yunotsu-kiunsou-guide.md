@@ -1,5 +1,5 @@
 ---
-title: "【島根・大田市】寛ぎの宿 輝雲荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術"
+title: "【島根】寛ぎの宿 輝雲荘の宿泊プラン！温泉・食事・予約情報"
 url: "https://croud-travel.pages.dev/posts/yunotsu-kiunsou-guide/"
 hotel_name: "寛ぎの宿 輝雲荘"
 prefecture: "島根県"
@@ -10,7 +10,7 @@ review_count: 910
 last_modified: "2026-08-27"
 ---
 
-# 【島根・大田市】寛ぎの宿 輝雲荘の宿泊プラン＆施設案内｜客室・食事・駐車場・最安値予約術
+# 【島根】寛ぎの宿 輝雲荘の宿泊プラン！温泉・食事・予約情報
 
 - **URL**: https://croud-travel.pages.dev/posts/yunotsu-kiunsou-guide/
 - **宿泊施設・特集名**: 寛ぎの宿 輝雲荘
