@@ -7,14 +7,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '【12/31締切】金沢・兼六園の雪吊り冬景色と名湯と奥座敷・湯涌温泉',
-  description: '10月・11月の石川・金沢＆湯涌温泉特集！日本三名園・兼六園の伝統行事「雪吊り作業」と錦秋の庭園美、11月6日解禁の冬の王様「加能ガニ（越前・松葉蟹）」、竹久夢二ゆかりの金沢の奥座敷「湯涌温泉」の美肌湯をふるさと納税トラベルで楽しむ贅沢プラン。',
+  description: '冬の石川・金沢＆湯涌温泉！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
   keywords: ["金沢", "兼六園の雪吊り冬の温泉情緒と奥座敷", "湯涌温泉！加能ガニ解禁", "加賀百万石の秋会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/",
   },
   openGraph: {
     title: '【12/31締切】金沢・兼六園の雪吊り冬景色と名湯と奥座敷・湯涌温泉',
-    description: '10月・11月の石川・金沢＆湯涌温泉特集！日本三名園・兼六園の伝統行事「雪吊り作業」と錦秋の庭園美、11月6日解禁の冬の王様「加能ガニ（越前・松葉蟹）」、竹久夢二ゆかりの金沢の奥座敷「湯涌温泉」の美肌湯をふるさと納税トラベルで楽しむ贅沢プラン。',
+    description: '冬の石川・金沢＆湯涌温泉！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kanazawa-kenrokuen-kaga-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -71,7 +71,7 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】金沢・兼六園の雪吊り冬景色と名湯と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の秋会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】金沢・兼六園の雪吊り冬景色と名湯と奥座敷・湯涌温泉！加能ガニ解禁＆加賀百万石の冬会席｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -101,7 +101,7 @@ export default function Page() {
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
-          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の石川・金沢＆湯涌温泉を旅する魅力と贅沢なふるさと納税活用法</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">冬の石川・金沢＆湯涌温泉を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
             秋風が吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「石川・金沢＆湯涌温泉」は、兼六園の雪吊り作業と冬の温泉情緒・ひがし茶屋街の秋風情・11月6日加能ガニ解禁など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
@@ -116,6 +116,20 @@ export default function Page() {
             </ul>
           </div>
         </section>
+
+        {/* 冬の金沢・兼六園・湯涌温泉の魅力特設セクション */}
+        <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-teal-600 pl-3">
+            【冬の金沢・加賀】兼六園の雪吊りライトアップと冬の王様「加能ガニ・香箱ガニ」・湯涌温泉の雪見風呂
+          </h2>
+          <p className="text-stone-700 leading-relaxed">
+            冬の金沢は、加賀百万石の風雅な伝統文化と日本海の極上グルメが最も華やかに交差する特別な季節です。国の特別名勝・兼六園では、11月1日から名木「唐崎松」を皮切りに施される伝統の「雪吊り（ゆきつり）」が完成し、円錐形の縄の幾何学模様が雪景色や夜間ライトアップに幻想的に浮かび上がります。金沢城公園や長町武家屋敷跡のこも掛けなど、雪国の知恵と美が城下町全体を包みます。
+          </p>
+          <p className="text-stone-700 leading-relaxed">
+            そして冬の北陸最大のハイライトが、11月6日に解禁されるズワイガニの王様「加能ガニ（青タグ）」と、内子と外子が濃厚な雌ガニ「香箱ガニ（こうばこがに）」。近江町市場には獲れたての寒ブリや甘エビ、加賀野菜が並び、熱々の「金沢おでん」や治部煮（じぶに）が旅情をそそります。竹久夢二ゆかりの金沢の奥座敷「湯涌温泉」の雪見露天風呂で温まり、冬のカニ懐石に舌鼓を打つ極上の冬旅が満喫できます。
+          </p>
+        </section>
+
 
         {/* 季節の見どころと味覚 */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-6">

@@ -71,7 +71,7 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】岡山・倉敷美観地区＆津山城・冬情景！白壁の冬情景と美作三湯・千屋牛＆瀬戸内寒鰆｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -101,7 +101,7 @@ export default function Page() {
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
-          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の岡山・倉敷＆津山を旅する魅力と贅沢なふるさと納税活用法</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">冬の岡山・倉敷＆津山を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
             秋風が心地よく吹き抜け、山海の恵みが豊かに実る10月・11月。日本各地がもっとも美しく鮮やかな彩りに包まれる季節を迎えます。なかでも「岡山・倉敷＆津山」は、倉敷美観地区の白壁と冬の温泉情緒のコントラスト、津山城跡（鶴山公園）の石垣を彩る錦秋など、この時期にしか出逢えない息を呑む情景と極上の味覚が凝縮された屈指の旅先です。
           </p>
@@ -116,6 +116,20 @@ export default function Page() {
             </ul>
           </div>
         </section>
+
+        {/* 冬の岡山・倉敷・津山の魅力特設セクション */}
+        <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-teal-600 pl-3">
+            【冬の岡山・美作】倉敷美観地区の冬の白壁ライトアップと津山城の雪景色・美作三湯の雪見露天
+          </h2>
+          <p className="text-stone-700 leading-relaxed">
+            晴れの国・岡山が誇る「倉敷美観地区」は、冬になると澄み切った夜空の下で倉敷川沿いの白壁土蔵群や柳並木が優美な景観照明で照らし出され、昼夜を問わず風情豊かな散策が楽しめます。北部の城下町「津山」では、日本三大平山城の一つである津山城（鶴山公園）の堅牢な石垣が薄雪をまとい、春の桜や秋の紅葉とは一味異なる重厚な冬の歴史情緒を漂わせます。
+          </p>
+          <p className="text-stone-700 leading-relaxed">
+            さらに冬の醍醐味は、名湯が揃う「美作三湯（湯郷温泉・奥津温泉・湯原温泉）」。清流の露天風呂「砂湯」や足踏み洗濯で名高い奥津渓の雪景色を望みながらの湯浴みは格別です。冬の岡山グルメとしては、脂が乗りきった瀬戸内の「寒鰆（寒サワラ）」や寄島の冬牡蠣、そして日本最古の蔓牛の血統を引く最高級和牛「千屋牛（ちやぎゅう）」のしゃぶしゃぶやすき焼きが、旅人に至福の味わいを届けます。
+          </p>
+        </section>
+
 
         {/* 季節の見どころと味覚 */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-6">

@@ -52,6 +52,57 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
       />
 
       <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+
+      {/* 12月厳選特集ハブリンク（S-2） */}
+      <div className="my-6 p-4 rounded-2xl bg-gradient-to-r from-emerald-950 via-teal-950 to-slate-900 text-white shadow-md border border-emerald-800/30">
+        <div className="flex items-center justify-between mb-3">
+          <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
+            <span>✨</span><span>12月最新！年末駆け込み＆冬の4大特設特集</span>
+          </span>
+          <span className="text-[10px] text-emerald-200/80">12月31日締切・有効期限3年</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
+          <a href="/features/furusato-tax-december-yearend-rush-luxury-stay" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>👑</span><span className="font-bold truncate">年末駆け込み最高峰宿</span>
+          </a>
+          <a href="/features/december-christmas-luxury-anniversary-hotel" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>🎄</span><span className="font-bold truncate">クリスマス記念日ホテル</span>
+          </a>
+          <a href="/features/december-snow-view-onsen-retreat" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>❄️</span><span className="font-bold truncate">雪見・冬ごもり名湯</span>
+          </a>
+          <a href="/features/december-year-end-gourmet-hotpot-ryokan" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>🍲</span><span className="font-bold truncate">年末ご褒美美食・蟹鍋</span>
+          </a>
+        </div>
+      </div>
+
+
+      {/* 結論＆数値サマリー（S-3） */}
+      <div className="my-6 p-5 rounded-2xl bg-amber-50/80 border border-amber-200/90 shadow-2xs space-y-3">
+        <h3 className="text-sm font-black text-amber-950 flex items-center gap-2">
+          <span>📊</span><span>【あとから割引の要点】キャンセル不要で最大30%割引</span>
+        </h3>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">予約取り直し</span>
+            <span className="text-sm font-black text-emerald-700">不要（既存予約OK）</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">利用開始日</span>
+            <span className="text-sm font-black text-stone-800">寄付日の翌々日</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">適用期限</span>
+            <span className="text-sm font-black text-amber-800">チェックイン前日</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">有効期限</span>
+            <span className="text-sm font-black text-emerald-700">利用開始から3年</span>
+          </div>
+        </div>
+      </div>
+
         <nav className="text-xs text-stone-500 mb-6 flex items-center gap-1.5">
           <Link href="/" className="hover:underline">ホーム</Link>
           <span>›</span>
@@ -368,11 +419,11 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
             </p>
             <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
               <p><strong>ステップ1（空室の早期確保）：</strong> まずはキャンセル料無料プランで、希望の宿・希望の日程・お気に入りの客室（露天風呂付き客室など）を通常予約で押さえます。</p>
-              <p><strong>ステップ2（ポイントUP日での寄付）：</strong> 楽天の「お買い物マラソン」や「5と0のつく日」に合わせて、その宿がある自治体へふるさと納税を寄付。最大数千〜1万ポイント超の楽天ポイントを大量獲得します。</p>
+              <p><strong>ステップ2（利用開始と有効期限）：</strong> 宿泊クーポンは寄付日の翌々日から利用開始でき、有効期限は利用開始日から3年間あります。旅程に合わせて余裕を持って適用できます。</p>
               <p><strong>ステップ3（あとから割引のワンクリック実行）：</strong> クーポンが付与されたら、マイページから先ほどの予約にクーポンを適用。宿泊代金が即座に30%割り引かれます。</p>
             </div>
             <p>
-              この「予約先行・あとから寄付割引」の戦略をとることで、人気宿の争奪戦に100%勝利しつつ、ふるさと納税の控除メリットとふるさと納税控除と楽天トラベルクーポンの併用活用を完全に達成することが可能です。
+              この「予約先行・あとから寄付割引」の戦略をとることで、人気宿の空室を確実に確保しつつ、ふるさと納税の控除メリットと楽天トラベルクーポンの割引活用を無理なく両立することが可能です。
             </p>
           </div>
         </section>

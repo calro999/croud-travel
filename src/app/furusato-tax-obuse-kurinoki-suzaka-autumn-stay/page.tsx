@@ -7,14 +7,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
-  description: '10月・11月の長野・小布施＆須坂特集！葛飾北斎が晩年を過ごした小布施の「栗の小径」と秋限定の極上新栗モンブラン・栗おこわ、蔵の町・須坂の歴史散策、北信濃の名湯・須坂温泉や小布施温泉の美肌露天風呂、信州プレミアム牛と信州りんごをふるさと納税で堪能。',
+  description: '冬の長野・小布施＆須坂！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
   keywords: ["小布施", "りんご）", "信州牛を味わう極上温泉旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/",
   },
   openGraph: {
     title: '【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
-    description: '10月・11月の長野・小布施＆須坂特集！葛飾北斎が晩年を過ごした小布施の「栗の小径」と秋限定の極上新栗モンブラン・栗おこわ、蔵の町・須坂の歴史散策、北信濃の名湯・須坂温泉や小布施温泉の美肌露天風呂、信州プレミアム牛と信州りんごをふるさと納税で堪能。',
+    description: '冬の長野・小布施＆須坂！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -77,7 +77,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉！北信濃の冬果実・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -119,7 +119,7 @@ export default function Page() {
 
         {/* Introduction */}
         <section className="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-stone-200/80">
-          <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mb-6 flex items-center gap-3 border-b border-stone-200 pb-4">10月・11月に訪れるべき理由：秋の小布施・須坂・北信濃の魅力</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mb-6 flex items-center gap-3 border-b border-stone-200 pb-4">冬の小布施・須坂・北信濃を訪れるべき理由：静寂の蔵の町と冬の味覚・雪見温泉</h2>
           <div className="space-y-4 text-stone-700 text-sm sm:text-base leading-relaxed">
             <p>
               長野県を代表する景勝地・温泉地である小布施・須坂・北信濃は、秋の訪れとともに最も華やかで風情あふれる季節を迎えます。
@@ -138,6 +138,20 @@ export default function Page() {
             </div>
           </div>
         </section>
+
+        {/* 冬の小布施・須坂の魅力特設セクション */}
+        <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-teal-600 pl-3">
+            【冬の小布施・須坂】白銀に映える栗の小径と温かい栗菓子・須坂温泉の雪見風呂
+          </h2>
+          <p className="text-stone-700 leading-relaxed">
+            北信濃に位置する小布施町と須坂市は、冬を迎えると観光地の喧騒が去り、歴史ある瓦屋根や白壁の土蔵が雪化粧に包まれる風情あふれる静寂の季節を迎えます。小布施の代名詞である「栗の小径」は、栗の木レンガの上に柔らかな雪が積もり、葛飾北斎が晩年愛した町並みの陰影が一段と際立ちます。冬の小布施では、老舗栗菓子店（小布施堂・桜井甘精堂・竹風堂）で味わう温かい栗あんしるこや栗かのこ、ほくほくの栗おこわが冷えた体を優しく包み込みます。
+          </p>
+          <p className="text-stone-700 leading-relaxed">
+            隣接する須坂市では、蜜がたっぷり詰まった冬の信州りんご「サンふじ」の収穫期を迎え、地元ワイナリーや造り酒屋の寒造りが本格化。観光の締めくくりには、雄大な北信五岳の雪景色を望む「須坂温泉」の天然温泉で湯浴みを満喫。澄み渡る冬空の下、露天風呂から雪を眺め、信州プレミアム牛の鉄板焼きや信州そばに舌鼓を打つ極上のひとときが待っています。
+          </p>
+        </section>
+
 
         {/* Area Highlights & Model Course */}
         <section className="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-stone-200/80">

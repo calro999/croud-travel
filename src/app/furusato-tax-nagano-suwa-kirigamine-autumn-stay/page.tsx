@@ -7,14 +7,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '【12/31締切】長野・諏訪湖の冬風情＆霧ヶ峰高原',
-  description: '10月・11月の長野・諏訪＆霧ヶ峰特集！黄金色に輝くススキが広がる霧ヶ峰高原の秋晴れパノラマ、夕陽に染まる諏訪湖を一望する上諏訪温泉の豊富な自家源泉、諏訪五蔵の銘酒と信州プレミアム牛をふるさと納税トラベルクーポンでお得に楽しむ信州秋旅。',
+  description: '冬の長野・諏訪＆霧ヶ峰！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
   keywords: ["長野", "諏訪湖の秋風情", "信州牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-nagano-suwa-kirigamine-autumn-stay/",
   },
   openGraph: {
     title: '【12/31締切】長野・諏訪湖の冬風情＆霧ヶ峰高原',
-    description: '10月・11月の長野・諏訪＆霧ヶ峰特集！黄金色に輝くススキが広がる霧ヶ峰高原の秋晴れパノラマ、夕陽に染まる諏訪湖を一望する上諏訪温泉の豊富な自家源泉、諏訪五蔵の銘酒と信州プレミアム牛をふるさと納税トラベルクーポンでお得に楽しむ信州秋旅。',
+    description: '冬の長野・諏訪＆霧ヶ峰！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-nagano-suwa-kirigamine-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -71,7 +71,7 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】長野・諏訪湖の秋風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】長野・諏訪湖の冬風情＆霧ヶ峰高原！上諏訪温泉の自家源泉と信州諏訪美酒・信州牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -101,7 +101,7 @@ export default function Page() {
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
-          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の長野・諏訪＆霧ヶ峰高原を旅する魅力と贅沢なふるさと納税活用法</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">冬の長野・諏訪湖＆霧ヶ峰高原を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
             秋風が心地よく吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「長野・諏訪＆霧ヶ峰高原」は、霧ヶ峰高原ススキと八ヶ岳冠雪・諏訪湖サンセット・諏訪大社四社秋巡りなど、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
@@ -116,6 +116,20 @@ export default function Page() {
             </ul>
           </div>
         </section>
+
+        {/* 冬の諏訪・霧ヶ峰の魅力特設セクション */}
+        <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-teal-600 pl-3">
+            【冬の諏訪・霧ヶ峰】御神渡りの神秘と霧氷スノーパノラマ・諏訪五蔵の寒仕込み新酒
+          </h2>
+          <p className="text-stone-700 leading-relaxed">
+            冬の諏訪地方は、日本屈指の透明度を誇る冬晴れの大気と、湖面が凍結する厳冬ならではの幻想的な景観が最大の魅力です。真冬の諏訪湖では、全面結氷した氷が轟音とともに山脈のようにせり上がる国の無形民俗文化財級の自然現象「御神渡り（おみわたり）」が観測される季節。湖畔にはわかさぎ釣りのドーム船が並び、釣りたての天ぷらを味わう冬の伝統が根付いています。
+          </p>
+          <p className="text-stone-700 leading-relaxed">
+            標高約1,600m〜1,900mに広がる霧ヶ峰高原や車山高原では、樹木が純白の氷をまとう「霧氷（むひょう）」やダイヤモンドダストが輝き、八ヶ岳や富士山、北アルプスを一望する白銀のスノーシューハイクが人気を博します。散策後は、毎分豊富な湯量を誇る上諏訪温泉の高温な自家源泉で体の芯まで温まり、諏訪五蔵（真澄・麗人・横笛・本金・舞姫）が冬に仕込む芳醇な寒仕込み搾りたて新酒と、熱々の信州牛すき焼き鍋に舌鼓を打つ極上の冬旅が堪能できます。
+          </p>
+        </section>
+
 
         {/* 季節の見どころと味覚 */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-6">

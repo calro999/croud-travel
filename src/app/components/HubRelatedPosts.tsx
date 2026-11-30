@@ -36,9 +36,10 @@ function getPostsListData(): PostSummary[] {
 interface HubRelatedPostsProps {
   currentSlug: string;
   prefecture?: string;
+  variant?: 'full' | 'midpage';
 }
 
-export default function HubRelatedPosts({ currentSlug, prefecture }: HubRelatedPostsProps) {
+export default function HubRelatedPosts({ currentSlug, prefecture, variant = 'full' }: HubRelatedPostsProps) {
   const allPosts: PostSummary[] = getPostsListData();
   if (!allPosts || allPosts.length === 0) return null;
 
@@ -98,6 +99,50 @@ export default function HubRelatedPosts({ currentSlug, prefecture }: HubRelatedP
     ...sortedSame.slice(0, 4),
     ...sortedOther.slice(0, Math.max(0, 6 - Math.min(sortedSame.length, 4)))
   ].slice(0, 6);
+
+  if (variant === 'midpage') {
+    const midPosts = selected.slice(0, 2);
+    if (midPosts.length === 0) return null;
+    return (
+      <div className="my-8 p-4 bg-emerald-50/50 border border-emerald-900/10 rounded-2xl space-y-3">
+        <div className="flex items-center justify-between">
+          <span className="text-xs font-black text-emerald-950 flex items-center gap-1.5">
+            <span>🏨</span><span>あわせて読みたい{targetPref ? `【${targetPref}】` : ''}の厳選宿レポート</span>
+          </span>
+          <span className="text-[10px] text-emerald-800/60 font-semibold">クチコミ高評価</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {midPosts.map((post) => (
+            <Link
+              key={post.id}
+              href={`/posts/${post.id}/`}
+              className="p-3 bg-white rounded-xl border border-emerald-950/5 hover:border-emerald-500 hover:shadow-xs transition flex items-center gap-3 group"
+            >
+              {post.image && (
+                <img
+                  src={post.image}
+                  alt={post.title}
+                  loading="lazy"
+                  width={64}
+                  height={64}
+                  className="w-16 h-16 rounded-lg object-cover shrink-0"
+                />
+              )}
+              <div className="min-w-0 flex-1">
+                <p className="text-xs font-bold text-slate-800 group-hover:text-emerald-700 line-clamp-2 leading-snug">
+                  {post.hotel_name || post.title}
+                </p>
+                <div className="flex items-center gap-2 mt-1 text-[10px] text-slate-500 font-medium">
+                  {post.rating && <span className="text-amber-600 font-bold">★ {post.rating}</span>}
+                  {post.area && <span className="truncate">{post.area}</span>}
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    );
+  }
 
   const prefSlug = PREFECTURES_DATA.find(p => p.name === targetPref)?.slug;
   const isFurusatoPost = currentSlug.startsWith('furusato-tax-') || currentSlug === 'furusato';

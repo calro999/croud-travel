@@ -7,14 +7,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '【12/31締切】あつみ温泉の湯けむりと温海川の冬味覚＆鮭遡上',
-  description: '10月・11月の山形・鶴岡あつみ温泉特集！温海川沿いに広がる開湯千年の名湯、秋に川を力強く遡上する鮭の姿と朝市散策、日本海に沈む秋夕日、山形牛のすき焼きやすり身汁・庄内柿をふるさと納税トラベルで楽しむ風情豊かな湯治ステイ。',
+  description: '冬の山形・鶴岡あつみ温泉！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
   keywords: ["山形牛", "日本海地魚）と老舗温泉街の冬旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tsuruoka-atsumi-autumn-stay/",
   },
   openGraph: {
     title: '【12/31締切】あつみ温泉の湯けむりと温海川の冬味覚＆鮭遡上',
-    description: '10月・11月の山形・鶴岡あつみ温泉特集！温海川沿いに広がる開湯千年の名湯、秋に川を力強く遡上する鮭の姿と朝市散策、日本海に沈む秋夕日、山形牛のすき焼きやすり身汁・庄内柿をふるさと納税トラベルで楽しむ風情豊かな湯治ステイ。',
+    description: '冬の山形・鶴岡あつみ温泉！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tsuruoka-atsumi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -77,7 +77,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】あつみ温泉の湯けむりと温海川の鮭遡上！出羽の秋味覚（庄内柿・山形牛・日本海地魚）と老舗温泉街の冬旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】あつみ温泉の湯けむりと温海川の冬味覚＆鮭遡上！出羽の冬味覚（寒鱈汁・山形牛・日本海地魚）と老舗温泉街の冬旅｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -119,7 +119,7 @@ export default function Page() {
 
         {/* Introduction */}
         <section className="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-stone-200/80">
-          <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mb-6 flex items-center gap-3 border-b border-stone-200 pb-4">10月・11月に訪れるべき理由：冬の鶴岡・あつみ温泉・温海川の魅力</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mb-6 flex items-center gap-3 border-b border-stone-200 pb-4">冬の鶴岡・あつみ温泉・温海川を訪れるべき理由：開湯千年の雪見風呂と庄内名物「寒鱈汁」</h2>
           <div className="space-y-4 text-stone-700 text-sm sm:text-base leading-relaxed">
             <p>
               山形県を代表する景勝地・温泉地である鶴岡・あつみ温泉・温海川は、冬の訪れとともに最も華やかで風情あふれる季節を迎えます。
@@ -138,6 +138,20 @@ export default function Page() {
             </div>
           </div>
         </section>
+
+        {/* 冬の鶴岡・あつみ温泉の魅力特設セクション */}
+        <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-teal-600 pl-3">
+            【冬の鶴岡・あつみ温泉】温海川沿いの雪見温泉郷と冬の日本海名物「寒鱈汁（どんがら汁）」
+          </h2>
+          <p className="text-stone-700 leading-relaxed">
+            日本海と出羽の山々に抱かれた鶴岡市あつみ温泉は、弘法大師の開湯伝説が伝わる千年の古湯。冬になると温海川の清流沿いに佇む木造旅館や足湯に雪が降り積もり、東北屈指の情緒ある雪見温泉郷へと姿を変えます。川沿いの共同浴場や老舗旅館の露天風呂からは、立ちのぼる湯けむりと白銀の雪景色の対比が広がり、深々と降る雪の中でじっくりと名湯を堪能できます。
+          </p>
+          <p className="text-stone-700 leading-relaxed">
+            冬の庄内地方における最大の味覚の風物詩が、日本海の荒波で揉まれた真鱈を骨・内臓・白子（アブラ・白子）まで余すところなく味噌仕立てで煮込む名物郷土料理「寒鱈汁（どんがら汁）」。鶴岡・酒田の冬を象徴するソウルフードであり、濃厚な旨味とコラーゲンが体の芯から温めてくれます。名門「萬国屋」や「たちばなや」で味わう極上の山形牛すき焼き、寒鱈、地酒の寒造りは、冬の山形旅の最高の思い出となります。
+          </p>
+        </section>
+
 
         {/* Area Highlights & Model Course */}
         <section className="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-stone-200/80">

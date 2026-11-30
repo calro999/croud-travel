@@ -40,6 +40,17 @@ export default function SimulatorPage() {
   
   return (
     <div className="space-y-12 max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10">
+
+      {/* 結論＆数値サマリー（S-3） */}
+      <div className="my-4 p-4 rounded-2xl bg-amber-50/80 border border-amber-200/90 shadow-2xs space-y-2">
+        <h3 className="text-xs font-black text-amber-950 flex items-center gap-1.5">
+          <span>📊</span><span>【控除上限と寄付の目安】年収別控除額と獲得クーポン額</span>
+        </h3>
+        <p className="text-xs text-stone-700 leading-relaxed">
+          独身または共働きの場合、年収400万円で上限約42,000円（クーポン約12,000円分）、年収600万円で上限約77,000円（クーポン約23,000円分）、年収800万円で上限約129,000円（クーポン約38,000円分）が実質負担2,000円の目安です。
+        </p>
+      </div>
+
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       {/* パンくずリスト */}
       <nav aria-label="Breadcrumb" className="text-xs text-emerald-950/60 flex items-center gap-2">
@@ -276,7 +287,7 @@ export default function SimulatorPage() {
               楽天トラベルのふるさと納税クーポンはいつ届きますか？
             </h3>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は寄付翌日から最長3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。
+              寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。
             </p>
           </div>
 

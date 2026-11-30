@@ -52,12 +52,6 @@ export default function ShareButtons({ title, url, hotelName }: ShareButtonsProp
             <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
             <span>ふるさと納税制度 宿泊クーポンガイド</span>
           </div>
-          <div className="flex items-center gap-1.5 text-stone-600">
-            <span>最終更新日:</span>
-            <time dateTime="2026-11-25" className="font-bold text-amber-900">
-              2026年11月25日
-            </time>
-          </div>
         </div>
       )}
 

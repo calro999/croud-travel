@@ -77,7 +77,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】世界遺産・吉野山の秋色グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -107,7 +107,7 @@ export default function Page() {
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
-          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：秋の吉野・吉野山・洞川が魅せる極上の錦秋美と温泉旅</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-amber-950 border-b-2 border-amber-600 pb-3 mb-6">はじめに：冬の吉野・吉野山・洞川が魅せる神秘の雪景色と名湯・滋味あふれる鍋旅</h2>
           <p className="text-slate-700 leading-relaxed mb-4">
             10月から11月にかけて、奈良県・吉野・吉野山・洞川エリアは一年で最も艶やかでドラマチックな季節を迎えます。澄み渡る秋空の下、木々が深紅や山吹色、黄金色へと染まりゆく圧巻のグラデーションは、訪れる旅人の心を奪ってやみません。
           </p>
@@ -118,6 +118,20 @@ export default function Page() {
             本記事では、吉野・吉野山・洞川エリアの厳選された名宿3選を徹底解説します。楽天ふるさと納税の宿泊クーポンを活用すれば、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館・温泉リゾートに宿泊可能。賢く贅沢に、心洗われる秋の休日を叶えましょう。
           </p>
         </section>
+
+        {/* 冬の吉野山の魅力特設セクション */}
+        <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-teal-600 pl-3">
+            【冬の吉野・大和】雪化粧の金峯山寺蔵王堂と静寂の古刹・冬の吉野葛鍋とぼたん鍋
+          </h2>
+          <p className="text-stone-700 leading-relaxed">
+            世界遺産「紀伊山地の霊場と参詣道」の中核である吉野山は、春の千本桜や秋の紅葉が有名ですが、冬を迎えると行楽客の足が落ち着き、千年の修験道の霊場にふさわしい深い静寂と幽玄な美しさに包まれます。国宝・金峯山寺蔵王堂の大屋根や吉水神社、下千本から奥千本へと続く尾根筋が雪化粧をまとう白銀の景色は、水墨画のような荘厳な気品を放ちます。
+          </p>
+          <p className="text-stone-700 leading-relaxed">
+            冬の吉野旅を温めるのが、奈良・吉野が誇る本吉野葛を使ったとろとろの「葛鍋（くずなべ）」や、滋養たっぷりの「猪肉ぼたん鍋」。大和牛の上質な赤身やすき焼きとともに、吉野杉の酒樽で仕込まれた銘酒を味わえば、旅情は最高潮に達します。吉野温泉元湯や奥吉野・天川村洞川温泉の雪見風呂に身を沈め、歴史のぬくもりと名湯に癒やされる冬のおこもり旅は、大人の休日に最適です。
+          </p>
+        </section>
+
 
         {/* Highlight Map / Summary Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">

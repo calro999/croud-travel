@@ -246,6 +246,57 @@ export default function FurusatoPage() {
         </div>
       </section>
 
+      {/* 12月厳選特集ハブリンク（S-2） */}
+      <div className="my-6 p-4 rounded-2xl bg-gradient-to-r from-emerald-950 via-teal-950 to-slate-900 text-white shadow-md border border-emerald-800/30">
+        <div className="flex items-center justify-between mb-3">
+          <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
+            <span>✨</span><span>12月最新！年末駆け込み＆冬の4大特設特集</span>
+          </span>
+          <span className="text-[10px] text-emerald-200/80">12月31日締切・有効期限3年</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
+          <a href="/features/furusato-tax-december-yearend-rush-luxury-stay" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>👑</span><span className="font-bold truncate">年末駆け込み最高峰宿</span>
+          </a>
+          <a href="/features/december-christmas-luxury-anniversary-hotel" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>🎄</span><span className="font-bold truncate">クリスマス記念日ホテル</span>
+          </a>
+          <a href="/features/december-snow-view-onsen-retreat" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>❄️</span><span className="font-bold truncate">雪見・冬ごもり名湯</span>
+          </a>
+          <a href="/features/december-year-end-gourmet-hotpot-ryokan" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>🍲</span><span className="font-bold truncate">年末ご褒美美食・蟹鍋</span>
+          </a>
+        </div>
+      </div>
+
+
+      {/* 結論＆数値サマリー（S-3） */}
+      <div className="my-6 p-5 rounded-2xl bg-amber-50/80 border border-amber-200/90 shadow-2xs space-y-3">
+        <h3 className="text-sm font-black text-amber-950 flex items-center gap-2">
+          <span>📊</span><span>【早わかり結論】楽天ふるさと納税トラベルクーポンの重要数値</span>
+        </h3>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">割引補助率</span>
+            <span className="text-base font-black text-emerald-700">最大30%</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">実質自己負担</span>
+            <span className="text-base font-black text-emerald-700">実質2,000円</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">クーポン有効期限</span>
+            <span className="text-base font-black text-amber-800">利用開始から3年</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">年内控除締切</span>
+            <span className="text-base font-black text-rose-700">12月31日 23:59</span>
+          </div>
+        </div>
+      </div>
+
+
 
       {/* 🗺️ 全国のふるさと納税 宿泊クーポン対象記事 全一覧（全608件） */}
       <section className="my-16 bg-white border border-stone-200 rounded-3xl p-6 sm:p-10 shadow-sm space-y-8">
@@ -3045,7 +3096,7 @@ export default function FurusatoPage() {
           </div>
           <h3 className="text-base font-bold text-emerald-950">有効期限はたっぷり最長3年間</h3>
           <p className="text-xs text-emerald-950/70 leading-relaxed">
-            クーポンの有効期限は寄付日の翌日から最大3年間と非常に長いため、年末の枠消化で寄付しておき、翌年の大型連休や記念日旅行の計画に合わせてじっくり使用可能です。
+            クーポンの有効期限は利用開始日（寄付日の翌々日）から3年間と非常に長いため、年末の枠消化で寄付しておき、翌年の大型連休や記念日旅行の計画に合わせてじっくり使用可能です。
           </p>
         </div>
       </section>
@@ -3391,7 +3442,7 @@ export default function FurusatoPage() {
             <h4 className="text-sm font-bold text-emerald-950 flex items-start gap-2"><span className="text-amber-600 font-black">Q.</span>
               <span>先に予約してしまった宿にも、後からふるさと納税クーポンを適用できますか？</span></h4>
             <p className="text-xs text-emerald-950/75 leading-relaxed pl-5">
-              はい、可能です。楽天トラベルのふるさと納税クーポンは「予約後のあとから適用」に完全対応しています。行きたい宿を先に予約しておき、後から寄付してクーポンを獲得後、予約確認画面からワンクリックで適用できます。
+              はい、可能です。楽天トラベルのふるさと納税クーポンは「予約後のあとから適用」に対応しています。行きたい宿を先に予約しておき、後から寄付してクーポンを獲得後、予約確認画面からワンクリックで適用できます。
             </p>
           </div>
 
@@ -3399,7 +3450,7 @@ export default function FurusatoPage() {
             <h4 className="text-sm font-bold text-emerald-950 flex items-start gap-2"><span className="text-amber-600 font-black">Q.</span>
               <span>クーポンの有効期限はいつまでですか？ 年末に寄付しても来年使えますか？</span></h4>
             <p className="text-xs text-emerald-950/75 leading-relaxed pl-5">
-              クーポンの有効期限は寄付翌日から「最長3年間」です。12月の年末調整時期に年間の控除枠を使い切るためにまとめて寄付しておき、翌年や翌々年のゴールデンウィーク、夏休み、シルバーウィークなどの旅行でゆっくり利用できます。
+              クーポンの有効期限は「利用開始日（寄付日の翌々日）から3年間」です。12月の年末調整時期に年間の控除枠を使い切るためにまとめて寄付しておき、翌年や翌々年のゴールデンウィーク、夏休み、シルバーウィークなどの旅行でゆっくり利用できます。
             </p>
           </div>
 
@@ -3407,7 +3458,7 @@ export default function FurusatoPage() {
             <h4 className="text-sm font-bold text-emerald-950 flex items-start gap-2"><span className="text-amber-600 font-black">Q.</span>
               <span>「5と0のつく日」セールなどの他の割引クーポンと併用できますか？</span></h4>
             <p className="text-xs text-emerald-950/75 leading-relaxed pl-5">
-              自治体クーポン（ふるさと納税クーポン）と楽天トラベル公式発行の割引クーポンは、併用可能なプランが多数用意されています。5と0のつく日の最大20%OFFクーポンや宿限定クーポンと組み合わせることで、信じられないほどの割引価格で予約することができます。
+              自治体クーポン（ふるさと納税クーポン）と楽天トラベル公式発行の割引クーポンは、併用可能なプランが多数用意されています。5と0のつく日の最大20%OFFクーポンや宿限定クーポンと組み合わせることで、非常にお得な割引価格で予約することができます。
             </p>
           </div>
         </div>

@@ -48,6 +48,57 @@ export default function FurusatoTaxTravelBeginnersGuide() {
 
   return (
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
+
+      {/* 12月厳選特集ハブリンク（S-2） */}
+      <div className="my-6 p-4 rounded-2xl bg-gradient-to-r from-emerald-950 via-teal-950 to-slate-900 text-white shadow-md border border-emerald-800/30">
+        <div className="flex items-center justify-between mb-3">
+          <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
+            <span>✨</span><span>12月最新！年末駆け込み＆冬の4大特設特集</span>
+          </span>
+          <span className="text-[10px] text-emerald-200/80">12月31日締切・有効期限3年</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
+          <a href="/features/furusato-tax-december-yearend-rush-luxury-stay" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>👑</span><span className="font-bold truncate">年末駆け込み最高峰宿</span>
+          </a>
+          <a href="/features/december-christmas-luxury-anniversary-hotel" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>🎄</span><span className="font-bold truncate">クリスマス記念日ホテル</span>
+          </a>
+          <a href="/features/december-snow-view-onsen-retreat" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>❄️</span><span className="font-bold truncate">雪見・冬ごもり名湯</span>
+          </a>
+          <a href="/features/december-year-end-gourmet-hotpot-ryokan" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
+            <span>🍲</span><span className="font-bold truncate">年末ご褒美美食・蟹鍋</span>
+          </a>
+        </div>
+      </div>
+
+
+      {/* 結論＆数値サマリー（S-3） */}
+      <div className="my-6 p-5 rounded-2xl bg-amber-50/80 border border-amber-200/90 shadow-2xs space-y-3">
+        <h3 className="text-sm font-black text-amber-950 flex items-center gap-2">
+          <span>📊</span><span>【初心者向け基本数値】旅行クーポンの仕組みと利用の流れ</span>
+        </h3>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">自己負担額</span>
+            <span className="text-sm font-black text-emerald-700">実質2,000円</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">クーポン付与率</span>
+            <span className="text-sm font-black text-emerald-700">寄付額の最大30%</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">ワンストップ上限</span>
+            <span className="text-sm font-black text-stone-800">年間5自治体まで</span>
+          </div>
+          <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
+            <span className="block text-[11px] text-stone-500 font-bold">有効期限</span>
+            <span className="text-sm font-black text-amber-800">利用開始から3年</span>
+          </div>
+        </div>
+      </div>
+
       <div className="max-w-4xl mx-auto">
               <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />

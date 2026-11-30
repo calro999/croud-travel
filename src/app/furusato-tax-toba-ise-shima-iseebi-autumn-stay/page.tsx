@@ -7,14 +7,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '【12/31締切】鳥羽・伊勢志摩の冬味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉',
-  description: '10月・11月の三重・鳥羽＆伊勢志摩特集！10月に本場解禁を迎える活伊勢海老の姿造りや鬼殻焼き、伊勢湾・鳥羽湾を望む絶景オーシャンビュー露天風呂、伊勢神宮参拝とリアス式海岸の秋旅をふるさと納税トラベルクーポンでお得に満喫する贅沢ガイド。',
+  description: '冬の三重・鳥羽＆伊勢志摩！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
   keywords: ["鳥羽", "リアス海岸美", "絶景オーシャンビュー温泉", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-toba-ise-shima-iseebi-autumn-stay/",
   },
   openGraph: {
     title: '【12/31締切】鳥羽・伊勢志摩の冬味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉',
-    description: '10月・11月の三重・鳥羽＆伊勢志摩特集！10月に本場解禁を迎える活伊勢海老の姿造りや鬼殻焼き、伊勢湾・鳥羽湾を望む絶景オーシャンビュー露天風呂、伊勢神宮参拝とリアス式海岸の秋旅をふるさと納税トラベルクーポンでお得に満喫する贅沢ガイド。',
+    description: '冬の三重・鳥羽＆伊勢志摩！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-toba-ise-shima-iseebi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -71,7 +71,7 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】鳥羽・伊勢志摩の秋味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】鳥羽・伊勢志摩の冬味覚「伊勢海老漁解禁」＆リアス海岸美・絶景オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -101,7 +101,7 @@ export default function Page() {
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
-          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">秋の三重・鳥羽＆伊勢志摩を旅する魅力と贅沢なふるさと納税活用法</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">冬の三重・鳥羽＆伊勢志摩を旅する魅力と贅沢なふるさと納税活用法</h2>
           <p className="text-stone-700 leading-relaxed">
             秋風が吹き抜け、木々が鮮やかに色づく10月・11月。日本各地がもっとも美しく、実り豊かな季節を迎えます。なかでも「三重・鳥羽＆伊勢志摩」は、10月1日伊勢海老漁解禁・伊勢神宮秋季神楽祭・鳥羽湾サンセット＆リアス海岸美など、この時期にしか出逢えない息を呑む絶景と旬の味覚が凝縮された屈指の名所です。
           </p>
@@ -116,6 +116,20 @@ export default function Page() {
             </ul>
           </div>
         </section>
+
+        {/* 冬の鳥羽・伊勢志摩の魅力特設セクション */}
+        <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-teal-600 pl-3">
+            【冬の鳥羽・伊勢志摩】寒イセエビ・答志島トロさわら・的矢かき＆リアス式海岸の冬絶景
+          </h2>
+          <p className="text-stone-700 leading-relaxed">
+            10月の解禁から冬本番にかけて、鳥羽・伊勢志摩の海は年間で最も海の幸が豊かになる美食の黄金期を迎えます。冷たい荒波で身が引き締まり、濃厚な甘みと旨味を蓄えた本場「伊勢海老」は、刺身・鬼殻焼き・具足煮と冬の会席の主役として輝きます。さらに冬限定の極上ブランドとして知られる答志島の「トロさわら」や、鳥羽浦村・志摩的矢湾で水揚げされるクリーミーな「的矢かき」の焼き牡蠣・生牡蠣が旬の絶頂を誇ります。
+          </p>
+          <p className="text-stone-700 leading-relaxed">
+            冬の伊勢志摩は太平洋側の温暖で澄んだ気候に恵まれ、英虞湾や鳥羽湾のリアス海岸を見渡す横山展望台からは、空気が澄んでいる日には遠く伊勢湾越しに雪化粧の富士山が望めることもあります。鳥羽温泉郷や賢島のリゾートホテルでは、海を間近に望むインフィニティ露天風呂で温まりながら、極上の松阪牛と獲れたての伊勢海老を一度に味わう贅沢な冬の記念日旅が叶います。
+          </p>
+        </section>
+
 
         {/* 季節の見どころと味覚 */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-6">
