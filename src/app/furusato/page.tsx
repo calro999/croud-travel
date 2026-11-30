@@ -3121,7 +3121,7 @@ export default function FurusatoPage() {
             <span className="inline-block text-xs font-black text-teal-700 bg-teal-100 px-3 py-1 rounded-full">STEP 2</span>
             <h4 className="text-sm font-bold text-emerald-950">クーポンを即時獲得（自動付与）</h4>
             <p className="text-xs text-emerald-950/70 leading-relaxed">
-              寄付完了後、楽天会員IDに寄付金額の最大30%相当の「楽天トラベル宿泊クーポン」が即座に自動付与されます（紙の発送待ちは不要）。
+              寄付完了後、楽天会員IDに寄付金額の最大30%相当の「楽天トラベル宿泊クーポン」がマイクーポンへ自動付与されます（紙の発送待ちは不要。利用開始日は原則寄付日の翌々日となります）。
             </p>
           </div>
 

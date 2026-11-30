@@ -471,7 +471,7 @@ export default function Page() {
         <section className="bg-gradient-to-br from-amber-500/20 via-stone-900 to-stone-900 border border-amber-500/30 rounded-3xl p-8 text-center space-y-6 shadow-2xl text-white">
           <span className="text-3xl block">🎫</span>
           <h2 className="text-xl md:text-3xl font-black text-white font-serif">楽天トラベルふるさと納税クーポンで、一生の思い出に残るプレミアムステイへ</h2>
-          <p className="text-stone-300 text-xs md:text-base max-w-2xl mx-auto leading-relaxed">返礼品クーポンは寄付手続き完了後、数分で楽天トラベルのアカウントに即時付与されます。今年の寄付上限枠を賢く使って、贅沢な露天風呂付き客室や老舗宿の美食を実質2,000円で手に入れましょう。
+          <p className="text-stone-300 text-xs md:text-base max-w-2xl mx-auto leading-relaxed">返礼品クーポンは寄付手続き完了後、楽天トラベルの「マイクーポン」に付与され、利用開始日（原則寄付日の翌々日）から3年間利用可能です。今年の寄付上限枠を賢く使って、贅沢な露天風呂付き客室や老舗宿の美食を実質2,000円で手に入れましょう。
           </p>
           <div>
             <a

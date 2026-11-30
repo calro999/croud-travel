@@ -400,7 +400,7 @@ export default function FurusatoTaxTravelBeginnersGuide() {
                   <span className="bg-amber-100 text-amber-800 w-6 h-6 rounded-full flex items-center justify-center font-bold shrink-0 mt-0.5">2</span>
                   <div>
                     <strong>楽天ふるさと納税でトラベルクーポンを申し込む</strong><br />
-                    その自治体のトラベルクーポン（返礼品）を寄付購入します。通常、数分〜翌日には楽天トラベルの「マイクーポン」に付与されます。
+                    その自治体のトラベルクーポン（返礼品）を寄付購入します。通常、数分〜翌日には楽天トラベルの「マイクーポン」に付与され、利用開始日（原則寄付日の翌々日）を迎えると予約時に適用可能となります。
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

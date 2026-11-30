@@ -48,7 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type": "Question", "name": "吉野・吉野山・洞川の冬の温泉と観光時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年10月下旬〜11月下旬の標高差が織りなすロングラン冬の温泉情緒と歴史ある奥吉野の名湯が見頃となります。標高の高い山頂付近から徐々に色づきが始まり、山麓の温泉街へと冬の温泉情緒前線が降りてくるため、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "秋の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の吉野・吉野山・洞川は朝晩の冷え込みが厳しくなります。脱ぎ着しやすいフリースや厚手のジャケット、歩きやすいスニーカーやトレッキングシューズの着用をおすすめします。"}}]
+    "mainEntity": [{"@type": "Question", "name": "吉野・吉野山・洞川の冬の温泉と観光時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年10月下旬〜11月下旬の標高差が織りなすロングラン冬の温泉情緒と歴史ある奥吉野の名湯が見頃となります。標高の高い山頂付近から徐々に色づきが始まり、山麓の温泉街へと冬の温泉情緒前線が降りてくるため、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "旅行時に必要な服装や防寒装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の吉野・吉野山・洞川は朝晩の冷え込みが厳しくなります。脱ぎ着しやすいフリースや厚手のジャケット、歩きやすいスニーカーやトレッキングシューズの着用をおすすめします。"}}]
   };
 
 
@@ -135,7 +135,7 @@ export default function Page() {
 
         {/* Highlight Map / Summary Points */}
         <section className="bg-amber-50 rounded-2xl p-6 sm:p-8 border border-amber-200 mb-12">
-          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">吉野・吉野山・洞川 秋旅の3大魅力ポイント</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-4 flex items-center gap-2">吉野・吉野山・洞川 旅の3大魅力ポイント</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
               <div className="text-amber-700 font-bold text-base mb-2">① 標高差が織りなす絶景パノラマ</div>
@@ -400,7 +400,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 秋の旅行時に必要な服装や装備は？</h4>
+              <h4 className="font-bold text-slate-800 text-base mb-2 flex items-center gap-2"><span className="text-amber-600 font-bold">Q.</span> 旅行時に必要な服装や防寒装備は？</h4>
               <p className="text-sm text-slate-600 leading-relaxed pl-6">
                 10月〜11月の吉野・吉野山・洞川は朝晩の冷え込みが厳しくなります。脱ぎ着しやすいフリースや厚手のジャケット、歩きやすいスニーカーやトレッキングシューズの着用をおすすめします。
               </p>

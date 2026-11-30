@@ -7,14 +7,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
-  description: '冬の長野・小布施＆須坂！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
+  description: '冬の長野・小布施栗の木小路と須坂の蔵の町並みへ！北斎館冬期展や名物の温かい栗ぜんざい、信州味噌鍋を堪能する温泉旅。年末締切前のふるさと納税で手に入る楽天トラベルクーポンを使ってお得に泊まれるおすすめ宿ガイド。',
   keywords: ["小布施", "りんご）", "信州牛を味わう極上温泉旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/",
   },
   openGraph: {
     title: '【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
-    description: '冬の長野・小布施＆須坂！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
+    description: '冬の長野・小布施栗の木小路と須坂の蔵の町並みへ！北斎館冬期展や名物の温かい栗ぜんざい、信州味噌鍋を堪能する温泉旅。年末締切前のふるさと納税で手に入る楽天トラベルクーポンを使ってお得に泊まれるおすすめ宿ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -155,7 +155,7 @@ export default function Page() {
 
         {/* Area Highlights & Model Course */}
         <section className="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-stone-200/80">
-          <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mb-6 flex items-center gap-3 border-b border-stone-200 pb-4">秋の小布施・須坂・北信濃を満喫する1泊2日モデルコース</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mb-6 flex items-center gap-3 border-b border-stone-200 pb-4">小布施・須坂・北信濃を満喫する1泊2日モデルコース</h2>
           <div className="space-y-6">
             <div className="border-l-2 border-amber-400 pl-4 sm:pl-6 space-y-6">
               <div>
@@ -381,7 +381,7 @@ export default function Page() {
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
-            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイドの旅ノウハウ</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と小布施・須坂の旅ノウハウ</h2>
           </div>
           <div className="space-y-4">
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -412,7 +412,7 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">小布施・須坂の掲載宿スペック一覧比較表＆宿泊者クチコミ詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
               「小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
@@ -464,7 +464,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">小布施・栗の小径の新栗グルメと須坂温泉！北信濃の秋果実（ぶどう・りんご）・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">小布施・須坂で比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>

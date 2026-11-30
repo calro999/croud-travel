@@ -108,7 +108,7 @@ export default function Page() {
           <p className="text-stone-700 leading-relaxed">さらに賢く贅沢に旅を楽しむ方法として今もっとも注目されているのが「楽天ふるさと納税トラベルクーポン」の活用です。地域の自治体に寄付を行うことで返礼品として宿泊割引クーポンを獲得でき、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの高級旅館やリゾートホテルへの宿泊が実現します。
           </p>
           <div className="bg-amber-50 border border-amber-200 p-4 rounded-lg mt-4">
-            <h3 className="font-bold text-amber-900 text-sm mb-1">【秋旅のポイント】ふるさと納税トラベルクーポンの特徴</h3>
+            <h3 className="font-bold text-amber-900 text-sm mb-1">【旅行のポイント】ふるさと納税トラベルクーポンの特徴</h3>
             <ul className="list-disc list-inside text-xs md:text-sm text-amber-800 space-y-1">
               <li>寄付金額に応じた宿泊補助（最大30%相当のクーポン付与）</li>
               <li>有効期限は最長3年間！12月31日までの寄附で冬休み・年末年始・春休みの旅行にも使える</li>
@@ -133,7 +133,7 @@ export default function Page() {
 
         {/* 季節の見どころと味覚 */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-6">
-          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">10月・11月に訪れたい絶景スポットと秋の味覚</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">訪れたい季節の絶景スポットと旬の味覚</h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-stone-50 p-5 rounded-lg border border-stone-200">
               <h3 className="text-base font-bold text-stone-900 mb-2 flex items-center"><span className="text-amber-600 mr-2">◆</span> 周辺の見どころ・名所</h3>
@@ -182,7 +182,7 @@ export default function Page() {
               loading="eager" fetchPriority="high" decoding="async" />
             </div>
             <div className="space-y-3">
-              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と秋の過ごし方</h4>
+              <h4 className="font-bold text-stone-900 text-sm">宿の魅力とおすすめの過ごし方</h4>
               <p className="text-sm text-stone-700 leading-relaxed">
                 JR倉敷駅から徒歩3分、湯と癒しの上質なひとときを♪　ビジネス・観光に最適なホテルです。
               </p>
@@ -230,7 +230,7 @@ export default function Page() {
               loading="lazy" decoding="async" />
             </div>
             <div className="space-y-3">
-              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と秋の過ごし方</h4>
+              <h4 className="font-bold text-stone-900 text-sm">宿の魅力とおすすめの過ごし方</h4>
               <p className="text-sm text-stone-700 leading-relaxed">
                 木の温もりを感じる落ち着いた空間で歴史を感じさせてくれる洗練されたひとときをお過ごしいただけます。
               </p>
@@ -278,7 +278,7 @@ export default function Page() {
               loading="lazy" decoding="async" />
             </div>
             <div className="space-y-3">
-              <h4 className="font-bold text-stone-900 text-sm">宿の魅力と秋の過ごし方</h4>
+              <h4 className="font-bold text-stone-900 text-sm">宿の魅力とおすすめの過ごし方</h4>
               <p className="text-sm text-stone-700 leading-relaxed">
                 『家族サイズで旅しよう』広い客室とゆったりベッドが自慢！ビジネスや倉敷観光の拠点に最適！
               </p>
@@ -306,7 +306,7 @@ export default function Page() {
           <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-l-4 border-amber-600 pl-3">【おすすめの滞在モデルコース】岡山・倉敷＆津山を満喫する1泊2日の極上周遊ルート</h2>
           <div className="space-y-6">
             <div className="border-l-2 border-amber-500 pl-4 space-y-3">
-              <h3 className="font-bold text-stone-900 text-base">【1日目】錦秋の絶景巡りと極上温泉チェックイン</h3>
+              <h3 className="font-bold text-stone-900 text-base">【1日目】絶景巡りと極上温泉チェックイン</h3>
               <ul className="text-sm text-stone-700 space-y-2">
                 <li><span className="font-semibold text-amber-700">10:00</span> - 現地到着後、倉敷美観地区（白壁の蔵屋敷と倉敷川の舟流し）を散策。澄んだ秋空と鮮やかな景観を堪能</li>
                 <li><span className="font-semibold text-amber-700">12:30</span> - ご当地名店にて旬の味覚（幻の黒毛和牛「千屋牛（ちやぎゅう）」、瀬戸内海産の脂がのった秋鰆など）の贅沢ランチ</li>
@@ -447,7 +447,7 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岡山・倉敷・津山の掲載宿スペック一覧比較表＆宿泊者クチコミ詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
               「岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
@@ -499,7 +499,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「岡山・倉敷美観地区＆津山城！白壁の秋情景と美作三湯・千屋牛＆瀬戸内鰆｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・アクセス・特徴データ一覧</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">岡山・倉敷・津山の掲載宿の所在地・アクセス・特徴データ一覧</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>

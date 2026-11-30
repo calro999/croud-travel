@@ -7,14 +7,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '【12/31締切】あつみ温泉の湯けむりと温海川の冬味覚＆鮭遡上',
-  description: '冬の山形・鶴岡あつみ温泉！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
+  description: '冬の山形・鶴岡あつみ温泉と湯田川温泉の雪見風呂！日本海の荒波が育む寒鱈まつり・どんがら汁や庄内冬の味覚を味わう温泉旅。12月年末締切対応のふるさと納税トラベルクーポンで実質2,000円で泊まる厳選ガイド。',
   keywords: ["山形牛", "日本海地魚）と老舗温泉街の冬旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tsuruoka-atsumi-autumn-stay/",
   },
   openGraph: {
     title: '【12/31締切】あつみ温泉の湯けむりと温海川の冬味覚＆鮭遡上',
-    description: '冬の山形・鶴岡あつみ温泉！冬の風情と旬の味覚、名湯をふるさと納税トラベルクーポンでお得に楽しむ旅行ガイド。',
+    description: '冬の山形・鶴岡あつみ温泉と湯田川温泉の雪見風呂！日本海の荒波が育む寒鱈まつり・どんがら汁や庄内冬の味覚を味わう温泉旅。12月年末締切対応のふるさと納税トラベルクーポンで実質2,000円で泊まる厳選ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tsuruoka-atsumi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
     type: 'article',
@@ -381,7 +381,7 @@ export default function Page() {
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
-            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）とあつみ温泉の湯けむりと温海川の鮭遡上！出羽の秋味覚（庄内柿・山形牛・日本海地魚）と老舗温泉街の冬旅｜ふるさと納税で泊まれる名宿ガイドの旅ノウハウ</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と鶴岡・あつみ温泉の旅ノウハウ</h2>
           </div>
           <div className="space-y-4">
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -412,7 +412,7 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">あつみ温泉の湯けむりと温海川の鮭遡上！出羽の秋味覚（庄内柿・山形牛・日本海地魚）と老舗温泉街の冬旅｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">鶴岡・あつみ温泉の掲載宿スペック一覧比較表＆宿泊者クチコミ詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
               「あつみ温泉の湯けむりと温海川の鮭遡上！出羽の秋味覚（庄内柿・山形牛・日本海地魚）と老舗温泉街の冬旅｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
@@ -464,7 +464,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">あつみ温泉の湯けむりと温海川の鮭遡上！出羽の秋味覚（庄内柿・山形牛・日本海地魚）と老舗温泉街の冬旅｜ふるさと納税で泊まれる名宿ガイドエリアの宿泊施設別スペック＆滞在チェックポイント</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">鶴岡・あつみ温泉エリアの宿泊施設別スペック＆滞在チェックポイント</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>

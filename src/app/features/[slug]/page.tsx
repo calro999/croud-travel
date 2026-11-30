@@ -240,7 +240,7 @@ export default async function MonthlyFeaturePage({
               ⭐ 実際の宿泊者満足度順に厳選
             </span>
             <span className="inline-flex items-center gap-1.5 bg-slate-800/80 px-3 py-1 rounded-full border border-slate-700">
-              🕒 最終更新日: {theme.updatedAt || theme.month}
+              🕒 データ確認時点: {theme.updatedAt || theme.month}
             </span>
           </div>
 

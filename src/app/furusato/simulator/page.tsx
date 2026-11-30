@@ -41,13 +41,18 @@ export default function SimulatorPage() {
   return (
     <div className="space-y-12 max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10">
 
-      {/* 結論＆数値サマリー（S-3） */}
-      <div className="my-4 p-4 rounded-2xl bg-amber-50/80 border border-amber-200/90 shadow-2xs space-y-2">
-        <h3 className="text-xs font-black text-amber-950 flex items-center gap-1.5">
-          <span>📊</span><span>【控除上限と寄付の目安】年収別控除額と獲得クーポン額</span>
+      {/* 結論＆数値サマリー（S-3 / T-8） */}
+      <div className="my-4 p-4 rounded-2xl bg-amber-50/80 border border-amber-200/90 shadow-2xs space-y-3">
+        <h3 className="text-xs font-black text-amber-950 flex items-center justify-between">
+          <span className="flex items-center gap-1.5">
+            <span>📊</span><span>【結論：年収別控除上限と旅行クーポンの目安】早見表と残り枠活用</span>
+          </span>
+          <a href="#quick-reference-table" className="text-[11px] font-bold text-amber-900 underline hover:text-amber-700">
+            早見表へジャンプ ↓
+          </a>
         </h3>
         <p className="text-xs text-stone-700 leading-relaxed">
-          独身または共働きの場合、年収400万円で上限約42,000円（クーポン約12,000円分）、年収600万円で上限約77,000円（クーポン約23,000円分）、年収800万円で上限約129,000円（クーポン約38,000円分）が実質負担2,000円の目安です。
+          独身または共働きの場合、<strong>年収400万円で上限約42,000円</strong>（返礼品クーポン約12,000円分）、<strong>年収600万円で上限約77,000円</strong>（クーポン約23,000円分）、<strong>年収800万円で上限約129,000円</strong>（クーポン約38,000円分）が実質負担2,000円で利用できる上限目安です。12月31日の締切までに寄付を完了することで、翌々日から使える3年間有効の宿泊クーポンが手に入ります。
         </p>
       </div>
 
@@ -84,7 +89,7 @@ export default function SimulatorPage() {
       <SimulatorClient />
 
       {/* 年収別・家族構成別 控除上限額早見表（詳細表） */}
-      <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-6">
+      <section id="quick-reference-table" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-6">
         <div className="space-y-2 border-b border-slate-100 pb-4">
           <span className="text-[11px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2.5 py-1 rounded inline-block">
             INCOME &amp; DEDUCTION QUICK REFERENCE TABLE

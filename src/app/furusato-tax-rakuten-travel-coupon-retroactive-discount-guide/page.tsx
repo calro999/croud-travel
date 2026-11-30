@@ -236,7 +236,7 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
                 <span>チェックイン前日の23:59を過ぎてしまった</span>
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed">
-                当日チェックイン後はシステム上一切のクーポン後付けができません。寄付完了からクーポン付与までに中1日かかるため、直前予約には注意が必要です。
+                当日チェックイン後はシステム上一切のクーポン後付けができません。寄付完了からクーポンが利用開始日（原則翌々日）を迎えるまでに中1日かかるため、直前予約には注意が必要です。
               </p>
             </div>
 
