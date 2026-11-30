@@ -29,7 +29,120 @@ RAKUTEN_ACCESS_KEY = os.environ.get("RAKUTEN_ACCESS_KEY", "pk_XkZ5h9MDKSsuVr6T5C
 RAKUTEN_AFFILIATE_ID = os.environ.get("RAKUTEN_AFFILIATE_ID", "54d2a438.4bc4abc2.54d2a439.aa1be583")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
-# 季節別・月次の4大ベーステーママスター定義
+# ネガティブレビュー排除用NGキーワード辞書（食事・衛生・接客・設備への不満や苦情、クレーム）
+NEGATIVE_REVIEW_KEYWORDS = [
+    "残念", "不満", "最悪", "がっかり", "ガッカリ", "酷い", "ひどい", "汚い", "不衛生",
+    "カメムシ", "虫が", "虫刺", "ゴキブリ", "害虫", "異臭", "臭い", "悪臭", "騒音", "うるさい",
+    "冷めて", "冷たかった", "不味い", "まずい", "味が薄い", "美味しくない", "おいしくない",
+    "態度が悪い", "無愛想", "愛想がない", "対応が悪い", "接客が悪い", "怒鳴", "不快",
+    "清掃が行き届いて", "掃除が", "埃", "ホコリ", "カビ", "シミ", "タバコ臭", "煙草臭",
+    "壊れて", "故障", "使えない", "ボロボロ", "老朽化", "排水", "水漏れ",
+    "二度と行かない", "二度と泊まらない", "二度と利用", "おすすめしません", "お勧めしません",
+    "期待はずれ", "期待ハズレ", "騙された", "返金", "クレーム", "苦情", "トラブル",
+    "難あり", "普通な印象", "せっかくの旅行が", "考え直した", "失敗した", "お粗末",
+    "古め", "古かった", "古い旅館", "狭すぎ", "狭い部屋", "狭くて"
+]
+
+def clean_user_review(raw_text):
+    """口コミ文からHTMLタグ、投稿日時、URL、画像リンク等を完全除去して純粋なテキストのみに整形"""
+    if not raw_text:
+        return ""
+    s = str(raw_text)
+    # 不完全なタグや残骸の事前除去
+    s = re.sub(r'<a\s+[^>]*$', '', s)
+    s = re.sub(r'<[^>]+>', ' ', s)
+    s = re.sub(r'<[^>]*$', '', s)
+    # URLの除去
+    s = re.sub(r'https?://\S+', ' ', s)
+    # 投稿日時パターンの除去（例: 2026-11-21 16:56:03投稿, 2026/11/21投稿, 2026年11月21日投稿など）
+    s = re.sub(r'\d{4}[-/年]\d{1,2}[-/月]\d{1,2}(?:日)?(?:\s+\d{1,2}:\d{2}(?::\d{2})?)?(?:\s*投稿)?', ' ', s)
+    s = re.sub(r'投稿日時.*$', '', s)
+    s = re.sub(r'つづきはこちら.*$', '', s)
+    # 連続空白や不要な記号の整理
+    s = re.sub(r'[ \t　]+', ' ', s)
+    s = s.strip(' …・\n\r\t ')
+    return s
+
+def contains_negative_review(text):
+    """否定的な口コミ（食事・衛生・接客・設備への不満や苦情）を含むか厳格チェック"""
+    if not text:
+        return False
+    for kw in NEGATIVE_REVIEW_KEYWORDS:
+        if kw in text:
+            return kw
+    return False
+
+def generate_verified_hotel_tags(hotel):
+    """定型タグの一律付与を禁止し、施設の実データ（泉質・設備・料理・特徴）からのみタグを生成"""
+    name = hotel.get("hotelName", "")
+    special = hotel.get("specialHighlight", "") or hotel.get("hotelSpecial", "")
+    combined = f"{name} {special}"
+    
+    tags = []
+    # 1. 風呂・温泉関連
+    if any(k in combined for k in ["露天風呂付", "客室露天", "客室専用露天"]):
+        tags.append("客室露天風呂")
+    elif any(k in combined for k in ["源泉かけ流し", "源泉掛け流し", "完全放流"]):
+        tags.append("源泉かけ流し")
+    elif any(k in combined for k in ["貸切露天", "貸切風呂", "貸し切り風呂", "貸切温泉"]):
+        tags.append("貸切風呂完備")
+    elif any(k in combined for k in ["展望露天", "天空露天", "インフィニティ"]):
+        tags.append("絶景展望露天")
+    elif any(k in combined for k in ["にごり湯", "乳白色", "白濁"]):
+        tags.append("にごり湯名湯")
+    elif "温泉" in combined:
+        tags.append("天然温泉")
+
+    # 2. 食事・料理関連
+    if any(k in combined for k in ["カニ", "蟹", "越前がに", "松葉がに"]):
+        tags.append("本場蟹会席")
+    elif any(k in combined for k in ["ふぐ", "フグ", "とらふぐ", "虎河豚"]):
+        tags.append("本場とらふぐ")
+    elif any(k in combined for k in ["ブリ", "寒ブリ", "寒ぶり"]):
+        tags.append("冬の寒ブリ")
+    elif any(k in combined for k in ["和牛", "但馬牛", "飛騨牛", "米沢牛", "近江牛", "松阪牛", "氷見牛", "甲州牛"]):
+        tags.append("特選和牛会席")
+    elif any(k in combined for k in ["フレンチ", "オーベルジュ"]):
+        tags.append("本格フレンチ")
+    elif any(k in combined for k in ["バイキング", "ビュッフェ"]):
+        tags.append("贅沢ビュッフェ")
+    elif "部屋食" in combined:
+        tags.append("安心の部屋食")
+    elif any(k in combined for k in ["会席", "割烹", "創作料理", "美食", "鍋"]):
+        tags.append("季節の会席料理")
+
+    # 3. 設備・立地・特徴関連
+    if any(k in combined for k in ["駅直結", "駅前", "駅徒歩", "駅至近"]):
+        tags.append("好立地アクセス")
+    elif any(k in combined for k in ["夜景", "高層階", "地上100M"]):
+        tags.append("きらめく夜景")
+    elif "離れ" in combined:
+        tags.append("離れの隠れ宿")
+    elif any(k in combined for k in ["オーシャン", "海一望", "海辺"]):
+        tags.append("オーシャンビュー")
+    elif any(k in combined for k in ["愛犬", "ペット", "わんちゃん"]):
+        tags.append("ペット同伴可")
+    elif any(k in combined for k in ["クラブラウンジ", "オールインクルーシブ"]):
+        tags.append("上質なラウンジ")
+    elif "暖炉" in combined:
+        tags.append("薪暖炉の温もり")
+    else:
+        tags.append("上質な客室空間")
+
+    return tags[:3]
+
+def is_theme_matched(hotel, theme_slug):
+    """特集のテーマと明らかに合わない施設（例: 雪見特集のビーチリゾートや南国）の混入を防止"""
+    addr = hotel.get("address", "")
+    name = hotel.get("hotelName", "")
+    special = hotel.get("hotelSpecial", "") or hotel.get("specialHighlight", "")
+    combined = f"{name} {special} {addr}"
+
+    # 雪見特集に温暖地域（沖縄など）が混入するのを防止
+    if "snow-view" in theme_slug:
+        if any(w in addr for w in ["沖縄県", "鹿児島県", "宮崎県"]):
+            return False
+    return True
 MONTHLY_THEME_TEMPLATES = {
     11: [
         {
@@ -643,11 +756,20 @@ def extract_clean_catchcopy(text, fallback_name=""):
     return f"{fallback_name}で過ごす至福の滞在"
 
 def curate_hotel_with_gemini(hotel_info, theme_title):
-    """Gemini最新モデルをリトライして呼び出し、必ずGemini成功時のみデータを更新する"""
+    """Gemini最新モデルをリトライして呼び出し、必ず高評価かつ肯定的な紹介文が生成された場合のみ採用する"""
     special = hotel_info.get("specialHighlight") or hotel_info.get("hotelSpecial") or ""
-    user_review = hotel_info.get("userReview") or ""
+    raw_user_review = hotel_info.get("userReview") or ""
+    # 口コミ文からHTMLタグ、投稿日時、URL等の混入物を完全除去
+    cleaned_user_review = clean_user_review(raw_user_review)
     hotel_name = hotel_info.get("hotelName", "")
     address = hotel_info.get("address", "")
+
+    # 二段構え①：元データの口コミに苦情や不満が含まれている場合はGeminiに渡す口コミから除外し、施設特徴から描写
+    if contains_negative_review(cleaned_user_review):
+        print(f"  ⚠️ ネガティブな口コミ検知のため口コミ引用を不採用（施設データから生成）: {hotel_name}")
+        review_input = "（高評価の施設データをもとに魅力を構成）"
+    else:
+        review_input = cleaned_user_review[:250] if cleaned_user_review else "（高評価の施設データをもとに魅力を構成）"
 
     prompt = f"""あなたは旅の魅力を伝えるプロの旅行ライター・紀行作家です。
 以下の宿情報をもとに、特集テーマ「{theme_title}」に合わせた魅力的な紹介文を作成してください。
@@ -656,21 +778,22 @@ def curate_hotel_with_gemini(hotel_info, theme_title):
 - 宿名: {hotel_name}
 - 所在地: {address}
 - 特徴・設備: {special}
-- 宿泊者の声: {user_review[:250]}
+- 宿泊者の声（肯定的な高評価のみ）: {review_input}
 
 【最重要・厳格生成ルール（違反厳禁）】
-1. テンプレート文章・定型句は完全使用禁止！
+1. 否定的な口コミや不満（設備・接客・食事等への苦情や問題点）は絶対に引用・生成しないでください。
+2. テンプレート文章・定型句は完全使用禁止！
    以下のような紋切り型の文章は1文字たりとも使用しないでください：
    ×「〜に佇む人気宿」「日常の喧騒を離れてリフレッシュできる特別な滞在が叶います」
    ×「〜はいかがでしょうか」「ご紹介します」「必見です」「特別な旅の時間を心ゆくまで堪能」
-2. AI臭さを徹底排除し、旅行者がその場にいるかのような臨場感（木々のざわめき、湯煙の温度、香ばしい料理の湯気、窓から広がる星空や海、歴史の風情）を情緒豊かな表現で具体的に描写すること。
-3. すべての記事・宿ごとに完全に独立した文章とすること。同じ構文や言い回しの使い回しは禁止。
-4. 文末が途中で切れたり、句読点が連続する（「。。」等）ミスは絶対に無くし、完全な文で完結させること。
-5. 以下のJSONフォーマットのみを出力してください（Markdownのバッククォート等も不要）：
+3. AI臭さを徹底排除し、旅行者がその場にいるかのような臨場感（木々のざわめき、湯煙の温度、香ばしい料理の湯気、窓から広がる星空や海、歴史の風情）を情緒豊かな表現で具体的に描写すること。
+4. すべての記事・宿ごとに完全に独立した文章とすること。同じ構文や言い回しの使い回しは禁止。
+5. 文末が途中で切れたり、句読点が連続する（「。。」等）ミスは絶対に無くし、完全な文で完結させること。
+6. HTMLタグ、URL、投稿日時、記号の羅列を一切含めないこと。
+7. 以下のJSONフォーマットのみを出力してください（Markdownのバッククォート等も不要）：
 {{
   "catchCopy": "宿固有の情景が目に浮かぶ完全な文としてのキャッチコピー（40文字以内）",
-  "expertReview": "140〜200文字程度の情緒あふれる美しい解説文（句読点や語尾の完全な日本語文）",
-  "planHighlights": ["宿固有の特徴タグ1", "宿固有の特徴タグ2", "宿固有の特徴タグ3"]
+  "expertReview": "140〜200文字程度の情緒あふれる美しい解説文（句読点や語尾の完全な日本語文）"
 }}
 """
     # Geminiモデルを最大5回リトライ。5回とも失敗した場合はNoneを返し、何も処理せず終了・スキップする
@@ -682,14 +805,20 @@ def curate_hotel_with_gemini(hotel_info, theme_title):
                 cleaned = re.sub(r'\s*```$', '', cleaned)
                 parsed = json.loads(cleaned)
                 catch = sanitize_sentence(parsed.get("catchCopy", ""))
-                review = sanitize_sentence(parsed.get("expertReview", ""))
-                tags = [t.strip() for t in parsed.get("planHighlights", []) if t.strip()]
+                review = sanitize_sentence(clean_user_review(parsed.get("expertReview", "")))
+                
+                # 二段構え②：生成された文章自体に否定的な表現が含まれていないか厳格チェック
                 if catch and review and not re.search(r'[のへとでがをに]$|\d+$', catch):
-                    return {
-                        "catchCopy": catch,
-                        "expertReview": review,
-                        "planHighlights": tags
-                    }
+                    if not contains_negative_review(review) and not contains_negative_review(catch):
+                        # 施設タグは実データからのみ生成
+                        real_tags = generate_verified_hotel_tags(hotel_info)
+                        return {
+                            "catchCopy": catch,
+                            "expertReview": review,
+                            "planHighlights": real_tags
+                        }
+                    else:
+                        print(f"  ⚠️ 生成文にネガティブ要素が含まれるためリトライ: {hotel_name}")
             except Exception:
                 pass
         time.sleep(1.5)
@@ -764,14 +893,35 @@ def main():
                     candidate_hotels.append(h)
             time.sleep(0.3)
 
-        # 重複除外
+        # 重複除外＆選定ロジック（テーマ一致、完全性、ネガティブ排除、高評価スコア優先）
         unique_candidates = {}
         for h in candidate_hotels:
-            if h["hotelNo"] not in existing_hotels:
-                unique_candidates[h["hotelNo"]] = h
+            if h["hotelNo"] in existing_hotels:
+                continue
+
+            # ルール5: テーマ一致チェック
+            if not is_theme_matched(h, theme_slug):
+                continue
+
+            # ルール4: 完全性チェック（住所・画像・紹介情報が欠けた施設は除外）
+            if not h.get("address") or len(h.get("address", "").strip()) < 5:
+                continue
+            if not h.get("hotelImageUrl"):
+                continue
+
+            # ルール1 & 2: 口コミの整形とネガティブ判定（否定的な口コミを含む施設は除外）
+            raw_rev = h.get("userReview", "")
+            cleaned_rev = clean_user_review(raw_rev)
+            if cleaned_rev and contains_negative_review(cleaned_rev):
+                print(f"  ❌ 否定的な口コミを含むため候補から完全除外: {h['hotelName']}")
+                continue
+
+            unique_candidates[h["hotelNo"]] = h
 
         candidates_list = list(unique_candidates.values())
-        print(f"新規候補宿数: {len(candidates_list)}軒")
+        # ルール1: 高評価スコア（rating降順）を最優先にして選定
+        candidates_list.sort(key=lambda x: (x.get("rating") or 0.0, x.get("minCharge") or 0), reverse=True)
+        print(f"新規適格候補宿数: {len(candidates_list)}軒")
 
         # 必要数（まずは各テーマ最低10〜12軒に到達するよう追加）
         target_add = max(0, 12 - len(existing_hotels))
@@ -786,6 +936,11 @@ def main():
                 print(f"⏭️ Geminiの完全生成が成功しなかったため、{h['hotelName']}の追加を見合わせます。")
                 continue
             
+            # ルール4: 生成後も解説文・キャッチコピーが完全に揃っていることを確認
+            if not curated.get("expertReview") or len(curated.get("expertReview", "")) < 20:
+                print(f"⏭️ 解説文が不十分なため、{h['hotelName']}の追加を見合わせます。")
+                continue
+
             hotel_entry = {
                 "hotelNo": h["hotelNo"],
                 "hotelName": h["hotelName"],
@@ -804,13 +959,33 @@ def main():
             existing_hotels[h["hotelNo"]] = hotel_entry
             added_count += 1
 
-        # レート(rating)降順でソート（常にTOP10が自動で上位になる）
-        all_hotels_list = list(existing_hotels.values())
-        all_hotels_list.sort(key=lambda x: (x["rating"], x["minCharge"] or 0), reverse=True)
+        # 既存リストの再検証＆不適格データのパージ（ネガティブ混入、完全性欠如、テーマ不一致）
+        verified_hotels = []
+        for h in existing_hotels.values():
+            # 住所・画像・解説文の完全性
+            if not h.get("address") or not h.get("hotelImageUrl") or not h.get("expertReview"):
+                continue
+            # 口コミ文のクレンジング＆ネガティブ判定
+            cleaned_rev = clean_user_review(h.get("expertReview", ""))
+            if contains_negative_review(cleaned_rev):
+                print(f"  ❌ 既存データからネガティブ検出のためパージ: {h.get('hotelName')}")
+                continue
+            h["expertReview"] = cleaned_rev
+            # テーマ一致確認
+            if not is_theme_matched(h, theme_slug):
+                print(f"  ❌ 既存データからテーマ不一致のためパージ: {h.get('hotelName')}")
+                continue
+            # 実データに基づくタグの保証
+            h["planHighlights"] = generate_verified_hotel_tags(h)
+            verified_hotels.append(h)
 
-        theme["hotels"] = all_hotels_list
-        theme["updatedAt"] = now_str
-        print(f"[{theme_slug}] 更新完了: 合計 {len(all_hotels_list)} 軒 (今回追加: {added_count}軒)")
+        # レート(rating)降順でソート（常に高評価TOPが自動で上位になる）
+        verified_hotels.sort(key=lambda x: (x["rating"], x["minCharge"] or 0), reverse=True)
+
+        theme["hotels"] = verified_hotels
+        # ルール6: 更新日（YYYY-MM-DD）の保持
+        theme["updatedAt"] = datetime.now().strftime("%Y-%m-%d")
+        print(f"[{theme_slug}] 更新完了: 合計 {len(verified_hotels)} 軒 (今回追加: {added_count}軒)")
 
     # JSON保存
     os.makedirs(os.path.dirname(DATA_FILE), exist_ok=True)

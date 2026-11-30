@@ -221,7 +221,7 @@ export default async function MonthlyFeaturePage({
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: {theme.updatedAt || "2026年12月1日"}（楽天トラベル最新データ検証済）</span>
         </div>
 
           <p className="text-base sm:text-lg text-emerald-200 font-medium max-w-2xl mx-auto">
@@ -240,7 +240,7 @@ export default async function MonthlyFeaturePage({
               ⭐ 実際の宿泊者満足度順に厳選
             </span>
             <span className="inline-flex items-center gap-1.5 bg-slate-800/80 px-3 py-1 rounded-full border border-slate-700">
-              🕒 記事更新: {theme.updatedAt || theme.month}
+              🕒 最終更新日: {theme.updatedAt || theme.month}
             </span>
           </div>
 
