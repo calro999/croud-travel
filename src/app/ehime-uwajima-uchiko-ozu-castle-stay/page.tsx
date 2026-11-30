@@ -52,6 +52,13 @@ export default function Page() {
             <span>UWAJIMA & OZU HERITAGE GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「愛媛・宇和島＆内子・大洲」現存宇和島城・宇和島鯛めし＆内子白壁・大洲城下町宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             黒潮が洗う宇和海リアス式海岸の恵みと、伊達十万石の誇り高き文化が根付く南予地方。「現存十二天守」の一つが静かに海を見晴らす「宇和島城」。新鮮な真鯛の刺身を生卵と特製タレで熱々ご飯にかける絶品「宇和島鯛めし」。木蝋と製糸で栄えた白壁土蔵が壮麗に連なる「内子」。そして清流肱川の鵜飼いと日本初・木造天守宿泊（キャッスルステイ）で世界が注目する「伊予の小京都・大洲」。愛媛・南予の悠久の物語へご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」へは、松山空港よりリムジンバス乗車約25分、一番町下車徒歩約3分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」は『歴史と文化の街・松山の中心地、大街道に誕生した新たな街のシンボル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」と「ホテルイシバシ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」へは、松山空港よりリムジンバス乗車約25分、一番町下車徒歩約3分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」は『歴史と文化の街・松山の中心地、大街道に誕生した新たな街のシンボル。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ松山大街道」と「ホテルイシバシ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -823,7 +830,7 @@ export default function Page() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/autumn-budget-ehime-matsuyama-station-castle-taimeshi-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/17668/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「松山市駅・大街道」松山城紅葉＆名物鯛めし！2,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
@@ -875,6 +882,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"愛媛・宇和島＆内子・大洲：現存天守・鯛めし＆白壁町並み・大洲城宿 厳選ガイド"} url={"https://croud-travel.pages.dev/ehime-uwajima-uchiko-ozu-castle-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="ehime-uwajima-uchiko-ozu-castle-stay" />
 </div>

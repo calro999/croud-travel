@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月千葉】冬の鴨川シーワールドシャチパフォーマンスと小湊鯛の浦温泉・外房寒金目鯛煮付け＆房総伊勢海老を堪能する絶景名宿5選',
-  description: '11月から1月、南房総・外房鴨川は温暖な黒潮の影響を受け、真冬でも穏やかな気候の中で冬の海絶景を満喫できる関東随一の避寒地です。',
+  title: '【冬の千葉】冬の鴨川シーワールドシャチパフォーマンスと小湊鯛の浦温泉・外房寒金目鯛煮付け',
+  description: '11月から1月、南房総・外房鴨川は温暖な黒潮の影響を受け、真冬でも穏やかな気候の中で冬の海絶景を満喫できる関東随一の避寒地です。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '鴨川 冬 旅行, 鴨川シーワールド ホテル, 小湊 鯛の浦 温泉, 鴨川館, 吉夢, 鴨川シーワールドホテル, 宿中屋, 海辺の宿 恵比寿, 外房 寒金目鯛 煮付け, 房総 伊勢海老, 誕生寺 初詣, 11月 12月 1月 千葉旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-chiba-kamogawa-seaworld-kominato-kinmedai-stay/"
   },
   openGraph: {
     title: '11・12・1月千葉：房総伊勢海老！名宿5選',
-    description: '11月から1月、南房総・外房鴨川は温暖な黒潮の影響を受け、真冬でも穏やかな気候の中で冬の海絶景を満喫できる関東随一の避寒地です。',
+    description: '11月から1月、南房総・外房鴨川は温暖な黒潮の影響を受け、真冬でも穏やかな気候の中で冬の海絶景を満喫できる関東随一の避寒地です。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-chiba-kamogawa-seaworld-kominato-kinmedai-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -284,6 +284,13 @@ export default function ChibaKamogawaKominatoWinterPage() {
             11月・12月・1月 冬の千葉・外房鴨川シーワールド＆小湊鯛の浦温泉特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月千葉」冬の鴨川シーワールドシャチパフォーマンスと小湊鯛の浦温泉・外房寒金目鯛煮付け＆房総伊勢海老を堪能する絶景名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             黒潮が運ぶ温かな海風が冬の寒さを和らげる南房総・外房鴨川。澄み切った青空の下、太平洋をバックに繰り広げられる「鴨川シーワールド」のシャチたちの豪快な跳躍、神秘の海「小湊鯛の浦」の遊覧、そして日蓮聖人誕生の名刹「誕生寺」の清らかな新春初詣。真冬に極上の脂を蓄えた「外房寒金目鯛の姿煮」と甘み豊かな房総伊勢海老に舌鼓を打ち、水平線から昇る感動の朝日温泉に浸かる贅沢な冬旅をご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function ChibaKamogawaKominatoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月千葉】冬の鴨川シーワールドシャチパフォーマンスと小湊鯛の浦温泉・外房寒金目鯛煮付け＆房総伊勢海老を堪能する絶景名宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-kamogawa-seaworld-kominato-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の千葉】冬の鴨川シーワールドシャチパフォーマンスと小湊鯛の浦温泉・外房寒金目鯛煮付け"} url={"https://croud-travel.pages.dev/winter-chiba-kamogawa-seaworld-kominato-kinmedai-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -319,7 +326,7 @@ export default function ChibaKamogawaKominatoWinterPage() {
               鴨川から車で約15分の小湊地区は、日蓮聖人が誕生した歴史深い町。国の特別天然記念物「鯛の浦」では、本来深海にいるはずのマダイが水面近くまで群泳する世界的にも珍しい光景を遊覧船から目の当たりにできます。また、荘厳な大本山「誕生寺」への新春初詣は、海を望む厳かな境内の中で清々しい新年の祈りを捧げるのに最高の場所です。
             </p>
             <p>
-              そして夜の主役は、外房の冬の荒波が育て上げた最高級魚「外房寒金目鯛」。冬の水温低下とともに身にびっしりと上質な脂を蓄えた金目鯛は、丸ごと一尾を秘伝の甘辛いタレで照りよく煮付けることで、皮目のゼラチン質とほろほろと解ける白身の濃厚な旨味が口の中でとろけます。さらに、秋から冬にかけて身が引き締まる房総伊勢海老のお造りや鬼殻焼き、鮑の踊り焼き。水平線から昇る朝日を眺めながら入る展望露天風呂とともに、心も体も幸福感で満たされる冬の逃避行がここにあります。
+              そして夜の主役は、外房の冬の荒波が育て上げた極上魚「外房寒金目鯛」。冬の水温低下とともに身にびっしりと上質な脂を蓄えた金目鯛は、丸ごと一尾を秘伝の甘辛いタレで照りよく煮付けることで、皮目のゼラチン質とほろほろと解ける白身の濃厚な旨味が口の中でとろけます。さらに、秋から冬にかけて身が引き締まる房総伊勢海老のお造りや鬼殻焼き、鮑の踊り焼き。水平線から昇る朝日を眺めながら入る展望露天風呂とともに、心も体も幸福感で満たされる冬の逃避行がここにあります。
             </p>
           </div>
         </section>
@@ -675,7 +682,17 @@ export default function ChibaKamogawaKominatoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月千葉】冬の鴨川シーワールドシャチパフォーマンスと小湊鯛の浦温泉・外房寒金目鯛煮付け＆房総伊勢海老を堪能する絶景名宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-kamogawa-seaworld-kominato-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の千葉】冬の鴨川シーワールドシャチパフォーマンスと小湊鯛の浦温泉・外房寒金目鯛煮付け"} url={"https://croud-travel.pages.dev/winter-chiba-kamogawa-seaworld-kominato-kinmedai-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-chiba-kamogawa-seaworld-kominato-kinmedai-stay" />
 </div>

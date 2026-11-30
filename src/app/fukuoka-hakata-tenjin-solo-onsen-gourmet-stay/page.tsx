@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/fukuoka-hakata-tenjin-solo-onsen-gourmet-stay/" },
-  title: '福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食！美食とサウナを満喫する極上宿 厳選3選',
+  title: '福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食',
   description: '福岡空港から地下鉄でわずか約5分のメガシティ・博多＆天神！「屋上に天然温泉アウトドアスパ＆プール」を擁するランドマーク「都ホテル 博多」、キャナルシティ直結で天然温泉と豪華海鮮丼朝食が自慢の「ドーミーインPREMIUM博多・キャナルシティ前」、天神のど真ん中でスカイスパを誇る「カンデオホテルズ福岡天神」を徹底比較。',
   keywords: '博多 出張 ホテル 温泉,福岡 一人旅 ホテル おすすめ,都ホテル博多 温泉,ドーミーインPREMIUM博多 宿泊,天神 サウナ ホテル',
   openGraph: {
-    title: '福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食！美食とサウナを満喫する極上宿 厳選3選',
+    title: '福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食',
     description: '福岡空港から地下鉄でわずか約5分のメガシティ・博多＆天神！「屋上に天然温泉アウトドアスパ＆プール」を擁するランドマーク「都ホテル 博多」、キャナルシティ直結で天然温泉と豪華海鮮丼朝食が自慢の「ドーミーインPREMIUM博多・キャナルシティ前」、天神のど真ん中でスカイスパを誇る「カンデオホテルズ福岡天神」を徹底比較。',
     url: 'https://croud-travel.pages.dev/fukuoka-hakata-tenjin-solo-onsen-gourmet-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食！美食とサウナを満喫する極上宿 厳選3選',
+    headline: '福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食',
     description: '福岡空港から地下鉄でわずか約5分のメガシティ・博多＆天神！「屋上に天然温泉アウトドアスパ＆プール」を擁するランドマーク「都ホテル 博多」、キャナルシティ直結で天然温泉と豪華海鮮丼朝食が自慢の「ドーミーインPREMIUM博多・キャナルシティ前」、天神のど真ん中でスカイスパを誇る「カンデオホテルズ福岡天神」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>福岡・博多出張＆温泉スパ特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「福岡・博多出張＆ご褒美ソロ旅」博多駅直結・屋上温泉スパ・名物もつ鍋朝食！美食とサウナを満喫する極上宿 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           福岡空港から地下鉄でわずか約5分のメガシティ・博多＆天神！「屋上に天然温泉アウトドアスパ＆プール」を擁するランドマーク「都ホテル 博多」、キャナルシティ直結で天然温泉と豪華海鮮丼朝食が自慢の「ドーミーインPREMIUM博多・キャナルシティ前」、天神のど真ん中でスカイスパを誇る「カンデオホテルズ福岡天神」を徹底比較。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食！美食とサウナを満喫する極上宿 厳選3選"} url={"https://croud-travel.pages.dev/fukuoka-hakata-tenjin-solo-onsen-gourmet-stay/"} />
+        <ShareButtons title={"福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食"} url={"https://croud-travel.pages.dev/fukuoka-hakata-tenjin-solo-onsen-gourmet-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -424,7 +431,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -478,7 +485,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食！美食とサウナを満喫する極上宿 厳選3選"} url={"https://croud-travel.pages.dev/fukuoka-hakata-tenjin-solo-onsen-gourmet-stay/"} />
+        <ShareButtons title={"福岡・博多出張＆ご褒美ソロ旅：博多駅直結・屋上温泉スパ・名物もつ鍋朝食"} url={"https://croud-travel.pages.dev/fukuoka-hakata-tenjin-solo-onsen-gourmet-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="fukuoka-hakata-tenjin-solo-onsen-gourmet-stay" />
 </div>

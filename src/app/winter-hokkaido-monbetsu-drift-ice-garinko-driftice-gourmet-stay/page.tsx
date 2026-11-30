@@ -24,15 +24,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ＆ホタテを満喫する冬の厳選宿5選',
-  description: 'オホーツク海に押し寄せる白銀の流氷原を突き進む「流氷砕氷船ガリンコ号III IMERU」徹底攻略ガイド。',
+  title: '【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ',
+  description: 'オホーツク海に押し寄せる白銀の流氷原を突き進む「流氷砕氷船ガリンコ号III IMERU」徹底攻略ガイド。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '紋別, 流氷, ガリンコ号, ガリンコ号III IMERU, オホーツクタワー, 網走, 北天の丘あばしり湖鶴雅リゾート, ホテルオホーツクパレス, 毛ガニ, ホタテ, 冬の北海道旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-hokkaido-monbetsu-drift-ice-garinko-driftice-gourmet-stay/',
   },
   openGraph: {
-    title: '【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ＆ホタテを満喫する冬の厳選宿5選',
-    description: 'オホーツク海に押し寄せる白銀の流氷原を突き進む「流氷砕氷船ガリンコ号III IMERU」徹底攻略ガイド。',
+    title: '【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ',
+    description: 'オホーツク海に押し寄せる白銀の流氷原を突き進む「流氷砕氷船ガリンコ号III IMERU」徹底攻略ガイド。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-monbetsu-drift-ice-garinko-driftice-gourmet-stay/',
     siteName: 'トラベルマップ - 日本の観光名所＆ホテル厳選ガイド',
     locale: 'ja_JP',
@@ -149,11 +149,6 @@ export default function MonbetsuDriftIcePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       {/* パンくずリスト */}
       <nav className="bg-white border-b border-slate-200">
         <div className="max-w-6xl mx-auto px-4 py-3 text-xs sm:text-sm text-slate-600 flex items-center gap-1.5 flex-wrap">
@@ -175,6 +170,13 @@ export default function MonbetsuDriftIcePage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight sm:leading-tight mb-6">「紋別流氷観光＆ガリンコ号」<br className="hidden sm:inline" /> ドリルが氷を砕く圧巻の航海！氷海オホーツクタワーと<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-200 via-sky-200 to-amber-200"> 冬の味覚の王様「毛ガニ・ホタテ」を満喫する厳選宿5選 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto mb-8">
             シベリアのアムール川から千数百キロを旅し、オホーツク海を白銀に埋め尽くす大自然の神秘「流氷」。船首の巨大スクリュードリルで厚い氷塊を豪快に割り進む「流氷砕氷船ガリンコ号III IMERU」の圧倒的迫力と、海底から氷を観察する「オホーツクタワー」。極寒の海が育む濃厚な毛ガニと甘み際立つホタテに舌鼓を打ち、極楽の温泉で温まるオホーツクの冬物語。
@@ -188,7 +190,7 @@ export default function MonbetsuDriftIcePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ＆ホタテを満喫する冬の厳選宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-monbetsu-drift-ice-garinko-driftice-gourmet-stay/"} />
+        <ShareButtons title={"【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ"} url={"https://croud-travel.pages.dev/winter-hokkaido-monbetsu-drift-ice-garinko-driftice-gourmet-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -703,7 +705,7 @@ export default function MonbetsuDriftIcePage() {
         {/* よくある質問（FAQ） */}
         
 
-        {/* 内部リンク・関連特集セクション */}
+        ,{/* 内部リンク・関連特集セクション */}
         <section className="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-md">
           <h2 className="text-lg sm:text-xl font-bold mb-4 flex items-center gap-2"><Heart className="w-5 h-5 text-rose-400" />
             あわせて読みたい！冬の北海道・海鮮温泉旅おすすめ特集</h2>
@@ -744,9 +746,18 @@ export default function MonbetsuDriftIcePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ＆ホタテを満喫する冬の厳選宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-monbetsu-drift-ice-garinko-driftice-gourmet-stay/"} />
+        <ShareButtons title={"【紋別流氷観光＆ガリンコ号】巨大ドリルで氷を砕く圧巻の航海！氷海オホーツクタワー・極上毛ガニ"} url={"https://croud-travel.pages.dev/winter-hokkaido-monbetsu-drift-ice-garinko-driftice-gourmet-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

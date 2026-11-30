@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣・阿久根の華アジ＆さつま黒豚名宿5選',
+  title: '【冬の鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣',
   description: 'シベリアから1万羽を超えるツルが越冬飛来する世界屈指の冬の奇跡「出水のツル渡来地」。薩摩武士の気風を今に伝える重要伝統的建造物群「出水麓武家。',
   keywords: '出水のツル 渡来地, 出水麓武家屋敷群 初詣, 阿久根 華アジ, かごしま黒豚, 宮之城温泉 手塚ryokan, 紫尾温泉 しび荘, 出水赤鶏, 11月 12月 1月 鹿児島 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagoshima-izumi-crane-akune-kurobuta-stay/"
   },
   openGraph: {
-    title: '【11・12・1月鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣・阿久根の華アジ＆さつま黒豚名宿5選',
+    title: '【冬の鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣',
     description: 'シベリアから1万羽を超えるツルが越冬飛来する世界屈指の冬の奇跡「出水のツル渡来地」。薩摩武士の気風を今に伝える重要伝統的建造物群「出水麓武家。',
     url: 'https://croud-travel.pages.dev/winter-kagoshima-izumi-crane-akune-kurobuta-stay/',
     siteName: '地域の宿探訪',
@@ -50,7 +50,7 @@ export default function KagoshimaIzumiAkunePage() {
               access: "出水駅より車で約８分、南九州西回り自動車道水俣ＩＣより約３０分",
               special: "鶴の飛来地として知られる鹿児島県出水市。気品あるヨーロピアン風の佇まいが別世界へと誘ってくれるホテル",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F196041%2F196041.html",
-              story: "出水駅のほど近くに佇み、優雅なヨーロッパ調の意匠と広々とした客室で上質なステイを提供する隠れ家ラグジュアリーホテル「ホテル泉國邸（せんこくてい）」。館内に一歩足を踏み入れると、アンティーク調の家具や調度品が配された落ち着いた空間が広がり、日常の喧騒を忘れさせてくれます。冬期は世界的なツル渡来地として名高い出水ツル観察センターや、出水麓武家屋敷群へのアクセス拠点として絶好のロケーション。客室は全室がゆったりとした設計で、冬の冷えた身体を癒やす大型バスルームや最高級ベッドを完備。夕食には北薩摩の誇るブランド牛「さつま福永牛」や出水特産の赤鶏、近海鮮魚を華やかな洋食コースで堪能でき、大人の特別な冬の旅行にふさわしい贅沢な一夜が叶います。",
+              story: "出水駅のほど近くに佇み、優雅なヨーロッパ調の意匠と広々とした客室で上質なステイを提供する隠れ家ラグジュアリーホテル「ホテル泉國邸（せんこくてい）」。館内に一歩足を踏み入れると、アンティーク調の家具や調度品が配された落ち着いた空間が広がり、日常の喧騒を忘れさせてくれます。冬期は世界的なツル渡来地として名高い出水ツル観察センターや、出水麓武家屋敷群へのアクセス拠点として絶好のロケーション。客室は全室がゆったりとした設計で、冬の冷えた身体を癒やす大型バスルームや極上ベッドを完備。夕食には北薩摩の誇るブランド牛「さつま福永牛」や出水特産の赤鶏、近海鮮魚を華やかな洋食コースで堪能でき、大人の特別な冬の旅行にふさわしい贅沢な一夜が叶います。",
               roomTip: "エグゼクティブ・スイートまたはデラックスツイン。ヨーロッパの邸宅のような高い天井と広々としたリビングで、優雅な読書やワイン時間を愉しめます。",
               gourmetTip: "「北薩摩厳選ディナーコース」。柔らかくジューシーなさつま黒毛和牛のグリルと、出水産赤鶏、冬の近海魚介のカルパッチョを味わう本格コース。",
               highlights: [
@@ -170,7 +170,7 @@ export default function KagoshimaIzumiAkunePage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kagoshima-izumi-crane-akune-kurobuta-stay/"
         },
-        "headline": "【11・12・1月鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣・阿久根の華アジ＆さつま黒豚名宿5選",
+        "headline": "【冬の鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣",
         "description": "シベリアから1万羽を超えるツルが越冬飛来する世界屈指の冬の奇跡「出水のツル渡来地」。薩摩武士の気風を今に伝える重要伝統的建造物群「出水麓武家屋敷群」での雪の初詣。東シナ海・阿久根港が誇る冬のブランド魚「華アジ」や天然ウニ、かごしま黒豚と出水赤鶏。紫尾神社の拝殿下から湧く名湯「神の湯」や宮之城温泉の極上美肌露天に癒やされる厳選宿5選を徹底特集します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/196041/196041.jpg",
         "datePublished": "2026-10-25T21:00:00+09:00",
@@ -254,6 +254,13 @@ export default function KagoshimaIzumiAkunePage() {
             11月〜1月限定・北薩摩の冬の奇跡＆極上温泉特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight md:leading-snug text-balance">「11・12・1月鹿児島」出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣・阿久根の華アジ＆さつま黒豚名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-xs sm:text-sm md:text-base leading-relaxed max-w-3xl mx-auto font-medium">
             冬の空を埋め尽くす1万羽のツルの壮大な飛翔。薩摩武士の面影を残す出水麓武家屋敷群での初詣と、東シナ海が育む極上ブランド「華アジ」＆かごしま黒豚。紫尾神社の拝殿下から湧く奇跡の「神の湯」や宮之城温泉の極上美肌露天へご案内します。
           </p>
@@ -266,7 +273,7 @@ export default function KagoshimaIzumiAkunePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣・阿久根の華アジ＆さつま黒豚名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-izumi-crane-akune-kurobuta-stay/"} />
+        <ShareButtons title={"【冬の鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣"} url={"https://croud-travel.pages.dev/winter-kagoshima-izumi-crane-akune-kurobuta-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -388,7 +395,7 @@ export default function KagoshimaIzumiAkunePage() {
         <section className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200 shadow-sm space-y-6">
           <div className="border-l-4 border-rose-600 pl-4">
             <span className="text-xs font-bold text-rose-700 tracking-wider uppercase">Local Food & Culture</span>
-            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の北薩摩で絶対に味わうべき三大味覚：阿久根華アジ・かごしま黒豚・出水赤鶏</h2>
+            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の北薩摩でぜひ味わうべき三大味覚：阿久根華アジ・かごしま黒豚・出水赤鶏</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-stone-700">
@@ -529,7 +536,17 @@ export default function KagoshimaIzumiAkunePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣・阿久根の華アジ＆さつま黒豚名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-izumi-crane-akune-kurobuta-stay/"} />
+        <ShareButtons title={"【冬の鹿児島】出水＆阿久根・さつま！世界屈指のツル渡来地「一万羽のツル」と出水麓武家屋敷初詣"} url={"https://croud-travel.pages.dev/winter-kagoshima-izumi-crane-akune-kurobuta-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagoshima-izumi-crane-akune-kurobuta-stay" />
 </div>

@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛＆名物いなり名宿5選',
+  title: '【冬の愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛',
   description: '新春の祈りと奥三河の秘湯に癒やされる11〜1月の愛知・東三河旅行完全ガイド。日本三大稲荷として全国から信仰を集める「豊川稲荷（妙厳寺）」の新春初詣や。',
   keywords: '豊川稲荷 初詣, 湯谷温泉 雪見露天, 霊狐塚 パワースポット, 豊川いなり寿司, 奥三河 温泉, 鳳来牛 宿, 三河牛 すき焼き, 愛知 冬 旅行, 新城市 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛＆名物いなり名宿5選',
+    title: '【冬の愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛',
     description: '新春の祈りと奥三河の秘湯に癒やされる11〜1月の愛知・東三河旅行完全ガイド。日本三大稲荷として全国から信仰を集める「豊川稲荷（妙厳寺）」の新春初詣や。',
     url: 'https://croud-travel.pages.dev/winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function AichiToyokawaYuyaWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛＆名物いなり名宿5選",
+        "headline": "【冬の愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛",
         "description": "新春の祈りと奥三河の秘湯に癒やされる11〜1月の愛知・東三河旅行完全ガイド。日本三大稲荷として全国から信仰を集める「豊川稲荷（妙厳寺）」の新春初詣や、千体余りの白狐が佇む神秘の「霊狐塚」、門前町を彩る多彩な「豊川いなり寿司」。足を延ばして宇連川の渓谷美と雪景色を望む開湯1300年の名湯「湯谷温泉」での源泉掛け流し雪見露天風呂、極上の三河牛・鳳来牛会席を堪能できる厳選名宿5選を詳しくご紹介します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/19821/19821.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,53 +87,7 @@ export default function AichiToyokawaYuyaWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "日本三大稲荷「豊川稲荷（妙厳寺）」の新春初詣の混雑状況と見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "豊川稲荷は正式名称を「宗教法人 豊川閣妙厳寺（みょうごんじ）」と称する曹洞宗の寺院で、室町時代（1441年）に創建された名刹です。正月三が日には東海地方をはじめ全国から約150万人もの参拝客が訪れます。本殿（大本殿）での新春祈祷はもちろん、境内の奥に位置する「霊狐塚（れいこづか）」は見逃せません。岩山の上に奉納された1,000体を超える白狐像が静かに並ぶ光景は圧巻の神秘性を誇ります。初詣の混雑ピークは元旦の午前0時から3時、および三が日の10時から15時頃です。混雑を避けてゆっくり参拝したい場合は、早朝8時前または夕方16時以降の参拝がおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "豊川稲荷の門前町で楽しめる「豊川いなり寿司」の魅力とおすすめの食べ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "豊川稲荷の門前通り商店街には、古くから参拝客をもてなしてきた名物「豊川いなり寿司」の専門店がずらりと並びます。伝統的な甘辛く煮た油揚げの定番いなりをはじめ、ワサビをきかせたさっぱり風味の「わさびいなり」、香ばしく炙った「焼きいなり」、五目具材をぎっしり詰めたものや、天ぷらいなりなど個性豊かな創作いなりが楽しめます。食べ歩き用のテイクアウトパックも販売されているため、複数の店舗のいなり寿司を買って味比べをするのが門前町巡りの醍醐味です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "湯谷温泉（ゆやおんせん）の特徴と冬の雪見風呂の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "奥三河の新城市に位置する湯谷温泉は、飛鳥時代の西暦703年に鳳来寺を開創した利修仙人によって発見されたと伝わる開湯1300年の名湯です。宇連川（板敷川）が削り出した深い渓谷沿いに旅館が点在し、泉質はナトリウム・カルシウム―塩化物温泉（弱アルカリ性）。塩分が肌の表面に皮膜を作るため保温効果が抜群で、「温まりの湯」「美肌の湯」として親しまれています。冬の12〜1月には冷え込みによって渓谷の奇岩や木々に雪が積もり、立ち上る湯けむりとともに幻想的な雪見風呂が堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の東三河・奥三河を観光する際のアクセスと道路状況（積雪・凍結）は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "豊川市街地は太平洋側の温暖な気候のため、平野部で雪が積もることは極めて稀です。一方、新城市の奥三河エリア（湯谷温泉、鳳来寺山、設楽町方面）へ向かう場合は、標高が高くなるため、12月下旬から1月の強い寒波襲来時には積雪や路面凍結が発生することがあります。新東名高速道路「新城IC」から湯谷温泉までは国道151号を経由して車で約15〜20分ですが、冬期にマイカーやレンタカーで訪れる際はスタッドレスタイヤの装着をおすすめします。公共交通機関の場合は、JR飯田線の特急「伊那路」や普通列車を利用すれば湯谷温泉駅までスムーズにアクセス可能です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "豊川稲荷初詣と湯谷温泉を巡る冬の1泊2日おすすめモデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】名古屋・東名高速または新幹線豊橋駅経由で豊川市へ到着 → 豊川稲荷門前町で名物「豊川いなり寿司」のランチ → 豊川稲荷で新春初詣＆霊狐塚で金運・開運祈願 → 国道151号または新東名を利用して新城・湯谷温泉へ移動（車約40分） → 宇連川渓谷沿いの温泉旅館にチェックイン → 源泉掛け流しの雪見露天風呂を満喫 → 夕食に地元特産の「鳳来牛・三河牛会席」に舌鼓。【2日目】清流の朝風呂でリフレッシュ → 国の名勝・天然記念物「鳳来寺山（鳳来寺・鳳来山東照宮）」参拝 → 宇連川の「板敷川」奇岩景勝地散策 → 道の駅もっくる新城で奥三河名産品（五平餅、地酒、しいたけ）の買い物 → 帰路へ。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotelsList = [
@@ -286,13 +240,20 @@ export default function AichiToyokawaYuyaWinterPage() {
               <span>11月・12月・1月冬の東海旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">愛知・豊川＆新城・奥三河<br className="hidden sm:inline" /> 日本三大稲荷「豊川稲荷」初詣・霊狐塚と<br className="hidden sm:inline" /> 名湯「湯谷温泉」源泉かけ流し雪見露天＆三河牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-amber-100 leading-relaxed drop-shadow">
               新春の商売繁盛・金運招福を祈願する日本屈指の霊場「豊川稲荷」と、千体余の白狐が並ぶ神秘の「霊狐塚」。開湯1300年の秘湯「湯谷温泉」で宇連川渓谷の雪景色を望む源泉掛け流し露天風呂に浸かり、名産「鳳来牛・三河牛」と多彩な豊川いなり寿司を堪能する冬の東三河紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛＆名物いなり名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay/"} />
+        <ShareButtons title={"【冬の愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛"} url={"https://croud-travel.pages.dev/winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -335,7 +296,7 @@ export default function AichiToyokawaYuyaWinterPage() {
                 12月下旬から1月の年末年始には、東海地方はもとより全国から約150万人もの初詣参拝客が訪れます。総門をくぐり、樹齢数百年の巨木が茂る参道を進むと現れる大本殿の威容は圧巻で、新春の護摩祈祷では力強い読経と太鼓の音が境内に響き渡り、背筋が凛と伸びるような清々しい神気を感じることができます。
               </p>
               <p>
-                豊川稲荷を訪れたなら絶対に外せないのが、境内奥深くの杉木立の中に佇む「霊狐塚（れいこづか）」です。かつて祈願成就の御礼として奉納された信者たちの白狐像が岩山の上にびっしりと並べられており、その数は千体以上にも及びます。大小さまざまな狐の石像が苔むした岩肌に整然と鎮座する姿は息を呑むほど神秘的で、冬の澄み切った木漏れ日の中に浮かび上がる光景は唯一無二のパワースポットとしての厳かさに満ちています。霊狐塚の手前にある巨岩「狐塚の岩」には、岩の隙間に参拝者が挟んだ硬貨が光っており、隙間から硬貨を取り出すことができれば金運に恵まれるという言い伝えも残されています。
+                豊川稲荷を訪れたなら見逃せないのが、境内奥深くの杉木立の中に佇む「霊狐塚（れいこづか）」です。かつて祈願成就の御礼として奉納された信者たちの白狐像が岩山の上にびっしりと並べられており、その数は千体以上にも及びます。大小さまざまな狐の石像が苔むした岩肌に整然と鎮座する姿は息を呑むほど神秘的で、冬の澄み切った木漏れ日の中に浮かび上がる光景は唯一無二のパワースポットとしての厳かさに満ちています。霊狐塚の手前にある巨岩「狐塚の岩」には、岩の隙間に参拝者が挟んだ硬貨が光っており、隙間から硬貨を取り出すことができれば金運に恵まれるという言い伝えも残されています。
               </p>
               <p>
                 参拝後は、門前に広がる「豊川稲荷表参道商店街」へ足を運びましょう。きつねのモニュメントが並ぶレトロな通りには、香ばしい醤油と甘辛いタレの香りが立ち込めます。名物の「豊川いなり寿司」は、わさび風味、五目、炙り、天ぷらいなりなど多種多様。温かいお茶とともに食べ歩きを楽しみ、新年の福をいただくのが東三河初詣の王道スタイルです。
@@ -614,7 +575,17 @@ export default function AichiToyokawaYuyaWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛＆名物いなり名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay/"} />
+        <ShareButtons title={"【冬の愛知】豊川稲荷初詣と奥三河・湯谷温泉！霊狐塚の神秘と源泉かけ流し雪見露天・三河牛"} url={"https://croud-travel.pages.dev/winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aichi-toyokawa-inari-hatsumode-yuya-onsen-stay" />
 </div>

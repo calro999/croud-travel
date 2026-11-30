@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-post-towns-nakasendo-stay/" },
-  title: '日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税厳選ガイド妻籠宿・馬籠宿・奈良井宿',
+  title: '日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税',
   description: 'タイムスリップしたかのような木曽路の町並み！長野木曽「妻籠宿」電線地中化で守られた日本初の重要伝統的建造物群保存地区とおん宿蔦屋、岐阜中津川「馬籠宿」坂道に沿って石畳が続く島崎藤村の故郷と天然温泉ホテル花更紗、長野塩尻「奈良井宿」奈良井千軒の壮麗な出桁造りと歴史の宿場町御宿伊勢屋。',
   keywords: '日本三大宿場町・中山道街道特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税厳選ガイド妻籠宿・馬籠宿・奈良井宿',
-    description: 'タイムスリップしたかのような木曽路の町並み！長野木曽「妻籠宿」電線地中化で守られた日本初の重要伝統的建造物群保存地区とおん宿蔦屋、岐阜中津川「馬籠宿」坂道に沿って石畳が続く島崎藤村の故郷と天然温泉ホテル花更紗、長野塩尻「奈良井宿」奈良井千軒の壮麗な出桁造りと歴史の宿場町御宿伊勢屋。木曽檜の薫り、信州そば、木曽牛すき焼きを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税',
+    description: 'タイムスリップしたかのような木曽路の町並み！長野木曽「妻籠宿」電線地中化で守られた日本初の重要伝統的建造物群保存地区とおん宿蔦屋、岐阜中津川「馬籠宿」坂道に沿って石畳が続く島崎藤村の故郷と天然温泉ホテル花更紗、長野塩尻「奈良井宿」奈良井千軒の壮麗な出桁造りと歴史の宿場町御宿伊勢屋。木曽檜の薫り、信州…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-post-towns-nakasendo-stay/',
     siteName: 'トラベルポータル',
@@ -156,6 +156,13 @@ export default function Page() {
             日本三大宿場町・中山道街道特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大宿場町＆木曽路の出桁造り・街道名宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             深い山々に抱かれた中山道六十九次のうち、木曽谷を貫く「木曽路十一宿」のなかでも当時の面影を最も色濃く残す「日本三大宿場町」――保存運動の先駆けとして電柱をなくし江戸の街並みをそのまま今に伝える長野の「妻籠宿」、急勾配の坂道に敷かれた石畳の両脇に水車や旅籠が並び文豪・島崎藤村生誕の地としても名高い岐阜の「馬籠宿」、そして「奈良井千軒」と称され約1キロメートルにわたって出桁造りの町家がずらりと連なる長野の「奈良井宿」。夕暮れ時に行灯が灯る宿場をそぞろ歩き、木曽檜の湯に浸かり、信州の山の恵みを味わう情緒あふれる旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -176,14 +183,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税厳選ガイド妻籠宿・馬籠宿・奈良井宿"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-post-towns-nakasendo-stay/"} />
+        <ShareButtons title={"日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-post-towns-nakasendo-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「きそふくしま温泉 街道浪漫 おん宿 蔦屋」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「きそふくしま温泉 街道浪漫 おん宿 蔦屋」へは、JR木曽福島駅～徒歩約10分 15：30分16：40分送迎有要予約 伊那IC約40分塩尻IC約60分中津川I約70分。最寄りの木曽福島駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「きそふくしま温泉 街道浪漫 おん宿 蔦屋」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「きそふくしま温泉 街道浪漫 おん宿 蔦屋」は『創業300年☆評判料理と木曽川沿い露天風呂 きそふくしま温泉 で心もからだもリフレッシュ♪。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「きそふくしま温泉 街道浪漫 おん宿 蔦屋」と「ホテル花更紗」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「きそふくしま温泉 街道浪漫 おん宿 蔦屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「きそふくしま温泉 街道浪漫 おん宿 蔦屋」へは、JR木曽福島駅～徒歩約10分 15：30分16：40分送迎有要予約 伊那IC約40分塩尻IC約60分中津川I約70分。最寄りの木曽福島駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「きそふくしま温泉 街道浪漫 おん宿 蔦屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「きそふくしま温泉 街道浪漫 おん宿 蔦屋」は『創業300年☆評判料理と木曽川沿い露天風呂 きそふくしま温泉 で心もからだもリフレッシュ♪。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「きそふくしま温泉 街道浪漫 おん宿 蔦屋」と「ホテル花更紗」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リードセクション */}
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200/80 space-y-4">
@@ -558,11 +565,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税厳選ガイド妻籠宿・馬籠宿・奈良井宿"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-post-towns-nakasendo-stay/"} />
+        <ShareButtons title={"日本三大宿場町＆木曽路の出桁造り・江戸の面影残す街道名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-post-towns-nakasendo-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -615,6 +622,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-post-towns-nakasendo-stay" />
 </div>
   );

@@ -72,40 +72,7 @@ export default function FukuokaChristmasPage() {
       {
         "@type": "FAQPage",
         "@id": "https://croud-travel.pages.dev/winter-fukuoka-hakata-christmas-advent-gourmet-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "福岡クリスマスアドベント（旧クリスマスマーケット）の開催期間と点灯時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "例年11月中旬から12月25日（一部エリアは翌年1月初旬）まで開催されます。JR博多駅前広場や天神中央公園、福岡市役所西側ふれあい広場など主要会場では夕方17:00頃から23:00頃までイルミネーションが点灯し、屋台やステージイベントで賑わいます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名物の限定マグカップはどうやって購入できますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "各会場のホットワイン（グリューワイン）やホットチョコレートを購入すると、その会場限定デザインのマグカップに注いで提供されます。会場ごとに異なるオリジナルデザインとなっており、毎年コレクションするリピーターも多い人気アイテムです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月〜12月の福岡の気候とおすすめの服装は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "玄界灘からの北風が吹き込むため、体感温度は想像以上に低くなります。夜間の屋外散策にはウールコートやダウンジャケット、マフラー、手袋が必須です。また、歩きやすい靴での移動をおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の博多グルメ（もつ鍋・水炊き・屋台）の事前予約は必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "クリスマスシーズンや週末は人気店が非常に混み合います。特に老舗のもつ鍋店や水炊き店は2〜3週間前までの事前予約を強く推奨します。屋台は予約不可のところが多いため、開店直後の18:00頃を狙うのがスムーズです。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "Q. 福岡クリスマスアドベントの開催期間と点灯時間は何時までですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年11月中旬から12月25日（一部エリアは翌年1月初旬）まで開催されます。JR博多駅前広場や天神中央公園、福岡市役所西側ふれあい広場など主要会場では夕方17:00頃から23:00頃までイルミネーションが点灯し、屋台やステージイベントで賑わいます。"}}, {"@type": "Question", "name": "Q. 会場限定のオリジナルマグカップはどうやって手に入りますか？", "acceptedAnswer": {"@type": "Answer", "text": "各会場のホットワイン（グリューワイン）やホットチョコレートを購入すると、その会場限定デザインのマグカップに注いで提供されます。会場ごとに異なるオリジナルデザインとなっており、毎年コレクションするリピーターも多い人気アイテムです。"}}, {"@type": "Question", "name": "Q. 11月〜12月の福岡の気候とおすすめの服装は？", "acceptedAnswer": {"@type": "Answer", "text": "玄界灘からの北風が吹き込むため、体感温度は想像以上に低くなります。夜間の屋外散策にはウールコートやダウンジャケット、マフラー、手袋が必須です。また、歩きやすい靴での移動をおすすめします。"}}, {"@type": "Question", "name": "Q. 冬の博多グルメ（もつ鍋・水炊き）の予約はいつ頃取ればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "クリスマスシーズンや週末は人気店が非常に混み合います。特に老舗のもつ鍋店や水炊き店は2〜3週間前までの事前予約を強く推奨します。屋台は予約不可のところが多いため、開店直後の18:00頃を狙うのがスムーズです。"}}]
       },
       {
         "@type": "ItemList",
@@ -269,6 +236,13 @@ export default function FukuokaChristmasPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月福岡クリスマスアドベント】<br className="hidden sm:inline" />
             博多駅・天神の光の街と本場もつ鍋・水炊き極上宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             街全体が温かな光とホットワインの香りに包まれる冬の福岡。イルミネーションを満喫した後は、本場のもつ鍋や水炊きに舌鼓を打ち、極上の天然温泉付きホテルで芯から温まる贅沢な旅へ。
           </p>
@@ -307,7 +281,7 @@ export default function FukuokaChristmasPage() {
             会場を歩けば、欧州直輸入のスパイスが効いたグリューワイン（ホットワイン）の芳醇なアロマと、香ばしく焼き上げられる本格ソーセージの煙が鼻腔をくすぐります。毎年コレクターが殺到する各会場限定デザインのマグカップを片手に、アコースティックライブの歌声に耳を傾けるひとときは、寒さを忘れさせるほどの幸福感に満ちています。
           </p>
           <p className="text-stone-700 leading-relaxed text-sm sm:text-base">
-            そして博多の冬といえば、絶対に外せないのが滋味あふれる郷土グルメ。プリップリの国産牛モツと甘みのあるキャベツが山盛りになった熱々の「もつ鍋」、丸鶏をじっくり煮込み旨味を凝縮させた白濁スープが染み渡る「博多水炊き」、玄界灘の冬の荒波が育んだ極上の「寒サバの胡麻鯖」。冷たい冬風のなか散策を楽しんだ夜だからこそ、体の芯から染み入る温かさが旅の記憶を鮮やかに彩ります。
+            そして博多の冬といえば、見逃せないのが滋味あふれる郷土グルメ。プリップリの国産牛モツと甘みのあるキャベツが山盛りになった熱々の「もつ鍋」、丸鶏をじっくり煮込み旨味を凝縮させた白濁スープが染み渡る「博多水炊き」、玄界灘の冬の荒波が育んだ極上の「寒サバの胡麻鯖」。冷たい冬風のなか散策を楽しんだ夜だからこそ、体の芯から染み入る温かさが旅の記憶を鮮やかに彩ります。
           </p>
           <div className="bg-rose-50/60 rounded-2xl p-5 border border-rose-200/60 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
             <div className="space-y-1">
@@ -730,7 +704,7 @@ export default function FukuokaChristmasPage() {
               熊本県（黒川温泉・阿蘇）の宿 →
             </Link>
             <Link 
-              href="/winter-kumamoto-kurokawa-yuakari-illumination-stay/" 
+              href="/winter-kumamoto-kurokawa-onsen-yuakari-stay/" 
               className="p-3 rounded-xl bg-stone-50 hover:bg-rose-50 hover:text-rose-600 transition font-medium border border-stone-100"
             >
               黒川温泉 湯あかり特集 →
@@ -751,6 +725,16 @@ export default function FukuokaChristmasPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月福岡クリスマスアドベント】博多駅・天神の光の街と本場もつ鍋・水炊き極上宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-hakata-christmas-advent-gourmet-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukuoka-hakata-christmas-advent-gourmet-stay" />
 </div>

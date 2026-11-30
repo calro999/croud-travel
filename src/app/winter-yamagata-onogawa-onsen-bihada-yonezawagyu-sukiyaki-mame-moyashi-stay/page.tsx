@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形・小野川温泉",
-  description: '平安の美女・小野小町が病を癒やしたと伝わる開湯1200年の名湯「小野川温泉」！毎分千リットルを超える豊富な源泉はラジウムと硫黄・塩分を含み、初冬の冷えた肌をしっとり潤す極上の美肌泉。温泉熱で冬に育てる冬の風物詩「小野川豆もやし」ラーメンや、日本屈指のブランド肉「米沢牛」の芳醇なすき焼き会席。湯煙たなびく温泉街で雪見風呂を心ゆくまで満喫する厳選名宿5選。',
+  title: "【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形",
+  description: '平安の美女・小野小町が病を癒やしたと伝わる開湯1200年の名湯「小野川温泉」！毎分千リットルを超える豊富な源泉はラジウムと硫黄・塩分を含み、初冬の冷えた肌をしっとり潤す極上の美肌泉。温泉熱で冬に育てる冬の風物詩「小野川豆もやし」ラーメンや、日本屈指のブランド肉「米沢牛」の芳醇なすき焼き会席。湯煙たなびく温泉街…',
   keywords: '山形県, 小野川温泉, 温泉, 11月旅行, 12月旅行, 冬休み旅行, 初冬旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形・小野川温泉",
-    description: '平安の美女・小野小町が病を癒やしたと伝わる開湯1200年の名湯「小野川温泉」！毎分千リットルを超える豊富な源泉はラジウムと硫黄・塩分を含み、初冬の冷えた肌をしっとり潤す極上の美肌泉。温泉熱で冬に育てる冬の風物詩「小野川豆もやし」ラーメンや、日本屈指のブランド肉「米沢牛」の芳醇なすき焼き会席。湯煙たなびく温泉街で雪見風呂を心ゆくまで満喫する厳選名宿5選。',
+    title: "【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形",
+    description: '平安の美女・小野小町が病を癒やしたと伝わる開湯1200年の名湯「小野川温泉」！毎分千リットルを超える豊富な源泉はラジウムと硫黄・塩分を含み、初冬の冷えた肌をしっとり潤す極上の美肌泉。温泉熱で冬に育てる冬の風物詩「小野川豆もやし」ラーメンや、日本屈指のブランド肉「米沢牛」の芳醇なすき焼き会席。湯煙たなびく温泉街…',
     url: 'https://croud-travel.pages.dev/winter-yamagata-onogawa-onsen-bihada-yonezawagyu-sukiyaki-mame-moyashi-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function WinterFeaturePage() {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形・小野川温泉！名物豆もやしラーメンと甲子大黒天参拝・情緒あふれる雪見露天風呂名宿5選",
+                  "name": "【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形！名物豆もやしラーメンと甲子大黒天参拝・情緒あふれる雪見露天風呂名宿5選",
                   "item": "https://croud-travel.pages.dev/winter-yamagata-onogawa-onsen-bihada-yonezawagyu-sukiyaki-mame-moyashi-stay/"
                 }
               ]
@@ -60,32 +60,7 @@ export default function WinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "「小野川豆もやし」はどこで食べられますか？お土産にも買えますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "小野川温泉街の食堂やラーメン店（「龍華食堂」や「佐藤豆腐店」など）で豆もやしラーメンや小鉢料理として味わえます。また温泉街の商店や朝市、宿泊旅館の売店でもパック詰めされた新鮮な豆もやしを購入できます。生産量が限られる貴重な伝統野菜のため、午前中の購入がおすすめです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "小野川温泉の共同浴場には誰でも入れますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "温泉街には「滝の湯」と「尼湯（あまゆ）」というふたつの歴史ある共同浴場があり、どちらも宿泊客・日帰り客を問わず利用できます（入浴料数百円）。特に「尼湯」は小野小町が入浴したと伝わる風情ある湯小屋で、地元の方との温かいふれあいも楽しめます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "11月・12月の米沢・小野川温泉周辺の雪道運転の注意点は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "米沢エリアは豪雪地帯として知られており、11月中旬以降は平地でも初雪が降ることがあります。12月に入ると完全な圧雪路面やアイスバーンになるため、お車の場合は必ず高性能なスタッドレスタイヤを装着してください。急発進・急ブレーキを避け、車間距離を十分にとって慎重に運転しましょう。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "「小野川豆もやし」はどこで食べられますか？お土産にも買えますか？", "acceptedAnswer": {"@type": "Answer", "text": "小野川温泉街の食堂やラーメン店（「龍華食堂」や「佐藤豆腐店」など）で豆もやしラーメンや小鉢料理として味わえます。また温泉街の商店や朝市、宿泊旅館の売店でもパック詰めされた新鮮な豆もやしを購入できます。生産量が限られる貴重な伝統野菜のため、午前中の購入がおすすめです。"}}, {"@type": "Question", "name": "小野川温泉の共同浴場には誰でも入れますか？", "acceptedAnswer": {"@type": "Answer", "text": "温泉街には「滝の湯」と「尼湯（あまゆ）」というふたつの歴史ある共同浴場があり、どちらも宿泊客・日帰り客を問わず利用できます（入浴料数百円）。特に「尼湯」は小野小町が入浴したと伝わる風情ある湯小屋で、地元の方との温かいふれあいも楽しめます。"}}, {"@type": "Question", "name": "11月・12月の米沢・小野川温泉周辺の雪道運転の注意点は？", "acceptedAnswer": {"@type": "Answer", "text": "米沢エリアは豪雪地帯として知られており、11月中旬以降は平地でも初雪が降ることがあります。12月に入ると完全な圧雪路面やアイスバーンになるため、お車の場合は必ず高性能なスタッドレスタイヤを装着してください。急発進・急ブレーキを避け、車間距離を十分にとって慎重に運転しましょう。"}}]
             }
           ])
         }}
@@ -98,7 +73,7 @@ export default function WinterFeaturePage() {
           <ChevronRight className="w-3 h-3 text-slate-400" />
           <Link href="/features/" className="hover:text-slate-800 transition">特集一覧</Link>
           <ChevronRight className="w-3 h-3 text-slate-400" />
-          <span className="text-slate-800 font-medium truncate max-w-xs">【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形・小野川温泉！名物豆もやしラーメンと甲子大黒天参拝・情緒あふれる雪見露天風呂名宿5選</span>
+          <span className="text-slate-800 font-medium truncate max-w-xs">【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形！名物豆もやしラーメンと甲子大黒天参拝・情緒あふれる雪見露天風呂名宿5選</span>
         </div>
       </div>
 
@@ -110,14 +85,21 @@ export default function WinterFeaturePage() {
             <Sparkles className="w-3.5 h-3.5" />
             <span>2026-2027年 11月〜12月初冬の厳選狙い目特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形・小野川温泉！名物豆もやしラーメンと甲子大黒天参拝・情緒あふれる雪見露天風呂名宿5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形！名物豆もやしラーメンと甲子大黒天参拝・情緒あふれる雪見露天風呂名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             平安の美女・小野小町が病を癒やしたと伝わる開湯1200年の名湯「小野川温泉」！毎分千リットルを超える豊富な源泉はラジウムと硫黄・塩分を含み、初冬の冷えた肌をしっとり潤す極上の美肌泉。温泉熱で冬に育てる冬の風物詩「小野川豆もやし」ラーメンや、日本屈指のブランド肉「米沢牛」の芳醇なすき焼き会席。湯煙たなびく温泉街で雪見風呂を心ゆくまで満喫する厳選名宿5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形・小野川温泉"} url={"https://croud-travel.pages.dev/winter-yamagata-onogawa-onsen-bihada-yonezawagyu-sukiyaki-mame-moyashi-stay/"} />
+        <ShareButtons title={"【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形"} url={"https://croud-travel.pages.dev/winter-yamagata-onogawa-onsen-bihada-yonezawagyu-sukiyaki-mame-moyashi-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -571,9 +553,18 @@ export default function WinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形・小野川温泉"} url={"https://croud-travel.pages.dev/winter-yamagata-onogawa-onsen-bihada-yonezawagyu-sukiyaki-mame-moyashi-stay/"} />
+        <ShareButtons title={"【小野小町ゆかりの美肌硫黄泉と初冬の米沢牛すき焼き】2026-2027年11-12月初冬の山形"} url={"https://croud-travel.pages.dev/winter-yamagata-onogawa-onsen-bihada-yonezawagyu-sukiyaki-mame-moyashi-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

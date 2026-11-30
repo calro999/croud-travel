@@ -58,6 +58,13 @@ export default function Page() {
             日本三大薬湯・本格湯治特集
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6 leading-tight">日本三大薬湯＆濃厚生薬湯治宿×ふるさと納税ガイド ｜ 日本全国・旅宿クラウド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-normal">
             万病を癒やす奇跡の薬効成分！新潟「松之山温泉」太古の海水が湧出するジオプレッシャーの奇跡ひなの宿ちとせ、群馬「草津温泉」強酸性の圧倒的殺菌力と湯畑源泉かけ流しの名門望雲、兵庫「有馬温泉」豊臣秀吉が愛した鉄分・塩分超濃厚の金泉兵衛向陽閣。日本三大薬湯の本格湯治リトリートを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。
           </p>
@@ -82,7 +89,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「松之山温泉 ひなの宿 ちとせ」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「松之山温泉 ひなの宿 ちとせ」へは、ほくほく線まつだい駅より定時送迎あり（要予約）/ 関越道・塩沢石打ICより353号約50分/無料屋内駐車場（最大17台）。最寄りのまつだい駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「松之山温泉 ひなの宿 ちとせ」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「松之山温泉 ひなの宿 ちとせ」は『日本三大薬湯、地産料理、里山朝ごはん、靴を脱いだら畳敷きの館内。素朴さが贅沢な心にも身体に。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「松之山温泉 ひなの宿 ちとせ」と「草津温泉 望雲」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「松之山温泉 ひなの宿 ちとせ」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「松之山温泉 ひなの宿 ちとせ」へは、ほくほく線まつだい駅より定時送迎あり（要予約）/ 関越道・塩沢石打ICより353号約50分/無料屋内駐車場（最大17台）。最寄りのまつだい駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「松之山温泉 ひなの宿 ちとせ」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「松之山温泉 ひなの宿 ちとせ」は『日本三大薬湯、地産料理、里山朝ごはん、靴を脱いだら畳敷きの館内。素朴さが贅沢な心にも身体にも優しい宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「松之山温泉 ひなの宿 ちとせ」と「草津温泉 望雲」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Lead */}
         <section className="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 backdrop-blur shadow-2xl">
@@ -298,7 +305,7 @@ export default function Page() {
                 </div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">兵庫県神戸市北区ふるさと納税：秀吉が愛した鉄分・塩分超濃厚の金泉日本三大薬湯「有馬温泉」兵衛向陽閣ステイ</h3>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  日本最古の温泉として神代から続く有馬温泉。空気に触れると赤褐色に濁る含鉄ナトリウム強塩泉「金泉」を三つの大浴場で湯巡りし、創業七百年の老舗「兵衛向陽閣」で最高級神戸牛や旬の会席料理を味わいます。
+                  日本最古の温泉として神代から続く有馬温泉。空気に触れると赤褐色に濁る含鉄ナトリウム強塩泉「金泉」を三つの大浴場で湯巡りし、創業七百年の老舗「兵衛向陽閣」で極上神戸牛や旬の会席料理を味わいます。
                 </p>
               </div>
 
@@ -686,6 +693,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大薬湯＆濃厚生薬湯治宿×ふるさと納税ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-medicinal-springs-healing-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-medicinal-springs-healing-stay" />
 </div>

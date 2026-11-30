@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-groves-stay/" },
-  title: '日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町',
+  title: '日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税',
   description: '風の音と竹葉のささやきに包まれる禅の空間！京都嵐山「嵯峨野・竹林の小径」平安貴族の美意識と嵐山温泉渡月亭、神奈川鎌倉「報国寺（竹の寺）」千本の孟宗竹と鎌倉パークホテル、鹿児島北薩摩「さつま町竹林」日本一の竹林面積と四季の杜紫尾庵。',
   keywords: '日本三大竹林・森林セラピー特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町',
-    description: '風の音と竹葉のささやきに包まれる禅の空間！京都嵐山「嵯峨野・竹林の小径」平安貴族の美意識と嵐山温泉渡月亭、神奈川鎌倉「報国寺（竹の寺）」千本の孟宗竹と鎌倉パークホテル、鹿児島北薩摩「さつま町竹林」日本一の竹林面積と四季の杜紫尾庵。日本三大竹林の幻想的な緑の回廊と風雅な宿を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税',
+    description: '風の音と竹葉のささやきに包まれる禅の空間！京都嵐山「嵯峨野・竹林の小径」平安貴族の美意識と嵐山温泉渡月亭、神奈川鎌倉「報国寺（竹の寺）」千本の孟宗竹と鎌倉パークホテル、鹿児島北薩摩「さつま町竹林」日本一の竹林面積と四季の杜紫尾庵。日本三大竹林の幻想的な緑の回廊と風雅な宿を楽天ふるさと納税宿泊クーポン…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-groves-stay/',
     siteName: 'トラベルポータル',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大竹林・森林セラピー特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大竹林＆静寂の緑の回廊・風雅名宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             すっきりと天に向かって伸びる青竹の林、風が通り抜けるたびに響く葉擦れの音、足元を覆うみずみずしい苔――日常の喧騒を離れ深い安らぎをもたらす「日本三大竹林」――平安時代から貴族の別荘地として愛され天龍寺から野宮神社へと続く緑のトンネルが幻想的な京都嵐山の「嵯峨野・竹林の小径」、足利・上杉氏の菩提寺で本堂裏に約2,000本の孟宗竹が美しく手入れされ抹茶を味わいながら眺められる神奈川鎌倉の「報国寺（竹の寺）」、そして竹林面積日本一を誇り竹工芸やタケノコ栽培の聖地として知られる鹿児島北薩摩の「さつま町竹林」。竹林の清々しい空気に包まれた後は、老舗旅館の京会席や隠れ家離れの源泉掛け流し温泉で心身をととのえる至高の旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -164,14 +171,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-groves-stay/"} />
+        <ShareButtons title={"日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-groves-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「京都 嵐山温泉 渡月亭」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「京都 嵐山温泉 渡月亭」へは、京都駅よりＪＲ嵯峨野線嵯峨嵐山駅下車徒歩１５分。最寄りの嵯峨嵐山駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「京都 嵐山温泉 渡月亭」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「京都 嵐山温泉 渡月亭」は『料亭旅館 嵐山・嵯峨野散策に最適な京都・嵐山温泉の宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「京都 嵐山温泉 渡月亭」と「鎌倉パークホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「京都 嵐山温泉 渡月亭」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都 嵐山温泉 渡月亭」へは、京都駅よりＪＲ嵯峨野線嵯峨嵐山駅下車徒歩１５分。最寄りの嵯峨嵐山駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「京都 嵐山温泉 渡月亭」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都 嵐山温泉 渡月亭」は『料亭旅館 嵐山・嵯峨野散策に最適な京都・嵐山温泉の宿。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都 嵐山温泉 渡月亭」と「鎌倉パークホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -367,7 +374,7 @@ export default function Page() {
           <h2 className="text-lg md:text-xl font-bold text-slate-900 border-l-4 border-emerald-500 pl-3">あわせて読みたい全国の絶景岬・古代湖・自然回廊特集</h2>
           <div className="grid md:grid-cols-3 gap-4">
             
-            <Link href="/furusato-tax-three-great-beautiful-forests-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-beautiful-forests-wood-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大美林＆森林浴・天然木アロマ温泉宿×ふるさと納税完全ガイド
               </div>
@@ -376,7 +383,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-daimyo-gardens-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-gardens-heritage-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大名園＆大名庭園風雅宿×ふるさと納税完全ガイド
               </div>
@@ -527,9 +534,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -579,7 +586,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町」各宿の強みと基本情報</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税」各宿の強みと基本情報</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -597,7 +604,7 @@ export default function Page() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り　１５台　無料　先着順</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>京都　嵐山温泉　渡月亭の滞在ポイント：</strong>「日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町エリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>京都　嵐山温泉　渡月亭の滞在ポイント：</strong>「日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税エリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -656,7 +663,17 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税厳選ガイド嵯峨野・報国寺・さつま町"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-groves-stay/"} />
+        <ShareButtons title={"日本三大竹林＆風にそよぐ緑の回廊・静寂の美林と風雅名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-groves-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-bamboo-groves-stay" />
 </div>

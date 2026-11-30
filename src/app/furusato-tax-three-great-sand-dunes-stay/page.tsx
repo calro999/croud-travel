@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-sand-dunes-stay/" },
-  title: '日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税厳選ガイド鳥取砂丘・中田島砂丘・吹上浜',
+  title: '日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税',
   description: '海と風が描く奇跡の造形美！鳥取「鳥取砂丘」日本海の夕日と自家源泉の鳥取温泉観水庭こぜにや、静岡浜松「中田島砂丘」遠州灘の風紋と天然温泉スーパーホテル浜松出世の湯、鹿児島薩摩半島「吹上浜」47km続く日本最長の白砂青松と砂むし温泉指宿白水館。日本三大砂丘の絶景と温泉を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
   keywords: '日本三大砂丘・風紋絶景特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税厳選ガイド鳥取砂丘・中田島砂丘・吹上浜',
+    title: '日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税',
     description: '海と風が描く奇跡の造形美！鳥取「鳥取砂丘」日本海の夕日と自家源泉の鳥取温泉観水庭こぜにや、静岡浜松「中田島砂丘」遠州灘の風紋と天然温泉スーパーホテル浜松出世の湯、鹿児島薩摩半島「吹上浜」47km続く日本最長の白砂青松と砂むし温泉指宿白水館。日本三大砂丘の絶景と温泉を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-sand-dunes-stay/',
@@ -160,6 +160,13 @@ export default function Page() {
             日本三大砂丘・風紋絶景特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大砂丘＆絶景オーシャンビュー温泉宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             海風と大地が何万年もの歳月をかけて織り成した「日本三大砂丘」――山陰の海岸線に広がり、日本海の碧と砂のコントラストが息をのむ美しさを誇る鳥取の「鳥取砂丘」、遠州灘の強風「遠州のからっ風」が美しい幾何学的な風紋を描きウミガメの産卵地としても知られる静岡浜松の「中田島砂丘」、そして薩摩半島の西岸を47kmにわたって白砂青松が続く日本最長の砂丘・鹿児島の「吹上浜」。砂丘の稜線に立ち、海へと沈む夕日と刻々と表情を変える風紋を眺める時間は、日常を完全に忘れさせてくれる贅沢なひとときです。砂丘散策を楽しんだ後は、名湯温泉で砂と旅の疲れを洗い流し、鳥取松葉ガニ・浜松うなぎ・薩摩黒豚と海の幸を堪能する特別な旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -180,14 +187,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税厳選ガイド鳥取砂丘・中田島砂丘・吹上浜"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sand-dunes-stay/"} />
+        <ShareButtons title={"日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sand-dunes-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「鳥取温泉 観水庭こぜにや」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「鳥取温泉 観水庭こぜにや」へは、鳥取駅より徒歩10分・無料送迎バス有 / 中国道佐用JCT経由鳥取ＩＣより車８分 鳥取砂丘へ車２０分 コンビニ徒歩2分。最寄りの鳥取駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「鳥取温泉 観水庭こぜにや」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「鳥取温泉 観水庭こぜにや」は『鳥取市街地にありながら天然温泉かけ流しの湯を満喫できる閑静な佇まいの小宿。◆WIFI全室対。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「鳥取温泉 観水庭こぜにや」と「スーパーホテル浜松 天然温泉「浜松出世の湯」」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「鳥取温泉 観水庭こぜにや」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鳥取温泉 観水庭こぜにや」へは、鳥取駅より徒歩10分・無料送迎バス有 / 中国道佐用JCT経由鳥取ＩＣより車８分 鳥取砂丘へ車２０分 コンビニ徒歩2分。最寄りの鳥取駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「鳥取温泉 観水庭こぜにや」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鳥取温泉 観水庭こぜにや」は『鳥取市街地にありながら天然温泉かけ流しの湯を満喫できる閑静な佇まいの小宿。◆WIFI全室対応◆』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鳥取温泉 観水庭こぜにや」と「スーパーホテル浜松 天然温泉「浜松出世の湯」」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -544,11 +551,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税厳選ガイド鳥取砂丘・中田島砂丘・吹上浜"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sand-dunes-stay/"} />
+        <ShareButtons title={"日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sand-dunes-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -601,6 +608,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-sand-dunes-stay" />
 </div>
   );

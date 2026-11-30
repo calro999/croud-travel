@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】飛騨せせらぎ街道の絶景冬景色と名湯ドライブ＆奥飛騨新平湯温泉・極上飛騨牛の炭火焼き会席｜ふるさと納税で泊まれる名宿ガイド',
+  title: '飛騨せせらぎ街道の絶景冬景色と名湯ドライブ＆奥飛騨新平湯温泉・極上飛騨牛の炭火焼き会席',
   description: '10月中旬〜11月上旬に約64kmにわたり冬の温泉情緒のトンネルが続く飛騨せせらぎ街道。北アルプス山麓の奥飛騨温泉郷・新平湯温泉の隠れ宿で、源泉かけ流し露天風呂とA5等級飛騨牛をふるさと納税でお得に満喫。',
   keywords: ["奥飛騨新平湯温泉", "極上飛騨牛の炭火焼き会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hida-seseragi-highway-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】飛騨せせらぎ街道の絶景冬景色と名湯ドライブ＆奥飛騨新平湯温泉・極上飛騨牛の炭火焼き会席｜ふるさと納税で泊まれる名宿ガイド',
+    title: '飛騨せせらぎ街道の絶景冬景色と名湯ドライブ＆奥飛騨新平湯温泉・極上飛騨牛の炭火焼き会席',
     description: '10月中旬〜11月上旬に約64kmにわたり冬の温泉情緒のトンネルが続く飛騨せせらぎ街道。北アルプス山麓の奥飛騨温泉郷・新平湯温泉の隠れ宿で、源泉かけ流し露天風呂とA5等級飛騨牛をふるさと納税でお得に満喫。',
     url: 'https://croud-travel.pages.dev/furusato-tax-hida-seseragi-highway-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "飛騨高山・せせらぎ街道・奥飛騨温泉郷の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月中旬〜11月上旬の西日本屈指の冬の温泉情緒ドライブロードと奥飛騨の名湯が見頃のピークとなります。山々や街並みの美しい秋景色とともに、旬を迎える地場食材を存分にお楽しみいただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、寄付完了後最短即日〜数日以内に楽天トラベルのマイクーポンに付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊補助が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "秋の飛騨高山・せせらぎ街道・奥飛騨温泉郷旅行における服装や持ち物のポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "10月〜11月の飛騨高山・せせらぎ街道・奥飛騨温泉郷は朝夕の寒暖差が大きくなります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "飛騨高山・せせらぎ街道・奥飛騨温泉郷の秋の見頃時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年10月中旬〜11月上旬の西日本屈指の冬の温泉情緒ドライブロードと奥飛騨の名湯が見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "秋の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の飛騨高山・せせらぎ街道・奥飛騨温泉郷は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】飛騨せせらぎ街道の絶景冬景色と名湯ドライブ＆奥飛騨新平湯温泉・極上飛騨牛の炭火焼き会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">飛騨せせらぎ街道の絶景冬景色と名湯ドライブ＆奥飛騨新平湯温泉・極上飛騨牛の炭火焼き会席</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             標高差が織りなす約64kmの錦秋ドライブルート。奥飛騨の雄大な山並みと極上飛騨牛に癒やされる秋。
           </p>
@@ -453,7 +435,7 @@ export default function Page() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -515,7 +497,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -568,6 +550,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-hida-seseragi-highway-autumn-stay" />
 </div>
   );

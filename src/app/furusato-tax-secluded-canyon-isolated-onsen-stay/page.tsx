@@ -66,6 +66,13 @@ export default function FurusatoTaxPage() {
             秘境渓谷・深山一軒宿特集
           </span>
           <h1 className="text-2xl md:text-5xl font-black text-white leading-tight tracking-tight mb-6">秘境・渓谷の一軒宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-lg text-slate-300 leading-relaxed font-medium">
             携帯の電波も届かない大自然の懐へ。黒部峡谷鉄道トロッコの終着点、日本三大秘境・祖谷のかずら橋とケーブルカー露天風呂、東北深山のブナ原生林に佇む秘湯一軒宿を楽天ふるさと納税宿泊クーポンでお得に予約する自然回帰の旅。
           </p>
@@ -90,7 +97,7 @@ export default function FurusatoTaxPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「黒部峡谷・宇奈月温泉 ホテル黒部」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「黒部峡谷・宇奈月温泉 ホテル黒部」へは、北陸新幹線黒部宇奈月温泉駅から富山地鉄乗り換え25分。最寄りの宇奈月温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「黒部峡谷・宇奈月温泉 ホテル黒部」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「黒部峡谷・宇奈月温泉 ホテル黒部」は『『宇奈月温泉随一の眺望』四季折々の地元食材と透明な美肌湯を堪能』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「黒部峡谷・宇奈月温泉 ホテル黒部」と「宇奈月温泉 延楽」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「黒部峡谷・宇奈月温泉 ホテル黒部」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「黒部峡谷・宇奈月温泉 ホテル黒部」へは、北陸新幹線黒部宇奈月温泉駅から富山地鉄乗り換え25分。最寄りの宇奈月温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「黒部峡谷・宇奈月温泉 ホテル黒部」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「黒部峡谷・宇奈月温泉 ホテル黒部」は『『宇奈月温泉随一の眺望』四季折々の地元食材と透明な美肌湯を堪能』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「黒部峡谷・宇奈月温泉 ホテル黒部」と「宇奈月温泉 延楽」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リード文ブロック */}
         <section className="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 md:p-10 shadow-xl relative overflow-hidden">
@@ -917,6 +924,16 @@ export default function FurusatoTaxPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"秘境・渓谷の一軒宿×ふるさと納税厳選ガイド黒部峡谷・祖谷・みちのく深山の完全遮断リトリート"} url={"https://croud-travel.pages.dev/furusato-tax-secluded-canyon-isolated-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-secluded-canyon-isolated-onsen-stay" />
 </div>

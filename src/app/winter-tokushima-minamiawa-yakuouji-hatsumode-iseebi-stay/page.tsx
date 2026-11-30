@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣＆冬が旬の「天然伊勢海老・アオリイカ・阿波尾鶏」と太平洋絶景温泉宿5選',
+  title: '【冬の徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣',
   description: '冬の黒潮が育む南阿波の絶景と豊かな冬の恵みを巡る11〜1月の徳島南部・美波町＆海陽町特集。四国霊場第23番札所として名高い厄除け大師「薬王寺。',
   keywords: '薬王寺 初詣, 徳島 厄除け 温泉, 美波町 観光, 南阿波 伊勢海老 宿, 海陽町 宍喰温泉, 徳島 冬 旅行, 日和佐 大浜海岸, アオリイカ 徳島, 阿波尾鶏 宿',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay/"
   },
   openGraph: {
-    title: '【11・12・1月徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣＆冬が旬の「天然伊勢海老・アオリイカ・阿波尾鶏」と太平洋絶景温泉宿5選',
+    title: '【冬の徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣',
     description: '冬の黒潮が育む南阿波の絶景と豊かな冬の恵みを巡る11〜1月の徳島南部・美波町＆海陽町特集。四国霊場第23番札所として名高い厄除け大師「薬王寺。',
     url: 'https://croud-travel.pages.dev/winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function TokushimaMinamiawaWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣＆冬が旬の「天然伊勢海老・アオリイカ・阿波尾鶏」と太平洋絶景温泉宿5選",
+        "headline": "【冬の徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣",
         "description": "冬の黒潮が育む南阿波の絶景と豊かな冬の恵みを巡る11〜1月の徳島南部・美波町＆海陽町特集。四国霊場第23番札所として名高い厄除け大師「薬王寺」での初詣や、冬の澄み渡る太平洋を望む日和佐大浜海岸・日和佐城。冬に甘みと身詰まりが最高潮を迎える「天然伊勢海老」やアオリイカ、名地鶏「阿波尾鶏」の贅沢会席。そして太平洋の水平線を望む美肌温泉に癒やされる厳選名宿5選を完全ガイドします。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8721/8721.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,53 +87,7 @@ export default function TokushimaMinamiawaWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "四国霊場第23番札所・薬王寺の初詣の見どころと「厄坂」の参拝作法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "徳島県美波町に鎮座する「薬王寺（やくおうじ）」は、行基菩薩が開基し弘法大師空海が厄除けの薬師如来像を刻んで安置した四国随一の厄除け根本道場です。正月三が日には全国から数十万人の初詣客が訪れます。薬王寺の象徴である「厄坂」には、女厄坂（33段）と男厄坂（42段）、さらに本堂から瑜祇塔へと続く還暦厄坂（61段）があります。参拝者はそれぞれの石段に1円玉などのお賽銭を1枚ずつ置きながら一段ずつ心を込めて登ることで厄を落とす独特の風習があります。本堂前の瑜祇塔からは日和佐の町並みと冬の太平洋が一望できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南阿波の「天然伊勢海老」と「アオリイカ」が冬に特に美味しい理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "徳島県南部（美波町・牟岐町・海陽町）の沿岸は、太平洋の黒潮が直接流れ込む激しい潮流と岩礁地帯が広がり、豊富な海藻を食べて育つ伊勢海老の全国有数の好漁場です。伊勢海老漁は秋に解禁され、水温が下がる11月から1月にかけて身が引き締まり、甘み成分であるグリシンやグルタミン酸が凝縮して最も美味しくなります。また、この時期に旬を迎えるアオリイカは「イカの王様」と呼ばれ、肉厚でねっとりとした極上の甘みが特徴です。地元の宿ではこれらを刺身、焼き物、鍋で豪快に味わえます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の徳島南部（美波・海陽・室戸方面）へ車でアクセスする際の道路状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "徳島市街から美波町・海陽町へは国道55号および徳島南部自動車道（一部開通区間）を利用します。徳島南部は太平洋沿岸の温暖な気候のため、平野部や海岸線沿いでの積雪は極めて稀です。ただし、12月下旬から1月の厳冬期に寒波が襲来した際、峠道（日和佐トンネル周辺や山間部の接続道路）では早朝・深夜に路面凍結が発生することがあります。冬期に車で訪れる場合は、念のため天気予報を確認し、冷え込みが厳しい日は速度を控えめにした慎重な運転を心がけてください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "美波町日和佐周辺で冬に立ち寄るべきおすすめ観光スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "薬王寺のすぐ近くには、アカウミガメの産卵地として国の天然記念物に指定されている「大浜海岸」があり、冬の澄んだ空気の中で白砂青松と荒波の壮大な景色を楽しめます。また、大浜海岸のすぐ隣にある「日和佐うみがめ博物館カレッタ」では、世界中のウミガメの生態を間近で観察できます。さらに、高さ約30メートルの断崖に荒波が穿った洞窟「えびす洞」や、城山展望台から太平洋を一望できる「日和佐城」も冬の散策に最適な絶景スポットです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "徳島南部を巡る冬のおすすめドライブ＆観光モデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】徳島市内または徳島阿波おどり空港を出発 → 国道55号を南下 → 阿南市で名物徳島ラーメンのランチ → 美波町へ移動し四国霊場第23番札所「薬王寺」で厄除け初詣・厄坂参拝 → 大浜海岸と日和佐城から冬の太平洋を眺望 → 海陽町の温泉宿にチェックイン → 絶景露天風呂と南阿波天然伊勢海老フルコースを堪能。【2日目】宿から望む水平線の初日の出鑑賞 → 海陽町宍喰海岸や室戸阿南海岸国定公園の奇岩絶景ドライブ → 道の駅日和佐で名産品（阿波尾鶏燻製やすだち加工品）のお土産購入 → 帰路へ。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotelsList = [
@@ -286,13 +240,20 @@ export default function TokushimaMinamiawaWinterPage() {
               <span>11月・12月・1月冬の四国旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">徳島・美波＆牟岐・海陽町<br className="hidden sm:inline" /> 四国霊場第23番札所「薬王寺」厄除け初詣と<br className="hidden sm:inline" /> 冬が最旬の天然伊勢海老・太平洋絶景温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-blue-100 leading-relaxed drop-shadow">
               冬の黒潮が打ち寄せる雄大な太平洋の水平線と、四国屈指の厄除け根本道場「薬王寺」での新春祈願。甘みと旨味が凝縮した獲れたての天然伊勢海老やアオリイカ、阿波尾鶏に舌鼓を打ち、極上の美肌温泉で心身を解きほぐす冬の南阿波の旅をお届けします。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣＆冬が旬の「天然伊勢海老・アオリイカ・阿波尾鶏」と太平洋絶景温泉宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay/"} />
+        <ShareButtons title={"【冬の徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣"} url={"https://croud-travel.pages.dev/winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -352,7 +313,7 @@ export default function TokushimaMinamiawaWinterPage() {
             
             <div className="prose prose-slate max-w-none text-slate-700 leading-relaxed space-y-4">
               <p>
-                南阿波の冬の旅において、歴史ある古刹参拝と並ぶ最大のハイライトが、黒潮が育む豊かな海の幸です。徳島県南部（美波町・牟岐町・海陽町）の沿岸部は、太平洋の暖流・黒潮が直接打ち寄せる荒波の海域。複雑に入り組んだリアス海岸と岩礁地帯には良質な海藻が豊富に繁茂し、これを主食として育つ「南阿波の天然伊勢海老」は、全国でも最高級の品質と身詰まりを誇ります。
+                南阿波の冬の旅において、歴史ある古刹参拝と並ぶ最大のハイライトが、黒潮が育む豊かな海の幸です。徳島県南部（美波町・牟岐町・海陽町）の沿岸部は、太平洋の暖流・黒潮が直接打ち寄せる荒波の海域。複雑に入り組んだリアス海岸と岩礁地帯には良質な海藻が豊富に繁茂し、これを主食として育つ「南阿波の天然伊勢海老」は、全国でも極上の品質と身詰まりを誇ります。
               </p>
               <p>
                 伊勢海老漁は秋の9月中旬に解禁されますが、水温がぐっと下がる11月から1月にかけての厳冬期は、伊勢海老が越冬のために体内にグリシンやグルタミン酸などの旨味・甘み成分をたっぷりと蓄えます。そのため、身がキュッと引き締まり、年間を通じて最も濃厚な甘みと歯ごたえが楽しめるゴールデンシーズンとなります。
@@ -593,7 +554,17 @@ export default function TokushimaMinamiawaWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣＆冬が旬の「天然伊勢海老・アオリイカ・阿波尾鶏」と太平洋絶景温泉宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay/"} />
+        <ShareButtons title={"【冬の徳島】美波＆牟岐・海陽町！四国霊場第23番札所・厄除け大師「薬王寺」初詣"} url={"https://croud-travel.pages.dev/winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokushima-minamiawa-yakuouji-hatsumode-iseebi-stay" />
 </div>

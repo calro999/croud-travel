@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯＆極上村上牛会席の海辺宿5選',
+  title: '【冬の新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯',
   description: '11月から12月にかけて、新潟県北部の日本海沿いに湧く「瀬波温泉」は、水平線に沈む茜色の夕日と荒波が織りなす息を呑むような初冬の絶景を迎えます。',
   keywords: '瀬波温泉 宿泊, 瀬波温泉 夕日 露天風呂, 越後村上 鮭 はらこ飯, 塩引鮭, 村上牛 ステーキ 11月 12月, 汐美荘, 大観荘せなみの湯, 磐舟, 静雲荘, 瀬波グランドホテルはぎのや',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯＆極上村上牛会席の海辺宿5選',
+    title: '【冬の新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯',
     description: '11月から12月にかけて、新潟県北部の日本海沿いに湧く「瀬波温泉」は、水平線に沈む茜色の夕日と荒波が織りなす息を呑むような初冬の絶景を迎えます。',
     url: 'https://croud-travel.pages.dev/winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -49,7 +49,7 @@ const faqList = [
   },
   {
     "q": "ブランド黒毛和牛「村上牛」の美味しさの特徴は？",
-    "a": "村上牛は、新潟県村上市や関川村で肥育される黒毛和牛のうち、肉質等級がA4・A5ランクに格付けされた最高級ブランド牛です。新潟県特有の良質なコシヒカリの稲わらや澄んだ天然水でじっくり肥育されるため、鮮やかな赤身の中に繊細な霜降りが均一に入ります。その肉質は「ひとくち口に含むと芳醇な脂の甘みがとろける」と絶賛され、全国の肉牛共励会でも最高位の名誉賞を幾度も受賞しています。瀬波温泉の旅館では、陶板ステーキや石焼き、しゃぶしゃぶで至高の味を堪能できます。"
+    "a": "村上牛は、新潟県村上市や関川村で肥育される黒毛和牛のうち、肉質等級がA4・A5ランクに格付けされた極上ブランド牛です。新潟県特有の良質なコシヒカリの稲わらや澄んだ天然水でじっくり肥育されるため、鮮やかな赤身の中に繊細な霜降りが均一に入ります。その肉質は「ひとくち口に含むと芳醇な脂の甘みがとろける」と絶賛され、全国の肉牛共励会でも最高位の名誉賞を幾度も受賞しています。瀬波温泉の旅館では、陶板ステーキや石焼き、しゃぶしゃぶで至高の味を堪能できます。"
   },
   {
     "q": "新潟駅や東京方面から瀬波温泉へのアクセス方法は？",
@@ -68,7 +68,7 @@ export default function NiigataSenamiWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay/"
         },
-        "headline": "【11・12月新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯＆極上村上牛会席の海辺宿5選",
+        "headline": "【冬の新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯",
         "description": "11月から12月にかけて、新潟県北部の日本海沿いに湧く「瀬波温泉」は、水平線に沈む茜色の夕日と荒波が織りなす息を呑むような初冬の絶景を迎えます。城下町・村上では、清流・三面川（みおもてがわ）の伝統鮭漁が最盛期を迎え、町屋の軒先に無数の塩引鮭が吊るされる初冬の風物詩が広がります。開湯120年超の「熱の湯」塩化物泉の展望露天風呂で温まり、脂の乗った塩引鮭やプチプチと弾ける醤油漬けいくらの「はらこ飯」、そして最高ランク「村上牛」の陶板ステーキを味わい尽くす海辺の厳選宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/4896/4896.jpg",
         "datePublished": "2026-10-25T12:00:00+09:00",
@@ -248,6 +248,13 @@ export default function NiigataSenamiWinterFeature() {
             11月・12月 日本海夕日露天＆越後村上鮭三昧特集｜新潟・瀬波温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬日本海夕日絶景露天と越後村上鮭三昧<br className="hidden sm:inline" /> 名物塩引鮭・はらこ飯＆極上村上牛会席の海辺宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             日本海の水平線に沈む茜色の夕日を望む熱の湯露天風呂。三面川で遡上する旬の鮭を使った伝統の塩引鮭やはらこ飯、A5村上牛の贅沢な美食に酔いしれる冬の越後旅。
           </p>
@@ -259,7 +266,7 @@ export default function NiigataSenamiWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯＆極上村上牛会席の海辺宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay/"} />
+        <ShareButtons title={"【冬の新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯"} url={"https://croud-travel.pages.dev/winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -642,7 +649,17 @@ export default function NiigataSenamiWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯＆極上村上牛会席の海辺宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay/"} />
+        <ShareButtons title={"【冬の新潟・瀬波温泉の初冬日本海夕日絶景露天と越後村上鮭三昧】名物塩引鮭・はらこ飯"} url={"https://croud-travel.pages.dev/winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-niigata-senami-onsen-sunset-ocean-salmon-murakami-beef-stay" />
 </div>

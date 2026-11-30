@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛＆日光生ゆば会席の宿5選',
+  title: '【冬の鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛',
   description: '江戸時代は日光詣での大名や僧侶のみに許された関東屈指の名湯・鬼怒川温泉。11月中旬の晩秋の残り香から12月の初雪へと移ろう初冬、清流と奇岩が織りなす鬼怒川渓谷の絶景を望む露天風呂と、肉汁溢れるA5とちぎ和牛や伝統の日光生ゆば懐石を心ゆくまで堪能する名宿ガイド。',
   keywords: '鬼怒川温泉 宿泊 11月 12月, 鬼怒川温泉 雪景色 露天風呂, とちぎ和牛 日光ゆば 鬼怒川, 鬼怒川温泉 あさや 空中庭園露天風呂, 鬼怒川金谷ホテル, 鬼怒川温泉 山楽, 鬼怒楯岩大吊橋 冬, スペーシアX 鬼怒川温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tochigi-kinugawa-onsen-valley-snow-stay/",
   },
   openGraph: {
-    title: '【11・12月鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛＆日光生ゆば会席の宿5選',
+    title: '【冬の鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛',
     description: '江戸時代は日光詣での大名や僧侶のみに許された関東屈指の名湯・鬼怒川温泉。11月中旬の晩秋の残り香から12月の初雪へと移ろう初冬、清流と奇岩が織りなす鬼怒川渓谷の絶景を望む露天風呂と、肉汁溢れるA5とちぎ和牛や伝統の日光生ゆば懐石を心ゆくまで堪能する名宿ガイド。',
     url: 'https://croud-travel.pages.dev/winter-tochigi-kinugawa-onsen-valley-snow-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/28440/28440.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛＆日光生ゆば会席の宿5選",
+        alt: "【冬の鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function KinugawaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-tochigi-kinugawa-onsen-valley-snow-stay#article",
-        "headline": "【11・12月鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛＆日光生ゆば会席の宿5選",
+        "headline": "【冬の鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛",
         "description": "江戸時代は日光詣での大名や僧侶のみに許された関東屈指の名湯・鬼怒川温泉。11月中旬の晩秋の残り香から12月の初雪へと移ろう初冬、清流と奇岩が織りなす鬼怒川渓谷の絶景を望む露天風呂と、肉汁溢れるA5とちぎ和牛や伝統の日光生ゆば懐石を心ゆくまで堪能する名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28440/28440.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -262,6 +262,13 @@ export default function KinugawaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月鬼怒川温泉の初冬渓谷美と名湯】<br className="hidden sm:inline" />
             雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛＆日光生ゆば会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             かつて日光詣での大名や高僧のみに入湯が許された関東の奥座敷・鬼怒川温泉。11月の晩秋の静寂から12月の雪景色へと移ろう渓谷美。アルカリ性美肌湯に癒やされ、日光伝統の生湯波と霜降り極上のとちぎ和牛に舌鼓を打つ大人の冬旅。
           </p>
@@ -272,7 +279,7 @@ export default function KinugawaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛＆日光生ゆば会席の宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-kinugawa-onsen-valley-snow-stay/"} />
+        <ShareButtons title={"【冬の鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛"} url={"https://croud-travel.pages.dev/winter-tochigi-kinugawa-onsen-valley-snow-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -672,7 +679,17 @@ export default function KinugawaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛＆日光生ゆば会席の宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-kinugawa-onsen-valley-snow-stay/"} />
+        <ShareButtons title={"【冬の鬼怒川温泉の初冬渓谷美と名湯】雪化粧の奇岩とアルカリ性美肌泉・とちぎ和牛"} url={"https://croud-travel.pages.dev/winter-tochigi-kinugawa-onsen-valley-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tochigi-kinugawa-onsen-valley-snow-stay" />
 </div>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ＆幻のアカザエビ・極上三河牛と冬イルミを愉しむ海辺名宿5選',
+  title: '【冬の愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ',
   description: '11月から12月にかけて、愛知県・三河湾の風光明媚な海岸線に広がる蒲郡温泉郷（蒲郡・三谷・西浦温泉）は、冬の澄み渡る青空と穏やかな海の絶景を望む極上の温泉旅館を厳選してご紹介します。',
   keywords: '蒲郡温泉 宿泊, 蒲郡クラシックホテル, ホテル明山荘, 銀波荘, 平野屋, 和のリゾートはづ, メヒカリ, アカザエビ, 三河牛, 竹島, ラグーナテンボス, 11月 12月 蒲郡',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay/"
   },
   openGraph: {
-    title: '【11・12月愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ＆幻のアカザエビ・極上三河牛と冬イルミを愉しむ海辺名宿5選',
+    title: '【冬の愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ',
     description: '11月から12月にかけて、愛知県・三河湾の風光明媚な海岸線に広がる蒲郡温泉郷（蒲郡・三谷・西浦温泉）は、冬の澄み渡る青空と穏やかな海の絶景を望む極上の温泉旅館を厳選してご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay/',
     siteName: '旅宿クラウド',
@@ -126,7 +126,7 @@ export default function WinterAichiGamagoriPage() {
               reviews: 1458,
               price: "¥6,600〜",
               access: "名鉄蒲郡線西浦駅／東名音羽蒲郡ＩＣオレンジロード経由３０分",
-              special: "三河湾を見渡す露天風呂と新鮮な海の幸が自慢！お手頃価格で最高級黒毛和牛を堪能！食べ放題も好評♪",
+              special: "三河湾を見渡す露天風呂と新鮮な海の幸が自慢！お手頃価格で極上黒毛和牛を堪能！食べ放題も好評♪",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18354%2F18354.html",
               story: "西浦温泉の高台に佇み、雄大な三河湾の海景色を見下ろす大人のための和モダン隠れ家宿「和のリゾート はづ」。民芸調の温かみある木造建築とモダンなデザインが融合した館内は、どこか懐かしく心落ち着く雰囲気に満ちています。宿のハイライトは、三河湾を一望する絶景露天風呂「美白過の湯」。海から吹き抜ける爽快な冬の潮風を感じながら浸かる露天風呂は、まるで空と海に浮かんでいるかのような開放感を味わえます。夕食は三河の自然の恵みを活かした手作りの創作料理。近隣の漁港から毎朝仕入れる新鮮な海の幸や、幡豆（はず）の山の幸、三河牛を使った陶板焼きなど、素材本来の旨味を大切にした素朴で力強い料理が並びます。リーズナブルな価格設定でありながら温かい接客と絶景が楽しめる隠れた名宿です。",
               roomTip: "海側和洋モダンルーム。三河湾のパノラマを望む窓辺に寛ぎスペースが設けられ、畳の温もりとベッドの快適さを兼ね備えた居心地の良い空間。",
@@ -174,7 +174,7 @@ export default function WinterAichiGamagoriPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ＆幻のアカザエビ・極上三河牛と冬イルミを愉しむ海辺名宿5選",
+        'headline': "【冬の愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ",
         'description': "11月から12月にかけて、愛知県・三河湾の風光明媚な海岸線に広がる蒲郡温泉郷（蒲郡・三谷・西浦温泉）は、冬の澄み渡る青空と穏やかな海、国指定天然記念物「竹島」を染める真紅のサンセットが最も美しい季節を迎えます。全国屈指の深海魚水揚げを誇る蒲郡漁港で冬に最盛期を迎える名物「メヒカリ（目光）」のサクサク唐揚げや、水深200m超の深海から水揚げされる幻の美味「アカザエビ（深海手長エビ）」の刺身、とろける霜降りのブランド黒毛和牛「三河牛」、冬のラグーナテンボス・イルミネーション。三河湾を一望する絶景オーシャンビュー露天風呂とともに、温暖な冬旅を約束する厳選名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay/',
@@ -253,6 +253,13 @@ export default function WinterAichiGamagoriPage() {
             <span className="block text-sky-300 text-lg sm:text-2xl mt-3 font-normal">
               名物メヒカリ＆幻のアカザエビ・極上三河牛と冬イルミを愉しむ海辺名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、愛知県・三河湾の風光明媚な海岸線に広がる蒲郡温泉郷（蒲郡・三谷・西浦温泉）は、冬の澄み渡る青空と穏やかな海、国指定天然記念物「竹島」を染める真紅のサンセットが最も美しい季節を迎えます。全国屈指の深海魚水揚げを誇る蒲郡漁港で冬に最盛期を迎える名物「メヒカリ（目光）」のサクサク唐揚げや、水深200m超の深海から水揚げされる幻の美味「アカザエビ（深海手長エビ）」の刺身、とろける霜降りのブランド黒毛和牛「三河牛」、冬のラグーナテンボス・イルミネーション。三河湾を一望する絶景オーシャンビュー露天風呂とともに、温暖な冬旅を約束する厳選名宿5選を徹底解説します。
@@ -275,7 +282,7 @@ export default function WinterAichiGamagoriPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ＆幻のアカザエビ・極上三河牛と冬イルミを愉しむ海辺名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay/"} />
+        <ShareButtons title={"【冬の愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ"} url={"https://croud-travel.pages.dev/winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -615,7 +622,17 @@ export default function WinterAichiGamagoriPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ＆幻のアカザエビ・極上三河牛と冬イルミを愉しむ海辺名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay/"} />
+        <ShareButtons title={"【冬の愛知・三河湾蒲郡温泉郷の竹島夕日パノラマと冬の深海魚】名物メヒカリ"} url={"https://croud-travel.pages.dev/winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aichi-gamagori-onsen-mikawawan-mehikari-akazaebi-stay" />
 </div>

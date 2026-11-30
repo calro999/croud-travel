@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選',
-  description: '11月下旬から12月にかけて東北最大級のウインターイルミネーション「小岩井農場 銀河農場の夜」が輝き。',
+  title: '【冬の盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選',
+  description: '11月下旬から12月にかけて東北最大級のウインターイルミネーション「小岩井農場 銀河農場の夜」が輝き。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '盛岡 つなぎ温泉 宿泊, つなぎ温泉 11月 12月, 小岩井農場 イルミネーション 銀河農場の夜, ホテル紫苑, 湯守ホテル大観, 愛真館, ホテル森の風鶯宿, 四季亭, 前沢牛 すき焼き, 御所湖 岩手山 雪景色',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay/",
   },
   openGraph: {
-    title: '【11・12月盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選',
-    description: '11月下旬から12月にかけて東北最大級のウインターイルミネーション「小岩井農場 銀河農場の夜」が輝き。',
+    title: '【冬の盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選',
+    description: '11月下旬から12月にかけて東北最大級のウインターイルミネーション「小岩井農場 銀河農場の夜」が輝き。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/10629/10629.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選",
+        alt: "【冬の盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選",
       }
     ],
   },
@@ -58,8 +58,8 @@ const faqList = [
     "a": "JR盛岡駅西口から各旅館の宿泊者専用無料シャトルバス（要事前予約）が定刻運行されており、約25〜30分で直行できます。また、盛岡駅東口バスターミナル（10番乗り場）から岩手県交通の「繋温泉行き」または「鶯宿温泉行き」路線バスも運行されており、約35〜40分で温泉街中心部にアクセスできます。タクシー利用の場合は盛岡駅から約25分、料金は約4,500円〜5,500円程度です。"
   },
   {
-    "q": "冬の盛岡・雫石旅行で絶対に味わうべき地元グルメは何ですか？",
-    "a": "冬の盛岡で絶対に見逃せないのが「盛岡三大麺（盛岡冷麺・わんこそば・盛岡じゃじゃ麺）」です。特に冬の温泉で温まった後に食べるコシの強い盛岡冷麺と牛骨スープの旨みは格別。さらに、豊かな自然で肥育されるブランド黒毛和牛「前沢牛」や「雫石牛」のすき焼き・ステーキ、三陸海岸から直送される冬の寒ビラメや三陸牡蠣、郷土料理の「ひっつみ（小麦粉をちぎって入れた温かい出汁鍋汁）」は、冬の岩手を代表する極上の味覚です。"
+    "q": "冬の盛岡・雫石旅行でぜひ味わうべき地元グルメは何ですか？",
+    "a": "冬の盛岡でぜひ見逃せないのが「盛岡三大麺（盛岡冷麺・わんこそば・盛岡じゃじゃ麺）」です。特に冬の温泉で温まった後に食べるコシの強い盛岡冷麺と牛骨スープの旨みは格別。さらに、豊かな自然で肥育されるブランド黒毛和牛「前沢牛」や「雫石牛」のすき焼き・ステーキ、三陸海岸から直送される冬の寒ビラメや三陸牡蠣、郷土料理の「ひっつみ（小麦粉をちぎって入れた温かい出汁鍋汁）」は、冬の岩手を代表する極上の味覚です。"
   }
 ];
 
@@ -70,7 +70,7 @@ export default function TsunagiOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay#article",
-        "headline": "【11・12月盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選",
+        "headline": "【冬の盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選",
         "description": "11月下旬から12月にかけて東北最大級のウインターイルミネーション「小岩井農場 銀河農場の夜」が輝き、御所湖越しに秀峰・岩手山の白銀の初冠雪が広がる盛岡の奥座敷「つなぎ温泉」と「鶯宿温泉」。平安時代・源義家ゆかりの名湯や北東北屈指の自家源泉掛け流し、極上ブランド黒毛和牛「前沢牛」「雫石牛」の鉄板焼きやすき焼き、盛岡三大麺を堪能する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/10629/10629.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function TsunagiOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "盛岡つなぎ温泉の11月・12月の気候や雪の状況はどうですか？車のタイヤは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "盛岡市やつなぎ温泉周辺は、11月上旬〜中旬にかけて朝晩の冷え込みが強まり、最高気温は10℃前後、最低気温は0℃近くまで下がります。11月下旬には例年初雪が観測され、12月に入ると本格的な積雪期に入り、路面凍結（アイスバーン）や雪道が日常的になります。11月中旬以降にお車で訪れる場合は、必ずスタッドレスタイヤの装着またはチェーンの携行が必須です。冬の澄んだ空気のおかげで、御所湖越しに見る岩手山の雪景色が息をのむ美しさになります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "小岩井農場のイルミネーション『銀河農場の夜』はいつ開催されますか？つなぎ温泉からの距離は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「小岩井農場 KOIWAI Winter Lights 銀河農場の夜」は、例年11月下旬から翌年1月上旬にかけて開催される東北最大級のウインターイルミネーションです。約100万球のLEDが広大な農場を彩り、光のトンネルや巨大ツリー、幻想的な光のSLなどが点灯します。つなぎ温泉からは車で約15〜20分という絶好の近さにあり、宿にチェックインして温泉に入った後、夕暮れに合わせてイルミネーションへ向かい、戻ってから温かい会席料理と夜の雪見風呂を楽しむプランが最も人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "つなぎ温泉の泉質や効能、名前の由来について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "つなぎ温泉の歴史は平安時代末期の康平5年（1062年）、前九年の役の際に源義家（八幡太郎義家）がこの地に陣を敷いた際、愛馬を石に繋いで湧き出る温泉で馬の傷と自身の疲労を癒やしたことに由来します（その石は「繋石」として現存）。泉質はpH8.5〜9.0前後の単純硫黄温泉（低張性弱アルカリ性高温泉）。天然の保湿成分であるメタケイ酸を豊富に含み、硫黄成分が肌を滑らかに整えるため「美肌の湯」として古くから親しまれています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "JR盛岡駅からつなぎ温泉へのアクセス方法はどのようなものがありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR盛岡駅西口から各旅館の宿泊者専用無料シャトルバス（要事前予約）が定刻運行されており、約25〜30分で直行できます。また、盛岡駅東口バスターミナル（10番乗り場）から岩手県交通の「繋温泉行き」または「鶯宿温泉行き」路線バスも運行されており、約35〜40分で温泉街中心部にアクセスできます。タクシー利用の場合は盛岡駅から約25分、料金は約4,500円〜5,500円程度です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の盛岡・雫石旅行で絶対に味わうべき地元グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の盛岡で絶対に見逃せないのが「盛岡三大麺（盛岡冷麺・わんこそば・盛岡じゃじゃ麺）」です。特に冬の温泉で温まった後に食べるコシの強い盛岡冷麺と牛骨スープの旨みは格別。さらに、豊かな自然で肥育されるブランド黒毛和牛「前沢牛」や「雫石牛」のすき焼き・ステーキ、三陸海岸から直送される冬の寒ビラメや三陸牡蠣、郷土料理の「ひっつみ（小麦粉をちぎって入れた温かい出汁鍋汁）」は、冬の岩手を代表する極上の味覚です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay#hotels",
         "itemListElement": [
@@ -195,7 +149,7 @@ export default function TsunagiOnsenWinterPage() {
               highlights: [
                 "全室レイクビュー＆南部曲り家の湯とひとりじめの湯の2大自家源泉掛け流し",
                 "初冬の澄んだ湖面に映える秀峰岩手山の白銀初冠雪パノラマビュー",
-                "最高級前沢牛の陶板ステーキ＆三陸直送寒ヒラメ・ホタテの季節会席"
+                "極上前沢牛の陶板ステーキ＆三陸直送寒ヒラメ・ホタテの季節会席"
               ]
             },
             {
@@ -267,7 +221,7 @@ export default function TsunagiOnsenWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F56830%2F56830.html",
               story: "盛岡の奥座敷に佇む数寄屋造りの風格ある純和風料理旅館「盛岡つなぎ温泉 四季亭」。客室数を抑えた静寂の空間で、行き届いた心づくしのおもてなしと、研ぎ澄まされた本格京風会席を堪能できる大人の隠れ家です。源泉掛け流しの湯船にはつなぎ温泉の名湯が豊かに注がれ、木のぬくもり溢れる檜露天風呂で初冬の冷気を感じながら、まろやかな美肌の湯を静かに愉しむことができます。",
               roomTip: "職人の技が光る数寄屋造りの特別室または温泉風呂付き客室。凛とした和の静けさの中、雪吊りの施された日本庭園を眺めながら優雅なひとときを過ごせます。",
-              gourmetTip: "全国各地の名料亭で研鑽を積んだ料理長が手がける本格懐石料理。最高級前沢牛の石焼きやしゃぶしゃぶ、三陸直送の極上ウニ・鮑、初冬の寒ブリ、旬の京野菜を繊細な出汁で仕立てた芸術的な一皿が並びます。",
+              gourmetTip: "全国各地の名料亭で研鑽を積んだ料理長が手がける本格懐石料理。極上前沢牛の石焼きやしゃぶしゃぶ、三陸直送の極上ウニ・鮑、初冬の寒ブリ、旬の京野菜を繊細な出汁で仕立てた芸術的な一皿が並びます。",
               highlights: [
                 "数寄屋造りの風格ある純和風料理旅館＆極上前沢牛と三陸旬魚介の本格懐石",
                 "源泉掛け流し檜風呂付き客室で過ごす大人のプライベートな静寂と贅沢",
@@ -301,6 +255,13 @@ export default function TsunagiOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月盛岡つなぎ温泉の冬名湯と小岩井イルミ】<br className="hidden sm:inline" />
             銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初冬の御所湖越しに白銀を纏う岩手山の絶景。開湯900年を超える名湯・つなぎ温泉と鶯宿温泉に浸かり、東北最大級の「小岩井農場 銀河農場の夜」イルミネーションと極上前沢牛・雫石牛の贅沢会席を堪能する大人の冬旅。
           </p>
@@ -311,7 +272,7 @@ export default function TsunagiOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay/"} />
+        <ShareButtons title={"【冬の盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -339,7 +300,7 @@ export default function TsunagiOnsenWinterPage() {
             つなぎ温泉の最大の特徴は、pH8.5〜9.0前後の天然弱アルカリ性単純硫黄泉。天然の保湿成分として名高い「メタケイ酸」を豊富に含み、肌の古い角質を優しく落としながら潤いを与える「美肌の湯」として高い評価を得ています。湖から吹き抜ける冷涼な初冬の風を受けながら、硫黄の香る豊かな源泉露天風呂に肩まで浸かれば、冷えた体の隅々まで温もりが染み渡ります。
           </p>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-            さらに11月下旬から12月にかけて、車で約15分の小岩井農場では東北最大級の光の祭典「KOIWAI Winter Lights 銀河農場の夜」が開幕。澄み切った初冬の夜空の下で約100万球の光が大地を染め上げる幻想的な絶景を楽しんだ後は、宿に戻って最高級黒毛和牛「前沢牛」や「雫石牛」、三陸直送の海の幸を味わう至高の滞在が叶います。
+            さらに11月下旬から12月にかけて、車で約15分の小岩井農場では東北最大級の光の祭典「KOIWAI Winter Lights 銀河農場の夜」が開幕。澄み切った初冬の夜空の下で約100万球の光が大地を染め上げる幻想的な絶景を楽しんだ後は、宿に戻って極上黒毛和牛「前沢牛」や「雫石牛」、三陸直送の海の幸を味わう至高の滞在が叶います。
           </p>
           
           <div className="bg-indigo-50/70 rounded-2xl p-5 border border-indigo-200/70 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
@@ -549,7 +510,7 @@ export default function TsunagiOnsenWinterPage() {
             </div>
           </div>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-            岩手県の食文化は、豊かな自然と職人技が織り成す深い旨みに満ちています。冬のつなぎ温泉で絶対に味わいたいのが、全国最高峰の肉質を誇る「前沢牛」や地元雫石町が誇る「雫石牛」。きめ細やかな霜降りが舌の上でとろけ、甘みのある上質な脂が口いっぱいに広がるすき焼きや陶板焼きは、冬の温泉旅行の記憶を決定づける至高の贅沢です。
+            岩手県の食文化は、豊かな自然と職人技が織り成す深い旨みに満ちています。冬のつなぎ温泉でぜひ味わいたいのが、全国最高峰の肉質を誇る「前沢牛」や地元雫石町が誇る「雫石牛」。きめ細やかな霜降りが舌の上でとろけ、甘みのある上質な脂が口いっぱいに広がるすき焼きや陶板焼きは、冬の温泉旅行の記憶を決定づける至高の贅沢です。
           </p>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
             さらに盛岡の代名詞である「盛岡三大麺」も見逃せません。冬でも温かい温泉上がりにツルッといただく強いコシの「盛岡冷麺」は、牛骨ダシの深いコクと爽やかな辛味が絶妙。また熱々の特製肉味噌を絡めて最後にチータンタン（卵スープ）で締める「盛岡じゃじゃ麺」、掛け声とともに楽しむ「わんこそば」など、麺文化の奥深さを満喫できます。
@@ -674,7 +635,7 @@ export default function TsunagiOnsenWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-indigo-200 transition">安比高原 極上パウダースノーと白銀リゾートステイ</h3>
             </Link>
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-indigo-300 font-semibold block mb-1">秋田・乳頭温泉郷</span>
@@ -703,7 +664,17 @@ export default function TsunagiOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay/"} />
+        <ShareButtons title={"【冬の盛岡つなぎ温泉の冬名湯と小岩井イルミ】銀河農場の夜・秀峰岩手山雪見露天と極上前沢牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-tsunagi-onsen-koiwai-illumination-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-tsunagi-onsen-koiwai-illumination-stay" />
 </div>

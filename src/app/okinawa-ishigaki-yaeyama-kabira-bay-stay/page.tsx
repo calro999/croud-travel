@@ -8,17 +8,17 @@ import path from "path";
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/okinawa-ishigaki-yaeyama-kabira-bay-stay/" },
   title: "沖縄・石垣島＆八重山：川平湾・離島ホッピング＆石垣牛宿 厳選ガイド",
-  description: "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、最高級A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
+  description: "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、極上A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
   keywords: ["沖縄", "石垣島", "八重山", "川平湾", "離島ホッピング", "石垣牛宿", "温泉宿"],
   openGraph: {
     title: "沖縄・石垣島＆八重山：川平湾・離島ホッピング＆石垣牛宿 厳選ガイド",
-    description: "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、最高級A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
+    description: "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、極上A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "沖縄・石垣島＆八重山：川平湾・離島ホッピング＆石垣牛宿 厳選ガイド",
-    description: "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、最高級A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
+    description: "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、極上A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
   }
 };
 
@@ -76,7 +76,7 @@ export default function MicroTouristHubPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【沖縄・石垣島＆八重山】川平湾・離島ホッピング＆石垣牛宿 完全ガイド ｜ 日本全国・旅宿クラウド",
-    "description": "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、最高級A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
+    "description": "ミシュラン・グリーンガイド三ツ星の絶景「川平湾」のグラスボート、竹富島・西表島へのアイランドホッピング拠点、日本初の国際星空保護区、極上A5石垣牛ステーキを徹底解説。プライベートプール付きヴィラやオーシャンフロントリゾートを厳選。",
     "url": "https://croud-travel.pages.dev/okinawa-ishigaki-yaeyama-kabira-bay-stay/",
     "publisher": {
       "@type": "Organization",
@@ -104,6 +104,13 @@ export default function MicroTouristHubPage() {
             ISHIGAKI & YAEYAMA GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「沖縄・石垣島＆八重山諸島・川平湾」ミシュラン三ツ星川平ブルー・離島巡り＆石垣牛宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-teal-100/90 leading-relaxed">
             八重山諸島の玄関口にして、世界屈指の透明度を誇るエメラルドブルーの海に囲まれた南国パラダイス「石垣島」。太陽の光で刻一刻と海の色を変える「川平湾（かびらわん）」の奇跡の美しさ。赤瓦集落が残る竹富島や大自然の西表島へのアイランドホッピング。日本初の国際星空保護区に認定された満天の天の川と、石垣牛の芳醇な肉汁を味わう極上のアイランドリゾートステイへご案内します。
           </p>
@@ -186,7 +193,7 @@ export default function MicroTouristHubPage() {
                                 {hotel.hotelName}
                               </div>
                             )}
-                            {hotel.hotelMinCharge > 0 && (
+                            ,{hotel.hotelMinCharge > 0 && (
                               <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                                 ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                               </span>
@@ -246,6 +253,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"沖縄・石垣島＆八重山：川平湾・離島ホッピング＆石垣牛宿 厳選ガイド"} url={"https://croud-travel.pages.dev/okinawa-ishigaki-yaeyama-kabira-bay-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="okinawa-ishigaki-yaeyama-kabira-bay-stay" />
 </div>

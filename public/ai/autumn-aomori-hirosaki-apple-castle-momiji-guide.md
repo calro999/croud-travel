@@ -1,5 +1,5 @@
 ---
-title: "青森 弘前城菊と冬景色と名湯＆津軽名湯宿5選｜青森の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
+title: "青森 弘前城菊と冬景色と名湯＆津軽名湯宿5選人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-aomori-hirosaki-apple-castle-momiji-guide/"
 hotel_name: "青森 弘前城菊と紅葉まつり＆津軽名湯宿5選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 2290
 last_modified: "2026-10-15"
 ---
 
-# 青森 弘前城菊と冬景色と名湯＆津軽名湯宿5選｜青森の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
+# 青森 弘前城菊と冬景色と名湯＆津軽名湯宿5選人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-aomori-hirosaki-apple-castle-momiji-guide/
 - **宿泊施設・特集名**: 青森 弘前城菊と紅葉まつり＆津軽名湯宿5選

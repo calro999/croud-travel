@@ -89,6 +89,13 @@ export default function HokkaidoWinterShoesClothingGuidePage() {
             <span>❄️</span> 極寒とブラックアイスバーンを生き抜く知恵
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-[2.5rem] font-black tracking-tight leading-snug">「冬の北海道旅行 滑らない靴＆防寒着の失敗談」<br /> 着膨れして室内で大汗！？氷道で転ばない完全防備マニュアル</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-2xl pt-2">
             外は氷点下マイナス5度、一歩建物に入ると暖房ガンガンで室温25度…！冬の北海道初心者が真っ先に陥る「足元ツルツル転倒事故」と「着込みすぎて汗冷え風邪」の二大トラップ。現地道民の知恵と旅行者の生々しい失敗談から導き出した、最強の防備術をお届けします。
           </p>
@@ -308,10 +315,10 @@ export default function HokkaidoWinterShoesClothingGuidePage() {
                   {hotel.reviewAverage && (
                     <span className="bg-slate-100 text-slate-900 text-xs font-extrabold px-2.5 py-1 rounded-full flex items-center gap-1">
                       ★ {hotel.reviewAverage.toFixed(2)}
-                      {hotel.reviewCount && <span className="font-normal text-slate-600">({hotel.reviewCount}件)</span>}
+                      ,{hotel.reviewCount && <span className="font-normal text-slate-600">({hotel.reviewCount}件)</span>}
                     </span>
                   )}
-                  {hotel.nearestStation && (
+                  ,{hotel.nearestStation && (
                     <span className="bg-sky-50 text-sky-800 text-xs px-2.5 py-1 rounded-full">
                       最寄: {hotel.nearestStation}
                     </span>
@@ -386,6 +393,16 @@ export default function HokkaidoWinterShoesClothingGuidePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"冬の北海道旅行 滑らない靴＆防寒着の失敗談：着膨れして室内で大汗！？氷道で転ばない完全防備マニュアル"} url={"https://croud-travel.pages.dev/hokkaido-winter-shoes-clothing-mistakes-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="hokkaido-winter-shoes-clothing-mistakes-guide" />
 </div>

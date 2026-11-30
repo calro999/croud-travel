@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税厳選ガイド尾瀬・大沼・深泥池',
+  title: '日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税',
   description: '池や湖の泥炭層が水面に浮かび、風や水位で位置を変える神秘の自然現象「日本三大浮島湿原」（群馬福島新潟・尾瀬ヶ原、山形朝日町・大沼浮島、京都北山・深泥池）。ミズバショウやニッコウキスゲの群生、氷河期の生き残り遺存種、静寂に包まれた高原リゾート。',
   keywords: ["日本三大浮島湿原", "2026年最新", "尾瀬", "大沼", "深泥池", "温泉宿", "宿泊予約"],
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-floating-islands-marshland-stay/' },
   openGraph: {
-    title: '日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税厳選ガイド尾瀬・大沼・深泥池',
-    description: '池や湖の泥炭層が水面に浮かび、風や水位で位置を変える神秘の自然現象「日本三大浮島湿原」（群馬福島新潟・尾瀬ヶ原、山形朝日町・大沼浮島、京都北山・深泥池）。ミズバショウやニッコウキスゲの群生、氷河期の生き残り遺存種、静寂に包まれた高原リゾート。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ高山・湿原リトリート完全ガイド。',
+    title: '日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税',
+    description: '池や湖の泥炭層が水面に浮かび、風や水位で位置を変える神秘の自然現象「日本三大浮島湿原」（群馬福島新潟・尾瀬ヶ原、山形朝日町・大沼浮島、京都北山・深泥池）。ミズバショウやニッコウキスゲの群生、氷河期の生き残り遺存種、静寂に包まれた高原リゾート。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽…',
     url: baseUrl + '/furusato-tax-three-great-floating-islands-marshland-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoRound64ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「丸沼温泉 環湖荘」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「丸沼温泉 環湖荘」へは、または沼田ICから車で60分／日光湯元から車で2０分 路線バスあり。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「丸沼温泉 環湖荘」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「丸沼温泉 環湖荘」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「丸沼温泉 環湖荘」と「天童温泉 ほほえみの宿 滝の湯」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「丸沼温泉 環湖荘」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「丸沼温泉 環湖荘」へは、または沼田ICから車で60分／日光湯元から車で2０分 路線バスあり。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「丸沼温泉 環湖荘」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「丸沼温泉 環湖荘」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「丸沼温泉 環湖荘」と「天童温泉 ほほえみの宿 滝の湯」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound64ArticlePage() {
             日本三大浮島湿原・神秘の自然と高原リトリート特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             何万年という歳月をかけて植物の遺体が分解されずに堆積した泥炭（でいたん）層が、メタンガスの浮力などによって水面に浮かび上がり、その上に草木が生い茂って湖面をプカプカと漂う「浮島（うきしま）」。古代の地球の息吹を今に伝える極めて珍しい自然の造形美が「日本三大浮島湿原」です。日本最大の山岳湿原であり無数の池塘（ちとう）の中に小さな浮島が点在する尾瀬ヶ原、湖面に大小60余りもの浮島が浮かび風の吹き方で島が移動する国指定天然記念物・山形大沼浮島、そして京都市内にありながら氷河期以来の寒冷地植物が今なお自生する奇跡の学術宝庫・京都北山の深泥池（みどろがいけ）。木道を渡る涼風に吹かれ、ミズバショウやワタスゲが揺れる湿原を歩けば、まるで異世界に迷い込んだかのような深い静けさに包まれます。高原の森に佇む温泉ホテルや名門リゾートで、地元の新鮮な高原野菜や滋味豊かな山の幸に癒やされる特別な休日。楽天ふるさと納税の宿泊割引クーポンを活用して、五感が澄み渡るネイチャーリトリートの旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoRound64ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税厳選ガイド尾瀬・大沼・深泥池"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-floating-islands-marshland-stay/"} />
+        <ShareButtons title={"日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-floating-islands-marshland-stay/"} />
       </div>
 
         {/* 3つの魅力・深掘り解説 */}
@@ -211,7 +218,7 @@ export default function FurusatoRound64ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -401,7 +408,7 @@ export default function FurusatoRound64ArticlePage() {
     
 
               <li key="furusato-tax-three-great-beautiful-forests-stay">
-                <Link href="/furusato-tax-three-great-beautiful-forests-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                <Link href="/furusato-tax-three-great-beautiful-forests-wood-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                   <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                   <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大美林＆森林浴癒やしの温泉宿（青森ヒバ・秋田スギ・木曽ヒノキ）</span>
                 </Link>
@@ -433,7 +440,7 @@ export default function FurusatoRound64ArticlePage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税厳選ガイド尾瀬・大沼・深泥池」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -562,7 +569,17 @@ export default function FurusatoRound64ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税厳選ガイド尾瀬・大沼・深泥池"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-floating-islands-marshland-stay/"} />
+        <ShareButtons title={"日本三大浮島湿原＆風に揺れる神秘の浮島と高原温泉リゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-floating-islands-marshland-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-floating-islands-marshland-stay" />
 </div>

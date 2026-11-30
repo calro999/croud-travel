@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税厳選ガイド島根玉造・佐賀武雄・石川加賀',
+  title: '客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税',
   description: '苔むした庭石、錦鯉が泳ぐ池、四季折々に色づく名木。日本の美意識の結晶である名庭園を望む名旅館を厳選！足立美術館にも通じる端正な名庭園と美肌温泉「玉造温泉 佳翠苑 皆美」、国登録記念物・御船山楽園五十万平米の庭園とチームラボの常設アートが融合する「武雄温泉 御船山楽園ホテル」、',
   keywords: ["2026年最新", "島根玉造", "佐賀武雄", "石川加賀", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-japanese-garden-view-luxury-ryokan-stay/' },
   openGraph: {
-    title: '客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税厳選ガイド島根玉造・佐賀武雄・石川加賀',
-    description: '苔むした庭石、錦鯉が泳ぐ池、四季折々に色づく名木。日本の美意識の結晶である名庭園を望む名旅館を厳選！足立美術館にも通じる端正な名庭園と美肌温泉「玉造温泉 佳翠苑 皆美」、国登録記念物・御船山楽園五十万平米の庭園とチームラボの常設アートが融合する「武雄温泉 御船山楽園ホテル」、加賀百万石の伝統庭園と三つの大浴場十八湯めぐり「山代温泉 ゆのくに天祥」。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税',
+    description: '苔むした庭石、錦鯉が泳ぐ池、四季折々に色づく名木。日本の美意識の結晶である名庭園を望む名旅館を厳選！足立美術館にも通じる端正な名庭園と美肌温泉「玉造温泉 佳翠苑 皆美」、国登録記念物・御船山楽園五十万平米の庭園とチームラボの常設アートが融合する「武雄温泉 御船山楽園ホテル」、加賀百万石の伝統庭園と三…',
     url: baseUrl + '/furusato-tax-japanese-garden-view-luxury-ryokan-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoJapaneseGardenViewStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「玉造温泉 佳翠苑 皆美」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「玉造温泉 佳翠苑 皆美」へは、米子自動車道 国道9号線で約50分。最寄りの玉造温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「玉造温泉 佳翠苑 皆美」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「玉造温泉 佳翠苑 皆美」は『旬を生かした伝統料理と4つのお風呂を満喫できる宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「玉造温泉 佳翠苑 皆美」と「武雄温泉 御船山楽園ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「玉造温泉 佳翠苑 皆美」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「玉造温泉 佳翠苑 皆美」へは、米子自動車道 国道9号線で約50分。最寄りの玉造温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「玉造温泉 佳翠苑 皆美」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「玉造温泉 佳翠苑 皆美」は『旬を生かした伝統料理と4つのお風呂を満喫できる宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「玉造温泉 佳翠苑 皆美」と「武雄温泉 御船山楽園ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoJapaneseGardenViewStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             名園を愛でる日本庭園ビュー名門温泉宿特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税厳選ガイド島根玉造・佐賀武雄・石川加賀</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             手入れの行き届いた青々とした苔、優雅に水面を揺らす錦鯉、春の桜、初夏の新緑、秋の紅葉、そして冬の雪吊り――日本の美意識と四季の移ろいが凝縮された「日本庭園」。客室の広縁に腰掛け、温かいお茶を片手に窓枠を一輪の額縁に見立てて名園を眺める時間は、慌ただしい現代社会を生きる私たちにとって、心の平穏を取り戻す最高の贅沢です。アメリカの庭園専門誌で長年日本一に輝く足立美術館の庭園美にも通じる、出雲の伝統と格式を誇る「玉造温泉 佳翠苑 皆美」、佐賀・武雄のシンボル御船山の断崖を借景に広がる五十万平米もの壮大な国登録記念物庭園と、アート集団チームラボによる幻想的な森の展示が世界中から称賛される「武雄温泉 御船山楽園ホテル」、そして加賀百万石の雅な文化を継承し、緑豊かな庭園と自家源泉の多彩な湯処を誇る石川県「山代温泉 ゆのくに天祥」。庭園美と伝統の数寄屋建築、美肌の名湯が一体となった至高の名旅館を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、日本の粋と静寂を愛でる旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoJapaneseGardenViewStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税厳選ガイド島根玉造・佐賀武雄・石川加賀"} url={"https://croud-travel.pages.dev/furusato-tax-japanese-garden-view-luxury-ryokan-stay/"} />
+        <ShareButtons title={"客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-japanese-garden-view-luxury-ryokan-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoJapaneseGardenViewStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -403,7 +410,7 @@ export default function FurusatoJapaneseGardenViewStayPage() {
           <ul className="grid sm:grid-cols-2 gap-2">
 
               <li key="furusato-tax-three-great-daimyo-gardens-stay">
-                <Link href="/furusato-tax-three-great-daimyo-gardens-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                <Link href="/furusato-tax-three-great-gardens-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                   <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                   <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">【日本三大名園・大名庭園×ふるさと納税】兼六園・後楽園・偕楽園の名宿</span>
                 </Link>
@@ -580,7 +587,17 @@ export default function FurusatoJapaneseGardenViewStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税厳選ガイド島根玉造・佐賀武雄・石川加賀"} url={"https://croud-travel.pages.dev/furusato-tax-japanese-garden-view-luxury-ryokan-stay/"} />
+        <ShareButtons title={"客室から名園を愛でる贅沢！日本庭園ビュー＆伝統数寄屋造り名門温泉旅館×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-japanese-garden-view-luxury-ryokan-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 客室から名園を愛でる贅沢の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-japanese-garden-view-luxury-ryokan-stay" />
 </div>

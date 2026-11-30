@@ -161,37 +161,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "川崎大師の初詣で混雑を避けるためのおすすめ時間帯や日程は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元旦の深夜（除夜の鐘直後）や正月三が日の日中（10:00〜15:00）は大本堂前の入場規制がかかるほど混雑します。ゆっくり参拝したい場合は、早朝（朝6:00〜8:30）または夕方（16:30以降）の参拝が狙い目です。また、1月4日以降の平日や、1月20日・21日の「初大師（縁日）」の午前中も比較的スムーズにお参りできます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "川崎の工場夜景を効率よく鑑賞する方法は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "川崎駅から定期運行されている「川崎工場夜景屋形船クルーズ」や「はとバス工場夜景ツアー」を利用するのが最も手軽で安全です。マイカーの場合は千鳥町の日本触媒前や浮島町、川崎マリエン展望室（入場無料・夜間開放）が定番の名所。夜間は大型車両の往来が多いため、安全に十分配慮して鑑賞してください。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "川崎大師名物の「久寿餅」と「葛餅」の違いは何ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "川崎大師の「久寿餅（くずもち）」は、マメ科の葛粉を使う関西の葛餅とは異なり、小麦粉のデンプンを1年以上じっくり乳酸発酵させて蒸し上げた関東特有の発酵和菓子です。モチモチとした独特の弾力とほのかな酸味、香ばしいきな粉と濃厚な黒蜜のハーモニーが絶妙で、無添加の身体に優しい名物です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 };
 
   return (
@@ -221,6 +191,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight leading-tight text-white">「初詣300万人の厄除け霊場・川崎大師と幻想の工場夜景」2026-2027年冬の神奈川・川崎＆羽田！黒湯天然温泉と特選牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-300 leading-relaxed max-w-3xl pt-2">
               全国有数の初詣参拝者を誇る厄除け大本山「川崎大師（平間寺）」新春初詣！冬の澄んだ夜空に浮かび上がる「川崎工場夜景クルーズ」と羽田空港を望む展望天然温泉、名物久寿餅と上質ディナーを満喫する冬の厳選名宿5選。

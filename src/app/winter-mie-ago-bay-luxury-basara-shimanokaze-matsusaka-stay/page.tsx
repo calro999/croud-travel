@@ -94,16 +94,23 @@ export default function LuxuryStayPage() {
             <span>/</span>
             <Link href="/prefectures/mie/" className="hover:text-amber-600 transition">三重県</Link>
             <span>/</span>
-            <span className="text-slate-800 font-semibold truncate">志摩・賢島・英虞湾 最高級宿特集</span>
+            <span className="text-slate-800 font-semibold truncate">志摩・賢島・英虞湾 極上宿特集</span>
           </div>
         </div>
 
         <section className="relative bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950 text-white py-16 md:py-24 px-4 overflow-hidden">
           <div className="max-w-5xl mx-auto text-center relative z-10">
             <span className="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">
-              2026-2027年 11-12月 初冬特選 高CPA最高級宿コレクション
+              2026-2027年 11-12月 初冬特選 高CPA極上宿コレクション
             </span>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight leading-tight md:leading-snug mb-6 text-slate-50">【志摩賢島・高級宿5選】英虞湾の夕景美と伊勢海老・松阪牛を味わう離れ露天リトリート</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm md:text-lg text-slate-300 max-w-4xl mx-auto leading-relaxed">
               リアス海岸の穏やかな英虞湾を眼下に望む三重県・志摩賢島。サミット開催舞台の「志摩観光ホテル ザ ベイスイート」や、広大な敷地にわずかな客室と海を望む貸切露天風呂が点在する「汀渚 ばさら邸」など、国内屈指の高級リゾート。冬に旬を迎える伊勢海老や鮑、とろけるA5松阪牛を味わう大人の記念日ステイ厳選5選。
             </p>
@@ -145,7 +152,7 @@ export default function LuxuryStayPage() {
 
             <div className="bg-amber-50/70 p-4 md:p-5 rounded-xl border border-amber-200/80 text-sm text-slate-700 leading-relaxed">
               <p className="font-bold text-amber-950 mb-1">🍴 解禁された天然伊勢海老＆最高峰松阪牛</p>
-              冬に甘みと弾力を増す活伊勢海老のお造りや炭火焼き、芳醇な香りと旨味がとろける最高級A5松阪牛ステーキの極上会席を満喫。
+              冬に甘みと弾力を増す活伊勢海老のお造りや炭火焼き、芳醇な香りと旨味がとろける極上A5松阪牛ステーキの極上会席を満喫。
             </div>
           </section>
 
@@ -171,7 +178,7 @@ export default function LuxuryStayPage() {
               02
             </div>
             <h3 className="text-lg font-bold text-slate-900 mb-2">初冬に旨味の頂点を迎える天然伊勢海老・鮑と最高峰A5松阪牛の美食の饗宴</h3>
-            <p className="text-sm text-slate-600 leading-relaxed">解禁されたばかりの活伊勢海老のお造りや炭火焼き、濃厚なビスク、芳醇な香りと甘みがとろける最高級松阪牛ステーキ。伊勢志摩の豊かな海と大地の恵みをフレンチや本格会席で存分に味わい尽くせます。</p>
+            <p className="text-sm text-slate-600 leading-relaxed">解禁されたばかりの活伊勢海老のお造りや炭火焼き、濃厚なビスク、芳醇な香りと甘みがとろける極上松阪牛ステーキ。伊勢志摩の豊かな海と大地の恵みをフレンチや本格会席で存分に味わい尽くせます。</p>
           </div>
 
           <div className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
@@ -212,7 +219,7 @@ export default function LuxuryStayPage() {
               <span className="text-amber-600 font-extrabold tracking-wider text-xs md:text-sm uppercase block mb-1">
                 Luxury Stays Selection
               </span>
-              <h2 className="text-2xl md:text-4xl font-extrabold text-slate-900">厳選の最高級名宿 5選</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold text-slate-900">厳選の極上名宿 5選</h2>
               <p className="text-slate-600 text-sm mt-2">
                 楽天トラベル最新API生データに基づく客室露天風呂・極上会席のプレミアム宿
               </p>
@@ -223,7 +230,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第1位
+                厳選極上宿 第1位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">汀渚　ばさら邸</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -287,7 +294,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第2位
+                厳選極上宿 第2位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">志摩観光ホテル　ザ　ベイスイート</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -351,7 +358,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第3位
+                厳選極上宿 第3位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">志摩観光ホテル　ザ　クラシック</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -415,7 +422,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第4位
+                厳選極上宿 第4位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">賢島宝生苑</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -479,7 +486,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第5位
+                厳選極上宿 第5位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">都リゾート　志摩　ベイサイドテラス</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -598,7 +605,7 @@ export default function LuxuryStayPage() {
             <span className="inline-block bg-white/20 backdrop-blur-sm text-white font-bold text-xs px-3 py-1 rounded-full">
               賢く泊まる節税旅
             </span>
-            <h2 className="text-2xl md:text-3xl font-black">楽天ふるさと納税で憧れの最高級宿に泊まる</h2>
+            <h2 className="text-2xl md:text-3xl font-black">楽天ふるさと納税で憧れの極上宿に泊まる</h2>
             <p className="text-white/90 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               寄附金額の最大30%相当が宿泊クーポンとして即時還元！3年間有効なので、初冬の記念日や憧れのラグジュアリーステイの予約に最適です。
             </p>

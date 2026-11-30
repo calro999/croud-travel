@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-mountain-stream-open-air-bath-healing-stay/' },
   openGraph: {
     title: '清流のせせらぎとマイナスイオンに包まれる渓流露天風呂名宿×ふるさと納税厳選ガイド奥入瀬・黒川・塩原',
-    description: '川のせせらぎ、木漏れ日の揺らめき、澄み切った清流のマイナスイオン！渓谷美と名湯が一体となった日本最高峰の渓流露天風呂宿を厳選。特別名勝・奥入瀬渓流沿いに唯一建つネイチャーリゾート「星野リゾート 奥入瀬渓流ホテル」、阿蘇の奥座敷・田の原川の清流を望む茅葺き屋根の隠れ宿「黒川温泉 旅館 奥の湯」、箒川の渓谷美と名物300段石段の野天風呂を誇る「塩原温泉 湯守田中屋」。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    description: '川のせせらぎ、木漏れ日の揺らめき、澄み切った清流のマイナスイオン！渓谷美と名湯が一体となった日本最高峰の渓流露天風呂宿を厳選。特別名勝・奥入瀬渓流沿いに唯一建つネイチャーリゾート「星野リゾート 奥入瀬渓流ホテル」、阿蘇の奥座敷・田の原川の清流を望む茅葺き屋根の隠れ宿「黒川温泉 旅館 奥の湯」、箒川の…',
     url: baseUrl + '/furusato-tax-mountain-stream-open-air-bath-healing-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoMountainStreamOpenAirStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「奥入瀬渓流ホテル ｂｙ 星野リゾート」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「奥入瀬渓流ホテル ｂｙ 星野リゾート」へは、東北新幹線 八戸駅／無料送迎バス（要予約）、青森駅／有料送迎バス（要予約）、ＪＲバス 十和田湖行き、焼山下車。最寄りの八戸駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「奥入瀬渓流ホテル ｂｙ 星野リゾート」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「奥入瀬渓流ホテル ｂｙ 星野リゾート」は『日本屈指の景勝地奥入瀬渓流。その畔に佇むリゾートホテルで大自然が演出する非日常空間をご堪能。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「奥入瀬渓流ホテル ｂｙ 星野リゾート」と「黒川温泉 旅館 奥の湯」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「奥入瀬渓流ホテル ｂｙ 星野リゾート」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「奥入瀬渓流ホテル ｂｙ 星野リゾート」へは、東北新幹線 八戸駅／無料送迎バス（要予約）、青森駅／有料送迎バス（要予約）、ＪＲバス 十和田湖行き、焼山下車。最寄りの八戸駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「奥入瀬渓流ホテル ｂｙ 星野リゾート」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「奥入瀬渓流ホテル ｂｙ 星野リゾート」は『日本屈指の景勝地奥入瀬渓流。その畔に佇むリゾートホテルで大自然が演出する非日常空間をご堪能下さい。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「奥入瀬渓流ホテル ｂｙ 星野リゾート」と「黒川温泉 旅館 奥の湯」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoMountainStreamOpenAirStayPage() {
             清流せせらぎ・渓流露天風呂マイナスイオン宿特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">清流のせせらぎとマイナスイオンに包まれる渓流露天風呂名宿×ふるさと納税厳選ガイド奥入瀬・黒川・塩原</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             都会の人工的な喧騒から完全に離れ、耳に届くのはサラサラと流れる清流のせせらぎと鳥のさえずりだけ。木々の間から差し込む柔らかな木漏れ日を浴びながら、川面とシームレスに繋がるような「渓流露天風呂」に身を浸す時間は、現代人にとって最高の癒やしとデジタルデトックスをもたらしてくれます。苔むした巨岩とブナの原生林を縫って流れる奇跡の清流沿いに佇む青森県「星野リゾート 奥入瀬渓流ホテル」、阿蘇外輪山の豊かな自然の中で川のせせらぎと湯めぐりを心ゆくまで楽しむ熊本県「黒川温泉 旅館 奥の湯」、そして箒川の断崖絶壁に造られた約300段の石段を下りて渓流間近の湯に浸かる栃木県「塩原温泉 湯守田中屋」。大自然の息吹をダイレクトに感じる渓流沿いの特等席宿は四季を通じて人気ですが、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を活用すれば、実質自己負担2,000円で驚くほどお得に滞在可能です。五感を解き放つ、至高の渓流リトリート温泉旅へ出かけましょう。
           </p>
@@ -217,7 +224,7 @@ export default function FurusatoMountainStreamOpenAirStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -537,7 +544,7 @@ export default function FurusatoMountainStreamOpenAirStayPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">青森・弘前城菊と紅葉まつり＆津軽の秋！岩木山麓温泉と津軽りんご収穫・極上大間まぐろ</span>
             </a>
-            <a href="/furusato-tax-three-great-beautiful-forests-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-three-great-beautiful-forests-wood-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税厳選ガイド青森ヒバ・秋田スギ・木曽ヒノキ</span>
             </a>
@@ -581,6 +588,16 @@ export default function FurusatoMountainStreamOpenAirStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"清流のせせらぎとマイナスイオンに包まれる渓流露天風呂名宿×ふるさと納税厳選ガイド奥入瀬・黒川・塩原"} url={"https://croud-travel.pages.dev/furusato-tax-mountain-stream-open-air-bath-healing-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-mountain-stream-open-air-bath-healing-stay" />
 </div>

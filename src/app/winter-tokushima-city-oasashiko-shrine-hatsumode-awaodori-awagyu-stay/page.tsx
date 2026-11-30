@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選',
+  title: '【冬の徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選',
   description: '四国・阿波の歴史と冬の美食が息づく徳島市＆鳴門奥エリアの11〜1月冬旅特集。樹齢千年の大楠が厳かに迎える阿波国一の宮「大麻比古神社（おおあさ。',
   keywords: '大麻比古神社 初詣, 眉山 夜景 冬, 阿波尾鶏 水炊き 徳島, 鳴門鯛 冬, 阿波牛, JRホテルクレメント徳島, ホテルサンルート徳島, 徳島 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tokushima-city-oasashiko-shrine-hatsumode-awaodori-awagyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選',
+    title: '【冬の徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選',
     description: '四国・阿波の歴史と冬の美食が息づく徳島市＆鳴門奥エリアの11〜1月冬旅特集。樹齢千年の大楠が厳かに迎える阿波国一の宮「大麻比古神社（おおあさ。',
     url: 'https://croud-travel.pages.dev/winter-tokushima-city-oasashiko-shrine-hatsumode-awaodori-awagyu-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function TokushimaCityWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選",
+        "headline": "【冬の徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選",
         "description": "四国・阿波の歴史と冬の美食が息づく徳島市＆鳴門奥エリアの11〜1月冬旅特集。樹齢千年の大楠が厳かに迎える阿波国一の宮「大麻比古神社（おおあさひこじんじゃ）」の新春大初詣、眉山ロープウェイ山頂から見渡す冬の吉野川と紀伊水道の澄み渡る夜景パノラマ、地鶏シェア日本一を誇る極上「阿波尾鶏（あわおどり）」の熱々水炊き鍋やすき焼き、冬の荒波で身が引き締まった鳴門鯛と黒毛和牛「阿波牛」。徳島観光の拠点に最適な厳選ホテル・名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/4721/4721.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function TokushimaCityWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "徳島県民が最も多く訪れる「大麻比古神社（おおあさひこじんじゃ）」の初詣の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大麻比古神社は、阿波国一宮として古くから信仰を集める徳島県総鎮守の大社です。阿波忌部氏の祖神である大麻比古神と猿田彦命をお祀りし、方除け、厄除け、交通安全、家内安全の神様として崇敬されています。お正月三が日には徳島県内最多となる約25万人〜30万人もの初詣参拝客で賑わいます。最大の見どころは、境内中央にそびえる樹齢千年以上と伝わる巨大な御神木の大楠（県指定天然記念物）。幹周り8メートルを超える巨木が放つ圧倒的な生命力と神聖なオーラは必見です。また、第一次世界大戦時に板東俘虜収容所のドイツ兵捕虜が築いた石橋「ドイツ橋」など歴史的建造物も境内に残されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "眉山（びざん）ロープウェイから眺める冬の夜景と見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "徳島市街のシンボルである眉山は、どの方向から見ても女性の眉の形に似ていることからその名が付けられました。山麓の「阿波おどり会館」5階からロープウェイに乗車し、約6分で標高290メートルの山頂展望台へ到達します。特に空気が澄み渡る冬は、眼下に広がる吉野川デルタの美しい扇状地、徳島市街の煌めく夜景、そして遠く紀伊水道や淡路島の島影までくっきりと見渡せます。山頂には無料の展望ラウンジやパゴダ（平和記念塔）、LED万華鏡モニュメントがあり、四国屈指のロマンチックな冬の夜景スポットとして愛されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "日本一の出荷量を誇るブランド地鶏「阿波尾鶏（あわおどり）」の冬の美味しさと特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "阿波尾鶏は、徳島県で古くから飼育されていた軍鶏（シャモ）にホワイトプリマスロックを掛け合わせ、豊かな自然環境の中で80日以上かけて丹念に平飼いされた最高級地鶏です。その出荷量は日本全国の地鶏の中で堂々第1位を誇ります。肉質は身が引き締まり、適度な歯ごたえと噛むほどに溢れ出す芳醇なコクと甘みが特徴です。冬は濃厚な鶏ガラ白湯スープで仕立てた「阿波尾鶏の水炊き鍋」や「すき焼き」、香ばしい「骨付鶏の炭火焼き」で味わうのが最高です。コラーゲンとアミノ酸が豊富で、冬の身体を芯から元気にしてくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の鳴門鯛（なるとだい）と極上「阿波牛」の魅力とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳴門海峡の激しい潮流にもまれて育つ「鳴門鯛」は、真冬の寒冷期に最も身が引き締まり、上質な脂を蓄えます。骨にコブができるほど激流を泳ぎ抜いたその身は、歯を押し返すような弾力と上品な甘みが際立ち、お造りや熱々の鯛しゃぶ、鯛飯で絶品です。また、「阿波牛」は徳島県の清らかな水と温暖な気候のもとで肥育される黒毛和種で、美しい霜降りととろけるような肉質が特徴です。阿波尾鶏・鳴門鯛・阿波牛という「徳島三大味覚」を一度に堪能できる冬の会席料理は、旅の最大のハイライトとなります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "徳島空港・徳島駅発着で大麻比古神社・眉山を巡る1泊2日の冬の王道モデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】徳島空港またはJR徳島駅に到着 → 駅前で「徳島ラーメン」または「阿波尾鶏ランチ」 → 眉山山麓の「阿波おどり会館」で冬の阿波おどり実演を鑑賞 → ロープウェイで眉山山頂へ登り、冬晴れの吉野川と紀伊水道パノラマを展望 → 徳島市内の温泉宿・名門ホテルにチェックイン → 夕食は名店で「阿波尾鶏水炊き鍋」や鳴門鯛・阿波牛会席を満喫 → 夜、眉山の煌めく夜景を望むバーで地酒を楽しむ。【2日目】ホテルで阿波郷土料理の朝食 → 車またはJR高徳線・板東駅経由で鳴門市大麻町へ移動 → 阿波国一の宮「大麻比古神社」で新春大初詣＆樹齢千年の大楠からパワーをチャージ → 霊山寺（四国霊場第1番札所）やドイツ館を見学 → 鳴門の直売所で鳴門金時やわかめ、すだち酢を購入して徳島空港・駅へ戻り帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -151,7 +110,7 @@ export default function TokushimaCityWinterPage() {
               roomTip: "眉山側コーナースイートまたはスーペリアツイン。夜にはライトアップされた眉山と徳島市街の美しい夜景を一望。",
               gourmetTip: "「日本料理 藍彩の冬の阿波会席」。ジューシーな阿波尾鶏の炭火焼きと、脂の乗った鳴門鯛のお造り、阿波牛陶板焼きを堪能。",
               highlights: [
-                "JR徳島駅直結の最高級ランドマーク・眉山や吉野川を望む高層階パノラマビュー" ,
+                "JR徳島駅直結の極上ランドマーク・眉山や吉野川を望む高層階パノラマビュー" ,
                 "館内レストランで味わう阿波尾鶏炭火焼き・鳴門鯛お造り・阿波牛陶板焼き会席" ,
                 "大麻比古神社や徳島空港連絡バス乗り場へ直結・冬の南海道旅行の特等席"
               ]
@@ -245,7 +204,7 @@ export default function TokushimaCityWinterPage() {
     },
     {
       q: "日本一の出荷量を誇るブランド地鶏「阿波尾鶏（あわおどり）」の冬の美味しさと特徴は？",
-      a: "阿波尾鶏は、徳島県で古くから飼育されていた軍鶏（シャモ）にホワイトプリマスロックを掛け合わせ、豊かな自然環境の中で80日以上かけて丹念に平飼いされた最高級地鶏です。その出荷量は日本全国の地鶏の中で堂々第1位を誇ります。肉質は身が引き締まり、適度な歯ごたえと噛むほどに溢れ出す芳醇なコクと甘みが特徴です。冬は濃厚な鶏ガラ白湯スープで仕立てた「阿波尾鶏の水炊き鍋」や「すき焼き」、香ばしい「骨付鶏の炭火焼き」で味わうのが最高です。コラーゲンとアミノ酸が豊富で、冬の身体を芯から元気にしてくれます。"
+      a: "阿波尾鶏は、徳島県で古くから飼育されていた軍鶏（シャモ）にホワイトプリマスロックを掛け合わせ、豊かな自然環境の中で80日以上かけて丹念に平飼いされた極上地鶏です。その出荷量は日本全国の地鶏の中で堂々第1位を誇ります。肉質は身が引き締まり、適度な歯ごたえと噛むほどに溢れ出す芳醇なコクと甘みが特徴です。冬は濃厚な鶏ガラ白湯スープで仕立てた「阿波尾鶏の水炊き鍋」や「すき焼き」、香ばしい「骨付鶏の炭火焼き」で味わうのが最高です。コラーゲンとアミノ酸が豊富で、冬の身体を芯から元気にしてくれます。"
     },
     {
       q: "冬の鳴門鯛（なるとだい）と極上「阿波牛」の魅力とは？",
@@ -286,13 +245,20 @@ export default function TokushimaCityWinterPage() {
               <span>11月・12月・1月冬の阿波初詣＆夜景パノラマ特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">徳島・徳島市＆阿波一の宮<br className="hidden sm:inline" /> 大麻比古神社の大初詣＆眉山の冬夜景パノラマ！<br className="hidden sm:inline" /> 本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-indigo-100 leading-relaxed drop-shadow">
               樹齢千年の大楠が迎える阿波国一の宮・大麻比古神社に響く新春の柏手。澄み渡る冬の眉山山頂から見渡す吉野川デルタと紀伊水道の煌めく夜景。日本一の地鶏「阿波尾鶏」の極上水炊き鍋と鳴門鯛・阿波牛に酔いしれる冬の南海道紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-city-oasashiko-shrine-hatsumode-awaodori-awagyu-stay/"} />
+        <ShareButtons title={"【冬の徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-city-oasashiko-shrine-hatsumode-awaodori-awagyu-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -578,7 +544,17 @@ export default function TokushimaCityWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-city-oasashiko-shrine-hatsumode-awaodori-awagyu-stay/"} />
+        <ShareButtons title={"【冬の徳島】大麻比古神社の大初詣＆眉山の冬夜景パノラマ！本場「阿波尾鶏」水炊き鍋と阿波牛名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-city-oasashiko-shrine-hatsumode-awaodori-awagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokushima-city-oasashiko-shrine-hatsumode-awaodori-awagyu-stay" />
 </div>

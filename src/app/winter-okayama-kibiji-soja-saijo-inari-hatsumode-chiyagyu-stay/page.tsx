@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選',
+  title: '【冬の岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選',
   description: '古代吉備王国の歴史ロマンと晴れの国の冬空が広がる岡山・吉備路＆総社エリアの11〜1月冬旅特集。初詣参拝客数60万人を誇る中国屈指の大霊場「最。',
   keywords: '最上稲荷 初詣, 吉備津神社 大廻廊, 備中国分寺 五重塔, 千屋牛 岡山, 総社 ホテル, グランヴィア岡山, サントピア岡山総社, 吉備路 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-okayama-kibiji-soja-saijo-inari-hatsumode-chiyagyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選',
+    title: '【冬の岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選',
     description: '古代吉備王国の歴史ロマンと晴れの国の冬空が広がる岡山・吉備路＆総社エリアの11〜1月冬旅特集。初詣参拝客数60万人を誇る中国屈指の大霊場「最。',
     url: 'https://croud-travel.pages.dev/winter-okayama-kibiji-soja-saijo-inari-hatsumode-chiyagyu-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function OkayamaKibijiWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選",
+        "headline": "【冬の岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選",
         "description": "古代吉備王国の歴史ロマンと晴れの国の冬空が広がる岡山・吉備路＆総社エリアの11〜1月冬旅特集。初詣参拝客数60万人を誇る中国屈指の大霊場「最上稲荷（高松稲荷）」の新春開運祈願、桃太郎伝説が息づく国宝「吉備津神社」の荘厳な400m大廻廊、冬の田園に凛とそびえる「備中国分寺五重塔」、日本最古の蔓牛の血統を継ぐ幻の和牛「千屋牛（ちやぎゅう）」と冬の岡山美食。吉備路散策の拠点に最適な厳選ホテル・名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/105969/105969.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function OkayamaKibijiWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "最上稲荷（妙教寺）の初詣の見どころと、新春祈祷の特徴は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "最上稲荷（正式名：最上位経王大菩薩 妙教寺）は、伏見稲荷・豊川稲荷と並び「日本三大稲荷」の一つに数えられる中国地方屈指の霊場です。神仏習合の形態を今に色濃く残しており、寺院でありながら本堂の手前に巨大な大鳥居（高さ27m）がそびえる独特の景観を持ちます。お正月三が日には中国地方トップクラスの約60万人もの初詣参拝客が訪れ、家内安全や商売繁盛、縁結び・悪縁切りの祈願で熱気に包まれます。参道には名物の「ご縁まんじゅう」や「ゆずせんべい」、各種縁起物を売る屋台がずらりと立ち並び、冬の門前町ならではの活気にあふれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "国宝・吉備津神社の「大廻廊」と「鳴釜神事」の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "吉備津神社は、桃太郎伝説のモデルとされる大吉備津彦命（おおきびつひこのみこと）を主祭神とする備後・備中・備前の総鎮守です。本殿と拝殿は全国で唯一の「比翼入母屋造（吉備津造）」と呼ばれる壮大な国宝建築です。さらに本殿から続く全長約398メートルの「大廻廊」は、自然の地形に沿って一直線に伸びる木造建築の傑作で、冬の澄んだ陽光が射し込む回廊の影と木組みの美しさは息をのむほどです。また、釜の鳴る音の強弱で吉凶を占う伝統の神事「鳴釜神事（なるかましんじ）」は、温羅（鬼）の首が釜の下に埋められたという伝説に由来し、今なお厳かに執り行われています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の吉備路・備中国分寺五重塔の景観とおすすめの散策方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "備中国分寺五重塔は、吉備路ののどかな田園地帯にそびえる岡山県のシンボル（国指定重要文化財）です。冬の吉備路は周囲の田畑に稲わらが干され、澄み切った晴れの国の青空を背景に、高さ約34mの木造五重塔が凛とした存在感を放ちます。朝夕の斜光や、まれに見られる薄雪化粧の五重塔はカメラマンを魅了してやみません。総社駅や国分寺周辺ではレンタサイクルが整備されており、真冬でも風が穏やかな晴天の日には、自転車で古墳群や国分寺を巡るポタリングが大変心地よい体験となります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "岡山が誇る幻のブランド和牛「千屋牛（ちやぎゅう）」とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "千屋牛は、岡山県新見市千屋地区で育まれる黒毛和牛で、日本全国の和牛ブランド（松阪牛や神戸牛など）のルーツとなった「日本最古の蔓牛（竹の谷蔓）」の血統を受け継ぐ幻の銘柄牛です。年間の出荷頭数が極めて少ないため「幻の和牛」と呼ばれます。肉質はきめ細やかな霜降りと赤身のバランスが抜群で、甘く上品なオレイン酸を豊富に含み、脂のしつこさが一切ありません。冬はすき焼きや陶板焼き、鉄板焼きステーキで味わうと、肉本来の芳醇な旨味が口いっぱいに広がります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "岡山駅発着で最上稲荷・吉備津神社・備中国分寺を巡る1泊2日の冬のモデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】JR岡山駅に到着 → JR吉備線（桃太郎線）で吉備津駅へ（約15分） → 国宝「吉備津神社」で新春参拝＆398mの大廻廊を散策 → 車またはタクシーで日本三大稲荷「最上稲荷」へ移動し開運祈願＆門前町散策 → 岡山駅または総社・倉敷の宿にチェックイン → 温泉でリフレッシュ後、夕食に「幻の千屋牛」と冬の黄ニラ鍋・鰆の会席料理を堪能。【2日目】ホテルで岡山名物ばら寿司の朝食 → 吉備路の中心「備中国分寺」へ向かい五重塔と冬の田園風景を鑑賞 → 「作山古墳」など古代吉備の巨石遺構を見学 → 倉敷美観地区へ立ち寄り冬の白壁屋敷散策とお土産調達 → 岡山駅へ戻り帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -170,7 +129,7 @@ export default function OkayamaKibijiWinterPage() {
               roomTip: "プレミアムフロアのスーペリアツイン。上質なアメニティと専用ラウンジアクセスでワンランク上の冬ステイを満喫。",
               gourmetTip: "「鉄板焼 備彩での千屋牛ディナー」。目の前で焼き上げられる芳醇な千屋牛サーロインと岡山の地酒の極上マリアージュ。",
               highlights: [
-                "JR岡山駅直結の最高級シティホテル・雨や寒さ知らずで最上稲荷・吉備津直行" ,
+                "JR岡山駅直結の極上シティホテル・雨や寒さ知らずで最上稲荷・吉備津直行" ,
                 "高層階から冬の岡山城・吉備路の山並みを一望・鉄板焼きで極上千屋牛ディナー" ,
                 "プレミアムフロア限定ラウンジと洗練されたおもてなしで優雅な初詣旅"
               ]
@@ -286,13 +245,20 @@ export default function OkayamaKibijiWinterPage() {
               <span>11月・12月・1月冬の吉備路初詣＆歴史ロマン特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">岡山・吉備路・総社＆最上稲荷<br className="hidden sm:inline" /> 最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！<br className="hidden sm:inline" /> 備中国分寺五重塔と幻の千屋牛を味わう厳選名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-red-100 leading-relaxed drop-shadow">
               日本三大稲荷・最上稲荷に響く新春の読経と巨大大鳥居。桃太郎伝説が息づく国宝・吉備津神社の圧巻の400m大廻廊と、冬の田園に凛とそびえる備中国分寺五重塔。日本最古の蔓牛「千屋牛」の極上すき焼きに酔いしれる、晴れの国の冬の聖地巡礼。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-kibiji-soja-saijo-inari-hatsumode-chiyagyu-stay/"} />
+        <ShareButtons title={"【冬の岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-kibiji-soja-saijo-inari-hatsumode-chiyagyu-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -578,7 +544,17 @@ export default function OkayamaKibijiWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-kibiji-soja-saijo-inari-hatsumode-chiyagyu-stay/"} />
+        <ShareButtons title={"【冬の岡山】最上稲荷の新春初詣＆国宝吉備津神社の400m廻廊！備中国分寺五重塔と幻の千屋牛名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-kibiji-soja-saijo-inari-hatsumode-chiyagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-okayama-kibiji-soja-saijo-inari-hatsumode-chiyagyu-stay" />
 </div>

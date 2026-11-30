@@ -6,15 +6,15 @@ import { Metadata } from 'next';
 import { Star, MapPin, CheckCircle2, Sparkles, Calendar, Utensils, Compass, ExternalLink, Snowflake, Flame, Building, Coffee, ThermometerSun } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣＆極上大和牛を味わう名宿5選',
-  description: '11月から1月、古都・奈良の大和路は凛とした冬の澄んだ空気に包まれ、神話と歴史が息づく静謐な祈りの季節を迎えます。',
+  title: '【冬の奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣',
+  description: '11月から1月、古都・奈良の大和路は凛とした冬の澄んだ空気に包まれ、神話と歴史が息づく静謐な祈りの季節を迎えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '長谷寺 冬牡丹 寒牡丹 見頃, 大神神社 初詣 三輪山, 橿原神宮 初詣 混雑, 大和牛 すき焼き 宿, 長谷寺 温泉 井谷屋, 多武峰観光ホテル, カンデオホテルズ 奈良橿原, グランドメルキュール奈良橿原, ホテル奈良さくらいの郷, 11月 12月 1月 奈良旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣＆極上大和牛を味わう名宿5選',
-    description: '11月から1月、古都・奈良の大和路は凛とした冬の澄んだ空気に包まれ、神話と歴史が息づく静謐な祈りの季節を迎えます。',
+    title: '【冬の奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣',
+    description: '11月から1月、古都・奈良の大和路は凛とした冬の澄んだ空気に包まれ、神話と歴史が息づく静謐な祈りの季節を迎えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/8550/8550.jpg', width: 1200, height: 630, alt: '長谷寺冬牡丹と大神神社初詣名宿' }]
@@ -146,7 +146,7 @@ export default function NaraHasederaOomiwaPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣＆極上大和牛を味わう名宿5選",
+    name: "【冬の奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣",
     description: "11月から1月、古都・奈良の大和路は凛とした冬の澄んだ空気に包まれ、神話と歴史が息づく静謐な祈りの季節を迎えます。「花の御寺」と称される長谷寺では、藁囲い（わらづと）に守られ雪中に艶やかに咲き誇る可憐な「冬牡丹（寒牡丹）」が見頃を迎え、国宝本堂へと続く399段の登廊が静寂の美を放ちます。さらに三輪山をご神体とする日本最古の神社「大神神社」や「橿原神宮」での新春開運初詣、温かい三輪にゅうめん、きめ細やかなサシがとろける伝統の銘柄牛「大和牛」のすき焼き。心洗われる大和路の冬を五感で癒やす厳選名宿5選をご紹介します。",
     url: 'https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/',
     breadcrumb: {
@@ -196,7 +196,7 @@ export default function NaraHasederaOomiwaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣＆極上大和牛を味わう名宿5選",
+    "headline": "【冬の奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣",
     "description": "11月から1月、古都・奈良の大和路は凛とした冬の澄んだ空気に包まれ、神話と歴史が息づく静謐な祈りの季節を迎えます。「花の御寺」と称される長谷寺では、藁囲い（わらづと）に守られ雪中に艶やかに咲き誇る可憐な「冬牡丹（寒牡丹）」が見頃を迎え、国宝本堂へと続く399段の登廊が静寂の美を放ちます。さらに三輪山をご神体とする日本最古の神社「大神神社」や「橿原神宮」での新春開運初詣、温かい三輪にゅうめん、きめ細やかなサシがとろける伝統の銘柄牛「大和牛」のすき焼き。心洗われる大和路の冬を五感で癒やす厳選名宿5選をご紹介します。",
     "url": "https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/",
     "publisher": {
@@ -210,7 +210,7 @@ export default function NaraHasederaOomiwaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣＆極上大和牛を味わう名宿5選", "item": "https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣", "item": "https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/" }
     ]
   };
 
@@ -237,6 +237,13 @@ export default function NaraHasederaOomiwaPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">藁囲いに咲く雪中の花と神宿る三輪山の静謐<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-200 via-pink-200 to-amber-200"> 長谷寺「冬牡丹」と日本最古大神神社初詣・極上大和牛の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             花の御寺・長谷寺の屋根付き登廊に咲く可憐な藁囲いの「冬牡丹」。三輪山をご神体とする日本最古の聖地「大神神社」と建国の神威あふれる「橿原神宮」の新春初詣。熱々の三輪にゅうめんと伝統の極上霜降り「大和牛」のすき焼き、古都の静寂を望む名湯に心癒やされる至福の冬旅へご案内します。
@@ -256,7 +263,7 @@ export default function NaraHasederaOomiwaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣＆極上大和牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/"} />
+        <ShareButtons title={"【冬の奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣"} url={"https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -647,7 +654,17 @@ export default function NaraHasederaOomiwaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣＆極上大和牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/"} />
+        <ShareButtons title={"【冬の奈良】花の御寺・長谷寺の「冬牡丹（寒牡丹）」と日本最古の三輪山・大神神社初詣"} url={"https://croud-travel.pages.dev/winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nara-hasedera-winter-peony-oomiwa-yamatogyu-stay" />
 </div>

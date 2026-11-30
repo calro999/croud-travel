@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/shizuoka-inatori-solo-retreat-ocean-onsen-stay/" },
-  title: "東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り",
+  title: "東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地",
   description: '岬の先端に突き出た東伊豆屈指のオーシャンビュー温泉地・稲取温泉！全室オーシャンビューと絶景インフィニティ露天風呂が口コミ★4.5超の「海一望絶景の宿 いなとり荘」、多彩な展望露天と金目鯛姿煮が自慢の「稲取東海ホテル湯苑」、全室露天風呂付きの贅沢空間「石花海」を楽天API最新データに基づき徹底比較。',
   keywords: '稲取温泉 一人旅 宿,稲取 ホテル 一人 温泉,いなとり荘,稲取東海ホテル湯苑,石花海 稲取,東伊豆 ひとり旅 おこもり',
   openGraph: {
-    title: "東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り",
+    title: "東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地",
     description: '岬の先端に突き出た東伊豆屈指のオーシャンビュー温泉地・稲取温泉！全室オーシャンビューと絶景インフィニティ露天風呂が口コミ★4.5超の「海一望絶景の宿 いなとり荘」、多彩な展望露天と金目鯛姿煮が自慢の「稲取東海ホテル湯苑」、全室露天風呂付きの贅沢空間「石花海」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/shizuoka-inatori-solo-retreat-ocean-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り！伊豆急直通の海リトリート厳選3宿',
+    headline: '東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地！伊豆急直通の海リトリート厳選3宿',
     description: '岬の先端に突き出た東伊豆屈指のオーシャンビュー温泉地・稲取温泉！全室オーシャンビューと絶景インフィニティ露天風呂が口コミ★4.5超の「海一望絶景の宿 いなとり荘」、多彩な展望露天と金目鯛姿煮が自慢の「稲取東海ホテル湯苑」、全室露天風呂付きの贅沢空間「石花海」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             静岡・稲取温泉ひとり旅＆東伊豆オーシャンおこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり」波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り！伊豆急直通の海リトリート厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -85,7 +92,7 @@ export default function ArticlePage() {
               東京駅から伊豆急行線特急踊り子号で直通約2時間20分。相模灘と伊豆諸島を一望する岬のいで湯で、どこまでも青い水平線と日本一の稲取キンメに舌鼓を打つ極上の休日
             </p>
             <p>
-              東伊豆の海岸線から太平洋に向かって突き出た岬に広がる稲取温泉。良質な塩化物温泉が豊富に湧出しており、湯船に浸かりながら波音を聞き、水平線から昇る朝日を浴びる開放感は唯一無二です。「金目鯛の煮付け発祥の地」として名高く、日戻り操業で一本釣りされる最高級ブランド「稲取キンメ」の脂の乗った極上の味覚が一人旅の夜を彩ります。
+              東伊豆の海岸線から太平洋に向かって突き出た岬に広がる稲取温泉。良質な塩化物温泉が豊富に湧出しており、湯船に浸かりながら波音を聞き、水平線から昇る朝日を浴びる開放感は唯一無二です。「金目鯛の煮付け発祥の地」として名高く、日戻り操業で一本釣りされる極上ブランド「稲取キンメ」の脂の乗った極上の味覚が一人旅の夜を彩ります。
             </p>
             <p>
               圧倒的な海絶景とサウナ・インフィニティ露天を誇る人気宿から、海鮮料理を心ゆくまで味わえる料理自慢の宿まで、宿泊施設の詳細スペック・設備情報をもとに厳選紹介します。
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り"} url={"https://croud-travel.pages.dev/shizuoka-inatori-solo-retreat-ocean-onsen-stay/"} />
+        <ShareButtons title={"東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地"} url={"https://croud-travel.pages.dev/shizuoka-inatori-solo-retreat-ocean-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -283,7 +290,7 @@ export default function ArticlePage() {
             </div>
             <div className="space-y-2">
               <h3 className="font-bold text-stone-900 text-sm sm:text-base">稲取漁港直営「こらっしぇ」朝市と稲取キンメのにぎり寿司</h3>
-              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">週末に開催される港の朝市。脂の乗った最高級の稲取キンメの炙り寿司やあら汁を、海を眺めながら一人気軽に味わう至福のブランチ。</p>
+              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">週末に開催される港の朝市。脂の乗った極上の稲取キンメの炙り寿司やあら汁を、海を眺めながら一人気軽に味わう至福のブランチ。</p>
             </div>
           </div>
         </section>
@@ -359,7 +366,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -421,9 +428,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り！伊豆急直通の海リトリート厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地！伊豆急直通の海リトリート厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り！伊豆急直通の海リトリート厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地！伊豆急直通の海リトリート厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -545,7 +552,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地・雛のつるし飾り"} url={"https://croud-travel.pages.dev/shizuoka-inatori-solo-retreat-ocean-onsen-stay/"} />
+        <ShareButtons title={"東伊豆・稲取温泉ひとり旅・太平洋インフィニティ絶景おこもり：波打ち際露天風呂・金目鯛煮付け発祥の地"} url={"https://croud-travel.pages.dev/shizuoka-inatori-solo-retreat-ocean-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="shizuoka-inatori-solo-retreat-ocean-onsen-stay" />
 </div>

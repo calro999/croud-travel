@@ -23,15 +23,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山！クラフトビール＆天然温泉を満喫する冬の名宿5選',
-  description: '静岡・御殿場の冬を彩る日本屈指の光の祭典「時之栖イルミネーション ひかりのすみか」完全ガイド。全長300mの光のトンネル。',
+  title: '【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山',
+  description: '静岡・御殿場の冬を彩る日本屈指の光の祭典「時之栖イルミネーション ひかりのすみか」完全ガイド。全長300mの光のトンネル。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '御殿場, 時之栖, イルミネーション, ひかりのすみか, 御殿場高原ビール, 天然温泉 気楽坊, HOTEL CLAD, ドーミーインEXPRESS富士山御殿場, レンブラントプレミアム富士御殿場, 御殿場プレミアムアウトレット, 富士山 観光',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/',
   },
   openGraph: {
-    title: '【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山！クラフトビール＆天然温泉を満喫する冬の名宿5選',
-    description: '静岡・御殿場の冬を彩る日本屈指の光の祭典「時之栖イルミネーション ひかりのすみか」完全ガイド。全長300mの光のトンネル。',
+    title: '【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山',
+    description: '静岡・御殿場の冬を彩る日本屈指の光の祭典「時之栖イルミネーション ひかりのすみか」完全ガイド。全長300mの光のトンネル。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/',
     siteName: 'トラベルマップ - 日本の観光名所＆ホテル厳選ガイド',
     locale: 'ja_JP',
@@ -148,11 +148,6 @@ export default function GotembaTokinosumikaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       {/* パンくずリスト */}
       <nav className="bg-white border-b border-slate-200">
         <div className="max-w-6xl mx-auto px-4 py-3 text-xs sm:text-sm text-slate-600 flex items-center gap-1.5 flex-wrap">
@@ -174,6 +169,13 @@ export default function GotembaTokinosumikaPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight sm:leading-tight mb-6">「御殿場・時之栖イルミネーション」<br className="hidden sm:inline" /> ひかりのすみか550万球の回廊と白銀の富士山！<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-orange-200 to-yellow-100"> クラフトビール＆天然温泉を満喫する高原名宿5選 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
 
           <p className="text-sm sm:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto mb-8">
             富士山の裾野、澄み切った冷気の中で光り輝く日本屈指の光の祭典「時之栖イルミネーション ひかりのすみか」。全長300mを誇る黄金の光のトンネル、最高到達点150mの圧巻の噴水レーザーショー。富士山の伏流水が生む本場「御殿場高原ビール」と焼きたてステーキ、死海風呂や富士展望露天が揃う天然温泉「気楽坊」。冬のアウトレットショッピングと組み合わせる至高のステイをご提案します。
@@ -187,7 +189,7 @@ export default function GotembaTokinosumikaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山！クラフトビール＆天然温泉を満喫する冬の名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/"} />
+        <ShareButtons title={"【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山"} url={"https://croud-travel.pages.dev/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -702,7 +704,7 @@ export default function GotembaTokinosumikaPage() {
         {/* よくある質問（FAQ） */}
         
 
-        {/* 内部リンク・関連特集セクション */}
+        ,{/* 内部リンク・関連特集セクション */}
         <section className="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-md">
           <h2 className="text-lg sm:text-xl font-bold mb-4 flex items-center gap-2"><Heart className="w-5 h-5 text-rose-400" />
             あわせて読みたい！冬の富士山・静岡温泉旅おすすめ特集</h2>
@@ -726,7 +728,7 @@ export default function GotembaTokinosumikaPage() {
               <ChevronRight className="w-4 h-4 text-slate-400 shrink-0" />
             </Link>
             <Link 
-              href="/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/"
+              href="/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-view-stay/"
               className="p-3 bg-slate-800/80 hover:bg-slate-700/80 rounded-xl border border-slate-700 transition-colors flex items-center justify-between"
             >
               <span>浜松フラワーパーク光の祭典＆本場浜名湖うなぎ・舘山寺温泉名宿</span>
@@ -743,9 +745,18 @@ export default function GotembaTokinosumikaPage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山！クラフトビール＆天然温泉を満喫する冬の名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/"} />
+        <ShareButtons title={"【御殿場・時之栖イルミネーション】ひかりのすみか550万球の光の回廊と白銀の富士山"} url={"https://croud-travel.pages.dev/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

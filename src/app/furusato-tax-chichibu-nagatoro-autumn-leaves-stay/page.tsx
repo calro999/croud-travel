@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・白銀ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉',
+  title: '国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・白銀ハイキング',
   description: '11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、',
   keywords: ["国指定天然記念物", "長瀞岩畳の冬の温泉情緒舟下り！秩父夜祭", "錦秋ハイキング", "秩父七湯温泉宿×ふるさと納税", "2026年末・冬休み対応", "埼玉", "旅宿クラウド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・白銀ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉',
-    description: '11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・白銀ハイキング',
+    description: '11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実…',
     url: 'https://croud-travel.pages.dev/furusato-tax-chichibu-nagatoro-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -48,7 +48,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「秩父七湯『御代の湯』 新木鉱泉旅館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「秩父七湯『御代の湯』 新木鉱泉旅館」へは、◆送迎有◆その他、西武秩父駅よりタクシー10分又は定峰行きバス25分金昌寺下車徒歩4分●関越道花園ICより40分●。最寄りの西武秩父駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「秩父七湯『御代の湯』 新木鉱泉旅館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「秩父七湯『御代の湯』 新木鉱泉旅館」は『2025楽天トラベルアワード13度目の受賞！民芸調のほのぼの宿！滑らかな卵水と云われる温泉。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「秩父七湯『御代の湯』 新木鉱泉旅館」と「秩父小鹿野温泉旅館 梁山泊」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「秩父七湯『御代の湯』 新木鉱泉旅館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「秩父七湯『御代の湯』 新木鉱泉旅館」へは、◆送迎有◆その他、西武秩父駅よりタクシー10分又は定峰行きバス25分金昌寺下車徒歩4分●関越道花園ICより40分●。最寄りの西武秩父駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「秩父七湯『御代の湯』 新木鉱泉旅館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「秩父七湯『御代の湯』 新木鉱泉旅館」は『2025楽天トラベルアワード13度目の受賞！民芸調のほのぼの宿！滑らかな卵水と云われる温泉が自慢です。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「秩父七湯『御代の湯』 新木鉱泉旅館」と「秩父小鹿野温泉旅館 梁山泊」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -68,7 +68,14 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               長瀞ライン下り岩畳冬の温泉情緒＆秩父名湯鉱泉旅館特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・白銀ハイキング＆秩父七湯温泉宿×ふるさと納税厳選ガイド埼玉</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">国指定天然記念物・長瀞岩畳の冬景色と名湯舟下り！秩父夜祭・白銀ハイキング</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月上旬〜11月下旬に見頃を迎える首都圏屈指の冬の観光名所「長瀞岩畳（ながとろいわだたみ）」。和舟で豪快に下る「長瀞ラインくだり」と「月の石冬景色公園」のライトアップ、江戸時代から続く秩父七湯の名湯「新木鉱泉」「梁山泊」「宮本の湯」！名物豚味噌漬けや秩父そばを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -559,7 +566,7 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -612,6 +619,16 @@ export default function FurusatoChichibuNagatoroAutumnLeavesStayPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-chichibu-nagatoro-autumn-leaves-stay" />
 </div>
         </section>

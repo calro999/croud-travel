@@ -89,8 +89,15 @@ export default function KamikochiPackingChecklistPage() {
             <span>🌲</span> 標高1,500mの山岳リゾート散策ガイド
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-[2.5rem] font-black tracking-tight leading-snug">「上高地ハイキング 服装と靴のリアル失敗談」<br /> スニーカーで大丈夫？大正池〜河童橋で後悔しない持ち物完全版</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-emerald-100 text-sm md:text-base leading-relaxed max-w-2xl pt-2">
-            「観光地だから普段履きのスニーカーで行ったら泥だらけ＆足裏が痛くて歩けなくなった」「晴れていたのに急な雷雨でずぶ濡れ、寒さで震えた」。平地とは全く異なる上高地の自然環境。目的地別の靴選びから山の重ね着（レイヤリング）まで、絶対に失敗しない準備を伝授します。
+            「観光地だから普段履きのスニーカーで行ったら泥だらけ＆足裏が痛くて歩けなくなった」「晴れていたのに急な雷雨でずぶ濡れ、寒さで震えた」。平地とは全く異なる上高地の自然環境。目的地別の靴選びから山の重ね着（レイヤリング）まで、ぜひ失敗しない準備を伝授します。
           </p>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
@@ -327,10 +334,10 @@ export default function KamikochiPackingChecklistPage() {
                   {hotel.reviewAverage && (
                     <span className="bg-emerald-100 text-emerald-900 text-xs font-extrabold px-2.5 py-1 rounded-full flex items-center gap-1">
                       ★ {hotel.reviewAverage.toFixed(2)}
-                      {hotel.reviewCount && <span className="font-normal text-emerald-700">({hotel.reviewCount}件)</span>}
+                      ,{hotel.reviewCount && <span className="font-normal text-emerald-700">({hotel.reviewCount}件)</span>}
                     </span>
                   )}
-                  {hotel.nearestStation && (
+                  ,{hotel.nearestStation && (
                     <span className="bg-slate-100 text-slate-600 text-xs px-2.5 py-1 rounded-full">
                       最寄: {hotel.nearestStation}
                     </span>
@@ -405,6 +412,16 @@ export default function KamikochiPackingChecklistPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"上高地ハイキング 服装と靴のリアル失敗談：スニーカーで大丈夫？大正池〜河童橋で後悔しない持ち物完全版"} url={"https://croud-travel.pages.dev/kamikochi-hiking-shoes-packing-checklist/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kamikochi-hiking-shoes-packing-checklist" />
 </div>

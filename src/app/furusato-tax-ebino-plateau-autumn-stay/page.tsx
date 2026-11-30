@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】えびの高原白紫池の黄金ススキ＆霧島連山の冬景色と名湯・京町温泉の源泉宿と極上宮崎牛｜ふるさと納税で泊まれる名宿ガイド',
+  title: 'えびの高原白紫池の黄金ススキ＆霧島連山の冬景色と名湯・京町温泉の源泉宿と極上宮崎牛',
   description: '10月下旬〜11月中旬に見頃を迎えるえびの高原の黄金色に輝くススキ野原と火口湖の冬の温泉情緒。川内川沿いに湧く名湯「京町温泉」の隠れ宿で、源泉かけ流しと日本一の宮崎牛炭火焼きをふるさと納税で堪能する秋旅。',
   keywords: ["えびの高原白紫池の黄金ススキ", "霧島連山の冬の温泉情緒", "京町温泉の源泉宿と極上宮崎牛", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ebino-plateau-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】えびの高原白紫池の黄金ススキ＆霧島連山の冬景色と名湯・京町温泉の源泉宿と極上宮崎牛｜ふるさと納税で泊まれる名宿ガイド',
+    title: 'えびの高原白紫池の黄金ススキ＆霧島連山の冬景色と名湯・京町温泉の源泉宿と極上宮崎牛',
     description: '10月下旬〜11月中旬に見頃を迎えるえびの高原の黄金色に輝くススキ野原と火口湖の冬の温泉情緒。川内川沿いに湧く名湯「京町温泉」の隠れ宿で、源泉かけ流しと日本一の宮崎牛炭火焼きをふるさと納税で堪能する秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-ebino-plateau-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "えびの高原・京町温泉・霧島連山の秋（10月〜11月）のベストシーズン・見頃はいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月下旬〜11月中旬の標高1,200mの黄金ススキと火口湖を囲む冬の温泉情緒が見頃のピークとなります。山々や渓谷の美しいグラデーションとともに、旬を迎える地場食材を存分にお楽しみいただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、寄付完了後最短即日〜数日以内に楽天トラベルのマイクーポンに付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊補助が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "秋のえびの高原・京町温泉・霧島連山旅行における服装や持ち物のポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "10月〜11月のえびの高原・京町温泉・霧島連山は朝夕の冷え込みが強まります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "えびの高原・京町温泉・霧島連山の秋の見頃時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年10月下旬〜11月中旬の標高1,200mの黄金ススキと火口湖を囲む冬の温泉情緒が見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "秋の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月のえびの高原・京町温泉・霧島連山は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】えびの高原白紫池の黄金ススキ＆霧島連山の冬景色と名湯・京町温泉の源泉宿と極上宮崎牛｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">えびの高原白紫池の黄金ススキ＆霧島連山の冬景色と名湯・京町温泉の源泉宿と極上宮崎牛</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             霧島連山に広がる黄金のススキの海。南九州屈指の良泉・京町温泉でとろける宮崎牛を味わう至高の秋旅。
           </p>
@@ -452,7 +434,7 @@ export default function Page() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -514,7 +496,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -567,6 +549,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-ebino-plateau-autumn-stay" />
 </div>
   );

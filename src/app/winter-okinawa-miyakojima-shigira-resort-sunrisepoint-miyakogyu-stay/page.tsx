@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛・東平安名崎初日の出名宿5選',
-  description: '本州が真冬の寒波に包まれる11月・12月・1月、平均気温20度前後の心地よい温暖な気候が広がる南国の楽園・沖縄県宮古島。',
+  title: '【冬の宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛',
+  description: '本州が真冬の寒波に包まれる11月・12月・1月、平均気温20度前後の心地よい温暖な気候が広がる南国の楽園・沖縄県宮古島。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '宮古島 ホテル, シギラリゾート, 宮古島 リゾート, シギラベイサイドスイート アラマンダ, ホテル シギラミラージュ, 宮古島東急ホテル＆リゾーツ, ヒルトン宮古島, 宮古牛, 東平安名崎 初日の出, 11月 12月 1月 沖縄 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛・東平安名崎初日の出名宿5選',
-    description: '本州が真冬の寒波に包まれる11月・12月・1月、平均気温20度前後の心地よい温暖な気候が広がる南国の楽園・沖縄県宮古島。',
+    title: '【冬の宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛',
+    description: '本州が真冬の寒波に包まれる11月・12月・1月、平均気温20度前後の心地よい温暖な気候が広がる南国の楽園・沖縄県宮古島。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -53,7 +53,7 @@ export default function OkinawaMiyakojimaWinterPage() {
               gourmetTip: "「マラルンガ鉄板焼」。熟練シェフが目の前で焼き上げる宮古牛フィレ肉と島野菜、伊勢海老のグリル。厳選ワインとともに味わう至福のディナー。",
               highlights: [
                 "オールスイート仕様・ウミガメの泳ぐラグーン・地下1000mシギラ黄金温泉完備",
-                "プライベートプール付きヴィラ棟・最高級鉄板焼き「マラルンガ」での宮古牛ディナー",
+                "プライベートプール付きヴィラ棟・極上鉄板焼き「マラルンガ」での宮古牛ディナー",
                 "140万坪のシギラリゾート敷地・冬でも快適な温水プール・南国の贅を尽くした逗留"
               ]
             },
@@ -168,7 +168,7 @@ export default function OkinawaMiyakojimaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay/"
         },
-        "headline": "【11・12・1月宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛・東平安名崎初日の出名宿5選",
+        "headline": "【冬の宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛",
         "description": "本州が真冬の寒波に包まれる11月・12月・1月、平均気温20度前後の心地よい温暖な気候が広がる南国の楽園・沖縄県宮古島。冬は海水の透明度が年間で最も高まり、エメラルドグリーンからコバルトブルーへのグラデーションを描く奇跡の「宮古ブルー」が息を呑む鮮やかさを見せます。太平洋と東シナ海を分かつ東平安名崎の感動的な初日の出、満天の冬の星空、約140万坪の広大なシギラセブンマイルズリゾートの天然温泉や温水プライベートプール、そして至福の宮古牛ステーキ。コートを脱ぎ捨てて楽しむ極上の冬の避寒バカンス。楽天APIから最新取得した宮古島の最高峰リゾートホテル5選を徹底特集します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function OkinawaMiyakojimaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">冬の避寒リゾート＆宮古ブルー！<br className="hidden sm:inline" /> シギラリゾートの南国極上ステイと宮古牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             本州の寒波を抜け出し、平均気温20度の快適な常夏の島へ。冬に透明度が年間最高に達する奇跡の「宮古ブルー」、東平安名崎で迎える神々しい初日の出、黄金色に輝くシギラ天然温泉や温水プライベートプール、そしてとろける宮古牛鉄板焼き。コートを脱ぎ捨てて南国の暖かな光に包まれる、極上の冬のバカンスをお届けします。
@@ -260,7 +267,7 @@ export default function OkinawaMiyakojimaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛・東平安名崎初日の出名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay/"} />
+        <ShareButtons title={"【冬の宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛"} url={"https://croud-travel.pages.dev/winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -431,7 +438,7 @@ export default function OkinawaMiyakojimaWinterPage() {
 
           <div className="text-slate-600 space-y-4 leading-relaxed text-sm sm:text-base">
             <p>
-              宮古島を訪れたら絶対に外せないのが、生産頭数が少なく本州では滅多に出回らない「幻の宮古牛」です。ミネラル豊富な潮風を受けた牧草で育つ宮古牛は、人肌で溶け出すほど融点の低い良質な脂と、噛むほどに旨味が溢れる濃厚な赤身が特徴。熟練のシェフが目の前の鉄板でミディアムレアに焼き上げ、宮古島特産の「雪塩」をほんの少し付けて口に運べば、極上の肉汁と芳醇な甘みが口いっぱいに広がります。
+              宮古島を訪れたら見逃せないのが、生産頭数が少なく本州では滅多に出回らない「幻の宮古牛」です。ミネラル豊富な潮風を受けた牧草で育つ宮古牛は、人肌で溶け出すほど融点の低い良質な脂と、噛むほどに旨味が溢れる濃厚な赤身が特徴。熟練のシェフが目の前の鉄板でミディアムレアに焼き上げ、宮古島特産の「雪塩」をほんの少し付けて口に運べば、極上の肉汁と芳醇な甘みが口いっぱいに広がります。
             </p>
             <p>
               また冬の近海で獲れる夜光貝や近海マグロのお造り、島らっきょうやゴーヤの天ぷら、そして熱々のかつお出汁が五臓六腑に染み渡る「宮古そば」も島旅の大きな喜び。ドライブの合間には、パウダースノーのようなきめ細やかさを誇る「雪塩ミュージアム」で名物の雪塩ソフトクリームを味わうのも宮古島旅行の定番の楽しみ方です。
@@ -628,7 +635,17 @@ export default function OkinawaMiyakojimaWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛・東平安名崎初日の出名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay/"} />
+        <ShareButtons title={"【冬の宮古島】冬の避寒リゾート＆宮古ブルー！シギラリゾートの南国極上ステイと宮古牛"} url={"https://croud-travel.pages.dev/winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-okinawa-miyakojima-shigira-resort-sunrisepoint-miyakogyu-stay" />
 </div>

@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景！発祥の地「近大マグロ」会席＆串本温泉リゾート名宿5選',
-  description: '黒潮が洗う本州最南端の温暖な楽園・和歌山県串本の11〜1月冬紀行。紺碧の太平洋が弧を描く「潮岬」から望む元旦初日の出。',
+  title: '【冬の和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景',
+  description: '黒潮が洗う本州最南端の温暖な楽園・和歌山県串本の11〜1月冬紀行。紺碧の太平洋が弧を描く「潮岬」から望む元旦初日の出。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '潮岬 初日の出, 橋杭岩 朝焼け, 近大マグロ 串本, 串本温泉 名宿, メルキュール和歌山串本, 大江戸温泉物語 南紀串本, フェアフィールド串本, 和歌山 冬旅行, 本州最南端 温泉',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-wakayama-kushimoto-shionomisaki-sunrise-hashiguiiwa-kindai-maguro-stay/'
   },
   openGraph: {
-    title: '【11・12・1月和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景！発祥の地「近大マグロ」会席＆串本温泉リゾート名宿5選',
-    description: '黒潮が洗う本州最南端の温暖な楽園・和歌山県串本の11〜1月冬紀行。紺碧の太平洋が弧を描く「潮岬」から望む元旦初日の出。',
+    title: '【冬の和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景',
+    description: '黒潮が洗う本州最南端の温暖な楽園・和歌山県串本の11〜1月冬紀行。紺碧の太平洋が弧を描く「潮岬」から望む元旦初日の出。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-wakayama-kushimoto-shionomisaki-sunrise-hashiguiiwa-kindai-maguro-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function WakayamaKushimotoWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景！発祥の地「近大マグロ」会席＆串本温泉リゾート名宿5選",
+    "headline": "【冬の和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景",
     "description": "黒潮が洗う本州最南端の温暖な楽園・和歌山県串本の11〜1月冬紀行。紺碧の太平洋が弧を描く「潮岬」から望む元旦初日の出、国の天然記念物「橋杭岩」が朝焼けの茜色に染まる荘厳な奇岩パノラマ。世界初の完全養殖を成し遂げた発祥の地で味わう極上「近大マグロ（クロマグロ）」のトロと赤身、冬の伊勢海老やケンケン鰹。太平洋を見下ろすインフィニティ露天風呂や本州最南端リゾートで冬の寒さを忘れる贅沢な厳選名宿5選と旅の極意を徹底紹介。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1537/1537.jpg",
     "datePublished": "2026-10-25T18:00:00+09:00",
@@ -283,6 +283,13 @@ export default function WakayamaKushimotoWinterPage() {
             <span>近畿・和歌山 紀南・黒潮路 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景<br className="hidden md:inline" /> 発祥の地「近大マグロ」会席＆串本温泉リゾート名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             本州で最も南に突き出し、激流・黒潮が直撃する温暖な海辺の町・和歌山県串本。北緯33度26分の潮岬から望む元旦の初日の出は、遮るもののない大海原の水平線から昇り、地球の丸みを実感させる神々しいパノラマを描き出します。弘法大師伝説が息づく国の名勝「橋杭岩」が朝焼けの茜色に染まる瞬間は、息をのむ冬の奇跡。そして世界初の完全養殖を成し遂げた聖地で味わう脂ののった「近大マグロ（クロマグロ）」の極上会席と、保温効果抜群の串本温泉。真冬の寒さを忘れさせる黒潮の暖かさに抱かれた、至福の冬旅へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function WakayamaKushimotoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景！発祥の地「近大マグロ」会席＆串本温泉リゾート名宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-kushimoto-shionomisaki-sunrise-hashiguiiwa-kindai-maguro-stay/"} />
+        <ShareButtons title={"【冬の和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景"} url={"https://croud-travel.pages.dev/winter-wakayama-kushimoto-shionomisaki-sunrise-hashiguiiwa-kindai-maguro-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -631,7 +638,17 @@ export default function WakayamaKushimotoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景！発祥の地「近大マグロ」会席＆串本温泉リゾート名宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-kushimoto-shionomisaki-sunrise-hashiguiiwa-kindai-maguro-stay/"} />
+        <ShareButtons title={"【冬の和歌山】本州最南端「潮岬」冬の太平洋初日の出と朝焼け「橋杭岩」絶景"} url={"https://croud-travel.pages.dev/winter-wakayama-kushimoto-shionomisaki-sunrise-hashiguiiwa-kindai-maguro-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-wakayama-kushimoto-shionomisaki-sunrise-hashiguiiwa-kindai-maguro-stay" />
 </div>

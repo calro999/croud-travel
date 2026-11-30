@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣＆海一望の美肌温泉名宿5選',
-  description: '有明海と雲仙普賢岳に抱かれた水の都・長崎県島原市。11〜1月は白亜の島原城が澄んだ冬空に映え、年末年始の初詣や武家屋敷散策で賑わいます。',
+  title: '【冬の長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣',
+  description: '有明海と雲仙普賢岳に抱かれた水の都・長崎県島原市。11〜1月は白亜の島原城が澄んだ冬空に映え、年末年始の初詣や武家屋敷散策で賑わいます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '島原温泉 ホテル, 島原 ホテル南風楼, シーサイド島原, 島原城 初詣, 具雑煮 島原, 有明海 牡蠣, がんば料理 島原, 雲仙みかどホテル, 四明荘, 12月 1月 長崎 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay/"
   },
   openGraph: {
-    title: '【11・12・1月長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣＆海一望の美肌温泉名宿5選',
-    description: '有明海と雲仙普賢岳に抱かれた水の都・長崎県島原市。11〜1月は白亜の島原城が澄んだ冬空に映え、年末年始の初詣や武家屋敷散策で賑わいます。',
+    title: '【冬の長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣',
+    description: '有明海と雲仙普賢岳に抱かれた水の都・長崎県島原市。11〜1月は白亜の島原城が澄んだ冬空に映え、年末年始の初詣や武家屋敷散策で賑わいます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -138,7 +138,7 @@ export default function NagasakiShimabaraAriakeWinterPage() {
   const faqData = [
   {
     "q": "冬の島原名物「具雑煮（ぐぞうに）」の由来と味の特徴は？",
-    "a": "具雑煮は1637年の「島原の乱」の際、一揆軍の総大将・天草四郎が集徒たちに餅を持ち寄らせ、山や海から集めた具材とともに煮込んで兵糧にしたことが起源と伝えられています。丸餅を中心に、地鶏、焼き穴子、ごぼう、椎茸、凍り豆腐、白菜、春菊など10種類以上の具材が土鍋にぎっしり入り、かつお節や昆布の出汁に素材の旨味が溶け出しています。冬の寒い時期にハフハフと頬張る熱々の具雑煮は、島原を訪れたら絶対に外せない滋味深い郷土料理です。"
+    "a": "具雑煮は1637年の「島原の乱」の際、一揆軍の総大将・天草四郎が集徒たちに餅を持ち寄らせ、山や海から集めた具材とともに煮込んで兵糧にしたことが起源と伝えられています。丸餅を中心に、地鶏、焼き穴子、ごぼう、椎茸、凍り豆腐、白菜、春菊など10種類以上の具材が土鍋にぎっしり入り、かつお節や昆布の出汁に素材の旨味が溶け出しています。冬の寒い時期にハフハフと頬張る熱々の具雑煮は、島原を訪れたら見逃せない滋味深い郷土料理です。"
   },
   {
     "q": "冬の島原城の見どころと年末年始の初詣の様子は？",
@@ -172,7 +172,7 @@ export default function NagasakiShimabaraAriakeWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay/"
         },
-        "headline": "【11・12・1月長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣＆海一望の美肌温泉名宿5選",
+        "headline": "【冬の長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣",
         "description": "有明海と雲仙普賢岳に抱かれた水の都・長崎県島原市。11〜1月は白亜の島原城が澄んだ冬空に映え、年末年始の初詣や武家屋敷散策で賑わいます。島原の乱ゆかりの熱々郷土鍋「具雑煮」や有明海の冬牡蠣、幻のガンバ（ふぐ）料理、長崎和牛を堪能。対岸の有明海から昇る感動の朝日と美肌の島原温泉掛け流し露天風呂を満喫できる厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -238,6 +238,13 @@ export default function NagasakiShimabaraAriakeWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">島原温泉＆雲仙・有明海！<br className="hidden sm:inline" /> 冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣＆海一望の美肌温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             雲仙岳の山麓に広がり、有明海に面した歴史と水の都・長崎県島原。冬の澄み渡る青空に映える白亜の島原城天守閣、清らかな湧水が流れる武家屋敷通り、そして島原の乱ゆかりの熱々郷土鍋「具雑煮」。有明海から昇る神々しい冬の朝日を眺めながら、炭酸水素塩泉の美肌露天風呂に浸かり、冬に一番旨味が増す有明海冬牡蠣や長崎和牛、幻のガンバ（ふぐ）料理に舌鼓。心も体もポカポカに温まる島原の贅沢な冬旅をお届けします。
@@ -264,7 +271,7 @@ export default function NagasakiShimabaraAriakeWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣＆海一望の美肌温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay/"} />
+        <ShareButtons title={"【冬の長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣"} url={"https://croud-travel.pages.dev/winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -610,7 +617,17 @@ export default function NagasakiShimabaraAriakeWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣＆海一望の美肌温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay/"} />
+        <ShareButtons title={"【冬の長崎】島原温泉＆雲仙・有明海！冬の島原城初詣と名物「具雑煮」・有明海冬牡蠣"} url={"https://croud-travel.pages.dev/winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagasaki-shimabara-onsen-guzoni-castle-ariake-stay" />
 </div>

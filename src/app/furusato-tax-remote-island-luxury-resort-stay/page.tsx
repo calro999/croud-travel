@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテル サンフレックス鹿児島」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテル サンフレックス鹿児島」へは、鹿児島中央駅より市電「いづろ通」徒歩３分・空港リムジンバス「天文館」５分・高速船旅客ターミナル徒歩７分。最寄りの鹿児島中央駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテル サンフレックス鹿児島」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテル サンフレックス鹿児島」は『鹿児島最大の繁華街『天文館』や離島高速船にも近くて閑静なスタイリッシュホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテル サンフレックス鹿児島」と「指宿温泉 指宿フェニックスホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテル サンフレックス鹿児島」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル サンフレックス鹿児島」へは、鹿児島中央駅より市電「いづろ通」徒歩３分・空港リムジンバス「天文館」５分・高速船旅客ターミナル徒歩７分。最寄りの鹿児島中央駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテル サンフレックス鹿児島」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル サンフレックス鹿児島」は『鹿児島最大の繁華街『天文館』や離島高速船にも近くて閑静なスタイリッシュホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル サンフレックス鹿児島」と「指宿温泉 指宿フェニックスホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             ふるさと納税×極上離島リゾート・自然遺産ステイ
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">「大人の隠れ家・極上の離島リゾート」日常を完全遮断する南国アイランドふるさと納税ステイ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             都会の喧騒や慌ただしい日常から物理的に距離を置き、心と身体を真のリセットへと導く「離島の旅」。フェリーのデッキに立ち海原を渡る時間や、プロペラ機が小さな滑走路に着陸した瞬間の高揚感は、本州の旅とは一線を画す特別な旅情をもたらします。樹齢数千年の縄文杉が息づく世界自然遺産・屋久島、東洋のガラパゴスと称される豊かなマングローブと奄美ブルーの海が広がる奄美大島、そしてサンゴ礁と満天の天の川に包まれる八重山諸島の玄関口・石垣島。こうした離島にあるハイクラスリゾートや一棟貸しヴィラは、流通コストや贅沢な空間設計から宿泊料金が高めに設定されていますが、楽天ふるさと納税のトラベルクーポンを使えば実質30％割引で予約可能。自治体への寄付を通じて手付かずの自然保護を応援しながら、一生忘れられない離島滞在へ出かけませんか。
           </p>
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: yakushima_nature_resort */}
+        ,{/* セクション: yakushima_nature_resort */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -605,7 +612,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-remote-island-luxury-resort-stay" />
 </div>
         </section>

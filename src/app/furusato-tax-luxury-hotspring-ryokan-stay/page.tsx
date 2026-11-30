@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「草津温泉 中村屋旅館＜群馬県＞」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 中村屋旅館＜群馬県＞」へは、■JR吾妻線■長野原草津口駅下車→草津温泉行きバスで20分→草津温泉バスターミナルより徒歩2分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「草津温泉 中村屋旅館＜群馬県＞」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 中村屋旅館＜群馬県＞」は『2024シルバーアワード受賞☆看板猫のなかにゃんずがお出迎え！/湯畑まで30秒♪。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 中村屋旅館＜群馬県＞」と「草津温泉 湯畑展望露天の宿 ぬ志勇旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「草津温泉 中村屋旅館＜群馬県＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 中村屋旅館＜群馬県＞」へは、■JR吾妻線■長野原草津口駅下車→草津温泉行きバスで20分→草津温泉バスターミナルより徒歩2分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「草津温泉 中村屋旅館＜群馬県＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 中村屋旅館＜群馬県＞」は『2024シルバーアワード受賞☆看板猫のなかにゃんずがお出迎え！/湯畑まで30秒♪。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 中村屋旅館＜群馬県＞」と「草津温泉 湯畑展望露天の宿 ぬ志勇旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             ふるさと納税×名湯・高級温泉旅館
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">「実質2,000円で泊まる名湯」高級温泉旅館＆憧れの老舗宿をふるさと納税で予約する厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             毎年「年末に慌ててお肉やお米を頼んで冷凍庫がパンクしてしまう」という方にこそ知ってほしいのが、楽天ふるさと納税のトラベルクーポンです。寄付額の最大30％が宿泊補助クーポンとして戻り、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）全国の名湯宿に泊まることができます。しかもクーポンの有効期限はたっぷり「3年間」。焦って旅行日を決めなくても、来年や再来年の記念日旅行に向けてじっくり計画を温められます。名湯中の名湯・草津温泉の湯畑を望む宿から、伊豆の全室オーシャンビュー旅館、有馬温泉の歴史ある金泉宿まで、大人の贅沢旅にふさわしい厳選旅館をご紹介します。
           </p>
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: kusatsu_luxury_furusato */}
+        ,{/* セクション: kusatsu_luxury_furusato */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -558,7 +565,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【12月初雪の湯畑ライトアップ】名湯草津の雪見露天風呂と湯もみ体験！源泉かけ流し宿5選</span>
             </a>
-            <a href="/autumn-budget-gunma-takasaki-haruna-momiji-pasta-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-gunma-takasaki-station-pasta-haruna-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">高崎：榛名湖・妙義山紅葉ドライブ拠点＆高崎パスタ！3,000円台〜格安ホテル5選</span>
             </a>
@@ -605,7 +612,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-luxury-hotspring-ryokan-stay" />
 </div>
         </section>

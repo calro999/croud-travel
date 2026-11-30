@@ -52,6 +52,13 @@ export default function Page() {
             <span>SAKATA & HAGURO DEWASANZAN GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「山形・酒田＆羽黒山・出羽三山」山居倉庫・国宝五重塔杉並木＆庄内浜寿司宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             「西の堺、東の酒田」と謳われ、北前船の日本海交易で豪商たちが繁栄を極めた湊町「酒田」。米の保存のために建てられた漆喰白壁の「山居倉庫」と風情あるケヤキ並木。修験道の霊場として千四百年の歴史を刻む「出羽三山・羽黒山」では、深山幽谷の静寂の中に佇む東北最古の「国宝五重塔」と2,446段の石段杉並木。そして日本海の荒波が育んだ庄内浜の極上寿司。精神の再生と北前船ロマンに浸る山形庄内ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「日和山ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「日和山ホテル」へは、ＪＲ酒田駅よりバスで約６分：酒田駅前からお越しの場合、最終１７：５０発です 庄内空港から乗り合いタクシーで１５００円。最寄りの酒田駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「日和山ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「日和山ホテル」は『故郷に帰ったような温かい昭和の宿。Wifi無料・館内イノベーション済・日和山公園すぐそば。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「日和山ホテル」と「湯野浜ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「日和山ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日和山ホテル」へは、ＪＲ酒田駅よりバスで約６分：酒田駅前からお越しの場合、最終１７：５０発です 庄内空港から乗り合いタクシーで１５００円。最寄りの酒田駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「日和山ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日和山ホテル」は『故郷に帰ったような温かい昭和の宿。Wifi無料・館内イノベーション済・日和山公園すぐそば。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日和山ホテル」と「湯野浜ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -787,6 +794,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"山形・酒田＆羽黒山：山居倉庫・五重塔杉並木＆庄内浜寿司・宿坊 厳選ガイド"} url={"https://croud-travel.pages.dev/yamagata-sakata-haguro-dewasanzan-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="yamagata-sakata-haguro-dewasanzan-stay" />
 </div>

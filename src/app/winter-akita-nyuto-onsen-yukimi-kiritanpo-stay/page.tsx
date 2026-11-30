@@ -68,46 +68,8 @@ export default function NyutoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "乳頭温泉郷の初雪と積雪時期は？11月や12月の雪景色はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "乳頭温泉郷は標高約600〜800mの豪雪地帯に位置し、例年11月上旬〜中旬に初雪が降ります。11月下旬にはブナの森が雪化粧をまとい、12月に入ると完全な白銀世界が完成します。12月下旬には積雪が1mを超えることもあり、湯船の周囲に雪の壁ができる本格的な雪見露天風呂が楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "乳頭温泉郷の「湯めぐり号」や湯めぐり帖は冬でも利用できますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "乳頭温泉郷の宿泊者限定で販売される「湯めぐり帖」を利用すれば、七湯（鶴の湯・妙乃湯・黒湯・蟹場・孫六・大釜・休暇村）の温泉をお得に巡ることができます（※黒湯など一部冬期休業の宿を除く）。宿泊者専用の巡回バス「湯めぐり号」も冬期運行されており、雪道運転の心配なく名湯巡りを満喫できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "本場秋田の「きりたんぽ鍋」の美味しい特徴と具材は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "本場のきりたんぽ鍋は、比内地鶏の丸鶏やガラから丁寧にとった澄んだ黄金色の出汁がベースです。具材には比内地鶏のモモ肉・ムネ肉、香ばしく焼いたきりたんぽ、舞茸、ゴボウ、長ネギ、そして根付きのセリが欠かせません。セリの爽やかな苦味と比内地鶏の濃厚な脂の甘みが、新米あきたこまちのたんぽに染み込んで至福の味わいです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の乳頭温泉・田沢湖へのアクセスと服装の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "秋田新幹線こまち号で「JR田沢湖駅」まで直通。駅前から羽後交通の路線バス（乳頭線）が運行されています。冬期は完全な圧雪・凍結路面となるため、自家用車の場合は4WDスタッドレスタイヤが必須です。服装はスキー場と同等の完全防寒着（ダウン、防水防寒ブーツ、手袋、耳当て、マフラー）をご用意ください。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function NyutoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月乳頭温泉郷の白銀秘湯めぐり】<br className="hidden sm:inline" />
             ブナ原生林の雪見露天風呂と本場きりたんぽ鍋の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             十和田八幡平の深い山懐、樹齢数百年のブナ原生林が雪に包まれる季節。乳白色や茶褐色の湯けむりが舞い上がる雪見露天風呂に浸かり、囲炉裏端でいただく本場比内地鶏の出汁が染みた熱々きりたんぽ鍋。冬の日本が誇る究極の秘湯旅へ。
           </p>
@@ -768,7 +737,7 @@ export default function NyutoWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="p-4 rounded-2xl bg-stone-50 hover:bg-emerald-50/60 border border-stone-200 hover:border-emerald-300 transition-all space-y-1.5 group"
             >
               <span className="text-[11px] font-bold text-amber-800 bg-amber-100/80 px-2 py-0.5 rounded">山形冬特集</span>
@@ -804,6 +773,16 @@ export default function NyutoWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月乳頭温泉郷の白銀秘湯めぐり】ブナ原生林の雪見露天風呂と本場きりたんぽ鍋の宿5選"} url={"https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-akita-nyuto-onsen-yukimi-kiritanpo-stay" />
 </div>

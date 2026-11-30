@@ -164,37 +164,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "白鳥神社の新春初詣の混雑状況と参拝のコツは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元旦の未明（0:00〜2:30）および三が日の昼前後（10:30〜14:30）は讃岐・阿波両県からの参拝客で混み合います。落ち着いて参拝したい方は、早朝（朝8:00〜9:30）または夕方（15:30以降）のお参りがおすすめです。駐車場は境内周辺に整備されています。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「オリーブハマチ」と通常のハマチはどう違うのですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "オリーブハマチは、香川県産オリーブの葉の粉末を添加した餌を一定期間与えて育てたブランド魚です。オリーブ葉に含まれる抗酸化成分（ポリフェノールやビタミンE）の働きにより、肉質の変色が抑えられ、脂のしつこさが抜けてさっぱりとした清涼感のある旨味と強いコシ（歯ごたえ）が楽しめます。11月〜1月の冬期が最も脂が乗って美味とされます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "引田の町並み見学の所要時間と見どころは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "引田の古い町並み（風待ちの港町）の散策所要時間は約1〜2時間です。国登録有形文化財の商家「讃州井筒屋敷」や「かめびし屋」の赤壁、レトロな洋風建築「旧引田郵便局（風の館）」などが見どころ。カフェやショップも点在しており、冬の穏やかな海風を感じながらのんびり歩けます。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -232,6 +202,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「讃岐の風待ち港町・引田の商家町と白鳥神社新春初詣」2026-2027年冬の香川・東かがわ！安戸池の冬オリーブハマチと瀬戸内温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               日本初のハマチ養殖発祥・安戸池の冬オリーブハマチと、日本武尊白鳥伝説の白鳥神社新春初詣！風待ち港町・引田のレトロ商家町散策。瀬戸内海の潮騒と美肌温泉で心身を解きほぐす冬の東かがわ・さぬき厳選名宿5選。
@@ -255,7 +232,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>

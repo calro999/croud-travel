@@ -40,7 +40,7 @@ interface RakutenCategoryData {
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.dev";
 
 export const metadata: Metadata = {
-  title: "京都旅行 厳選ガイド 2026：1泊2日・2泊3日モデルコース＆カップル・子連れ・女子旅・穴場・おすすめホテル・温泉旅館",
+  title: "京都旅行 厳選ガイド 2026：1泊2日・2泊3日モデルコース＆カップル・子連れ・女子旅・穴場・",
   description:
     "京都旅行の計画を完全サポート！1泊2日・2泊3日の王道＆穴場モデルコース、カップルデート・子連れファミリー・女子旅向けプラン、雨の日や夜の観光スポット、春の桜・秋の紅葉名所から、おすすめ厳選による京都駅周辺ホテル・温泉旅館・美味しい朝食付き宿まで徹底網羅。",
   keywords: ["京都旅行", "2026", "1泊2日", "2泊3日モデルコース", "カップル", "子連れ", "女子旅"],
@@ -110,16 +110,7 @@ export default function KyotoHubPage() {
     }
   ];
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqList.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
-
+  
 
   const jsonLdArticle = {
     "@context": "https://schema.org",
@@ -139,8 +130,6 @@ export default function KyotoHubPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
       {/* パンくずリスト */}
       <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center gap-2">
         <Link href="/" className="hover:text-teal-800 transition">ホーム</Link>
@@ -165,6 +154,13 @@ export default function KyotoHubPage() {
         </div>
 
         <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight text-white">「京都旅行 厳選ガイド」<br /> <span className="bg-gradient-to-r from-amber-200 via-rose-200 to-amber-100 bg-clip-text text-transparent"> 観光モデルコース・穴場・季節・公式おすすめ人気ホテル＆温泉旅館 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
         <p className="text-rose-100/90 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
           千年の都・京都。「京都観光は何から計画すればいい？」「1泊2日や2泊3日のおすすめルートは？」「カップルや子連れにぴったりのスポットは？」「雨の日や夜の観光、穴場、おすすめホテルは？」といった検索需要を縦に深掘りし、おすすめの宿泊施設情報で繋ぐ総合ハブガイドです。
@@ -199,7 +195,7 @@ export default function KyotoHubPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"京都旅行 厳選ガイド 2026：1泊2日・2泊3日モデルコース＆カップル・子連れ・女子旅・穴場・おすすめホテル・温泉旅館"} url={"https://croud-travel.pages.dev/kyoto/"} />
+        <ShareButtons title={"京都旅行 厳選ガイド 2026：1泊2日・2泊3日モデルコース＆カップル・子連れ・女子旅・穴場・"} url={"https://croud-travel.pages.dev/kyoto/"} />
       </div>
 
       {/* 1. 京都観光 モデルコース（1泊2日・2泊3日） */}
@@ -403,7 +399,7 @@ export default function KyotoHubPage() {
       </section>
 
       {/* 4. おすすめ厳選：京都駅周辺ホテル */}
-      {rakutenData.kyoto_station && rakutenData.kyoto_station.hotels.length > 0 && (
+      ,{rakutenData.kyoto_station && rakutenData.kyoto_station.hotels.length > 0 && (
         <section id="hotel-station" className="scroll-mt-24 space-y-6 bg-white border border-rose-950/10 rounded-3xl p-6 md:p-10 shadow-sm">
           <div className="space-y-2 border-b border-rose-950/10 pb-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -476,8 +472,8 @@ export default function KyotoHubPage() {
         </section>
       )}
 
-      {/* 5. おすすめ厳選：京都 朝食付きホテル */}
-      {rakutenData.breakfast && rakutenData.breakfast.hotels.length > 0 && (
+      ,{/* 5. おすすめ厳選：京都 朝食付きホテル */}
+      ,{rakutenData.breakfast && rakutenData.breakfast.hotels.length > 0 && (
         <section id="hotel-breakfast" className="scroll-mt-24 space-y-6 bg-white border border-rose-950/10 rounded-3xl p-6 md:p-10 shadow-sm">
           <div className="space-y-2 border-b border-rose-950/10 pb-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -550,8 +546,8 @@ export default function KyotoHubPage() {
         </section>
       )}
 
-      {/* 6. おすすめ厳選：京都 温泉旅館＆名湯 */}
-      {rakutenData.onsen && rakutenData.onsen.hotels.length > 0 && (
+      ,{/* 6. おすすめ厳選：京都 温泉旅館＆名湯 */}
+      ,{rakutenData.onsen && rakutenData.onsen.hotels.length > 0 && (
         <section id="hotel-onsen" className="scroll-mt-24 space-y-8 bg-gradient-to-br from-stone-900 via-rose-950 to-amber-950 p-6 md:p-10 rounded-3xl text-white shadow-xl">
           <div className="space-y-3 border-b border-white/10 pb-5">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -626,10 +622,10 @@ export default function KyotoHubPage() {
         </section>
       )}
 
-      {/* 7. よくある質問（FAQ） */}
+      ,{/* 7. よくある質問（FAQ） */}
       
 
-      {/* 回遊・関連リンクフッター */}
+      ,{/* 回遊・関連リンクフッター */}
       <section className="p-8 rounded-3xl bg-rose-50/50 border border-rose-900/10 text-center space-y-4">
         <h3 className="text-lg font-bold font-journal-serif text-stone-900">京都旅行の準備は整いましたか？</h3>
         <p className="text-xs text-stone-600 max-w-xl mx-auto leading-relaxed">
@@ -652,7 +648,17 @@ export default function KyotoHubPage() {
       </section>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"京都旅行 厳選ガイド 2026：1泊2日・2泊3日モデルコース＆カップル・子連れ・女子旅・穴場・おすすめホテル・温泉旅館"} url={"https://croud-travel.pages.dev/kyoto/"} />
+        <ShareButtons title={"京都旅行 厳選ガイド 2026：1泊2日・2泊3日モデルコース＆カップル・子連れ・女子旅・穴場・"} url={"https://croud-travel.pages.dev/kyoto/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kyoto" />
 </div>

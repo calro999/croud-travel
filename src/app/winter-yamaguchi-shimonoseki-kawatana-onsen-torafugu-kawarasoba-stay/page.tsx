@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景＆開湯八百年ラジウム美肌泉の宿5選',
+  title: '【冬の山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景',
   description: '11月から12月にかけて、本州最西端に位置する山口県下関市および響灘沿いの名湯「川棚温泉（かわたなおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '下関 温泉 宿泊, 川棚温泉, 下関 とらふぐ 宿, 川棚グランドホテル, 下関温泉 風の海, 割烹旅館 寿美礼, 関門の宿 源平荘, ホテル西長門リゾート, 瓦そば, 関門海峡 絶景 宿',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay/"
   },
   openGraph: {
-    title: '【11・12月山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景＆開湯八百年ラジウム美肌泉の宿5選',
+    title: '【冬の山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景',
     description: '11月から12月にかけて、本州最西端に位置する山口県下関市および響灘沿いの名湯「川棚温泉（かわたなおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -41,7 +41,7 @@ const faqList = [
   },
   {
     "q": "下関で「ふぐ」を「ふく」と呼ぶ理由と、11月・12月のとらふぐが美味しい理由は？",
-    "a": "下関では古くから、ふぐ（河豚）を「福（ふく）」に掛けて「ふく」と呼び、不遇（ふぐう）を避けて幸運を呼ぶ縁起の良い魚として親しまれています。日本で唯一のふぐ専門卸売市場である下関「南風泊（はえどまり）市場」には全国から最高級のとらふぐが集まります。特に11月から12月にかけては、海水温が低下することでとらふぐの身が引き締まり、越冬と産卵に向けて上質な脂とアミノ酸（イノシン酸・グルタミン酸）をぎっしり蓄えるため、一年の中で最も歯ごたえと甘みが際立つ最盛期を迎えます。"
+    "a": "下関では古くから、ふぐ（河豚）を「福（ふく）」に掛けて「ふく」と呼び、不遇（ふぐう）を避けて幸運を呼ぶ縁起の良い魚として親しまれています。日本で唯一のふぐ専門卸売市場である下関「南風泊（はえどまり）市場」には全国から極上のとらふぐが集まります。特に11月から12月にかけては、海水温が低下することでとらふぐの身が引き締まり、越冬と産卵に向けて上質な脂とアミノ酸（イノシン酸・グルタミン酸）をぎっしり蓄えるため、一年の中で最も歯ごたえと甘みが際立つ最盛期を迎えます。"
   },
   {
     "q": "川棚温泉（かわたなおんせん）の歴史と泉質、ラジウム温泉の効能は？",
@@ -68,7 +68,7 @@ export default function YamaguchiShimonosekiWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay/"
         },
-        "headline": "【11・12月山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景＆開湯八百年ラジウム美肌泉の宿5選",
+        "headline": "【冬の山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景",
         "description": "11月から12月にかけて、本州最西端に位置する山口県下関市および響灘沿いの名湯「川棚温泉（かわたなおんせん）」は、冬の味覚の最高峰「本場とらふぐ（下関ふく）」が最も身を引き締め、濃厚な旨味を蓄える年間最高のハイシーズンを迎えます。日本屈指のふぐ水揚げを誇る南風泊港から届く極上の天然・厳選とらふぐは、職人技が光る繊細な菊盛りの「てっさ」、身がぷりぷりの「てっちり」、香ばしい「ひれ酒」で五感を満たします。さらに熱々の日本瓦で茶そばを焼き上げる名物「元祖瓦そば」、毛利侯の隠れ湯として愛された開湯800年の名湯ラジウム泉。関門海峡と響灘の絶景夕日に癒やされる、初冬の下関・川棚の厳選名旅館・ホテル5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/13539/13539.jpg",
         "datePublished": "2026-10-25T09:00:00+09:00",
@@ -156,12 +156,12 @@ export default function YamaguchiShimonosekiWinterFeature() {
               access: "ＪＲ　新下関駅よりお車にて約２０分",
               special: "全室オーシャンビュー！温泉展望風呂付客室。海峡の風と海が織りなす極上のときをお過ごしください。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F165855%2F165855.html",
-              story: "関門海峡を目前に望み、すべての客室に海を眺めながら湯浴みを楽しめる温泉展望風呂を備えたラグジュアリーリゾート「下関温泉 風の海」。客室のパノラマウィンドウからは、行き交う巨大タンカーや対岸の門司港の街並み、そして海峡を黄金色に染め上げる夕暮れ時の絶景が広がります。館内は落ち着いた木目調と間接照明が織りなす大人の隠れ家空間。夕食は関門海峡を望むダイニングにて、下関南風泊港直送の最高級とらふぐを中心に、長州黒かしわや山口県産和牛を組み合わせた現代的で洗練された創作和食会席が振る舞われます。",
+              story: "関門海峡を目前に望み、すべての客室に海を眺めながら湯浴みを楽しめる温泉展望風呂を備えたラグジュアリーリゾート「下関温泉 風の海」。客室のパノラマウィンドウからは、行き交う巨大タンカーや対岸の門司港の街並み、そして海峡を黄金色に染め上げる夕暮れ時の絶景が広がります。館内は落ち着いた木目調と間接照明が織りなす大人の隠れ家空間。夕食は関門海峡を望むダイニングにて、下関南風泊港直送の極上とらふぐを中心に、長州黒かしわや山口県産和牛を組み合わせた現代的で洗練された創作和食会席が振る舞われます。",
               roomTip: "全室オーシャンビュー＆海を望む温泉展望風呂付き客室。心地よい波音と船の汽笛を遠くに聞きながら、シモンズ製特注ベッドで極上の眠り。",
               gourmetTip: "「冬の風の海・特選とらふぐ特別会席」。極薄に引かれた美しいとらふぐ刺し、ふぐ白子の炭火焼き、特製出汁で味わうふぐ鍋、〆の濃厚雑炊。",
               highlights: [
                 "全室オーシャンビュー温泉展望風呂付き＆関門海峡の船の往来と夜景を見下ろす特等席",
-                "南風泊港直送の最高級とらふぐと山口県産和牛の洗練された現代和食ダイニング",
+                "南風泊港直送の極上とらふぐと山口県産和牛の洗練された現代和食ダイニング",
                 "大切な記念日や大人の夫婦旅にふさわしい静謐なプライベート空間とおもてなし"
               ]
             },
@@ -248,6 +248,13 @@ export default function YamaguchiShimonosekiWinterFeature() {
             11月・12月 冬の最高峰美食＆海峡絶景特集｜山口・下関と川棚温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">本場とらふぐ解禁美食と元祖瓦そば<br className="hidden sm:inline" /> 関門海峡夕景＆開湯八百年ラジウム美肌泉の極上宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             11月・12月に旨味の頂点を極める下関とらふぐ。毛利侯や山頭火が愛した名湯ラジウム泉と、熱した瓦で焼く元祖瓦そばを堪能する大人の贅沢旅。
           </p>
@@ -259,7 +266,7 @@ export default function YamaguchiShimonosekiWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景＆開湯八百年ラジウム美肌泉の宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay/"} />
+        <ShareButtons title={"【冬の山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景"} url={"https://croud-travel.pages.dev/winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -281,7 +288,7 @@ export default function YamaguchiShimonosekiWinterFeature() {
               本州と九州を隔てる関門海峡を抱き、三方を海に囲まれた水運と歴史の要衝・山口県下関市。壇ノ浦の合戦や幕末の維新胎動など、日本の歴史の転換点となってきたこの地は、11月から12月にかけて一年の中で最も食通たちの熱気に包まれます。
             </p>
             <p>
-              その理由は唯一無二、冬の味覚の絶対王者「下関本場とらふぐ（下関ふく）」が最も身を引き締め、アミノ酸の甘みを凝縮させる旬の最盛期を迎えるからです。南風泊市場に全国から水揚げされる最高級とらふぐは、熟練の職人が引く美しい菊花盛りのてっさや、骨のまわりの濃厚な旨味を味わうてっちり鍋、香ばしいひれ酒となって旅人を至福へと誘います。
+              その理由は唯一無二、冬の味覚の絶対王者「下関本場とらふぐ（下関ふく）」が最も身を引き締め、アミノ酸の甘みを凝縮させる旬の最盛期を迎えるからです。南風泊市場に全国から水揚げされる極上とらふぐは、熟練の職人が引く美しい菊花盛りのてっさや、骨のまわりの濃厚な旨味を味わうてっちり鍋、香ばしいひれ酒となって旅人を至福へと誘います。
             </p>
             <p>
               さらに、下関から響灘沿いに北上した地に佇む「川棚温泉（かわたなおんせん）」は、長州藩主・毛利候が「御殿湯」を構え、種田山頭火がその静けさを愛した名湯。初冬の澄んだ空気の中、日本海・響灘に沈む雄大な夕日を眺め、熱々の瓦で焼き上げる「元祖瓦そば」とふぐ料理に舌鼓を打つ時間は、下関でしか味わえない格別の贅沢です。
@@ -574,7 +581,17 @@ export default function YamaguchiShimonosekiWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景＆開湯八百年ラジウム美肌泉の宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay/"} />
+        <ShareButtons title={"【冬の山口・下関と川棚温泉の本場とらふぐ解禁美食と元祖瓦そば】関門海峡・響灘夕景"} url={"https://croud-travel.pages.dev/winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamaguchi-shimonoseki-kawatana-onsen-torafugu-kawarasoba-stay" />
 </div>

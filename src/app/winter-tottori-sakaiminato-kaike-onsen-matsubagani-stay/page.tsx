@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉「塩の湯」・大山冬景色を堪能する名宿5選',
+  title: '【冬の鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉',
   description: '11月6日の松葉ガニ漁解禁とともに、山陰・鳥取県は年間で最も美食と活気に満ちる冬の黄金期を迎えます。日本屈指のズワイガニ水揚げ量を誇る境港で満喫する至福の宿泊滞在プランをご案内します。',
   keywords: '松葉ガニ 解禁 鳥取, 境港 松葉ガニ, 皆生温泉 蟹 宿泊, 水木しげるロード 冬, 皆生菊乃家, 湯喜望 白扇, 皆生温泉 華水亭, 御宿 野乃 境港, 皆生つるや, 大山 雪景色, 11月 12月 1月 鳥取旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tottori-sakaiminato-kaike-onsen-matsubagani-stay/"
   },
   openGraph: {
-    title: '【11・12・1月鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉「塩の湯」・大山冬景色を堪能する名宿5選',
+    title: '【冬の鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉',
     description: '11月6日の松葉ガニ漁解禁とともに、山陰・鳥取県は年間で最も美食と活気に満ちる冬の黄金期を迎えます。日本屈指のズワイガニ水揚げ量を誇る境港で満喫する至福の宿泊滞在プランをご案内します。',
     url: 'https://croud-travel.pages.dev/winter-tottori-sakaiminato-kaike-onsen-matsubagani-stay/',
     siteName: '旅宿クラウド',
@@ -169,7 +169,7 @@ export default function TottoriSakaiminatoKaikeWinterPage() {
               access: "米子自動車道『米子IC』より15分／岡山駅より特急やくもで約2時間『米子駅』からバスで15分／バス停より約500ｍ",
               special: "【絶景オーシャンビュー】皆生の老舗旅館で心安らぐひとときをお過ごしください",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F13895%2F13895.html",
-              story: "全客室が日本海を一望するオーシャンフロントの贅を極めた純和風旅館「皆生温泉 湯喜望 白扇」。館内は全館畳敷きの設えとなっており、スリッパを脱いで素足で心地よく畳の感触を味わえます。冬の澄んだ大気のもと、水平線から昇る朝日や日本海の荒波を眺めながら入る展望大浴場と露天風呂は格別の爽快感。客室に備えられた展望風呂からも、プライベートな海景色と名湯を独り占めできます。夕食には境港直送の松葉ガニをメインに、鳥取が誇る最高級ブランド牛「鳥取和牛オレイン55」を組み合わせた極上会席が並び、山陰屈指の冬の味覚を心ゆくまで堪能できます。",
+              story: "全客室が日本海を一望するオーシャンフロントの贅を極めた純和風旅館「皆生温泉 湯喜望 白扇」。館内は全館畳敷きの設えとなっており、スリッパを脱いで素足で心地よく畳の感触を味わえます。冬の澄んだ大気のもと、水平線から昇る朝日や日本海の荒波を眺めながら入る展望大浴場と露天風呂は格別の爽快感。客室に備えられた展望風呂からも、プライベートな海景色と名湯を独り占めできます。夕食には境港直送の松葉ガニをメインに、鳥取が誇る極上ブランド牛「鳥取和牛オレイン55」を組み合わせた極上会席が並び、山陰屈指の冬の味覚を心ゆくまで堪能できます。",
               roomTip: "展望風呂付きオーシャンビュー客室。海を眺めながら好きな時に何度でも名湯に浸かれるプライベート空間が約束されます。",
               gourmetTip: "「松葉ガニ＆鳥取和牛極上味覚会席」。甘み濃厚な茹で松葉ガニと、融点が低く脂が上品な鳥取和牛の陶板ステーキを同時に味わえます。",
               highlights: [
@@ -192,7 +192,7 @@ export default function TottoriSakaiminatoKaikeWinterPage() {
               roomTip: "東館オーシャンビュー和洋室。水平線から昇る神々しい朝日の光を浴びながら目覚める贅沢な朝を迎えられます。",
               gourmetTip: "「特選活松葉ガニ懐石」。境港産の最高品質の松葉ガニを繊細な職人技で仕立てた、目にも鮮やかな日本料理の真骨頂を味わえます。",
               highlights: [
-                "自家源泉掛け流しの日本海パノラマ露天風呂と最高級松葉ガニ懐石の極み",
+                "自家源泉掛け流しの日本海パノラマ露天風呂と極上松葉ガニ懐石の極み",
                 "晴れた日には遠く大山と美保湾を望む雄大なロケーションと洗練された客室",
                 "料理長が素材を吟味した花咲くカニ刺しと濃厚なカニ雑炊の圧倒的完成度"
               ]
@@ -284,6 +284,13 @@ export default function TottoriSakaiminatoKaikeWinterPage() {
             11月・12月・1月 冬の山陰・本松葉ガニ解禁＆皆生温泉「塩の湯」特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月鳥取」冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉「塩の湯」・大山冬景色を堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             11月6日の初競りから幕を開ける山陰の冬。日本海から水揚げされる活松葉ガニの甘く濃厚な身と黄金色のカニ味噌、境港の活気あふれる市場と水木しげるロードの妖怪ストリート。そして弓ヶ浜の海岸線に湧き出る皆生温泉は、海水を抱いた濃厚な塩分が体を芯から温めて湯冷め知らずの「塩の湯」。遠くに白銀の大山を仰ぎ、冬の美食と極上温泉に身を浸す至福の山陰旅へ誘います。
           </p>
@@ -295,7 +302,7 @@ export default function TottoriSakaiminatoKaikeWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉「塩の湯」・大山冬景色を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-sakaiminato-kaike-onsen-matsubagani-stay/"} />
+        <ShareButtons title={"【冬の鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉"} url={"https://croud-travel.pages.dev/winter-tottori-sakaiminato-kaike-onsen-matsubagani-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -520,9 +527,9 @@ export default function TottoriSakaiminatoKaikeWinterPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-stone-700 text-sm leading-relaxed">
             <div className="space-y-3 bg-stone-50 p-5 rounded-2xl border border-stone-200/60">
               <h3 className="font-bold text-stone-900 text-base flex items-center gap-2"><Utensils className="w-4 h-4 text-cyan-700" />
-                最高級ブランド「五輝星」と幻のエビ「モサエビ」</h3>
+                極上ブランド「五輝星」と幻のエビ「モサエビ」</h3>
               <p>
-                鳥取県で水揚げされる松葉ガニの中でも、大きさ・重さ（1.2kg以上）・身詰まり・色合いなど5つの厳格な基準をすべてクリアした最高峰だけに与えられる称号が「五輝星（いつきぼし）」です。初競りでは数百万円の値が付くこともある幻の逸品。また、鮮度落ちが早く県外へほとんど流通しない幻のエビ「モサエビ（クロザコエビ）」は、甘エビ以上の強い甘みとプリプリした食感を持ち、冬の山陰市場で絶対に見逃せない隠れた名物です。
+                鳥取県で水揚げされる松葉ガニの中でも、大きさ・重さ（1.2kg以上）・身詰まり・色合いなど5つの厳格な基準をすべてクリアした最高峰だけに与えられる称号が「五輝星（いつきぼし）」です。初競りでは数百万円の値が付くこともある幻の逸品。また、鮮度落ちが早く県外へほとんど流通しない幻のエビ「モサエビ（クロザコエビ）」は、甘エビ以上の強い甘みとプリプリした食感を持ち、冬の山陰市場でぜひ見逃せない隠れた名物です。
               </p>
             </div>
 
@@ -670,7 +677,17 @@ export default function TottoriSakaiminatoKaikeWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉「塩の湯」・大山冬景色を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-sakaiminato-kaike-onsen-matsubagani-stay/"} />
+        <ShareButtons title={"【冬の鳥取】冬の味覚の王様・山陰松葉ガニ解禁！境港水産物直売センター＆水木しげるロードと皆生温泉"} url={"https://croud-travel.pages.dev/winter-tottori-sakaiminato-kaike-onsen-matsubagani-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tottori-sakaiminato-kaike-onsen-matsubagani-stay" />
 </div>

@@ -94,6 +94,13 @@ export default function Page() {
         </nav>
 
         <h1 className="text-2xl font-bold mb-4 leading-snug">冬の仙台市内・光のページェント厳選ガイド<br /> <span className="text-lg font-normal text-gray-600">仙台牛・ずんだ・閖上牡蠣と都市型天然温泉宿</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
         <p className="text-gray-600 text-sm mb-8">
           更新日：2024年12月 ｜ 対象時期：11月〜1月
@@ -313,6 +320,16 @@ export default function Page() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"冬の仙台市内・光のページェント厳選ガイド"} url={"https://croud-travel.pages.dev/winter-miyagi-sendai-city-hikarino-pageant-zundamochi-sendaigyu-kaki-stay/"} />
       </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="winter-miyagi-sendai-city-hikarino-pageant-zundamochi-sendaigyu-kaki-stay" />
 </div>
         </section>
@@ -324,7 +341,7 @@ export default function Page() {
             <li>→ <Link href="/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/" className="text-blue-600 hover:underline">冬の鳴子温泉・雪見露天と仙台牛の贅沢湯治旅</Link></li>
             <li>→ <Link href="/winter-miyagi-akiu-onsen-sendai-beef-serinabe-stay/" className="text-blue-600 hover:underline">冬の秋保温泉・せり鍋と仙台牛で温まる名湯宿</Link></li>
             <li>→ <Link href="/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/" className="text-blue-600 hover:underline">冬の平泉・世界遺産と前沢牛・わんこそばの岩手旅</Link></li>
-            <li>→ <Link href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/" className="text-blue-600 hover:underline">冬の銀山温泉・大正ロマン雪見と山形牛の極上旅</Link></li>
+            <li>→ <Link href="/posts/ginzan-onsen-obanazawa-hotels-guide/" className="text-blue-600 hover:underline">冬の銀山温泉・大正ロマン雪見と山形牛の極上旅</Link></li>
           </ul>
         </section>
       </main>

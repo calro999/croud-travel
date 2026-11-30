@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選',
-  description: '冬の東京・浅草＆押上は、1400年の歴史を誇る浅草寺の朱塗り本堂と雷門が新春初詣の祈りで満ち。',
+  title: '【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら',
+  description: '冬の東京・浅草＆押上は、1400年の歴史を誇る浅草寺の朱塗り本堂と雷門が新春初詣の祈りで満ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '浅草 ホテル, 浅草寺 初詣, 東京スカイツリー 冬 夜景, 浅草 温泉, 御宿野乃浅草, ザゲートホテル雷門, 浅草ビューホテル, 浅草 すき焼き, 11月 12月 1月 東京 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/"
   },
   openGraph: {
-    title: '【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選',
-    description: '冬の東京・浅草＆押上は、1400年の歴史を誇る浅草寺の朱塗り本堂と雷門が新春初詣の祈りで満ち。',
+    title: '【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら',
+    description: '冬の東京・浅草＆押上は、1400年の歴史を誇る浅草寺の朱塗り本堂と雷門が新春初詣の祈りで満ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/177986/177986.jpg' , alt: "【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/177986/177986.jpg' , alt: "【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら"}]
   }
 };
 
@@ -74,7 +74,7 @@ export default function TokyoAsakusaWinterPage() {
               special: "☆★おかげさまで開業14周年☆★浅草の街を一望するホテル",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F137085%2F137085.html",
               story: "雷門まで徒歩わずか2分、浅草の表玄関に堂々と佇むスタイリッシュなブティックホテル「THE GATE HOTEL 雷門 by HULIC」。エレベーターで最上階13階のフロントロビーに降り立つと、全面ガラス越しに浅草寺の境内全景と東京スカイツリーのパノラマビューが広がり、思わず歓声が上がります。全館に現代アートと上質な調度品が配され、大人のための静穏な隠れ家。併設の「R restaurant & Bar」では冬の澄んだ夜景を眺めながら本格ビストロ料理やワインを楽しめ、新春初詣の拠点として最高峰の洗練を誇ります。",
-              roomTip: "エッセンシャルツイン（クラッシー）。シモンズ社製最高級ベッドにハリウッドツイン仕様。洗練されたインテリアが冬の安眠をサポート。",
+              roomTip: "エッセンシャルツイン（クラッシー）。シモンズ社製極上ベッドにハリウッドツイン仕様。洗練されたインテリアが冬の安眠をサポート。",
               gourmetTip: "「R restaurant & Bar」の極上選べる朝食。注文ごとに仕上げる名物エッグベネディクトやフレンチトースト、搾りたてオレンジジュースが絶品。",
               highlights: [
                 "雷門徒歩2分・13階ロビーから浅草寺とスカイツリーの絶景パノラマ・大人の隠れ家",
@@ -152,7 +152,7 @@ export default function TokyoAsakusaWinterPage() {
         "@type": "WebPage",
         "@id": "https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay#webpage",
         "url": "https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/",
-        "name": "【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選",
+        "name": "【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら",
         "description": "冬の東京・浅草＆押上は、1400年の歴史を誇る浅草寺の朱塗り本堂と雷門が新春初詣の祈りで満ち、冬の澄み渡る夜空に東京スカイツリーの限定ライティングが煌めく最も華やぐ季節。12月の伝統「歳の市（羽子板市）」から1月の初詣・浅草名所七福神巡り、老舗「浅草今半」の極上すき焼きや胡麻油香る江戸前天ぷら、駒形どぜう鍋に舌鼓を打ち、下町名物の黒湯天然温泉に浸かる贅沢な冬旅。楽天APIから最新取得した浅草・スカイツリー至近の信頼の名宿5選を徹底特集します。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -214,7 +214,7 @@ export default function TokyoAsakusaWinterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選",
+    "headline": "【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら",
     "description": "冬の東京・浅草＆押上は、1400年の歴史を誇る浅草寺の朱塗り本堂と雷門が新春初詣の祈りで満ち、冬の澄み渡る夜空に東京スカイツリーの限定ライティングが煌めく最も華やぐ季節。12月の伝統「歳の市（羽子板市）」から1月の初詣・浅草名所七福神巡り、老舗「浅草今半」の極上すき焼きや胡麻油香る江戸前天ぷら、駒形どぜう鍋に舌鼓を打ち、下町名物の黒湯天然温泉に浸かる贅沢な冬旅。楽天APIから最新取得した浅草・スカイツリー至近の信頼の名宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/",
     "publisher": {
@@ -228,7 +228,7 @@ export default function TokyoAsakusaWinterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選", "item": "https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら", "item": "https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/" }
     ]
   };
 
@@ -250,6 +250,13 @@ export default function TokyoAsakusaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">浅草寺新春初詣＆東京スカイツリー冬夜景！<br className="hidden sm:inline" /> 老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="max-w-4xl text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed font-normal">
             雷門から続く仲見世通りの賑わいと、浅草寺本堂に響く新春の祈り。澄んだ冬空に凛と聳える東京スカイツリーの限定ライティング。老舗の極上すき焼きや熱々のどぜう鍋、地下から湧く黒湯天然温泉で至福の寛ぎを味わう大人の東京冬旅へご案内します。
@@ -269,7 +276,7 @@ export default function TokyoAsakusaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/"} />
+        <ShareButtons title={"【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら"} url={"https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -559,7 +566,7 @@ export default function TokyoAsakusaWinterPage() {
             合わせて読みたい冬の厳選都市＆初詣特集</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
             <Link 
-              href="/winter-tokyo-marunouchi-illumination-luxury-stay/"
+              href="/winter-tokyo-marunouchi-illumination-tokyo-station-hatsumode-stay/"
               className="bg-white p-5 rounded-2xl shadow-xs hover:border-red-400 border border-slate-200 transition-all flex flex-col justify-between"
             >
               <span className="font-bold text-slate-900 mb-1">【東京・丸の内】丸の内イルミネーション＆皇居冬景色名宿</span>
@@ -588,7 +595,17 @@ export default function TokyoAsakusaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら・下町天然温泉宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/"} />
+        <ShareButtons title={"【冬の浅草押上】浅草寺新春初詣＆東京スカイツリー冬夜景！老舗すき焼き・江戸前天ぷら"} url={"https://croud-travel.pages.dev/winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokyo-asakusa-sensoji-hatsumode-skytree-edomae-stay" />
 </div>

@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選',
-  description: '11月中旬から1月にかけて、京都・岡崎から南禅寺・蹴上にかけての東山山麓は、観光客で賑わう秋の紅葉から一転。',
+  title: '【冬の京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選',
+  description: '11月中旬から1月にかけて、京都・岡崎から南禅寺・蹴上にかけての東山山麓は、観光客で賑わう秋の紅葉から一転。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '平安神宮 初詣, 南禅寺 水路閣 雪景色, 南禅寺 湯豆腐, ウェスティン都ホテル京都 温泉, ふふ 京都, 京都トラベラーズイン, 岡崎 宿泊, 11月 12月 1月 京都 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選',
-    description: '11月中旬から1月にかけて、京都・岡崎から南禅寺・蹴上にかけての東山山麓は、観光客で賑わう秋の紅葉から一転。',
+    title: '【冬の京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選',
+    description: '11月中旬から1月にかけて、京都・岡崎から南禅寺・蹴上にかけての東山山麓は、観光客で賑わう秋の紅葉から一転。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -168,7 +168,7 @@ export default function KyotoHeianJinguWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay/"
         },
-        "headline": "【11・12・1月京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選",
+        "headline": "【冬の京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選",
         "description": "11月中旬から1月にかけて、京都・岡崎から南禅寺・蹴上にかけての東山山麓は、観光客で賑わう秋の紅葉から一転、古都本来の奥深い静寂と凛とした冬の美しさに包まれます。朱塗りの大鳥居が白雪に映える平安神宮の初詣と名勝神苑の雪化粧、赤レンガの水路閣や威風堂々たる三門が冬木立に佇む南禅寺。冷え切った身体に染み渡る発祥の地・南禅寺の名物熱々湯豆腐や冬の京懐石（かぶら蒸し・聖護院大根）。天然温泉や名庭園を備えた至高の隠れ宿。楽天APIから最新取得した実力宿5選を徹底特集します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function KyotoHeianJinguWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">平安神宮＆南禅寺・岡崎！<br className="hidden sm:inline" /> 初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             壮大な朱塗りの大鳥居が雪に映える平安神宮の初詣、赤レンガの水路閣や威風堂々たる三門が冬の静寂に佇む南禅寺。底冷えする京都の旅を温める名物熱々湯豆腐やかぶら蒸し、そして東山の麓に湧く極上の天然温泉スパと名庭園。秋の賑わいから一転、古都本来の澄んだ気品に浸る冬の京都逗留をお届けします。
@@ -260,7 +267,7 @@ export default function KyotoHeianJinguWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay/"} />
+        <ShareButtons title={"【冬の京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -606,7 +613,17 @@ export default function KyotoHeianJinguWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay/"} />
+        <ShareButtons title={"【冬の京都】平安神宮＆南禅寺・岡崎！初詣と神苑雪景色・水路閣の冬情趣と名物湯豆腐・京懐石の名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-heian-jingu-hatsumode-nanzenji-okazaki-yudofu-stay" />
 </div>

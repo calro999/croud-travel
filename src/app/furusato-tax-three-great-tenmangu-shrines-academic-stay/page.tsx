@@ -50,7 +50,7 @@ export default function FurusatoRound63ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「二日市温泉 大丸別荘」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「二日市温泉 大丸別荘」へは、「福岡空港」より高速バスで約30分 「博多駅」よりＪＲ線利用で20分 「福岡天神駅」より西鉄電車利用で30分。最寄りの二日市駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「二日市温泉 大丸別荘」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「二日市温泉 大丸別荘」は『◇博多駅から20分◇源泉かけ流し天然温泉◇和の心を継ぐ宿 福岡 ◇。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「二日市温泉 大丸別荘」と「京都ブライトンホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「二日市温泉 大丸別荘」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「二日市温泉 大丸別荘」へは、「福岡空港」より高速バスで約30分 「博多駅」よりＪＲ線利用で20分 「福岡天神駅」より西鉄電車利用で30分。最寄りの二日市駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「二日市温泉 大丸別荘」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「二日市温泉 大丸別荘」は『◇博多駅から20分◇源泉かけ流し天然温泉◇和の心を継ぐ宿 福岡 ◇。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「二日市温泉 大丸別荘」と「京都ブライトンホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound63ArticlePage() {
             日本三大天満宮・学問成就門前町ステイ特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大天満宮＆学問の神様・合格祈願と梅香る門前町宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             平安時代、卓越した学識と高潔な人格で右大臣まで登り詰めながらも非運の流罪となり、のちに天神様・学問の神様として日本中で崇敬を集めた菅原道真公。全国約1万2000社に及ぶ天神信仰の頂点に立つのが「日本三大天満宮」です。道真公の御墓所の上に創建され御神木「飛梅」で名高い福岡・太宰府天満宮、都の北野に鎮座し国宝本殿や毎月25日の天神市で賑わう京都・北野天満宮、そして道真公が西下途中に立ち寄り日本で最初に創建されたとされる山口・防府天満宮。境内を彩る紅白の梅の花の芳香に包まれ、家族の合格祈願や自身の資格取得・キャリアアップを祈願した後は、門前町の歴史名旅館や格式あるクラシックホテルで滋味あふれる郷土会席と名湯を味わう時間。楽天ふるさと納税の宿泊割引クーポンを活用すれば、有効期限3年のゆとりを活かして、控除上限内であれば実質自己負担わずか2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で心洗われる天神巡礼の旅が叶います。
           </p>
@@ -211,7 +218,7 @@ export default function FurusatoRound63ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -563,6 +570,16 @@ export default function FurusatoRound63ArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大天満宮＆学問の神様・合格祈願と梅香る門前町宿×ふるさと納税厳選ガイド太宰府・北野・防府"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tenmangu-shrines-academic-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-tenmangu-shrines-academic-stay" />
 </div>

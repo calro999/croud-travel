@@ -174,6 +174,13 @@ export default function TokyoSubwayTicket24hPage() {
             東京都市交通 コスパ最強チケット完全攻略 2026
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「東京メトロ24時間券 活用厳選ガイド」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-200 to-teal-300"> たった600円で都内観光乗り倒し！ </span> <br /> 元を取るコスパ最強ルート＆駅チカ宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-cyan-100/90 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
             終電で切れる1日乗車券の時代は終了！東京メトロ24時間券なら、使い始めたその分から翌日の同時刻まで丸々24時間乗り放題。
             初乗り180円×4回で元取れ確定。1泊2日の東京観光で「初日午後＋翌日午前」を1枚で乗り切る裏ワザと、メトロ沿線の利便性抜群ホテルを徹底公開。
@@ -217,7 +224,7 @@ export default function TokyoSubwayTicket24hPage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「600円で都内観光乗り倒し！元を取るコスパ最強ルート＆駅チカ宿」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"東京メトロ24時間券 活用厳選ガイド：600円で都内観光乗り倒し！元を取るコスパ最強ルート＆駅チカ宿エリアでは、「三井ガーデンホテル　プラナ東京ベイ」（楽天評価★4.45・クチコミ14529件、所在地：千葉県浦安市明海6-2-1）をはじめとする宿を拠点にし、最寄り駅（舞浜）やアクセス条件（東京ディズニーランド（Ｒ）・バスターミナル・イースト6番乗り場からパートナーホテル・シャトルで約20分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ＨＯＴＥＬ　ＷＩＮＤＳ　ＡＳＡＫＵＳＡ　Ｃａｐｓｕｌｅ　Ｉｎｎ」は1名あたり¥2,000〜）や駐車場条件（1泊目入庫より30時間2000円　2泊目以降は24時間2000円）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「600円で都内観光乗り倒し！元を取るコスパ最強ルート＆駅チカ宿」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 東京メトロ24時間券 活用厳選ガイド：600円で都内観光乗り倒し！元を取るコスパ最強ルート＆駅チカ宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* セクション1：24時間券の基本スペックと損益分岐点 */}
         <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-cyan-100">
@@ -395,7 +402,7 @@ export default function TokyoSubwayTicket24hPage() {
                       東京のスタイリッシュホテル
                     </div>
                   )}
-                  {hotel.reviewAverage && (
+                  ,{hotel.reviewAverage && (
                     <div className="absolute bottom-2.5 left-2.5 bg-slate-900/80 backdrop-blur-xs text-white text-xs font-bold px-2.5 py-1 rounded-lg flex items-center gap-1">
                       <span className="text-cyan-400">★</span>
                       <span>{hotel.reviewAverage.toFixed(1)}</span>
@@ -584,6 +591,16 @@ export default function TokyoSubwayTicket24hPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"東京メトロ24時間券 活用厳選ガイド：600円で都内観光乗り倒し！元を取るコスパ最強ルート＆駅チカ宿"} url={"https://croud-travel.pages.dev/tokyo-subway-ticket-24h-golden-route/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="tokyo-subway-ticket-24h-golden-route" />
 </div>

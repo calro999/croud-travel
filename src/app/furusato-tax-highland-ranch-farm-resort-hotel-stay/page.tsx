@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-highland-ranch-farm-resort-hotel-stay/' },
   openGraph: {
     title: '動物とのふれあい体験＆高原観光牧場リゾート名門ホテル×ふるさと納税厳選ガイド那須高原・トマム・阿蘇',
-    description: '広大な大自然と動物たちに癒やされる高原バカンス！那須南ヶ丘牧場や千本松牧場に隣接し巨大温泉スパとバイキングを誇る「那須温泉 ホテルサンバレー那須」、北海道の広大なファームエリアで羊や牛と過ごす最高峰リゾート「星野リゾート リゾナーレトマム」、阿蘇の大草原放牧と阿蘇五岳を望む展望露天風呂が自慢の「阿蘇内牧温泉 阿蘇プラザホテル」。新鮮な搾りたてミルクやチーズ、乗馬体験を楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    description: '広大な大自然と動物たちに癒やされる高原バカンス！那須南ヶ丘牧場や千本松牧場に隣接し巨大温泉スパとバイキングを誇る「那須温泉 ホテルサンバレー那須」、北海道の広大なファームエリアで羊や牛と過ごす最高峰リゾート「星野リゾート リゾナーレトマム」、阿蘇の大草原放牧と阿蘇五岳を望む展望露天風呂が自慢の「阿蘇…',
     url: baseUrl + '/furusato-tax-highland-ranch-farm-resort-hotel-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoHighlandRanchFarmStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「那須温泉 ホテルサンバレー那須」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「那須温泉 ホテルサンバレー那須」へは、那須塩原駅西口よりホテルまで無料バスにて約40分 要予約 、東北自動車道那須ICより「那須街道」を湯本方面へ約20分。最寄りの黒磯駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「那須温泉 ホテルサンバレー那須」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「那須温泉 ホテルサンバレー那須」は『那須高原の中腹に9の宿泊施設がある北関東最大級の温泉リゾートホテル♪夏休みは温泉プールも営。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「那須温泉 ホテルサンバレー那須」と「リゾナーレトマム」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「那須温泉 ホテルサンバレー那須」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「那須温泉 ホテルサンバレー那須」へは、那須塩原駅西口よりホテルまで無料バスにて約40分 要予約 、東北自動車道那須ICより「那須街道」を湯本方面へ約20分。最寄りの黒磯駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「那須温泉 ホテルサンバレー那須」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「那須温泉 ホテルサンバレー那須」は『那須高原の中腹に9の宿泊施設がある北関東最大級の温泉リゾートホテル♪夏休みは温泉プールも営業！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「那須温泉 ホテルサンバレー那須」と「リゾナーレトマム」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoHighlandRanchFarmStayPage() {
             高原観光牧場＆ふれあいファームリゾート特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">動物とのふれあい体験＆高原観光牧場リゾート名門ホテル×ふるさと納税厳選ガイド那須高原・トマム・阿蘇</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             都会のビル群を抜け出し、涼やかな風が吹き抜ける広大な高原牧場へ。澄み切った青空と緑の絨毯がどこまでも広がるファームエリアでは、のんびりと過ごす乳牛や羊、愛らしい馬やアルパカたちとのふれあいが待っています。搾りたての新鮮な生乳から作られる濃厚なソフトクリームや自家製チーズ、バター作り体験、緑の小径を進むホーストレッキング（乗馬体験）など、子どもから大人まで笑顔になれるアクティビティが満載です。全国有数の酪農地帯・那須高原で「南ヶ丘牧場」や「那須りんどう湖ファミリー牧場」への拠点となり、多彩な泉質の名湯スパと豪華バイキングを楽しめる「那須温泉 ホテルサンバレー那須」、約100ヘクタールもの広大な「ファーム星野」を有し、牧草ベッドや羊とお昼寝できる北海道最高峰のリゾート「星野リゾート リゾナーレトマム」、そして世界最大級のカルデラ・阿蘇の大草原で放牧の風景を眺め、阿蘇五岳を一望する絶景露天風呂を誇る「阿蘇内牧温泉 阿蘇プラザホテル」。大自然の中で命の温もりに触れるファーム体験リゾートを、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質2,000円で賢く予約し、爽快な高原リフレッシュ旅へ出かけましょう。
           </p>
@@ -217,7 +224,7 @@ export default function FurusatoHighlandRanchFarmStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -581,6 +588,16 @@ export default function FurusatoHighlandRanchFarmStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"動物とのふれあい体験＆高原観光牧場リゾート名門ホテル×ふるさと納税厳選ガイド那須高原・トマム・阿蘇"} url={"https://croud-travel.pages.dev/furusato-tax-highland-ranch-farm-resort-hotel-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-highland-ranch-farm-resort-hotel-stay" />
 </div>

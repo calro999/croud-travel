@@ -64,7 +64,7 @@ export default function MicroTouristHubPage() {
     "badge": "吉野の二大伝統郷土グルメ",
     "title": "3. 吉野本葛料理（葛きり・葛もち）＆伝統の「柿の葉寿司」（鯖と鮭の押し寿司）",
     "timing": "通年（作りたて透明な温葛もち、柿の葉の香りが移った押し寿司）",
-    "desc": "清らかな水と冬の寒冷な気候で作られる最高級デンプン「吉野本葛」。注文を受けてから練り上げる出来立ての「葛きり」や「葛もち」は、賞味期限わずか10分の透き通る弾力と喉越しが極上。また、塩締めした鯖や鮭を酢飯に乗せ、抗菌作用のある柿の葉で包んで重石で押しを効かせた「柿の葉寿司」は、吉野の旅の定番名物です。",
+    "desc": "清らかな水と冬の寒冷な気候で作られる極上デンプン「吉野本葛」。注文を受けてから練り上げる出来立ての「葛きり」や「葛もち」は、賞味期限わずか10分の透き通る弾力と喉越しが極上。また、塩締めした鯖や鮭を酢飯に乗せ、抗菌作用のある柿の葉で包んで重石で押しを効かせた「柿の葉寿司」は、吉野の旅の定番名物です。",
     "spots": "中井春風堂（賞味期限10分の本葛もち実演）、八十吉、やっこ（柿の葉寿司名店）、ひょうたろう",
     "access": "吉野山中千本・下千本の門前商店街沿い各所。",
     "tip": "「ひょうたろう」の柿の葉寿司は、製造2日目が味が馴染んで最も美味しいとされるこだわり。お土産にも喜ばれます。"
@@ -104,6 +104,13 @@ export default function MicroTouristHubPage() {
             YOSHINO & SAKURA GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「奈良・吉野山＆金峯山寺」一目千本桜・世界遺産蔵王堂青神仏＆吉野葛・柿の葉寿司宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-teal-100/90 leading-relaxed">
             山肌を桜色のグラデーションで染め上げ「一目千本」と称えられる日本一の桜の聖地「吉野山」。役行者（えんのぎょうじゃ）が桜の木に彫ったとされる修験道の守護仏、金峯山寺蔵王堂の三尊の青い秘仏「金剛蔵王権現」。源義経と静御前の哀話や後醍醐天皇の南朝悲話が息づく歴史の尾根道。伝統の柿の葉寿司と吉野本葛の滑らかな舌触りを堪能する、世界遺産・吉野ステイへご案内します。
           </p>
@@ -186,7 +193,7 @@ export default function MicroTouristHubPage() {
                                 {hotel.hotelName}
                               </div>
                             )}
-                            {hotel.hotelMinCharge > 0 && (
+                            ,{hotel.hotelMinCharge > 0 && (
                               <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                                 ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                               </span>
@@ -246,6 +253,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"奈良・吉野山＆金峯山寺：一目千本桜・蔵王堂＆柿の葉寿司宿 厳選ガイド"} url={"https://croud-travel.pages.dev/nara-yoshino-cherry-mountain-temple-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="nara-yoshino-cherry-mountain-temple-stay" />
 </div>

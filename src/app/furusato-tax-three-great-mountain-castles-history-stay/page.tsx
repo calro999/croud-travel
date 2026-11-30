@@ -110,6 +110,13 @@ export default function FurusatoUpgradedPage() {
             <span>天空の山城・雲海歴史浪漫特集</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">日本三大山城・天空の城の雲海と歴史浪漫宿×ふるさと納税厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             険しい岩山の頂に築かれ、秋から冬にかけて一面の白い雲海に包まれる「天空の山城」。日本のマチュピチュと称される「竹田城跡」、現存天守を持つ唯一の山城で雲海展望が圧巻の「備中松山城」、日本三大山城にして女城主の悲哀が残る「岩村城」。朝もやの中に浮かび上がる石垣の威容と、歴史情緒あふれる城下町の温もり。楽天ふるさと納税の宿泊クーポンを活用して、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）叶える天空山城リトリートをお楽しみください。
           </p>
@@ -460,40 +467,7 @@ export default function FurusatoUpgradedPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "竹田城跡や備中松山城周辺の宿で、早朝の雲海展望台への送迎バス付き宿泊プランにも使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、早朝雲海ツアーやシャトルバス送迎が含まれる宿泊プランの代金に対してクーポンが適用されます。雲海発生確率が高い10月〜12月のピーク期予約にも事前充当可能です。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. すでに予約している宿泊にもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。"}}, {"@type": "Question", "name": "Q. ワンストップ特例申請の提出期限はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。"}}, {"@type": "Question", "name": "Q. 宿泊クーポンの有効期限はどのくらいありますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。"}}, {"@type": "Question", "name": "Q. 竹田城跡や備中松山城周辺の宿で、早朝の雲海展望台への送迎バス付き宿泊プランにも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、早朝雲海ツアーやシャトルバス送迎が含まれる宿泊プランの代金に対してクーポンが適用されます。雲海発生確率が高い10月〜12月のピーク期予約にも事前充当可能です。"}}]
           })
         }}
       />
@@ -523,6 +497,16 @@ export default function FurusatoUpgradedPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-mountain-castles-history-stay" />
 </div>
   );

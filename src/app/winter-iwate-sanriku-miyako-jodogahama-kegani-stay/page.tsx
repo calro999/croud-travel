@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ・名物瓶ドン」と太平洋絶景オーシャンビュー名宿5選',
-  description: '冬の澄み渡る群青の太平洋と白銀の奇岩美を巡る11〜1月の岩手・三陸海岸（宮古・田老・久慈）特集。国の名勝「浄土ヶ浜」の冬景色や。',
+  title: '【冬の岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ',
+  description: '冬の澄み渡る群青の太平洋と白銀の奇岩美を巡る11〜1月の岩手・三陸海岸（宮古・田老・久慈）特集。国の名勝「浄土ヶ浜」の冬景色や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '浄土ヶ浜 冬, 三陸 毛ガニ 宿, 宮古 瓶ドン, 寒アワビ 岩手, 三陸復興国立公園 観光, 休暇村 陸中宮古, 浄土ヶ浜パークホテル, 三陸鉄道 こたつ列車, 宮古市 ホテル',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-sanriku-miyako-jodogahama-kegani-stay/"
   },
   openGraph: {
-    title: '【11・12・1月岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ・名物瓶ドン」と太平洋絶景オーシャンビュー名宿5選',
-    description: '冬の澄み渡る群青の太平洋と白銀の奇岩美を巡る11〜1月の岩手・三陸海岸（宮古・田老・久慈）特集。国の名勝「浄土ヶ浜」の冬景色や。',
+    title: '【冬の岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ',
+    description: '冬の澄み渡る群青の太平洋と白銀の奇岩美を巡る11〜1月の岩手・三陸海岸（宮古・田老・久慈）特集。国の名勝「浄土ヶ浜」の冬景色や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-iwate-sanriku-miyako-jodogahama-kegani-stay/',
     type: 'article',
     images: [
@@ -42,7 +42,7 @@ export default function IwateSanrikuMiyakoWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ・名物瓶ドン」と太平洋絶景オーシャンビュー名宿5選",
+        "headline": "【冬の岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ",
         "description": "冬の澄み渡る群青の太平洋と白銀の奇岩美を巡る11〜1月の岩手・三陸海岸（宮古・田老・久慈）特集。国の名勝「浄土ヶ浜」の冬景色や、冬に最も甘みとカニ味噌が詰まる「三陸宮古の毛ガニ」、11〜12月限定の伝統「寒アワビ」、宮古発祥の名物「瓶ドン」。三陸復興国立公園のダイナミックな海岸美と水平線を望む絶景オーシャンビュー名宿5選を完全ガイドします。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/64789/64789.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,53 +87,7 @@ export default function IwateSanrikuMiyakoWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-iwate-sanriku-miyako-jodogahama-kegani-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬の「浄土ヶ浜」の見どころと冬ならではの景色は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "国の名勝に指定されている浄土ヶ浜は、約5200万年前に形成されたといわれる白緑色の流紋岩の奇岩が立ち並ぶ三陸屈指の景勝地です。江戸時代、宮古山常安寺の霊鏡和尚が「さながら極楽浄土のごとし」と感嘆したことからその名が付きました。夏場は海水浴客で賑わいますが、11月から1月の冬期は人影もまばらで、凛とした静寂に包まれます。冬晴れの澄んだ青空と深い群青色の宮古湾、そして岩肌や常緑のアカマツにうっすらと白雪が積もる光景は、まさに絵画のような美しさです。遊歩道も整備されており、冬の清涼な潮風を感じながらの散策は格別です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「三陸・宮古の毛ガニ」が冬に特に美味しくなる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "毛ガニといえば北海道のイメージが強いですが、実は岩手県三陸沖（特に宮古沖）は全国有数の毛ガニの優良漁場です。三陸の毛ガニ漁は水温が下がる冬期（12月〜3月頃）に本格的なシーズンを迎えます。親潮（千島海流）が運ぶ豊富なプランクトンを食べて育つため、身の繊維がきめ細かく強い甘みを持ちます。特に甲羅の中にぎっしりと詰まったカニ味噌は、苦味が一切なくウニのように濃厚でクリーミー。茹でたて熱々の毛ガニを地酒とともに味わう贅沢は、冬の三陸旅行最大のハイライトです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "宮古発祥の名物グルメ「瓶ドン」とは？どこで食べられる？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「瓶ドン」は、宮古市でウニの保存方法として親しまれてきた牛乳瓶詰めのスタイルから着想を得て誕生した宮古のご当地海鮮丼です。透明なガラス瓶の中に、三陸特産のイクラ、めかぶ、サーモン、ウニ、イカ、タコなどが層をなして美しく詰められています。食べる直前に自分で熱々のご飯の上へ豪快に流し込んで完成させます。見た目の華やかさと新鮮な魚介の美味しさから全国的な大人気グルメとなっており、市内の寿司店や食堂、浄土ヶ浜レストハウス、宿泊ホテルの朝食ビュッフェなどで楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の三陸沿岸（宮古・久慈方面）の気候と道路状況・雪対策は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "三陸沿岸地域は太平洋側に面しているため、岩手県の内陸部（盛岡や八幡平など）と比較すると降雪量は格段に少なく、冬でも晴天の日が多いのが特徴です。しかし、朝晩の冷え込みは厳しく、路面温度が氷点下になるため、日陰や橋の上、トンネルの出入口では「ブラックアイスバーン」と呼ばれる凍結が発生しやすくなります。復興道路として全線開通した「三陸沿岸道路（無料区間）」は非常に走りやすい高規格道路ですが、冬期に訪れる際は必ずスタッドレスタイヤを装着し、車間距離を十分に取った運転を心がけてください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "白銀の浄土ヶ浜と三陸海鮮を巡る冬の1泊2日おすすめモデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】盛岡駅または花巻空港よりレンタカーで出発 → 国道106号（宮古盛岡横断道路）を経由して宮古市へ（約1時間30分） → 宮古市内で名物「瓶ドン」のランチ → 国の名勝「浄土ヶ浜」へ向かい、冬の奇岩絶景とビジターセンターを散策 → 浄土ヶ浜または宮古湾沿いの温泉リゾートにチェックイン → 太平洋の夕景を望む露天風呂で温まる → 夕食に「三陸宮古の旬毛ガニ＆冬の海鮮会席」を満喫。【2日目】客室や展望台から昇る太平洋の初日の出を鑑賞 → ホテルで新鮮イクラ朝食 → 三陸沿岸道路を北上して田老の防潮堤や久慈・小袖海岸へ → 道の駅くじ「やませ土風館」で名物まめぶ汁とお土産購入 → 三陸鉄道リアス線で冬の車窓旅を楽しむ → 帰路へ。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotelsList = [
@@ -286,13 +240,20 @@ export default function IwateSanrikuMiyakoWinterPage() {
               <span>11月・12月・1月冬の東北旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">岩手・三陸宮古＆久慈・浄土ヶ浜<br className="hidden sm:inline" /> 白銀の浄土ヶ浜絶景と冬が旬の「三陸毛ガニ・寒アワビ」<br className="hidden sm:inline" /> 名物「瓶ドン」＆太平洋展望オーシャンビュー名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-blue-100 leading-relaxed drop-shadow">
               冬の澄み渡る群青の海と、白雪をまとった白緑色の奇岩が織りなす極楽浄土の絶景「浄土ヶ浜」。親潮が育む冬の最高峰「三陸毛ガニ」の濃厚なカニ味噌、伝統の寒アワビ、そして自分好みで盛り付ける名物「瓶ドン」を心ゆくまで味わう冬の三陸海鮮紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ・名物瓶ドン」と太平洋絶景オーシャンビュー名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-sanriku-miyako-jodogahama-kegani-stay/"} />
+        <ShareButtons title={"【冬の岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ"} url={"https://croud-travel.pages.dev/winter-iwate-sanriku-miyako-jodogahama-kegani-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -581,7 +542,7 @@ export default function IwateSanrikuMiyakoWinterPage() {
                 <span className="text-xs text-slate-300">世界遺産平泉の新春初詣と猊鼻渓の冬情趣</span>
               </Link>
               <Link
-                href="/winter-aomori-hachinohe-kabushima-ginsaba-senbeijiru-stay/"
+                href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/"
                 className="bg-white/10 hover:bg-white/20 p-4 rounded-xl border border-white/10 transition-colors block"
               >
                 <span className="text-cyan-400 text-xs font-bold block mb-1">青森特集</span>
@@ -618,7 +579,17 @@ export default function IwateSanrikuMiyakoWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ・名物瓶ドン」と太平洋絶景オーシャンビュー名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-sanriku-miyako-jodogahama-kegani-stay/"} />
+        <ShareButtons title={"【冬の岩手】白銀の浄土ヶ浜と冬の三陸海鮮紀行！旬を迎える「三陸毛ガニ・寒アワビ"} url={"https://croud-travel.pages.dev/winter-iwate-sanriku-miyako-jodogahama-kegani-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-sanriku-miyako-jodogahama-kegani-stay" />
 </div>

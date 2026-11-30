@@ -11,16 +11,16 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/",
   },
 
-  title: '久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選',
+  title: '久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安',
   description: '筑後国一宮・高良大社からの筑後平野秋パノラマと紅葉谷！白濁濃厚豚骨スープ発祥の「元祖久留米ラーメン」や名物ダルムの焼き鳥。九州新幹線・JR久留米駅や西鉄久留米駅周辺で1泊2,000円台〜泊まれる超高コスパ格安ホテル厳選5選。',
   openGraph: {
-    title: "久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選",
+    title: "久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安",
     description: "筑後国一宮・高良大社からの筑後平野秋パノラマと紅葉谷！白濁濃厚豚骨スープ発祥の「元祖久留米ラーメン」や名物ダルムの焼き鳥。九州新幹線・JR久留米駅や西鉄久留米駅周辺で1泊2,000円台〜泊まれる超高コスパ格安ホテル厳選5選。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選",
+    title: "久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安",
     description: "筑後国一宮・高良大社からの筑後平野秋パノラマと紅葉谷！白濁濃厚豚骨スープ発祥の「元祖久留米ラーメン」や名物ダルムの焼き鳥。九州新幹線・JR久留米駅や西鉄久留米駅周辺で1泊2,000円台〜泊まれる超高コスパ格安ホテル厳選5選。",
   }
 };
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
 export default function AutumnBudgetHotelsPage() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-800 pb-24">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選\",\"description\":\"筑後国一宮・高良大社からの筑後平野秋パノラマと紅葉谷！白濁濃厚豚骨スープ発祥の「元祖久留米ラーメン」や名物ダルムの焼き鳥。九州新幹線・JR久留米駅や西鉄久留米駅周辺で1泊2,000円台〜泊まれる超高コスパ格安ホテル厳選5選。\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選\",\"numberOfItems\":10,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"延喜式内名神大社・朱塗りの壮麗な社殿と秋の「もみじ谷」の紅葉\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"平日泊で更なる割引\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"直前割＆早割を活用\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"浮いた予算で旬の味覚\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"いやし処ほてる寛楽　久留米駅前\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"東横ＩＮＮ西鉄久留米駅東口\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"久留米ホテルエスプリ\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"ホテルマリターレ創世　久留米\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"ホテルニュープラザ久留米\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":10,\"name\":\"太宰府天満宮\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安\",\"description\":\"筑後国一宮・高良大社からの筑後平野秋パノラマと紅葉谷！白濁濃厚豚骨スープ発祥の「元祖久留米ラーメン」や名物ダルムの焼き鳥。九州新幹線・JR久留米駅や西鉄久留米駅周辺で1泊2,000円台〜泊まれる超高コスパ格安ホテル厳選5選。\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安\",\"numberOfItems\":10,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"延喜式内名神大社・朱塗りの壮麗な社殿と秋の「もみじ谷」の紅葉\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"平日泊で更なる割引\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"直前割＆早割を活用\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"浮いた予算で旬の味覚\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"いやし処ほてる寛楽　久留米駅前\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"東横ＩＮＮ西鉄久留米駅東口\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"久留米ホテルエスプリ\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"ホテルマリターレ創世　久留米\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"ホテルニュープラザ久留米\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":10,\"name\":\"太宰府天満宮\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/\"}]}" }} />
       {/* パンくずリスト */}
       <div className="bg-white border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-4 py-3 text-xs text-slate-500 flex items-center space-x-2 overflow-x-auto whitespace-nowrap">
@@ -50,13 +50,20 @@ export default function AutumnBudgetHotelsPage() {
             <span>筑後国一宮高良大社の紅葉展望＆元祖濃厚豚骨久留米ラーメン・焼き鳥</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">「久留米駅前」高良大社の秋景＆元祖豚骨ラーメン！<br className="hidden sm:inline" />2,000円台〜泊まれる格安・高コスパ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-amber-100/90 max-w-2xl mx-auto leading-relaxed">
             高良山の山頂近くに鎮座する筑後国一宮「高良大社（こうらたいしゃ）」。国の重要文化財の社殿と、展望台から見渡す黄金色に実る筑後平野の秋パノラマ。白濁豚骨スープ発祥の地として全国に名を馳せる「元祖久留米ラーメン」の濃厚な呼び戻しスープや、日本一の店舗数を誇る「久留米焼き鳥（ダルム・巻物）」に舌鼓！久留米駅周辺で2,000円台〜泊まれる優良ホテルを厳選。
           </p>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/"} />
+        <ShareButtons title={"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安"} url={"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/"} />
       </div>
 
       {/* イントロダクション */}
@@ -378,9 +385,9 @@ export default function AutumnBudgetHotelsPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -561,10 +568,20 @@ export default function AutumnBudgetHotelsPage() {
             </div>
           </div></section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/"} />
+        <ShareButtons title={"久留米駅前：高良大社の紅葉パノラマ＆元祖豚骨久留米ラーメン・焼き鳥！2,000円台〜泊まれる格安"} url={"https://croud-travel.pages.dev/autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-fukuoka-kurume-station-ramen-yakitori-hotels-stay" />
         </div>
 
       </main>

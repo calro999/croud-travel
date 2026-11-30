@@ -161,37 +161,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "妻沼聖天山の国宝・本殿彫刻をじっくり見学するためのポイントは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "国宝・歓喜院聖天堂の彫刻は保存のために覆屋で保護されており、拝観料（大人700円）を納めて中に入ると間近で鑑賞できます。定時ガイドによるボランティア解説ツアー（約40分）が随時行われており、彫刻に隠された物語や職人技の秘密を詳しく聞くことができるため、初詣時期でもガイドツアーへの参加を強くおすすめします。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「深谷ねぎ」を最も美味しく堪能できるおすすめの料理やお店は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "冬の深谷ねぎはシンプルに一本焼きにしたり、すき焼きやねぎ鍋にするのが一番甘みを実感できます。深谷駅周辺の郷土料理店や道の駅「はなぞの」「おかべ」では、アツアツの「深谷ねぎ煮ぼうとう」や「深谷ねぎカルビ丼」が提供されており、直売所では採れたての泥付きねぎをお土産として手に入れることができます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "新春初詣時期の混雑状況とおすすめの参拝時間帯は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元旦から1月3日の日中は多くの初詣客で賑わいますが、都心の有名寺社に比べると適度な賑わいで、ゆっくりとお参りしやすいのが魅力です。混雑を避けて優美な彫刻を心ゆくまで鑑賞したい場合は、午前9時前の早朝または午後15時以降の参拝がおすすめです。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 };
 
   return (
@@ -221,6 +191,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight leading-tight text-white">「国宝・妻沼聖天山新春初詣と冬の極上深谷ねぎ」2026-2027年冬の埼玉・熊谷＆深谷！美肌天然温泉と武州和牛すき焼き名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-300 leading-relaxed max-w-3xl pt-2">
               「埼玉の日光東照宮」と称される国宝・妻沼聖天山歓喜院の精緻な彫刻美と新春開運初詣！寒さで糖度15度を超える冬の至宝「深谷ねぎ」のねぎカルビやすき焼き、渋沢栄一の郷愁、天然温泉のぬくもりに癒やされる埼玉北部の厳選名宿5選。

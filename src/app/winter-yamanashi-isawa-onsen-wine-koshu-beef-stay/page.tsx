@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選',
+  title: '【冬の石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選',
   description: '11月3日の山梨ヌーボー解禁とともに華やぐ甲州・石和温泉。雪化粧した富士山や南アルプスを望み、毎分湧出する豊富な美肌アルカリ単純温泉に身を浸す贅沢。最高峰A5ランク甲州牛のステーキと熱々の甲州かぼちゃほうとう、できたての新酒甲州ワインを味わい尽くす初冬の美食湯宿ガイド。',
   keywords: '石和温泉 宿泊 11月 12月, 石和温泉 甲州牛 旅館, 山梨ヌーボー 温泉 宿, 石和温泉 露天風呂 おすすめ, 石和 ほうとう 温泉, 勝沼 ワイン 温泉 宿, 石和温泉 モデルコース 冬',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選',
+    title: '【冬の石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選',
     description: '11月3日の山梨ヌーボー解禁とともに華やぐ甲州・石和温泉。雪化粧した富士山や南アルプスを望み、毎分湧出する豊富な美肌アルカリ単純温泉に身を浸す贅沢。最高峰A5ランク甲州牛のステーキと熱々の甲州かぼちゃほうとう、できたての新酒甲州ワインを味わい尽くす初冬の美食湯宿ガイド。',
     url: 'https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/19894/19894.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選",
+        alt: "【冬の石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function IsawaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay#article",
-        "headline": "【11・12月石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選",
+        "headline": "【冬の石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選",
         "description": "11月3日の山梨ヌーボー解禁とともに華やぐ甲州・石和温泉。雪化粧した富士山や南アルプスを望み、毎分湧出する豊富な美肌アルカリ単純温泉に身を浸す贅沢。最高峰A5ランク甲州牛のステーキと熱々の甲州かぼちゃほうとう、できたての新酒甲州ワインを味わい尽くす初冬の美食湯宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/19894/19894.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -68,46 +68,8 @@ export default function IsawaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "「山梨ヌーボー」とは何ですか？解禁日やおすすめの楽しみ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山梨ヌーボーとは、山梨県でその年に収穫された日本固有のブドウ品種「甲州（白）」と「マスカット・ベーリーA（赤）」で造られた新酒ワインのことです。毎年11月3日に全国一斉解禁されます。フレッシュでフルーティーな香りと軽快な酸味が特徴で、11月・12月の石和温泉の旅館では、解禁されたばかりの新酒ワインを甲州牛ステーキや旬の和会席とペアリングして楽しむのが最大の醍醐味です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "石和温泉の泉質と美肌効果の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "石和温泉の泉質はアルカリ性単純温泉で、pH8.5〜9.1の高アルカリ性を誇る美肌の湯です。無色透明で無臭、肌の古い角質をやさしく落としてツルツルにするクレンジング効果があります。刺激が少なく肌に吸い付くように優しいため、長湯をしても湯疲れしにくく、湯冷めもしにくいため初冬の冷え性改善に最適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬（11月・12月）の石和温泉の気候と富士山鑑賞のポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "甲府盆地に位置する石和温泉は、年間を通じて晴天率が非常に高い地域です。11月・12月は特に空気が乾燥して澄み渡るため、雪化粧をまとった富士山や南アルプス連峰が最も美しくくっきりと見える絶好の季節です。11月平均気温は約10℃、12月は約4℃で、朝晩は氷点下に冷え込みます。厚手のダウンコートやマフラーなどの防寒対策をお忘れなく。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "都心（東京）から石和温泉へのアクセス方法は？雪道運転は必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "電車の場合はJR新宿駅からJR中央線特急「あずさ」「かいじ」で石和温泉駅まで直通約1時間30分とアクセス抜群です。お車の場合は中央自動車道の一宮御坂ICから温泉街まで約10分。甲府盆地の平野部にあるため、11月・12月前半に温泉街で大雪が積もることは稀ですが、12月中旬以降や山間部・勝沼方面へ足を伸ばす場合は念のためスタッドレスタイヤ装着が推奨されます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function IsawaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月石和温泉の新酒ワインと美肌湯】<br className="hidden sm:inline" />
             富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月3日解禁の山梨ヌーボーと雪化粧の富士山。毎分湧出する豊富な美肌アルカリ単純泉に癒やされ、A5ランク甲州牛のステーキと熱々の甲州かぼちゃほうとうに舌鼓を打つ極上の初冬ステイ。
           </p>
@@ -279,7 +248,7 @@ export default function IsawaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay/"} />
+        <ShareButtons title={"【冬の石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -665,7 +634,17 @@ export default function IsawaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay/"} />
+        <ShareButtons title={"【冬の石和温泉の新酒ワインと美肌湯】富士を望む甲州名湯と甲州牛ステーキ・冬のほうとう会席宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-isawa-onsen-wine-koshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamanashi-isawa-onsen-wine-koshu-beef-stay" />
 </div>

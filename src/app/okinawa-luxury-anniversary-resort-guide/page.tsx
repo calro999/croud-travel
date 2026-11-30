@@ -153,6 +153,13 @@ export default function OkinawaLuxuryAnniversaryResortGuidePage() {
           </div>
 
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight text-white drop-shadow-sm font-journal-serif">「沖縄・宮古島 記念日ヴィラ＆極上リゾート」<br /> <span className="bg-gradient-to-r from-violet-200 via-fuchsia-100 to-amber-200 bg-clip-text text-transparent"> プライベートプール付き客室で過ごすプロポーズ・ハネムーン旅 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-violet-100/90 leading-relaxed max-w-2xl font-medium">
             周囲の目を一切気にせず、息を呑む宮古ブルーの海と満天の星空を二人だけで独占するプライベートヴィラ。専用温水プール、テラスでの極上宮古牛ディナー、波音を聞きながら過ごす至極のリゾートステイは、ハネムーンやプロポーズ、大切な結婚記念日にふさわしい最高峰の体験を約束します。
@@ -301,7 +308,7 @@ export default function OkinawaLuxuryAnniversaryResortGuidePage() {
                           {hotel.address1} {hotel.address2 ? hotel.address2.slice(0, 10) : ""}
                         </span>
                       ) : null}
-                      {hotel.nearestStation ? (
+                      ,{hotel.nearestStation ? (
                         <span className="bg-slate-100 text-slate-700 font-medium px-2.5 py-0.5 rounded-md">
                           空港: {hotel.nearestStation}
                         </span>
@@ -316,7 +323,7 @@ export default function OkinawaLuxuryAnniversaryResortGuidePage() {
                       </p>
                     ) : null}
 
-                    {hotel.access ? (
+                    ,{hotel.access ? (
                       <div className="text-xs text-slate-500 flex items-start gap-1.5">
                         <span className="shrink-0 text-violet-600 font-bold">アクセス:</span>
                         <span>{hotel.access}</span>
@@ -443,6 +450,16 @@ export default function OkinawaLuxuryAnniversaryResortGuidePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"沖縄・宮古島 記念日ヴィラ＆極上リゾート：プライベートプール付き客室で過ごすプロポーズ・ハネムーン旅"} url={"https://croud-travel.pages.dev/okinawa-luxury-anniversary-resort-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="okinawa-luxury-anniversary-resort-guide" />
 </div>

@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tochigi-shiobara-solo-retreat-valley-onsen-stay/" },
-  title: "那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場",
+  title: "那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉",
   description: '11の温泉地が箒川沿いに連なる塩原十一湯！源泉かけ流しの極上泉と手作りの山海料理が口コミ★4.7超の「山口屋旅館」、奥塩原新湯の濃厚な白濁硫黄泉を堪能できる「やまの宿 下藤屋」、箒川の渓流を見下ろす野趣あふれる渓谷露天風呂が有名な「湯守田中屋」を楽天API最新データに基づき徹底比較。',
   keywords: '塩原温泉 一人旅 宿,塩原温泉 ホテル 一人,山口屋旅館 塩原,やまの宿下藤屋,湯守田中屋,塩原温泉 ひとり旅 おこもり',
   openGraph: {
-    title: "那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場",
+    title: "那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉",
     description: '11の温泉地が箒川沿いに連なる塩原十一湯！源泉かけ流しの極上泉と手作りの山海料理が口コミ★4.7超の「山口屋旅館」、奥塩原新湯の濃厚な白濁硫黄泉を堪能できる「やまの宿 下藤屋」、箒川の渓流を見下ろす野趣あふれる渓谷露天風呂が有名な「湯守田中屋」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/tochigi-shiobara-solo-retreat-valley-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場！箒川渓谷美の秘湯厳選3宿',
+    headline: '那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉！箒川渓谷美の秘湯厳選3宿',
     description: '11の温泉地が箒川沿いに連なる塩原十一湯！源泉かけ流しの極上泉と手作りの山海料理が口コミ★4.7超の「山口屋旅館」、奥塩原新湯の濃厚な白濁硫黄泉を堪能できる「やまの宿 下藤屋」、箒川の渓流を見下ろす野趣あふれる渓谷露天風呂が有名な「湯守田中屋」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             栃木・塩原温泉郷ひとり旅＆十一湯渓谷おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり」開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場！箒川渓谷美の秘湯厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場"} url={"https://croud-travel.pages.dev/tochigi-shiobara-solo-retreat-valley-onsen-stay/"} />
+        <ShareButtons title={"那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉"} url={"https://croud-travel.pages.dev/tochigi-shiobara-solo-retreat-valley-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -360,7 +367,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -422,9 +429,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場！箒川渓谷美の秘湯厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉！箒川渓谷美の秘湯厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場！箒川渓谷美の秘湯厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉！箒川渓谷美の秘湯厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -546,7 +553,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉・文豪の愛した湯治場"} url={"https://croud-travel.pages.dev/tochigi-shiobara-solo-retreat-valley-onsen-stay/"} />
+        <ShareButtons title={"那須塩原・塩原温泉郷ひとり旅・十一湯渓谷おこもり：開湯1200年名瀑露天・乳白色硫黄泉"} url={"https://croud-travel.pages.dev/tochigi-shiobara-solo-retreat-valley-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="tochigi-shiobara-solo-retreat-valley-onsen-stay" />
 </div>

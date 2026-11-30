@@ -52,6 +52,13 @@ export default function Page() {
             <span>MARUGAME & SETO BRIDGE GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「香川・丸亀＆坂出・瀬戸大橋」石垣の名城丸亀城・元祖骨付鳥＆瀬戸大橋パノラマ宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             白壁の木造天守を戴く日本一の高石垣「丸亀城」。四層に重なる扇の勾配と呼ばれる美しい曲線美の石垣が旅人を圧倒します。全国の肉好きを唸らせるスパイシーな丸亀発祥のご当地グルメ「骨付鳥」。瀬戸内海を跨いで本州と四国を結ぶ世紀の大架橋「瀬戸大橋」。夕景に浮かび上がる橋梁美を望む「東山魁夷せとうち美術館」と、朝から行列ができる名門讃岐うどん店。歴史・橋梁・美食が凝縮した香川・中讃ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテルルートイン丸亀」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン丸亀」へは、ＪＲ 丸亀駅よりお車で５分。最寄りの丸亀駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテルルートイン丸亀」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン丸亀」は『ＷＯＷＯＷ全室で無料視聴可■男女別大浴場完備■朝食バイキング無料！24時間チェックインOK。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン丸亀」と「スーパーホテル丸亀駅前 天然温泉「京極の湯」」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテルルートイン丸亀」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン丸亀」へは、ＪＲ 丸亀駅よりお車で５分。最寄りの丸亀駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテルルートイン丸亀」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン丸亀」は『ＷＯＷＯＷ全室で無料視聴可■男女別大浴場完備■朝食バイキング無料！24時間チェックインOK。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン丸亀」と「スーパーホテル丸亀駅前 天然温泉「京極の湯」」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -779,7 +786,7 @@ export default function Page() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/autumn-budget-kagawa-takamatsu-station-ritsurin-udon-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-kagawa-takamatsu-udon-ritsurin-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「高松駅前」栗林公園紅葉＆本場讃岐うどん！3,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
@@ -831,6 +838,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"香川・丸亀＆坂出・瀬戸大橋：現存丸亀城・骨付鳥＆瀬戸大橋夕景宿 厳選ガイド"} url={"https://croud-travel.pages.dev/kagawa-marugame-sakaide-seto-bridge-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kagawa-marugame-sakaide-seto-bridge-stay" />
 </div>

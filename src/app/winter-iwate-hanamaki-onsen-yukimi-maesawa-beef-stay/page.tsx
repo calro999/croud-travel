@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛＆白金豚しゃぶしゃぶの宿5選',
-  description: '童話作家・宮沢賢治が愛した理想郷「イーハトーブ」の地・岩手県花巻温泉郷。11月下旬の初雪から12月の白銀世界へと移ろう初冬。',
+  title: '【冬の花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛',
+  description: '童話作家・宮沢賢治が愛した理想郷「イーハトーブ」の地・岩手県花巻温泉郷。11月下旬の初雪から12月の白銀世界へと移ろう初冬。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '花巻温泉郷 宿泊 11月 12月, 花巻温泉 佳松園 予約, 鉛温泉 藤三旅館 白猿の湯, 前沢牛 白金豚 旅館, 花巻温泉 雪見露天風呂, 宮沢賢治 イーハトーブ 花巻, 花巻温泉郷 冬 モデルコース',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛＆白金豚しゃぶしゃぶの宿5選',
-    description: '童話作家・宮沢賢治が愛した理想郷「イーハトーブ」の地・岩手県花巻温泉郷。11月下旬の初雪から12月の白銀世界へと移ろう初冬。',
+    title: '【冬の花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛',
+    description: '童話作家・宮沢賢治が愛した理想郷「イーハトーブ」の地・岩手県花巻温泉郷。11月下旬の初雪から12月の白銀世界へと移ろう初冬。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/13482/13482.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛＆白金豚しゃぶしゃぶの宿5選",
+        alt: "【冬の花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛",
       }
     ],
   },
@@ -53,8 +53,8 @@ const faqList = [
     "a": "東北新幹線『新花巻駅』から花巻温泉郷の各宿へは、宿泊者専用の無料送迎バスや路線バスが運行しており、約20〜30分で到着します。東京駅からは東北新幹線『はやぶさ』『やまびこ』で約2時間30分〜3時間です。また『いわて花巻空港』からもタクシーや連絡バスで約15〜20分と至近。雪道の運転を避けたい冬の旅行でも、公共交通機関だけで快適かつ安全にアクセスできます。"
   },
   {
-    "q": "花巻温泉郷で絶対に味わいたい冬の美食は何ですか？",
-    "a": "岩手県が世界に誇る最高級黒毛和牛『前沢牛（まえさわぎゅう）』の霜降りステーキやすき焼きは圧巻の美味しさです。また、花巻の澄んだ伏流水と非遺伝子組換え飼料で育てられる特産ブランド豚『白金豚（プラチナポーク）』は、きめ細やかな肉質と甘い脂がしゃぶしゃぶで絶品です。さらに南部鉄器の小鍋で仕立てる郷土の味『ひっつみ汁』や、南部杜氏の里・岩手が誇る寒造りの銘酒（南部美人、月の輪など）が冬の膳を彩ります。"
+    "q": "花巻温泉郷でぜひ味わいたい冬の美食は何ですか？",
+    "a": "岩手県が世界に誇る極上黒毛和牛『前沢牛（まえさわぎゅう）』の霜降りステーキやすき焼きは圧巻の美味しさです。また、花巻の澄んだ伏流水と非遺伝子組換え飼料で育てられる特産ブランド豚『白金豚（プラチナポーク）』は、きめ細やかな肉質と甘い脂がしゃぶしゃぶで絶品です。さらに南部鉄器の小鍋で仕立てる郷土の味『ひっつみ汁』や、南部杜氏の里・岩手が誇る寒造りの銘酒（南部美人、月の輪など）が冬の膳を彩ります。"
   }
 ];
 
@@ -65,7 +65,7 @@ export default function HanamakiWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay#article",
-        "headline": "【11・12月花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛＆白金豚しゃぶしゃぶの宿5選",
+        "headline": "【冬の花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛",
         "description": "童話作家・宮沢賢治が愛した理想郷「イーハトーブ」の地・岩手県花巻温泉郷。11月下旬の初雪から12月の白銀世界へと移ろう初冬、赤松林に囲まれた美肌の湯や日本一深い自噴立ち湯で愉しむ雪見露天風呂。霜降り極上の前沢牛すき焼きとブランド豚「白金豚」のしゃぶしゃぶ、南部杜氏が醸す寒造り地酒を堪能する名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/13482/13482.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function HanamakiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "花巻温泉郷の11月・12月の降雪時期と雪景色の見頃は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "岩手県花巻市は東北の内陸部に位置し、例年11月中旬に奥羽山脈の山々が初冠雪を迎えます。温泉街周辺では11月下旬頃に初雪が降り、12月に入ると本格的な積雪となって美しい白銀世界が広がります。赤松林の枝に雪が積もり、渓流沿いの露天風呂から雪景色を眺められる『雪見露天風呂』は12月上旬から3月上旬にかけてベストシーズンとなります。お車の場合はスタッドレスタイヤの装着が必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "花巻温泉郷（花巻・台・鉛・新鉛など）の温泉の違いと特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "花巻温泉郷は豊沢川や台川沿いに連なる十数箇所の個性豊かな温泉の総称です。代表的な『花巻温泉』は広大な赤松林に囲まれ、pH9.0のとろみある美肌アルカリ性単純温泉が特徴。『台温泉』は開湯600年の歴史を持つ湯治場風情の天然硫黄泉。『鉛温泉（藤三旅館）』は深さ1.25mの天然岩底から自噴する立ち湯『白猿の湯』で日本全国に知られます。それぞれ泉質・効能・風情が異なり、湯めぐりの醍醐味を存分に味わえます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新幹線や飛行機でのアクセスと無料送迎バスの運行は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東北新幹線『新花巻駅』から花巻温泉郷の各宿へは、宿泊者専用の無料送迎バスや路線バスが運行しており、約20〜30分で到着します。東京駅からは東北新幹線『はやぶさ』『やまびこ』で約2時間30分〜3時間です。また『いわて花巻空港』からもタクシーや連絡バスで約15〜20分と至近。雪道の運転を避けたい冬の旅行でも、公共交通機関だけで快適かつ安全にアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "花巻温泉郷で絶対に味わいたい冬の美食は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "岩手県が世界に誇る最高級黒毛和牛『前沢牛（まえさわぎゅう）』の霜降りステーキやすき焼きは圧巻の美味しさです。また、花巻の澄んだ伏流水と非遺伝子組換え飼料で育てられる特産ブランド豚『白金豚（プラチナポーク）』は、きめ細やかな肉質と甘い脂がしゃぶしゃぶで絶品です。さらに南部鉄器の小鍋で仕立てる郷土の味『ひっつみ汁』や、南部杜氏の里・岩手が誇る寒造りの銘酒（南部美人、月の輪など）が冬の膳を彩ります。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay#hotels",
         "itemListElement": [
@@ -235,7 +197,7 @@ export default function HanamakiWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F28738%2F28738.html",
               story: "花巻温泉の奥に位置する開湯600余年の古湯・台温泉（だいおんせん）。その静かな山あいにひっそりと佇む隠れ家旅館「やまゆりの宿」。古民家の古材を活かした館内には囲炉裏の炭火が灯り、どこか懐かしい日本の原風景が広がります。宿の自慢は、木造の温もりあふれる大浴場と庭園露天風呂。台温泉の熱めの天然硫黄泉（含硫黄-ナトリウム-硫酸塩・塩化物泉）が惜しみなく注がれ、湯の花が漂う本物の名湯が冷えた体を芯から温めてくれます。名物は、夕食時に食事処の囲炉裏で焼き上げる本格的な「囲炉裏炭火懐石」。初冬の静かな雪あかりの中、炭火のパチパチとはぜる音と香ばしい匂いに包まれる時間は至福の癒やしです。",
               roomTip: "囲炉裏や月見台を備えた趣ある純和風客室や露天風呂付き客室。自然の静寂に耳を澄まし、日常を離れた隠れ家ステイを楽しめます。",
-              gourmetTip: "個室の囲炉裏端でいただく炭火焼き懐石。最高級前沢牛の炭火炙り、三陸産アワビの踊り焼き、季節の岩魚の串焼き、花巻特産白金豚の鍋など、炭火ならではの香ばしさと旨味が凝縮された絶品料理です。",
+              gourmetTip: "個室の囲炉裏端でいただく炭火焼き懐石。極上前沢牛の炭火炙り、三陸産アワビの踊り焼き、季節の岩魚の串焼き、花巻特産白金豚の鍋など、炭火ならではの香ばしさと旨味が凝縮された絶品料理です。",
               highlights: [
                 "古民家の風情漂う隠れ家宿＆個室の囲炉裏端でいただく本格炭火懐石料理",
                 "台温泉の濃厚な天然硫黄泉掛け流し＆炭火がはぜる温かな和のぬくもり",
@@ -288,6 +250,13 @@ export default function HanamakiWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月花巻温泉郷の白銀雪見露天と宮沢賢治の世界】<br className="hidden sm:inline" />
             奥羽山脈の名湯巡り・極上前沢牛＆白金豚しゃぶしゃぶの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             宮沢賢治が愛したイーハトーブの森と奥羽山脈の名湯。11月下旬の初雪から12月の白銀世界へ。とろみある美肌源泉や日本一深い自噴立ち湯で愉しむ雪見露天。最高峰前沢牛と白金豚、南部杜氏の地酒に心温まる北東北の贅沢旅。
           </p>
@@ -298,7 +267,7 @@ export default function HanamakiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛＆白金豚しゃぶしゃぶの宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/"} />
+        <ShareButtons title={"【冬の花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -658,7 +627,7 @@ export default function HanamakiWinterPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
             <Link
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="p-3.5 bg-white rounded-xl border border-stone-200/80 hover:border-indigo-500 hover:shadow-sm transition-all group"
             >
               <div className="font-bold text-stone-900 group-hover:text-indigo-700 mb-1">
@@ -670,7 +639,7 @@ export default function HanamakiWinterPage() {
             </Link>
 
             <Link
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="p-3.5 bg-white rounded-xl border border-stone-200/80 hover:border-indigo-500 hover:shadow-sm transition-all group"
             >
               <div className="font-bold text-stone-900 group-hover:text-indigo-700 mb-1">
@@ -682,7 +651,7 @@ export default function HanamakiWinterPage() {
             </Link>
 
             <Link
-              href="/winter-zao-snow-monster-ice-tree-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="p-3.5 bg-white rounded-xl border border-stone-200/80 hover:border-indigo-500 hover:shadow-sm transition-all group"
             >
               <div className="font-bold text-stone-900 group-hover:text-indigo-700 mb-1">
@@ -730,7 +699,17 @@ export default function HanamakiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛＆白金豚しゃぶしゃぶの宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/"} />
+        <ShareButtons title={"【冬の花巻温泉郷の白銀雪見露天と宮沢賢治の世界】奥羽山脈の名湯巡り・極上前沢牛"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay" />
 </div>

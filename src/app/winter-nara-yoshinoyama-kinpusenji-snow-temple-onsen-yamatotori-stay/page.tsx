@@ -6,14 +6,14 @@ import Link from 'next/link';
 import { MapPin, Calendar, ExternalLink, HelpCircle, ChevronRight, ShieldCheck, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉！大和肉鶏と本葛鍋名宿5選',
+  title: '世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉',
   description: '雪化粧に染まる修験道の聖地・世界遺産「吉野山」と金峯山寺蔵王堂の新春初詣！歴史薫る吉野温泉のぬくもり、滋味あふれる大和肉鶏の水炊きや吉野本葛料理、大和牛を味わう静寂の冬名旅館5選。',
   keywords: ['奈良県冬旅行', '吉野山・金峯山寺・吉野温泉', '冬温泉', '2026', '2027', '雪景色', '冬の味覚', '楽天トラベル', 'ふるさと納税'],
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-nara-yoshinoyama-kinpusenji-snow-temple-onsen-yamatotori-stay/',
   },
   openGraph: {
-    title: '世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉！大和肉鶏と本葛鍋名宿5選',
+    title: '世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉',
     description: '雪化粧に染まる修験道の聖地・世界遺産「吉野山」と金峯山寺蔵王堂の新春初詣！歴史薫る吉野温泉のぬくもり、滋味あふれる大和肉鶏の水炊きや吉野本葛料理、大和牛を味わう静寂の冬名旅館5選。',
     url: 'https://croud-travel.pages.dev/winter-nara-yoshinoyama-kinpusenji-snow-temple-onsen-yamatotori-stay/',
     siteName: '旅宿クラウド',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 export default function WinterFeaturePage() {
-  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "冬の吉野山は車で行けますか？スタッドレスタイヤは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "12月から2月の吉野山は急な降雪や夜間の路面凍結が発生します。特に中千本から上千本へ登る坂道は急勾配のため、冬期に車で訪れる場合は必ずスタッドレスタイヤ（またはタイヤチェーン）を装着してください。運転に不安がある方は、近鉄吉野線を利用し、吉野駅から旅館の送迎バスや路線バスを利用するのが最も安全です。"}}, {"@type": "Question", "name": "冬期の金峯山寺蔵王堂は拝観できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、冬期も毎日拝観可能です（開門時間は通常8:30〜16:30、年中無休）。特に年末年始は新春初詣の参拝者で賑わい、元旦未明から初護摩祈祷が厳修されます。雪の日の蔵王堂は息を呑むほど神聖な雰囲気に包まれ、四季の中で最も修験道の厳かな空気感を実感できる時期と言えます。"}}, {"@type": "Question", "name": "冬の吉野山でおすすめのランチや郷土料理は？", "acceptedAnswer": {"@type": "Answer", "text": "吉野名物の「柿の葉寿司」はもちろん、冬には温かい「吉野葛うどん」や「葛餅」、大和肉鶏を使った温かい鍋料理がおすすめです。門前町には冬でも営業している老舗食事処や茶屋があり、雪景色を眺めながら温かい葛湯や甘酒を味わう休憩も冬旅の醍醐味です。"}}]};
+  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Q. 冬の吉野山は車で行けますか？スタッドレスタイヤは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "12月から2月の吉野山は急な降雪や夜間の路面凍結が発生します。特に中千本から上千本へ登る坂道は急勾配のため、冬期に車で訪れる場合は必ずスタッドレスタイヤ（またはタイヤチェーン）を装着してください。運転に不安がある方は、近鉄吉野線を利用し、吉野駅から旅館の送迎バスや路線バスを利用するのが最も安全です。"}}, {"@type": "Question", "name": "Q. 冬期の金峯山寺蔵王堂は拝観できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、冬期も毎日拝観可能です（開門時間は通常8:30〜16:30、年中無休）。特に年末年始は新春初詣の参拝者で賑わい、元旦未明から初護摩祈祷が厳修されます。雪の日の蔵王堂は息を呑むほど神聖な雰囲気に包まれ、四季の中で最も修験道の厳かな空気感を実感できる時期と言えます。"}}, {"@type": "Question", "name": "Q. 冬の吉野山でおすすめのランチや郷土料理は？", "acceptedAnswer": {"@type": "Answer", "text": "吉野名物の「柿の葉寿司」はもちろん、冬には温かい「吉野葛うどん」や「葛餅」、大和肉鶏を使った温かい鍋料理がおすすめです。門前町には冬でも営業している老舗食事処や茶屋があり、雪景色を眺めながら温かい葛湯や甘酒を味わう休憩も冬旅の醍醐味です。"}}]};
   const breadcrumbJsonLd = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev"}, {"@type": "ListItem", "position": 2, "name": "奈良県の観光・温泉宿", "item": "https://croud-travel.pages.dev/prefectures/nara"}, {"@type": "ListItem", "position": 3, "name": "【世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山】2026-2027年冬の吉野温泉！大和肉鶏と本葛鍋名宿5選", "item": "https://croud-travel.pages.dev/winter-nara-yoshinoyama-kinpusenji-snow-temple-onsen-yamatotori-stay/"}]};
 
   return (
@@ -65,6 +65,13 @@ export default function WinterFeaturePage() {
               <span>2026-2027年 冬季限定・厳選名宿特集</span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-balance">「世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山」2026-2027年冬の吉野温泉！大和肉鶏と本葛鍋名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-2xl mx-auto text-xs sm:text-sm text-stone-300 leading-relaxed text-pretty">
               春の一目千本桜で全国にその名を知られる奈良県・吉野山。しかし、本当の旅好きが息を呑むのは、11月から1月の厳冬期に見せる「白銀の吉野山」の幽玄な美しさです。桜の葉が落ち、観光客の喧騒が嘘のように静まり返った山内には、冷涼な大気と修験道の神聖な祈りの気配だけが漂います。標高差によって中千本・上千本が白く雪化粧する中、世界遺産・金峯山寺（きんぷせんじ）の国宝本堂「蔵王堂」が純白の雪を被り屹立する光景は、東大寺大仏殿にも匹敵する圧倒的な荘厳さを誇ります。新春初詣の護摩祈祷に心身を清め、島崎藤村ゆかりの吉野温泉の鉄分を含んだにごり湯に浸かり、奈良の地鶏「大和肉鶏」の水炊きや吉野本葛鍋に舌鼓を打つ――大人の感性を揺さぶる静寂の冬旅をご案内します。
             </p>
@@ -81,7 +88,7 @@ export default function WinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉！大和肉鶏と本葛鍋名宿5選"} url={"https://croud-travel.pages.dev/winter-nara-yoshinoyama-kinpusenji-snow-temple-onsen-yamatotori-stay/"} />
+        <ShareButtons title={"世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉"} url={"https://croud-travel.pages.dev/winter-nara-yoshinoyama-kinpusenji-snow-temple-onsen-yamatotori-stay/"} />
       </div>
 
         {/* 魅力・おすすめ理由 */}
@@ -544,7 +551,7 @@ export default function WinterFeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉！大和肉鶏と本葛鍋名宿5選"} url={"https://croud-travel.pages.dev/winter-nara-yoshinoyama-kinpusenji-snow-temple-onsen-yamatotori-stay/"} />
+        <ShareButtons title={"世界遺産金峯山寺蔵王堂の新春初詣と雪の吉野山：2026-2027年冬の吉野温泉"} url={"https://croud-travel.pages.dev/winter-nara-yoshinoyama-kinpusenji-snow-temple-onsen-yamatotori-stay/"} />
       </div>
       </main>
     </>

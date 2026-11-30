@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き＆冬の子持ち鮎甘露煮を愛でる名宿5選',
-  description: '11月中旬から初冬の岐阜・長良川温泉は、夏の鵜飼の賑わいが去り、凛とした冬の澄んだ大気と歴史情緒が色濃く漂う大人の隠れ家へと姿を変えます。',
+  title: '【冬の岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き',
+  description: '11月中旬から初冬の岐阜・長良川温泉は、夏の鵜飼の賑わいが去り、凛とした冬の澄んだ大気と歴史情緒が色濃く漂う大人の隠れ家へと姿を変えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '長良川温泉 宿泊, 岐阜 旅館, 十八楼, ホテルパーク, 岐阜城 ライトアップ, 金華山 温泉, 飛騨牛 すき焼き, 子持ち鮎 甘露煮, 含鉄泉 赤湯, 11月 12月 岐阜旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gifu-nagaragawa-onsen-gihujo-hidagyu-ayu-stay/"
   },
   openGraph: {
-    title: '【11・12月岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き＆冬の子持ち鮎甘露煮を愛でる名宿5選',
-    description: '11月中旬から初冬の岐阜・長良川温泉は、夏の鵜飼の賑わいが去り、凛とした冬の澄んだ大気と歴史情緒が色濃く漂う大人の隠れ家へと姿を変えます。',
+    title: '【冬の岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き',
+    description: '11月中旬から初冬の岐阜・長良川温泉は、夏の鵜飼の賑わいが去り、凛とした冬の澄んだ大気と歴史情緒が色濃く漂う大人の隠れ家へと姿を変えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gifu-nagaragawa-onsen-gihujo-hidagyu-ayu-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -53,7 +53,7 @@ export default function GifuNagaragawaWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き＆冬の子持ち鮎甘露煮を愛でる名宿5選",
+        "headline": "【冬の岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き",
         "description": "11月中旬から初冬の岐阜・長良川温泉は、夏の鵜飼の賑わいが去り、凛とした冬の澄んだ大気と歴史情緒が色濃く漂う大人の隠れ家へと姿を変えます。金華山の山頂にそびえる名城「岐阜城」は、初冬の青空や夕茜を背景に孤高の美しさを放ち、川面には水鏡となってその雄姿を映し出します。長良川の河畔に湧く名湯は、鉄分を極めて豊富に含み、湧出直後は無色透明でありながら空気に触れることで鮮やかな赤褐色（黄金色）へと変化する奇跡の「含鉄泉（赤湯）」。塩分と鉄分が身体を芯からポカポカと温め、冷え性や疲労を優しく解きほぐします。そして冬の膳を彩るのは、きめ細やかなサシと芳醇な香りを誇る最高峰A5ランク「飛騨牛」のすき焼きや朴葉味噌焼き、秋から冬にかけて卵をたっぷりと抱えて旨味が最高潮に達する「冬の子持ち鮎」の炭火塩焼きやじっくり煮込んだ甘露煮。古い格子戸が連なる川原町のノスタルジックな散策とともに楽しむ厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -144,53 +144,7 @@ export default function GifuNagaragawaWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "長良川温泉の最大の特徴である「赤湯（含鉄泉）」の泉質と効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "長良川温泉は、単純鉄冷鉱泉（中性低張性冷鉱泉）に分類されます。地下深くから湧き出た直後は無色透明ですが、非常に多くの鉄分（Feイオン）と炭酸水素塩を含んでいるため、地上で空気に触れると酸化して鮮やかな赤褐色（黄金色）に濁るのが最大の特徴です。塩分と鉄分の相乗効果により保温力と血行促進効果が極めて高く、冷え性、神経痛、筋肉痛、疲労回復に優れた効果を発揮します。肌あたりが柔らかく、湯上がり後も温もりが長く続くため「温まりの湯」「美肌の湯」として親しまれています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の長良川温泉で味わえる「子持ち鮎」と「飛騨牛」の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "夏の鵜飼いシーズンが終わった秋から初冬にかけて、鮎は産卵のために川を下る「落ち鮎」となります。この時期の「子持ち鮎」は、腹いっぱいに卵を抱え、身と卵の旨味が凝縮しています。塩焼きにすると皮は香ばしく卵はプチプチとした独特の食感が楽しめ、甘露煮にすると骨まで柔らかく濃厚な旨味が口いっぱいに広がります。また、岐阜県が世界に誇るブランド黒毛和牛「飛騨牛」は、寒さが増す初冬に脂の乗りが最高潮となり、すき焼きや朴葉味噌焼きでいただく霜降り肉の芳醇な香りと甘みは格別です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の岐阜・長良川周辺の気候とおすすめの服装は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "岐阜市街地・長良川沿いは濃尾平野の北端に位置し、11月の平均気温は約10〜15℃、12月は約5〜10℃です。平野部であるため11月や12月上旬に積雪することは稀ですが、伊吹おろし（北西の季節風）が吹き抜けるため体感温度は低くなります。また、金華山頂の岐阜城を見学する際や川原町の散策、夜間の岐阜城ライトアップ観賞時には、厚手のコートやダウンジャケット、マフラーなどの防寒具をしっかり準備することをおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "長良川温泉街の古い町並み「川原町」の散策ポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "十八楼のすぐ目の前から延びる「川原町（かわらまち）」は、江戸時代から長良川の舟運で栄えた商人の町です。格子戸の古い町家が軒を連ね、伝統工芸「岐阜うちわ」や「岐阜和傘」、美濃和紙の雑貨店、古民家を改装したお洒落なカフェやベーカリーが点在しています。11月・12月は観光客の混雑が落ち着き、初冬の澄んだ空気の中でノスタルジックな石畳の路地散策をゆったりと楽しむことができます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名古屋・東京・大阪方面からのアクセスルートと所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR東海道新幹線で「名古屋駅」へアクセスし、JR東海道本線の快速・新快速に乗り換えて「岐阜駅」まで約20分。JR岐阜駅または名鉄岐阜駅のバスターミナルから、岐阜バス（長良橋方面行き）に乗車して約15〜20分「長良橋」または「鵜飼屋」バス停下車ですぐ温泉街に到着します。車の場合は、名神高速道路から東海北陸自動車道を経由し「岐阜各務原IC」から約20分。冬用タイヤの心配も基本的には不要で、大都市圏から最もアクセスしやすい温泉郷の一つです。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -330,6 +284,13 @@ export default function GifuNagaragawaWinterPage() {
             11月・12月 岐阜の冬温泉特集 ｜ 金華山麓・長良川温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯<br /> 最高峰A5飛騨牛すき焼き＆冬の子持ち鮎甘露煮名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             夏の鵜飼いが去り、凛とした静寂に包まれる長良川。鉄分豊富な黄金の濁り湯と、A5飛騨牛すき焼き、冬に旨味が凝縮する子持ち鮎を味わう厳選名宿5選。
           </p>
@@ -341,7 +302,7 @@ export default function GifuNagaragawaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き＆冬の子持ち鮎甘露煮を愛でる名宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-nagaragawa-onsen-gihujo-hidagyu-ayu-stay/"} />
+        <ShareButtons title={"【冬の岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gifu-nagaragawa-onsen-gihujo-hidagyu-ayu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -628,7 +589,17 @@ export default function GifuNagaragawaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き＆冬の子持ち鮎甘露煮を愛でる名宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-nagaragawa-onsen-gihujo-hidagyu-ayu-stay/"} />
+        <ShareButtons title={"【冬の岐阜・長良川温泉】金華山と岐阜城の初冬静寂・含鉄美肌の黄金赤湯と最高峰A5飛騨牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gifu-nagaragawa-onsen-gihujo-hidagyu-ayu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gifu-nagaragawa-onsen-gihujo-hidagyu-ayu-stay" />
 </div>

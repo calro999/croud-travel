@@ -133,6 +133,13 @@ export default function FeaturePage() {
             10月秋の北海道・紅葉温泉特集
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月上旬〜中旬！札幌定山渓＆豊平峡の紅葉】<br className="hidden sm:inline" />渓谷美と名湯に寛ぐおすすめ温泉旅館5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             札幌の中心部から車で約1時間。豊平川の清流が刻む渓谷が黄金と朱色に輝く定山渓温泉と、迫力の放流と岩肌を彩る豊平峡ダムの紅葉美。歴史ある名湯と北海道の秋の味覚に浸る旅。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "定山渓温泉・豊平峡ダムの紅葉の見頃時期はいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "例年10月上旬から色づき始め、10月中旬（10月10日〜20日前後）が見頃のピークとなります。豊平峡ダム周辺は標高が高いため定山渓温泉街よりも数日早く見頃を迎え、10月下旬には晩秋の落ち着いた風情へと移り変わります。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "豊平峡ダムへのアクセスや電気バスの利用方法は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "豊平峡ダムの入口駐車場からダム堤体までは環境保護のため一般車両の進入が禁止されています。駐車場からハイブリッド電気バス（有料・約5分）を利用するか、徒歩（約25分・トンネル経由）でアクセスします。紅葉ピーク時の週末は電気バス待ちの列ができるため、午前早めの到着がおすすめです。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "10月の定山渓の気温と散策に適した服装は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "10月の定山渓は日中の最高気温が12〜16℃、朝晩は5℃前後まで冷え込み、降霜や初雪が観測される年もあります。散策には滑りにくいスニーカー、厚手のニット、風を通さないウィンドブレーカーやダウンコート、首元を温めるストールを用意しましょう。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 定山渓温泉・豊平峡ダムの紅葉の見頃時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 例年10月上旬から色づき始め、10月中旬（10月10日〜20日前後）が見頃のピークとなります。豊平峡ダム周辺は標高が高いため定山渓温泉街よりも数日早く見頃を迎え、10月下旬には晩秋の落ち着いた風情へと移り変わります。"}}, {"@type": "Question", "name": "Q. 豊平峡ダムへのアクセスや電気バスの利用方法は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 豊平峡ダムの入口駐車場からダム堤体までは環境保護のため一般車両の進入が禁止されています。駐車場からハイブリッド電気バス（有料・約5分）を利用するか、徒歩（約25分・トンネル経由）でアクセスします。紅葉ピーク時の週末は電気バス待ちの列ができるため、午前早めの到着がおすすめです。"}}, {"@type": "Question", "name": "Q. 10月の定山渓の気温と散策に適した服装は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 10月の定山渓は日中の最高気温が12〜16℃、朝晩は5℃前後まで冷え込み、降霜や初雪が観測される年もあります。散策には滑りにくいスニーカー、厚手のニット、風を通さないウィンドブレーカーやダウンコート、首元を温めるストールを用意しましょう。"}}]
           }) }}
         />
         <script
@@ -384,7 +366,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月上旬〜中旬！札幌定山渓＆豊平峡の紅葉】渓谷美と名湯に寛ぐおすすめ温泉旅館5選"} url={"https://croud-travel.pages.dev/autumn-hokkaido-sapporo-jozankei-hoheikyo-momiji-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

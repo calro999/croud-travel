@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選',
-  description: '11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。',
+  title: '【冬の宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き',
+  description: '11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '鳴子温泉 宿泊, 鳴子温泉郷 11月 12月, 鳴子ホテル, 鳴子風雅, 湯元 吉祥, 旅館すがわら, 旅館大沼, 鳴子峡 冬景色, 鳴子こけし, 仙台牛 すき焼き, 鳴子 栗だんご',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選',
-    description: '11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。',
+    title: '【冬の宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き',
+    description: '11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,14 +28,14 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/106199/106199.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選",
+        alt: "【冬の宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き",
       }
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: "宮城鳴子温泉郷の冬湯治と雪見露天の冬旅・名湯美食ガイド！多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選",
-    description: "11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。日本に存在する11の泉質のうち実に9種類が集まる奇跡の温泉地で、乳白色・エメラルドグリーン・黒湯など多彩な源泉掛け流しの雪見風呂を堪能。手削りの鳴子こけしが並ぶノスタルジックな湯治街の散策、最高級A5ランク「仙台牛」のすき焼きや陶板焼き、名物栗だんごや奥羽の山里会席を満喫する厳選名宿5選を徹底解説。",
+    description: "11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。日本に存在する11の泉質のうち実に9種類が集まる奇跡の温泉地で、乳白色・エメラルドグリーン・黒湯など多彩な源泉掛け流しの雪見風呂を堪能。手削りの鳴子こけしが並ぶノスタルジックな湯治街の散策、極上A5ランク「仙台牛」のすき焼きや陶板焼き、名物栗だんごや奥羽の山里会席を満喫する厳選名宿5選を徹底解説。",
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/106199/106199.jpg'],
   }
 };
@@ -58,7 +58,7 @@ const faqList = [
     "a": "「鳴子こけし」は江戸時代末期から続く国の伝統的工芸品で、首を回すと「キュッキュッ」と愛らしい音が鳴るのが特徴です。温泉街にはこけし工人の工房が並び、絵付け体験も楽しめます。また、鳴子温泉の絶対的ご当地スイーツが「栗だんご」です。大きな栗を丸ごとモチモチの団子で包み、熱々のみたらし餡をたっぷりと絡めた冬にぴったりの名物で、出来立ての温かい甘みが旅の疲れを癒やしてくれます。"
   },
   {
-    "q": "最高級ブランド黒毛和牛『仙台牛』の特徴とランク基準は？",
+    "q": "極上ブランド黒毛和牛『仙台牛』の特徴とランク基準は？",
     "a": "「仙台牛」は、全国で唯一「肉質等級が最高のA5ランクまたはB5ランクのみ」しか呼称が許されない日本で最も厳しい基準を持つ超高級ブランド黒毛和牛です。宮城の清らかな水と良質なササニシキ・ひとめぼれの稲わらを食べて育ち、見事な霜降りと口の中でとろけるような甘い脂、芳醇な肉の香りが特徴です。冬の鳴子温泉の宿では、すき焼き、しゃぶしゃぶ、陶板ステーキなどでその至高の肉質を存分に味わえます。"
   }
 ];
@@ -70,8 +70,8 @@ export default function NarukoOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay#article",
-        "headline": "【11・12月宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選",
-        "description": "11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。日本に存在する11の泉質のうち実に9種類が集まる奇跡の温泉地で、乳白色・エメラルドグリーン・黒湯など多彩な源泉掛け流しの雪見風呂を堪能。手削りの鳴子こけしが並ぶノスタルジックな湯治街の散策、最高級A5ランク「仙台牛」のすき焼きや陶板焼き、名物栗だんごや奥羽の山里会席を満喫する厳選名宿5選を徹底解説。",
+        "headline": "【冬の宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き",
+        "description": "11月から12月にかけて鳴子峡に初雪が舞い、奥羽山脈の山懐に静寂が訪れるみちのく随一の名湯「鳴子温泉郷」。日本に存在する11の泉質のうち実に9種類が集まる奇跡の温泉地で、乳白色・エメラルドグリーン・黒湯など多彩な源泉掛け流しの雪見風呂を堪能。手削りの鳴子こけしが並ぶノスタルジックな湯治街の散策、極上A5ランク「仙台牛」のすき焼きや陶板焼き、名物栗だんごや奥羽の山里会席を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/106199/106199.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function NarukoOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "鳴子温泉郷にはどのような温泉地が含まれますか？泉質の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳴子温泉郷は、宮城県大崎市に位置する「鳴子温泉」「東鳴子温泉」「川渡（かわたび）温泉」「中山平（なかやまだいら）温泉」「鬼首（おにくべ）温泉」の5つの温泉地から構成されています。日本に存在する11種類の泉質のうち、なんと9種類が集まる世界でも極めて珍しい温泉郷です。乳白色の硫黄泉、うなぎのようにヌルヌルとする炭酸水素塩泉（美肌の湯）、エメラルドグリーンに輝く青湯、植物性成分を含む黒湯など、わずか数キロの範囲で全く異なる泉質を湯巡りできるのが最大の魅力です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鳴子温泉の11月・12月の気候や雪道運転の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳴子温泉郷は奥羽山脈の山懐に位置するため、11月に入ると朝晩の冷え込みが厳しくなり、11月中旬から下旬にかけて初雪が降ります。12月に入ると完全な積雪期となり、道路の凍結や圧雪路面が発生します。そのため、11月中旬以降にお車でお越しの際は必ずスタッドレスタイヤの装着が必要です。JR陸羽東線（奥の細道湯けむりライン）の鳴子温泉駅周辺は各宿へのアクセスが良く、雪道運転が不安な方は新幹線（古川駅乗り換え）と在来線でのアクセスが最も安全で快適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の『鳴子峡（なるこきょう）』の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳴子峡は深さ約100mのV字峡谷で、秋の紅葉スポットとして全国的に有名ですが、11月下旬から12月にかけての「初雪の鳴子峡」も水墨画のような息をのむ美しさを誇ります。断崖絶壁の奇岩や木々に純白の雪が降り積もり、鳴子峡レストハウス展望台や大深沢橋から眺める峡谷美は冬ならではの静寂と荘厳さを漂わせます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鳴子名物『鳴子こけし』と『栗だんご』について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「鳴子こけし」は江戸時代末期から続く国の伝統的工芸品で、首を回すと「キュッキュッ」と愛らしい音が鳴るのが特徴です。温泉街にはこけし工人の工房が並び、絵付け体験も楽しめます。また、鳴子温泉の絶対的ご当地スイーツが「栗だんご」です。大きな栗を丸ごとモチモチの団子で包み、熱々のみたらし餡をたっぷりと絡めた冬にぴったりの名物で、出来立ての温かい甘みが旅の疲れを癒やしてくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "最高級ブランド黒毛和牛『仙台牛』の特徴とランク基準は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「仙台牛」は、全国で唯一「肉質等級が最高のA5ランクまたはB5ランクのみ」しか呼称が許されない日本で最も厳しい基準を持つ超高級ブランド黒毛和牛です。宮城の清らかな水と良質なササニシキ・ひとめぼれの稲わらを食べて育ち、見事な霜降りと口の中でとろけるような甘い脂、芳醇な肉の香りが特徴です。冬の鳴子温泉の宿では、すき焼き、しゃぶしゃぶ、陶板ステーキなどでその至高の肉質を存分に味わえます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay#hotels",
         "itemListElement": [
@@ -195,7 +149,7 @@ export default function NarukoOnsenWinterPage() {
               highlights: [
                 "気温や天候でエメラルドグリーンから白濁へと色を変える奇跡の自家源泉「芭蕉の湯」",
                 "創業明治六年の伝統と高台からの眺望＆宮城の味覚を集めた豪華バイキング",
-                "最高級A5ランク仙台牛の牛鍋や三陸鮮魚・宮城米ひとめぼれの贅沢料理"
+                "極上A5ランク仙台牛の牛鍋や三陸鮮魚・宮城米ひとめぼれの贅沢料理"
               ]
             },
             {
@@ -210,7 +164,7 @@ export default function NarukoOnsenWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F9469%2F9469.html",
               story: "鳴子の温泉街を見下ろす高台に佇む、非日常の静寂と美食を愉しむ大人のための温泉隠れ宿「鳴子風雅（なるこふうが）」。大人の休日にふさわしい落ち着いた館内には、モダンなアートや暖炉が配されたラウンジがあり、ウェルカムドリンクを片手に優雅なひとときを過ごせます。開放的な内湯と風情ある貸切露天風呂では、柔らかな肌あたりの良質な源泉掛け流しを満喫。夕食は五感を刺激するライブキッチンで焼き上げられる仙台牛ステーキが主役を務めます。",
               roomTip: "和モダンベッドルームまたは温泉風呂付き特別室。落ち着いた間接照明と初冬の澄んだ静寂が広がり、カップルや一人旅の贅沢な時間に最適。",
-              gourmetTip: "オープンキッチンの鉄板でフランベされる最高級仙台牛ステーキを中心とした創作会席。宮城の契約農家から届く冬野菜や日本海の鮮魚がテーブルを華やかに彩ります。",
+              gourmetTip: "オープンキッチンの鉄板でフランベされる極上仙台牛ステーキを中心とした創作会席。宮城の契約農家から届く冬野菜や日本海の鮮魚がテーブルを華やかに彩ります。",
               highlights: [
                 "大人のための上質な隠れ家和モダン旅館＆ライブキッチンで焼き上げる仙台牛ステーキ",
                 "暖炉のある上質ラウンジと無料ドリンクサービス＆静謐な大人のプライベート空間",
@@ -301,6 +255,13 @@ export default function NarukoOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月宮城鳴子温泉郷の冬湯治と雪見露天】<br className="hidden sm:inline" />
             多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             国内11泉質のうち9種類が集うみちのく屈指の湯治郷。乳白色やエメラルドグリーンに輝く多彩な雪見風呂、手削りこけしの温もり、最高ランクA5仙台牛と熱々のみたらし栗だんごを堪能する冬の東北旅。
           </p>
@@ -311,7 +272,7 @@ export default function NarukoOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選"} url={"https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/"} />
+        <ShareButtons title={"【冬の宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き"} url={"https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -470,7 +431,7 @@ export default function NarukoOnsenWinterPage() {
             <span className="text-xs font-bold text-emerald-800 uppercase tracking-widest">Selected Luxury Inns</span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">【11・12月】鳴子温泉郷の冬湯治を極める厳選名宿5選</h2>
             <p className="text-sm text-slate-600">
-              楽天トラベルの最新宿泊データに基づき、源泉掛け流しの湯質、雪見露天風呂の情趣、最高級A5仙台牛会席、宿泊者レビュー評価で選び抜いた5軒。
+              楽天トラベルの最新宿泊データに基づき、源泉掛け流しの湯質、雪見露天風呂の情趣、極上A5仙台牛会席、宿泊者レビュー評価で選び抜いた5軒。
             </p>
           </div>
 
@@ -626,7 +587,7 @@ export default function NarukoOnsenWinterPage() {
                 1日目 18:00
               </div>
               <div className="text-xs sm:text-sm text-slate-700">
-                <strong className="text-slate-900 block mb-0.5">最高級A5仙台牛会席＆宮城の地酒熱燗</strong>
+                <strong className="text-slate-900 block mb-0.5">極上A5仙台牛会席＆宮城の地酒熱燗</strong>
                 夕食にA5仙台牛すき焼きや陶板ステーキを堪能。宮城が誇る地酒「一ノ蔵」の熱燗とともに、奥羽の山里の夜を静かに味わう。
               </div>
             </div>
@@ -728,14 +689,14 @@ export default function NarukoOnsenWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-emerald-200 transition">盛岡つなぎ温泉 小岩井イルミ銀河農場の夜と雪見露天の宿</h3>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-emerald-300 font-semibold block mb-1">山形・銀山温泉</span>
               <h3 className="text-sm font-bold group-hover:text-emerald-200 transition">銀山温泉 大正ロマンガス灯雪景色と尾花沢牛会席の宿</h3>
             </Link>
             <Link 
-              href="/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/"
+              href="/posts/176762/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-emerald-300 font-semibold block mb-1">福島・磐梯熱海温泉</span>
@@ -750,7 +711,17 @@ export default function NarukoOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き＆奥羽郷土会席の宿5選"} url={"https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/"} />
+        <ShareButtons title={"【冬の宮城鳴子温泉郷の冬湯治と雪見露天】多彩な源泉めぐりと初冬の鳴子峡・極上仙台牛すき焼き"} url={"https://croud-travel.pages.dev/winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-miyagi-naruko-onsen-yukimi-sendai-beef-stay" />
 </div>

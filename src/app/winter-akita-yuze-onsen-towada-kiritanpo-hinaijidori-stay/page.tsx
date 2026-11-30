@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名宿5選',
-  description: '11月から12月にかけて、十和田八幡平国立公園の南麓に位置する秋田県鹿角市（かづのし）は、澄み切った冷気とともに初雪を迎え。',
+  title: '【冬の秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名',
+  description: '11月から12月にかけて、十和田八幡平国立公園の南麓に位置する秋田県鹿角市（かづのし）は、澄み切った冷気とともに初雪を迎え。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '湯瀬温泉 旅館, 鹿角 温泉, 湯瀬ホテル, ホテル鹿角, 八幡平高原ホテル, 亀の井ホテル 秋田湯瀬, 岡部荘, 日本三大美人の湯, きりたんぽ鍋, 比内地鶏, 11月 12月 秋田温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay/"
   },
   openGraph: {
-    title: '【11・12月秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名宿5選',
-    description: '11月から12月にかけて、十和田八幡平国立公園の南麓に位置する秋田県鹿角市（かづのし）は、澄み切った冷気とともに初雪を迎え。',
+    title: '【冬の秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名',
+    description: '11月から12月にかけて、十和田八幡平国立公園の南麓に位置する秋田県鹿角市（かづのし）は、澄み切った冷気とともに初雪を迎え。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -174,7 +174,7 @@ export default function WinterAkitaYuzePage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名宿5選",
+        'headline': "【冬の秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名",
         'description': "11月から12月にかけて、十和田八幡平国立公園の南麓に位置する秋田県鹿角市（かづのし）は、澄み切った冷気とともに初雪を迎え、白銀の冬景色へと姿を変えます。清流・米代川の渓谷沿いに湧き出る「湯瀬温泉（ゆぜおんせん）」は、「川の瀬から湯が湧き出す」情景がその名の由来となった名湯で、和歌山県の龍神温泉、群馬県の川中島温泉とともに「日本三大美人の湯」のひとつに数えられます。pH9を超える高アルカリ性の単純温泉は、化粧水のようにトロリとした滑らかな肌触りが特徴で、湯から上がった瞬間に肌がツルツルになると称賛されます。初冬の冷え込みの中で米代川の雪見渓流露天風呂に浸かる心地よさは格別。夕食には発祥の地・鹿角ならではの「本場きりたんぽ鍋」が登場。収穫されたばかりの新米あきたこまちを香ばしく焼き、日本三大地鶏「比内地鶏」の濃厚なガラ出汁、香り高いセリや舞茸とともに煮込む熱々の一杯は、冬の東北旅の真骨頂です。希少なかづの牛や名酒とともに、初冬の秋田で温まる厳選名宿5選を詳しく紹介します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay/',
@@ -253,6 +253,13 @@ export default function WinterAkitaYuzePage() {
             <span className="block text-emerald-300 text-lg sm:text-2xl mt-3 font-normal">
               米代川雪渓谷の絶景露天風呂・新米あきたこまちと比内地鶏出汁の熱々鍋を味わう名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、十和田八幡平国立公園の南麓に位置する秋田県鹿角市（かづのし）は、澄み切った冷気とともに初雪を迎え、白銀の冬景色へと姿を変えます。清流・米代川の渓谷沿いに湧き出る「湯瀬温泉（ゆぜおんせん）」は、「川の瀬から湯が湧き出す」情景がその名の由来となった名湯で、和歌山県の龍神温泉、群馬県の川中島温泉とともに「日本三大美人の湯」のひとつに数えられます。pH9を超える高アルカリ性の単純温泉は、化粧水のようにトロリとした滑らかな肌触りが特徴で、湯から上がった瞬間に肌がツルツルになると称賛されます。初冬の冷え込みの中で米代川の雪見渓流露天風呂に浸かる心地よさは格別。夕食には発祥の地・鹿角ならではの「本場きりたんぽ鍋」が登場。収穫されたばかりの新米あきたこまちを香ばしく焼き、日本三大地鶏「比内地鶏」の濃厚なガラ出汁、香り高いセリや舞茸とともに煮込む熱々の一杯は、冬の東北旅の真骨頂です。希少なかづの牛や名酒とともに、初冬の秋田で温まる厳選名宿5選を詳しく紹介します。
@@ -275,7 +282,7 @@ export default function WinterAkitaYuzePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay/"} />
+        <ShareButtons title={"【冬の秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名"} url={"https://croud-travel.pages.dev/winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -545,7 +552,17 @@ export default function WinterAkitaYuzePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay/"} />
+        <ShareButtons title={"【冬の秋田・湯瀬温泉＆鹿角】日本三大美人の湯と米代川雪渓谷・本場きりたんぽ鍋と比内地鶏を味わう名"} url={"https://croud-travel.pages.dev/winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-akita-yuze-onsen-towada-kiritanpo-hinaijidori-stay" />
 </div>

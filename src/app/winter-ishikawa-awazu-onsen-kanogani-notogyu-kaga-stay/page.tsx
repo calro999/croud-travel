@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ＆香箱ガニと能登牛を味わう名宿5選',
+  title: '【冬の石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ',
   description: '11月上旬、日本海に冬の訪れを告げる青いタグ付きブランドズワイガニ「加能ガニ」と、濃厚な内子と外子を抱えたメスガニ「香箱ガニ」の漁が解禁されると。',
   keywords: '粟津温泉 旅館, 加賀温泉郷 宿泊, 粟津温泉 法師, のとや, 満天ノ 辻のや, 喜多八, 加能ガニ, 香箱ガニ, 能登牛, 11月 12月 石川温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay/"
   },
   openGraph: {
-    title: '【11・12月石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ＆香箱ガニと能登牛を味わう名宿5選',
+    title: '【冬の石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ',
     description: '11月上旬、日本海に冬の訪れを告げる青いタグ付きブランドズワイガニ「加能ガニ」と、濃厚な内子と外子を抱えたメスガニ「香箱ガニ」の漁が解禁されると。',
     url: 'https://croud-travel.pages.dev/winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay/',
     siteName: '旅宿クラウド',
@@ -174,7 +174,7 @@ export default function WinterIshikawaAwazuPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ＆香箱ガニと能登牛を味わう名宿5選",
+        'headline': "【冬の石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ",
         'description': "11月上旬、日本海に冬の訪れを告げる青いタグ付きブランドズワイガニ「加能ガニ」と、濃厚な内子と外子を抱えたメスガニ「香箱ガニ」の漁が解禁されると、石川県小松市・加賀温泉郷の古湯「粟津温泉（あわづおんせん）」は美食の熱気に包まれます。奈良時代、霊峰白山を開山した高僧・泰澄大師によって養老2年（718年）に開湯された粟津温泉は、1300年を超える歴史を誇り、温泉街のすべての宿がそれぞれ独自の自家堀り源泉を所有している全国的にも極めて稀有な名湯地です。純度100%の無色透明なナトリウム-硫酸塩・塩化物泉は、浸かれば肌がしっとりと潤い、身体の芯まで熱が染み渡る「温まりの湯」。夕食には解禁されたばかりのタグ付き加能ガニの花咲く洗い、香ばしい焼きガニ、甲羅味噌焼き、そして濃厚な内子を味わう香箱ガニの甲羅盛り、さらにきめ細やかな肉質の特選「能登牛」の網焼き。九谷焼や山中漆器の絢爛豪華な器とともに、初冬の北陸の贅を尽くす厳選名宿5選を詳しく紹介します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay/',
@@ -253,6 +253,13 @@ export default function WinterIshikawaAwazuPage() {
             <span className="block text-teal-300 text-lg sm:text-2xl mt-3 font-normal">
               全宿自家堀り源泉の純度100%硫酸塩泉・解禁加能ガニ＆香箱ガニと能登牛を味わう名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月上旬、日本海に冬の訪れを告げる青いタグ付きブランドズワイガニ「加能ガニ」と、濃厚な内子と外子を抱えたメスガニ「香箱ガニ」の漁が解禁されると、石川県小松市・加賀温泉郷の古湯「粟津温泉（あわづおんせん）」は美食の熱気に包まれます。奈良時代、霊峰白山を開山した高僧・泰澄大師によって養老2年（718年）に開湯された粟津温泉は、1300年を超える歴史を誇り、温泉街のすべての宿がそれぞれ独自の自家堀り源泉を所有している全国的にも極めて稀有な名湯地です。純度100%の無色透明なナトリウム-硫酸塩・塩化物泉は、浸かれば肌がしっとりと潤い、身体の芯まで熱が染み渡る「温まりの湯」。夕食には解禁されたばかりのタグ付き加能ガニの花咲く洗い、香ばしい焼きガニ、甲羅味噌焼き、そして濃厚な内子を味わう香箱ガニの甲羅盛り、さらにきめ細やかな肉質の特選「能登牛」の網焼き。九谷焼や山中漆器の絢爛豪華な器とともに、初冬の北陸の贅を尽くす厳選名宿5選を詳しく紹介します。
@@ -275,7 +282,7 @@ export default function WinterIshikawaAwazuPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ＆香箱ガニと能登牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay/"} />
+        <ShareButtons title={"【冬の石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ"} url={"https://croud-travel.pages.dev/winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -545,7 +552,17 @@ export default function WinterIshikawaAwazuPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ＆香箱ガニと能登牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay/"} />
+        <ShareButtons title={"【冬の石川・粟津温泉＆加賀温泉郷】開湯1300年の白山霊泉・解禁加能ガニ"} url={"https://croud-travel.pages.dev/winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ishikawa-awazu-onsen-kanogani-notogyu-kaga-stay" />
 </div>

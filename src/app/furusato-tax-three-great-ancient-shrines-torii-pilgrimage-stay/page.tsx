@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-ancient-shrines-torii-pilgrimage-stay/' },
   openGraph: {
     title: '日本三大弁財天＆開運金運・芸能上達の聖地巡礼と水辺の名宿×ふるさと納税厳選ガイド竹生島・江の島・厳島',
-    description: '水と美、財運と芸能の女神を祀る霊験あらたかな「日本三大弁財天」（滋賀琵琶湖・竹生島宝厳寺竹生島神社、神奈川湘南・江島神社、広島安芸・世界遺産厳島神社）。神秘的な島旅と水辺の絶景、門前町の歴史名旅館や美食リゾート。楽天ふるさと納税の宿泊割引クーポンを活用して、実質2,000円負担で巡る開運と癒やしのパワースポット宿泊ガイド。',
+    description: '水と美、財運と芸能の女神を祀る霊験あらたかな「日本三大弁財天」（滋賀琵琶湖・竹生島宝厳寺竹生島神社、神奈川湘南・江島神社、広島安芸・世界遺産厳島神社）。神秘的な島旅と水辺の絶景、門前町の歴史名旅館や美食リゾート。楽天ふるさと納税の宿泊割引クーポンを活用して、実質2,000円負担で巡る開運と癒やしのパ…',
     url: baseUrl + '/furusato-tax-three-great-ancient-shrines-torii-pilgrimage-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoRound62ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」へは、ＪＲ長浜駅より徒歩５分／北陸自動車道長浜ＩＣより約１０分 無料駐車場。最寄りの長浜駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」は『琵琶湖を眺め、新鮮な湖国の幸を活かした料理自慢。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」と「湘南・江の島の海と富士山を望む歴史の宿 岩本楼本館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」へは、ＪＲ長浜駅より徒歩５分／北陸自動車道長浜ＩＣより約１０分 無料駐車場。最寄りの長浜駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」は『琵琶湖を眺め、新鮮な湖国の幸を活かした料理自慢。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「びわ湖畔 おいしい湯の宿 長浜太閤温泉 浜湖月」と「湘南・江の島の海と富士山を望む歴史の宿 岩本楼本館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound62ArticlePage() {
             日本三大弁財天・水辺の聖地巡礼ステイ特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大弁財天＆開運金運・芸能上達の聖地巡礼と水辺の名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             インドの河神サラスヴァティーに起源を持ち、日本において水神・美・金運・福徳・芸能の神として篤く信仰されてきた「弁財天」。その最高峰に君臨するのが、いずれも水辺や離島に鎮座する「日本三大弁財天」です。琵琶湖に浮かぶ神の棲む島として国宝本堂やかわらけ投げで名高い滋賀・竹生島宝厳寺、湘南の海越しに霊峰富士を仰ぎ江の島弁財天として親しまれる神奈川・江島神社、そして海上に浮かぶ大鳥居と寝殿造り社殿が世界遺産に登録された安芸の宮島・厳島神社。水面を渡る清らかな風を受け、古刹・古社の神域に身を清めた後は、湖畔や海辺の名宿で滋味あふれる郷土会席と名湯に癒やされる贅沢。楽天ふるさと納税の宿泊クーポンを駆使して、強大な開運エネルギーと非日常の絶景に満たされるプレミアムな聖地巡礼の旅へ出かけましょう。
           </p>
@@ -211,7 +218,7 @@ export default function FurusatoRound62ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -393,7 +400,7 @@ export default function FurusatoRound62ArticlePage() {
     
 
               <li key="furusato-tax-three-great-torii-sacred-stay">
-                <Link href="/furusato-tax-three-great-torii-sacred-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                <Link href="/furusato-tax-three-great-torii-gates-sacred-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                   <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                   <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大鳥居＆神聖なる巨木の門（宮島・奈良・敦賀）</span>
                 </Link>
@@ -563,6 +570,16 @@ export default function FurusatoRound62ArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大弁財天＆開運金運・芸能上達の聖地巡礼と水辺の名宿×ふるさと納税厳選ガイド竹生島・江の島・厳島"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-ancient-shrines-torii-pilgrimage-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-ancient-shrines-torii-pilgrimage-stay" />
 </div>

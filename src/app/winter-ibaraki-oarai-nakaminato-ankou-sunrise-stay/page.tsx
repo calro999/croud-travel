@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」・那珂湊おさかな市場買い出し＆太平洋一望の大洗温泉宿5選',
-  description: '11月から1月、茨城県大洗・那珂湊は、太平洋の荒波打つ岩礁に立つ大洗磯前神社「神磯の鳥居」の初日の出と。',
+  title: '【冬の茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」',
+  description: '11月から1月、茨城県大洗・那珂湊は、太平洋の荒波打つ岩礁に立つ大洗磯前神社「神磯の鳥居」の初日の出と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '大洗 あんこう鍋, 神磯の鳥居 初日の出, 大洗磯前神社, 那珂湊おさかな市場, 大洗ホテル, 大洗パークホテル, 里海邸, 亀の井ホテル大洗, 大洗シーサイドホテル, 大洗温泉, どぶ汁, 11月 12月 1月 茨城旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ibaraki-oarai-nakaminato-ankou-sunrise-stay/"
   },
   openGraph: {
-    title: '【11・12・1月茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」・那珂湊おさかな市場買い出し＆太平洋一望の大洗温泉宿5選',
-    description: '11月から1月、茨城県大洗・那珂湊は、太平洋の荒波打つ岩礁に立つ大洗磯前神社「神磯の鳥居」の初日の出と。',
+    title: '【冬の茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」',
+    description: '11月から1月、茨城県大洗・那珂湊は、太平洋の荒波打つ岩礁に立つ大洗磯前神社「神磯の鳥居」の初日の出と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ibaraki-oarai-nakaminato-ankou-sunrise-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -284,6 +284,13 @@ export default function IbarakiOaraiNakaminatoWinterPage() {
             11月・12月・1月 冬の茨城・大洗初日の出＆本場あんこう鍋特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月茨城」大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」・那珂湊おさかな市場買い出し＆太平洋一望の大洗温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             太平洋の荒波が打ち寄せる岩礁に佇む聖地・大洗磯前神社「神磯の鳥居」。水平線から昇る真紅の初日の出と、冬に脂の乗りが最高潮を迎える東の魚王「あんこう鍋」。水を加えずあん肝の旨味だけで煮込む元祖「どぶ汁」の濃厚な滋味、那珂湊おさかな市場の活気あふれる年末年始買い出し。塩化物泉の大洗温泉で温まる至福の冬旅をお届けします。
           </p>
@@ -295,7 +302,7 @@ export default function IbarakiOaraiNakaminatoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」・那珂湊おさかな市場買い出し＆太平洋一望の大洗温泉宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-oarai-nakaminato-ankou-sunrise-stay/"} />
+        <ShareButtons title={"【冬の茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」"} url={"https://croud-travel.pages.dev/winter-ibaraki-oarai-nakaminato-ankou-sunrise-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -670,7 +677,17 @@ export default function IbarakiOaraiNakaminatoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」・那珂湊おさかな市場買い出し＆太平洋一望の大洗温泉宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-oarai-nakaminato-ankou-sunrise-stay/"} />
+        <ShareButtons title={"【冬の茨城】大洗磯前神社「神磯の鳥居」初日の出と冬の極上「大洗あんこう鍋（どぶ汁）」"} url={"https://croud-travel.pages.dev/winter-ibaraki-oarai-nakaminato-ankou-sunrise-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ibaraki-oarai-nakaminato-ankou-sunrise-stay" />
 </div>

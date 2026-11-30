@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚会席の宿5選',
+  title: '【冬の越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚',
   description: '東京から新幹線で最速約70分、川端康成の小説『雪国』の舞台として名高い新潟・越後湯沢温泉。11月の収穫期を祝う日本一の南魚沼産コシヒカリ新米。',
   keywords: '越後湯沢 宿泊 11月 12月, 越後湯沢 温泉 旅館, 南魚沼 コシヒカリ 新米 温泉, 越後湯沢 ぽんしゅ館 地酒, 越後湯沢 雪景色 露天風呂, 越後もち豚 温泉 宿, 越後湯沢 冬 モデルコース',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay/",
   },
   openGraph: {
-    title: '【11・12月越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚会席の宿5選',
+    title: '【冬の越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚',
     description: '東京から新幹線で最速約70分、川端康成の小説『雪国』の舞台として名高い新潟・越後湯沢温泉。11月の収穫期を祝う日本一の南魚沼産コシヒカリ新米。',
     url: 'https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/40019/40019.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚会席の宿5選",
+        alt: "【冬の越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function YuzawaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay#article",
-        "headline": "【11・12月越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚会席の宿5選",
+        "headline": "【冬の越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚",
         "description": "東京から新幹線で最速約70分、川端康成の小説『雪国』の舞台として名高い新潟・越後湯沢温泉。11月の収穫期を祝う日本一の南魚沼産コシヒカリ新米と新酒の季節、12月に入ると始まる息をのむ白銀の雪国世界。越後地酒の利き酒や名物日本酒風呂、越後もち豚しゃぶしゃぶに舌鼓を打つ極上の初冬温泉旅ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/40019/40019.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -68,46 +68,8 @@ export default function YuzawaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "越後湯沢の11月・12月の雪の降り始めと積雪量は？新幹線の運行状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "越後湯沢では、例年11月中旬〜下旬に谷川連峰や周囲の山々に初冠雪を観測し、12月上旬〜中旬にかけて温泉街でも本格的な降雪と積雪が始まります。12月下旬の年末には街中でも50cm〜1m以上の積雪となる豪雪地帯です。しかし上越新幹線は日本屈指の強力なスプリンクラー消雪設備と高架構造を備えているため、豪雪時でもほとんど遅延や運休がなく極めて安定して運行されます。お車の場合は関越自動車道で冬用タイヤ規制やチェーン規制が頻繁にかかるため、スタッドレスタイヤの装着が必須となります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "越後湯沢駅の「ぽんしゅ館」とはどんな施設ですか？楽しみ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "越後湯沢駅構内（改札外のがんぎ通り）にある新潟の食と酒のテーマパークです。名物の『利き酒番所』では、受付で500円を支払うとお猪口と専用メダル5枚が渡され、壁一面に並ぶ新潟県内全90蔵以上・100種類以上の地酒自販機から好きな銘柄を選んでテイスティングできます。塩や味噌の無料おつまみコーナーもあり味比べが楽しめます。さらに日本酒を贅沢にブレンドした名物『酒風呂 湯の沢』や、南魚沼産コシヒカリ1合を使った巨大な『爆弾おにぎり』も大人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南魚沼産コシヒカリの「新米」はいつから宿で食べられますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南魚沼産コシヒカリの収穫は例年9月下旬〜10月上旬に行われ、10月中旬以降から各旅館の夕食・朝食に新米として登場します。11月から12月にかけては、ツヤ、粘り、甘みが最も際立つ新米のまさにゴールデンシーズンです。ふっくら炊き上げた土鍋ご飯や釜飯で味わう新米の美味しさは感動的で、お米本来の深い旨味を堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "越後湯沢で味わうべき冬の地元名物グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日本一のブランド米『南魚沼産コシヒカリ新米』、きめ細やかで脂の甘い新潟銘柄豚『越後もち豚』のしゃぶしゃぶや角煮、布海苔（つなぎの海藻）を使った喉越しの良い『へぎそば』、日本海の冬の王様『のどぐろ』の塩焼き、新潟の郷土汁『のっぺ汁』や『から汁』が代表的です。各旅館ではこれらを組み合わせた贅沢な会席料理が提供されます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function YuzawaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月越後湯沢温泉の雪国情緒と地酒巡り】<br className="hidden sm:inline" />
             川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             「国境の長いトンネルを抜けると雪国であった」。東京から新幹線で最速約70分。谷川連峰を越えた先に広がる純白の白銀世界。日本一の南魚沼産コシヒカリ新米の甘み、ぽんしゅ館の地酒呑み比べ、柔らかな湯が芯まで温める至福の冬旅へ。
           </p>
@@ -279,7 +248,7 @@ export default function YuzawaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚会席の宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay/"} />
+        <ShareButtons title={"【冬の越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚"} url={"https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -651,7 +620,17 @@ export default function YuzawaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚会席の宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay/"} />
+        <ShareButtons title={"【冬の越後湯沢温泉の雪国情緒と地酒巡り】川端康成ゆかりの名湯・南魚沼産コシヒカリ新米と越後もち豚"} url={"https://croud-travel.pages.dev/winter-niigata-echigo-yuzawa-snow-sake-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-niigata-echigo-yuzawa-snow-sake-stay" />
 </div>

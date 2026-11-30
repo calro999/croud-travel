@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税厳選ガイド鬼怒川あさや・別府杉乃井・登別グランド',
+  title: '豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税',
   description: 'カニ・黒毛和牛ステーキ・握り寿司・旬スイーツが食べ放題！全国のバイキングランキングで常に頂点に君臨する名門ホテルを厳選。和洋中100種超の料理と空中庭園露天風呂を誇る日光鬼怒川「あさや」、別府湾を一望する棚湯と圧巻のワールドダイニング「別府温泉 杉乃井ホテル」、',
   keywords: ["豪華ディナービュッフェ", "2026年最新", "鬼怒川あさや", "別府杉乃井", "登別グランド", "温泉宿", "宿泊予約"],
   alternates: { canonical: baseUrl + '/furusato-tax-luxury-buffet-gourmet-resort-stay/' },
   openGraph: {
-    title: '豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税厳選ガイド鬼怒川あさや・別府杉乃井・登別グランド',
-    description: 'カニ・黒毛和牛ステーキ・握り寿司・旬スイーツが食べ放題！全国のバイキングランキングで常に頂点に君臨する名門ホテルを厳選。和洋中100種超の料理と空中庭園露天風呂を誇る日光鬼怒川「あさや」、別府湾を一望する棚湯と圧巻のワールドダイニング「別府温泉 杉乃井ホテル」、北海道の海の幸と庭園露天風呂を満喫する「登別グランドホテル」。家族旅行やグループ旅に最高の美食エンタメ温泉を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税',
+    description: 'カニ・黒毛和牛ステーキ・握り寿司・旬スイーツが食べ放題！全国のバイキングランキングで常に頂点に君臨する名門ホテルを厳選。和洋中100種超の料理と空中庭園露天風呂を誇る日光鬼怒川「あさや」、別府湾を一望する棚湯と圧巻のワールドダイニング「別府温泉 杉乃井ホテル」、北海道の海の幸と庭園露天風呂を満喫する…',
     url: baseUrl + '/furusato-tax-luxury-buffet-gourmet-resort-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoLuxuryBuffetGourmetStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「鬼怒川温泉 あさや」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「鬼怒川温泉 あさや」へは、東武浅草駅より特急で約2時間。最寄りの鬼怒川温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「鬼怒川温泉 あさや」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「鬼怒川温泉 あさや」は『それぞれの旅行スタイルに合せて選べる部屋と食事。新しい温泉リゾートの提案です。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「鬼怒川温泉 あさや」と「別府温泉 杉乃井ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「鬼怒川温泉 あさや」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鬼怒川温泉 あさや」へは、東武浅草駅より特急で約2時間。最寄りの鬼怒川温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「鬼怒川温泉 あさや」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鬼怒川温泉 あさや」は『それぞれの旅行スタイルに合せて選べる部屋と食事。新しい温泉リゾートの提案です。 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鬼怒川温泉 あさや」と「別府温泉 杉乃井ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoLuxuryBuffetGourmetStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             豪華バイキング＆ディナービュッフェ名門宿特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税厳選ガイド鬼怒川あさや・別府杉乃井・登別グランド</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             旅行の醍醐味といえば何と言っても美味しい食事。しかし、家族や仲間で好みが分かれたり、決まった献立の会席料理だと子どもが食べきれなかったりすることも。そんな悩みを一瞬で解決し、大人から子どもまで全員が満面の笑顔になれるのが「圧倒的なクオリティを誇る豪華ディナービュッフェ宿」です。職人が目の前で握る新鮮なお寿司、シェフがフランベして焼き上げる熱々の黒毛和牛ステーキ、サクサクの揚げたて天ぷら、そして季節のタルトやジェラートが並ぶ華やかなデザートコーナー――出来たての美味しさを五感で楽しむライブキッチンは、まさに食のエンターテインメント。全国バイキング宿ランキングで殿堂入りを果たす日光鬼怒川の老舗「あさや」、別府湾のパノラマ絶景風呂「棚湯」と巨大リゾート空間を擁する大分・別府の「杉乃井ホテル」、そして鬼の棲む名湯・登別温泉で北海道産食材尽くしのバイキングを誇る「登別グランドホテル」。家族みんなで泊まる大型リゾートは宿泊費がかさみがちですが、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を活用すれば、実質自己負担2,000円で驚くほどお得に予約できます。お腹も心も満たされる、夢の美食バイキング温泉旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoLuxuryBuffetGourmetStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税厳選ガイド鬼怒川あさや・別府杉乃井・登別グランド"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-buffet-gourmet-resort-stay/"} />
+        <ShareButtons title={"豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-buffet-gourmet-resort-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoLuxuryBuffetGourmetStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -451,7 +458,7 @@ export default function FurusatoLuxuryBuffetGourmetStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税厳選ガイド鬼怒川あさや・別府杉乃井・登別グランド」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -580,7 +587,17 @@ export default function FurusatoLuxuryBuffetGourmetStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税厳選ガイド鬼怒川あさや・別府杉乃井・登別グランド"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-buffet-gourmet-resort-stay/"} />
+        <ShareButtons title={"豪華ディナービュッフェ＆出来たてライブキッチン極上温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-buffet-gourmet-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-luxury-buffet-gourmet-resort-stay" />
 </div>

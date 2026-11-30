@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と日本海初冬の極上のどぐろ・しまね和牛に心奪われる名宿5選',
+  title: '【冬の島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と',
   description: '11月中旬から初冬の島根・石見地方に位置する温泉津温泉（ゆのつおんせん）と有福温泉（ありふくおんせん）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '温泉津温泉 宿泊, 有福温泉 旅館, 薬師湯 オール5, 輝雲荘, のがわや旅館, ますや 温泉津, のどぐろ 塩焼き, しまね和牛, 石見銀山 温泉宿, 11月 12月 島根旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shimane-yunotsu-onsen-iwamiginzan-nodoguro-wagyu-stay/"
   },
   openGraph: {
-    title: '【11・12月島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と日本海初冬の極上のどぐろ・しまね和牛に心奪われる名宿5選',
+    title: '【冬の島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と',
     description: '11月中旬から初冬の島根・石見地方に位置する温泉津温泉（ゆのつおんせん）と有福温泉（ありふくおんせん）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-shimane-yunotsu-onsen-iwamiginzan-nodoguro-wagyu-stay/',
     siteName: '旅宿クラウド',
@@ -53,7 +53,7 @@ export default function ShimaneYunotsuWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と日本海初冬の極上のどぐろ・しまね和牛に心奪われる名宿5選",
+        "headline": "【冬の島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と",
         "description": "11月中旬から初冬の島根・石見地方に位置する温泉津温泉（ゆのつおんせん）と有福温泉（ありふくおんせん）は、日本海からの心地よい潮風と静かな初冬の空気が古い石畳の坂道を包み込み、まるで時が止まったかのような深い歴史旅情を漂わせます。世界遺産「石見銀山遺跡とその文化的景観」の一部として、温泉街として日本で唯一、国の「重要伝統的建造物群保存地区」に選定されている温泉津。大正から昭和初期の木造旅館が軒を連ねる街並みに湧く外湯「薬師湯」は、日本温泉協会の審査で最高評価「オール5」を獲得した奇跡の自然湧出源泉。地下から直接湧き出る超濃厚な含土類強食塩泉は、黄褐色に濁り、身体の芯まで驚異的な温もりを行き渡らせます。そして初冬の食卓を彩るのは、冬の日本海の荒波にもまれて脂の乗りが最高潮に達する白身のトロ「のどぐろ（赤むつ）」の一本丸ごと塩焼きや煮付け、11月に解禁を迎える山陰の「松葉ガニ」、そして内閣総理大臣賞を受賞した最高峰「しまね和牛」の極上すき焼き会席。本物の名湯力と歴史の静寂に抱かれる厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -144,53 +144,7 @@ export default function ShimaneYunotsuWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "温泉津温泉の「薬師湯」が日本温泉協会で最高評価「オール5」を獲得した理由とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "温泉津温泉のシンボル「薬師湯」は、日本温泉協会の天然温泉審査において、全国でもごく僅かしかない「全項目オール5（自然湧出、源泉温度、湧出量、泉質、利用形態など最高評価）」を獲得した名湯です。地下から湧き出たばかりの超濃厚なナトリウム・塩化物・炭酸水素塩温泉が、一切の加水・加温・循環ろ過を行わずに湯船に直接掛け流されています。湯船には何層にも重なる湯の花の結晶（析出物）が付着しており、身体の芯まで驚異的な温もりを行き渡らせることから「万病に効く奇跡の霊泉」と称えられています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "温泉津温泉が「世界遺産」と「重要伝統的建造物群保存地区」に選定されている理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "温泉津は、戦国時代から江戸時代にかけて栄えた世界遺産「石見銀山」で採掘された銀を積み出す重要な積出港（港町）として栄えました。同時に、銀山で働く鉱夫や商人たちが湯治に訪れた宿場町でもあり、山と海に挟まれた狭い谷あいに、大正から昭和初期の木造町家や旅館、赤瓦の家々が今もほぼ完全な形で残されています。温泉街として国の「重要伝統的建造物群保存地区」に選定されているのは全国で温泉津だけであり、当時の風情をそのまま体感できる極めて貴重な文化遺産です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の島根・石見地方で味わうべき「のどぐろ」と「しまね和牛」の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「白身のトロ」と称される最高級魚「のどぐろ（アカムツ）」は、日本海の荒波にもまれる11月・12月に最も上質な脂をたっぷりと蓄えます。皮目を強火でサッと炙った一本塩焼きは、箸を入れた瞬間に透明な脂がジュワッと溢れ出し、甘辛い煮付けでは身がふっくらととろけます。また「しまね和牛」は、全国和牛能力共進会で最高賞を受賞した実績を誇る黒毛和牛で、オレイン酸を豊富に含み、脂の口溶けが良く胃もたれしない芳醇な旨味が特徴です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の温泉津・石見エリアの気候と雪や道路の状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "温泉津や有福温泉は日本海沿岸部に位置し、11月の平均気温は約11〜15℃、12月は約6〜10℃です。11月中に雪が積もることは稀ですが、日本海からの北風（季節風）や時折の時雨（しぐれ）があるため、体感温度は低くなります。12月中旬以降は寒波の襲来によって一時的な積雪や朝晩の路面凍結が発生することがあるため、12月に車で訪れる場合はスタッドレスタイヤの装着が推奨されます。防風性のある暖かいコートやマフラーをご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "広島・出雲縁結び空港・萩方面からのアクセスルートは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "出雲縁結び空港からはレンタカーで山陰自動車道を経由し約70〜80分。またはJR出雲市駅からJR山陰本線特急で「大田市駅」または「温泉津駅」まで約40〜50分です。広島方面からは、中国自動車道〜浜田自動車道を経由して江津・温泉津まで車で約2時間と、中国地方の南北縦断ルートも整備されています。世界遺産の石見銀山（大森銀山地区）へは温泉津から車で約20〜25分でアクセスできます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -204,7 +158,7 @@ export default function ShimaneYunotsuWinterPage() {
   },
   {
     "q": "初冬の島根・石見地方で味わうべき「のどぐろ」と「しまね和牛」の特徴は？",
-    "a": "「白身のトロ」と称される最高級魚「のどぐろ（アカムツ）」は、日本海の荒波にもまれる11月・12月に最も上質な脂をたっぷりと蓄えます。皮目を強火でサッと炙った一本塩焼きは、箸を入れた瞬間に透明な脂がジュワッと溢れ出し、甘辛い煮付けでは身がふっくらととろけます。また「しまね和牛」は、全国和牛能力共進会で最高賞を受賞した実績を誇る黒毛和牛で、オレイン酸を豊富に含み、脂の口溶けが良く胃もたれしない芳醇な旨味が特徴です。"
+    "a": "「白身のトロ」と称される極上魚「のどぐろ（アカムツ）」は、日本海の荒波にもまれる11月・12月に最も上質な脂をたっぷりと蓄えます。皮目を強火でサッと炙った一本塩焼きは、箸を入れた瞬間に透明な脂がジュワッと溢れ出し、甘辛い煮付けでは身がふっくらととろけます。また「しまね和牛」は、全国和牛能力共進会で最高賞を受賞した実績を誇る黒毛和牛で、オレイン酸を豊富に含み、脂の口溶けが良く胃もたれしない芳醇な旨味が特徴です。"
   },
   {
     "q": "11月・12月の温泉津・石見エリアの気候と雪や道路の状況は？",
@@ -330,6 +284,13 @@ export default function ShimaneYunotsuWinterPage() {
             11月・12月 山陰の冬温泉特集 ｜ 世界遺産石見銀山・温泉津温泉＆有福温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">世界遺産石見銀山の港町・薬師湯オール5自噴赤湯<br /> 日本海初冬の極上のどぐろ＆しまね和牛名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             全国唯一の重伝建温泉街。奇跡の自然湧出源泉「薬師湯」の超濃厚掛け流し赤湯と、脂の乗った極上のどぐろ、しまね和牛に心奪われる厳選名宿5選。
           </p>
@@ -341,7 +302,7 @@ export default function ShimaneYunotsuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と日本海初冬の極上のどぐろ・しまね和牛に心奪われる名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-yunotsu-onsen-iwamiginzan-nodoguro-wagyu-stay/"} />
+        <ShareButtons title={"【冬の島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と"} url={"https://croud-travel.pages.dev/winter-shimane-yunotsu-onsen-iwamiginzan-nodoguro-wagyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -628,7 +589,17 @@ export default function ShimaneYunotsuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と日本海初冬の極上のどぐろ・しまね和牛に心奪われる名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-yunotsu-onsen-iwamiginzan-nodoguro-wagyu-stay/"} />
+        <ShareButtons title={"【冬の島根・温泉津温泉＆有福温泉】世界遺産石見銀山の港町・開湯1300年薬師湯の奇跡の自噴赤湯と"} url={"https://croud-travel.pages.dev/winter-shimane-yunotsu-onsen-iwamiginzan-nodoguro-wagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shimane-yunotsu-onsen-iwamiginzan-nodoguro-wagyu-stay" />
 </div>

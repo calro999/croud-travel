@@ -169,6 +169,13 @@ export default function OsakaDepartureDaytripBusTourPage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight leading-tight md:leading-[1.2] text-white">「大阪・梅田・難波発 日帰りバスツアーおすすめ」 <br /> <span className="text-rose-300">カニ食べ放題・有馬温泉・天橋立・淡路島</span> <span className="text-rose-100">の人気プラン比較</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-rose-100/90 text-sm md:text-base max-w-3xl leading-relaxed pt-2">
             大阪（梅田・難波）から出発する日帰りバスツアーを完全ナビゲート。日本海冬の味覚・カニ尽くし食べ放題から、有馬温泉の金泉・銀泉巡り＆神戸牛ランチ、鳴門海峡の渦潮クルーズまで、関西人が本気で選ぶコスパ最強プランの料金・見どころを徹底解説。
@@ -199,7 +206,7 @@ export default function OsakaDepartureDaytripBusTourPage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「カニ食べ放題・有馬温泉・天橋立・淡路島の人気プラン比較」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"大阪・梅田・難波発 日帰りバスツアーおすすめ：カニ食べ放題・有馬温泉・天橋立・淡路島の人気プラン比較エリアでは、「城崎温泉　医食同源の宿　かに庵」（楽天評価★4.28・クチコミ116件、所在地：兵庫県豊岡市城崎町湯島690）をはじめとする宿を拠点にし、最寄り駅（主要駅）やアクセス条件（ＪＲ　城崎温泉駅より徒歩にて約７分。　大阪方面より中国道～舞鶴道～北近畿豊岡自動車道～但馬空港ＩＣ下車　約30分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「料亭旅館　ほてるＩＳＡＧＯ神戸」は1名あたり¥7,920〜）や駐車場条件（契約駐車場有り(受け入れ15〜18時、翌10時まで）　有料1,650円　　要予約）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「カニ食べ放題・有馬温泉・天橋立・淡路島の人気プラン比較」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 大阪・梅田・難波発 日帰りバスツアーおすすめ：カニ食べ放題・有馬温泉・天橋立・淡路島の人気プラン比較では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* 🌟 Official Banner Section */}
         <section className="bg-gradient-to-r from-rose-700 via-rose-600 to-red-700 rounded-3xl p-6 md:p-8 text-white shadow-xl shadow-rose-900/15 flex flex-col items-center justify-between gap-6 border border-rose-400/30">
@@ -376,7 +383,7 @@ export default function OsakaDepartureDaytripBusTourPage() {
                           {hotel.hotelName}
                         </div>
                       )}
-                      {hotel.hotelMinCharge > 0 && (
+                      ,{hotel.hotelMinCharge > 0 && (
                         <span className="absolute bottom-2 right-2 text-[10px] font-black bg-rose-950/90 text-rose-300 px-2 py-0.5 rounded shadow">
                           ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                         </span>
@@ -552,6 +559,16 @@ export default function OsakaDepartureDaytripBusTourPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"大阪・梅田・難波発 日帰りバスツアーおすすめ：カニ食べ放題・有馬温泉・天橋立・淡路島の人気プラン比較"} url={"https://croud-travel.pages.dev/osaka-departure-daytrip-bus-tour-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="osaka-departure-daytrip-bus-tour-guide" />
 </div>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛＆霜降り馬刺し会席の宿5選',
-  description: '11月から12月にかけて熊本県北部・山鹿市の山あいに隠れる「平山温泉」は、冷涼な初冬の大気の中に立ち上る乳白色の湯けむりと。',
+  title: '【冬の熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛',
+  description: '11月から12月にかけて熊本県北部・山鹿市の山あいに隠れる「平山温泉」は、冷涼な初冬の大気の中に立ち上る乳白色の湯けむりと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '平山温泉 宿泊, 平山温泉 11月 12月, ほたるの長屋 平山温泉, 一木一草 平山, 善屋 平山温泉, 奥山鹿温泉旅館, 上田屋 平山, 肥後あか牛 宿, 熊本 馬刺し 温泉, pH9.7 美肌 硫黄泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/"
   },
   openGraph: {
-    title: '【11・12月熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛＆霜降り馬刺し会席の宿5選',
-    description: '11月から12月にかけて熊本県北部・山鹿市の山あいに隠れる「平山温泉」は、冷涼な初冬の大気の中に立ち上る乳白色の湯けむりと。',
+    title: '【冬の熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛',
+    description: '11月から12月にかけて熊本県北部・山鹿市の山あいに隠れる「平山温泉」は、冷涼な初冬の大気の中に立ち上る乳白色の湯けむりと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function HirayamaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/"
         },
-        "headline": "【11・12月熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛＆霜降り馬刺し会席の宿5選",
+        "headline": "【冬の熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛",
         "description": "11月から12月にかけて熊本県北部・山鹿市の山あいに隠れる「平山温泉」は、冷涼な初冬の大気の中に立ち上る乳白色の湯けむりと、風にそよぐ緑鮮やかな竹林のコントラストが息をのむ静寂の秘湯郷。平安末期に皮膚病を治したと伝わり、戦国武将・加藤清正公が重い汗疹を癒やしたと伝えられる名湯は、pH9.7を誇る強アルカリ性単純硫黄泉。まるで美容液に浸かっているかのような驚異的なトロトロ・ヌルヌルとした湯ざわりは全国の温泉愛好家を圧倒します。全室離れや客室露天を備えた大人の隠れ宿で、ジューシーな赤身が旨い肥後あか牛の溶岩焼きや極上本場馬刺しを味わう厳選宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/52134/52134.jpg",
         "datePublished": "2026-10-25T07:00:00+09:00",
@@ -110,54 +110,7 @@ export default function HirayamaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "平山温泉の11月・12月の気候や気温はどうですか？雪は降りますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "九州・熊本県北部に位置する平山温泉ですが、山あいの谷あいに位置するため初冬は放射冷却によって朝晩の冷え込みが厳しくなります。11月上旬から中旬は最高気温が16〜19℃、最低気温は7〜10℃前後で、日中は柔らかな日差しと紅葉の残り香を楽しめます。11月下旬から12月に入ると最高気温が10〜14℃、朝晩は2〜5℃まで下がり、山鹿の山肌には霜が降ります。平野部であるため本格的な積雪や路面凍結は稀ですが、冷え込んだ朝晩や山間部の峠道を通る際は念のため凍結にご注意ください。散策や露天風呂の湯上がりに備え、厚手のセーターやダウンジャケット、マフラーをご用意いただくのが安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "平山温泉の泉質の特徴と「トロトロ・ヌルヌル」とする理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "平山温泉の泉質は「アルカリ性単純硫黄温泉」。湧出温度は40〜48℃前後の適温で、pH値が9.7〜10.0に達する極めて強いアルカリ性を誇ります。この強アルカリ性が肌表面の古い角質や皮脂汚れを優しく石鹸のように乳化させて洗い流す「天然のピーリング効果（クレンジング作用）」をもたらします。さらに、温泉水中に含まれる微細な硫黄成分と豊富なメタケイ酸が肌に吸い付くようなトロトロ・ヌルヌルとした独特の感触を生み出します。浴後は古い角質がオフされて肌がツルツルになり、潤いがギュッと閉じ込められるため、「奇跡の美肌湯」「化粧水の湯」として全国の温泉通から絶賛されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "加藤清正公と平山温泉の歴史的な伝説とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "平山温泉の歴史は古く、平安時代末期、この地に原因不明の悪病（皮膚病）が流行した際、阿蘇大明神に祈願したところ「この地の泥水を開湯せよ」との神託があり、湧き出た温泉に浸かった人々がたちまち完治したのが始まりと伝えられます。さらに戦国時代、熊本城を築城した名将・加藤清正公が重い汗疹（あせも・皮膚病）に悩まされた際、平山温泉の評判を聞きつけて山あいの湯に浸かったところ、見事に治癒したという伝説が残されています。以来、熊本藩の武士や庶民の湯治場として大切に守り継がれ、今日まで「湯治と美肌の聖地」として栄えています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "福岡・熊本市内からのアクセス方法とおすすめの交通手段は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "福岡方面（博多）からも熊本市内からもアクセスが極めてスムーズです。車を利用する場合、九州自動車道・南関ICまたは菊水ICより県道を経由して約15分で温泉街に到着します。福岡ICから約1時間、熊本市内中心部からは約50分です。公共交通機関をご利用の場合は、JR九州新幹線・新玉名駅からタクシーで約25分、またはJR鹿児島本線・玉名駅や熊本駅から路線バスで山鹿バスセンターへ向かい、そこからタクシーで約10分です。熊本空港（阿蘇くまもと空港）からはレンタカーで約50分。阿蘇や黒川温泉との周遊ドライブの拠点としても非常に便利です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "平山温泉で味わえる「肥後あか牛」と「熊本馬刺し」の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "熊本の冬の二大美食といえば「肥後あか牛」と「特選馬刺し」です。阿蘇の大草原で放牧されて育つ褐毛和種（あか牛）は、無駄な脂肪分が少なく、和牛本来の赤身の濃厚な旨味とアミノ酸が凝縮しているのが特徴。熱々の溶岩プレートや陶板でさっと焼き上げると、驚くほど柔らかくジューシーな肉汁が溢れます。また、熊本名物の馬刺しは、美しい霜降りが細かく入った特上ロースやタテガミ（コウネ）を甘口の特製醤油と生姜・おろしニンニクで味わいます。口の中でサラリと溶ける脂の甘みと赤身のコクは、熊本の地酒や米焼酎との相性も抜群です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -248,12 +201,12 @@ export default function HirayamaOnsenWinterFeature() {
               special: "九州山鹿の奥座敷と言われる平山。2018年4月、8棟の露天付き離れが完成。名湯をお部屋で…",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F138054%2F138054.html",
               story: "平山温泉の静かな高台に位置し、全客室が離れ形式で内湯と露天風呂の両方を備えた極上のプライベート空間を提供する「平山温泉 上田屋（うえだや）」。すべての客室が贅を尽くした意匠で仕立てられ、日常の喧騒から完全に隔離された静寂が約束されています。客室専用の露天風呂には、一切の妥協なく新鮮な源泉がそのまま注がれ、湯船から溢れ出る温泉の贅沢さに息をのみます。夕食は厳選された肥後あか牛の極上サーロインステーキを中心とする本格懐石。特別な記念日や夫婦の大切な旅行にこれ以上ない至高のひとときを演出します。",
-              roomTip: "専用内湯と庭園露天風呂を備えた数寄屋造りの離れ特別室。最高級の調度品に囲まれ、プライベート温泉三昧に浸る究極のステイ。",
+              roomTip: "専用内湯と庭園露天風呂を備えた数寄屋造りの離れ特別室。極上の調度品に囲まれ、プライベート温泉三昧に浸る究極のステイ。",
               gourmetTip: "「極上肥後あか牛サーロイン懐石」。きめ細かな赤身の深い旨味を堪能するあか牛ステーキと、天草の天然魚介、山鹿産新米の贅沢な饗宴。",
               highlights: [
                 "全室離れ・内湯と庭園露天風呂を完備した最高峰ラグジュアリー＆完全なプライベート空間",
                 "極上肥後あか牛サーロインステーキと天草天然魚介の会席ディナー＆記念日を彩る至高のステイ",
-                "最高級の調度品としつらえ＆大切な人と誰にも邪魔されず過ごす究極の癒やし旅"
+                "極上の調度品としつらえ＆大切な人と誰にも邪魔されず過ごす究極の癒やし旅"
               ]
             }
   ];
@@ -283,13 +236,20 @@ export default function HirayamaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月熊本・平山温泉】<br className="hidden sm:inline" />
             竹林秘湯と極上トロトロ硫黄泉・肥後あか牛＆特選馬刺しの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             加藤清正公が愛したpH9.7超の奇跡の美容液温泉。初冬の竹林に囲まれた全室離れの大人の隠れ宿で、ジューシーな肥後あか牛と本場極上馬刺しに舌鼓を打つ至高の湯治旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛＆霜降り馬刺し会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/"} />
+        <ShareButtons title={"【冬の熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛"} url={"https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -376,7 +336,7 @@ export default function HirayamaOnsenWinterFeature() {
               火の国・熊本の冬の味覚の真髄は、素材そのものが持つ圧倒的な生命力と豊かな旨味にあります。その筆頭が「肥後あか牛（褐毛和種）」です。阿蘇の大草原で良質な牧草を食んで育ったあか牛は、赤身の比率が高く、タウリンやカルニチンなどの健康成分が豊富。熱した阿蘇の溶岩プレートで表面を香ばしく焼き上げると、噛むごとに濃厚な和牛のコクと甘い肉汁が溢れ出し、重たさを感じさせない軽やかな後味が魅力です。
             </p>
             <p>
-              そして熊本を訪れたなら絶対に外せないのが「本場特選馬刺し」です。鮮やかな桜色に細かいサシが走る極上ロースやバラ肉、希少なタテガミを、すりおろした生姜やニンニクとともに甘口の熊本醤油で味わえば、口内の体温でとろけるような至高の美味が広がります。さらに山鹿特産の「山鹿和栗」を使ったデザートや、菊池川流域の清らかな水で育った減農薬米、冬の地場野菜をふんだんに取り入れた郷土会席は、心も舌も贅沢に満たしてくれます。
+              そして熊本を訪れたなら見逃せないのが「本場特選馬刺し」です。鮮やかな桜色に細かいサシが走る極上ロースやバラ肉、希少なタテガミを、すりおろした生姜やニンニクとともに甘口の熊本醤油で味わえば、口内の体温でとろけるような至高の美味が広がります。さらに山鹿特産の「山鹿和栗」を使ったデザートや、菊池川流域の清らかな水で育った減農薬米、冬の地場野菜をふんだんに取り入れた郷土会席は、心も舌も贅沢に満たしてくれます。
             </p>
           </div>
         </section>
@@ -616,7 +576,17 @@ export default function HirayamaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛＆霜降り馬刺し会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/"} />
+        <ShareButtons title={"【冬の熊本・平山温泉の竹林秘湯と極上トロトロ美肌硫黄泉】加藤清正の霊泉伝説・特選肥後あか牛"} url={"https://croud-travel.pages.dev/winter-kumamoto-hirayama-onsen-sulfur-bihada-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kumamoto-hirayama-onsen-sulfur-bihada-stay" />
 </div>

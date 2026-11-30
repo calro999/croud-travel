@@ -143,6 +143,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 天然ミネラル泥パック×極上美肌泥湯
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「天然クレイで全身つるつる美肌（泥パック泥湯＆源泉掛け流し泥温泉宿5選）」天然クレイで全身つるつる美肌！泥パック泥湯＆源泉掛け流し泥温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             地中深くから湧き出るミネラルたっぷりの天然泥（クレイ）。全身に塗って乾かす天然泥パックと、濃厚なグレーの泥湯温泉で湯上がりは驚くほどのすべすべ素肌に。自然の恵みで心身をまるごとデトックスする極上スパステイ。
           </p>
@@ -155,7 +162,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「泥湯温泉 奥山旅館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「泥湯温泉 奥山旅館」へは、JR奥羽本線湯沢駅下車、車で50分。最寄りの湯沢駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「泥湯温泉 奥山旅館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「泥湯温泉 奥山旅館」は『手つかずの自然という贅沢が当館のおもてなし。3種の源泉からかけ流しの泥湯温泉が自慢、秘境の。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「泥湯温泉 奥山旅館」と「どろ湯の旅籠さくらさくら温泉 霧島神宮温泉郷」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「泥湯温泉 奥山旅館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「泥湯温泉 奥山旅館」へは、JR奥羽本線湯沢駅下車、車で50分。最寄りの湯沢駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「泥湯温泉 奥山旅館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「泥湯温泉 奥山旅館」は『手つかずの自然という贅沢が当館のおもてなし。3種の源泉からかけ流しの泥湯温泉が自慢、秘境の湯宿です。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「泥湯温泉 奥山旅館」と「どろ湯の旅籠さくらさくら温泉 霧島神宮温泉郷」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2"><Award className="w-6 h-6 text-amber-600" />
@@ -637,6 +644,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"天然クレイで全身つるつる美肌！泥パック泥湯＆源泉掛け流し泥温泉宿5選"} url={"https://croud-travel.pages.dev/luxury-private-onsen-with-mud-bath-spa/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 天然クレイで全身つるつる美肌の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="luxury-private-onsen-with-mud-bath-spa" />
 </div>

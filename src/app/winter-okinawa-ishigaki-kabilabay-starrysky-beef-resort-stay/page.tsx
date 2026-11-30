@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉＆旬の冬アーサを堪能する南国リゾート名宿5選',
-  description: '11月から1月、本州の真冬の寒さを逃れて平均気温20度前後の穏やかな暖かさに包まれる八重山諸島の玄関口・石垣島。',
+  title: '【冬の沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉',
+  description: '11月から1月、本州の真冬の寒さを逃れて平均気温20度前後の穏やかな暖かさに包まれる八重山諸島の玄関口・石垣島。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '石垣島 冬 旅行, 石垣島 南十字星, 川平湾 グラスボート, ANAインターコンチネンタル石垣リゾート, フサキビーチリゾート, グランヴィリオリゾート石垣島, アートホテル石垣島, 石垣シーサイドホテル, 石垣牛 焼肉, アーサ汁, 星空保護区, 11月 12月 1月 沖縄旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-okinawa-ishigaki-kabilabay-starrysky-beef-resort-stay/"
   },
   openGraph: {
-    title: '【11・12・1月沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉＆旬の冬アーサを堪能する南国リゾート名宿5選',
-    description: '11月から1月、本州の真冬の寒さを逃れて平均気温20度前後の穏やかな暖かさに包まれる八重山諸島の玄関口・石垣島。',
+    title: '【冬の沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉',
+    description: '11月から1月、本州の真冬の寒さを逃れて平均気温20度前後の穏やかな暖かさに包まれる八重山諸島の玄関口・石垣島。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-okinawa-ishigaki-kabilabay-starrysky-beef-resort-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -150,12 +150,12 @@ export default function OkinawaIshigakiKabilabayWinterPage() {
               access: "石垣空港からお車で約20分, 空港バスで約25分（ホテル前下車）",
               special: "豊かな自然と文化が根付いた島で、心の琴線に触れる出会いと発見に満ちた、ラグジュアリーリゾート",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1973%2F1973.html",
-              story: "マエサトビーチを目の前に抱く約9万坪の広大な敷地に、南国リゾートの優雅さを極めた日本屈指のラグジュアリーホテル「ＡＮＡインターコンチネンタル石垣リゾート」。通年利用できる温水インドアプールやタラソスパを完備し、本州が真冬の寒さに凍える11月〜1月でも快適なリゾートライフを満喫できます。夜には敷地内のプライベートガーデンから星空保護区の満天の星や、澄んだ冬空に輝く星座を鑑賞。館内には多彩な名レストランが揃い、目の前の鉄板で熟練のシェフが焼き上げる最高級A5ランク「石垣牛」のステーキディナーや、沖縄近海産の高級魚・三大高級魚アカマチを盛り込んだ琉球創作フレンチなど、極上のグルメ体験が贅沢な冬の休日を彩ります。",
+              story: "マエサトビーチを目の前に抱く約9万坪の広大な敷地に、南国リゾートの優雅さを極めた日本屈指のラグジュアリーホテル「ＡＮＡインターコンチネンタル石垣リゾート」。通年利用できる温水インドアプールやタラソスパを完備し、本州が真冬の寒さに凍える11月〜1月でも快適なリゾートライフを満喫できます。夜には敷地内のプライベートガーデンから星空保護区の満天の星や、澄んだ冬空に輝く星座を鑑賞。館内には多彩な名レストランが揃い、目の前の鉄板で熟練のシェフが焼き上げる極上A5ランク「石垣牛」のステーキディナーや、沖縄近海産の高級魚・三大高級魚アカマチを盛り込んだ琉球創作フレンチなど、極上のグルメ体験が贅沢な冬の休日を彩ります。",
               roomTip: "クラブインターコンチネンタル客室。専用ラウンジでのアフタヌーンティーやイブニングカクテルサービスが付いた最高峰の寛ぎを享受できます。",
               gourmetTip: "「鉄板焼 プレミアム石垣牛コース」。きめ細やかなサシが入った石垣牛サーロインとフィレの食べ比べや、島野菜のグリルを五感で堪能できます。",
               highlights: [
                 "約9万坪の広大な敷地・温水インドアプールとクラブラウンジ付き最高峰ラグジュアリー",
-                "熟練シェフが鉄板で焼き上げる最高級A5ランク石垣牛ステーキと琉球創作フレンチ",
+                "熟練シェフが鉄板で焼き上げる極上A5ランク石垣牛ステーキと琉球創作フレンチ",
                 "冬でも気温20度の快適避寒ステイ・タラソスパや多彩なアクティビティが充実"
               ]
             },
@@ -284,6 +284,13 @@ export default function OkinawaIshigakiKabilabayWinterPage() {
             11月・12月・1月 冬の沖縄・石垣島南十字星＆川平湾エメラルドブルー特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月沖縄」冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉＆旬の冬アーサを堪能する南国リゾート名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             真冬の寒さを忘れる平均気温20度の快適な南国パラダイス・八重山諸島。世界が認めた「星空保護区」の澄んだ夜空には12月から日本国内で唯一「南十字星」が水平線上に姿を現し、ミシュラン三ツ星の名勝「川平湾」は冬の陽光に輝くエメラルドグリーンの絶景を湛えます。冬に旬を迎える香り高い新海苔「アーサ」の島料理と、世界に誇る黒毛和牛「石垣牛」の極上炭火焼肉。島時間に身を委ね、心身を解き放つ極上の避寒リゾート旅へご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function OkinawaIshigakiKabilabayWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉＆旬の冬アーサを堪能する南国リゾート名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-ishigaki-kabilabay-starrysky-beef-resort-stay/"} />
+        <ShareButtons title={"【冬の沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉"} url={"https://croud-travel.pages.dev/winter-okinawa-ishigaki-kabilabay-starrysky-beef-resort-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -675,7 +682,17 @@ export default function OkinawaIshigakiKabilabayWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉＆旬の冬アーサを堪能する南国リゾート名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-ishigaki-kabilabay-starrysky-beef-resort-stay/"} />
+        <ShareButtons title={"【冬の沖縄】冬の石垣島・星空保護区の南十字星と川平湾エメラルドブルー・極上石垣牛焼肉"} url={"https://croud-travel.pages.dev/winter-okinawa-ishigaki-kabilabay-starrysky-beef-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-okinawa-ishigaki-kabilabay-starrysky-beef-resort-stay" />
 </div>

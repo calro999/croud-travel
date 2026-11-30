@@ -7,14 +7,14 @@ import ShareButtons from '@/app/components/ShareButtons';
 
 export const metadata: Metadata = {
   title: '完全プライベートな一棟貸切！天然温泉掛け流し＆客室専用サウナ付き極上ヴィラ',
-  description: '白馬・那須・淡路島・宮古島など誰にも邪魔されない完全プライベートな一棟貸し高級ヴィラ。専用の源泉掛け流し風呂と本格プライベートサウナ完備。',
+  description: '白馬・那須・淡路島・宮古島など誰にも邪魔されない完全プライベートな一棟貸し高級ヴィラ。専用の源泉掛け流し風呂と本格プライベートサウナ完備。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: ["客室専用サウナ付き極上ヴィラ", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/private-onsen-sauna-charter-luxury-villa/",
   },
   openGraph: {
     title: '完全プライベートな一棟貸切！天然温泉掛け流し＆客室専用サウナ付き極上ヴィラ',
-    description: '白馬・那須・淡路島・宮古島など誰にも邪魔されない完全プライベートな一棟貸し高級ヴィラ。専用の源泉掛け流し風呂と本格プライベートサウナ完備。',
+    description: '白馬・那須・淡路島・宮古島など誰にも邪魔されない完全プライベートな一棟貸し高級ヴィラ。専用の源泉掛け流し風呂と本格プライベートサウナ完備。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/private-onsen-sauna-charter-luxury-villa/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -45,29 +45,7 @@ export default function Page() {
     "mainEntityOfPage": "https://croud-travel.pages.dev/private-onsen-sauna-charter-luxury-villa/"
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "一棟貸切・プライベートヴィラの旅行でおすすめの予約時期やタイミングは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "人気の週末や見頃シーズンは満室になりやすいため、2〜3ヶ月前からの予約が安心です。楽天トラベルの『5と0のつく日セール』や『ふるさと納税宿泊クーポン』を活用すると最もお得に予約いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天トラベルのポイント還元やクーポンは予約後にも使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "楽天トラベルの『あとからクーポン適用』対象施設であれば、予約完了後でも条件を満たすクーポンを適用して割引を受けることができます。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
   {
     "hotelNo": 187107,
@@ -107,11 +85,6 @@ export default function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-
       {/* パンくず */}
       <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center flex-wrap gap-2">
         <Link href="/" className="hover:text-teal-800 transition">ホーム</Link>
@@ -131,6 +104,13 @@ export default function Page() {
             <span className="text-[10px] text-slate-400 font-bold">2026年最新版</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-black font-journal-serif text-emerald-950 leading-tight">完全プライベートな一棟貸切！天然温泉掛け流し＆客室専用サウナ付き極上ヴィラ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium pt-2">
             グループや家族、大切な仲間だけで広々とした邸宅を贅沢に独占できる一棟貸しヴィラ。24時間好きな時に楽しめる専用の天然温泉と、セルフロウリュができる本格サウナ、広大なテラスでのBBQ。誰にも気兼ねすることなく、最高峰のプライベートな時間をお過ごしいただけます。
           </p>
@@ -443,6 +423,16 @@ export default function Page() {
             title="完全プライベートな一棟貸切！天然温泉掛け流し＆客室専用サウナ付き極上ヴィラ"
             url="https://croud-travel.pages.dev/private-onsen-sauna-charter-luxury-villa/"
           />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 完全プライベートな一棟貸切の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="private-onsen-sauna-charter-luxury-villa" />
 </div>

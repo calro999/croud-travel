@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-sea-caves-mystery-stay/" },
-  title: '日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税厳選ガイド堂ヶ島・芥屋の大門・七ツ釜',
+  title: '日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税',
   description: '荒波と大自然の彫刻が織りなす神秘の海食洞窟！西伊豆「堂ヶ島天窓洞」天然記念物の青の洞窟と堂ヶ島温泉ホテル、福岡糸島「芥屋の大門」日本最大の玄武岩柱状節理洞門とグローカルホテル糸島、佐賀唐津「屋形石の七ツ釜」玄界灘の激浪が穿った七つの洞窟と唐津シーサイドホテル。',
   keywords: '日本三大海食洞・秘境ジオ特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税厳選ガイド堂ヶ島・芥屋の大門・七ツ釜',
-    description: '荒波と大自然の彫刻が織りなす神秘の海食洞窟！西伊豆「堂ヶ島天窓洞」天然記念物の青の洞窟と堂ヶ島温泉ホテル、福岡糸島「芥屋の大門」日本最大の玄武岩柱状節理洞門とグローカルホテル糸島、佐賀唐津「屋形石の七ツ釜」玄界灘の激浪が穿った七つの洞窟と唐津シーサイドホテル。日本三大海食洞の神秘と海の幸を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税',
+    description: '荒波と大自然の彫刻が織りなす神秘の海食洞窟！西伊豆「堂ヶ島天窓洞」天然記念物の青の洞窟と堂ヶ島温泉ホテル、福岡糸島「芥屋の大門」日本最大の玄武岩柱状節理洞門とグローカルホテル糸島、佐賀唐津「屋形石の七ツ釜」玄界灘の激浪が穿った七つの洞窟と唐津シーサイドホテル。日本三大海食洞の神秘と海の幸を楽天ふるさ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-sea-caves-mystery-stay/',
     siteName: 'トラベルポータル',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大海食洞・秘境ジオ特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大海食洞＆青の洞窟・波濤の造形美宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             何万年もの歳月にわたり打ち寄せた怒濤が岩肌を削り、神秘的なドームやトンネルを穿った「日本三大海食洞」――遊覧船で洞窟内に入ると天井が丸く抜け光が射し込む青の洞窟として世界的にも名高い静岡西伊豆の「堂ヶ島天窓洞」、玄武岩の六角柱が見事に整列した日本最大の柱状節理海食洞であり国の天然記念物にも指定されている福岡糸島の「芥屋の大門（けやのおおと）」、そして玄界灘の荒波によって深く彫り込まれた七つの洞門が並び遊覧船「イカ丸」での洞窟潜入クルーズがスリリングな佐賀唐津の「屋形石の七ツ釜」。海食洞の神秘に息をのんだ後は、伊豆の金目鯛や玄界灘の活イカ、極上のオーシャンビュー温泉露天風呂で心身を解きほぐす特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -164,14 +171,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税厳選ガイド堂ヶ島・芥屋の大門・七ツ釜"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sea-caves-mystery-stay/"} />
+        <ShareButtons title={"日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sea-caves-mystery-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」へは、JR特急踊り子号で伊豆急下田駅下車 路線バスで約60分。最寄りの修善寺駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」は『東海バスフリーきっぷまたは西伊豆特急・快速バスの乗車券をご提示で2500円キャッシュバック。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」と「グローカルホテル糸島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」へは、JR特急踊り子号で伊豆急下田駅下車 路線バスで約60分。最寄りの修善寺駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」は『東海バスフリーきっぷまたは西伊豆特急・快速バスの乗車券をご提示で2500円キャッシュバック♪ 荷物を解き、落ち着いた室内でまず一息つく。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「堂ヶ島唯一の自家源泉掛流宿 堂ヶ島温泉ホテル」と「グローカルホテル糸島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -480,7 +487,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">いわき湯本温泉ひとり旅・三函の名湯おこもり：日本三古湯・毎分5トン自噴硫黄泉・常磐もの海鮮！フラガール温泉郷厳選3宿</span>
             </a>
-            <a href="/furusato-tax-three-great-valley-train-views-scenic-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-three-great-train-views-scenic-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三大渓谷鉄道＆嵯峨野トロッコ・大井川SL・只見線の絶景鉄道旅と名湯宿×ふるさと納税厳選ガイド京都・静岡・福島</span>
             </a>
@@ -528,11 +535,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税厳選ガイド堂ヶ島・芥屋の大門・七ツ釜"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sea-caves-mystery-stay/"} />
+        <ShareButtons title={"日本三大海食洞＆波濤が穿った奇跡の洞門・神秘の青の洞窟と絶景海宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sea-caves-mystery-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -585,6 +592,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-sea-caves-mystery-stay" />
 </div>
   );

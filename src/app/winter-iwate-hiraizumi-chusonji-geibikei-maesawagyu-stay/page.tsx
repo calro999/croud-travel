@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛を味わう名宿5選',
+  title: '【冬の岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛',
   description: '11月下旬から1月、岩手県南部の平泉と一関は、静寂と白銀の神秘に包まれます。奥州藤原氏が築いた世界遺産「中尊寺」での魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '平泉 中尊寺 金色堂 冬, 猊鼻渓 こたつ舟 雪見, 前沢牛 すき焼き 宿, 平泉 温泉 ホテル, しづか亭, 山桜 桃の湯, ベリーノホテル一関, 亀の井ホテル 一関, 平泉ホテル武蔵坊, 11月 12月 1月 岩手 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛を味わう名宿5選',
+    title: '【冬の岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛',
     description: '11月下旬から1月、岩手県南部の平泉と一関は、静寂と白銀の神秘に包まれます。奥州藤原氏が築いた世界遺産「中尊寺」での魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/',
     type: 'article',
@@ -74,7 +74,7 @@ export default function IwateHiraizumiGeibikeiPage() {
               access: "東北新幹線一関駅から車で5分。東北道一関ICまで車で10分。国道4号線沿い",
               special: "岩手県を代表するイタリア調ラグジュアリーホテル米国シモンズ社製のベットが旅の疲れを開放いたします。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F5965%2F5965.html",
-              story: "一関市街の国道4号沿いに位置し、イタリア調の上品な調度品とクラシカルな気品が漂う「ベリーノ ホテル一関」。米国シモンズ社製ベッドを全室に配した客室は広々としており、旅の疲れを極上の眠りで癒やしてくれます。館内レストランでは、地元一関・平泉の誇るブランド豚「白金豚（プラチナポーク）」や最高級「前沢牛」をメインとした本格ディナーを提供。和食・洋食それぞれのシェフが腕を振るう冬のコース料理は、舌の肥えた旅人からも絶賛されています。猊鼻渓や平泉へのアクセスも抜群です。",
+              story: "一関市街の国道4号沿いに位置し、イタリア調の上品な調度品とクラシカルな気品が漂う「ベリーノ ホテル一関」。米国シモンズ社製ベッドを全室に配した客室は広々としており、旅の疲れを極上の眠りで癒やしてくれます。館内レストランでは、地元一関・平泉の誇るブランド豚「白金豚（プラチナポーク）」や極上「前沢牛」をメインとした本格ディナーを提供。和食・洋食それぞれのシェフが腕を振るう冬のコース料理は、舌の肥えた旅人からも絶賛されています。猊鼻渓や平泉へのアクセスも抜群です。",
               roomTip: "エグゼクティブツインルーム。ヨーロッパ調のインテリアとゆとりあるリビングスペースで、冬の記念日旅や大人の夫婦旅に最適。",
               gourmetTip: "「前沢牛＆白金豚の贅沢ディナーコース」。きめ細やかな前沢牛のローストとジューシーな白金豚のソテー、地元野菜の温製オードブル。",
               highlights: [
@@ -138,7 +138,7 @@ export default function IwateHiraizumiGeibikeiPage() {
   },
   {
     "q": "東京や仙台から平泉・一関へのアクセス方法は？冬道運転の注意点は？",
-    "a": "鉄道利用の場合、東北新幹線で東京駅から一ノ関駅まで「はやぶさ」で約1時間50分〜2時間、仙台駅からは約30分と非常にスピーディです。一ノ関駅からはJR東北本線で平泉駅まで約8分、猊鼻渓へは大船渡線で猊鼻渓駅まで約30分でアクセスできます。車の場合は東北自動車道・一関ICまたは平泉前沢ICを利用しますが、12月〜1月は路面凍結や積雪があるため、スタッドレスタイヤの装着が絶対に不可欠です。"
+    "a": "鉄道利用の場合、東北新幹線で東京駅から一ノ関駅まで「はやぶさ」で約1時間50分〜2時間、仙台駅からは約30分と非常にスピーディです。一ノ関駅からはJR東北本線で平泉駅まで約8分、猊鼻渓へは大船渡線で猊鼻渓駅まで約30分でアクセスできます。車の場合は東北自動車道・一関ICまたは平泉前沢ICを利用しますが、12月〜1月は路面凍結や積雪があるため、スタッドレスタイヤの装着がぜひ不可欠です。"
   },
   {
     "q": "平泉・一関周辺で冬に立ち寄りたい名所やご当地グルメは？",
@@ -149,7 +149,7 @@ export default function IwateHiraizumiGeibikeiPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛を味わう名宿5選",
+    name: "【冬の岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛",
     description: "11月下旬から1月、岩手県南部の平泉と一関は、静寂と白銀の神秘に包まれます。奥州藤原氏が築いた世界遺産「中尊寺」では、老杉の並木道「月見坂」に雪が降り積もり、国宝「金色堂」が黄金の神々しさを一層際立たせます。日本百景の名勝「猊鼻渓（げいびけい）」では、12月から冬の名物「雪見こたつ舟」が運航。切り立つ百尺の断崖絶壁に舞い散る雪を眺めながら、ぽかぽかのこたつで味わう熱々の木流し鍋と船頭の「猊鼻追分」。厳冬の美味「前沢牛」のすき焼きや天然温泉に癒やされる厳選名宿5選を徹底解説します。",
     url: 'https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/',
     breadcrumb: {
@@ -199,7 +199,7 @@ export default function IwateHiraizumiGeibikeiPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛を味わう名宿5選",
+    "headline": "【冬の岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛",
     "description": "11月下旬から1月、岩手県南部の平泉と一関は、静寂と白銀の神秘に包まれます。奥州藤原氏が築いた世界遺産「中尊寺」では、老杉の並木道「月見坂」に雪が降り積もり、国宝「金色堂」が黄金の神々しさを一層際立たせます。日本百景の名勝「猊鼻渓（げいびけい）」では、12月から冬の名物「雪見こたつ舟」が運航。切り立つ百尺の断崖絶壁に舞い散る雪を眺めながら、ぽかぽかのこたつで味わう熱々の木流し鍋と船頭の「猊鼻追分」。厳冬の美味「前沢牛」のすき焼きや天然温泉に癒やされる厳選名宿5選を徹底解説します。",
     "url": "https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/",
     "publisher": {
@@ -213,7 +213,7 @@ export default function IwateHiraizumiGeibikeiPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛を味わう名宿5選", "item": "https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛", "item": "https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/" }
     ]
   };
 
@@ -240,6 +240,13 @@ export default function IwateHiraizumiGeibikeiPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">白銀の月見坂に輝く金色堂と水墨画の峡谷美<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-300 to-yellow-200"> 世界遺産・平泉中尊寺雪景色＆猊鼻渓「雪見こたつ舟」と極上前沢牛の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             奥州藤原氏が理想とした極楽浄土の都・平泉。老杉に白雪が降り積もる静寂の「月見坂」と、黄金の輝きを放つ国宝「金色堂」。日本百景・猊鼻渓の百尺断崖に舞う雪を、温かなこたつと名物「木流し鍋」で愛でる冬限定の舟下り。そして冷えた身体を温める名湯と、最高峰ブランド「前沢牛」の極上すき焼きに満たされる至高の冬旅をご案内します。
@@ -259,7 +266,7 @@ export default function IwateHiraizumiGeibikeiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/"} />
+        <ShareButtons title={"【冬の岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛"} url={"https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -615,7 +622,7 @@ export default function IwateHiraizumiGeibikeiPage() {
             </Link>
 
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/" 
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/" 
               className="p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-xs transition-all group block"
             >
               <span className="text-amber-700 font-bold text-xs block mb-1">山形・銀山温泉</span>
@@ -635,7 +642,17 @@ export default function IwateHiraizumiGeibikeiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/"} />
+        <ShareButtons title={"【冬の岩手】世界遺産・平泉中尊寺金色堂の白銀月見坂＆日本百景・猊鼻渓「雪見こたつ舟」と極上前沢牛"} url={"https://croud-travel.pages.dev/winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-hiraizumi-chusonji-geibikei-maesawagyu-stay" />
 </div>

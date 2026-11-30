@@ -133,6 +133,13 @@ export default function FeaturePage() {
             秋の高原リゾート特集・那須岳紅葉と名湯
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">「秋の那須岳紅葉＆高原ステイ！那須高原」<br className="hidden sm:inline" />茶臼岳ロープウェイと名湯・隠れ家リゾート宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             ロープウェイで一気に空中散歩！活火山・茶臼岳の荒々しい岩肌と燃えるような赤と黄金色の紅葉コントラスト。御用邸の歴史を受け継ぐ名門旅館から森の別邸まで、今すぐ予約したい名宿をご案内。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "那須岳（茶臼岳）の紅葉見頃時期とロープウェイの利用方法は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "茶臼岳山頂付近（姥ヶ平や峰の茶屋周辺）は例年9月下旬〜10月上旬から色づき始め、10月中旬が見頃のピークとなります。山麓の那須高原温泉郷は10月中旬〜11月上旬にかけて見頃を迎えます。那須ロープウェイは山麓駅から山頂駅まで約4分で結び、空中から錦秋の大パノラマを一望できます。紅葉期の週末は午前8時台から駐車場が満車になるため早めの出発が必須です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "那須高原での宿選びのポイント（高級隠れ家 vs 大型リゾート）は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "静かに大人の温泉旅や記念日を満喫したいなら、那須湯本エリアの「那須別邸 回」や「那須温泉山楽」「山水閣」など、御用邸近くの森に佇む客室数の限られた隠れ家旅館が最適です。一方、ファミリーやグループなら、プールや多彩なバイキング、泉質めぐりができる「ホテルエピナール那須」や「サンバレー那須」が人気です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "10月の那須岳・那須高原の気候とトレッキングの服装は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "茶臼岳（標高1,915m）付近は風が非常に強く、10月は気温が5℃以下、体感温度は氷点下になることもあります。山歩きにはトレッキングシューズ、防風・防水性のあるマウンテンパーカー、フリース、手袋が不可欠です。山麓の高原エリアでも東京の初冬並みの寒さになるため、厚手のアウターを準備しましょう。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 那須岳（茶臼岳）の紅葉見頃時期とロープウェイの利用方法は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 茶臼岳山頂付近（姥ヶ平や峰の茶屋周辺）は例年9月下旬〜10月上旬から色づき始め、10月中旬が見頃のピークとなります。山麓の那須高原温泉郷は10月中旬〜11月上旬にかけて見頃を迎えます。那須ロープウェイは山麓駅から山頂駅まで約4分で結び、空中から錦秋の大パノラマを一望できます。紅葉期の週末は午前8時台から駐車場が満車になるため早めの出発が必須です。"}}, {"@type": "Question", "name": "Q. 那須高原での宿選びのポイント（高級隠れ家 vs 大型リゾート）は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 静かに大人の温泉旅や記念日を満喫したいなら、那須湯本エリアの「那須別邸 回」や「那須温泉山楽」「山水閣」など、御用邸近くの森に佇む客室数の限られた隠れ家旅館が最適です。一方、ファミリーやグループなら、プールや多彩なバイキング、泉質めぐりができる「ホテルエピナール那須」や「サンバレー那須」が人気です。"}}, {"@type": "Question", "name": "Q. 10月の那須岳・那須高原の気候とトレッキングの服装は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 茶臼岳（標高1,915m）付近は風が非常に強く、10月は気温が5℃以下、体感温度は氷点下になることもあります。山歩きにはトレッキングシューズ、防風・防水性のあるマウンテンパーカー、フリース、手袋が不可欠です。山麓の高原エリアでも東京の初冬並みの寒さになるため、厚手のアウターを準備しましょう。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"秋の那須岳紅葉＆高原ステイ！那須高原：茶臼岳ロープウェイと名湯・隠れ家リゾート宿5選"} url={"https://croud-travel.pages.dev/autumn-tochigi-nasu-kougen-momiji-resort-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 秋の那須岳紅葉＆高原ステイの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

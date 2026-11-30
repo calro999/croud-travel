@@ -5,15 +5,15 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集｜別邸仙寿庵・松乃井・坐山みなかみ',
+  title: '水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集',
   description: '利根川源流の大自然と谷川岳の秀峰に抱かれる群馬県みなかみ町「水上温泉郷」を楽天ふるさと納税でお得に贅沢ステイ！世界最高峰ルレ・エ・シャトー加盟の「別邸 仙寿庵」、四つの自家源泉と豪華バイキングの「大江戸温泉物語Premium 松乃井」、',
   keywords: '水上温泉 ふるさと納税,別邸仙寿庵 クーポン みなかみ,松乃井 水上温泉 ふるさと納税,坐山みなかみ 宿泊,みなかみ町 ふるさと納税 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-minakami-onsen-tanigawadake-stay/",
   },
   openGraph: {
-    title: '水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集｜別邸仙寿庵・松乃井・坐山みなかみ',
-    description: '利根川源流の大自然と谷川岳の秀峰に抱かれる群馬県みなかみ町「水上温泉郷」を楽天ふるさと納税でお得に贅沢ステイ！世界最高峰ルレ・エ・シャトー加盟の「別邸 仙寿庵」、四つの自家源泉と豪華バイキングの「大江戸温泉物語Premium 松乃井」、利根川を望む十六の湯船を誇る「坐山 みなかみ（旧水上館）」を徹底比較。みなかみ町トラベルクーポン活用術を網羅。',
+    title: '水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集',
+    description: '利根川源流の大自然と谷川岳の秀峰に抱かれる群馬県みなかみ町「水上温泉郷」を楽天ふるさと納税でお得に贅沢ステイ！世界最高峰ルレ・エ・シャトー加盟の「別邸 仙寿庵」、四つの自家源泉と豪華バイキングの「大江戸温泉物語Premium 松乃井」、利根川を望む十六の湯船を誇る「坐山 みなかみ（旧水上館）」を徹底…',
     url: 'https://croud-travel.pages.dev/furusato-tax-minakami-onsen-tanigawadake-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -25,7 +25,7 @@ export default function FurusatoArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集｜別邸仙寿庵・松乃井・坐山みなかみ',
+    headline: '水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集',
     description: '利根川源流の大自然と谷川岳の秀峰に抱かれる群馬県みなかみ町「水上温泉郷」を楽天ふるさと納税でお得に贅沢ステイ！世界最高峰ルレ・エ・シャトー加盟の「別邸 仙寿庵」、四つの自家源泉と豪華バイキングの「大江戸温泉物語Premium 松乃井」、利根川を望む十六の湯船を誇る「坐山 みなかみ（旧水上館）」を徹底比較。みなかみ町トラベルクーポン活用術を網羅。',
     author: {
       '@type': 'Organization',
@@ -50,7 +50,7 @@ export default function FurusatoArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「谷川温泉 別邸 仙寿庵」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「谷川温泉 別邸 仙寿庵」へは、新幹線 上毛高原駅→バスで２５分/上越線 水上駅より車で８分／関越自動車道 水上Ｉ.Ｃより１０分。最寄りの水上駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「谷川温泉 別邸 仙寿庵」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「谷川温泉 別邸 仙寿庵」は『谷川岳の麓に佇む全客室源泉かけ流し露天風呂付きの近代和風旅館。全室Wi-Fi対応可！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「谷川温泉 別邸 仙寿庵」と「大江戸温泉物語Ｐｒｅｍｉｕｍ 松乃井」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「谷川温泉 別邸 仙寿庵」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「谷川温泉 別邸 仙寿庵」へは、新幹線 上毛高原駅→バスで２５分/上越線 水上駅より車で８分／関越自動車道 水上Ｉ.Ｃより１０分。最寄りの水上駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「谷川温泉 別邸 仙寿庵」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「谷川温泉 別邸 仙寿庵」は『谷川岳の麓に佇む全客室源泉かけ流し露天風呂付きの近代和風旅館。全室Wi-Fi対応可！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「谷川温泉 別邸 仙寿庵」と「大江戸温泉物語Ｐｒｅｍｉｕｍ 松乃井」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,7 +76,14 @@ export default function FurusatoArticlePage() {
           <span>♨️</span>
           <span>群馬県みなかみ町（水上温泉郷） ふるさと納税・名湯宿特集</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集｜別邸仙寿庵・松乃井・坐山みなかみ</h1>
+        <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
           利根川源流の大自然と谷川岳の秀峰に抱かれる群馬県みなかみ町「水上温泉郷」を楽天ふるさと納税でお得に贅沢ステイ！世界最高峰ルレ・エ・シャトー加盟の「別邸 仙寿庵」、四つの自家源泉と豪華バイキングの「大江戸温泉物語Premium 松乃井」、利根川を望む十六の湯船を誇る「坐山 みなかみ（旧水上館）」を徹底比較。みなかみ町トラベルクーポン活用術を網羅。
         </p>
@@ -93,7 +100,7 @@ export default function FurusatoArticlePage() {
             群馬県利根郡みなかみ町、三国山脈と名峰・谷川岳（たにがわだけ）の南麓に広がる水上（みなかみ）温泉郷。利根川の最上流部に位置し、水上温泉を中心に谷川温泉、宝川温泉、法師温泉など個性豊かな湯が点在する「みなかみ十八湯」の総称です。上越新幹線の開通により東京駅から最速約66分で上毛高原駅へアクセスできる利便性を持ちながら、一歩足を踏み入れれば手付かずの大自然とダイナミックな渓谷美が広がっています。
           </p>
           <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
-            水上温泉郷の大きな魅力は、利根川の渓流を眼下に見下ろす野趣あふれる露天風呂と、四季折々のアウトドア体験（ラフティング・キャニオニング・スキー・トレッキング）。夕食には群馬県が誇るブランド牛「上州牛」のすき焼きやステーキ、清流が育む岩魚や山女魚、採れたての舞茸や高原野菜など、山里の豊かな味覚を堪能できます。群馬県みなかみ町へのふるさと納税を利用すれば、30%相当の楽天トラベルクーポンにより憧れの最高級旅館へお得に宿泊でき、心洗われる大自然のリトリートが叶います。
+            水上温泉郷の大きな魅力は、利根川の渓流を眼下に見下ろす野趣あふれる露天風呂と、四季折々のアウトドア体験（ラフティング・キャニオニング・スキー・トレッキング）。夕食には群馬県が誇るブランド牛「上州牛」のすき焼きやステーキ、清流が育む岩魚や山女魚、採れたての舞茸や高原野菜など、山里の豊かな味覚を堪能できます。群馬県みなかみ町へのふるさと納税を利用すれば、30%相当の楽天トラベルクーポンにより憧れの極上旅館へお得に宿泊でき、心洗われる大自然のリトリートが叶います。
           </p>
         </section>
 
@@ -615,6 +622,16 @@ export default function FurusatoArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"水上温泉郷をふるさと納税でお得に旅する！谷川岳の絶景＆利根川渓流露天！上州牛と名湯満喫特集"} url={"https://croud-travel.pages.dev/furusato-tax-minakami-onsen-tanigawadake-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 水上温泉郷をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-minakami-onsen-tanigawadake-stay" />
 </div>

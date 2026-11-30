@@ -134,6 +134,13 @@ export default function FeaturePage() {
             <span>砥部焼の器＆伊予牛美食</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight drop-shadow-md">「砥部焼のうつわ美＆伊予牛」白磁の伝統美と道後・奥道後温泉の極上癒やし宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base md:text-xl text-stone-100 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
             白磁に藍色の手描き模様が美しい愛媛の伝統陶磁器「砥部焼（とべやき）」の器で味わう、極上「伊予牛」の陶板焼き会席！日本最古の名湯・道後温泉や奥道後温泉で、伝統工芸と美肌湯に心ほどける大人の温泉旅。
           </p>
@@ -155,7 +162,7 @@ export default function FeaturePage() {
       <main className="max-w-5xl mx-auto px-4 py-8 md:py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「道後温泉 旅亭 うめ乃や」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「道後温泉 旅亭 うめ乃や」へは、伊予鉄松山市駅・JR松山駅から伊予鉄で道後温泉駅へ。最寄りの道後温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「道後温泉 旅亭 うめ乃や」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「道後温泉 旅亭 うめ乃や」は『湯築の杜を望む静かな落ち着き。数寄屋造りの歴史感じる温泉宿で過ごす大人の贅沢。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「道後温泉 旅亭 うめ乃や」と「道後温泉 道後舘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「道後温泉 旅亭 うめ乃や」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「道後温泉 旅亭 うめ乃や」へは、伊予鉄松山市駅・JR松山駅から伊予鉄で道後温泉駅へ。最寄りの道後温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「道後温泉 旅亭 うめ乃や」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「道後温泉 旅亭 うめ乃や」は『湯築の杜を望む静かな落ち着き。数寄屋造りの歴史感じる温泉宿で過ごす大人の贅沢。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「道後温泉 旅亭 うめ乃や」と「道後温泉 道後舘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -399,7 +406,7 @@ export default function FeaturePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">雲海に浮かぶ天空の山城・備中松山城＆美星町満天星空！ 幻の千屋牛すき焼きを堪能する名宿5選</span>
             </a>
-            <a href="/autumn-budget-ehime-matsuyama-okaido-taimeshi-castle-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/17668/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「松山・大街道」絶品鯛めし＆松山城紅葉ロープウェイ！2,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
@@ -435,6 +442,16 @@ export default function FeaturePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"砥部焼のうつわ美＆伊予牛：白磁の伝統美と道後・奥道後温泉の極上癒やし宿5選"} url={"https://croud-travel.pages.dev/traditional-ehime-tobe-yaki-ceramic-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="traditional-ehime-tobe-yaki-ceramic-stay" />
 </div>

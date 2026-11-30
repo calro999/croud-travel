@@ -1,5 +1,5 @@
 ---
-title: "富士河口湖温泉 秀峰閣 湖月・日光温泉 日光千姫物語 ほか｜2026年11月！温泉と名物グルメを満喫するおすすめ宿特集"
+title: "富士河口湖温泉 秀峰閣 湖月・日光温泉 日光千姫物語 ほかおすすめ宿特集"
 url: "https://croud-travel.pages.dev/posts/autumn-november-kawaguchiko-momiji-nikko-arashiyama-takachiho-kagura-guide/"
 hotel_name: "富士河口湖温泉 秀峰閣 湖月・日光温泉 日光千姫物語 ほか"
 prefecture: "山梨県"
@@ -10,7 +10,7 @@ review_count: 610
 last_modified: "2026-10-31"
 ---
 
-# 富士河口湖温泉 秀峰閣 湖月・日光温泉 日光千姫物語 ほか｜2026年11月！温泉と名物グルメを満喫するおすすめ宿特集
+# 富士河口湖温泉 秀峰閣 湖月・日光温泉 日光千姫物語 ほかおすすめ宿特集
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-november-kawaguchiko-momiji-nikko-arashiyama-takachiho-kagura-guide/
 - **宿泊施設・特集名**: 富士河口湖温泉 秀峰閣 湖月・日光温泉 日光千姫物語 ほか

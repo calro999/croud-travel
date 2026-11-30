@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「湯村温泉 佳泉郷 井づつや」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「湯村温泉 佳泉郷 井づつや」へは、北近畿自動車道八鹿氷ノ山ＩＣより車で50分／大阪・三宮より特急バス約3時間／JR江原駅無料送迎あり(3日前までに要予約)。最寄りの浜坂駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「湯村温泉 佳泉郷 井づつや」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「湯村温泉 佳泉郷 井づつや」は『自家泉源の上質な天然温泉を使用した多彩なお風呂◆料理長厳選の料理と技を堪能◆鳥取砂丘まで車。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「湯村温泉 佳泉郷 井づつや」と「夢乃井庵 夕やけこやけ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「湯村温泉 佳泉郷 井づつや」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「湯村温泉 佳泉郷 井づつや」へは、北近畿自動車道八鹿氷ノ山ＩＣより車で50分／大阪・三宮より特急バス約3時間／JR江原駅無料送迎あり(3日前までに要予約)。最寄りの浜坂駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「湯村温泉 佳泉郷 井づつや」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「湯村温泉 佳泉郷 井づつや」は『自家泉源の上質な天然温泉を使用した多彩なお風呂◆料理長厳選の料理と技を堪能◆鳥取砂丘まで車で約40分。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「湯村温泉 佳泉郷 井づつや」と「夢乃井庵 夕やけこやけ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             ふるさと納税×国宝名城・歴史城下町宿
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">国宝・名城めぐりをふるさと納税でお得に旅する！天守を望む絶景露天風呂＆歴史ある城下町の名宿厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             日本が世界に誇る木造建築美の最高峰「城郭」。白漆喰が青空に映える白鷺城こと姫路城、黒漆塗りの威風堂々たる姿が北アルプスに映える松本城、琵琶湖の畔に佇む国宝彦根城など、城を巡る旅は日本の歴史と美意識を五感で体感する最高の文化紀行です。さらに城下町には、藩主ゆかりの奥座敷温泉や、伝統の町家をモダンに再生したオーベルジュ、ライトアップされた天守を客室や展望露天風呂から一望できる絶景ホテルが点在しています。楽天ふるさと納税のトラベルクーポンを活用すれば、自治体への寄付を通じて歴史遺産の保全に貢献しつつ、城下町の格式ある名宿に実質30％オフでステイ可能。武将たちの夢の跡を辿り、名物の近江牛や信州そば、播磨灘の海の幸を味わう特別な歴史ステイへご案内します。
           </p>
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: himeji_castle_stay */}
+        ,{/* セクション: himeji_castle_stay */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -605,7 +612,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-castle-town-heritage-onsen-stay" />
 </div>
         </section>

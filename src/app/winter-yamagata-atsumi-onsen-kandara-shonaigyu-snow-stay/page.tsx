@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁＆紅ズワイガニ・極上庄内牛・温海川雪景色を愛でる老舗名宿5選',
-  description: '11月から12月にかけて、山形県庄内地方の南端に位置する「あつみ温泉（温海温泉）」は、日本海の潮風と出羽の山並みが交錯する渓谷に位置し。',
+  title: '【冬の山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁',
+  description: '11月から12月にかけて、山形県庄内地方の南端に位置する「あつみ温泉（温海温泉）」は、日本海の潮風と出羽の山並みが交錯する渓谷に位置し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: 'あつみ温泉 宿泊, 温海温泉 萬国屋, たちばなや, 高見屋別邸 久遠, 東屋旅館, かしわや旅館, 寒鱈汁, 庄内牛, 紅ズワイガニ, 温海川 雪見露天, 11月 12月 山形旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay/"
   },
   openGraph: {
-    title: '【11・12月山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁＆紅ズワイガニ・極上庄内牛・温海川雪景色を愛でる老舗名宿5選',
-    description: '11月から12月にかけて、山形県庄内地方の南端に位置する「あつみ温泉（温海温泉）」は、日本海の潮風と出羽の山並みが交錯する渓谷に位置し。',
+    title: '【冬の山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁',
+    description: '11月から12月にかけて、山形県庄内地方の南端に位置する「あつみ温泉（温海温泉）」は、日本海の潮風と出羽の山並みが交錯する渓谷に位置し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -146,10 +146,10 @@ export default function WinterYamagataAtsumiPage() {
   },
   {
     "q": "冬のあつみ温泉へのアクセス方法と雪道運転の注意点は？スタッドレスタイヤは必要ですか？",
-    "a": "車を利用する場合、日本海東北自動車道の「あつみ温泉IC」から県道経由で約5分と高速道路からのアクセスは非常に良好です。ただし、11月下旬以降は路面凍結や積雪が発生するため、スタッドレスタイヤの装着が絶対に不可欠です。特に新潟・鶴岡方面からの国道7号線は海風による横風や吹雪で視界が悪化することがあるため、スピードを控えて車間距離を十分に確保してください。電車利用の場合はJR羽越本線「あつみ温泉駅」が最寄りとなり、特急いなほ号が停車します。駅からは旅館街まで路線バスまたはタクシーで約5分、多くの旅館が無料送迎（事前予約制）を行っているため冬道運転が不安な方には特急列車の利用が最も安心です。"
+    "a": "車を利用する場合、日本海東北自動車道の「あつみ温泉IC」から県道経由で約5分と高速道路からのアクセスは非常に良好です。ただし、11月下旬以降は路面凍結や積雪が発生するため、スタッドレスタイヤの装着がぜひ不可欠です。特に新潟・鶴岡方面からの国道7号線は海風による横風や吹雪で視界が悪化することがあるため、スピードを控えて車間距離を十分に確保してください。電車利用の場合はJR羽越本線「あつみ温泉駅」が最寄りとなり、特急いなほ号が停車します。駅からは旅館街まで路線バスまたはタクシーで約5分、多くの旅館が無料送迎（事前予約制）を行っているため冬道運転が不安な方には特急列車の利用が最も安心です。"
   },
   {
-    "q": "あつみ温泉で11月・12月に絶対に味わいたい冬の名物グルメは何ですか？",
+    "q": "あつみ温泉で11月・12月にぜひ味わいたい冬の名物グルメは何ですか？",
     "a": "冬のあつみ温泉・庄内地方を代表する最大の味覚は「寒鱈（かんだら）」です。初冬の荒波の日本海で獲れる真鱈は産卵前で脂が乗り切り、身だけでなく濃厚な肝（アブラ）や白子（タダミ）、アラまで余すところなく味噌仕立ての汁で豪快に煮込む伝統の「寒鱈汁（どんがら汁）」は絶品です。さらに、庄内浜の底引き網で水揚げされる甘みの強い「紅ズワイガニ」、きめ細かな肉質と上質な脂が特徴の銘柄牛「庄内牛」、鶴岡市一霞（ひとかすみ）地区の焼畑農法で育つ伝統野菜「温海かぶ」の甘酢漬け、山形県産米「つや姫」や庄内の銘酒（出羽桜、初孫、大山など）が揃い、冬の美食旅に最高の食体験を提供します。"
   },
   {
@@ -174,7 +174,7 @@ export default function WinterYamagataAtsumiPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁＆紅ズワイガニ・極上庄内牛・温海川雪景色を愛でる老舗名宿5選",
+        'headline': "【冬の山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁",
         'description': "11月から12月にかけて、山形県庄内地方の南端に位置する「あつみ温泉（温海温泉）」は、日本海の潮風と出羽の山並みが交錯する渓谷に位置し、初雪の静寂とともに冬の味覚の真髄が幕を開けます。開湯約1200年の歴史を誇り、温海川の清流沿いに風情ある木造建築や名旅館が立ち並ぶ温泉街。初冬の日本海・庄内浜で水揚げされる脂の乗った「寒鱈（かんだら）」のどんがら汁、甘み濃厚な紅ズワイガニ、きめ細やかな霜降りの「庄内牛」、赤紫色の伝統野菜「温海かぶ」。塩化物・硫酸塩泉のまろやかな湯が芯まで身体を温め、湯冷めを防ぎます。日本庭園や露天風呂に舞い落ちる雪を眺めながら極上の郷土料理に舌鼓を打つ、厳選の名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay/',
@@ -253,6 +253,13 @@ export default function WinterYamagataAtsumiPage() {
             <span className="block text-sky-300 text-lg sm:text-2xl mt-3 font-normal">
               名物寒鱈汁＆紅ズワイガニ・極上庄内牛・温海川雪景色を愛でる老舗名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、山形県庄内地方の南端に位置する「あつみ温泉（温海温泉）」は、日本海の潮風と出羽の山並みが交錯する渓谷に位置し、初雪の静寂とともに冬の味覚の真髄が幕を開けます。開湯約1200年の歴史を誇り、温海川の清流沿いに風情ある木造建築や名旅館が立ち並ぶ温泉街。初冬の日本海・庄内浜で水揚げされる脂の乗った「寒鱈（かんだら）」のどんがら汁、甘み濃厚な紅ズワイガニ、きめ細やかな霜降りの「庄内牛」、赤紫色の伝統野菜「温海かぶ」。塩化物・硫酸塩泉のまろやかな湯が芯まで身体を温め、湯冷めを防ぎます。日本庭園や露天風呂に舞い落ちる雪を眺めながら極上の郷土料理に舌鼓を打つ、厳選の名宿5選を徹底解説します。
@@ -275,7 +282,7 @@ export default function WinterYamagataAtsumiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁＆紅ズワイガニ・極上庄内牛・温海川雪景色を愛でる老舗名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay/"} />
+        <ShareButtons title={"【冬の山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁"} url={"https://croud-travel.pages.dev/winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -580,7 +587,7 @@ export default function WinterYamagataAtsumiPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="group p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition duration-200 space-y-2"
             >
               <span className="text-[10px] font-bold text-sky-300 bg-sky-400/20 px-2 py-0.5 rounded-full inline-block">山形・銀山温泉</span>
@@ -602,7 +609,7 @@ export default function WinterYamagataAtsumiPage() {
             </Link>
 
             <Link 
-              href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="group p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition duration-200 space-y-2"
             >
               <span className="text-[10px] font-bold text-sky-300 bg-sky-400/20 px-2 py-0.5 rounded-full inline-block">山形・蔵王温泉</span>
@@ -613,7 +620,17 @@ export default function WinterYamagataAtsumiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁＆紅ズワイガニ・極上庄内牛・温海川雪景色を愛でる老舗名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay/"} />
+        <ShareButtons title={"【冬の山形・庄内あつみ温泉の開湯1200年名湯と冬の日本海味覚】名物寒鱈汁"} url={"https://croud-travel.pages.dev/winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-atsumi-onsen-kandara-shonaigyu-snow-stay" />
 </div>

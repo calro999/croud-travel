@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大夜景・ロマンチック絶景特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大夜景＆煌めく光の海・100万ドルのパノラマ名宿×ふるさと納税厳選ガイド函館・神戸・長崎',
-    description: '息をのむ美しさを誇る日本三大夜景！北海道函館「函館山」津軽海峡と函館湾が挟む光の扇・望楼NOGUCHI函館、兵庫神戸「摩耶山・掬星台」大阪湾から神戸港へ広がる宝石の海・有馬温泉欽山、長崎「稲佐山」世界新三大夜景のすり鉢状パノラマ・ガーデンテラス長崎ホテル＆リゾート。ロマンチックな絶景夜景と極上温泉・ディナーを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '息をのむ美しさを誇る日本三大夜景！北海道函館「函館山」津軽海峡と函館湾が挟む光の扇・望楼NOGUCHI函館、兵庫神戸「摩耶山・掬星台」大阪湾から神戸港へ広がる宝石の海・有馬温泉欽山、長崎「稲佐山」世界新三大夜景のすり鉢状パノラマ・ガーデンテラス長崎ホテル＆リゾート。ロマンチックな絶景夜景と極上温泉・…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-night-views-romantic-stay/',
     siteName: 'トラベルポータル',
@@ -156,6 +156,13 @@ export default function Page() {
             日本三大夜景・ロマンチック絶景特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大夜景＆煌めく光のパノラマ名宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             地形と港、人々の暮らしの灯りが織りなす奇跡の夜景として名高い「日本三大夜景」――津軽海峡と函館湾のくびれが創り出す扇状の光が幻想的な北海道の「函館・函館山」、眼下に広がる神戸から大阪ベイエリアの光がまるで星を掬えるかのように輝く兵庫の「神戸・摩耶山 掬星台」、そして長崎港を取り囲む斜面都市の光がすり鉢状に立体的に輝く長崎の「長崎・稲佐山」。ロープウェイで登る夜の展望台や、客室のテラス・露天風呂から夜景を独占し、至高の美食に酔いしれる贅沢な旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -183,7 +190,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「望楼ＮＯＧＵＣＨＩ函館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「望楼ＮＯＧＵＣＨＩ函館」へは、函館空港より車で約10分／JR函館駅より車で約15分／市電湯の川温泉駅から徒歩約3分。最寄りの函館空港駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「望楼ＮＯＧＵＣＨＩ函館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「望楼ＮＯＧＵＣＨＩ函館」は『一人という“贅”と、三世代の“憩”がかなう場所。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「望楼ＮＯＧＵＣＨＩ函館」と「有馬温泉 欽山」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「望楼ＮＯＧＵＣＨＩ函館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「望楼ＮＯＧＵＣＨＩ函館」へは、函館空港より車で約10分／JR函館駅より車で約15分／市電湯の川温泉駅から徒歩約3分。最寄りの函館空港駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「望楼ＮＯＧＵＣＨＩ函館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「望楼ＮＯＧＵＣＨＩ函館」は『一人という“贅”と、三世代の“憩”がかなう場所。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「望楼ＮＯＧＵＣＨＩ函館」と「有馬温泉 欽山」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リードセクション */}
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200/80 space-y-4">
@@ -405,7 +412,7 @@ export default function Page() {
                 熊本・名古屋・大阪。
               </p>
             </Link>
-            <Link href="/furusato-tax-three-great-torii-sacred-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-torii-gates-sacred-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大鳥居＆古都の聖域・参道名宿×ふるさと納税完全ガイド
               </div>
@@ -562,7 +569,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -615,6 +622,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-night-views-romantic-stay" />
 </div>
   );

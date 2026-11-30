@@ -7,14 +7,14 @@ import ShareButtons from '@/app/components/ShareButtons';
 
 export const metadata: Metadata = {
   title: 'プライベートクルーズ＆ヨットハーバー！海から絶景を望む極上マリーナリゾート5選',
-  description: '2026年最新！専用クルーザーでのサンセットクルージングやマリーナ直結のオーシャンビュー客室と天然温泉を楽しめるラグジュアリーホテル5選。',
+  description: '2026年最新！専用クルーザーでのサンセットクルージングやマリーナ直結のオーシャンビュー客室と天然温泉を楽しめるラグジュアリーホテル5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: ["2026年", "プライベートクルーズ", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/luxury-chartered-yacht-cruising-resort-stay/",
   },
   openGraph: {
     title: 'プライベートクルーズ＆ヨットハーバー！海から絶景を望む極上マリーナリゾート5選',
-    description: '2026年最新！専用クルーザーでのサンセットクルージングやマリーナ直結のオーシャンビュー客室と天然温泉を楽しめるラグジュアリーホテル5選。',
+    description: '2026年最新！専用クルーザーでのサンセットクルージングやマリーナ直結のオーシャンビュー客室と天然温泉を楽しめるラグジュアリーホテル5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/luxury-chartered-yacht-cruising-resort-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -48,24 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "プライベートクルーズ＆マリーナリゾートホテルの旅行でおすすめの予約時期やタイミングは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "人気の日程（連休や週末）は1〜2ヶ月前には満室になることが多いため、早期予約（早割プラン）の利用がおすすめです。また楽天トラベルの「5と0のつく日」キャンペーンを活用すると最大20%オフのクーポンが併用でき、最もお得に予約できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "プライベートクルーズ＆マリーナリゾートホテルの宿選びで失敗しないためのポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "宿泊者レビューのお風呂・お食事・接客評価が4.3以上の宿を選ぶと満足度が非常に高くなります。またアクセス手段（送迎バスの有無など）やプランに含まれる特典を事前に確認しておくと安心です。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「洲本温泉 海のホテル 島花 ＜淡路島＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「洲本温泉 海のホテル 島花 ＜淡路島＞」へは、車：洲本ICから18分／高速バス：大阪120分・三宮80分で洲本BCへ。最寄りの舞子駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「洲本温泉 海のホテル 島花 ＜淡路島＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「洲本温泉 海のホテル 島花 ＜淡路島＞」は『マリーナに臨む海辺のホテルで心と身体を満たすリゾートステイ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「洲本温泉 海のホテル 島花 ＜淡路島＞」と「朝里川温泉ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
   const hotels: any[] = [
@@ -173,6 +156,13 @@ export default function Page() {
             <span>プライベートクルーズ×マリーナリゾート</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight font-journal-serif leading-tight">「プライベートクルーズ＆ヨットハーバー（海から絶景を望む極上マリーナリゾート5選）」プライベートクルーズ＆ヨットハーバー！海から絶景を望む極上マリーナリゾート5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base leading-relaxed">
             青く輝く海をプライベートクルーザーで巡る爽快なサンセットクルーズ。マリーナに面した開放的なテラス、波音を聞きながら浸かる天然温泉露天風呂、そして新鮮な海の幸を味わう極上ディナー。海を愛する大人のための贅沢なマリンリゾートをご案内します。
           </p>
@@ -350,7 +340,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">旭川駅前：大雪山層雲峡の紅葉＆名物旭川醤油ラーメン！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
-            <a href="/autumn-budget-hokkaido-kushiro-sunset-robata-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-hokkaido-kushiro-station-sunset-robata-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">釧路：世界三大夕陽の幣舞橋と釧路湿原紅葉！天然温泉・3,000円台〜格安ホテル5選</span>
             </a>
@@ -589,6 +579,16 @@ export default function Page() {
         </div>
       </main>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> プライベートクルーズ＆ヨットハーバーの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="luxury-chartered-yacht-cruising-resort-stay" />
 </div>
   );

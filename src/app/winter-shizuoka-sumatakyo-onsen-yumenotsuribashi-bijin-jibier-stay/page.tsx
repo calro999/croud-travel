@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯＆冬の猪鍋・大井川鐵道名湯宿5選',
-  description: '11月から1月、静岡県川根本町の奥大井・寸又峡は、大間ダム湖が年間で最も冴え渡るミルキーブルーに輝く「夢の吊橋」の絶景シーズン。',
+  title: '【冬の静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯',
+  description: '11月から1月、静岡県川根本町の奥大井・寸又峡は、大間ダム湖が年間で最も冴え渡るミルキーブルーに輝く「夢の吊橋」の絶景シーズン。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '夢の吊橋, 寸又峡温泉, 美女づくりの湯, 翠紅苑, 川根温泉ホテル, 湯屋飛龍の宿, 奥大井湖上駅, 大井川鐵道, 猪鍋, 11月 12月 1月 静岡旅行, 川根本町',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-sumatakyo-onsen-yumenotsuribashi-bijin-jibier-stay/"
   },
   openGraph: {
-    title: '【11・12・1月静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯＆冬の猪鍋・大井川鐵道名湯宿5選',
-    description: '11月から1月、静岡県川根本町の奥大井・寸又峡は、大間ダム湖が年間で最も冴え渡るミルキーブルーに輝く「夢の吊橋」の絶景シーズン。',
+    title: '【冬の静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯',
+    description: '11月から1月、静岡県川根本町の奥大井・寸又峡は、大間ダム湖が年間で最も冴え渡るミルキーブルーに輝く「夢の吊橋」の絶景シーズン。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-sumatakyo-onsen-yumenotsuribashi-bijin-jibier-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -284,6 +284,13 @@ export default function ShizuokaSumatakyoOnsenWinterPage() {
             11月・12月・1月 冬の静岡・寸又峡夢の吊橋＆美女づくりの湯特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月静岡」南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯＆冬の猪鍋・大井川鐵道名湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             南アルプスの深き懐、大間ダム湖に架かる奇跡の絶景「夢の吊橋」。冬晴れの日差しを受け、年間で最も澄み切った鮮烈なミルキーブルーに輝く水面。肌に吸い付くようにとろとろのアルカリ硫黄泉「美女づくりの湯」と、天然猪肉を秘伝味噌で煮込む冬の熱々「猪鍋」。大井川鐵道のSL列車と湖上に浮かぶ秘境駅。奥大井の冬の静寂と温もりに抱かれる名宿ステイをお届けします。
           </p>
@@ -295,7 +302,7 @@ export default function ShizuokaSumatakyoOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯＆冬の猪鍋・大井川鐵道名湯宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-sumatakyo-onsen-yumenotsuribashi-bijin-jibier-stay/"} />
+        <ShareButtons title={"【冬の静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯"} url={"https://croud-travel.pages.dev/winter-shizuoka-sumatakyo-onsen-yumenotsuribashi-bijin-jibier-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -657,7 +664,17 @@ export default function ShizuokaSumatakyoOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯＆冬の猪鍋・大井川鐵道名湯宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-sumatakyo-onsen-yumenotsuribashi-bijin-jibier-stay/"} />
+        <ShareButtons title={"【冬の静岡】南アルプス秘境「夢の吊橋」冬のコバルトブルー・とろとろ美女づくりの湯"} url={"https://croud-travel.pages.dev/winter-shizuoka-sumatakyo-onsen-yumenotsuribashi-bijin-jibier-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-sumatakyo-onsen-yumenotsuribashi-bijin-jibier-stay" />
 </div>

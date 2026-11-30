@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」＆富士山を望む絶景温泉宿5選',
-  description: '11月から1月、山梨県山中湖・忍野村は、夕陽が富士山頂に重なり黄金色に輝く奇跡の天体ショー「ダイヤモンド富士」と。',
+  title: '【冬の山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」',
+  description: '11月から1月、山梨県山中湖・忍野村は、夕陽が富士山頂に重なり黄金色に輝く奇跡の天体ショー「ダイヤモンド富士」と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '山中湖 ダイヤモンド富士, 忍野八海 冬, 紅富士, 甲州ほうとう鍋, 富士マリオットホテル山中湖, ホテルマウント富士, 富士クラシックホテル, 山中湖秀山荘, ラコストリ山中湖, 山中湖温泉, 11月 12月 1月 山梨旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamanashi-yamanakako-oshino-diamond-fuji-houtou-stay/"
   },
   openGraph: {
-    title: '【11・12・1月山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」＆富士山を望む絶景温泉宿5選',
-    description: '11月から1月、山梨県山中湖・忍野村は、夕陽が富士山頂に重なり黄金色に輝く奇跡の天体ショー「ダイヤモンド富士」と。',
+    title: '【冬の山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」',
+    description: '11月から1月、山梨県山中湖・忍野村は、夕陽が富士山頂に重なり黄金色に輝く奇跡の天体ショー「ダイヤモンド富士」と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamanashi-yamanakako-oshino-diamond-fuji-houtou-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -133,7 +133,7 @@ export default function YamanashiYamanakakoOshinoWinterPage() {
         name: "冬の山中湖・忍野八海観光での気温、防寒対策、車の冬用タイヤの必要性は？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "山中湖は標高約1,000mの高原に位置するため、冬の寒さは北海道並みに厳しく、11月〜1月の朝晩はマイナス5℃〜マイナス15℃近くまで冷え込みます。ダイヤモンド富士の日没待ちや早朝の紅富士鑑賞には、厚手の防風ダウンジャケット、フリース、裏起毛パンツ、ニット帽、厚手の手袋、ネックウォーマー、使い捨てカイロが不可欠です。また車で訪れる場合、中央道や東富士五湖道路、湖畔道路は降雪や夜間の路面凍結（ブラックアイスバーン）が頻発するため、スタッドレスタイヤまたはチェーンの装着が絶対に必須です。"
+          text: "山中湖は標高約1,000mの高原に位置するため、冬の寒さは北海道並みに厳しく、11月〜1月の朝晩はマイナス5℃〜マイナス15℃近くまで冷え込みます。ダイヤモンド富士の日没待ちや早朝の紅富士鑑賞には、厚手の防風ダウンジャケット、フリース、裏起毛パンツ、ニット帽、厚手の手袋、ネックウォーマー、使い捨てカイロが不可欠です。また車で訪れる場合、中央道や東富士五湖道路、湖畔道路は降雪や夜間の路面凍結（ブラックアイスバーン）が頻発するため、スタッドレスタイヤまたはチェーンの装着がぜひ必須です。"
         }
       }
     ]
@@ -256,7 +256,7 @@ export default function YamanashiYamanakakoOshinoWinterPage() {
   },
   {
     "q": "冬の山中湖・忍野八海観光での気温、防寒対策、車の冬用タイヤの必要性は？",
-    "a": "山中湖は標高約1,000mの高原に位置するため、冬の寒さは北海道並みに厳しく、11月〜1月の朝晩はマイナス5℃〜マイナス15℃近くまで冷え込みます。ダイヤモンド富士の日没待ちや早朝の紅富士鑑賞には、厚手の防風ダウンジャケット、フリース、裏起毛パンツ、ニット帽、厚手の手袋、ネックウォーマー、使い捨てカイロが不可欠です。また車で訪れる場合、中央道や東富士五湖道路、湖畔道路は降雪や夜間の路面凍結（ブラックアイスバーン）が頻発するため、スタッドレスタイヤまたはチェーンの装着が絶対に必須です。"
+    "a": "山中湖は標高約1,000mの高原に位置するため、冬の寒さは北海道並みに厳しく、11月〜1月の朝晩はマイナス5℃〜マイナス15℃近くまで冷え込みます。ダイヤモンド富士の日没待ちや早朝の紅富士鑑賞には、厚手の防風ダウンジャケット、フリース、裏起毛パンツ、ニット帽、厚手の手袋、ネックウォーマー、使い捨てカイロが不可欠です。また車で訪れる場合、中央道や東富士五湖道路、湖畔道路は降雪や夜間の路面凍結（ブラックアイスバーン）が頻発するため、スタッドレスタイヤまたはチェーンの装着がぜひ必須です。"
   }
 ];
 
@@ -284,6 +284,13 @@ export default function YamanashiYamanakakoOshinoWinterPage() {
             11月・12月・1月 冬の富士山麓・ダイヤモンド富士＆名水忍野八海特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月山梨」冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」＆富士山を望む絶景温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             標高1,000mの高原に広がる山中湖。夕暮れの富士山頂に太陽が重なる奇跡の瞬間「ダイヤモンド富士」と、朝陽に染まる真紅の「紅富士」。世界遺産・忍野八海のエメラルドの湧水池と白雪の茅葺き民家。冷えた体を芯から温める熱々の甲州ほうとう鍋や甲州ワインビーフ、高アルカリ温泉の富士見露天風呂を満喫する冬の至高旅をご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function YamanashiYamanakakoOshinoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」＆富士山を望む絶景温泉宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-yamanakako-oshino-diamond-fuji-houtou-stay/"} />
+        <ShareButtons title={"【冬の山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」"} url={"https://croud-travel.pages.dev/winter-yamanashi-yamanakako-oshino-diamond-fuji-houtou-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -670,7 +677,17 @@ export default function YamanashiYamanakakoOshinoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」＆富士山を望む絶景温泉宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-yamanakako-oshino-diamond-fuji-houtou-stay/"} />
+        <ShareButtons title={"【冬の山梨】冬の澄天に輝く「ダイヤモンド富士」と雪化粧の忍野八海・熱々「甲州ほうとう鍋」"} url={"https://croud-travel.pages.dev/winter-yamanashi-yamanakako-oshino-diamond-fuji-houtou-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamanashi-yamanakako-oshino-diamond-fuji-houtou-stay" />
 </div>

@@ -56,6 +56,13 @@ export default function FurusatoFeaturePage() {
             <span>天然クエ鍋・幻の高級魚特集</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">天然クエ鍋＆幻の高級魚グルメ宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             深海の岩礁に潜み、一本釣りでしか獲れないことから「幻の高級魚」と呼ばれるクエ。上品で淡白な白身でありながら、皮と身の間のゼラチン質にはコラーゲンと濃厚な旨味が凝縮されています。フグよりも美味と称されるクエの薄造り、骨から出汁を取った黄金色のクエ鍋、香ばしいカブト焼き。本場・紀州や長崎五島、土佐の老舗名湯宿で味わう本物の味覚を、楽天ふるさと納税のトラベルクーポンでお得に堪能しましょう。
           </p>
@@ -112,7 +119,7 @@ export default function FurusatoFeaturePage() {
             </div>
             <h3 className="text-lg font-bold text-stone-200 mb-2">ふるさと納税クーポンで高価格なクエ特選プランを実質自己負担2,000円で予約</h3>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              1人前数万円にもなる最高級天然クエ会席を、寄附上限額の範囲内で賢くお得に味わえるのがふるさと納税最大の醍醐味です。
+              1人前数万円にもなる極上天然クエ会席を、寄附上限額の範囲内で賢くお得に味わえるのがふるさと納税最大の醍醐味です。
             </p>
           </div>
           
@@ -775,40 +782,7 @@ export default function FurusatoFeaturePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "南紀白浜や五島列島の名宿で、冬季限定の本場天然クエフルコース（薄造り・クエ鍋）プランにも使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、幻の高級魚として名高い「本クエ」の刺身・ちり鍋・唐揚げ・雑炊が付いた冬季特選宿泊プランに全額利用可能です。冬の味覚の最高峰を、ふるさと納税クーポンで賢くお得に味わえます。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. すでに予約している宿泊にもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。"}}, {"@type": "Question", "name": "Q. ワンストップ特例申請の提出期限はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。"}}, {"@type": "Question", "name": "Q. 宿泊クーポンの有効期限はどのくらいありますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。"}}, {"@type": "Question", "name": "Q. 南紀白浜や五島列島の名宿で、冬季限定の本場天然クエフルコース（薄造り・クエ鍋）プランにも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、幻の高級魚として名高い「本クエ」の刺身・ちり鍋・唐揚げ・雑炊が付いた冬季特選宿泊プランに全額利用可能です。冬の味覚の最高峰を、ふるさと納税クーポンで賢くお得に味わえます。"}}]
           })
         }}
       />
@@ -838,6 +812,16 @@ export default function FurusatoFeaturePage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-kue-gourmet-luxury-fish-stay" />
 </div>
   );

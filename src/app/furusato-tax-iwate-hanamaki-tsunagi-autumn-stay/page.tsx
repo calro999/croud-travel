@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド',
+  title: '岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛',
   description: '10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる冬の温泉情緒絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。',
   keywords: ["岩手", "花巻温泉郷", "いわて牛", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド',
+    title: '岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛',
     description: '10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる冬の温泉情緒絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。',
     url: 'https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "岩手・花巻温泉郷＆盛岡の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月中旬〜11月上旬（台川・豊沢川渓谷の錦秋グラデーションと名湯巡り）が見頃のピークとなります。山々や高原・歴史ある町並みの鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、楽天ふるさと納税で対象自治体に寄付を行うと、即時〜翌営業日にはアカウントに楽天トラベルクーポンが付与され、そのまま楽天トラベルでの宿泊予約時に割引としてご利用いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "岩手・花巻温泉郷＆盛岡へのアクセスや秋旅の注意点はありますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差や高原・山間部の冷え込みがあるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「花巻温泉 佳松園」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「花巻温泉 佳松園」へは、花巻IC：右折後直進4km（5分）、JR新花巻駅・JR花巻駅：無料送迎バス20分（定時運行・完全予約制）。最寄りの新花巻駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「花巻温泉 佳松園」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「花巻温泉 佳松園」は『とろとろの湯と心に残るおもてなし。特別な日を佳松園で過ごす愉しみ。花巻ICよりわずか5分の別世界。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「花巻温泉 佳松園」と「花巻温泉 ホテル冬の温泉情緒館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
 
@@ -90,13 +65,20 @@ export default function Page() {
       />
 
       {/* ヘッダーナビゲーション */}
-      {/* ヒーローセクション */}
+      ,{/* ヒーローセクション */}
       <section className="relative bg-stone-900 text-white py-16 px-4 md:py-24">
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬景色と名湯渓谷と前沢牛・いわて牛</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の岩手・花巻温泉郷＆盛岡つなぎ温泉を特集。宮沢賢治ゆかりのイーハトーブの山々が黄金色に染まる冬の温泉情緒絶景、12の個性豊かな名湯、前沢牛や白金豚を堪能できる厳選3宿と楽天ふるさと納税の活用術をご紹介。
           </p>
@@ -334,7 +316,7 @@ export default function Page() {
         {/* よくある質問（FAQ） */}
         
 
-        {/* 関連特集リンク */}
+        ,{/* 関連特集リンク */}
         <section className="bg-amber-50/50 p-6 rounded-xl border border-amber-200 space-y-4">
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
@@ -582,6 +564,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"岩手・花巻温泉郷＆盛岡つなぎ温泉！奥羽山脈の冬の温泉情緒渓谷と前沢牛・いわて牛"} url={"https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 岩手・花巻温泉郷＆盛岡つなぎ温泉の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-iwate-hanamaki-tsunagi-autumn-stay" />
 </div>

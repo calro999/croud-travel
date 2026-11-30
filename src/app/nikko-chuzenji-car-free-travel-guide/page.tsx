@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/nikko-chuzenji-car-free-travel-guide/" },
-  title: "日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産＆奥日光湯宿",
+  title: "日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産",
   description: "電車とバスだけで巡る日光完全ガイド！新型特急スペーシアX、日光WEBフリーパス、東武バスを活用して東照宮・いろは坂・華厳の滝・中禅寺湖遊覧船・奥日光硫黄泉旅館をスムーズに回る乗り継ぎタイムテーブル。",
   keywords: ["日光", "中禅寺湖", "車なし観光", "1泊2日モデルコース", "東武特急スペーシアX", "東武バスで行く世界遺産", "奥日光湯宿"],
   openGraph: {
-    title: "日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産＆奥日光湯宿",
+    title: "日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産",
     description: "電車とバスだけで巡る日光完全ガイド！新型特急スペーシアX、日光WEBフリーパス、東武バスを活用して東照宮・いろは坂・華厳の滝・中禅寺湖遊覧船・奥日光硫黄泉旅館をスムーズに回る乗り継ぎタイムテーブル。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産＆奥日光湯宿",
+    title: "日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産",
     description: "電車とバスだけで巡る日光完全ガイド！新型特急スペーシアX、日光WEBフリーパス、東武バスを活用して東照宮・いろは坂・華厳の滝・中禅寺湖遊覧船・奥日光硫黄泉旅館をスムーズに回る乗り継ぎタイムテーブル。",
   }
 };
@@ -211,6 +211,13 @@ export default function NikkoChuzenjiCarFreeTravelGuidePage() {
           </div>
 
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white drop-shadow-sm">「日光・中禅寺湖 車なし観光 1泊2日モデルコース」<br /> <span className="text-emerald-300">東武特急スペーシアX＆東武バスで行く世界遺産＆奥日光湯宿</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-emerald-50 leading-relaxed font-medium pt-2">
             急カーブのいろは坂や山道運転に自信がなくても大丈夫！浅草から最新特急「スペーシアX」で東武日光駅へダイレクト。そこから頻発する東武バスに乗り換えれば、日光東照宮、華厳の滝、中禅寺湖のレトロ洋館、そして奥日光の名湯まで、公共交通機関だけで快適かつ優雅に巡ることができます。
@@ -229,7 +236,7 @@ export default function NikkoChuzenjiCarFreeTravelGuidePage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産＆奥日光湯宿"} url={"https://croud-travel.pages.dev/nikko-chuzenji-car-free-travel-guide/"} />
+        <ShareButtons title={"日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産"} url={"https://croud-travel.pages.dev/nikko-chuzenji-car-free-travel-guide/"} />
       </div>
       </section>
 
@@ -409,15 +416,15 @@ export default function NikkoChuzenjiCarFreeTravelGuidePage() {
                           NO IMAGE
                         </div>
                       )}
-                      {hotel.nearestStation && (
+                      ,{hotel.nearestStation && (
                         <span className="absolute top-3 left-3 bg-emerald-800/90 backdrop-blur-sm text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
                           🚉 {hotel.nearestStation}駅アクセス
                         </span>
                       )}
-                      {hotel.reviewAverage && (
+                      ,{hotel.reviewAverage && (
                         <span className="absolute top-3 right-3 bg-amber-500 text-white text-[11px] font-black px-2.5 py-1 rounded-full shadow flex items-center gap-1">
                           ★ {hotel.reviewAverage.toFixed(1)}
-                          {hotel.reviewCount && (
+                          ,{hotel.reviewCount && (
                             <span className="text-[9px] opacity-80">({hotel.reviewCount})</span>
                           )}
                         </span>
@@ -440,7 +447,7 @@ export default function NikkoChuzenjiCarFreeTravelGuidePage() {
                             <span className="">{hotel.access}</span>
                           </div>
                         )}
-                        {hotel.address1 && hotel.address2 && (
+                        ,{hotel.address1 && hotel.address2 && (
                           <div className="flex items-center gap-1.5 text-[11px] text-slate-400">
                             <span className="shrink-0">📍</span>
                             <span>{hotel.address1}{hotel.address2}</span>
@@ -502,7 +509,17 @@ export default function NikkoChuzenjiCarFreeTravelGuidePage() {
       </section>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産＆奥日光湯宿"} url={"https://croud-travel.pages.dev/nikko-chuzenji-car-free-travel-guide/"} />
+        <ShareButtons title={"日光・中禅寺湖 車なし観光 1泊2日モデルコース：東武特急スペーシアX＆東武バスで行く世界遺産"} url={"https://croud-travel.pages.dev/nikko-chuzenji-car-free-travel-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="nikko-chuzenji-car-free-travel-guide" />
 </div>

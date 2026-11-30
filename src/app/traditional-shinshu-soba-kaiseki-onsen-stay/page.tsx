@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 信州手打ち蕎麦会席×北アルプス展望名湯
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「挽きたて・打ちたて・茹でたて（信州手打ち蕎麦会席＆北アルプス展望温泉宿5選）」挽きたて・打ちたて・茹でたて！信州手打ち蕎麦会席＆北アルプス展望温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             澄んだ名水と寒暖差が育む長野県特産の信州蕎麦。職人が丹精込めて打つ十割蕎麦や蕎麦がき、信州プレミアム牛肉との贅沢な会席料理。北アルプスの雄峰を一望する展望露天風呂で心洗われる信州の休日。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「信州別所温泉 旅宿 上松や」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「信州別所温泉 旅宿 上松や」へは、JR北陸新幹線上田駅にて上田電鉄別所線に乗換、終点別所温泉駅より徒歩10分。最寄りの別所温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「信州別所温泉 旅宿 上松や」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「信州別所温泉 旅宿 上松や」は『楽天トラベルアワード7年連続受賞！（2025 シルバーアワード）。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「信州別所温泉 旅宿 上松や」と「信州別所温泉 玉屋旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「信州別所温泉 旅宿 上松や」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「信州別所温泉 旅宿 上松や」へは、JR北陸新幹線上田駅にて上田電鉄別所線に乗換、終点別所温泉駅より徒歩10分。最寄りの別所温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「信州別所温泉 旅宿 上松や」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「信州別所温泉 旅宿 上松や」は『楽天トラベルアワード7年連続受賞！（2025 シルバーアワード）。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「信州別所温泉 旅宿 上松や」と「信州別所温泉 玉屋旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -870,6 +877,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"挽きたて・打ちたて・茹でたて！信州手打ち蕎麦会席＆北アルプス展望温泉宿5選"} url={"https://croud-travel.pages.dev/traditional-shinshu-soba-kaiseki-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 挽きたて・打ちたて・茹でたての旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="traditional-shinshu-soba-kaiseki-onsen-stay" />
 </div>

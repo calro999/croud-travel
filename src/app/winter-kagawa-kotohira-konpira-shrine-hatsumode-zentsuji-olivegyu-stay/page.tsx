@@ -7,14 +7,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願！讃岐オリーブ牛＆こんぴら温泉郷名宿5選',
+  title: '【冬の香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願',
   description: '四国屈指のパワースポット「こんぴらさん」で迎える11〜1月の冬紀行。古くから「一生に一度はこんぴら参り」と親しまれる金刀比羅宮御本宮785段。',
   keywords: '金刀比羅宮 初詣, こんぴらさん 温泉, 善通寺 初詣, こんぴら温泉郷 名宿, 讃岐オリーブ牛, 紅梅亭, 琴参閣, 敷島館, 香川 冬旅行, 琴平温泉 露天風呂',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-kagawa-kotohira-konpira-shrine-hatsumode-zentsuji-olivegyu-stay/'
   },
   openGraph: {
-    title: '【11・12・1月香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願！讃岐オリーブ牛＆こんぴら温泉郷名宿5選',
+    title: '【冬の香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願',
     description: '四国屈指のパワースポット「こんぴらさん」で迎える11〜1月の冬紀行。古くから「一生に一度はこんぴら参り」と親しまれる金刀比羅宮御本宮785段。',
     url: 'https://croud-travel.pages.dev/winter-kagawa-kotohira-konpira-shrine-hatsumode-zentsuji-olivegyu-stay/',
     type: 'article',
@@ -41,7 +41,7 @@ export default function KagawaKotohiraWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願！讃岐オリーブ牛＆こんぴら温泉郷名宿5選",
+    "headline": "【冬の香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願",
     "description": "四国屈指のパワースポット「こんぴらさん」で迎える11〜1月の冬紀行。古くから「一生に一度はこんぴら参り」と親しまれる金刀比羅宮御本宮785段・奥社1368段の石段参拝と新春初詣、弘法大師空海御誕生の地・総本山善通寺の厳かな祈願。冬の讃岐平野に映える讃岐富士（飯野山）の絶景。冷えた身体を芯から解きほぐす「こんぴら温泉郷」の名湯露天風呂と、冬に脂の甘みが極まる讃岐オリーブ牛、本場の熱々讃岐うどん、骨付鳥を味わい尽くす厳選名宿5選を徹底解説。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5901/5901.jpg",
     "datePublished": "2026-10-25T18:00:00+09:00",
@@ -112,7 +112,7 @@ export default function KagawaKotohiraWinterPage() {
       },
       {
         "@type": "Question",
-        "name": "冬の香川・讃岐旅行で絶対に食べたい名物グルメは？",
+        "name": "冬の香川・讃岐旅行でぜひ食べたい名物グルメは？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "冬の香川では、オリーブの搾り果実を与えて育てた「讃岐オリーブ牛」が脂の甘みと赤身の旨味のピークを迎えます。また、冬の讃岐うどんは熱々の「釜揚げうどん」や、いりこ出汁が香る「かけうどん」、根菜たっぷりの冬限定「しっぽくうどん」が格別です。さらに香川県民のソウルフードであるスパイシーな「骨付鳥（若どり・親どり）」や、冬の瀬戸内海で獲れる寒鰆（さわら）、オリーブハマチなど、冬ならではの濃密な美食が揃っています。"
@@ -245,7 +245,7 @@ export default function KagawaKotohiraWinterPage() {
       a: "善通寺は弘法大師空海御誕生の地であり、京都の東寺・高野山金剛峯寺と並ぶ弘法大師三大霊跡の一つ、四国八十八ヶ所霊場第75番札所です。琴平町から車で約15分、電車（JR土讃線）でも約10分と至近にあります。広大な境内は東院（伽藍）と西院（誕生院）に分かれ、国宝の金銅釈迦如来像や高さ43mの五重塔、大師堂の地下約100mを暗闇の中で進む「戒壇めぐり（かいだんめぐり）」が有名です。新年の心願成就や交通安全・厄除け祈願に多くの参拝者が訪れます。"
     },
     {
-      q: "冬の香川・讃岐旅行で絶対に食べたい名物グルメは？",
+      q: "冬の香川・讃岐旅行でぜひ食べたい名物グルメは？",
       a: "冬の香川では、オリーブの搾り果実を与えて育てた「讃岐オリーブ牛」が脂の甘みと赤身の旨味のピークを迎えます。また、冬の讃岐うどんは熱々の「釜揚げうどん」や、いりこ出汁が香る「かけうどん」、根菜たっぷりの冬限定「しっぽくうどん」が格別です。さらに香川県民のソウルフードであるスパイシーな「骨付鳥（若どり・親どり）」や、冬の瀬戸内海で獲れる寒鰆（さわら）、オリーブハマチなど、冬ならではの濃密な美食が揃っています。"
     },
     {
@@ -283,6 +283,13 @@ export default function KagawaKotohiraWinterPage() {
             <span>四国・香川 讃岐路 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願<br className="hidden md:inline" /> 讃岐オリーブ牛＆こんぴら温泉郷 名湯露天風呂宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             古くから「一生に一度はこんぴら参り」と日本人の憧れを集めてきた金刀比羅宮。冬の澄み渡る大気の中、象頭山の中腹へと続く785段の石段を踏みしめて迎える新春の祈願は、四国随一の神聖な力を放ちます。さらに弘法大師空海の生誕地・総本山善通寺の厳かな伽藍巡り、冬の讃岐平野に凛とそびえる讃岐富士（飯野山）。参拝の心地よい疲労を極上の自家源泉露天風呂が優しく包み込み、冬に旨味が凝縮する「讃岐オリーブ牛」や熱々の本場讃岐うどん、骨付鳥が旅の夜を満たします。新年の開運と心身の再生を叶える贅沢な冬旅へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function KagawaKotohiraWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願！讃岐オリーブ牛＆こんぴら温泉郷名宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-konpira-shrine-hatsumode-zentsuji-olivegyu-stay/"} />
+        <ShareButtons title={"【冬の香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-konpira-shrine-hatsumode-zentsuji-olivegyu-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -631,7 +638,17 @@ export default function KagawaKotohiraWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願！讃岐オリーブ牛＆こんぴら温泉郷名宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-konpira-shrine-hatsumode-zentsuji-olivegyu-stay/"} />
+        <ShareButtons title={"【冬の香川】四国随一の初詣「金刀比羅宮」785段石段と弘法大師誕生の地「善通寺」新春祈願"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-konpira-shrine-hatsumode-zentsuji-olivegyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagawa-kotohira-konpira-shrine-hatsumode-zentsuji-olivegyu-stay" />
 </div>

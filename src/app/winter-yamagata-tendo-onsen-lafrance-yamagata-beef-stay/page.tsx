@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス＆A5山形牛すき焼きの宿5選',
-  description: '将棋駒の生産量日本一を誇る山形の名湯「天童温泉」。11月から12月にかけて最盛期を迎える果物の女王「ラ・フランス」の芳醇な甘みと。',
+  title: '【冬の天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス',
+  description: '将棋駒の生産量日本一を誇る山形の名湯「天童温泉」。11月から12月にかけて最盛期を迎える果物の女王「ラ・フランス」の芳醇な甘みと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '天童温泉 宿泊, 天童温泉 11月 12月, ほほえみの宿 滝の湯, 天童荘, 天童ホテル, ラフランス 山形, 山形牛 すき焼き 天童, 将棋の里, 山寺 立石寺 雪景色',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス＆A5山形牛すき焼きの宿5選',
-    description: '将棋駒の生産量日本一を誇る山形の名湯「天童温泉」。11月から12月にかけて最盛期を迎える果物の女王「ラ・フランス」の芳醇な甘みと。',
+    title: '【冬の天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス',
+    description: '将棋駒の生産量日本一を誇る山形の名湯「天童温泉」。11月から12月にかけて最盛期を迎える果物の女王「ラ・フランス」の芳醇な甘みと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/53746/53746.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス＆A5山形牛すき焼きの宿5選",
+        alt: "【冬の天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function TendoWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay#article",
-        "headline": "【11・12月天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス＆A5山形牛すき焼きの宿5選",
+        "headline": "【冬の天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス",
         "description": "将棋駒の生産量日本一を誇る山形の名湯「天童温泉」。11月から12月にかけて最盛期を迎える果物の女王「ラ・フランス」の芳醇な甘みと、極上の霜降りを誇るブランド黒毛和牛「山形牛」のすき焼き・ステーキ会席。初冬の奥羽山脈の雪見露天風呂、山寺（立石寺）の初冬散策を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/53746/53746.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function TendoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "天童温泉の11月・12月の気候や雪はどのような状況ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月上旬から中旬は紅葉の終わりから晩秋の気候で、日中は12℃前後ですが朝晩は3℃〜5℃前後まで冷え込みます。11月下旬になると初雪が観測され、12月に入ると周囲の奥羽山脈や月山が白銀に覆われ、温泉街にも雪が積もる日が増えます。12月の平均気温は1℃前後で、防寒性の高いダウンコート、マフラー、滑りにくい冬用ブーツが必須です。お車でお越しの場合は山形自動車道や一般道が凍結・積雪するため、必ずスタッドレスタイヤを装着してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "山形特産『ラ・フランス』の旬と最も美味しい時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "ラ・フランスは山形県が全国生産量の約8割を占める特産品で、10月に収穫された後、低温でじっくりと『追熟（ついじゅく）』されることで、11月上旬から12月にかけて最も濃厚な甘みと芳醇な香りを放ちます。果肉がとろけるようになめらかになり、果汁が溢れ出すこの時期はまさに『果物の女王』と呼ばれるにふさわしい味わい。天童温泉の各旅館では、生食はもちろん、コンポートやシャーベット、前菜のアクセントなど工夫を凝らしたラ・フランス料理が振る舞われます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "天童が『将棋駒の街』と呼ばれる理由と、街で楽しめるスポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天童市は全国の将棋駒の約9割以上を生産する日本一の将棋の街です。江戸時代末期、天童織田藩が藩士の内職として将棋駒の製造を奨励したのが始まりとされています。街中には将棋の駒をかたどった橋の欄干や歩道の敷石、マンホール、駒の形をした郵便ポストが点在。JR天童駅直結の『天童市将棋資料館』では貴重な名駒や歴史が展示されており、温泉街の工房では自分だけの名前や文字を駒に彫る『将棋駒の彫り・書き体験』も人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "天童温泉から名所『山寺（立石寺）』へのアクセスと初冬の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "松尾芭蕉が『閑さや岩にしみ入る蝉の声』と詠んだ名刹・山寺（宝珠山立石寺）へは、天童温泉から車やタクシーで約15分、またはJR仙山線で天童駅から約20分（山寺駅下車）と非常に近いです。11月下旬から12月の初冬は、観光シーズンの混雑が落ち着き、墨絵のように雪化粧し始めた奇岩と堂宇の静寂な美しさを味わえます。石段には雪や凍結があるため、滑りにくいトレッキングシューズや長靴での参拝がおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "天童温泉の泉質と効能について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天童温泉は明治44年（1911年）、田んぼの井戸掘削中に偶然温泉が湧き出したのが始まりです。泉質はナトリウム・カルシウム-硫酸塩・塩化物温泉（弱アルカリ性）。無色透明で匂いも少なく、肌当たりが極めてまろやかです。硫酸塩泉の引き締め効果と塩化物泉の優れた保温・保湿効果を併せ持ち、入浴後も肌がすべすべになり湯冷めしにくいことから『美肌と温まりの名湯』として親しまれています。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay#hotels",
         "itemListElement": [
@@ -208,11 +162,11 @@ export default function TendoWinterPage() {
               access: "ＪＲ　天童駅より車で５分",
               special: "二十四節気のおもてなし。古き良き日本の宿でございます。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F70387%2F70387.html",
-              story: "天童温泉の街並みから一線を画した静謐な佇まい、数寄屋造りの平屋離れで極上の非日常を紡ぐ最高級老舗宿「天童荘」。各界の食通や文化人がお忍びで訪れる名宿で、館内には名茶人好みの茶室や美術品がさりげなく配されています。総檜造りの大浴場や露天風呂に注ぐ名湯は肌をしっとりと包み込み、初冬の静まり返った空気の中で木の温もりと温泉の芳香に満たされる至高のリラクゼーションを提供します。",
+              story: "天童温泉の街並みから一線を画した静謐な佇まい、数寄屋造りの平屋離れで極上の非日常を紡ぐ極上老舗宿「天童荘」。各界の食通や文化人がお忍びで訪れる名宿で、館内には名茶人好みの茶室や美術品がさりげなく配されています。総檜造りの大浴場や露天風呂に注ぐ名湯は肌をしっとりと包み込み、初冬の静まり返った空気の中で木の温もりと温泉の芳香に満たされる至高のリラクゼーションを提供します。",
               roomTip: "贅を尽くした離れスイートや数寄屋造り客室。専任の仲居さんによる細やかなもてなしと、庭園の初冬景色を愛でながら静かな時間を独占できます。",
               gourmetTip: "宿の名物である秘伝のタレで香ばしく焼き上げる「鰻蒲焼」と、極上霜降り山形牛のしゃぶしゃぶ・ステーキ懐石。旬の追熟されたラ・フランスの前菜やデザートが初冬の膳を華やかに彩ります。",
               highlights: [
-                "数寄屋造り平屋離れの最高級老舗宿＆名物鰻蒲焼とA5山形牛しゃぶしゃぶ懐石",
+                "数寄屋造り平屋離れの極上老舗宿＆名物鰻蒲焼とA5山形牛しゃぶしゃぶ懐石",
                 "総檜風呂から漂う木の香りと静寂＆皇族や文化人が愛した上質なもてなし",
                 "秘伝タレで焼く名物鰻と極上山形牛懐石＆ラ・フランスの創作前菜"
               ]
@@ -301,6 +255,13 @@ export default function TendoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月天童温泉の冬名湯と山形美食】<br className="hidden sm:inline" />
             将棋の里・雪見露天風呂と11月旬ラ・フランス＆A5山形牛すき焼きの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             奥羽山脈の初冬の山並みを望む将棋駒のふるさと「天童温泉」。11月から12月に最も甘く芳醇に香り立つラ・フランスと、極上の霜降りを誇るA5山形牛すき焼きに舌鼓を打ち、柔らかな美肌露天風呂で温まる贅沢な休日。
           </p>
@@ -311,7 +272,7 @@ export default function TendoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス＆A5山形牛すき焼きの宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay/"} />
+        <ShareButtons title={"【冬の天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -642,7 +603,7 @@ export default function TendoWinterPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-stone-900/90 hover:bg-stone-800 p-4 rounded-2xl transition border border-stone-800 block group"
             >
               <span className="text-xs text-emerald-300 font-semibold block mb-1">山形・銀山</span>
@@ -656,7 +617,7 @@ export default function TendoWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-emerald-200 transition">小野川温泉 小野小町ゆかりの美肌湯と米沢牛すき焼きの宿</h3>
             </Link>
             <Link 
-              href="/winter-zao-snow-monster-ice-tree-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="bg-stone-900/90 hover:bg-stone-800 p-4 rounded-2xl transition border border-stone-800 block group"
             >
               <span className="text-xs text-emerald-300 font-semibold block mb-1">山形・蔵王</span>
@@ -685,7 +646,17 @@ export default function TendoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス＆A5山形牛すき焼きの宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay/"} />
+        <ShareButtons title={"【冬の天童温泉の冬名湯と山形美食】将棋の里・雪見露天風呂と11月旬ラ・フランス"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-tendo-onsen-lafrance-yamagata-beef-stay" />
 </div>

@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町・丹波篠山牛を堪能する名宿5選',
+  title: '【冬の兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町',
   description: '11月15日の狩猟解禁とともに冬本番を迎える兵庫県・丹波篠山。丹波の深い山々で木の実を食べて育った天然猪肉は、冬の寒さとともに上質な白脂を蓄え。',
   keywords: '丹波篠山 ぼたん鍋, ぼたん鍋 発祥 宿, 篠山城下町 ホテル, 丹波篠山 冬 旅行, 篠山城下町ホテル NIPPONIA, 丹波篠山 近又, 豆家, 丹波篠山牛, 11月 12月 1月 兵庫 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/"
   },
   openGraph: {
-    title: '【11・12・1月兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町・丹波篠山牛を堪能する名宿5選',
+    title: '【冬の兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町',
     description: '11月15日の狩猟解禁とともに冬本番を迎える兵庫県・丹波篠山。丹波の深い山々で木の実を食べて育った天然猪肉は、冬の寒さとともに上質な白脂を蓄え。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/',
     type: 'article',
@@ -149,7 +149,7 @@ export default function HyogoTanbaSasayamaPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町・丹波篠山牛を堪能する名宿5選",
+    name: "【冬の兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町",
     description: "11月15日の狩猟解禁とともに冬本番を迎える兵庫県・丹波篠山。丹波の深い山々で木の実を食べて育った天然猪肉は、冬の寒さとともに上質な白脂を蓄え、最も美味とされる旬を迎えます。白味噌ベースの秘伝出汁に根菜を煮込み、牡丹の花に見立てて美しく盛り付けられた本場の「ぼたん鍋」は、身体の芯から温まる冬の日本最高峰の鍋料理です。徳川家康が築城した篠山城跡の雪景色、重要伝統的建造物群保存地区に指定された河原町妻入商家群の風情、丹波焼の器、幻の銘牛「丹波篠山牛」。歴史薫る古民家宿や料理旅館で過ごす至高の冬旅名宿5選を徹底解説します。",
     url: 'https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/',
     breadcrumb: {
@@ -199,7 +199,7 @@ export default function HyogoTanbaSasayamaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町・丹波篠山牛を堪能する名宿5選",
+    "headline": "【冬の兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町",
     "description": "11月15日の狩猟解禁とともに冬本番を迎える兵庫県・丹波篠山。丹波の深い山々で木の実を食べて育った天然猪肉は、冬の寒さとともに上質な白脂を蓄え、最も美味とされる旬を迎えます。白味噌ベースの秘伝出汁に根菜を煮込み、牡丹の花に見立てて美しく盛り付けられた本場の「ぼたん鍋」は、身体の芯から温まる冬の日本最高峰の鍋料理です。徳川家康が築城した篠山城跡の雪景色、重要伝統的建造物群保存地区に指定された河原町妻入商家群の風情、丹波焼の器、幻の銘牛「丹波篠山牛」。歴史薫る古民家宿や料理旅館で過ごす至高の冬旅名宿5選を徹底解説します。",
     "url": "https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/",
     "publisher": {
@@ -213,7 +213,7 @@ export default function HyogoTanbaSasayamaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町・丹波篠山牛を堪能する名宿5選", "item": "https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町", "item": "https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/" }
     ]
   };
 
@@ -240,6 +240,13 @@ export default function HyogoTanbaSasayamaPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">白銀の篠山城下町と秘伝味噌仕立ての極上猪肉<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-200 via-rose-300 to-amber-200"> 冬本番！丹波篠山「本場ぼたん鍋」発祥の味＆丹波篠山牛の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             11月中旬の狩猟解禁とともに、日本の鍋料理の頂点を極める季節が訪れます。丹波の山野で木の実を食んで育った天然猪の芳醇な旨みと、牡丹の花咲くごとく盛り付けられた本場「ぼたん鍋」。白雪をまとう篠山城跡の大書院、重伝建の妻入商家群、そして歴史ある古民家や老舗料理旅館で味わう至高の冬宵をご案内します。
@@ -259,7 +266,7 @@ export default function HyogoTanbaSasayamaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町・丹波篠山牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/"} />
+        <ShareButtons title={"【冬の兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町"} url={"https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -635,7 +642,17 @@ export default function HyogoTanbaSasayamaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町・丹波篠山牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/"} />
+        <ShareButtons title={"【冬の兵庫】冬本番！丹波篠山の本場「ぼたん鍋」発祥の味＆雪化粧の篠山城下町"} url={"https://croud-travel.pages.dev/winter-hyogo-tanba-sasayama-botannabe-castle-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-tanba-sasayama-botannabe-castle-stay" />
 </div>

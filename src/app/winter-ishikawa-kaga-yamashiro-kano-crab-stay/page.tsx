@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会席の宿5選',
-  description: '11月6日の北陸冬の風物詩・ズワイガニ漁解禁とともに美食の最盛期を迎える石川県・加賀温泉郷（山代温泉・山中温泉）。',
+  title: '【冬の加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会',
+  description: '11月6日の北陸冬の風物詩・ズワイガニ漁解禁とともに美食の最盛期を迎える石川県・加賀温泉郷（山代温泉・山中温泉）。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '加賀温泉郷 宿泊 11月 12月, 山代温泉 カニ 旅館, 山中温泉 加能ガニ 香箱ガニ, あらや滔々庵 ゆのくに天祥, 加賀温泉 おすすめ 宿, 九谷焼 温泉 会席, 加賀 冬 モデルコース',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay/",
   },
   openGraph: {
-    title: '【11・12月加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会席の宿5選',
-    description: '11月6日の北陸冬の風物詩・ズワイガニ漁解禁とともに美食の最盛期を迎える石川県・加賀温泉郷（山代温泉・山中温泉）。',
+    title: '【冬の加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会',
+    description: '11月6日の北陸冬の風物詩・ズワイガニ漁解禁とともに美食の最盛期を迎える石川県・加賀温泉郷（山代温泉・山中温泉）。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/1616/1616.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会席の宿5選",
+        alt: "【冬の加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function KagaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay#article",
-        "headline": "【11・12月加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会席の宿5選",
+        "headline": "【冬の加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会",
         "description": "11月6日の北陸冬の風物詩・ズワイガニ漁解禁とともに美食の最盛期を迎える石川県・加賀温泉郷（山代温泉・山中温泉）。開湯1300年の歴史を誇る名湯巡りと、青いタグが輝く石川ブランド「加能ガニ」や内子・外子が濃厚な「香箱ガニ」。九谷焼や山中塗の絢爛な器で冬の日本海会席を味わう極上の大人旅ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1616/1616.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -68,46 +68,8 @@ export default function KagaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "北陸のズワイガニ漁解禁日はいつですか？「加能ガニ」と「香箱ガニ」の違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "石川県をはじめとする北陸のズワイガニ漁は毎年11月6日に一斉解禁されます。『加能ガニ（かのうがに）』は石川県内の漁港で水揚げされた雄のズワイガニのことで、青いタグが付けられます。太い脚にぎっしり詰まった甘い身と濃厚なカニ味噌が特徴です。一方、『香箱ガニ（こうばこがに）』は雌のズワイガニのことで、漁期が11月6日から12月末までの約2ヶ月間と極めて限定されています。小ぶりながら、お腹の外子（プチプチとした卵）と甲羅の中の内子（濃厚な未受精卵）、カニ味噌が凝縮された冬の珍味です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "加賀温泉郷の11月・12月の気候と服装、雪への備えは必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "加賀温泉郷は11月中旬頃までは比較的穏やかですが、下旬から冷え込みが強まり、12月に入ると日本海特有の冬の気圧配置（雨やみぞれ、雪）が増えます。12月中旬以降は雪が積もることがあるため、お車の場合はスタッドレスタイヤが必須です。冬の北陸は湿り気を帯びた冷たい風が吹くため、防水・防寒性に優れたダウンジャケット、傘、滑りにくい靴を必ずご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "山代温泉と山中温泉の雰囲気の違いや見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "『山代温泉』は開湯1300年の歴史を持ち、共同浴場『総湯』『古総湯』を中心に紅殻格子の旅館が円状に連なる『湯の曲輪（ゆのがわ）』が象徴的。北大路魯山人ゆかりの地で、九谷焼の窯元巡りや町歩きが魅力です。一方、『山中温泉』は名勝・鶴仙渓の深い渓谷沿いに広がり、松尾芭蕉が愛した名湯。こおろぎ橋やあやとり橋を巡る渓谷美と、伝統工芸・山中漆器の職人技が息づく風光明媚な温泉地です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "北陸新幹線加賀温泉駅からのアクセスは便利ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "北陸新幹線の敦賀延伸開業により、東京方面や関西・中京方面からのアクセスが飛躍的に向上しました。加賀温泉駅からは、各主要旅館の無料送迎バス（要予約）または路線バス『キャン・バス』が運行されており、山代温泉へは約10分、山中温泉へは約15〜20分でスムーズに到着できます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function KagaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月加賀温泉郷の冬の贅と加能ガニ解禁】<br className="hidden sm:inline" />
             山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月6日のズワイガニ漁解禁。青いタグ光る石川の至宝「加能ガニ」と、12月末までの奇跡の味覚「香箱ガニ」。開湯1300年の名湯・山代温泉と鶴仙渓の渓谷美を誇る山中温泉。九谷焼や山中塗の絢爛たる器で味わう究極の冬の日本海グルメ旅へ。
           </p>
@@ -279,7 +248,7 @@ export default function KagaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay/"} />
+        <ShareButtons title={"【冬の加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会"} url={"https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -651,7 +620,17 @@ export default function KagaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay/"} />
+        <ShareButtons title={"【冬の加賀温泉郷の冬の贅と加能ガニ解禁】山代・山中温泉の歴史名湯と九谷焼で味わう極上ズワイガニ会"} url={"https://croud-travel.pages.dev/winter-ishikawa-kaga-yamashiro-kano-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ishikawa-kaga-yamashiro-kano-crab-stay" />
 </div>

@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛＆濃厚ふらのチーズフォンデュを堪能する冬リゾート名宿5選',
-  description: '11月下旬から1月、北海道の中央に位置するトマムと富良野は、氷点下20度〜30度にも達する極寒が生み出す世界屈指のパウダースノーと。',
+  title: '【冬の北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛',
+  description: '11月下旬から1月、北海道の中央に位置するトマムと富良野は、氷点下20度〜30度にも達する極寒が生み出す世界屈指のパウダースノーと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: 'トマム アイスヴィレッジ 冬, 霧氷テラス 星野リゾート, 富良野和牛 ステーキ, 富良野 チーズフォンデュ, リゾナーレトマム, トマムザタワー, 新富良野プリンスホテル, ラビスタ富良野ヒルズ, 11月 12月 1月 北海道旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-tomamu-furano-ice-village-wagyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛＆濃厚ふらのチーズフォンデュを堪能する冬リゾート名宿5選',
-    description: '11月下旬から1月、北海道の中央に位置するトマムと富良野は、氷点下20度〜30度にも達する極寒が生み出す世界屈指のパウダースノーと。',
+    title: '【冬の北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛',
+    description: '11月下旬から1月、北海道の中央に位置するトマムと富良野は、氷点下20度〜30度にも達する極寒が生み出す世界屈指のパウダースノーと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-tomamu-furano-ice-village-wagyu-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -122,7 +122,7 @@ export default function HokkaidoTomamuFuranoWinterPage() {
       },
       {
         '@type': 'Question',
-        name: "冬の富良野で絶対に食べたい名物グルメは何ですか？",
+        name: "冬の富良野でぜひ食べたい名物グルメは何ですか？",
         acceptedAnswer: {
           '@type': 'Answer',
           text: "厳しい寒さを乗り越える冬の富良野グルメの王道は「富良野和牛（ふらの和牛）」です。北海道の厳しい寒暖差の中で育てられた黒毛和牛で、融点が低い上質な脂の甘みと濃厚な赤身の旨味が特徴。すき焼きや炭火ステーキで食すと格別です。また、富良野の新鮮な生乳から作られる「ふらのチーズ」を使った濃厚な「チーズフォンデュ」は、地元の温野菜やバゲットを絡めて熱々をいただく冬の定番。さらに、玉ねぎとスパイスのコクが効いた「富良野オムカレー」や、ふらのワイン、濃厚な富良野牛乳のスイーツも必食です。"
@@ -251,7 +251,7 @@ export default function HokkaidoTomamuFuranoWinterPage() {
     "a": "トマムや富良野は内陸盆地気候のため、北海道内でも最も寒さが厳しい地域の一つです。11月下旬で最高気温3℃前後、最低気温マイナス5℃前後。12月〜1月の真冬期は、日中でも最高気温がマイナス5℃〜マイナス8℃にしかならず、朝晩や夜のアイスヴィレッジではマイナス15℃〜マイナス30℃近くまで急降下します。肌が露出していると凍傷の危険があるため、極地仕様の厚手ダウンジャケット（防風・耐水）、厚手の防寒スノーパンツ、耳が完全に隠れるニット帽、ネックウォーマー、防寒・防水スノーグローブ、厚手メリノウール靴下、靴底が厚く滑り止めが効いたスノーブーツ（保温インナー付き）が絶対必須です。"
   },
   {
-    "q": "冬の富良野で絶対に食べたい名物グルメは何ですか？",
+    "q": "冬の富良野でぜひ食べたい名物グルメは何ですか？",
     "a": "厳しい寒さを乗り越える冬の富良野グルメの王道は「富良野和牛（ふらの和牛）」です。北海道の厳しい寒暖差の中で育てられた黒毛和牛で、融点が低い上質な脂の甘みと濃厚な赤身の旨味が特徴。すき焼きや炭火ステーキで食すと格別です。また、富良野の新鮮な生乳から作られる「ふらのチーズ」を使った濃厚な「チーズフォンデュ」は、地元の温野菜やバゲットを絡めて熱々をいただく冬の定番。さらに、玉ねぎとスパイスのコクが効いた「富良野オムカレー」や、ふらのワイン、濃厚な富良野牛乳のスイーツも必食です。"
   },
   {
@@ -284,6 +284,13 @@ export default function HokkaidoTomamuFuranoWinterPage() {
             11月・12月・1月 北海道・氷の街アイスヴィレッジ＆白銀パウダースノー特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月北海道」氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛＆濃厚ふらのチーズフォンデュを堪能する冬リゾート名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             氷点下30度の極寒が生み出す青く輝く奇跡の氷の街「アイスヴィレッジ」、山頂に現れる白銀の花「霧氷テラス」。雪の森に優しい灯りがともる富良野ニングルテラスと、旨味あふれる極上富良野和牛、濃厚ふらのチーズフォンデュ。冬の北海道の最高峰を満喫する厳選リゾート宿をご紹介します。
           </p>
@@ -295,7 +302,7 @@ export default function HokkaidoTomamuFuranoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛＆濃厚ふらのチーズフォンデュを堪能する冬リゾート名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-tomamu-furano-ice-village-wagyu-stay/"} />
+        <ShareButtons title={"【冬の北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛"} url={"https://croud-travel.pages.dev/winter-hokkaido-tomamu-furano-ice-village-wagyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -619,7 +626,17 @@ export default function HokkaidoTomamuFuranoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛＆濃厚ふらのチーズフォンデュを堪能する冬リゾート名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-tomamu-furano-ice-village-wagyu-stay/"} />
+        <ShareButtons title={"【冬の北海道】氷の街トマム「アイスヴィレッジ」と白銀の富良野・極上富良野和牛"} url={"https://croud-travel.pages.dev/winter-hokkaido-tomamu-furano-ice-village-wagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-tomamu-furano-ice-village-wagyu-stay" />
 </div>

@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税厳選ガイド那須・神戸・幕張',
+  title: '甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税',
   description: '春の訪れを告げる真っ赤な宝石！全国屈指のパティシエが腕を振るう豪華ストロベリービュッフェを名門ホテルで堪能。とちおとめ＆スカイベリーの食べ比べと那須高原バイキングが圧巻の「ホテルエピナール那須」、天然温泉スパと優雅なストロベリーアフタヌーンティー・スイーツフェアが人気の「神戸ベイシェ…',
   keywords: ["2026年最新", "那須", "神戸", "幕張", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-strawberry-buffet-sweets-resort-hotel-stay/' },
   openGraph: {
-    title: '甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税厳選ガイド那須・神戸・幕張',
-    description: '春の訪れを告げる真っ赤な宝石！全国屈指のパティシエが腕を振るう豪華ストロベリービュッフェを名門ホテルで堪能。とちおとめ＆スカイベリーの食べ比べと那須高原バイキングが圧巻の「ホテルエピナール那須」、天然温泉スパと優雅なストロベリーアフタヌーンティー・スイーツフェアが人気の「神戸ベイシェラトン ホテル＆タワーズ」、スーパーあまおうショートケーキで名高いホテルニューオータニ直営「ホテルニューオータニ幕張」。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税',
+    description: '春の訪れを告げる真っ赤な宝石！全国屈指のパティシエが腕を振るう豪華ストロベリービュッフェを名門ホテルで堪能。とちおとめ＆スカイベリーの食べ比べと那須高原バイキングが圧巻の「ホテルエピナール那須」、天然温泉スパと優雅なストロベリーアフタヌーンティー・スイーツフェアが人気の「神戸ベイシェラトン ホテル＆…',
     url: baseUrl + '/furusato-tax-strawberry-buffet-sweets-resort-hotel-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoStrawberryBuffetSweetsStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「那須温泉 ホテルエピナール那須」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「那須温泉 ホテルエピナール那須」へは、お車で 那須I.Cより10分、 JRで 東北新幹線・東北本線 那須塩原駅から無料シャトルバスで30分（要予約）。最寄りの那須塩原駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「那須温泉 ホテルエピナール那須」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「那須温泉 ホテルエピナール那須」は『地元の旬菜にこだわる食事＆施設充実のトップリゾート。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「那須温泉 ホテルエピナール那須」と「神戸ベイシェラトンホテル＆タワーズ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「那須温泉 ホテルエピナール那須」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「那須温泉 ホテルエピナール那須」へは、お車で 那須I.Cより10分、 JRで 東北新幹線・東北本線 那須塩原駅から無料シャトルバスで30分（要予約）。最寄りの那須塩原駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「那須温泉 ホテルエピナール那須」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「那須温泉 ホテルエピナール那須」は『地元の旬菜にこだわる食事＆施設充実のトップリゾート。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「那須温泉 ホテルエピナール那須」と「神戸ベイシェラトンホテル＆タワーズ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,9 +71,16 @@ export default function FurusatoStrawberryBuffetSweetsStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             旬のいちごスイーツビュッフェ＆優雅なリゾートホテル特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税厳選ガイド那須・神戸・幕張</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
-            冬から春にかけて全国の高級ホテルが最も華やぐ季節のイベント「ストロベリービュッフェ＆いちごフェア」。みずみずしく大粒のブランド苺をそのまま食べ比べできるフレッシュコーナーをはじめ、しっとりとしたスポンジと最高級生クリームがとろけ合う名物ショートケーキ、サクサクのミルフィーユ、香ばしいタルト、華やかなパフェやチョコファウンテンまで、ホテル専属パティシエの技と美意識が詰まったスイーツたちがテーブルを彩ります。日本一のいちご王国・栃木県で「とちおとめ」や「スカイベリー」をふんだんに使った豪華スイーツバイキングと温泉を満喫できる那須高原の「ホテルエピナール那須」、自家源泉の天然温泉スパ「濱泉」と洗練されたシェラトンブランドのストロベリーフェアを優雅に味わう「神戸ベイシェラトン ホテル＆タワーズ」、そして「スーパーあまおうショートケーキ」をはじめとするホテルスイーツの最高峰をビュッフェスタイルで惜しみなく提供する「ホテルニューオータニ幕張」。大人も子どもも笑顔になれる魅惑のストロベリーステイを、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使って実質自己負担2,000円で賢く予約し、甘く優雅な非日常の休日をお楽しみください。
+            冬から春にかけて全国の高級ホテルが最も華やぐ季節のイベント「ストロベリービュッフェ＆いちごフェア」。みずみずしく大粒のブランド苺をそのまま食べ比べできるフレッシュコーナーをはじめ、しっとりとしたスポンジと極上生クリームがとろけ合う名物ショートケーキ、サクサクのミルフィーユ、香ばしいタルト、華やかなパフェやチョコファウンテンまで、ホテル専属パティシエの技と美意識が詰まったスイーツたちがテーブルを彩ります。日本一のいちご王国・栃木県で「とちおとめ」や「スカイベリー」をふんだんに使った豪華スイーツバイキングと温泉を満喫できる那須高原の「ホテルエピナール那須」、自家源泉の天然温泉スパ「濱泉」と洗練されたシェラトンブランドのストロベリーフェアを優雅に味わう「神戸ベイシェラトン ホテル＆タワーズ」、そして「スーパーあまおうショートケーキ」をはじめとするホテルスイーツの最高峰をビュッフェスタイルで惜しみなく提供する「ホテルニューオータニ幕張」。大人も子どもも笑顔になれる魅惑のストロベリーステイを、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使って実質自己負担2,000円で賢く予約し、甘く優雅な非日常の休日をお楽しみください。
           </p>
           <div className="flex flex-wrap gap-4 pt-4 border-t border-amber-900/50 text-xs text-amber-200/90 font-medium">
             <span>✓ 寄付額の最大30％相当が宿泊クーポンに</span>
@@ -98,7 +105,7 @@ export default function FurusatoStrawberryBuffetSweetsStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税厳選ガイド那須・神戸・幕張"} url={"https://croud-travel.pages.dev/furusato-tax-strawberry-buffet-sweets-resort-hotel-stay/"} />
+        <ShareButtons title={"甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-strawberry-buffet-sweets-resort-hotel-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoStrawberryBuffetSweetsStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -580,7 +587,17 @@ export default function FurusatoStrawberryBuffetSweetsStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税厳選ガイド那須・神戸・幕張"} url={"https://croud-travel.pages.dev/furusato-tax-strawberry-buffet-sweets-resort-hotel-stay/"} />
+        <ShareButtons title={"甘酸っぱい贅沢！いちごスイーツビュッフェ＆高級リゾートホテルステイ×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-strawberry-buffet-sweets-resort-hotel-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 甘酸っぱい贅沢の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-strawberry-buffet-sweets-resort-hotel-stay" />
 </div>

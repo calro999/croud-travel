@@ -50,6 +50,13 @@ export default function AutumnBudgetHotelsPage() {
             <span>広大な鳥取砂丘の秋風紋＆地元限定の幻のモサエビ・鳥取和牛</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">「鳥取駅前」黄金の鳥取砂丘＆幻のモサエビ！<br className="hidden sm:inline" />3,000円台〜泊まれる格安・高コスパ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-amber-100/90 max-w-2xl mx-auto leading-relaxed">
             東西16kmに広がる日本最大級の海岸砂丘「鳥取砂丘」。秋風が砂の上に描く美しい「風紋」と、日本海に沈む茜色の夕日は息をのむ美しさ。鮮度が落ちやすく県外に出回らない幻のエビ「モサエビ」の濃厚な甘みや、霜降り「鳥取和牛」に舌鼓！鳥取駅周辺で3,000円台〜泊まれる優良ホテルを厳選。
           </p>
@@ -564,7 +571,17 @@ export default function AutumnBudgetHotelsPage() {
         <ShareButtons title={"鳥取駅前：黄金の鳥取砂丘＆幻のモサエビ・鳥取和牛！3,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-tottori-station-sakyu-mosaebi-beef-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-tottori-station-sakyu-mosaebi-beef-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-tottori-station-sakyu-mosaebi-beef-hotels-stay" />
         </div>
 
       </main>

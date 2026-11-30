@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選',
-  description: '南北朝時代の萩姫伝説が息づく郡山の奥座敷「磐梯熱海温泉」。pH9を超えるアルカリ性単純泉と。',
+  title: '【冬の磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛',
+  description: '南北朝時代の萩姫伝説が息づく郡山の奥座敷「磐梯熱海温泉」。pH9を超えるアルカリ性単純泉と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '磐梯熱海温泉 宿泊, 磐梯熱海温泉 11月 12月, ホテル華の湯, 離れの宿 よもぎ埜, 四季彩 一力, 守田屋, 萩姫伝説 美人の湯, 猪苗代湖 白鳥 飛来, 福島牛 すき焼き, 会津新酒',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/",
   },
   openGraph: {
-    title: '【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選',
-    description: '南北朝時代の萩姫伝説が息づく郡山の奥座敷「磐梯熱海温泉」。pH9を超えるアルカリ性単純泉と。',
+    title: '【冬の磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛',
+    description: '南北朝時代の萩姫伝説が息づく郡山の奥座敷「磐梯熱海温泉」。pH9を超えるアルカリ性単純泉と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/15988/15988.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選",
+        alt: "【冬の磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function BandaiAtamiWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay#article",
-        "headline": "【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選",
+        "headline": "【冬の磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛",
         "description": "南北朝時代の萩姫伝説が息づく郡山の奥座敷「磐梯熱海温泉」。pH9を超えるアルカリ性単純泉と、元湯の「ぬる湯」＆自家源泉「あつ湯」の交互浴で至高の美肌効果を体感。11月にシベリアから猪苗代湖へ飛来する優美な白鳥群と磐梯山初冠雪、極上の霜降り福島牛、会津郷土料理こづゆ、初冬のしぼりたて新酒地酒を堪能する名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/15988/15988.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function BandaiAtamiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "磐梯熱海温泉の『萩姫伝説（はぎひめでんせつ）』とはどのような歴史ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南北朝時代、京の都に住んでいた公家の姫・萩姫（はぎひめ）は、不治の不治の病に侵されて苦しんでいました。ある夜、不動明王が夢枕に立ち『京を去り、東北へ向かって五百本目の川を遡れば霊泉がある。その湯に浸かれば病は平癒する。』と告げました。萩姫はお告げを信じて過酷な旅を続け、数えて五百本目の川（現在の五百川）を遡ったところで温泉を発見。その湯に浸かったところ、たちまち病が治り、以前にも増して透き通るような白肌の美女になったと伝えられています。この伝説から磐梯熱海温泉は『美人の湯』として知られるようになりました。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "磐梯熱海温泉の名物入浴法『ぬる湯とあつ湯の交互浴』の入り方と効果は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "磐梯熱海温泉には、開湯伝説ゆかりの源泉温度約30℃〜35℃前後の『元湯（ぬる湯）』と、後年掘削された約48℃〜50℃前後の『新湯・自家源泉（あつ湯）』の2つの異なる源泉が存在します。まずあつ湯に浸かって体を芯まで温め、血管を広げた後、ぬる湯（体温に近い人肌の湯）にゆっくり浸かります。これを2〜3回繰り返す交互浴により、自律神経が整い、末梢血管が刺激されて血行が劇的に促進されます。湯上がりには肌がツルツルになり、深いリラクゼーション効果が得られます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の猪苗代湖の白鳥飛来スポットと見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "磐梯熱海温泉から車で約20〜25分、またはJR磐越西線でアクセスできる『猪苗代湖』には、毎年10月下旬から11月上旬にかけてシベリアから数百羽から数千羽のコハクチョウやオオハクチョウが越冬のために飛来します。特に志田浜（しだはま）や白鳥浜、青松浜は間近で優雅に泳ぐ白鳥の姿を観察できる名所です。初冬の澄み渡る青空、初冠雪で白く輝く雄大な磐梯山、そして青い湖面に浮かぶ純白の白鳥たちのコントラストは、この季節にしか見られない息をのむ絶景です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "磐梯熱海温泉へのアクセス（電車・車）について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "磐梯熱海温泉は東北新幹線の停車駅である『JR郡山駅』から極めて近く、JR磐越西線（会津若松方面行き）に乗り換えて約15〜20分で最寄りの『磐梯熱海駅』に到着します。駅からは多くの宿へ徒歩数分〜10分程度で移動できます。お車の場合は東北自動車道・郡山ICまたは磐越自動車道・磐梯熱海ICから約5〜15分と高速道路のアクセスも抜群です。首都圏（東京）から新幹線利用で約1時間40分前後と、初冬の温泉旅に非常に便利な立地です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の磐梯熱海温泉の気候や雪は？道路の凍結はありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月上旬は晩秋の気候で紅葉の余韻が残りますが、朝晩は3℃〜5℃前後まで冷え込みます。11月下旬になると周囲の山々に雪が降り始め、12月に入ると温泉街でも本格的な降雪・積雪が見られます。12月の平均気温は0℃前後となるため、ダウンジャケット、厚手のセーター、マフラー、手袋、滑り止め付きの冬用ブーツが必要です。11月中旬以降にお車で訪れる場合は、磐越道や一般道が凍結・積雪する可能性が高いため、必ずスタッドレスタイヤ（冬用タイヤ）を装着してください。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function BandaiAtamiWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】<br className="hidden sm:inline" />
             萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             郡山の奥座敷に湧く800年の美肌名湯「磐梯熱海温泉」。pH9を超える柔らかなアルカリ性単純泉とぬる湯交互浴で潤い、11月に猪苗代湖へ飛来する白鳥の群れと雪化粧の磐梯山、とろける極上福島牛と会津新酒を味わう冬の旅。
           </p>
@@ -311,7 +272,7 @@ export default function BandaiAtamiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/"} />
+        <ShareButtons title={"【冬の磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛"} url={"https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -689,7 +650,17 @@ export default function BandaiAtamiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/"} />
+        <ShareButtons title={"【冬の磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛"} url={"https://croud-travel.pages.dev/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukushima-bandai-atami-onsen-bihada-swan-stay" />
 </div>

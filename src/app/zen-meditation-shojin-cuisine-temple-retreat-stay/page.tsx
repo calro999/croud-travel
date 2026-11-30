@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「高野山 宿坊 無量光院」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「高野山 宿坊 無量光院」へは、高野山駅より南海りんかんバス経由で高野警察前バス停下車後徒歩1分。最寄りの高野下駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「高野山 宿坊 無量光院」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「高野山 宿坊 無量光院」は『上杉謙信、織田信長所縁の伝統院。広大な庭園が随所から拝観でき全室WI-FI完備。本格的勤行。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「高野山 宿坊 無量光院」と「高野山 宿坊 龍泉院」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「高野山 宿坊 無量光院」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「高野山 宿坊 無量光院」へは、高野山駅より南海りんかんバス経由で高野警察前バス停下車後徒歩1分。最寄りの高野下駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「高野山 宿坊 無量光院」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「高野山 宿坊 無量光院」は『上杉謙信、織田信長所縁の伝統院。広大な庭園が随所から拝観でき全室WI-FI完備。本格的勤行も圧巻。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「高野山 宿坊 無量光院」と「高野山 宿坊 龍泉院」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             坐禅・精進料理・宿坊特化
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">禅寺坐禅体験＆精進料理宿坊厳選ガイド「高野山・永平寺・京都リトリート」</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl">
             朝露に濡れる苔庭、早朝の澄んだ空気に響く鐘の音と読経。日常の喧騒や情報過多のデジタル社会から身を置き、呼吸を整えて無心になる「坐禅（ざぜん）体験」。五味五色五法に基づき命に感謝していただく色彩豊かな「精進料理」、そして僧侶とともに過ごす「朝のお勤め」。現代人の心身を芯からリセットする、本物の禅と宿坊の旅へご案内します。
           </p>
@@ -88,7 +95,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: koyasan_zen_shukubo_stay */}
+        ,{/* セクション: koyasan_zen_shukubo_stay */}
         <section className="mb-16 bg-white rounded-2xl shadow-sm border border-stone-200/80 p-6 md:p-8">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3 py-1 bg-amber-100 text-amber-900 rounded-full text-xs font-bold tracking-wider">
@@ -474,6 +481,16 @@ export default function Page() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"禅寺坐禅体験＆精進料理宿坊厳選ガイド「高野山・永平寺・京都リトリート」"} url={"https://croud-travel.pages.dev/zen-meditation-shojin-cuisine-temple-retreat-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="zen-meditation-shojin-cuisine-temple-retreat-stay" />
 </div>

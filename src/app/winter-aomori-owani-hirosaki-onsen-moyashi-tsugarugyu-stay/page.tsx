@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛＆弘前城冬さくらライトアップを巡る名宿5選',
-  description: '11月中旬から12月の初冬、津軽富士・岩木山が白銀の雪化粧をまとい、津軽平野に凛とした冬の訪れを告げる季節。',
+  title: '【冬の津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛',
+  description: '11月中旬から12月の初冬、津軽富士・岩木山が白銀の雪化粧をまとい、津軽平野に凛とした冬の訪れを告げる季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '大鰐温泉 宿泊, 大鰐温泉もやし 宿, 津軽あっぷる牛, 弘前城 冬に咲くさくらライトアップ, 青森 ワイナリーホテル, ヤマニ仙遊館, 不二やホテル 大鰐, 11月 12月 青森温泉旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aomori-owani-hirosaki-onsen-moyashi-tsugarugyu-stay/"
   },
   openGraph: {
-    title: '【11・12月津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛＆弘前城冬さくらライトアップを巡る名宿5選',
-    description: '11月中旬から12月の初冬、津軽富士・岩木山が白銀の雪化粧をまとい、津軽平野に凛とした冬の訪れを告げる季節。',
+    title: '【冬の津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛',
+    description: '11月中旬から12月の初冬、津軽富士・岩木山が白銀の雪化粧をまとい、津軽平野に凛とした冬の訪れを告げる季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-aomori-owani-hirosaki-onsen-moyashi-tsugarugyu-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -52,7 +52,7 @@ export default function AomoriOwaniHirosakiWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛＆弘前城冬さくらライトアップを巡る名宿5選",
+        "headline": "【冬の津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛",
         "description": "11月中旬から12月の初冬、津軽富士・岩木山が白銀の雪化粧をまとい、津軽平野に凛とした冬の訪れを告げる季節。青森県南津軽郡大鰐町は、開湯800年を超える津軽最古の歴史を誇る名湯・大鰐温泉が湯煙に包まれます。この時期、全国の美食家が熱い視線を注ぐのが、冬期限定で本格収穫される幻の伝統野菜「大鰐温泉もやし」。門外不出の一子相伝で、温泉の熱水と温泉水のみを用いて土耕栽培されるこのもやしは、30cmを超える長さとシャキシャキとした抜群の歯応え、芳醇な豆の香りを誇り、江戸時代には津軽藩主への献上品とされた至高の逸品です。熱々の「大鰐温泉もやし鍋」や、リンゴを食べて育った霜降り黒毛和牛「津軽あっぷる牛」のすき焼き・ステーキは初冬の寒さを一瞬で忘れさせる贅沢。さらに車で30分ほどの弘前では、弘前城外濠の雪景色を桜色に照らし出す幻想的な「冬に咲くさくらライトアップ」が開催されます。歴史ある共同浴場や登録有形文化財の宿など、津軽の冬情趣を心ゆくまで堪能できる厳選5宿を徹底ガイドします。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function AomoriOwaniHirosakiWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬期限定の伝統野菜「大鰐温泉もやし」とはどんな野菜？収穫時期や特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「大鰐温泉もやし」は、津軽郡大鰐町で350年以上の歴史を持つ門外不出の伝統野菜です。小粒の在来種大豆「小八ツ豆」を用い、温泉の地熱と温泉水のみを使って土耕栽培されます。長さは30cmを超え、一般的なもやしとは一線を画すシャキシャキとした芳醇な歯応えと、噛むほどに広がる大豆の甘み・香ばしさが特徴です。本格的な収穫期は11月中旬から翌年3月頃までの冬季限定で、津軽藩主・津軽信政公への献上品として珍重された歴史を持ちます。熱々のもやし鍋やお浸し、炒め物、すき焼きの具材として最高の味わいを楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "弘前城の「冬に咲くさくらライトアップ」の見どころや開催期間、大鰐温泉からの距離は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "弘前城（弘前公園）の「冬に咲くさくらライトアップ」は、毎年12月上旬から翌年2月下旬にかけて開催される初冬・真冬の名物イベントです。外濠沿いの桜の枝に降り積もった白い雪をピンク色のLEDライトでライトアップすることで、まるで真冬の夜に満開の桜が咲き誇っているかのような幻想的な絶景が浮かび上がります。大鰐温泉からは車で約25〜30分、JR奥羽本線でも大鰐温泉駅から弘前駅まで約11分とアクセス抜群。夕方に宿を早めに出発するか、夕食前後に立ち寄るモデルコースが大変人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の大鰐温泉・津軽エリアの気候と道路状況、スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月中旬を過ぎると大鰐町および津軽平野一帯は初雪を観測し、朝晩の気温は氷点下まで下がることが珍しくありません。12月に入ると本格的な積雪期を迎え、路面凍結（ブラックアイスバーン）や雪道運転への警戒が必須となります。そのため、11月中旬以降に車やレンタカーで訪れる際は、必ずスタッドレスタイヤ（冬用タイヤ）の装着車を利用してください。また、東北自動車道大鰐弘前ICから大鰐温泉街までは国道7号線を経由して約10分と除雪体制も整っていますが、急な吹雪や夜間の凍結には十分な車間距離を確保して慎重に走行してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "大鰐温泉の泉質と歴史、冬の湯冷め防止効果について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大鰐温泉は開湯から800年以上の歴史を誇り、平川の河原から湧出した温泉を津軽藩主が湯治に利用した津軽屈指の古湯です。泉質は「ナトリウム・カルシウム-塩化物・硫酸塩泉（弱アルカリ性低張性高温泉）」。塩化物泉特有の塩分が肌の表面に微細な皮膜を形成して汗の蒸発を防ぐため、湯上がりの保温効果が極めて高く「熱の湯」「温まりの湯」として親しまれています。さらに硫酸塩成分が肌をしっとりと滑らかに整えるため、冬の乾燥肌対策や冷え性改善にも最適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京や仙台方面から大鰐温泉へのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "新幹線を利用する場合、JR東京駅から東北・北海道新幹線「はやぶさ」で新青森駅まで約3時間〜3時間15分。新青森駅からJR奥羽本線の特急「つがる」または普通列車に乗り換え、約35〜45分で「大鰐温泉駅」に到着します。仙台駅からの場合は新幹線と特急を乗り継いで約2時間45分です。飛行機の場合は、青森空港から弘前バスターミナル行き連絡バスで約55分、弘前駅からJR奥羽本線で約11分。大鰐温泉街の各旅館へは大鰐温泉駅から徒歩5〜15分、または送迎車が利用可能です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function AomoriOwaniHirosakiWinterPage() {
             11月・12月津軽初冬特集・大鰐温泉もやし＆名湯探訪
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             350年受け継がれる冬限定の奇跡「大鰐温泉もやし」の芳醇な歯応えと、開湯800年を誇る津軽最古の温まり湯。
             津軽あっぷる牛のすき焼きと、初冬の夜空に雪が桜色に浮かぶ弘前城ライトアップを巡る旅へ。
@@ -376,7 +337,7 @@ export default function AomoriOwaniHirosakiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛＆弘前城冬さくらライトアップを巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-owani-hirosaki-onsen-moyashi-tsugarugyu-stay/"} />
+        <ShareButtons title={"【冬の津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛"} url={"https://croud-travel.pages.dev/winter-aomori-owani-hirosaki-onsen-moyashi-tsugarugyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -624,7 +585,7 @@ export default function AomoriOwaniHirosakiWinterPage() {
             <h3 className="font-bold text-stone-900 text-sm sm:text-base flex items-center gap-2 pt-2"><Landmark className="w-4 h-4 text-cyan-700" />
               地熱と温泉水のみで350年間繋がれる門外不出の栽培文化</h3>
             <p>
-              大鰐温泉もやしの栽培は、津軽藩政時代から門外不出の「土耕栽培」を守り続けています。ハウスの地下に温泉管を通し、源泉の地熱で室温と地温を一定に保ちながら、藁をかぶせた土壌に大豆を播種。水やりにもミネラル豊富な温泉水が使われます。太陽光を一切当てずに温泉の恵みだけで約1週間かけて育てられるため、茎が白くまっすぐに伸び、一般的な水耕栽培もやしでは絶対に生み出せない強烈なシャキシャキ感と大豆の濃厚な旨味が凝縮されます。地域の地質と温泉文化が一体となった日本農業遺産級の奇跡です。
+              大鰐温泉もやしの栽培は、津軽藩政時代から門外不出の「土耕栽培」を守り続けています。ハウスの地下に温泉管を通し、源泉の地熱で室温と地温を一定に保ちながら、藁をかぶせた土壌に大豆を播種。水やりにもミネラル豊富な温泉水が使われます。太陽光を一切当てずに温泉の恵みだけで約1週間かけて育てられるため、茎が白くまっすぐに伸び、一般的な水耕栽培もやしではぜひ生み出せない強烈なシャキシャキ感と大豆の濃厚な旨味が凝縮されます。地域の地質と温泉文化が一体となった日本農業遺産級の奇跡です。
             </p>
 
             <h3 className="font-bold text-stone-900 text-sm sm:text-base flex items-center gap-2 pt-2"><Sparkles className="w-4 h-4 text-cyan-700" />
@@ -688,7 +649,17 @@ export default function AomoriOwaniHirosakiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛＆弘前城冬さくらライトアップを巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-owani-hirosaki-onsen-moyashi-tsugarugyu-stay/"} />
+        <ShareButtons title={"【冬の津軽】冬限定「大鰐温泉もやし」と開湯800年の名湯・津軽あっぷる牛"} url={"https://croud-travel.pages.dev/winter-aomori-owani-hirosaki-onsen-moyashi-tsugarugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aomori-owani-hirosaki-onsen-moyashi-tsugarugyu-stay" />
 </div>

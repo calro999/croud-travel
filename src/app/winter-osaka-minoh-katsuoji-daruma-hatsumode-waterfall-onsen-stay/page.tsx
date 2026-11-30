@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら・箕面温泉＆北摂厳選名宿5選',
-  description: '大阪都心から電車で約30分の北摂に位置する箕面。11〜1月は晩秋の紅葉から冬の雪化粧へと移ろい。',
+  title: '【冬の大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら',
+  description: '大阪都心から電車で約30分の北摂に位置する箕面。11〜1月は晩秋の紅葉から冬の雪化粧へと移ろい。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '勝尾寺 初詣, 勝ちダルマ 勝尾寺, 箕面大滝 冬, 箕面大滝 氷瀑, もみじの天ぷら, 箕面温泉, 大江戸温泉物語 箕面観光ホテル, 不死王閣, 箕面萱野駅, 大阪 冬 旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-osaka-minoh-katsuoji-daruma-hatsumode-waterfall-onsen-stay/'
   },
   openGraph: {
-    title: '【11・12・1月大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら・箕面温泉＆北摂厳選名宿5選',
-    description: '大阪都心から電車で約30分の北摂に位置する箕面。11〜1月は晩秋の紅葉から冬の雪化粧へと移ろい。',
+    title: '【冬の大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら',
+    description: '大阪都心から電車で約30分の北摂に位置する箕面。11〜1月は晩秋の紅葉から冬の雪化粧へと移ろい。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-osaka-minoh-katsuoji-daruma-hatsumode-waterfall-onsen-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function OsakaMinohWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら・箕面温泉＆北摂厳選名宿5選",
+    "headline": "【冬の大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら",
     "description": "大阪都心から電車で約30分の北摂に位置する箕面。11〜1月は晩秋の紅葉から冬の雪化粧へと移ろい、日本の滝百選「箕面大滝」では冷え込みが厳しい日に清冽な氷紋や氷瀑が姿を現します。平安時代より勝運祈願の聖地として信仰を集める「勝尾寺」では、境内を埋め尽くす無数の赤い勝ちダルマと厳かな新春初詣。香ばしい伝統銘菓「もみじの天ぷら」や名水ゆば料理を味わい、関西屈指のトロトロ美肌湯「箕面温泉」「伏尾温泉」と北摂の厳選名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29844/29844.jpg",
     "datePublished": "2026-10-25T06:00:00+09:00",
@@ -87,53 +87,7 @@ export default function OsakaMinohWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "勝尾寺の新春初詣で「勝ちダルマ」を授かる作法と目入れの正しい手順は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "勝尾寺の「勝ちダルマ」は、他人に勝つことではなく『自分自身の甘えや弱さに打ち勝つ（自己の勝利）。』を祈願するものです。本堂でダルマを授かったら、まず裏面に今年達成したい大願や目標を墨で具体的に書き込みます。次に本堂のお香の煙に当てて心身を清め、強い決意を込めながらダルマの『右目（向かって左側）』に墨で黒目を入れます。一年間、自宅や職場の目立つ場所に安置して日々努力を重ね、見事大願が成就した際に感謝の心を込めて『左目（向かって右側）』を入れ、勝尾寺の奉納棚へ納めるのが伝統の習わしです。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬（11・12・1月）の箕面大滝と滝道の見どころ、氷紋・氷瀑が見られる気象条件は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "箕面大滝は落差33mの名瀑で、日本の滝百選に選定されています。11月はモミジの紅葉が美しく、12月中旬以降は葉が落ちて木立のシルエットと滝のダイナミックな岩肌が露わになります。1月〜2月の厳冬期、強い寒波が流入して氷点下の冷え込みが数日続くと、滝壺の岩肌に飛沫が凍りついて白銀の『氷紋』や『氷瀑』が出現することがあります。阪急箕面駅から大滝までは片道約2.7km（徒歩約40分）の舗装された「滝道」が整備されており、冬の清冽なマイナスイオンを浴びながら快適なウォーキングを楽しめます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "箕面名物「もみじの天ぷら」の歴史と味の特徴、どこで買える？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "「もみじの天ぷら」は、約1300年前に箕面山で修行していた修験道の開祖・役行者が、滝に映える紅葉の美しさに感銘を受け、灯明の油で紅葉を揚げて旅人に振る舞ったのが始まりと伝えられる歴史ある銘菓です。使用される葉は観賞用ではなく、食用に無農薬栽培された「一行寺楓（いっこうじかえで）」。収穫後に約1年間塩漬けにしてアクを抜き、塩出しした後に小麦粉・砂糖・白ごまを合わせた特製衣をつけて菜種油で丁寧に手揚げされます。カリッとした香ばしい歯ごたえと程よい甘み、ゴマの風味が絶妙で、阪急箕面駅から滝道沿いに並ぶ数々の老舗店で実演販売されています。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "北大阪急行の箕面萱野駅延伸により、勝尾寺へのアクセスはどう変わった？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "2024年に北大阪急行が千里中央から「箕面萱野駅」まで延伸開業したことで、大阪梅田や新大阪から乗り換えなしで箕面萱野駅まで直通約20〜25分でアクセスできるようになりました。箕面萱野駅前のバスターミナルからは、勝尾寺へ直行する路線バスが毎日運行されており、移動時間が大幅に短縮されています。また、土日祝日や正月三が日には箕面大滝周辺を結ぶ周遊バスも運行されるため、自家用車の冬道運転や駐車場渋滞を避けて快適に周遊できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の箕面温泉と池田・伏尾温泉の泉質・効能の違いは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "箕面温泉は地下約1000mから湧出する炭酸水素塩泉（重曹泉）で、ナトリウムイオンと炭酸水素イオンを極めて高濃度に含んでいます。角質を柔らかくして肌の汚れを落とすクレンジング効果があり、「美肌の湯」「関西の奥座敷の名湯」として親しまれています。一方、隣接する池田市の伏尾温泉は天然ラジウム温泉（単純弱放射能泉）で、浸かることで血行が促進され、身体の芯まで温まり免疫力を高めるホルミシス効果が期待できます。冬の寒さで縮こまった身体を解きほぐすのに、両温泉とも極めて贅沢な湯浴み環境を提供しています。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function OsakaMinohWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-rose-500 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -291,6 +240,13 @@ export default function OsakaMinohWinterFeaturePage() {
               11月・12月・1月冬の北摂探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「大阪・箕面＆勝尾寺」<br className="hidden sm:inline" /> 勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！<br /> 白銀の「箕面大滝」氷紋と名物もみじ天ぷら・箕面温泉名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-stone-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               北大阪急行の延伸で都心から直通約20分と飛躍的に身近になった北摂の奥座敷・箕面。境内の至る所を真っ赤な勝ちダルマが埋め尽くす「勝尾寺」で己に打ち勝つ新春初詣。冬の澄んだ大気の中、落差33mの名瀑「箕面大滝」が魅せる氷紋・氷瀑の神秘。1300年の歴史を紡ぐ香ばしい「もみじの天ぷら」と、トロトロの美肌名湯「箕面温泉」「伏尾温泉」を巡る至福の冬旅へご案内します。
             </p>
@@ -308,7 +264,7 @@ export default function OsakaMinohWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら・箕面温泉＆北摂厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-minoh-katsuoji-daruma-hatsumode-waterfall-onsen-stay/"} />
+        <ShareButtons title={"【冬の大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら"} url={"https://croud-travel.pages.dev/winter-osaka-minoh-katsuoji-daruma-hatsumode-waterfall-onsen-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -580,7 +536,7 @@ export default function OsakaMinohWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら・箕面温泉＆北摂厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-minoh-katsuoji-daruma-hatsumode-waterfall-onsen-stay/"} />
+        <ShareButtons title={"【冬の大阪】勝ち運の寺「勝尾寺」新春初詣と勝ちダルマ祈願！白銀の「箕面大滝」氷紋と名物もみじ天ぷら"} url={"https://croud-travel.pages.dev/winter-osaka-minoh-katsuoji-daruma-hatsumode-waterfall-onsen-stay/"} />
       </div>
       </main>
       </article>

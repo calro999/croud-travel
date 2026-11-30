@@ -71,6 +71,13 @@ export default function KamakuraVsEnoshimaPage() {
             Kamakura & Enoshima Day Trip Guide
           </div>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight">「鎌倉 vs 江の島 日帰りならどっち？」<br className="hidden md:block"/>半日・1日コース別の楽しみ方＆費用</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base font-medium text-blue-50 max-w-2xl bg-black/10 p-4 rounded-xl backdrop-blur-sm">
             東京からわずか1時間。アクセス抜群の「鎌倉」と「江の島」ですが、いざ日帰りで行くとなると「どっちに行こう？」「両方回れる？」と悩みますよね。<br/>
             実は、<strong>使える時間が「半日」か「丸1日」かで、最適なルートは全く異なります。</strong>
@@ -254,12 +261,12 @@ export default function KamakuraVsEnoshimaPage() {
                       目安：{hotel.hotelMinCharge.toLocaleString()}円〜 /人
                     </div>
                   )}
-                  {hotel.hotelSpecial && (
+                  ,{hotel.hotelSpecial && (
                     <p className="text-gray-600 text-sm mb-6 flex-grow">
                       {hotel.hotelSpecial}
                     </p>
                   )}
-                  {hotel.affiliateUrl && (
+                  ,{hotel.affiliateUrl && (
                     <a
                       href={hotel.affiliateUrl}
                       target="_blank"
@@ -277,7 +284,7 @@ export default function KamakuraVsEnoshimaPage() {
       )}
     
       
-        {/* Enriched Rakuten Travel Hotel Specs */}
+        ,{/* Enriched Rakuten Travel Hotel Specs */}
         <section data-enriched-rakuten-wiki="true" className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200 space-y-8 my-10">
           <div className="space-y-2 border-b border-stone-200 pb-4">
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
@@ -499,6 +506,16 @@ export default function KamakuraVsEnoshimaPage() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"鎌倉 vs 江の島 日帰りならどっち？：半日・1日コース別の楽しみ方＆費用を厳選ガイド"} url={"https://croud-travel.pages.dev/kamakura-vs-enoshima-day-trip/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kamakura-vs-enoshima-day-trip" />
 </div>

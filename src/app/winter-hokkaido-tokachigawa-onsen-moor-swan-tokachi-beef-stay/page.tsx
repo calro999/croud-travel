@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ＆十勝野チーズ会席を愉しむ名宿5選',
-  description: '11月から12月にかけて、広大な十勝平野に位置する十勝川温泉は、シベリアから優雅なオオハクチョウが越冬のために飛来し。',
+  title: '【冬の北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ',
+  description: '11月から12月にかけて、広大な十勝平野に位置する十勝川温泉は、シベリアから優雅なオオハクチョウが越冬のために飛来し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '十勝川温泉 宿泊, 十勝川温泉 ホテル, モール温泉 北海道, 十勝牛 ステーキ, 十勝川 白鳥 飛来 11月 12月, 十勝川温泉 第一ホテル, 観月苑, 三余庵, ホテル大平原, 笹井ホテル',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ＆十勝野チーズ会席を愉しむ名宿5選',
-    description: '11月から12月にかけて、広大な十勝平野に位置する十勝川温泉は、シベリアから優雅なオオハクチョウが越冬のために飛来し。',
+    title: '【冬の北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ',
+    description: '11月から12月にかけて、広大な十勝平野に位置する十勝川温泉は、シベリアから優雅なオオハクチョウが越冬のために飛来し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function HokkaidoTokachigawaWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay/"
         },
-        "headline": "【11・12月北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ＆十勝野チーズ会席を愉しむ名宿5選",
+        "headline": "【冬の北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ",
         "description": "11月から12月にかけて、広大な十勝平野に位置する十勝川温泉は、シベリアから優雅なオオハクチョウが越冬のために飛来し、澄み渡る「十勝晴れ」の青空と雪化粧した日高山脈が織りなす息を呑むような初冬の絶景を迎えます。世界でも極めて希少な太古の植物堆積層から湧く「植物性モール温泉」は、北海道遺産にも選定された天然の美肌化粧水。湯上がりに肌が驚くほどすべすべになり、体の芯までポカポカに温まります。夕食にはジューシーな十勝牛・十勝和牛のステーキ、濃厚な十勝野ラクレットチーズ、越冬野菜を贅沢に味わう厳選名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5818/5818.jpg",
         "datePublished": "2026-10-25T12:00:00+09:00",
@@ -139,10 +139,10 @@ export default function HokkaidoTokachigawaWinterFeature() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F5818%2F5818.html",
               story: "十勝川の雄大な流れを間近に望み、創業より培われた格式と洗練されたおもてなしで名高い最高峰の老舗ホテル「十勝川温泉 第一ホテル」。上質を極めた特別室棟「豊洲亭（ほうしゅうてい）」と、温かみあふれる和モダン棟「豆陽亭（とうようてい）」の2つの館からなり、滞スタイルに合わせて贅沢な休日を過ごせます。自慢の大浴場「湯楽」は、庭園露天風呂や立ち湯、ジャグジーなど多彩な湯船を備え、希少な植物性モール温泉が掛け流しで注がれます。夕食は鉄板焼きダイニングや個室料亭での本格和食会席。霜降りが美しい十勝黒毛和牛のフィレステーキ、近海産の新鮮なホタテや寒鱈、十勝産チーズを用いた創作料理など、北の大地の恵みが惜しみなく振る舞われます。初冬の朝、客室や露天風呂から十勝川に舞い降りる白鳥の姿を眺める時間は格別です。",
               roomTip: "豊洲亭の十勝川一望・源泉掛け流し露天風呂付き客室。初冬の凛とした空気の中、湯けむりの向こうに広がる白鳥の飛来地と十勝の大自然を完全プライベートで堪能。",
-              gourmetTip: "「冬の十勝極味会席」。最高級十勝黒毛和牛の陶板焼きステーキ、十勝野チーズのフォンデュ仕立て、旬の蝦夷鮑の踊り焼き、ふっくら炊き上げた北海道産ゆめぴりかの釜飯。",
+              gourmetTip: "「冬の十勝極味会席」。極上十勝黒毛和牛の陶板焼きステーキ、十勝野チーズのフォンデュ仕立て、旬の蝦夷鮑の踊り焼き、ふっくら炊き上げた北海道産ゆめぴりかの釜飯。",
               highlights: [
                 "十勝川一望の最高峰老舗宿＆豊洲亭露天風呂付き客室と大浴場「湯楽」の琥珀色モール温泉",
-                "最高級十勝黒毛和牛のフィレステーキ＆十勝野チーズや旬の海鮮を堪能する極味会席",
+                "極上十勝黒毛和牛のフィレステーキ＆十勝野チーズや旬の海鮮を堪能する極味会席",
                 "シベリアから越冬に訪れるオオハクチョウの飛来地に隣接する絶好のロケーション"
               ]
             },
@@ -248,6 +248,13 @@ export default function HokkaidoTokachigawaWinterFeature() {
             11月・12月 北海道遺産モール温泉＆白鳥飛来特集｜北海道・十勝川温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬白鳥飛来と美肌遺産モール温泉<br className="hidden sm:inline" /> 極上十勝牛ステーキ＆十勝野チーズ会席を愉しむ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             澄み切った十勝晴れの青空と冠雪した日高山脈。シベリアから飛来するオオハクチョウの優雅な姿を眺め、琥珀色にとろける奇跡の植物性モール温泉で温まる、冬の北海道の贅沢な休日。
           </p>
@@ -259,7 +266,7 @@ export default function HokkaidoTokachigawaWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ＆十勝野チーズ会席を愉しむ名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay/"} />
+        <ShareButtons title={"【冬の北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ"} url={"https://croud-travel.pages.dev/winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -633,7 +640,7 @@ export default function HokkaidoTokachigawaWinterFeature() {
             </Link>
 
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-white/10 hover:bg-white/20 p-4 rounded-2xl border border-white/15 transition-all text-xs space-y-2 block"
             >
               <span className="px-2 py-0.5 rounded bg-emerald-500/40 text-emerald-200 font-bold text-[10px]">乳頭温泉・秘湯雪見</span>
@@ -642,7 +649,17 @@ export default function HokkaidoTokachigawaWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ＆十勝野チーズ会席を愉しむ名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay/"} />
+        <ShareButtons title={"【冬の北海道・十勝川温泉の初冬白鳥飛来と美肌遺産モール温泉】極上十勝牛ステーキ"} url={"https://croud-travel.pages.dev/winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-tokachigawa-onsen-moor-swan-tokachi-beef-stay" />
 </div>

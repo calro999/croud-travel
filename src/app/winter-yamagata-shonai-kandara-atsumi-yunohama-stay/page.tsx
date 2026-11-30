@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色＆名湯あつみ・湯野浜温泉を巡る厳選宿5選',
-  description: '11月から1月、山形県庄内地方（鶴岡・酒田・温海・湯野浜）は、荒波の日本海が育む冬の風物詩「寒鱈（かんだら）汁」の熱気と。',
+  title: '【冬の山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色',
+  description: '11月から1月、山形県庄内地方（鶴岡・酒田・温海・湯野浜）は、荒波の日本海が育む冬の風物詩「寒鱈（かんだら）汁」の熱気と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '庄内 寒鱈汁, 鶴岡 寒鱈まつり, 湯野浜温泉 ホテル, あつみ温泉 たちばなや, あつみ温泉 萬国屋, HOTEL KAMEYA, 游水亭 いさごや, ホテルリッチ＆ガーデン酒田, 11月 12月 1月 山形旅行, 出羽三山 冬',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-shonai-kandara-atsumi-yunohama-stay/"
   },
   openGraph: {
-    title: '【11・12・1月山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色＆名湯あつみ・湯野浜温泉を巡る厳選宿5選',
-    description: '11月から1月、山形県庄内地方（鶴岡・酒田・温海・湯野浜）は、荒波の日本海が育む冬の風物詩「寒鱈（かんだら）汁」の熱気と。',
+    title: '【冬の山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色',
+    description: '11月から1月、山形県庄内地方（鶴岡・酒田・温海・湯野浜）は、荒波の日本海が育む冬の風物詩「寒鱈（かんだら）汁」の熱気と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-shonai-kandara-atsumi-yunohama-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -125,7 +125,7 @@ export default function YamagataShonaiKandaraWinterPage() {
         name: "11月〜1月の庄内地方の雪の降り方やレンタカー運転の注意点は？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "庄内地方は日本海側気候のため、11月下旬頃から初雪が降り、12月中旬から1月にかけて本格的な積雪期を迎えます。海岸沿いの酒田市街や湯野浜は内陸（山形市や米沢など）に比べて積雪量はやや少なめですが、日本海からの猛烈な寒風（地吹雪）と路面凍結（ブラックアイスバーン）が発生しやすくなります。車を利用する場合はスタッドレスタイヤの装着が絶対に不可欠です。ホワイトアウトで視界が遮られることもあるため、無理な運転は避け、速度を控えめに車間距離を広く取ることが重要です。羽田空港から庄内空港へのフライト利用なら、空港連絡バスやタクシー、JR羽越本線を組み合わせた公共交通機関の旅も安心です。"
+          text: "庄内地方は日本海側気候のため、11月下旬頃から初雪が降り、12月中旬から1月にかけて本格的な積雪期を迎えます。海岸沿いの酒田市街や湯野浜は内陸（山形市や米沢など）に比べて積雪量はやや少なめですが、日本海からの猛烈な寒風（地吹雪）と路面凍結（ブラックアイスバーン）が発生しやすくなります。車を利用する場合はスタッドレスタイヤの装着がぜひ不可欠です。ホワイトアウトで視界が遮られることもあるため、無理な運転は避け、速度を控えめに車間距離を広く取ることが重要です。羽田空港から庄内空港へのフライト利用なら、空港連絡バスやタクシー、JR羽越本線を組み合わせた公共交通機関の旅も安心です。"
         }
       },
       {
@@ -252,7 +252,7 @@ export default function YamagataShonaiKandaraWinterPage() {
   },
   {
     "q": "11月〜1月の庄内地方の雪の降り方やレンタカー運転の注意点は？",
-    "a": "庄内地方は日本海側気候のため、11月下旬頃から初雪が降り、12月中旬から1月にかけて本格的な積雪期を迎えます。海岸沿いの酒田市街や湯野浜は内陸（山形市や米沢など）に比べて積雪量はやや少なめですが、日本海からの猛烈な寒風（地吹雪）と路面凍結（ブラックアイスバーン）が発生しやすくなります。車を利用する場合はスタッドレスタイヤの装着が絶対に不可欠です。ホワイトアウトで視界が遮られることもあるため、無理な運転は避け、速度を控えめに車間距離を広く取ることが重要です。羽田空港から庄内空港へのフライト利用なら、空港連絡バスやタクシー、JR羽越本線を組み合わせた公共交通機関の旅も安心です。"
+    "a": "庄内地方は日本海側気候のため、11月下旬頃から初雪が降り、12月中旬から1月にかけて本格的な積雪期を迎えます。海岸沿いの酒田市街や湯野浜は内陸（山形市や米沢など）に比べて積雪量はやや少なめですが、日本海からの猛烈な寒風（地吹雪）と路面凍結（ブラックアイスバーン）が発生しやすくなります。車を利用する場合はスタッドレスタイヤの装着がぜひ不可欠です。ホワイトアウトで視界が遮られることもあるため、無理な運転は避け、速度を控えめに車間距離を広く取ることが重要です。羽田空港から庄内空港へのフライト利用なら、空港連絡バスやタクシー、JR羽越本線を組み合わせた公共交通機関の旅も安心です。"
   },
   {
     "q": "冬の鶴岡・酒田観光で立ち寄るべきおすすめスポットやご当地グルメは？",
@@ -284,6 +284,13 @@ export default function YamagataShonaiKandaraWinterPage() {
             11月・12月・1月 冬の日本海・庄内ガストロノミー＆雪見露天特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月山形」庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色＆名湯あつみ・湯野浜温泉を巡る厳選宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             日本海の荒波が運ぶ冬の王者「真鱈（まだら）」。濃厚な肝と白子が溶け合う熱々の「どんがら汁」に舌鼓を打ち、白銀に染まる出羽三山の厳かな杉並木と国宝五重塔の静寂に心を研ぎ澄ます。1000年以上の歴史を刻むあつみ温泉や湯野浜温泉の雪見露天風呂、極上山形牛を心ゆくまで堪能する名宿を厳選紹介します。
           </p>
@@ -295,7 +302,7 @@ export default function YamagataShonaiKandaraWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色＆名湯あつみ・湯野浜温泉を巡る厳選宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-kandara-atsumi-yunohama-stay/"} />
+        <ShareButtons title={"【冬の山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-kandara-atsumi-yunohama-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -604,14 +611,14 @@ export default function YamagataShonaiKandaraWinterPage() {
               <p className="font-bold text-stone-800">豪雪の秘湯肘折温泉と冬の湯治文化・山形牛すき焼き＆雪見露天の宿</p>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/" 
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/" 
               className="bg-white p-4 rounded-xl shadow-2xs hover:shadow-xs transition border border-stone-200/60 block space-y-1"
             >
               <span className="text-indigo-700 font-bold block text-[10px]">山形・銀山温泉</span>
               <p className="font-bold text-stone-800">大正ロマンのガス灯と雪景色の温泉街・尾花沢牛と名湯に浸る極上宿</p>
             </Link>
             <Link 
-              href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/" 
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/" 
               className="bg-white p-4 rounded-xl shadow-2xs hover:shadow-xs transition border border-stone-200/60 block space-y-1"
             >
               <span className="text-indigo-700 font-bold block text-[10px]">山形・蔵王温泉</span>
@@ -619,7 +626,17 @@ export default function YamagataShonaiKandaraWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色＆名湯あつみ・湯野浜温泉を巡る厳選宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-kandara-atsumi-yunohama-stay/"} />
+        <ShareButtons title={"【冬の山形】庄内名物「寒鱈汁（どんがら汁）」と極上白子・寒ブリ・出羽三山雪景色"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-kandara-atsumi-yunohama-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-shonai-kandara-atsumi-yunohama-stay" />
 </div>

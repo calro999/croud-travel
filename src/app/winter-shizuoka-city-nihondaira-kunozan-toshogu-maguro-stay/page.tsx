@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選',
-  description: '冬の静岡・清水エリアは、大気澄み渡る冬晴れの空に純白の雪を抱いた富士山が駿河湾の青に映える絶景ロケーションとともに楽しむ宿泊ガイドです。',
+  title: '【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ',
+  description: '冬の静岡・清水エリアは、大気澄み渡る冬晴れの空に純白の雪を抱いた富士山が駿河湾の青に映える絶景ロケーションとともに楽しむ宿泊ガイドです。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '静岡 ホテル, 清水 ホテル, 久能山東照宮 初詣, 日本平ホテル, 日本平夢テラス 富士山, 清水港 マグロ, 由比 桜えび, ホテルオーレイン静岡, 11月 12月 1月 静岡 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/"
   },
   openGraph: {
-    title: '【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選',
-    description: '冬の静岡・清水エリアは、大気澄み渡る冬晴れの空に純白の雪を抱いた富士山が駿河湾の青に映える絶景ロケーションとともに楽しむ宿泊ガイドです。',
+    title: '【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ',
+    description: '冬の静岡・清水エリアは、大気澄み渡る冬晴れの空に純白の雪を抱いた富士山が駿河湾の青に映える絶景ロケーションとともに楽しむ宿泊ガイドです。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/13913/13913.jpg' , alt: "【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/13913/13913.jpg' , alt: "【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ"}]
   }
 };
 
@@ -152,7 +152,7 @@ export default function ShizuokaCityWinterPage() {
         "@type": "WebPage",
         "@id": "https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay#webpage",
         "url": "https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/",
-        "name": "【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選",
+        "name": "【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ",
         "description": "冬の静岡・清水エリアは、大気澄み渡る冬晴れの空に純白の雪を抱いた富士山が駿河湾の青に映え、国宝・久能山東照宮が新春開運の初詣祈願で賑わう絶景と歴史の宝庫。日本平夢テラスからの360度大パノラマ、清水港の日本一の冷凍マグロ水揚げが誇る極上本マグロや由比の冬桜えび、出汁の染みた名物静岡おでんに舌鼓を打ち、天然温泉や富士展望宿で寛ぐ大人の冬旅。楽天APIから最新取得した静岡・日本平・清水の信頼の名宿5選を徹底特集します。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -214,7 +214,7 @@ export default function ShizuokaCityWinterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選",
+    "headline": "【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ",
     "description": "冬の静岡・清水エリアは、大気澄み渡る冬晴れの空に純白の雪を抱いた富士山が駿河湾の青に映え、国宝・久能山東照宮が新春開運の初詣祈願で賑わう絶景と歴史の宝庫。日本平夢テラスからの360度大パノラマ、清水港の日本一の冷凍マグロ水揚げが誇る極上本マグロや由比の冬桜えび、出汁の染みた名物静岡おでんに舌鼓を打ち、天然温泉や富士展望宿で寛ぐ大人の冬旅。楽天APIから最新取得した静岡・日本平・清水の信頼の名宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/",
     "publisher": {
@@ -228,7 +228,7 @@ export default function ShizuokaCityWinterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選", "item": "https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ", "item": "https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/" }
     ]
   };
 
@@ -250,6 +250,13 @@ export default function ShizuokaCityWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！<br className="hidden sm:inline" /> 清水港冬マグロ・由比桜えびと名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="max-w-4xl text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed font-normal">
             澄み切った青空に輝く純白の冠雪富士と駿河湾のパノラマ。徳川家康公を祀る国宝・久能山東照宮の新春開運祈願、清水港の日本一の極上本マグロと由比の桜えび、名物静岡おでんに舌鼓を打ち、絶景ホテルや天然温泉に寛ぐ極上の冬旅へご案内します。
@@ -269,7 +276,7 @@ export default function ShizuokaCityWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/"} />
+        <ShareButtons title={"【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ"} url={"https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -596,7 +603,17 @@ export default function ShizuokaCityWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ・由比桜えびと名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/"} />
+        <ShareButtons title={"【冬の静岡清水】冬の久能山東照宮新春初詣＆日本平富士山パノラマ絶景！清水港冬マグロ"} url={"https://croud-travel.pages.dev/winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-city-nihondaira-kunozan-toshogu-maguro-stay" />
 </div>

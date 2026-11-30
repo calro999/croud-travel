@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/osaka-amazing-pass-1day-golden-route/" },
-  title: "大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース",
+  title: "大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料",
   description: "電車・バス乗り放題に加えて梅田スカイビル空中庭園・大阪城天守閣・道頓堀クルーズなどが無料になる「大阪周遊パス」！通常料金との徹底比較シミュレーション、朝から晩まで遊び尽くすコスパ最強スケジュール。",
   keywords: ["大阪周遊パス1日券", "完全元取りガイド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース",
+    title: "大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料",
     description: "電車・バス乗り放題に加えて梅田スカイビル空中庭園・大阪城天守閣・道頓堀クルーズなどが無料になる「大阪周遊パス」！通常料金との徹底比較シミュレーション、朝から晩まで遊び尽くすコスパ最強スケジュール。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース",
+    title: "大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料",
     description: "電車・バス乗り放題に加えて梅田スカイビル空中庭園・大阪城天守閣・道頓堀クルーズなどが無料になる「大阪周遊パス」！通常料金との徹底比較シミュレーション、朝から晩まで遊び尽くすコスパ最強スケジュール。",
   }
 };
@@ -88,6 +88,13 @@ export default function OsakaAmazingPassPage() {
             <span>還元率300%超えの実力</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">「大阪周遊パス1日券 完全元取りガイド」<br className="hidden sm:inline" /> 電車乗り放題＋40施設無料！<span className="text-rose-300">通常10,000円超がこの1枚</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="mt-5 text-base sm:text-lg text-rose-100/90 leading-relaxed">
             Osaka Metro（地下鉄全線）と大阪シティバス、さらに私鉄各線の乗り放題に加え、空中庭園展望台（1,500円）や大阪城天守閣（600円）、道頓堀リバークルーズ（1,200円）など40ヶ所以上の超人気スポットが無料パスになる「大阪周遊パス（デジタル版/磁気版 3,300円）」。
             スポットを3つ巡るだけで即座にプラスに転じる、日本トップクラスの爆得パスの徹底攻略法です。
@@ -100,14 +107,14 @@ export default function OsakaAmazingPassPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース"} url={"https://croud-travel.pages.dev/osaka-amazing-pass-1day-golden-route/"} />
+        <ShareButtons title={"大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料"} url={"https://croud-travel.pages.dev/osaka-amazing-pass-1day-golden-route/"} />
       </div>
 
       {/* Main Content */}
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコースエリアでは、「アンカード・バイ・リーガ　大阪なんば（リーガロイヤルホテルズ）」（楽天評価★4.42・クチコミ97件、所在地：大阪府大阪市浪速区日本橋5-6-16）をはじめとする宿を拠点にし、最寄り駅（なんば）やアクセス条件（関西国際空港から電車で約50分、大阪メトロ堺筋線「恵美須町」駅から徒歩２分、南海電車「なんば」駅 から 徒歩約15分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「アスティルホテル十三　プレシャス」は1名あたり¥3,250〜）や駐車場条件（なし）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
 
         {/* Section 1: 周遊パスの仕組みと元取りの基本 */}
@@ -344,7 +351,7 @@ export default function OsakaAmazingPassPage() {
                           最寄：{hotel.nearestStation}駅
                         </div>
                       )}
-                      {hotel.reviewAverage && (
+                      ,{hotel.reviewAverage && (
                         <div className="absolute top-3 right-3 bg-white/95 text-amber-600 text-xs font-bold px-2 py-1 rounded-md shadow-sm">
                           ★ {hotel.reviewAverage} ({hotel.reviewCount || 0}件)
                         </div>
@@ -432,7 +439,7 @@ export default function OsakaAmazingPassPage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコースでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -508,9 +515,9 @@ export default function OsakaAmazingPassPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -671,7 +678,7 @@ export default function OsakaAmazingPassPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料！1万円分得するモデルコース"} url={"https://croud-travel.pages.dev/osaka-amazing-pass-1day-golden-route/"} />
+        <ShareButtons title={"大阪周遊パス1日券 完全元取りガイド：電車乗り放題＋40ヶ所以上の観光施設が無料"} url={"https://croud-travel.pages.dev/osaka-amazing-pass-1day-golden-route/"} />
       </div>
       <HubRelatedPosts currentSlug="osaka-amazing-pass-1day-golden-route" />
 </div>

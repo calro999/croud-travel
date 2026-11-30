@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」＆宮崎牛・延岡名宿5選',
-  description: '冬でも温暖な南国・宮崎の日豊海岸。11〜1月の冬シーズンは湿度が低く大気が澄み渡り。',
+  title: '【冬の宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」',
+  description: '冬でも温暖な南国・宮崎の日豊海岸。11〜1月の冬シーズンは湿度が低く大気が澄み渡り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '馬ヶ背 絶景, クルスの海 初日の出, 大御神社 初詣, 日向灘 伊勢海老, 宮崎牛, ホテルベルフォート日向, エンシティホテル延岡, チキン南蛮 直ちゃん, 延岡 ホテル, 宮崎 冬旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-miyazaki-hyuga-umagase-sea-cross-iseebi-miyazakigyu-stay/'
   },
   openGraph: {
-    title: '【11・12・1月宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」＆宮崎牛・延岡名宿5選',
-    description: '冬でも温暖な南国・宮崎の日豊海岸。11〜1月の冬シーズンは湿度が低く大気が澄み渡り。',
+    title: '【冬の宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」',
+    description: '冬でも温暖な南国・宮崎の日豊海岸。11〜1月の冬シーズンは湿度が低く大気が澄み渡り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-miyazaki-hyuga-umagase-sea-cross-iseebi-miyazakigyu-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function MiyazakiHyugaWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」＆宮崎牛・延岡名宿5選",
+    "headline": "【冬の宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」",
     "description": "冬でも温暖な南国・宮崎の日豊海岸。11〜1月の冬シーズンは湿度が低く大気が澄み渡り、紺碧に輝く太平洋と高さ70mの柱状節理「馬ヶ背」の断崖絶壁が圧倒的なスケールで迫ります。十字の奇岩に願いを込める「クルスの海」や日向のお伊勢さま「大御神社」で迎える厳かな新春初詣。日向灘の荒波で身が引き締まった冬旬「日向灘伊勢海老」の活造り・味噌汁と、日本一の称号を誇る「宮崎牛」の極上鉄板焼き、延岡発祥の元祖チキン南蛮。心地よい南国ステイを満喫する厳選名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/413/413.jpg",
     "datePublished": "2026-10-18T00:00:00+09:00",
@@ -283,6 +283,13 @@ export default function MiyazakiHyugaWinterPage() {
             <span>九州・宮崎 日豊海岸・日向延岡 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！<br className="hidden md:inline" /> 冬旬「日向灘伊勢海老」＆宮崎牛・延岡名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             宮崎空港から特急で日向灘沿いを北上。11〜1月の冬期は雨が少なく、日本屈指の透明度を誇る日豊海岸の海が最も深いコバルトブルーに輝く奇跡の季節です。高さ70mの柱状節理の断崖が垂直に切り立つ「馬ヶ背」のスケルトン展望台、十字の波が削り出した奇跡の願掛け地「クルスの海」、そして日向のお伊勢さま「大御神社」での厳かな新春初詣。黒潮の荒波が育む冬旬「日向灘伊勢海老」の活造りと日本一の栄冠に輝く「宮崎牛」、延岡発祥の元祖チキン南蛮に舌鼓を打つ極上の南国冬旅をお届けします。
           </p>
@@ -301,7 +308,7 @@ export default function MiyazakiHyugaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」＆宮崎牛・延岡名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-hyuga-umagase-sea-cross-iseebi-miyazakigyu-stay/"} />
+        <ShareButtons title={"【冬の宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」"} url={"https://croud-travel.pages.dev/winter-miyazaki-hyuga-umagase-sea-cross-iseebi-miyazakigyu-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -384,7 +391,7 @@ export default function MiyazakiHyugaWinterPage() {
                 和牛のオリンピックで内閣総理大臣賞を連続受賞した世界に誇る「宮崎牛」。極上の霜降りと融点の低い脂の芳醇なコクは、鉄板焼きステーキや陶板焼きで至高の輝きを放ちます。
               </p>
               <p className="text-sm md:text-base">
-                そして延岡市は、全国的に愛される「チキン南蛮」発祥の地。甘酢のみでシンプルに味わう元祖店「直ちゃん」のサクサク感と、自家製タルタルソースが贅沢にかかる「おぐら」のジューシーな旨味は、延岡を訪れたら絶対に外せないソウルフードです。地酒「千徳」の搾りたて新酒や本格芋焼酎との相性も抜群です。
+                そして延岡市は、全国的に愛される「チキン南蛮」発祥の地。甘酢のみでシンプルに味わう元祖店「直ちゃん」のサクサク感と、自家製タルタルソースが贅沢にかかる「おぐら」のジューシーな旨味は、延岡を訪れたら見逃せないソウルフードです。地酒「千徳」の搾りたて新酒や本格芋焼酎との相性も抜群です。
               </p>
             </div>
           </div>
@@ -630,7 +637,17 @@ export default function MiyazakiHyugaWinterPage() {
           </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」＆宮崎牛・延岡名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-hyuga-umagase-sea-cross-iseebi-miyazakigyu-stay/"} />
+        <ShareButtons title={"【冬の宮崎】日向岬「馬ヶ背」断崖絶壁と「クルスの海」新春祈願！冬旬「日向灘伊勢海老」"} url={"https://croud-travel.pages.dev/winter-miyazaki-hyuga-umagase-sea-cross-iseebi-miyazakigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-miyazaki-hyuga-umagase-sea-cross-iseebi-miyazakigyu-stay" />
 </div>

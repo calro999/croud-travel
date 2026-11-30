@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/solo-book-retreat-digital-detox-stay/" },
-  title: '読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳選3選',
+  title: '読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳',
   description: 'スマートフォンを置いて、物語や思索の旅へ出かけよう。何千冊もの蔵書に囲まれる「芝パークホテル」、夏目漱石や島崎藤村が逗留した文化財の宿「湯河原温泉 源泉 上野屋」、志賀直哉が名作『城の崎にて』を執筆した日本旅館の最高峰「城崎温泉 西村屋本館」を徹底特集。心静かに活字と温泉に浸る大人のソロリトリート。',
   keywords: '読書 宿泊 一人旅,デジタルデトックス ホテル,ブックホテル 一人,芝パークホテル 宿泊,文豪 温泉宿 一人旅,西村屋本館 一人',
   openGraph: {
-    title: '読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳選3選',
+    title: '読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳',
     description: 'スマートフォンを置いて、物語や思索の旅へ出かけよう。何千冊もの蔵書に囲まれる「芝パークホテル」、夏目漱石や島崎藤村が逗留した文化財の宿「湯河原温泉 源泉 上野屋」、志賀直哉が名作『城の崎にて』を執筆した日本旅館の最高峰「城崎温泉 西村屋本館」を徹底特集。心静かに活字と温泉に浸る大人のソロリトリート。',
     url: 'https://croud-travel.pages.dev/solo-book-retreat-digital-detox-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳選3選',
+    headline: '読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳',
     description: 'スマートフォンを置いて、物語や思索の旅へ出かけよう。何千冊もの蔵書に囲まれる「芝パークホテル」、夏目漱石や島崎藤村が逗留した文化財の宿「湯河原温泉 源泉 上野屋」、志賀直哉が名作『城の崎にて』を執筆した日本旅館の最高峰「城崎温泉 西村屋本館」を徹底特集。心静かに活字と温泉に浸る大人のソロリトリート。',
     author: {
       '@type': 'Organization',
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>読書・文豪おこもり特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「読書・デジタルデトックス泊」本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           スマートフォンを置いて、物語や思索の旅へ出かけよう。何千冊もの蔵書に囲まれる「芝パークホテル」、夏目漱石や島崎藤村が逗留した文化財の宿「湯河原温泉 源泉 上野屋」、志賀直哉が名作『城の崎にて』を執筆した日本旅館の最高峰「城崎温泉 西村屋本館」を徹底特集。心静かに活字と温泉に浸る大人のソロリトリート。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳選3選"} url={"https://croud-travel.pages.dev/solo-book-retreat-digital-detox-stay/"} />
+        <ShareButtons title={"読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳"} url={"https://croud-travel.pages.dev/solo-book-retreat-digital-detox-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -424,7 +431,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -439,7 +446,7 @@ export default function ArticlePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12・1月東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景・花園神社初詣を味わう名宿5選</span>
             </a>
-            <a href="/furusato-tax-three-great-ancient-glass-craft-towns-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-three-great-glass-craft-towns-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三大ガラスの街＆煌めく切子・吹きガラス体験と海辺・湖畔の眺望宿×ふるさと納税厳選ガイド小樽・鹿児島・東京</span>
             </a>
@@ -478,7 +485,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳選3選"} url={"https://croud-travel.pages.dev/solo-book-retreat-digital-detox-stay/"} />
+        <ShareButtons title={"読書・デジタルデトックス泊：本の世界に没頭するライブラリーホテル＆文豪ゆかりの名湯おこもり宿 厳"} url={"https://croud-travel.pages.dev/solo-book-retreat-digital-detox-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="solo-book-retreat-digital-detox-stay" />
 </div>

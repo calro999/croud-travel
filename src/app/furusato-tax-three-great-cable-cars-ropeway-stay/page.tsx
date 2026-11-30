@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-cable-cars-ropeway-stay/" },
-  title: '日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税厳選ガイド千畳敷・立山・箱根駒ヶ岳',
+  title: '日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税',
   description: '天空の世界へと一気に誘う大迫力のロープウェイ旅！長野「中央アルプス駒ヶ岳ロープウェイ」標高2,612m千畳敷カールと駒ヶ根高原リゾートリンクス、富山「立山ロープウェイ」支柱が1本もないワンスパン絶景と日本最高所のホテル立山、',
   keywords: '山岳ロープウェイ・雲上パノラマ特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税厳選ガイド千畳敷・立山・箱根駒ヶ岳',
-    description: '天空の世界へと一気に誘う大迫力のロープウェイ旅！長野「中央アルプス駒ヶ岳ロープウェイ」標高2,612m千畳敷カールと駒ヶ根高原リゾートリンクス、富山「立山ロープウェイ」支柱が1本もないワンスパン絶景と日本最高所のホテル立山、神奈川「箱根駒ヶ岳ロープウェイ」芦ノ湖と富士山の大パノラマと箱根星のあかり。雲上のアルプス絶景と名湯温泉、高原フレンチを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税',
+    description: '天空の世界へと一気に誘う大迫力のロープウェイ旅！長野「中央アルプス駒ヶ岳ロープウェイ」標高2,612m千畳敷カールと駒ヶ根高原リゾートリンクス、富山「立山ロープウェイ」支柱が1本もないワンスパン絶景と日本最高所のホテル立山、神奈川「箱根駒ヶ岳ロープウェイ」芦ノ湖と富士山の大パノラマと箱根星のあかり。…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-cable-cars-ropeway-stay/',
     siteName: 'トラベルポータル',
@@ -156,6 +156,13 @@ export default function Page() {
             山岳ロープウェイ・雲上パノラマ特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大山岳ロープウェイ＆雲上パノラマ・絶景リゾート×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             高低差数百メートルを一気に昇り、四季折々の絶壁や高山植物、満天の星空が広がる別天地へと案内してくれる「日本の絶景山岳ロープウェイ」――日本最高の高低差（950m）を誇り氷河地形の千畳敷カールと富士山・南アルプス連峰を望む長野の「中央アルプス駒ヶ岳ロープウェイ」、景観保護のため支柱を1本も設けないワンスパン方式として日本最長を誇り黒部湖を眼下に見下ろす富山の「立山ロープウェイ」、そして芦ノ湖畔から箱根最高峰の神山・富士山と相模湾の全景を一望する神奈川の「箱根 駒ヶ岳ロープウェイ」。澄んだ空気に包まれる雲上ステイや温泉露天風呂、地元牛ステーキディナーを満喫する爽快な旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -176,14 +183,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税厳選ガイド千畳敷・立山・箱根駒ヶ岳"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-cable-cars-ropeway-stay/"} />
+        <ShareButtons title={"日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-cable-cars-ropeway-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「早太郎温泉 駒ヶ根高原リゾートリンクス」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「早太郎温泉 駒ヶ根高原リゾートリンクス」へは、中央道駒ヶ根ICより車で３分 / JR飯田線駒ヶ根駅よりバス15分 / 左記まで無料送迎有り 10:00～17:00。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「早太郎温泉 駒ヶ根高原リゾートリンクス」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「早太郎温泉 駒ヶ根高原リゾートリンクス」は『自然に温泉にあっぷる豚に！大人のリゾートホテルで寛ぎのひとときをどうぞ★。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「早太郎温泉 駒ヶ根高原リゾートリンクス」と「ホテル立山」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「早太郎温泉 駒ヶ根高原リゾートリンクス」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「早太郎温泉 駒ヶ根高原リゾートリンクス」へは、中央道駒ヶ根ICより車で３分 / JR飯田線駒ヶ根駅よりバス15分 / 左記まで無料送迎有り 10:00～17:00。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「早太郎温泉 駒ヶ根高原リゾートリンクス」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「早太郎温泉 駒ヶ根高原リゾートリンクス」は『自然に温泉にあっぷる豚に！大人のリゾートホテルで寛ぎのひとときをどうぞ★。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「早太郎温泉 駒ヶ根高原リゾートリンクス」と「ホテル立山」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リードセクション */}
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200/80 space-y-4">
@@ -405,7 +412,7 @@ export default function Page() {
                 ビーナスライン・志賀草津・伊吹山。
               </p>
             </Link>
-            <Link href="/furusato-tax-three-great-karsts-highland-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-karsts-highland-drive-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大カルスト＆雲海高原リゾート名宿×ふるさと納税完全ガイド
               </div>
@@ -558,11 +565,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税厳選ガイド千畳敷・立山・箱根駒ヶ岳"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-cable-cars-ropeway-stay/"} />
+        <ShareButtons title={"日本三大山岳ロープウェイ＆雲上パノラマ・絶景空中散歩のリゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-cable-cars-ropeway-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -615,6 +622,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-cable-cars-ropeway-stay" />
 </div>
   );

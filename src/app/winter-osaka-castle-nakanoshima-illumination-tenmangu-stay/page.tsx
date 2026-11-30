@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選',
+  title: '【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ',
   description: '冬の水都・大阪は、大阪城西の丸庭園を光の歴史絵巻に変える「大阪城イルミナージュ」や堂島川・中之島を彩る「大阪・光の饗宴」の幻想美に包まれる季節。',
   keywords: '大阪城 ホテル, 大阪天満宮 初詣 ホテル, 大阪城イルミナージュ, 中之島 イルミネーション, ホテルニューオータニ大阪, 帝国ホテル大阪, リーガロイヤルホテル大阪, 11月 12月 1月 大阪 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選',
+    title: '【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ',
     description: '冬の水都・大阪は、大阪城西の丸庭園を光の歴史絵巻に変える「大阪城イルミナージュ」や堂島川・中之島を彩る「大阪・光の饗宴」の幻想美に包まれる季節。',
     url: 'https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/91/91.jpg' , alt: "【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/91/91.jpg' , alt: "【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ"}]
   }
 };
 
@@ -111,7 +111,7 @@ export default function OsakaCastleNakanoshimaWinterPage() {
               access: "■地下鉄谷町線・堺筋線「南森町駅」2号出口隣接■JR東西線「大阪天満宮駅」7号出口徒歩1分■新大阪からタクシーで約20分",
               special: "梅田から1駅「南森町駅」2号出口すぐ！クチコミ高評価の朝食は2022年食事評価ランキング全国5位",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F160775%2F160775.html",
-              story: "地下鉄谷町線・堺筋線「南森町駅」およびJR東西線「大阪天満宮駅」の真上に位置し、大阪天満宮へ徒歩約3分、日本一長い「天神橋筋商店街」の入口に直結する抜群の好立地ホテル「プレミアホテル-CABIN PRESIDENT-大阪」。新春の合格祈願や初詣、天神橋筋のグルメ食べ歩きにこれ以上ない利便性を誇ります。全室に加湿機能付き空気清浄機やシモンズ社製最高級ベッドを導入。ベーカリーカフェが併設された朝食ダイニングでは、毎朝焼き上げる香ばしいクロワッサンや大阪名物肉吸い、こだわりの洋食メニューが並び、高いクチコミ評価を獲得しています。",
+              story: "地下鉄谷町線・堺筋線「南森町駅」およびJR東西線「大阪天満宮駅」の真上に位置し、大阪天満宮へ徒歩約3分、日本一長い「天神橋筋商店街」の入口に直結する抜群の好立地ホテル「プレミアホテル-CABIN PRESIDENT-大阪」。新春の合格祈願や初詣、天神橋筋のグルメ食べ歩きにこれ以上ない利便性を誇ります。全室に加湿機能付き空気清浄機やシモンズ社製極上ベッドを導入。ベーカリーカフェが併設された朝食ダイニングでは、毎朝焼き上げる香ばしいクロワッサンや大阪名物肉吸い、こだわりの洋食メニューが並び、高いクチコミ評価を獲得しています。",
               roomTip: "スタンダードツイン。機能的で清潔感あふれるモダンデザイン。遮音性に優れ、都会の真ん中にありながら静寂で深い眠りをサポート。",
               gourmetTip: "カフェ＆ダイニングの朝食ビュッフェ。ホテルメイドの焼きたて特製パンと、関西名物「肉吸い（牛肉と豆腐の温かい出汁スープ）」の優しい味わい。",
               highlights: [
@@ -136,7 +136,7 @@ export default function OsakaCastleNakanoshimaWinterPage() {
     "a": "11月上旬から12月下旬にかけて大阪市中心部で開催される「大阪・光の饗宴」の中核を担うのが中之島エリアです。国の重要文化財である「大阪市中央公会堂」の壁面をキャンバスにしたプロジェクションマッピング、中之島水辺に浮かぶ巨大なアートモニュメント、堂島川沿いの遊歩道をロマンチックに照らす光の回廊など、水都大阪ならではの美しい夜景が広がります。大阪メトロ淀屋橋駅や北浜駅、京阪中之島線の各駅から徒歩ですぐアクセスできます。"
   },
   {
-    "q": "冬の大阪で絶対に食べたい名物グルメやおすすめの郷土料理は？",
+    "q": "冬の大阪でぜひ食べたい名物グルメやおすすめの郷土料理は？",
     "a": "冬の大阪は温かい出汁文化と海の幸が本領を発揮します。筆頭は大阪が全国消費量の約6割を占めると言われる「てっちり（ふぐ鍋）」と「てっさ（ふぐ刺し）」で、冬の味覚の王様です。また、昆布と鰹の風味豊かな黄金出汁で味わう「きつねうどん」や、牛肉の旨味が溶け込んだ「肉吸い」、揚げたて熱々の「串カツ」、ねぎ焼きやお好み焼き、さらに冬に脂が乗る瀬戸内海のタイやタコを使った「押し寿司（箱寿司）」も見逃せません。"
   },
   {
@@ -152,7 +152,7 @@ export default function OsakaCastleNakanoshimaWinterPage() {
         "@type": "WebPage",
         "@id": "https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay#webpage",
         "url": "https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/",
-        "name": "【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選",
+        "name": "【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ",
         "description": "冬の水都・大阪は、大阪城西の丸庭園を光の歴史絵巻に変える「大阪城イルミナージュ」や堂島川・中之島を彩る「大阪・光の饗宴」の幻想美に包まれる季節。天神橋筋商店街の活気と学問の神様「大阪天満宮」の新春開運初詣、熱々のてっちり（ふぐ鍋）や串カツ、出汁香るきつねうどんなどなにわの冬の味覚を心ゆくまで堪能。楽天APIから最新取得した大阪城・中之島・天満エリアの格調高きホテル5選を徹底特集します。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -214,7 +214,7 @@ export default function OsakaCastleNakanoshimaWinterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選",
+    "headline": "【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ",
     "description": "冬の水都・大阪は、大阪城西の丸庭園を光の歴史絵巻に変える「大阪城イルミナージュ」や堂島川・中之島を彩る「大阪・光の饗宴」の幻想美に包まれる季節。天神橋筋商店街の活気と学問の神様「大阪天満宮」の新春開運初詣、熱々のてっちり（ふぐ鍋）や串カツ、出汁香るきつねうどんなどなにわの冬の味覚を心ゆくまで堪能。楽天APIから最新取得した大阪城・中之島・天満エリアの格調高きホテル5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/",
     "publisher": {
@@ -228,7 +228,7 @@ export default function OsakaCastleNakanoshimaWinterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選", "item": "https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ", "item": "https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/" }
     ]
   };
 
@@ -250,6 +250,13 @@ export default function OsakaCastleNakanoshimaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">冬の大阪城イルミナージュ＆大阪天満宮新春初詣！<br className="hidden sm:inline" /> 水都中之島イルミネーションとなにわ冬グルメ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="max-w-4xl text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed font-normal">
             水の都・大阪が最も華やかに輝く11月から1月。大阪城西の丸庭園を光の歴史絵巻に染める「大阪城イルミナージュ」、堂島川の水辺と中央公会堂を照らす「大阪・光の饗宴」、天神橋筋商店街の活気と学問の神様「大阪天満宮」の新春開運初詣。熱々のてっちり（ふぐ鍋）や串カツ、出汁香るきつねうどんを堪能し、歴史ある名門ホテルで寛ぐ極上の冬旅へご案内します。
@@ -269,7 +276,7 @@ export default function OsakaCastleNakanoshimaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/"} />
+        <ShareButtons title={"【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ"} url={"https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -610,7 +617,17 @@ export default function OsakaCastleNakanoshimaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グルメ名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/"} />
+        <ShareButtons title={"【冬の大阪】冬の大阪城イルミナージュ＆大阪天満宮新春初詣！水都中之島イルミネーションとなにわ冬グ"} url={"https://croud-travel.pages.dev/winter-osaka-castle-nakanoshima-illumination-tenmangu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-osaka-castle-nakanoshima-illumination-tenmangu-stay" />
 </div>

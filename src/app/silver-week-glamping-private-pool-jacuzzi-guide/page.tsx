@@ -190,6 +190,13 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
           </div>
 
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「プライベートプール＆温水ジャグジー付きグランピング」シルバーウィークに楽しむ極上リゾートヴィラ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-xs md:text-sm text-cyan-100/90 leading-relaxed font-medium">
             夏の暑さが和らぎ、澄み切った秋空が広がる9月シルバーウィーク。自分たちだけのテラスに広がるプライベートプールと温水ジャグジーで、人混みとは無縁の贅沢なウォーターリトリートを満喫しませんか。水面に映る夕日、プールサイドでの本格グリル、満天の星を見上げるナイトジャグジーまで、大人の休日を彩る極上ヴィラを厳選しました。
@@ -307,7 +314,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
                       1名参考: ¥{hotel.hotelMinCharge.toLocaleString()}〜
                     </div>
                   )}
-                  {hotel.reviewAverage && (
+                  ,{hotel.reviewAverage && (
                     <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-sm text-slate-900 px-2.5 py-1 rounded-full text-[11px] font-black shadow flex items-center gap-1 border border-cyan-100">
                       <span className="text-amber-500">★</span>
                       <span>{hotel.reviewAverage.toFixed(1)}</span>
@@ -430,6 +437,16 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"プライベートプール＆温水ジャグジー付きグランピング：シルバーウィークに楽しむ極上リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="silver-week-glamping-private-pool-jacuzzi-guide" />
 </div>

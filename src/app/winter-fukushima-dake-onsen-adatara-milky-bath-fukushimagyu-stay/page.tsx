@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛＆川俣シャモ鍋・二本松銘酒を味わう名宿5選',
+  title: '【冬の岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛',
   description: '11月中旬から12月の初冬、高村光太郎の『智恵子抄』で「あだたらの山の上に 毎日出てゐる青い空が 智恵子のほんとの空だといふ」と謳われた名峰。',
   keywords: '岳温泉 宿泊, 安達太良山 温泉, 酸性泉 ミルキーデイ, 福島牛 旅館, 川俣シャモ 鍋, 花かんざし 光雲閣 あづま館, 智恵子抄 ほんとの空, 二本松 地酒 大七, 11月 12月 福島旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukushima-dake-onsen-adatara-milky-bath-fukushimagyu-stay/"
   },
   openGraph: {
-    title: '【11・12月岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛＆川俣シャモ鍋・二本松銘酒を味わう名宿5選',
+    title: '【冬の岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛',
     description: '11月中旬から12月の初冬、高村光太郎の『智恵子抄』で「あだたらの山の上に 毎日出てゐる青い空が 智恵子のほんとの空だといふ」と謳われた名峰。',
     url: 'https://croud-travel.pages.dev/winter-fukushima-dake-onsen-adatara-milky-bath-fukushimagyu-stay/',
     siteName: '旅宿クラウド',
@@ -53,7 +53,7 @@ export default function FukushimaDakeWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛＆川俣シャモ鍋・二本松銘酒を味わう名宿5選",
+        "headline": "【冬の岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛",
         "description": "11月中旬から12月の初冬、高村光太郎の『智恵子抄』で「あだたらの山の上に 毎日出てゐる青い空が 智恵子のほんとの空だといふ」と謳われた名峰・安達太良山（あだたらやま）の麓に広がる福島県二本松市「岳温泉（だけおんせん）」は、山頂の初冠雪と澄み切った青空のコントラストが最も美しい季節を迎えます。全国でも極めて珍しいpH2.5の単純酸性泉が湧き出すこの温泉地は、安達太良山直下の元湯から約8kmもの距離を松の木の樋（木管）を通して約40分かけて自然流下させることで、激しい湯揉みが行われ、強酸性でありながら肌を包み込むような驚くほど柔らかな「奇跡のミルキー湯」へと熟成されます。冷え込む初冬の体を温めるのは、乳白色に濁る名湯露天風呂と、福島の大地が育んだ極上の味覚。美しい霜降りと芳醇な脂の甘みが際立つ「福島牛」の陶板焼き、噛むほどに野趣あふれる旨味が溢れ出すブランド地鶏「川俣シャモ」の熱々鍋、会津の伝統郷土料理「こづゆ」、そして二本松が誇る名蔵「大七」や「奥の松」の新酒しぼりたて。ほんとの空の下で心身を解き放つ初冬の厳選宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -187,48 +187,7 @@ export default function FukushimaDakeWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "岳温泉の酸性泉が「奇跡のミルキー湯」と呼ばれる理由と泉質・効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "岳温泉の源泉は、安達太良山頂直下の標高約1,500mにある「元湯」に自噴しています。湧出地では無色透明でpH2.5の強酸性泉ですが、温泉街までの約8km・標高差約950mを、松の木をくり抜いた木管（湯樋）を通して約40分間かけて自然流下させます。この長距離の流下の過程で適度に外気と触れ合い、激しく湯揉みされることで、強酸性特有の肌へのピリピリ感が消え、角が取れて驚くほどまろやかな肌触りになります。さらに週に一度、湯樋に付着した湯花を洗い流す「ミルキーデイ（毎週月曜日の午後）」には、湯船が真っ白な乳白色に濁り、濃厚な湯花を満喫できます。効能は切り傷、火傷、慢性皮膚病、神経痛、疲労回復、美肌効果など多岐にわたります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "高村光太郎の『智恵子抄』に登場する「ほんとの空」と安達太良山の関係は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "彫刻家・詩人の高村光太郎の妻・智恵子は、二本松市（旧油井村）の造り酒屋の出身でした。智恵子が東京の空を「ほんとの空が見たい」と恋しがった故郷の空こそが、安達太良山の上に広がる真っ青で澄み渡った空です。岳温泉は安達太良山の登山口に位置し、初冬の晴れた日には抜けるようなコバルトブルーの空と、初雪で白く輝く安達太良連峰の雄大な稜線を間近に仰ぎ見ることができます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の岳温泉の気候・降雪状況と必要な服装・タイヤ装備は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "岳温泉は標高約600mの高原に位置するため、平野部の二本松市街や福島市に比べて気温が3〜5℃低くなります。11月中旬以降は朝晩の気温が0℃近くまで下がり、11月下旬から12月には初雪が舞う日が多くなります。12月中旬以降は路面凍結や本格的な積雪が見られるため、車で訪れる場合は必ずスタッドレスタイヤを装着してください。服装は厚手の防寒ダウンジャケット、手袋、マフラー、ニット帽、滑りにくい靴を用意しましょう。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "二本松駅や新幹線郡山駅からのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "公共交通機関の場合、JR東北新幹線の「郡山駅」で東北本線（福島方面行き）に乗り換え「二本松駅」下車（約25分）。二本松駅前から福島交通バス「岳温泉行き」に乗車し約25分で温泉街中心部に到着します。車の場合は、東北自動車道「二本松IC」から国道459号を経由して約15分（約10km）とアクセスは非常に良好です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の岳温泉周辺で訪れるべきおすすめ観光スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "二本松藩十万石の居城跡「霞ヶ城公園（国史跡）」の石垣や紅葉・初冬雪景色、智恵子の生家と「智恵子記念館」、安達太良山のロープウェイ（例年11月上旬頃まで運行、冬季スキー場へ移行）、そして世界的な銘酒「大七」や「奥の松」の酒蔵直営店巡りがおすすめです。また鏡ヶ池の周囲は整備された遊歩道があり、初冬の澄んだ空気の中での朝の散策に最適です。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "この宿の初冬ステイおすすめポイント\n                    \n                      {hotel.highlights.map((hl, hlIdx) => (\n                        \n                          \n                          {hl}\n                        \n                      ))}\n                    \n                  \n\n                  {/* CTA & Access */}\n                  \n                    \n                      \n                      {hotel.access}\n                    \n                    \n                      楽天トラベルで空室・プランを見る\n                      \n                    \n                  \n\n                \n              \n            ))}\n          \n        \n\n        {/* Local Gourmet Section */}\n        \n          \n            \n            初冬の岳温泉・安達太良美食手帖\n          \n          11月・12月の岳温泉で味わい尽くす極上福島牛・川俣シャモ・二本松銘酒\n          \n            \n              \n                最高ランク「福島牛」\n              \n                福島県の豊かな自然と澄んだ水で丹精込めて肥育された黒毛和牛。鮮やかな霜降りと融点の低い良質な脂は、すき焼きや陶板焼きで熱を加えると甘い芳香を放ち、噛むほどに赤身の上品な旨味が溢れます。\n              \n            \n\n            \n              \n                地鶏の最高峰「川俣シャモ」\n              \n                阿武隈山系の冷涼な気候の中で平飼いされ、十分な運動によって引き締まった肉質を誇る高級地鶏。シャモ特有の力強い歯ごたえと噛むほどに広がる野趣あふれる旨味は、冬の水炊きやつみれ鍋で真価を発揮します。\n              \n            \n\n            \n              \n                二本松が誇る名蔵「大七・奥の松」\n              \n                伝統の生酛（きもと）造りを頑なに守り、世界的な評価を受ける「大七酒造」や、全国新酒鑑評会金賞常連の「奥の松酒造」。11月下旬以降に登場する新酒しぼりたてのフレッシュな香りと濃厚なコクは冬の料理に抜群です。\n              \n            \n          \n        \n\n        {/* 1 Night 2 Days Itinerary Section */}\n        \n          \n            \n            おすすめ滞在プラン\n          \n          初冬のほんとの空とミルキー美肌湯を満喫する1泊2日モデルコース\n          \n            \n              \n                1日目：二本松駅到着から霞ヶ城公園・岳温泉のミルキー湯治ステイ\n              \n              歴史ある城下町と智恵子記念館を巡り、安達太良山元湯のまろやか酸性泉に癒やされる\n              \n                正午前にJR二本松駅へ到着。駅前で昼食をとった後、二本松藩の居城「霞ヶ城公園」を訪れ、箕輪門や石垣の初冬風情を見学。さらに智恵子の生家を訪ね、高村光太郎が愛した「ほんとの空」を仰ぎ見ます。路線バスで岳温泉へ移動し15時にチェックイン。安達太良山元湯から8kmを流下した名物ミルキー酸性泉に肩まで浸かり、体の芯からぽかぽかに温まります。夕食には極上福島牛の陶板焼き、川俣シャモ鍋、二本松銘酒「大七」の冷酒に舌鼓を打ちます。\n              \n            \n\n            \n              \n                2日目：鏡ヶ池の朝散歩・安達太良連峰のパノラマ絶景と酒蔵巡りへ\n              \n              水鳥が集う初冬の湖畔を歩き、冠雪の安達太良山を眺めて新酒しぼりたてを購入\n              \n                早朝、鏡ヶ池の周囲に整備された遊歩道を散策。湖面に映る初冬の安達太良山と水鳥の羽ばたきを眺め、澄み切った高原の空気を深呼吸。宿に戻り朝風呂で肌を整え、福島米の炊きたてご飯と郷土の味噌汁で朝食。チェックアウト後、ヒマラヤ大通りの足湯や名物の温泉卵、くろがね焼き（あんこ入り焼き菓子）を購入。二本松市街の酒蔵直営店で初冬限定のしぼりたて新酒を手に入れて帰路へ。\n              \n            \n          \n        \n\n        {/* Local Souvenir & Spot Guide Section */}\n        \n          \n            \n            初冬の岳温泉・おみやげ＆高原散策手帖\n          \n          安達太良山麓で手に入れたい初冬の名物菓子と蔵元直送みやげ\n          \n            \n              \n                名物「くろがね焼き」と二本松伝統「玉羊羹」\n              \n                岳温泉のヒマラヤ大通り沿いで香ばしい匂いを漂わせる「くろがね焼き」は、安達太良山のくろがね小屋にちなんだ名物焼き菓子。香ばしい生地の中に上質な粒あんやカスタードがぎっしり詰まり、初冬の街歩きのおやつに最適です。また、昭和初期に二本松で考案された「玉羊羹」は、ゴム風船に詰められた羊羹を爪楊枝でプチッと刺すとツルンと皮が剥ける伝統銘菓。甘さ控えめで小豆の豊かな風味が楽しめます。\n              \n            \n\n            \n              \n                二本松城下の酒蔵限定酒と安達太良高原の乳製品\n              \n                二本松市街には「大七」や「奥の松」をはじめとする歴史ある蔵元が直営店を構えており、初冬にしか味わえない限定の無濾過生原酒や純米大吟醸が購入できます。さらに、安達太良高原の豊かな牧場で搾られた新鮮な生乳から作られる濃厚なカマンベールチーズやクリームチーズ、手作りバターなども、ワインや地酒のお供に最高のお土産です。\n              \n            \n          \n        \n\n        {/* Climate & Access Guide */}\n        \n          \n            \n            11月・12月の気候・服装・快適アクセス案内\n          \n          初冬の岳温泉旅行のポイントと防寒・移動のコツ\n          \n            \n              \n                標高600mの高原気候と積雪・防寒対策\n              \n                岳温泉は高原に位置するため、平野部よりも気温がぐっと低くなります。11月下旬以降は朝晩に氷点下となる日が多く、12月には初雪や路面凍結が発生します。風を通さない厚手のダウンコート、手袋、マフラー、滑り止めの効いた歩きやすい靴を着用してください。\n              \n            \n\n            \n              \n                新幹線・高速道路アクセスと冬タイヤ\n              \n                新幹線郡山駅から東北本線で二本松駅まで約25分、二本松駅前から路線バスで約25分。車の場合は東北自動車道二本松ICから約15分です。11月下旬以降に車でアクセスする場合は、朝晩の凍結や降雪に備えて必ずスタッドレスタイヤを装着してください。\n              \n            \n          \n        \n\n        {/* FAQ Section */}\n        \n          \n            \n            よくある質問\n          \n          初冬の岳温泉旅行 FAQ\n          \n            {faqList.map((faq, fIdx) => (\n              \n                Q.\n                  {faq.q}\n                \n                  {faq.a}\n                \n              \n            ))}\n          \n        \n\n        {/* Internal Link Section */}\n        \n          \n            \n              あわせて読みたい福島・東北の冬名湯・美食特集\n            \n              冬の味覚と雪見露天風呂、極上和牛を堪能するおすすめ旅ガイド\n            \n          \n\n          \n            \n              福島・吾妻高湯土湯\n              高湯温泉 白濁硫黄泉雪見露天＆福島牛名宿", "acceptedAnswer": {"@type": "Answer", "text": "吾妻連峰の静寂と白濁硫黄泉完全かけ流し、福島牛すき焼きを味わう冬の湯治旅。"}}]
       }
     ]
   };
@@ -370,6 +329,13 @@ export default function FukushimaDakeWinterPage() {
             11月・12月初冬の安達太良名湯＆福島美食特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             智恵子のほんとの空の下、安達太良山元湯から8kmを自然流下して熟成される奇跡のミルキー酸性泉。
             霜降り極上福島牛と川俣シャモ鍋、二本松が誇る名蔵「大七」「奥の松」の新酒に心ほどける初冬の旅。
@@ -377,7 +343,7 @@ export default function FukushimaDakeWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛＆川俣シャモ鍋・二本松銘酒を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-dake-onsen-adatara-milky-bath-fukushimagyu-stay/"} />
+        <ShareButtons title={"【冬の岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛"} url={"https://croud-travel.pages.dev/winter-fukushima-dake-onsen-adatara-milky-bath-fukushimagyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -664,7 +630,7 @@ export default function FukushimaDakeWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-fukushima-bandaiatami-onsen-hagihime-fukushimagyu-stay/"
+              href="/posts/176762/"
               className="group p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition duration-200 space-y-2"
             >
               <span className="text-[10px] font-bold text-blue-300 bg-blue-400/20 px-2 py-0.5 rounded-full inline-block">福島・郡山奥座敷</span>
@@ -686,7 +652,17 @@ export default function FukushimaDakeWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛＆川俣シャモ鍋・二本松銘酒を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-dake-onsen-adatara-milky-bath-fukushimagyu-stay/"} />
+        <ShareButtons title={"【冬の岳温泉】安達太良山初冬の雪景色と奇跡の強酸性ミルキー美肌湯・極上福島牛"} url={"https://croud-travel.pages.dev/winter-fukushima-dake-onsen-adatara-milky-bath-fukushimagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukushima-dake-onsen-adatara-milky-bath-fukushimagyu-stay" />
 </div>

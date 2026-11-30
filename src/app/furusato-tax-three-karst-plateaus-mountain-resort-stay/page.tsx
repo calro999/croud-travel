@@ -5,14 +5,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本三大カルスト台地＆白亜の石灰岩パノラマ高原リゾート×ふるさと納税厳選ガイド秋吉台・四国カルスト・平尾台',
+  title: '日本三大カルスト台地＆白亜の石灰岩パノラマ高原リゾート×ふるさと納税',
   description: 'まるで異世界！緑の草原に無数の白い羊が群れる絶景！山口「秋吉台」日本最大級カルストと大鍾乳洞＆湯田温泉、愛媛高知「四国カルスト」標高1400m天空の道と満天星空リゾート、福岡「平尾台」国の天然記念物ピナクル奇勝と小倉・門司港クラシックホテル。壮大なカルスト高原を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
   keywords: 'ふるさと納税, 楽天トラベル, 旅行クーポン, 宿泊記, ホテル予約, 国内旅行, おすすめ宿, 温泉旅館',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-three-karst-plateaus-mountain-resort-stay/",
   },
   openGraph: {
-    title: '【12/31締切】日本三大カルスト台地＆白亜の石灰岩パノラマ高原リゾート×ふるさと納税厳選ガイド秋吉台・四国カルスト・平尾台',
+    title: '日本三大カルスト台地＆白亜の石灰岩パノラマ高原リゾート×ふるさと納税',
     description: 'まるで異世界！緑の草原に無数の白い羊が群れる絶景！山口「秋吉台」日本最大級カルストと大鍾乳洞＆湯田温泉、愛媛高知「四国カルスト」標高1400m天空の道と満天星空リゾート、福岡「平尾台」国の天然記念物ピナクル奇勝と小倉・門司港クラシックホテル。壮大なカルスト高原を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-karst-plateaus-mountain-resort-stay/',
     siteName: 'トラベル総合ナビ',
@@ -57,7 +57,14 @@ export default function Page() {
             <span>✨</span>
             <span>日本三大カルスト・高原リゾート特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大カルスト台地＆白亜の石灰岩パノラマ高原リゾート×ふるさと納税厳選ガイド秋吉台・四国カルスト・平尾台</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">日本三大カルスト台地＆白亜の石灰岩パノラマ高原リゾート×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-xl text-slate-200 leading-relaxed font-normal max-w-4xl">
             エメラルドグリーンの草原に点在する純白の石灰岩。地球のダイナミズムを体感する高原ステイ
           </p>
@@ -76,7 +83,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「俵山温泉 松屋旅館＜山口県＞」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「俵山温泉 松屋旅館＜山口県＞」へは、山陽本線小月駅よりバスにて１時間/小月ＩＣから（約30分）/美祢ＩＣから（約30分）。最寄りの小月駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「俵山温泉 松屋旅館＜山口県＞」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「俵山温泉 松屋旅館＜山口県＞」は『バリアフリー設備充実の家庭的旅館。pH9.8の秘湯『俵山温泉』！美肌や神経痛に効果的★湯治』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「俵山温泉 松屋旅館＜山口県＞」と「山口県長門市俵山温泉「明治屋旅館」」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「俵山温泉 松屋旅館＜山口県＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「俵山温泉 松屋旅館＜山口県＞」へは、山陽本線小月駅よりバスにて１時間/小月ＩＣから（約30分）/美祢ＩＣから（約30分）。最寄りの小月駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「俵山温泉 松屋旅館＜山口県＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「俵山温泉 松屋旅館＜山口県＞」は『バリアフリー設備充実の家庭的旅館。pH9.8の秘湯『俵山温泉』！美肌や神経痛に効果的★湯治』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「俵山温泉 松屋旅館＜山口県＞」と「山口県長門市俵山温泉「明治屋旅館」」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Card */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
@@ -682,7 +689,7 @@ export default function Page() {
             
             <Link
               key="0"
-              href="/furusato-tax-three-great-sand-dunes-resort-stay/"
+              href="/furusato-tax-three-great-sand-dunes-coastal-stay/"
               className="block p-4 rounded-xl border border-slate-200 hover:border-indigo-400 hover:shadow-sm transition-all group bg-slate-50/50"
             >
               <h3 className="font-bold text-slate-800 text-sm group-hover:text-indigo-600 transition-colors">日本三大砂丘＆雄大パノラマ・砂の絶景リゾート宿×ふるさと納税完全ガイド</h3>
@@ -846,7 +853,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -899,6 +906,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-karst-plateaus-mountain-resort-stay" />
 </div>
   );

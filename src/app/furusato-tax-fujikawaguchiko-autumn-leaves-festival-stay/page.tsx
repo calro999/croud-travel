@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊＆絶景温泉名宿×ふるさと納税厳選ガイド',
+  title: '富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊',
   description: "富士河口湖の冬旅＆富士山ビュー温泉！もみじ回廊や澄み渡る冬景色と雪化粧した富士山の絶景パノラマ。「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など名宿を、楽天ふるさと納税宿泊クーポンで実質2,000円負担でお得に楽しむ完全ガイド。",
   keywords: ["冬景色回廊", "絶景温泉名宿×ふるさと納税", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/"
   },
   openGraph: {
-    title: '【12/31締切】富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊＆絶景温泉名宿×ふるさと納税厳選ガイド',
-    description: '10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖冬の温泉情緒まつり」。約60本の大古木モミジが織りなす「冬景色回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊',
+    description: '10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖冬の温泉情緒まつり」。約60本の大古木モミジが織りなす「冬景色回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000…',
     url: 'https://croud-travel.pages.dev/furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -48,7 +48,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」へは、駅から無料送迎有■駐車場無料■河口湖駅から車で4分■富士急から車で7分河口湖ICから車で12分新宿駅からバスで約120分。最寄りの河口湖駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」は『山梨 富士山 河口湖 露天風呂 温泉 バイキング ブッフェ 温泉 貸切露天風呂。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」と「富士河口湖温泉郷 四季の宿 富士山」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」へは、駅から無料送迎有■駐車場無料■河口湖駅から車で4分■富士急から車で7分河口湖ICから車で12分新宿駅からバスで約120分。最寄りの河口湖駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」は『山梨 富士山 河口湖 露天風呂 温泉 バイキング ブッフェ 温泉 貸切露天風呂。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「富士河口湖温泉 富士山の見える温泉旅館 大池ホテル」と「富士河口湖温泉郷 四季の宿 富士山」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -68,7 +68,14 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               富士河口湖冬の温泉情緒まつり＆冬景色回廊・富士山絶景温泉宿特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊＆絶景温泉名宿×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">富士山と燃えるような冬景色と名湯の競演！富士河口湖冬の味覚と名湯・冬の温泉回廊</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月下旬〜11月下旬に開催される日本屈指の秋イベント「富士河口湖冬の温泉情緒まつり」。約60本の大古木モミジが織りなす「冬景色回廊」の幻想的なライトアップと、富士山を正面に望む極上温泉！「大池ホテル」「四季の宿 富士山」「ホテル鐘山苑」など厳選宿を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -559,7 +566,7 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -612,6 +619,16 @@ export default function FurusatoFujiKawaguchikoAutumnLeavesStayPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 富士山と燃えるような冬景色と名湯の競演の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-fujikawaguchiko-autumn-leaves-festival-stay" />
 </div>
         </section>

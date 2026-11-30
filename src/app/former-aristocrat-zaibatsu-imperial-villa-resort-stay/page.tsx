@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「強羅温泉 強羅にごりの湯宿 のうのう箱根」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「強羅温泉 強羅にごりの湯宿 のうのう箱根」へは、無料送迎あり（15時～18時） 早雲山駅より徒歩8分、強羅駅より車で5分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「強羅温泉 強羅にごりの湯宿 のうのう箱根」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「強羅温泉 強羅にごりの湯宿 のうのう箱根」は『楽天シルバーアワード＆日本の宿2024受賞★お食事好評価♪全10室の強羅のにごり湯宿を満喫。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「強羅温泉 強羅にごりの湯宿 のうのう箱根」と「箱根湯本温泉 あうら橘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「強羅温泉 強羅にごりの湯宿 のうのう箱根」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「強羅温泉 強羅にごりの湯宿 のうのう箱根」へは、無料送迎あり（15時～18時） 早雲山駅より徒歩8分、強羅駅より車で5分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「強羅温泉 強羅にごりの湯宿 のうのう箱根」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「強羅温泉 強羅にごりの湯宿 のうのう箱根」は『楽天シルバーアワード＆日本の宿2024受賞★お食事好評価♪全10室の強羅のにごり湯宿を満喫！ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「強羅温泉 強羅にごりの湯宿 のうのう箱根」と「箱根湯本温泉 あうら橘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             旧華族・旧財閥別邸ステイ
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">元華族・旧財閥別邸＆皇室御用達ゆかりの宿厳選ガイド「名園と貴族のサロン」</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl">
             明治・大正・昭和にかけて、旧皇族や華族、三菱・三井・住友などの旧財閥当主たちが箱根や京都、日光などの風光明媚な景勝地に築いた至高の別邸群。広大な日本庭園の借景、贅を尽くした建築素材、プライベートな社交場として愛された格式と静寂が、現代の最高峰ラグジュアリー旅館・ホテルとして受け継がれています。名園を愛でながら、日本最高峰のおもてなしと料理を堪能する特別な滞在をお届けします。
           </p>
@@ -88,7 +95,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: gora_kadan_hakone_villa_stay */}
+        ,{/* セクション: gora_kadan_hakone_villa_stay */}
         <section className="mb-16 bg-white rounded-2xl shadow-sm border border-stone-200/80 p-6 md:p-8">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3 py-1 bg-amber-100 text-amber-900 rounded-full text-xs font-bold tracking-wider">
@@ -474,6 +481,16 @@ export default function Page() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"元華族・旧財閥別邸＆皇室御用達ゆかりの宿厳選ガイド「名園と貴族のサロン」"} url={"https://croud-travel.pages.dev/former-aristocrat-zaibatsu-imperial-villa-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="former-aristocrat-zaibatsu-imperial-villa-resort-stay" />
 </div>

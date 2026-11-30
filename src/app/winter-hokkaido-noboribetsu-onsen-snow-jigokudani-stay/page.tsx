@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ＆白老牛を堪能する名宿5選',
-  description: '11月下旬の初雪から12月の白銀世界へと移ろう北海道・登別温泉。荒涼とした岩肌からもうもうと白煙を上げる雪化粧の地獄谷。',
+  title: '【冬の登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ',
+  description: '11月下旬の初雪から12月の白銀世界へと移ろう北海道・登別温泉。荒涼とした岩肌からもうもうと白煙を上げる雪化粧の地獄谷。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '登別温泉 宿泊 11月 12月, 登別 地獄谷 雪景色, 登別温泉 第一滝本館, 登別 毛ガニ 白老牛, 登別温泉 おすすめ 宿, 登別 泉質 露天風呂, 北海道 冬 温泉 モデルコース',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay/",
   },
   openGraph: {
-    title: '【11・12月登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ＆白老牛を堪能する名宿5選',
-    description: '11月下旬の初雪から12月の白銀世界へと移ろう北海道・登別温泉。荒涼とした岩肌からもうもうと白煙を上げる雪化粧の地獄谷。',
+    title: '【冬の登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ',
+    description: '11月下旬の初雪から12月の白銀世界へと移ろう北海道・登別温泉。荒涼とした岩肌からもうもうと白煙を上げる雪化粧の地獄谷。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/30109/30109.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ＆白老牛を堪能する名宿5選",
+        alt: "【冬の登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function NoboribetsuWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay#article",
-        "headline": "【11・12月登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ＆白老牛を堪能する名宿5選",
+        "headline": "【冬の登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ",
         "description": "11月下旬の初雪から12月の白銀世界へと移ろう北海道・登別温泉。荒涼とした岩肌からもうもうと白煙を上げる雪化粧の地獄谷、世界でも稀な9種類もの多彩な泉質を誇る名湯巡り。冬に身がぎっしり詰まる北海道産毛ガニと地元胆振の最高峰ブランド白老牛ステーキに舌鼓を打つ冬の極上北国旅ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/30109/30109.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -68,46 +68,8 @@ export default function NoboribetsuWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "登別温泉の11月・12月の雪の状況と気温、服装のアドバイスは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "登別温泉は11月中旬頃に初雪が降り、12月に入ると本格的な積雪期に入ります。11月の平均気温は約3〜5度、朝晩は0度前後に冷え込みます。12月は日中でも氷点下になる日が多く、朝晩はマイナス5度以下まで下がります。ダウンジャケットや厚手のウールコート、手袋、マフラー、ニット帽の防寒具が必須です。道路や歩道は圧雪や凍結（ブラックアイスバーン）になるため、靴底にしっかりとした溝のあるスノーブーツや滑り止め付きの靴をご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "登別温泉の「9種類の泉質」とは具体的にどのようなものですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "登別温泉は1日に1万トン以上湧出する世界的にも稀有な温泉地で、代表的な『硫黄泉』（白濁し血管を拡張・血行促進）、『食塩泉』（温まりの湯で保温効果抜群）、『明礬泉』（肌を引き締める）、『芒硝泉』（美肌と動脈硬化予防）、『緑礬泉』（鉄分を含み貧血改善）、『鉄泉』、『酸性鉄泉』、『重曹泉』（肌を滑らかにする美人の湯）、『ラジウム泉』の9種類が存在します。宿の大浴場ごとに引いている源泉が異なるため、多彩な効能の湯めぐりが楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新千歳空港や札幌からのアクセス方法と冬の移動時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "新千歳空港からは、直行の高速バス『高速登別温泉エアポート号』で約1時間15分、またはJR快速エアポートと特急北斗を乗り継いでJR登別駅まで約50分＋路線バス約15分です。札幌駅からは直行の都市間高速バス『高速おんせん号』で約1時間40分、またはJR特急で約1時間10分＋路線バスです。冬場は降雪により道路の遅延やJRの徐行運転が発生することがあるため、移動時間には余裕を持ったスケジュールをおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の登別温泉で味わうべきご当地グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬に身がぎっしりと詰まり濃厚なカニ味噌が絶品の『北海道産毛ガニ』、地元胆振の洞爺・白老地区で肥育される最高峰黒毛和牛『白老牛（しらおいぎゅう）』のステーキやすき焼き、冬の噴火湾で獲れる肉厚なホタテや真タラの白子（タチ）、地元B級グルメとして人気の『登別閻魔やきそば』などが代表的です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function NoboribetsuWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月登別温泉の白銀地獄谷と極上名湯】<br className="hidden sm:inline" />
             圧倒的湯量と9つの泉質・冬の北海道毛ガニ＆白老牛を堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初雪に染まる北の大地。荒涼とした地獄谷の岩肌から天を突くように立ち昇る圧倒的な白煙。世界でも類を見ない9種類の泉質を誇る名湯に身を沈め、身入りの良い冬の毛ガニととろける極上白老牛に舌鼓を打つ、感動の冬旅へ。
           </p>
@@ -279,7 +248,7 @@ export default function NoboribetsuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ＆白老牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay/"} />
+        <ShareButtons title={"【冬の登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ"} url={"https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -365,7 +334,7 @@ export default function NoboribetsuWinterPage() {
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-900">【11・12月】登別温泉で泊まりたい極上名宿5選</h2>
             <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-              楽天トラベルで圧倒的な支持を集める老舗宿から、35の湯船を誇る温泉天国、全室スイートの最高級宿まで、登別の冬を堪能できる5軒を厳選。
+              楽天トラベルで圧倒的な支持を集める老舗宿から、35の湯船を誇る温泉天国、全室スイートの極上宿まで、登別の冬を堪能できる5軒を厳選。
             </p>
           </div>
 
@@ -614,7 +583,7 @@ export default function NoboribetsuWinterPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-white p-4 rounded-2xl border border-stone-200/80 hover:border-cyan-700 hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-extrabold text-cyan-800 uppercase block mb-1">東北の雪見名湯</span>
@@ -622,7 +591,7 @@ export default function NoboribetsuWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-white p-4 rounded-2xl border border-stone-200/80 hover:border-cyan-700 hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-extrabold text-cyan-800 uppercase block mb-1">秘湯の雪見露天</span>
@@ -662,7 +631,17 @@ export default function NoboribetsuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ＆白老牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay/"} />
+        <ShareButtons title={"【冬の登別温泉の白銀地獄谷と極上名湯】圧倒的湯量と9つの泉質・冬の北海道毛ガニ"} url={"https://croud-travel.pages.dev/winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-noboribetsu-onsen-snow-jigokudani-stay" />
 </div>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ＆海辺露天の宿5選',
+  title: '【冬の兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ',
   description: '11月6日のカニ漁解禁を迎えると、兵庫県但馬地方の日本海に面した香住海岸（香住港・柴山港）は、一年で最も活気あふれる松葉ガニの最高峰シーズンを迎えます。',
   keywords: '香住温泉 宿泊, 柴山温泉 カニ, 柴山がに 宿, 香住 松葉ガニ 11月 12月, さだ助, さどや, やまや 香住, 癒しの宿こえもん, 翠湖, 但馬牛 香住, 余部橋梁 冬',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/"
   },
   openGraph: {
-    title: '【11・12月兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ＆海辺露天の宿5選',
+    title: '【冬の兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ',
     description: '11月6日のカニ漁解禁を迎えると、兵庫県但馬地方の日本海に面した香住海岸（香住港・柴山港）は、一年で最も活気あふれる松葉ガニの最高峰シーズンを迎えます。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,7 +68,7 @@ export default function KasumiOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/"
         },
-        "headline": "【11・12月兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ＆海辺露天の宿5選",
+        "headline": "【冬の兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ",
         "description": "11月6日のカニ漁解禁を迎えると、兵庫県但馬地方の日本海に面した香住海岸（香住港・柴山港）は、一年で最も活気あふれる松葉ガニの最高峰シーズンを迎えます。厳しい選別基準で「ピンクタグ」が付けられるブランド蟹の頂点「柴山がに」、香住港に水揚げされる新鮮な「香住松葉がに」、濃厚な内子と外子を味わう親ガニ「セコガニ」、そして最高峰黒毛和牛「但馬牛」の贅沢な饗宴。海辺に湧く塩化物温泉で潮風を感じながら身体の芯まで温まり、荒波打ち寄せる山陰海岸ジオパークの雄大な冬景色と極上のカニフルコースを満喫する至高の宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/67455/67455.jpg",
         "datePublished": "2026-10-25T05:00:00+09:00",
@@ -110,54 +110,7 @@ export default function KasumiOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "香住温泉・柴山港の松葉ガニ漁の解禁日と最も美味しい時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山陰地方（兵庫県但馬地方）の松葉ガニ（雄のズワイガニ）漁は、毎年11月6日に一斉に解禁されます。11月中旬から12月にかけては、脱皮を終えて甲羅が硬くなり、身の詰まりとカニ味噌の濃厚さが格段に増すベストシーズンです。また、11月6日から12月末頃までの期間限定で漁が行われる雌のズワイガニ「セコガニ（親ガニ・コッペガニ）」も味わうことができ、プチプチとした外子と濃厚な内子の絶品珍味を同時に堪能できる最高のタイミングです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「柴山がに」と一般的な「松葉ガニ」や「香住ガニ」との違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「松葉ガニ」は山陰沖で水揚げされる雄ズワイガニの総称です。その中でも「柴山がに」は柴山港に水揚げされるズワイガニで、重さ・身入り・指の欠損・色艶・甲羅の硬さなどを100以上もの厳格なランクに細分化して選別されます。厳しい基準をクリアした最高峰の柴山がにには信頼の証である「ピンク色のタグ」が付けられ、日本屈指のトップブランドとして市場で高値で取引されます。一方、「香住ガニ」は香住港で水揚げされる紅ズワイガニ（深海に生息）で、甘みが強くみずみずしい特徴があります。11月・12月の香住では、最高峰の松葉ガニ・柴山がにと、紅ズワイガニの食べ比べも楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "香住温泉・柴山温泉の泉質と冬の入浴効果について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "香住温泉郷（香住温泉・柴山温泉・矢田川温泉など）の泉質は主に「アルカリ性単純温泉」や「ナトリウム・カルシウム-塩化物泉」です。弱アルカリ性のお湯は肌の古い角質を落としてつるつるにする美肌効果があり、塩化物泉は肌の表面に塩分の皮膜を形成して汗の蒸発を防ぐため、湯冷めしにくく「熱の湯」とも呼ばれます。冬の日本海からの冷たい潮風で冷えた身体の芯までぽかぽかに温まり、神経痛や筋肉痛、冷え性を和らげてくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の香住エリアの天候と車でのアクセス注意点は？スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "香住海岸は日本海側に位置するため、11月下旬以降は「うらにし」と呼ばれる日本海特有の時雨や突風が多くなります。11月中旬頃までは積雪の心配は少ないですが、11月下旬から12月に入ると寒波の襲来とともに山間部（北近畿豊岡自動車道の和田山〜日高神鍋高原周辺や国道9号線の峠越え）で路面凍結や積雪が発生しやすくなります。12月に車で訪れる場合は必ずスタッドレスタイヤを装着してください。電車の場合はJR山陰本線の特急「こうのとり」や「はまかぜ」で香住駅まで直通で安全にアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "香住周辺で冬に見逃せない観光スポットや見どころはどこですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "香住は「山陰海岸ユネスコ世界ジオパーク」の中核に位置し、荒波が削り出した迫力満点の断崖絶壁や奇岩が見どころです。近代土木遺産として名高い「余部橋梁（空の駅）」からは、高さ約40mの展望デッキから日本海の冬の白波と山陰本線のパノラマを一望できます。また、円山応挙とその一門の障壁画（国の重要文化財）を多数所蔵する「大乗寺（応挙寺）」、香住漁港の活気あふれるセリ風景や直売所でのセコガニ・干物の買い物も冬旅の大きな醍醐味です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function KasumiOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月兵庫・香住温泉】<br className="hidden sm:inline" />
             最高峰ブランド柴山ガニ＆香住松葉ガニ・但馬牛と海辺露天の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             11月6日の解禁とともに湧き立つ山陰の蟹王国。ピンクタグの頂点「柴山がに」と獲れたて活松葉ガニ、但馬牛の極上饗宴に酔いしれ、海辺の天然温泉で身体の芯から温まる冬の至福旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ＆海辺露天の宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/"} />
+        <ShareButtons title={"【冬の兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ"} url={"https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -604,7 +564,17 @@ export default function KasumiOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ＆海辺露天の宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/"} />
+        <ShareButtons title={"【冬の兵庫・香住温泉の初冬日本海と最高峰ブランド蟹】本場柴山ガニ＆香住松葉ガニ・但馬牛ステーキ"} url={"https://croud-travel.pages.dev/winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-kasumi-onsen-shibayama-crab-matsuba-stay" />
 </div>

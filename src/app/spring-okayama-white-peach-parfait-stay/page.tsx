@@ -193,6 +193,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 岡山特産白桃スイーツ×倉敷美観地区・名湯
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「果物王国の極上スイーツ（名産清水白桃パフェ＆倉敷美観地区・湯原温泉の風情宿5選）」果物王国の極上スイーツ！名産清水白桃パフェ＆倉敷美観地区・湯原温泉の風情宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             上品な白さと高貴な香りを誇る「果物の女王」岡山県産清水白桃。みずみずしい白桃を丸ごと使った特製パフェやスイーツを堪能し、倉敷美観地区の白壁の風情ある街並みや湯原温泉の美肌名湯に浸る贅沢な岡山旅行。
           </p>
@@ -205,7 +212,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「湯原温泉 湯めぐりの宿 松の家花泉」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「湯原温泉 湯めぐりの宿 松の家花泉」へは、米子自動車道 湯原ＩＣ下車。最寄りの中国勝山駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「湯原温泉 湯めぐりの宿 松の家花泉」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「湯原温泉 湯めぐりの宿 松の家花泉」は『10の湯めぐりが楽しめる湯めぐりの宿。料理長が厳選した食材で造る創作懐石も魅力。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「湯原温泉 湯めぐりの宿 松の家花泉」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「湯原温泉 湯めぐりの宿 松の家花泉」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「湯原温泉 湯めぐりの宿 松の家花泉」へは、米子自動車道 湯原ＩＣ下車。最寄りの中国勝山駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「湯原温泉 湯めぐりの宿 松の家花泉」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「湯原温泉 湯めぐりの宿 松の家花泉」は『10の湯めぐりが楽しめる湯めぐりの宿。料理長が厳選した食材で造る創作懐石も魅力。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「湯原温泉 湯めぐりの宿 松の家花泉」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2"><Award className="w-6 h-6 text-amber-600" />
@@ -863,6 +870,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"果物王国の極上スイーツ！名産清水白桃パフェ＆倉敷美観地区・湯原温泉の風情宿5選"} url={"https://croud-travel.pages.dev/spring-okayama-white-peach-parfait-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 果物王国の極上スイーツの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="spring-okayama-white-peach-parfait-stay" />
 </div>

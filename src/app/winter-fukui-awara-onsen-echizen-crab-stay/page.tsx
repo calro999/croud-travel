@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月あわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹＆若狭牛会席の宿5選',
+  title: '【冬のあわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹',
   description: '11月6日の越前がに解禁で歓喜に沸く福井の名湯「あわら温泉」。明治の開湯以来、各宿が独自源泉を所有する贅沢な湯巡りと、三國港直送の黄色タグ付き越前がにフルコース、極上若狭牛を堪能。庭園露天風呂が彩る初冬の極上温泉宿5選を徹底解説。',
   keywords: 'あわら温泉 越前がに 宿泊, あわら温泉 11月 12月, 越前蟹 黄色タグ まつや千千, グランディア芳泉, つるや あわら, 清風荘, 若狭牛 芦原温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay/",
   },
   openGraph: {
-    title: '【11・12月あわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹＆若狭牛会席の宿5選',
+    title: '【冬のあわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹',
     description: '11月6日の越前がに解禁で歓喜に沸く福井の名湯「あわら温泉」。明治の開湯以来、各宿が独自源泉を所有する贅沢な湯巡りと、三國港直送の黄色タグ付き越前がにフルコース、極上若狭牛を堪能。庭園露天風呂が彩る初冬の極上温泉宿5選を徹底解説。',
     url: 'https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/84545/84545.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月あわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹＆若狭牛会席の宿5選",
+        alt: "【冬のあわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹",
       }
     ],
   },
@@ -69,7 +69,7 @@ export default function AwaraWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay#article",
-        "headline": "【11・12月あわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹＆若狭牛会席の宿5選",
+        "headline": "【冬のあわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹",
         "description": "11月6日の越前がに解禁で歓喜に沸く福井の名湯「あわら温泉」。明治の開湯以来、各宿が独自源泉を所有する贅沢な湯巡りと、三國港直送の黄色タグ付き越前がにフルコース、極上若狭牛を堪能。庭園露天風呂が彩る初冬の極上温泉宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/84545/84545.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -91,54 +91,8 @@ export default function AwaraWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "あわら温泉の越前がにの解禁時期と最も美味しい時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "福井県の越前がに（オスのズワイガニ）の漁期は、例年11月6日に解禁され、翌年3月20日まで続きます。特に初冬の11月中旬から12月にかけては、漁の開始とともに水揚げが本格化し、市場が最も活気に満ちるハイシーズンです。また、内子と外子をたっぷり抱えたメスのセイコガニ（香箱ガニ）は11月6日から12月末までの約2ヶ月間しか味わえない冬の超限定グルメ。11月・12月のあわら温泉は、オスとメスの両方のカニを同時に味わえる最も贅沢な季節となります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "越前がにの『黄色いタグ』にはどのような意味がありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "福井県内の漁港（三國港、越前港、敦賀港、小浜港）で水揚げされた正真正銘の越前がにには、その証として越前がにの脚にプラスチック製の『黄色いタグ』が取り付けられます。タグには水揚げされた港の名前や船名が刻印されており、厳しい品質基準を満たした本物のトップブランドである証明です。あわら温泉の格式ある旅館では、この黄色タグ付きの極上越前がにを仕入れ、タグが付いたまま目の前で茹で上げたり捌いたりして提供してくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "2024年の北陸新幹線延伸で、あわら温泉へのアクセスはどう変わりましたか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "2024年春の北陸新幹線金沢〜敦賀間延伸開業により、温泉街の玄関口である『芦原温泉駅（あわらおんせんえき）』に新幹線が直接停車するようになりました。東京駅からは乗り換えなしの直通新幹線『かがやき』『はくたか』で最速約2時間50分で到着します。また、関西・中京方面からも特急サンダーバードやしらさぎ号で敦賀駅へ向かい、新幹線に接続することで約2時間前後でスムーズにアクセス可能です。芦原温泉駅からは各旅館の無料送迎バスや路線バスで約10〜15分と非常に便利です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "あわら温泉の11月・12月の気候や雪は？車で行く際の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月上旬から中旬は東京や大阪よりやや肌寒い晩秋の気候で、薄手のコートやセーターが必要です。11月下旬になると北陸特有の『時雨（しぐれ）』の日が増え、みぞれや初雪が観測されることがあります。12月に入ると本格的な冬となり、雪が積もる日も出てきます。11月下旬以降にお車で訪れる場合は、北陸自動車道や一般道が積雪・路面凍結する恐れがあるため、必ずスタッドレスタイヤ（冬用タイヤ）の装着またはチェーンの携行を行ってください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "あわら温泉の特徴である『マイ源泉』とは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "多くの温泉街では自治体や組合が一括して源泉を管理し配湯していますが、あわら温泉は明治16年の開湯時より各旅館が敷地内に独自の井戸を掘削して温泉を引き当ててきました。温泉街全体で74本もの源泉井戸が存在し、旅館ごとに泉温、塩分濃度、微量ミネラル成分が微妙に異なります。そのため、あわら温泉の宿はそれぞれが独自の『マイ源泉』を持っており、宿を変えるたびに異なる泉触りや効能を体験できるのが最大の魅力です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay#hotels",
         "itemListElement": [
@@ -300,6 +254,13 @@ export default function AwaraWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月あわら温泉の冬名湯と越前がに】<br className="hidden sm:inline" />
             関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹＆若狭牛会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月6日の越前がに漁解禁とともに冬の黄金期を迎える福井の奥座敷「あわら温泉」。74本もの独自源泉が注ぐ庭園露天風呂で温まり、三國港直送の黄色いタグ付き極上越前がにと若狭牛を味わい尽くす至福の冬旅。
           </p>
@@ -310,7 +271,7 @@ export default function AwaraWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月あわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹＆若狭牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay/"} />
+        <ShareButtons title={"【冬のあわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹"} url={"https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -572,7 +533,7 @@ export default function AwaraWinterPage() {
             </div>
           </div>
           <p className="text-stone-700 leading-relaxed text-sm sm:text-base">
-            越前がにと並んで冬のあわら温泉で絶対に味わいたいのが、福井県のブランド黒毛和牛「若狭牛（わかさぎゅう）」です。明治時代から受け継がれる伝統的な血統管理と、豊かな自然環境、清らかな水で丹精込めて育てられた若狭牛は、きめ細やかなサシ（霜降り）ととろけるような舌触り、上品な脂の甘みが特徴です。
+            越前がにと並んで冬のあわら温泉でぜひ味わいたいのが、福井県のブランド黒毛和牛「若狭牛（わかさぎゅう）」です。明治時代から受け継がれる伝統的な血統管理と、豊かな自然環境、清らかな水で丹精込めて育てられた若狭牛は、きめ細やかなサシ（霜降り）ととろけるような舌触り、上品な脂の甘みが特徴です。
           </p>
           <p className="text-stone-700 leading-relaxed text-sm sm:text-base">
             多くの名旅館では、贅沢にも越前がにと若狭牛をひとつの会席コースで味わえる「冬の二大味覚プラン」を用意しています。熱々の越前がにの茹でたてをほおばり、続く陶板焼きや網焼きで芳醇な若狭牛ステーキを地酒とともに味わうディナーは、まさに一生記憶に残る贅沢な夜を約束してくれます。
@@ -702,7 +663,17 @@ export default function AwaraWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月あわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹＆若狭牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay/"} />
+        <ShareButtons title={"【冬のあわら温泉の冬名湯と越前がに】関西の奥座敷・庭園露天風呂と黄色いタグ付き越前蟹"} url={"https://croud-travel.pages.dev/winter-fukui-awara-onsen-echizen-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukui-awara-onsen-echizen-crab-stay" />
 </div>

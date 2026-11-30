@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣＆名物うなぎ重・小江戸黒豚を味わう川越名宿5選',
-  description: '11月から1月、黒漆喰の重厚な蔵造り商家が軒を連ねる埼玉県川越市は、冬の澄み渡る青空と新春の活気あふれる初詣シーズンを迎えます。',
+  title: '【冬の埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣',
+  description: '11月から1月、黒漆喰の重厚な蔵造り商家が軒を連ねる埼玉県川越市は、冬の澄み渡る青空と新春の活気あふれる初詣シーズンを迎えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '川越 冬 観光, 小江戸川越, 喜多院 だるま市 初大師, 時の鐘, 川越うなぎ 老舗, 小江戸黒豚, 菓子屋横丁 いも恋, 川越東武ホテル, 川越プリンスホテル, スーパーホテル埼玉川越, ホテル三光, 川越第一ホテル, 11月 12月 1月 埼玉旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-saitama-kawagoe-koedo-kitain-daruma-unagi-stay/"
   },
   openGraph: {
-    title: '【11・12・1月埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣＆名物うなぎ重・小江戸黒豚を味わう川越名宿5選',
-    description: '11月から1月、黒漆喰の重厚な蔵造り商家が軒を連ねる埼玉県川越市は、冬の澄み渡る青空と新春の活気あふれる初詣シーズンを迎えます。',
+    title: '【冬の埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣',
+    description: '11月から1月、黒漆喰の重厚な蔵造り商家が軒を連ねる埼玉県川越市は、冬の澄み渡る青空と新春の活気あふれる初詣シーズンを迎えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-saitama-kawagoe-koedo-kitain-daruma-unagi-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -150,7 +150,7 @@ export default function SaitamaKawagoeKoedoWinterPage() {
               access: "JR川越線・東武東上線『川越駅』西口より徒歩2分、歩行者デッキ直通。西武新宿線『本川越駅』より徒歩13分。",
               special: "【川越駅西口徒歩2分×歩行者デッキ直通】観光やビジネスに最適",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F178703%2F178703.html",
-              story: "東武東上線・JR川越駅西口からペデストリアンデッキで直結する複合施設「U_PLACE」内に位置する「川越東武ホテル」。2020年に開業した館内は、川越の伝統工芸や蔵造りのモチーフを現代的に昇華させた洗練された和モダン空間が広がります。全室にスランバーランド社製の最高級ベッドや独立型バスルーム、加湿空気清浄機を完備。朝食ビュッフェでは、埼玉県の契約農家から届く新鮮野菜や郷土料理「武蔵野うどん」、小江戸黒豚を使った料理など、地産地消の美食が朝から並びます。駅直結の抜群のアクセスで、雨や冬の寒さを気にせず快適な小江戸ステイが叶います。",
+              story: "東武東上線・JR川越駅西口からペデストリアンデッキで直結する複合施設「U_PLACE」内に位置する「川越東武ホテル」。2020年に開業した館内は、川越の伝統工芸や蔵造りのモチーフを現代的に昇華させた洗練された和モダン空間が広がります。全室にスランバーランド社製の極上ベッドや独立型バスルーム、加湿空気清浄機を完備。朝食ビュッフェでは、埼玉県の契約農家から届く新鮮野菜や郷土料理「武蔵野うどん」、小江戸黒豚を使った料理など、地産地消の美食が朝から並びます。駅直結の抜群のアクセスで、雨や冬の寒さを気にせず快適な小江戸ステイが叶います。",
               roomTip: "コンフォートツインルーム。川越の街並みを見渡す高層階に位置し、洗い場付きの広々としたお風呂で散策の疲れをゆったり癒せます。",
               gourmetTip: "「埼玉ご当地ブレックファスト」。武蔵野うどんの温かい肉汁つけ汁や小江戸黒豚ソーセージ、地卵を使ったフレンチトーストが好評です。",
               highlights: [
@@ -284,6 +284,13 @@ export default function SaitamaKawagoeKoedoWinterPage() {
             11月・12月・1月 冬の埼玉・小江戸川越歴史散策＆初詣特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月埼玉」小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣＆名物うなぎ重・小江戸黒豚を味わう川越名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             重厚な黒漆喰の見世蔵が立ち並ぶ冬の小江戸・川越。澄み渡る冬晴れの空に響く「時の鐘」の音、1月3日に数十万人が集う喜多院の名物「初大師だるま市」、縁結びの川越氷川神社の新春祈願。寒風の中で頬張る熱々の芋菓子と、創業180年を超える老舗で炭火手焼きされる極上のうなぎ重。江戸の風情を今に伝える冬の川越で心温まる滞在を約束する厳選宿とモデルコースをご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function SaitamaKawagoeKoedoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣＆名物うなぎ重・小江戸黒豚を味わう川越名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-kawagoe-koedo-kitain-daruma-unagi-stay/"} />
+        <ShareButtons title={"【冬の埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣"} url={"https://croud-travel.pages.dev/winter-saitama-kawagoe-koedo-kitain-daruma-unagi-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -675,7 +682,17 @@ export default function SaitamaKawagoeKoedoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣＆名物うなぎ重・小江戸黒豚を味わう川越名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-kawagoe-koedo-kitain-daruma-unagi-stay/"} />
+        <ShareButtons title={"【冬の埼玉】小江戸川越・冬の蔵造りの町並みと時の鐘・喜多院初大師だるま市新春初詣"} url={"https://croud-travel.pages.dev/winter-saitama-kawagoe-koedo-kitain-daruma-unagi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-saitama-kawagoe-koedo-kitain-daruma-unagi-stay" />
 </div>

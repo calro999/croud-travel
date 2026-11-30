@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣・江田島温泉を巡る厳選名宿5選',
-  description: '11月から1月、瀬戸内海・広島湾（廿日市宮島・江田島・広島市街）は、全国屈指のブランドを誇る「広島牡蠣」が最もふっくらと大粒に育ち。',
+  title: '【冬の広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣',
+  description: '11月から1月、瀬戸内海・広島湾（廿日市宮島・江田島・広島市街）は、全国屈指のブランドを誇る「広島牡蠣」が最もふっくらと大粒に育ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '広島牡蠣 温泉宿, 宮島 厳島神社 初詣 宿, 有もと, 岩惣, 江田島荘, 安芸グランドホテル, ホテル宮島別荘, 11月 12月 1月 広島旅行, 焼き牡蠣 土手鍋 穴子めし',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hiroshima-miyajima-etajima-oyster-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣・江田島温泉を巡る厳選名宿5選',
-    description: '11月から1月、瀬戸内海・広島湾（廿日市宮島・江田島・広島市街）は、全国屈指のブランドを誇る「広島牡蠣」が最もふっくらと大粒に育ち。',
+    title: '【冬の広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣',
+    description: '11月から1月、瀬戸内海・広島湾（廿日市宮島・江田島・広島市街）は、全国屈指のブランドを誇る「広島牡蠣」が最もふっくらと大粒に育ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hiroshima-miyajima-etajima-oyster-onsen-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -130,7 +130,7 @@ export default function HiroshimaMiyajimaOysterWinterPage() {
       },
       {
         '@type': 'Question',
-        name: "宮島・広島旅行で絶対に外せない冬のご当地グルメやお土産は？",
+        name: "宮島・広島旅行で見逃せない冬のご当地グルメやお土産は？",
         acceptedAnswer: {
           '@type': 'Answer',
           text: "グルメの筆頭は大粒の「広島牡蠣」と、ふっくら香ばしく焼き上げた秘伝タレの「宮島穴子めし」。また、広島名物の「お好み焼き（広島風）」や、きめ細やかなサシが入った「広島牛」の鉄板焼きも外せません。お土産には、定番のもみじ饅頭はもちろん、もちもち食感の「生もみじ」や、宮島表参道商店街で食べ歩きできる「揚げもみじ」、大粒牡蠣を燻製にしてオリーブオイルに漬けた「牡蠣のオイル漬け」、江田島産のエキストラバージンオリーブオイル、伝統工芸の「宮島杓子（しゃもじ）」や「熊野筆」、銘酒「賀茂鶴」「雨後の月」がおすすめです。"
@@ -255,7 +255,7 @@ export default function HiroshimaMiyajimaOysterWinterPage() {
     "a": "瀬戸内海沿岸は比較的温暖な気候ですが、冬の海沿いやフェリーのデッキ、宮島島内は海風が吹き抜け、朝晩は体感温度がぐっと下がります。特に早朝の初詣や厳島神社の回廊を素足で歩く際、弥山登山をする場合は冷え込みますので、厚手のダウンコート、マフラー、手袋、ヒートテックなどの防寒インナーが欠かせません。宮島島内は舗装されていますが坂道や石段が多いため、歩きやすいスニーカーやフラットシューズが必須です。また宮島には野生の鹿が生息していますが、冬場も食べ物や紙類を近づけないよう注意してください。"
   },
   {
-    "q": "宮島・広島旅行で絶対に外せない冬のご当地グルメやお土産は？",
+    "q": "宮島・広島旅行で見逃せない冬のご当地グルメやお土産は？",
     "a": "グルメの筆頭は大粒の「広島牡蠣」と、ふっくら香ばしく焼き上げた秘伝タレの「宮島穴子めし」。また、広島名物の「お好み焼き（広島風）」や、きめ細やかなサシが入った「広島牛」の鉄板焼きも外せません。お土産には、定番のもみじ饅頭はもちろん、もちもち食感の「生もみじ」や、宮島表参道商店街で食べ歩きできる「揚げもみじ」、大粒牡蠣を燻製にしてオリーブオイルに漬けた「牡蠣のオイル漬け」、江田島産のエキストラバージンオリーブオイル、伝統工芸の「宮島杓子（しゃもじ）」や「熊野筆」、銘酒「賀茂鶴」「雨後の月」がおすすめです。"
   }
 ];
@@ -284,6 +284,13 @@ export default function HiroshimaMiyajimaOysterWinterPage() {
             11月・12月・1月 冬の瀬戸内・広島牡蠣＆厳島神社初詣特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月広島」冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣・江田島温泉を巡る厳選名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             瀬戸内海の穏やかな海が育む冬の海のミルク「広島牡蠣」。香ばしい殻付き焼き牡蠣や熱々の土手鍋、宮島名物穴子めしに舌鼓。澄み切った冬空に映える厳島神社の朱塗り大鳥居の初詣と、江田島の多島美を望む極上温泉宿で、心洗われる冬の旅をご堪能ください。
           </p>
@@ -295,7 +302,7 @@ export default function HiroshimaMiyajimaOysterWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣・江田島温泉を巡る厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-etajima-oyster-onsen-stay/"} />
+        <ShareButtons title={"【冬の広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-etajima-oyster-onsen-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -619,7 +626,17 @@ export default function HiroshimaMiyajimaOysterWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣・江田島温泉を巡る厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-etajima-oyster-onsen-stay/"} />
+        <ShareButtons title={"【冬の広島】冬の瀬戸内「広島牡蠣」焼き牡蠣・土手鍋＆世界遺産・宮島厳島神社の初詣"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-etajima-oyster-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hiroshima-miyajima-etajima-oyster-onsen-stay" />
 </div>

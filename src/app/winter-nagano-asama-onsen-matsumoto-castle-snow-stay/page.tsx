@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば＆信州プレミアム牛すき焼きの宿5選',
-  description: '11月から12月にかけて長野県・松本平は、雪化粧した北アルプスの山並みが澄み渡る初冬の青空にそびえ立ち。',
+  title: '【冬の信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば',
+  description: '11月から12月にかけて長野県・松本平は、雪化粧した北アルプスの山並みが澄み渡る初冬の青空にそびえ立ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '浅間温泉 宿泊, 松本 温泉 11月 12月, 国宝松本城 雪景色, 菊之湯 浅間温泉, ホテル玉之湯, 別亭一花, 梅の湯, 帰郷亭ゆもとや, 信州新そば 宿, 信州プレミアム牛 すき焼き, 松本城 イルミネーション',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/"
   },
   openGraph: {
-    title: '【11・12月信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば＆信州プレミアム牛すき焼きの宿5選',
-    description: '11月から12月にかけて長野県・松本平は、雪化粧した北アルプスの山並みが澄み渡る初冬の青空にそびえ立ち。',
+    title: '【冬の信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば',
+    description: '11月から12月にかけて長野県・松本平は、雪化粧した北アルプスの山並みが澄み渡る初冬の青空にそびえ立ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function AsamaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/"
         },
-        "headline": "【11・12月信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば＆信州プレミアム牛すき焼きの宿5選",
+        "headline": "【冬の信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば",
         "description": "11月から12月にかけて長野県・松本平は、雪化粧した北アルプスの山並みが澄み渡る初冬の青空にそびえ立ち、黒漆と白漆喰の国宝松本城が幻想的な冬景色を見せます。飛鳥時代（天武天皇の時代）開湯と伝わり、江戸時代には松本藩主の御殿湯として愛された浅間温泉は、湯量豊富な無色透明の弱アルカリ性単純温泉。11月に旬を迎える香り高い「信州新そば」、長野県が誇る最高峰ブランド「信州プレミアム牛肉」のとろけるすき焼きや陶板焼き、信州サーモン、安曇野わさび、城下町の地酒を堪能する大人の湯宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/50116/50116.jpg",
         "datePublished": "2026-10-25T04:00:00+09:00",
@@ -110,54 +110,7 @@ export default function AsamaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "信州松本・浅間温泉の11月・12月の気候や気温、積雪状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "松本市（浅間温泉）は標高約600mの盆地に位置し、典型的な内陸性気候です。11月に入ると朝晩の放射冷却が強まり、最低気温は0〜3℃前後、11月下旬からは氷点下に下がります。12月の最高気温は6〜9℃、朝晩はマイナス3〜マイナス6℃まで冷え込みます。松本市街地では12月中旬頃に初雪が降ることがありますが、豪雪地帯ではないため大雪になることは稀です。ただし朝晩の路面凍結（ブラックアイスバーン）が多発するため、防寒コート、手袋、マフラー、滑り止め付きの靴が必要です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "国宝松本城の冬の見どころや、冬限定のイベントはありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の松本城は、澄み切った青空を背景に雪化粧した北アルプス（常念岳・乗鞍岳など）がそびえ、お堀の水面に天守閣とアルプスが映り込む水鏡の絶景が見られます。また、例年12月上旬から2月中旬にかけて「松本城城鏡（イルミネーション＆プロジェクションマッピング）」が開催され、天守閣が光と音の幻想的なデジタルアートで彩られます。夜間も冷え込むため、温かい服装でお出かけください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月は「信州そば（新そば）」の旬ですか？特徴を教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はい、11月は長野県内の各地で「信州新そば（秋そば）」の収穫が本格化し、1年で最もそばが美味しい黄金期です。夏に収穫される夏そばに比べ、秋の新そばは豊かな緑色を帯び、噛むほどに広がる香ばしい風味と甘みが段違いに優れています。浅間温泉の多くの宿では、宿の主や料理人が自ら毎朝手打ちする打ちたて・挽きたての新そばを夕食や朝食で提供しています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "浅間温泉のお湯（泉質）と歴史的な背景について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "浅間温泉の歴史は古く、飛鳥時代の天武天皇（白鳳年間）の束間邑（つかまのむら）の湯に始まると伝わります。江戸時代には松本城主（松平家・戸田家）の別邸・御殿湯が置かれ、城下町の奥座敷として栄えました。泉質は「アルカリ性単純温泉（低張性 アルカリ性 高温泉）」。無色透明で無味無臭、肌への刺激が少なく角質を優しく落とすため「美肌の湯」として親しまれ、湯上がりも身体の芯までぽかぽかと温かさが持続します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の松本・浅間温泉へ車で行く場合、スタッドレスタイヤは必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月中旬以降に長野道（松本IC周辺）や浅間温泉へ車でお越しの際は、スタッドレスタイヤの装着を強く推奨します。松本平は降雪量はそれほど多くありませんが、夜間や早朝に路面温度が氷点下となり、橋の上や日陰のカーブが凍結するブラックアイスバーンが頻発します。公共交通機関を利用する場合は、JR松本駅から浅間温泉行きの路線バスが約15〜20分間隔で頻発しており、雪道運転の心配なくスムーズにアクセスできます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function AsamaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月信州松本浅間温泉】<br className="hidden sm:inline" />
             国宝松本城の初雪と開湯1300年名湯・新そば＆信州牛すき焼きの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             雪冠の北アルプスを仰ぐ城下町の奥座敷。松本藩主が愛した弱アルカリ性単純温泉に浸かり、11月解禁の香り高い信州新そばと最高峰ブランド信州プレミアム牛を堪能する大人の贅沢旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば＆信州プレミアム牛すき焼きの宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/"} />
+        <ShareButtons title={"【冬の信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば"} url={"https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -620,7 +580,17 @@ export default function AsamaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば＆信州プレミアム牛すき焼きの宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/"} />
+        <ShareButtons title={"【冬の信州松本浅間温泉の国宝松本城初雪と城下町名湯】開湯1300年アルカリ単純泉・挽きたて信州新そば"} url={"https://croud-travel.pages.dev/winter-nagano-asama-onsen-matsumoto-castle-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-asama-onsen-matsumoto-castle-snow-stay" />
 </div>

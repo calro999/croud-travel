@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税厳選ガイド箱根湯本・草津・由布院',
+  title: '一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税',
   description: '日常の慌ただしさを離れて心と身体をリセット。一人旅歓迎の客室露天風呂付きプランや静寂の読書ラウンジを備えた大人のご褒美宿を厳選。都心からロマンスカーで直行できる箱根湯本「ホテル南風荘」、湯畑散策と天下の名湯を一人占めする草津温泉「薬師の湯 湯元館」、',
   keywords: ["2026年最新", "箱根湯本", "草津", "由布院", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-solo-travel-retreat-private-onsen-stay/' },
   openGraph: {
-    title: '一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税厳選ガイド箱根湯本・草津・由布院',
-    description: '日常の慌ただしさを離れて心と身体をリセット。一人旅歓迎の客室露天風呂付きプランや静寂の読書ラウンジを備えた大人のご褒美宿を厳選。都心からロマンスカーで直行できる箱根湯本「ホテル南風荘」、湯畑散策と天下の名湯を一人占めする草津温泉「薬師の湯 湯元館」、由布岳の麓で神秘の青湯に抱かれる「由布院温泉 束ノ間」。一人旅プラン充実の名宿に、楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで宿泊する完全ガイド。',
+    title: '一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税',
+    description: '日常の慌ただしさを離れて心と身体をリセット。一人旅歓迎の客室露天風呂付きプランや静寂の読書ラウンジを備えた大人のご褒美宿を厳選。都心からロマンスカーで直行できる箱根湯本「ホテル南風荘」、湯畑散策と天下の名湯を一人占めする草津温泉「薬師の湯 湯元館」、由布岳の麓で神秘の青湯に抱かれる「由布院温泉 束ノ…',
     url: baseUrl + '/furusato-tax-solo-travel-retreat-private-onsen-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoSoloTravelRetreatStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「箱根湯本温泉 ホテル南風荘」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「箱根湯本温泉 ホテル南風荘」へは、箱根湯本駅より有料旅館共同バス７分片道大人２００円小学生１００円。最寄りの箱根湯本駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「箱根湯本温泉 ホテル南風荘」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「箱根湯本温泉 ホテル南風荘」は『花崗や青石をふんだんに用いた大浴場や露天風呂で箱根の自然を満喫 旬の味覚を揃えたお料理をご。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「箱根湯本温泉 ホテル南風荘」と「草津温泉 薬師の湯 湯元館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「箱根湯本温泉 ホテル南風荘」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「箱根湯本温泉 ホテル南風荘」へは、箱根湯本駅より有料旅館共同バス７分片道大人２００円小学生１００円。最寄りの箱根湯本駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「箱根湯本温泉 ホテル南風荘」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「箱根湯本温泉 ホテル南風荘」は『花崗や青石をふんだんに用いた大浴場や露天風呂で箱根の自然を満喫 旬の味覚を揃えたお料理をご堪能下さい。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「箱根湯本温泉 ホテル南風荘」と「草津温泉 薬師の湯 湯元館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoSoloTravelRetreatStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             ひとり旅・大人のご褒美温泉リトリート特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税厳選ガイド箱根湯本・草津・由布院</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             仕事や家事に追われる日々の中で、ふと「一人きりになって静かな場所でゆっくり休みたい」と感じる瞬間はありませんか？近年、一人旅を歓迎する上質な温泉旅館が急速に増えており、客室露天風呂付きのお部屋や部屋食プラン、落ち着いた読書ライブラリーを備えた宿が働く女性や大人の一人旅派から熱烈な支持を集めています。誰にも気兼ねすることなく、深夜や早朝の好きな時に湯船に浸かり、ベッドで本を読み耽り、美味しいお酒と料理をじっくり味わう――それは何者にも代えがたい最高峰のセルフケアです。都心から好アクセスで須雲川のせせらぎに癒やされる箱根湯本の「ホテル南風荘」、日本一の自然湧出量を誇る草津の湯元近くで名湯を堪能する「薬師の湯 湯元館」、そして由布岳の大自然の中で神秘のミルキーブルーの青湯と静寂に浸る大分由布院の「束ノ間」。一人旅向けの宿泊プランは割高になりがちですが、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使えば、実質自己負担2,000円で驚くほどリーズナブルに憧れのおこもりステイが実現します。自分へのご褒美にふさわしい、至福のソロ温泉リトリートへ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoSoloTravelRetreatStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税厳選ガイド箱根湯本・草津・由布院"} url={"https://croud-travel.pages.dev/furusato-tax-solo-travel-retreat-private-onsen-stay/"} />
+        <ShareButtons title={"一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-solo-travel-retreat-private-onsen-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoSoloTravelRetreatStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -578,7 +585,17 @@ export default function FurusatoSoloTravelRetreatStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税厳選ガイド箱根湯本・草津・由布院"} url={"https://croud-travel.pages.dev/furusato-tax-solo-travel-retreat-private-onsen-stay/"} />
+        <ShareButtons title={"一人旅歓迎！誰にも気兼ねせず自分を癒やす極上おこもり温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-solo-travel-retreat-private-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 一人旅歓迎の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-solo-travel-retreat-private-onsen-stay" />
 </div>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース＆やまぐち和牛燦・毎分2000L源泉の名宿5選',
+  title: '【冬の山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース',
   description: '11月から12月にかけて、室町時代の雅な大内文化と幕末維新の胎動が息づく山口県山口市の「湯田温泉（ゆだおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '湯田温泉 宿泊, 湯田温泉 古稀庵, 松田屋ホテル, 西の雅 常盤, ユウベルホテル松政, 防長苑, 下関 とらふぐ, やまぐち和牛 燦, 瑠璃光寺五重塔, 白狐の湯, 11月 12月 湯田温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース＆やまぐち和牛燦・毎分2000L源泉の名宿5選',
+    title: '【冬の山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース',
     description: '11月から12月にかけて、室町時代の雅な大内文化と幕末維新の胎動が息づく山口県山口市の「湯田温泉（ゆだおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay/',
     siteName: '旅宿クラウド',
@@ -90,7 +90,7 @@ export default function WinterYamaguchiYudaPage() {
               access: "ＪＲ山口線湯田温泉駅より徒歩約10分／中国自動車道小郡ＩＣより約10km（約12分）/宇部空港よりバスで60分",
               special: "おかげさまで創業90周年♪　TVで話題の【女将劇場】連日開催中！",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F15771%2F15771.html",
-              story: "湯田温泉の中心に位置し、名物女将が毎日自ら舞台に立って披露する名物「女将劇場」と、館内に点在する六つの趣異なる湯舟巡りで全国的な人気を誇る温泉旅館「西の雅 常盤（ときわ）」。宿の最大の自慢は、館内に湧き出る豊かな源泉を活かした多彩な温泉施設。竹林に囲まれた露天風呂「竹林の手湯・足湯」や、広々とした大浴場「維新黎明の湯」など、湯田の美肌湯を飽きることなく巡ることができます。夕食は山口の冬の代名詞である「とらふぐフルコース」や、地元長州の美味をふんだんに取り入れた郷土会席。ふぐ刺し、ふぐちり鍋、唐揚げ、ふぐ雑炊と、とらふぐの旨味を余すところなく堪能できます。夜には太鼓演奏やマジックなど熱気あふれる女将劇場が開催され、温泉の癒やしと笑顔が融合した、他では絶対に味わえない温かな思い出が刻まれます。",
+              story: "湯田温泉の中心に位置し、名物女将が毎日自ら舞台に立って披露する名物「女将劇場」と、館内に点在する六つの趣異なる湯舟巡りで全国的な人気を誇る温泉旅館「西の雅 常盤（ときわ）」。宿の最大の自慢は、館内に湧き出る豊かな源泉を活かした多彩な温泉施設。竹林に囲まれた露天風呂「竹林の手湯・足湯」や、広々とした大浴場「維新黎明の湯」など、湯田の美肌湯を飽きることなく巡ることができます。夕食は山口の冬の代名詞である「とらふぐフルコース」や、地元長州の美味をふんだんに取り入れた郷土会席。ふぐ刺し、ふぐちり鍋、唐揚げ、ふぐ雑炊と、とらふぐの旨味を余すところなく堪能できます。夜には太鼓演奏やマジックなど熱気あふれる女将劇場が開催され、温泉の癒やしと笑顔が融合した、他ではぜひ味わえない温かな思い出が刻まれます。",
               roomTip: "落ち着いた和洋室または広々とした純和風客室。温泉街の情緒を感じながらゆったりと足を伸ばして寛げる居心地の良い空間。",
               gourmetTip: "「とらふぐフルコース＆長州郷土膳」。本場とらふぐ刺し、とらふぐちり小鍋、ふぐ唐揚げ、名物ふぐ雑炊、長州黒かしわの陶板焼き。",
               highlights: [
@@ -174,7 +174,7 @@ export default function WinterYamaguchiYudaPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース＆やまぐち和牛燦・毎分2000L源泉の名宿5選",
+        'headline': "【冬の山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース",
         'description': "11月から12月にかけて、室町時代の雅な大内文化と幕末維新の胎動が息づく山口県山口市の「湯田温泉（ゆだおんせん）」は、冬の美食の最高峰「とらふぐ」が旬を迎え、白狐伝説に彩られた名湯がいっそう恋しくなる季節を迎えます。白狐が毎夜傷を癒やしたと伝わる湯田の湯は、1日2000トン・毎分約2000リットルという西日本屈指の湧出量を誇るpH9.1のアルカリ性単純温泉。柔らかく肌になじむアルカリ泉が古い角質をやさしく洗い流し、つるつるの美肌へ導きます。夕食には本場・下関南風泊港から直送される透き通るような「とらふぐ刺し（てっさ）」や熱々の「ふぐちり鍋」、香ばしい「ふぐヒレ酒」、山口の誇る黒毛和牛「やまぐち和牛 燦（きらめき）」。国宝・瑠璃光寺五重塔の初冬風景とともに至福の滞在を約束する厳選名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay/',
@@ -253,6 +253,13 @@ export default function WinterYamaguchiYudaPage() {
             <span className="block text-rose-300 text-lg sm:text-2xl mt-3 font-normal">
               本場下関直送とらふぐフルコース＆やまぐち和牛燦・毎分2000L源泉の名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、室町時代の雅な大内文化と幕末維新の胎動が息づく山口県山口市の「湯田温泉（ゆだおんせん）」は、冬の美食の最高峰「とらふぐ」が旬を迎え、白狐伝説に彩られた名湯がいっそう恋しくなる季節を迎えます。白狐が毎夜傷を癒やしたと伝わる湯田の湯は、1日2000トン・毎分約2000リットルという西日本屈指の湧出量を誇るpH9.1のアルカリ性単純温泉。柔らかく肌になじむアルカリ泉が古い角質をやさしく洗い流し、つるつるの美肌へ導きます。夕食には本場・下関南風泊港から直送される透き通るような「とらふぐ刺し（てっさ）」や熱々の「ふぐちり鍋」、香ばしい「ふぐヒレ酒」、山口の誇る黒毛和牛「やまぐち和牛 燦（きらめき）」。国宝・瑠璃光寺五重塔の初冬風景とともに至福の滞在を約束する厳選名宿5選を徹底解説します。
@@ -275,7 +282,7 @@ export default function WinterYamaguchiYudaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース＆やまぐち和牛燦・毎分2000L源泉の名宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay/"} />
+        <ShareButtons title={"【冬の山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース"} url={"https://croud-travel.pages.dev/winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -300,7 +307,7 @@ export default function WinterYamaguchiYudaPage() {
               湯田温泉の誇りは、西日本でもトップクラスを誇る1日2000トン・毎分約2000リットルの豊富な湧出量と、pH9.1という高いアルカリ性を誇る泉質。無色透明でまろやかな湯は、肌表面の皮脂汚れや角質をやさしく落とすクレンジング作用があり、湯上がりは驚くほど肌がしっとりと潤います。幕末には西郷隆盛や木戸孝允、坂本龍馬ら志士たちが集い、明治の日本を夢見ながらこの名湯に浸かりました。
             </p>
             <p>
-              そして11月から12月にかけて、湯田温泉の膳を彩る主役はなんといっても「本場下関のとらふぐ」。全国から最高級の天然・養殖ふぐが集結する下関南風泊港から車で1時間圏内という地の利を活かし、活きの良い極上とらふぐが毎朝旅館へと届けられます。熟練の板前が引く美しい「てっさ」、出汁の旨味が染み渡る「てっちり」、香ばしい「ふぐ唐揚げ」や「ひれ酒」。さらに山口の誇る黒毛和牛「やまぐち和牛 燦」のステーキとともに味わう贅沢は、冬の山口旅の最高のハイライトです。
+              そして11月から12月にかけて、湯田温泉の膳を彩る主役はなんといっても「本場下関のとらふぐ」。全国から極上の天然・養殖ふぐが集結する下関南風泊港から車で1時間圏内という地の利を活かし、活きの良い極上とらふぐが毎朝旅館へと届けられます。熟練の板前が引く美しい「てっさ」、出汁の旨味が染み渡る「てっちり」、香ばしい「ふぐ唐揚げ」や「ひれ酒」。さらに山口の誇る黒毛和牛「やまぐち和牛 燦」のステーキとともに味わう贅沢は、冬の山口旅の最高のハイライトです。
             </p>
           </div>
         </section>
@@ -613,7 +620,17 @@ export default function WinterYamaguchiYudaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース＆やまぐち和牛燦・毎分2000L源泉の名宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay/"} />
+        <ShareButtons title={"【冬の山口・湯田温泉の白狐の湯と国宝瑠璃光寺散策】本場下関直送とらふぐフルコース"} url={"https://croud-travel.pages.dev/winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamaguchi-yuda-onsen-torafugu-byakko-choshu-beef-stay" />
 </div>

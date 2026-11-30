@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ＆薩摩美味会席の宿5選',
-  description: '本州が本格的な寒さを迎える11月から12月にかけて、日中は20℃前後のぽかぽかとした暖かさが残る南国薩摩・鹿児島県「指宿温泉」。',
+  title: '【冬の指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ',
+  description: '本州が本格的な寒さを迎える11月から12月にかけて、日中は20℃前後のぽかぽかとした暖かさが残る南国薩摩・鹿児島県「指宿温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '指宿温泉 宿泊, 指宿 11月 12月, 天然砂むし温泉, 指宿白水館, いぶすき秀水園, 指宿シーサイドホテル, 吟松, 指宿ロイヤルホテル, かごしま黒豚 しゃぶしゃぶ, 開聞岳, 鹿児島 温泉 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay/",
   },
   openGraph: {
-    title: '【11・12月指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ＆薩摩美味会席の宿5選',
-    description: '本州が本格的な寒さを迎える11月から12月にかけて、日中は20℃前後のぽかぽかとした暖かさが残る南国薩摩・鹿児島県「指宿温泉」。',
+    title: '【冬の指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ',
+    description: '本州が本格的な寒さを迎える11月から12月にかけて、日中は20℃前後のぽかぽかとした暖かさが残る南国薩摩・鹿児島県「指宿温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/12529/12529.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ＆薩摩美味会席の宿5選",
+        alt: "【冬の指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function IbusukiOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay#article",
-        "headline": "【11・12月指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ＆薩摩美味会席の宿5選",
+        "headline": "【冬の指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ",
         "description": "本州が本格的な寒さを迎える11月から12月にかけて、日中は20℃前後のぽかぽかとした暖かさが残る南国薩摩・鹿児島県「指宿温泉」。海岸から自然湧出する温泉熱を利用した世界唯一の「天然砂むし温泉」による究極のデトックス体験、薩摩富士「開聞岳」と穏やかな錦江湾を望む絶景パノラマ露天風呂、とろける甘みと極上の肉質を誇る「かごしま黒豚」しゃぶしゃぶ、さつま地鶏や錦江湾の旬魚、本場薩摩芋焼酎を堪能する名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/12529/12529.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function IbusukiOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "指宿の『天然砂むし温泉』とはどのような仕組みですか？効果や入浴方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "指宿の天然砂むし温泉は、海岸の砂浜の地下を流れる高温（約80℃〜90℃）の天然温泉熱によって温められた砂を利用する、世界で唯一の温熱療法です。専用の浴衣に着替えて砂の上に横たわると、スタッフが適度な重み（約15〜20kg）で温かい砂（約50℃〜55℃）をかけてくれます。温熱効果と砂の圧力によって末梢血管が拡張し、心臓から送り出される血液量が増加。わずか10分〜15分横たわるだけで通常の温泉入浴の約3〜4倍もの全身発汗とデトックス効果が得られ、冷え性、腰痛、肩こり、美肌に絶大な効果を発揮します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の指宿温泉の気候や気温は？どのような服装が適していますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "薩摩半島の南端に位置する指宿は、年間を通じて温暖な亜熱帯気候の影響を受けます。11月は最高気温が20℃〜22℃に達する日も多く、日中は長袖シャツや薄手の羽織もの一枚で快適に過ごせます。12月に入っても日中は15℃〜18℃前後と、本州の東京や大阪の秋口のような暖かさです。ただし海沿いのため朝晩は10℃前後まで冷え込むことがあるため、朝夕の散策用にカーディガンやジャケット、軽めのコートをご用意ください。12月下旬には早くも沿道に日本一早い黄色の菜の花が咲き始め、一足早い春の気配を感じられます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "指宿温泉の泉質や特徴について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "指宿温泉の主な泉質は「ナトリウム・塩化物温泉」です。海辺に湧出するため塩分濃度が高く、無色透明で弱塩味があります。湯に浸かると肌に塩のベールが形成され、体内の熱と水分の蒸発をしっかり防ぐため、湯上がり後もポカポカ感が何時間も持続します。また、保湿成分である「メタケイ酸」やカルシウムイオンも豊富に含まれており、乾燥しがちな初冬の肌をしっとりと滑らかに整えてくれる美肌の湯です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の指宿で味わうべきおすすめの鹿児島グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "指宿の冬の美食の代表格は、サツマイモを食べて育つ最高峰ブランド豚「かごしま黒豚」のしゃぶしゃぶです。白身（脂身）がさっぱりとしていて甘みが強く、口の中でとろけます。また、引き締まった弾力と濃厚な旨味が特徴の「さつま地鶏」の刺身（鳥刺し・たたき）、錦江湾で水揚げされる銀色に輝く「キビナゴ」の菊花造りや天ぷら、本場の揚げたて「さつま揚げ」、そして指宿特産のそら豆を使った料理が絶品です。地元酒蔵の本格芋焼酎を「ロクヨン（焼酎6：お湯4）」のお湯割りで合わせるのが鹿児島の極上の愉しみ方です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鹿児島空港や鹿児島中央駅から指宿温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鹿児島中央駅からは、JR指宿枕崎線の観光特急「指宿のたまて箱号」（約50分）が運行されており、海側のカウンター席から錦江湾と桜島を眺めながらの列車旅が大人気です。普通列車や快速「なのはな」でも約1時間10分〜1時間20分で指宿駅に到着します。鹿児島空港からは、指宿駅前直行の空港連絡バスが運行されており、乗り換えなし約1時間35分でアクセスできます。道路も高速道路（指宿スカイライン等）が整備されており、レンタカーでのドライブも快適です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function IbusukiOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月指宿温泉の南国初冬リゾートと天然砂むし温泉】<br className="hidden sm:inline" />
             開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ＆薩摩美味会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             寒さを忘れる南国薩摩の温暖な潮風。世界でここだけの「天然砂むし温泉」で心身を解き放ち、開聞岳の美景露天風呂と甘み際立つ極上「かごしま黒豚」しゃぶしゃぶを味わう癒やしの冬旅。
           </p>
@@ -311,7 +272,7 @@ export default function IbusukiOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ＆薩摩美味会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay/"} />
+        <ShareButtons title={"【冬の指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ"} url={"https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -435,7 +396,7 @@ export default function IbusukiOnsenWinterPage() {
               <h3 className="font-bold text-slate-900 text-base flex items-center gap-2"><span className="w-6 h-6 rounded-full bg-amber-900 text-white flex items-center justify-center text-xs">3</span>
                 <span>甘み際立つ極上「かごしま黒豚」しゃぶしゃぶと本場芋焼酎</span></h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                サツマイモをたっぷり食べて育った最高級の「かごしま黒豚」は、脂身の甘さとさっぱりとした後味が絶品覚醒。昆布出汁や蕎麦つゆ仕立てでいただく黒豚しゃぶしゃぶ鍋は、冬の指宿の夜を最高に彩ります。さらに、地元酒蔵の芋焼酎をお湯で割って立ち上る芳醇な香りを愉しむのが薩摩の粋な夜の過ごし方です。
+                サツマイモをたっぷり食べて育った極上の「かごしま黒豚」は、脂身の甘さとさっぱりとした後味が絶品覚醒。昆布出汁や蕎麦つゆ仕立てでいただく黒豚しゃぶしゃぶ鍋は、冬の指宿の夜を最高に彩ります。さらに、地元酒蔵の芋焼酎をお湯で割って立ち上る芳醇な香りを愉しむのが薩摩の粋な夜の過ごし方です。
               </p>
             </div>
           </div>
@@ -697,7 +658,17 @@ export default function IbusukiOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ＆薩摩美味会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay/"} />
+        <ShareButtons title={"【冬の指宿温泉の南国初冬リゾートと天然砂むし温泉】開聞岳望む錦江湾露天・極上かごしま黒豚しゃぶしゃぶ"} url={"https://croud-travel.pages.dev/winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagoshima-ibusuki-onsen-sunamushi-black-pork-stay" />
 </div>

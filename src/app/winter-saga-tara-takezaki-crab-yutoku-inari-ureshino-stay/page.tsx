@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣・日本三大美肌の湯「嬉野温泉」温泉湯豆腐を堪能する名宿5選',
+  title: '【冬の佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣',
   description: '11月から1月、佐賀県の有明海沿岸・太良町では、甲羅に濃厚な朱色の内子（卵巣）をぎっしりと蓄えた冬のメス「竹崎カニ」が最高潮の旬を迎えます。',
   keywords: '竹崎カニ 冬 旬, 太良町 カニ 宿泊, 祐徳稲荷神社 初詣, 嬉野温泉 宿泊, 和多屋別荘, 蟹御殿, 梅崎亭, 和楽園, ホテル華翠苑, 温泉湯豆腐 嬉野, 11月 12月 1月 佐賀旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-saga-tara-takezaki-crab-yutoku-inari-ureshino-stay/"
   },
   openGraph: {
-    title: '【11・12・1月佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣・日本三大美肌の湯「嬉野温泉」温泉湯豆腐を堪能する名宿5選',
+    title: '【冬の佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣',
     description: '11月から1月、佐賀県の有明海沿岸・太良町では、甲羅に濃厚な朱色の内子（卵巣）をぎっしりと蓄えた冬のメス「竹崎カニ」が最高潮の旬を迎えます。',
     url: 'https://croud-travel.pages.dev/winter-saga-tara-takezaki-crab-yutoku-inari-ureshino-stay/',
     siteName: '旅宿クラウド',
@@ -154,8 +154,8 @@ export default function SagaTaraTakezakiWinterPage() {
               roomTip: "有明海ビュー露天風呂付き客室。海と空が一体化するインフィニティ露天風呂で、冬の海風を感じながら極上のプライベート湯浴みを楽しめます。",
               gourmetTip: "「冬の極上メス竹崎カニ尽くし会席」。内子とミソがぎっしり詰まった特大メスガニの姿蒸しに、香ばしい焼きガニ、旨味が凝縮されたカニ雑炊まで贅沢三昧。",
               highlights: [
-                "有明海の絶景を見下ろす屋上インフィニティ露天風呂と最高級特大メス竹崎カニ姿蒸し",
-                "月の引力が見える町の絶景サウナとデザイナーズ空間・ご褒美旅行に最適な最高級宿",
+                "有明海の絶景を見下ろす屋上インフィニティ露天風呂と極上特大メス竹崎カニ姿蒸し",
+                "月の引力が見える町の絶景サウナとデザイナーズ空間・ご褒美旅行に最適な極上宿",
                 "焼きガニやカニ雑炊まで余すところなく味わい尽くすカニ料理の最高峰クオリティ"
               ]
             },
@@ -284,6 +284,13 @@ export default function SagaTaraTakezakiWinterPage() {
             11月・12月・1月 冬の佐賀・内子ぎっしり竹崎カニ＆日本三大稲荷初詣・美肌湯嬉野温泉特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月佐賀」冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣・日本三大美肌の湯「嬉野温泉」温泉湯豆腐を堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             日本一の干満差を誇る有明海の恵みを凝縮した冬の至宝「竹崎カニ」。11月から1月は、鮮やかな朱色の内子と濃厚なカニ味噌を抱くメスガニの最高峰シーズンです。参拝客で賑わう日本三大稲荷「祐徳稲荷神社」の壮大な朱塗りの本殿で新年の福を祈り、日本三大美肌の湯「嬉野温泉」ではとろとろの美容液のような湯と、豆腐がスープに溶け出す名物「温泉湯豆腐」に舌鼓。冬の味覚、開運、美肌がひとつに結ばれる贅沢な佐賀の旅へ出かけましょう。
           </p>
@@ -295,7 +302,7 @@ export default function SagaTaraTakezakiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣・日本三大美肌の湯「嬉野温泉」温泉湯豆腐を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-saga-tara-takezaki-crab-yutoku-inari-ureshino-stay/"} />
+        <ShareButtons title={"【冬の佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣"} url={"https://croud-travel.pages.dev/winter-saga-tara-takezaki-crab-yutoku-inari-ureshino-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -670,7 +677,17 @@ export default function SagaTaraTakezakiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣・日本三大美肌の湯「嬉野温泉」温泉湯豆腐を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-saga-tara-takezaki-crab-yutoku-inari-ureshino-stay/"} />
+        <ShareButtons title={"【冬の佐賀】冬の有明海名物「竹崎カニ」と日本三大稲荷・祐徳稲荷神社の初詣"} url={"https://croud-travel.pages.dev/winter-saga-tara-takezaki-crab-yutoku-inari-ureshino-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-saga-tara-takezaki-crab-yutoku-inari-ureshino-stay" />
 </div>

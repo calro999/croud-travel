@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「尾ノ内百景氷柱と薬師の湯」2026-2027年冬の埼玉・秩父＆小鹿野！猪鹿ぼたん鍋と武州和牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>都心から特急ラビューでわずか約80分でアクセスできる埼玉県の奥座敷・秩父路。三峰山や武甲山などの霊峰に抱かれたこの山里は、12月から1月の厳冬期を迎えると、氷点下の澄みきった冷気と清流が生み出す奇跡の自然芸術「尾ノ内百景氷柱」や「三十槌の氷柱（みそつちのひょうちゅう）」で銀世界へと変貌します。岩肌から滴り落ちる湧水が幾重にも重なって凍りつき、巨大な青白い氷のカーテンを織りなす情景はまさに息を呑む絶景。</p>
@@ -203,7 +210,7 @@ export default function FeaturePage() {
         </section>
 
         {/* 現地アクセス・服装ガイド */}
-        {/* 宿一覧セクション */}
+        ,{/* 宿一覧セクション */}
         <section className="max-w-4xl mx-auto px-4 space-y-8 mb-12">
           <div className="text-center space-y-2">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-900">秩父・小鹿野・両神 厳選の温泉＆名宿5選</h2>

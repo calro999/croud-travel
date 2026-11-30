@@ -5,13 +5,13 @@ import Link from 'next/link';
 import { Star, MapPin, Calendar, Compass, ShieldCheck, Heart, Sparkles, ExternalLink, ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南！名物一本釣りカツオと宮崎牛会席名宿5選',
+  title: '日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南',
   description: '飫肥杉薫る九州の小京都「飫肥城下町」の武家屋敷冬情緒と、日南海岸の断崖洞窟「鵜戸神宮」新春開運運玉初詣！冬でも温暖な南国宮崎で味わう脂の乗った日南一本釣りカツオ・最高峰宮崎牛・近海伊勢海老。日南海岸を望む絶景天然温泉と上質なおもてなしを誇る厳選名宿5選。',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-miyazaki-nichinan-obi-castle-udo-jingu-hatsumode-miyazakigyu-stay/',
   },
   openGraph: {
-    title: '日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南！名物一本釣りカツオと宮崎牛会席名宿5選',
+    title: '日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南',
     description: '飫肥杉薫る九州の小京都「飫肥城下町」の武家屋敷冬情緒と、日南海岸の断崖洞窟「鵜戸神宮」新春開運運玉初詣！冬でも温暖な南国宮崎で味わう脂の乗った日南一本釣りカツオ・最高峰宮崎牛・近海伊勢海老。日南海岸を望む絶景天然温泉と上質なおもてなしを誇る厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-miyazaki-nichinan-obi-castle-udo-jingu-hatsumode-miyazakigyu-stay/',
     siteName: '冬の日本厳選旅行ガイド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南！名物一本釣りカツオと宮崎牛会席名宿5選',
+    title: '日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南',
     description: '飫肥杉薫る九州の小京都「飫肥城下町」の武家屋敷冬情緒と、日南海岸の断崖洞窟「鵜戸神宮」新春開運運玉初詣！冬でも温暖な南国宮崎で味わう脂の乗った日南一本釣りカツオ・最高峰宮崎牛・近海伊勢海老。日南海岸を望む絶景天然温泉と上質なおもてなしを誇る厳選名宿5選。',
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/187408/187408.jpg'],
   },
@@ -135,38 +135,7 @@ export default function Page() {
           "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F30939%2F30939.html"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://croud-travel.pages.dev/winter-miyazaki-nichinan-obi-castle-udo-jingu-hatsumode-miyazakigyu-stay#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "鵜戸神宮の「運玉投げ」のルールとコツはありますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "運玉（5個200円）を受け取り、男性は左手、女性は右手で投げます。断崖下にある亀石の背中にある直径約60cmの窪み（枡形）に見事入れば願いが叶うとされます。放物線を描くように少し山なりに投げ入れるのがコツです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "飫肥城下町の散策にはどのくらいの時間が必要ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "主要な見どころ（飫肥城大手門、松尾の丸、予章館、商人町通り）を巡り、食べ歩きを楽しむ場合の目安所要時間は約2〜3時間です。あゆみちゃんマップ（散策マップ＆引換券）を利用するとお得に名物スイーツや工芸品を楽しめます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "冬の日南で味わうべきおすすめの魚介は何ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "日南は一本釣りカツオの水揚げ日本一を誇り、冬の寒ガツオは脂が乗り刺身やタタキ、カツオめしで絶品です。また、9月から春先にかけて解禁される近海伊勢海老の活造りや味噌汁も外せない冬の味覚です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -204,6 +173,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold leading-tight tracking-tight text-white drop-shadow-sm">「日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣」2026-2027年冬の宮崎・日南！名物一本釣りカツオと宮崎牛会席名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-cyan-100/90 leading-relaxed max-w-3xl pt-2">
               飫肥杉薫る九州の小京都「飫肥城下町」の武家屋敷冬情緒と、日南海岸の断崖洞窟「鵜戸神宮」新春開運運玉初詣！冬でも温暖な南国宮崎で味わう脂の乗った日南一本釣りカツオ・最高峰宮崎牛・近海伊勢海老。日南海岸を望む絶景天然温泉と上質なおもてなしを誇る厳選名宿5選。
@@ -211,7 +187,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南！名物一本釣りカツオと宮崎牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-nichinan-obi-castle-udo-jingu-hatsumode-miyazakigyu-stay/"} />
+        <ShareButtons title={"日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南"} url={"https://croud-travel.pages.dev/winter-miyazaki-nichinan-obi-castle-udo-jingu-hatsumode-miyazakigyu-stay/"} />
       </div>
 
         {/* メインコンテンツエリア */}
@@ -739,7 +715,7 @@ export default function Page() {
         </div>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南！名物一本釣りカツオと宮崎牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-nichinan-obi-castle-udo-jingu-hatsumode-miyazakigyu-stay/"} />
+        <ShareButtons title={"日州の小京都・飫肥城下町重伝建と鵜戸神宮新春初詣：2026-2027年冬の宮崎・日南"} url={"https://croud-travel.pages.dev/winter-miyazaki-nichinan-obi-castle-udo-jingu-hatsumode-miyazakigyu-stay/"} />
       </div>
       </article>
     </>

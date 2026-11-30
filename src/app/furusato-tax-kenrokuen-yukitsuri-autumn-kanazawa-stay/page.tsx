@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】兼六園の雪吊り＆金沢城・冬のライトアップと雪見風呂！深谷温泉・湯涌温泉の名湯宿×ふるさと納税厳選ガイド石川',
+  title: '兼六園の雪吊り＆金沢城・冬のライトアップと雪見風呂！深谷温泉・湯涌温泉の名湯宿×ふるさと納税',
   description: '11月1日から始まる兼六園の冬支度「雪吊り（ゆきつり）」と冬の温泉情緒ライトアップ！秋の金沢・兼六園を巡り、開湯1300年の金沢湯涌温泉や深谷温泉の名湯宿「元湯石屋」「湯の出旅館」「百楽荘」で能登牛やのどぐろを堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる極上の金沢秋旅ガイド。',
   keywords: ["兼六園の雪吊り", "金沢城", "冬の温泉情緒ライトアップ！深谷温泉", "湯涌温泉の名湯宿×ふるさと納税", "2026年末・冬休み対応", "石川", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kenrokuen-yukitsuri-autumn-kanazawa-stay/"
   },
   openGraph: {
-    title: '【12/31締切】兼六園の雪吊り＆金沢城・冬のライトアップと雪見風呂！深谷温泉・湯涌温泉の名湯宿×ふるさと納税厳選ガイド石川',
+    title: '兼六園の雪吊り＆金沢城・冬のライトアップと雪見風呂！深谷温泉・湯涌温泉の名湯宿×ふるさと納税',
     description: '11月1日から始まる兼六園の冬支度「雪吊り（ゆきつり）」と冬の温泉情緒ライトアップ！秋の金沢・兼六園を巡り、開湯1300年の金沢湯涌温泉や深谷温泉の名湯宿「元湯石屋」「湯の出旅館」「百楽荘」で能登牛やのどぐろを堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる極上の金沢秋旅ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kenrokuen-yukitsuri-autumn-kanazawa-stay/',
     siteName: '旅宿クラウド',
@@ -47,7 +47,7 @@ export default function FeatureArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」へは、JR金沢駅からタクシーで約20分・ IR森本駅からタクシーで約7分・北陸自動車道金沢森本ＩＣより車5分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」は『金沢奥座敷 深谷温泉の一軒宿 山里の静けさと出会い、都会の喧騒を忘れる。懐かしき時の流れる。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」と「金沢湯涌温泉 湯の出旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」へは、JR金沢駅からタクシーで約20分・ IR森本駅からタクシーで約7分・北陸自動車道金沢森本ＩＣより車5分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」は『【金沢奥座敷 深谷温泉の一軒宿】山里の静けさと出会い、都会の喧騒を忘れる。懐かしき時の流れる老舗。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「金沢・深谷温泉 元湯石屋 能舞台のある秘湯の一軒宿」と「金沢湯涌温泉 湯の出旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -67,7 +67,14 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               金沢・兼六園雪吊り＆名湯温泉宿特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】兼六園の雪吊り＆金沢城・冬のライトアップと雪見風呂！深谷温泉・湯涌温泉の名湯宿×ふるさと納税厳選ガイド石川</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">兼六園の雪吊り＆金沢城・冬のライトアップと雪見風呂！深谷温泉・湯涌温泉の名湯宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月1日から始まる兼六園の冬支度「雪吊り（ゆきつり）」と冬の温泉情緒ライトアップ！秋の金沢・兼六園を巡り、開湯1300年の金沢湯涌温泉や深谷温泉の名湯宿「元湯石屋」「湯の出旅館」「百楽荘」で能登牛やのどぐろを堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる極上の金沢秋旅ガイド。
             </p>
@@ -516,7 +523,7 @@ export default function FeatureArticlePage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -569,6 +576,16 @@ export default function FeatureArticlePage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-kenrokuen-yukitsuri-autumn-kanazawa-stay" />
 </div>
         </section>

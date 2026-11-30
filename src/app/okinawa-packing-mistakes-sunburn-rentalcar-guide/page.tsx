@@ -146,6 +146,13 @@ export default function OkinawaPackingMistakesGuidePage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-tight md:leading-tight text-white font-journal-serif">「沖縄旅行で後悔したことワースト5」<br className="hidden sm:inline" /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-teal-200 to-amber-200"> 本州の3倍の紫外線で大火傷！？レンタカー返却渋滞＆必須持ち物 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-cyan-100/90 max-w-2xl mx-auto leading-relaxed">
             青い海と白い砂浜！忘れられない特別な時間になるはずが「日焼けで皮膚科送り」「レンタカー渋滞で那覇空港の飛行機に乗り遅れ」…沖縄旅行経験者が「これだけは知っておきたかった」と悔やむリアルな落とし穴と対策を総まとめ。
@@ -167,7 +174,7 @@ export default function OkinawaPackingMistakesGuidePage() {
       <main className="max-w-4xl mx-auto px-4 sm:px-6 pt-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「本州の3倍の紫外線で大火傷！レンタカー返却渋滞＆必須持ち物」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"沖縄旅行で後悔したことワースト5：本州の3倍の紫外線で大火傷！？レンタカー返却渋滞＆必須持ち物エリアでは、「レンブラントスタイル那覇」（楽天評価★4.29・クチコミ164件、所在地：沖縄県那覇市西2-24-3）をはじめとする宿を拠点にし、最寄り駅（那覇空港）やアクセス条件（ゆいレール旭橋駅より徒歩12分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ホテル　グランビュー沖縄」は1名あたり¥3,500〜）や駐車場条件（有り(機械式４０台）　１，5００円(１泊当たり)　先着順）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「本州の3倍の紫外線で大火傷！レンタカー返却渋滞＆必須持ち物」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 沖縄旅行で後悔したことワースト5：本州の3倍の紫外線で大火傷！？レンタカー返却渋滞＆必須持ち物では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* ⚠️ 後悔ワースト5 詳細解説 */}
         <section className="space-y-8">
@@ -354,12 +361,12 @@ export default function OkinawaPackingMistakesGuidePage() {
                           {hotel.hotelName}
                         </div>
                       )}
-                      {hotel.hotelMinCharge && hotel.hotelMinCharge > 0 && (
+                      ,{hotel.hotelMinCharge && hotel.hotelMinCharge > 0 && (
                         <span className="absolute bottom-2 right-2 text-[10px] font-black bg-cyan-950/90 text-cyan-200 px-2.5 py-0.5 rounded border border-cyan-800">
                           ¥{hotel.hotelMinCharge.toLocaleString()}〜
                         </span>
                       )}
-                      {hotel.nearestStation && (
+                      ,{hotel.nearestStation && (
                         <span className="absolute top-2 left-2 text-[10px] font-black bg-slate-950/80 text-cyan-200 px-2 py-0.5 rounded">
                           ✈️ {hotel.nearestStation}
                         </span>
@@ -378,7 +385,7 @@ export default function OkinawaPackingMistakesGuidePage() {
                           {hotel.hotelSpecial}
                         </p>
                       )}
-                      {hotel.access && (
+                      ,{hotel.access && (
                         <p className="text-[11px] text-slate-500">
                           📍 {hotel.access}
                         </p>
@@ -540,6 +547,16 @@ export default function OkinawaPackingMistakesGuidePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"沖縄旅行で後悔したことワースト5：本州の3倍の紫外線で大火傷！？レンタカー返却渋滞＆必須持ち物"} url={"https://croud-travel.pages.dev/okinawa-packing-mistakes-sunburn-rentalcar-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="okinawa-packing-mistakes-sunburn-rentalcar-guide" />
 </div>

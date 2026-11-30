@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛＆冠地鶏鍋会席の宿5選',
+  title: '【冬の由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛',
   description: '11月から12月にかけて大分県・由布院温泉は、冷え込んだ早朝に金鱗湖から立ち昇る幻想的な「朝霧」と、初雪を冠した優美な由布岳の絶景に包まれます。',
   keywords: '由布院温泉 宿泊, 由布院 11月 12月, 金鱗湖 朝霧, ゆふいん花由, ゆふいん月燈庵, ゆふいん山水館, 旅亭 田乃倉, ほたるの宿 仙洞, 豊後牛 すき焼き, 由布岳 雪化粧, 大分 温泉 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛＆冠地鶏鍋会席の宿5選',
+    title: '【冬の由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛',
     description: '11月から12月にかけて大分県・由布院温泉は、冷え込んだ早朝に金鱗湖から立ち昇る幻想的な「朝霧」と、初雪を冠した優美な由布岳の絶景に包まれます。',
     url: 'https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/76377/76377.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛＆冠地鶏鍋会席の宿5選",
+        alt: "【冬の由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function YufuinOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay#article",
-        "headline": "【11・12月由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛＆冠地鶏鍋会席の宿5選",
+        "headline": "【冬の由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛",
         "description": "11月から12月にかけて大分県・由布院温泉は、冷え込んだ早朝に金鱗湖から立ち昇る幻想的な「朝霧」と、初雪を冠した優美な由布岳の絶景に包まれます。メタケイ酸を豊富に含む弱アルカリ性のまろやかな美肌の湯、全室離れや客室露天風呂で過ごす静謐な冬のプライベートタイム、最高峰ブランド黒毛和牛「おおいた和牛（豊後牛）」の炭火焼きやすき焼き、大分特産「冠地鶏」のあったか地鶏鍋を堪能する至高の名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/76377/76377.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function YufuinOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "由布院温泉の11月・12月の気候と寒さはどのくらいですか？冬用タイヤは必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "由布院は標高約450〜500メートルの盆地に位置するため、大分市内や福岡市などの平野部よりも気温が約3〜5℃低くなります。11月は最高気温14℃前後、朝晩は5℃以下まで冷え込みます。12月に入ると最高気温でも8℃前後、早朝や夜間は氷点下に達する日が増えます。12月中旬以降にお車で訪れる場合は、湯布院IC周辺や峠道で路面凍結が発生することがあるため、スタッドレスタイヤの装着をおすすめします。服装は風を通さない厚手のダウンジャケット、マフラー、手袋、朝霧散策用の歩きやすい靴をご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の風物詩『金鱗湖の朝霧』を見るためのベストな時間帯や条件は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "金鱗湖の朝霧が最も美しく発生するのは、11月から12月にかけての放射冷却で冷え込んだ、風のない晴れた早朝（日の出前の午前6時30分頃から午前8時頃まで）です。金鱗湖は湖底から温泉（約30℃）と清水が同時に湧き出しているため、冬の冷たい外気との温度差によって大量の湯気が水面から立ち昇ります。朝日が差し込むと、黄金色の光と白い霧が織りなす息をのむほど幻想的な光景が広がります。金鱗湖近くの宿に宿泊すると、混雑のない静寂の中でこの絶景を堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "由布院温泉の泉質や効能、湯ざわりの特徴はどのようなものですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "由布院温泉の主な泉質は「アルカリ性単純温泉」または「単純温泉」で、無色透明・無味無臭の柔らかな湯ざわりが特徴です。特筆すべきは天然の保湿成分として知られる「メタケイ酸」の含有量が非常に高い点です。肌のセラミドを整え、角質層の水分保持力を高める効果があるため、入浴後は化粧水をつけた後のように肌がしっとりすべすべになります。刺激が極めて少なく肌に優しいため、長湯をしても湯疲れしにくく、赤ちゃんからご年配の方まで安心して入浴できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の由布院観光でおすすめのグルメや食べ歩きスポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の由布院では、大分県が誇るブランド黒毛和牛「おおいた和牛（豊後牛）」のすき焼きや炭火焼きステーキが絶品です。また、大分特産の「冠地鶏（かんむりじどり）」の水炊き鍋や、豊後水道直送の「関アジ・関サバ」の活造りも冬に脂が乗って最高の味わいとなります。日中の観光では、湯の坪街道沿いで揚げたての「金賞コロッケ」、蒸したての温泉まんじゅう、湯布院産チーズケーキ、由布院クラフトビールや地酒の角打ちなどを楽しむのが定番です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "博多駅や大分空港から由布院温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "福岡・博多方面からは、JR特急「ゆふいんの森号」または特急「ゆふ号」を利用して約2時間15分、あるいは博多バスターミナル・天神高速バスターミナルから運行している高速バス「ゆふいん号」で約2時間10分で到着します。大分空港からは、由布院駅前行きの直行高速バス（空港特急バス）が運行されており、所要時間は約55分です。冬場の雪や凍結を心配される場合は、特急列車や高速バスの利用が非常にスムーズでおすすめです。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay#hotels",
         "itemListElement": [
@@ -191,7 +145,7 @@ export default function YufuinOnsenWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F76377%2F76377.html",
               story: "由布院盆地を一望する高台に広大な敷地を構え、「朝霧のみえる宿」の名にふさわしい圧倒的なパノラマビューを誇る「ゆふいん花由（はなよし）」。11月から12月の早朝、冷気が盆地に溜まると、客室テラスや露天風呂の眼下一面に真っ白な雲海（朝霧）が広がり、まるで天空の城に滞在しているかのような神仙の境地を味わえます。客室は全室に温泉風呂が備わる離れやモダン和洋室が中心で、誰にも気兼ねすることなく初冬の絶景を独占できます。敷地内の随所から優美な由布岳の稜線を望むことができ、朝夕の光の移ろいに息をのむ贅沢な滞在が叶います。",
               roomTip: "「ゆめ里エリア」の客室露天風呂付き離れ。ウッドデッキの湯船に浸かりながら、早朝に眼下を覆い尽くす朝霧の海と、朝日に照らされる由布岳の雪化粧を心ゆくまで堪能できます。",
-              gourmetTip: "料理長が腕を振るう季節の創作和会席。きめ細やかな霜降りが美しい最高級おおいた和牛の陶板焼きをはじめ、豊後水道直送の旬魚のお造り、大分県産カボスの香りを利かせた温物など、五感で味わう逸品揃い。",
+              gourmetTip: "料理長が腕を振るう季節の創作和会席。きめ細やかな霜降りが美しい極上おおいた和牛の陶板焼きをはじめ、豊後水道直送の旬魚のお造り、大分県産カボスの香りを利かせた温物など、五感で味わう逸品揃い。",
               highlights: [
                 "由布院盆地を一望する高台立地＆早朝に眼下を埋め尽くす幻想的な朝霧の海",
                 "全室に天然温泉風呂を備えた離れ客室とパノラマ展望ロビーラウンジ",
@@ -252,7 +206,7 @@ export default function YufuinOnsenWinterPage() {
               highlights: [
                 "金鱗湖徒歩1分＆格式高い数寄屋造りの料亭宿で堪能する伝統のお部屋食会席",
                 "メタケイ酸豊富な自家源泉掛け流し名湯「源流の湯」「金鱗の湯」",
-                "最高級A5豊後牛しゃぶしゃぶと料理人の繊細な出汁使いが光る京風会席"
+                "極上A5豊後牛しゃぶしゃぶと料理人の繊細な出汁使いが光る京風会席"
               ]
             },
             {
@@ -301,6 +255,13 @@ export default function YufuinOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月由布院温泉の冬名湯と金鱗湖の幻想朝霧】<br className="hidden sm:inline" />
             由布岳冠雪・離れ露天風呂と極上豊後牛＆冠地鶏鍋会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初冬の澄み渡る冷気の中、金鱗湖の水面を覆い尽くす黄金の朝霧。雪化粧を纏った霊峰・由布岳を仰ぐ客室露天風呂、とろける極上「おおいた和牛」と滋味豊かな地鶏鍋を味わう至高の由布院滞在。
           </p>
@@ -311,7 +272,7 @@ export default function YufuinOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛＆冠地鶏鍋会席の宿5選"} url={"https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay/"} />
+        <ShareButtons title={"【冬の由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛"} url={"https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -697,7 +658,17 @@ export default function YufuinOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛＆冠地鶏鍋会席の宿5選"} url={"https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay/"} />
+        <ShareButtons title={"【冬の由布院温泉の冬名湯と金鱗湖の幻想朝霧】由布岳冠雪・離れ露天風呂と極上豊後牛"} url={"https://croud-travel.pages.dev/winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-oita-yufuin-onsen-kinrinko-asamiri-bungo-beef-stay" />
 </div>

@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/nagoya-station-solo-business-onsen-sauna-stay/" },
-  title: '名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿',
+  title: '名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池',
   description: '東海道新幹線「のぞみ」停車・中部国際空港からも直通！栄の繁華街中心で天然温泉大浴場と高温サウナを完備する「ドーミーインPREMIUM名古屋栄」、全国サウナーの聖地でからふろや露天外気浴が揃う「ウェルビー今池」、丸の内ビジネス街で手頃に天然温泉を堪能できる「ホテルリブマックスPREMIUM名古屋丸の内」を徹底比較。',
   keywords: '名古屋 出張 ホテル,名古屋 サウナ ホテル,ドーミーインPREMIUM名古屋栄,ウェルビー今池,名古屋 温泉 ビジネス,名駅 ひとり旅',
   openGraph: {
-    title: '名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿',
+    title: '名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池',
     description: '東海道新幹線「のぞみ」停車・中部国際空港からも直通！栄の繁華街中心で天然温泉大浴場と高温サウナを完備する「ドーミーインPREMIUM名古屋栄」、全国サウナーの聖地でからふろや露天外気浴が揃う「ウェルビー今池」、丸の内ビジネス街で手頃に天然温泉を堪能できる「ホテルリブマックスPREMIUM名古屋丸の内」を徹底比較。',
     url: 'https://croud-travel.pages.dev/nagoya-station-solo-business-onsen-sauna-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿',
+    headline: '名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池',
     description: '東海道新幹線「のぞみ」停車・中部国際空港からも直通！栄の繁華街中心で天然温泉大浴場と高温サウナを完備する「ドーミーインPREMIUM名古屋栄」、全国サウナーの聖地でからふろや露天外気浴が揃う「ウェルビー今池」、丸の内ビジネス街で手頃に天然温泉を堪能できる「ホテルリブマックスPREMIUM名古屋丸の内」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -48,7 +48,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」へは、栄駅8番出口徒歩約8分（エスカレーター、エレベーター有り）伏見駅2番出口徒歩約4分（エスカレーター、エレベーター無し）。最寄りの栄（愛知）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」は『ゴールドアワード2021受賞！天然温泉大浴場(サウナ＆水風呂)が魅力！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」と「サウナ＆カプセルホテル ウェルビー今池」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」へは、栄駅8番出口徒歩約8分（エスカレーター、エレベーター有り）伏見駅2番出口徒歩約4分（エスカレーター、エレベーター無し）。最寄りの栄（愛知）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」は『ゴールドアワード2021受賞！天然温泉大浴場(サウナ＆水風呂)が魅力！ 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天然温泉 錦鯱の湯 ドーミーインＰＲＥＭＩＵＭ名古屋栄」と「サウナ＆カプセルホテル ウェルビー今池」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -74,6 +74,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「名古屋出張・サウナ温泉ステイ」名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.13 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -94,7 +101,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿"} url={"https://croud-travel.pages.dev/nagoya-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池"} url={"https://croud-travel.pages.dev/nagoya-station-solo-business-onsen-sauna-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -453,9 +460,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -576,7 +583,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池！中部ビジネスを制する厳選3宿"} url={"https://croud-travel.pages.dev/nagoya-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"名古屋出張・サウナ温泉ステイ：名駅・栄アクセス・天然温泉錦鯱の湯・聖地ウェルビー今池"} url={"https://croud-travel.pages.dev/nagoya-station-solo-business-onsen-sauna-stay/"} />
       </div>
       </main>
   );

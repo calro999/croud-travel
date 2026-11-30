@@ -52,7 +52,7 @@ export default function MicroTouristHubPage() {
     "key": "mikatagoko_unagi_gourmet_stay",
     "title": "2. 三方五湖名物「口細うなぎ」＆年縞博物館（7万年の奇跡の地層と天然鰻）",
     "timing": "通年（天然うなぎシーズン：5月〜11月）",
-    "desc": "三方五湖の豊かなプランクトンとシジミを食べて育つ「口細青うなぎ（くちぼそうなぎ）」。口先が細く脂が乗って皮が柔らかい最高級天然鰻。7万年分の縞模様が堆積し年代測定の世界標準となった「福井県年縞（ねんこう）博物館」。",
+    "desc": "三方五湖の豊かなプランクトンとシジミを食べて育つ「口細青うなぎ（くちぼそうなぎ）」。口先が細く脂が乗って皮が柔らかい極上天然鰻。7万年分の縞模様が堆積し年代測定の世界標準となった「福井県年縞（ねんこう）博物館」。",
     "spots": "うなぎ料理店（徳右衛門・源与門）、福井県年縞博物館（ステンドグラス状の年縞展示）、若狭三方縄文博物館",
     "access": "三方湖・水月湖周辺。",
     "tip": "「源与門（げんよもん）」などの老舗うなぎ店では、備長炭でじっくり香ばしく焼き上げた関西風地焼きのうな重が堪能できます。"
@@ -101,6 +101,13 @@ export default function MicroTouristHubPage() {
             MIKATAGOKO & RAINBOW LINE GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「福井・三方五湖＆レインボーライン」天空テラス・五色水鏡＆三方口細うなぎ・若狭ふぐ宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-amber-100/90 leading-relaxed">
             三方湖・水月湖・菅湖・久々子湖・日向湖が織りなす神秘の水鏡「国指定名勝・三方五湖」。レインボーライン山頂公園の天空テラスから見下ろす360度の大パノラマ。7万年の時を刻む水月湖の「年縞」。三方名物の口細うなぎと若狭ふぐを味わう若狭湾の旅。
           </p>
@@ -182,7 +189,7 @@ export default function MicroTouristHubPage() {
                               {hotel.hotelName}
                             </div>
                           )}
-                          {hotel.hotelMinCharge > 0 && (
+                          ,{hotel.hotelMinCharge > 0 && (
                             <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                               ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                             </span>
@@ -460,6 +467,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"福井・三方五湖＆レインボーライン：天空テラス・五色水鏡＆三方口細うなぎ・若狭ふぐ宿 厳選ガイド"} url={"https://croud-travel.pages.dev/fukui-mikatagoko-rainbow-line-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="fukui-mikatagoko-rainbow-line-stay" />
 </div>

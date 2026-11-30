@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老＆地魚一本買い舟盛り・極上かずさ和牛を味わう名宿5選',
-  description: '11月中旬から初冬の千葉・南房総（館山・千倉・白浜）は、厳しい寒さを忘れさせてくれる黒潮の恵みによる温暖な気候と。',
+  title: '【冬の千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老',
+  description: '11月中旬から初冬の千葉・南房総（館山・千倉・白浜）は、厳しい寒さを忘れさせてくれる黒潮の恵みによる温暖な気候と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '館山温泉 宿泊, 千倉温泉 旅館, 千里の風, rokuza 鏡ヶ浦温泉, 房州伊勢海老 宿, かずさ和牛, 館山 富士山 夕景 露天風呂, 南房総 避寒旅行, 11月 12月 千葉温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-chiba-minamiboso-tateyama-chikura-ocean-iseebi-stay/"
   },
   openGraph: {
-    title: '【11・12月千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老＆地魚一本買い舟盛り・極上かずさ和牛を味わう名宿5選',
-    description: '11月中旬から初冬の千葉・南房総（館山・千倉・白浜）は、厳しい寒さを忘れさせてくれる黒潮の恵みによる温暖な気候と。',
+    title: '【冬の千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老',
+    description: '11月中旬から初冬の千葉・南房総（館山・千倉・白浜）は、厳しい寒さを忘れさせてくれる黒潮の恵みによる温暖な気候と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-chiba-minamiboso-tateyama-chikura-ocean-iseebi-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -53,7 +53,7 @@ export default function ChibaMinamibosoTateyamaWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老＆地魚一本買い舟盛り・極上かずさ和牛を味わう名宿5選",
+        "headline": "【冬の千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老",
         "description": "11月中旬から初冬の千葉・南房総（館山・千倉・白浜）は、厳しい寒さを忘れさせてくれる黒潮の恵みによる温暖な気候と、一足早い初春の気配が漂う関東屈指の避寒リゾート地です。初冬の大気が澄み渡るこの季節の最大の絶景は、穏やかな館山湾（別名・鏡ヶ浦）越しに、白銀の雪帽子を被った雄大な「富士山」が夕陽に染まりながら海の上に浮かび上がる夕景のパノラマ。太平洋と東京湾が交わるこの海域に湧く温泉は、太古の海水成分を濃密に含んだナトリウム-塩化物冷鉱泉（強塩泉）。湯船に身を沈めれば、塩分の被膜が身体を包み込み、湯上がり後も芯まで温かさが持続します。そして初冬の食卓を豪華絢爛に飾るのは、黒潮にもまれて甘みと歯ごたえが凝縮した「房州伊勢海老」、千倉や館山港の定置網で獲れたピチピチの地魚姿造り舟盛り、肉厚な活き鮑、さらに千葉県が誇る上質な霜降り黒毛和牛「かずさ和牛」のサーロインステーキ。心地よい潮風と絶景富士に癒やされる厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -144,53 +144,7 @@ export default function ChibaMinamibosoTateyamaWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の館山湾（鏡ヶ浦）から富士山が最も綺麗に見える時間帯や場所は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "館山湾は西向きに大きく開けており、冬の澄んだ空気の中で東京湾越しに冠雪した富士山を望む絶景ポイントです。特に11月から12月は晴天率が高く、日没の30分前〜日没直後（16:30〜17:15頃）のマジックアワーが最高潮。茜色から紫色のグラデーションに染まる空を背景に、富士山の美しい稜線が黒々と浮かび上がる「紅富士」や「夕焼け富士」が楽しめます。北条海岸、那古海岸、城山公園（館山城）、鏡ヶ浦温泉rokuzaの客室テラスなどが屈指のビュースポットです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南房総の冬の味覚「房州伊勢海老」と「かずさ和牛」の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "千葉県は三重県と並ぶ日本トップクラスの伊勢海老の水揚げ量を誇ります。特に黒潮の激流と岩礁地帯で育った「房州伊勢海老」は、11月・12月の水温低下に伴い身が引き締まり、強い甘みとプリプリとした弾力が際立ちます。お造りはもちろん、香ばしい鬼殻焼きや翌朝の味噌汁は絶品です。また「かずさ和牛」は、温暖な房総の大地と清らかな地下水で丹精込めて育てられた黒毛和牛で、融点の低い上質な霜降りと芳醇な赤身のコクが特徴の希少ブランド牛です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の南房総（館山・千倉・白浜）の気候と服装のポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南房総は沖合を流れる黒潮の影響を受けるため、関東地方の中で最も温暖な気候です。11月の最高気温は17〜20℃、12月でも12〜16℃前後まで上がり、真冬でも氷点下になることはほぼありません。日中は日差しがあれば薄手のジャケットやニットで快適に過ごせます。ただし、海岸線は冬の海風が強いため、朝夕の散策や展望露天風呂の利用時には、風を通さない防風ウィンドブレーカーやダウンジャケットを羽織るのがおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月に楽しめる南房総の周辺観光や自然の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南房総では初冬から早くも春の花が咲き始めます。白浜の「野島埼灯台」周辺や千倉の海岸線では12月中旬から甘い香りを放つ「水仙（すいせん）」が開花。また、館山湾を一望する「館山城（城山公園）」、鋸山の「地獄のぞき」や日本寺大仏、新鮮な地魚や海産物が揃う「道の駅 とみうら 枇杷倶楽部」や「漁師料理 たてやま」での海鮮土産ショッピングがおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京・横浜方面からの車や高速バスでのアクセスルートと所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東京湾アクアラインを利用すれば、都心からのアクセスは驚くほどスムーズです。車の場合、東京・川崎・横浜からアクアライン〜館山自動車道〜富津館山道路を経由し、「富浦IC」まで約70〜80分。富浦ICから館山市内・千倉へは一般道で約15〜25分です。また、JR東京駅八重洲口や新宿駅、横浜駅、羽田空港から館山駅前を結ぶ直行高速バス「房総なのはな号」などが頻発運行しており、乗り換えなし約100〜120分で快適にアクセスできます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -330,6 +284,13 @@ export default function ChibaMinamibosoTateyamaWinterPage() {
             11月・12月 千葉・南房総の冬特集 ｜ 館山温泉＆千倉温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">海越しに望む冠雪富士と温暖避寒の海辺名湯<br /> 房州伊勢海老＆地魚一本買い舟盛りとかずさ和牛名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             黒潮がもたらす温暖な南房総。館山湾（鏡ヶ浦）越しに浮かぶ夕暮れの紅富士と、解禁された房州伊勢海老、定置網地魚舟盛りを堪能する厳選名宿5選。
           </p>
@@ -341,7 +302,7 @@ export default function ChibaMinamibosoTateyamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老＆地魚一本買い舟盛り・極上かずさ和牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-tateyama-chikura-ocean-iseebi-stay/"} />
+        <ShareButtons title={"【冬の千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-tateyama-chikura-ocean-iseebi-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -628,7 +589,17 @@ export default function ChibaMinamibosoTateyamaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老＆地魚一本買い舟盛り・極上かずさ和牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-tateyama-chikura-ocean-iseebi-stay/"} />
+        <ShareButtons title={"【冬の千葉・南房総館山温泉＆千倉温泉】海越しに望む冠雪富士と温暖避寒の海辺名湯・房州伊勢海老"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-tateyama-chikura-ocean-iseebi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-chiba-minamiboso-tateyama-chikura-ocean-iseebi-stay" />
 </div>

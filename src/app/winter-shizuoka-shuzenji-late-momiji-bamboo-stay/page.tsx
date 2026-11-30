@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選',
+  title: '【冬の修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選',
   description: '日本で最も遅い11月中旬から12月上旬にかけて見頃を迎える伊豆最古の名湯・修善寺温泉の紅葉。桂川のせせらぎに寄り添う「竹林の小径」と朱塗りの橋、弘法大師ゆかりの独鈷の湯。天城の清流が育む本生わさびと芳醇な伊豆牛ステーキ、駿河湾の冬魚を味わう静寂の初冬ステイ。',
   keywords: '修善寺温泉 宿泊 11月 12月, 修善寺 紅葉 温泉 宿, 竹林の小径 修善寺 旅館, 伊豆牛 温泉 宿, 修善寺温泉 おすすめ 高級旅館, 天城わさび 修善寺, 修善寺 モデルコース',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay/",
   },
   openGraph: {
-    title: '【11・12月修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選',
+    title: '【冬の修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選',
     description: '日本で最も遅い11月中旬から12月上旬にかけて見頃を迎える伊豆最古の名湯・修善寺温泉の紅葉。桂川のせせらぎに寄り添う「竹林の小径」と朱塗りの橋、弘法大師ゆかりの独鈷の湯。天城の清流が育む本生わさびと芳醇な伊豆牛ステーキ、駿河湾の冬魚を味わう静寂の初冬ステイ。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/7491/7491.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選",
+        alt: "【冬の修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function ShuzenjiWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay#article",
-        "headline": "【11・12月修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選",
+        "headline": "【冬の修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選",
         "description": "日本で最も遅い11月中旬から12月上旬にかけて見頃を迎える伊豆最古の名湯・修善寺温泉の紅葉。桂川のせせらぎに寄り添う「竹林の小径」と朱塗りの橋、弘法大師ゆかりの独鈷の湯。天城の清流が育む本生わさびと芳醇な伊豆牛ステーキ、駿河湾の冬魚を味わう静寂の初冬ステイ。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/7491/7491.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -68,46 +68,8 @@ export default function ShuzenjiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "修善寺温泉の紅葉の見頃はいつ頃ですか？12月でも楽しめますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "修善寺温泉および伊豆半島は温暖な気候のため、日本国内で最も紅葉が遅い地域の一つとして知られています。例年11月中旬から色づき始め、見頃のピークは11月下旬から12月上旬頃です。修善寺自然公園のもみじ林や竹林の小径、虹の郷などでは12月上旬まで鮮やかなモミジのグラデーションと朱塗りの橋の美しいコントラストを存分に鑑賞できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "修善寺温泉の泉質や効能、湯あたりの心配は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "修善寺温泉の泉質はアルカリ性単純温泉（低張性・弱アルカリ性・高温泉）です。無色透明で無臭、肌への刺激が非常に穏やかなため、赤ちゃんからご年配の方まで安心して長湯を楽しめます。湯上がりは肌がすべすべになり保温効果も高いため、初冬の冷え性改善や疲労回復、筋肉痛の緩和に高い効果を発揮します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「竹林の小径」や温泉街の散策におすすめの時間帯は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "おすすめは宿泊当日の夕暮れ時（16時半〜17時半）と、翌朝の早朝（7時〜8時半）です。夕暮れ時は竹林の小径や桂川沿いの橋が温かな光でライトアップされ、幻想的な大人の夜散歩が楽しめます。また早朝は観光客がほとんどおらず、澄んだ冷涼な空気の中で竹の葉が擦れ合う爽やかな音と鳥の声だけが響く極上の静寂を体験できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "修善寺温泉へのアクセス方法と道路の凍結や積雪の心配は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "電車の場合はJR三島駅から伊豆箱根鉄道駿豆線に乗り換え約35分で修善寺駅へ。そこから路線バスで約8分です。お車の場合は東駿河湾環状線や伊豆縦貫道が直結しており、首都圏から約2時間半〜3時間。伊豆半島は温暖なため11月・12月に修善寺温泉街で積雪することは極めて稀です。ただし天城峠や箱根越えのルートを通る場合、12月下旬は夜間の路面凍結の恐れがあるため念のため冬用タイヤ装着が安心です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function ShuzenjiWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月修善寺温泉の遅咲き紅葉と竹林】<br className="hidden sm:inline" />
             伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             日本で最も遅い紅葉が川面を赤く染め、凛と青い竹林が風にそよぐ。弘法大師ゆかりの開湯1200年の名湯に浸かり、芳醇な伊豆牛と天城生わさびの美食に酔いしれる静寂の初冬ステイ。
           </p>
@@ -279,7 +248,7 @@ export default function ShuzenjiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay/"} />
+        <ShareButtons title={"【冬の修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -676,7 +645,17 @@ export default function ShuzenjiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay/"} />
+        <ShareButtons title={"【冬の修善寺温泉の遅咲き紅葉と竹林】伊豆の小京都で桂川の静寂と伊豆牛会席を堪能する極上湯宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-shuzenji-late-momiji-bamboo-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-shuzenji-late-momiji-bamboo-stay" />
 </div>

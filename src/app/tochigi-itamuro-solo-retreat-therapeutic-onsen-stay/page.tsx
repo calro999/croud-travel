@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tochigi-itamuro-solo-retreat-therapeutic-onsen-stay/" },
-  title: "那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート",
+  title: "那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林",
   description: '「杖いらずの湯」として古くから親しまれる下野の名湯・栃木・板室温泉！広大な庭園と現代アートに包まれ本格保養ができる全国屈指の名宿「保養とアートの宿 大黒屋」、自然治癒力を高める和薬草スパと洗練の隠れ家「板室別邸リトリート SPA和薬草」、大正村の風情と名物綱手湯の「幸乃湯温泉」を楽天API最新データに基づき徹底比較。',
   keywords: '板室温泉 一人旅 宿,板室 ホテル 一人 温泉,大黒屋 板室温泉,SPA和薬草,幸乃湯温泉 板室,下野の薬湯 ひとり旅 おこもり',
   openGraph: {
-    title: "那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート",
+    title: "那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林",
     description: '「杖いらずの湯」として古くから親しまれる下野の名湯・栃木・板室温泉！広大な庭園と現代アートに包まれ本格保養ができる全国屈指の名宿「保養とアートの宿 大黒屋」、自然治癒力を高める和薬草スパと洗練の隠れ家「板室別邸リトリート SPA和薬草」、大正村の風情と名物綱手湯の「幸乃湯温泉」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/tochigi-itamuro-solo-retreat-therapeutic-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート！現代湯治リトリート厳選3宿',
+    headline: '那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林！現代湯治リトリート厳選3宿',
     description: '「杖いらずの湯」として古くから親しまれる下野の名湯・栃木・板室温泉！広大な庭園と現代アートに包まれ本格保養ができる全国屈指の名宿「保養とアートの宿 大黒屋」、自然治癒力を高める和薬草スパと洗練の隠れ家「板室別邸リトリート SPA和薬草」、大正村の風情と名物綱手湯の「幸乃湯温泉」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             栃木・板室温泉ひとり旅＆現代湯治リトリート特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり」開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート！現代湯治リトリート厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート"} url={"https://croud-travel.pages.dev/tochigi-itamuro-solo-retreat-therapeutic-onsen-stay/"} />
+        <ShareButtons title={"那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林"} url={"https://croud-travel.pages.dev/tochigi-itamuro-solo-retreat-therapeutic-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -361,14 +368,14 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/autumn-budget-tochigi-utsunomiya-station-gyoza-oya-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-tochigi-utsunomiya-station-gyoza-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">宇都宮駅前：日光紅葉前泊＆名物宇都宮餃子・大谷石地下宮殿！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
@@ -423,9 +430,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート！現代湯治リトリート厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林！現代湯治リトリート厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート！現代湯治リトリート厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林！現代湯治リトリート厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -547,7 +554,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林・保養とアート"} url={"https://croud-travel.pages.dev/tochigi-itamuro-solo-retreat-therapeutic-onsen-stay/"} />
+        <ShareButtons title={"那須塩原・板室温泉ひとり旅・下野の薬湯立ち湯おこもり：開湯1050年杖いらずの名湯・那珂川上流自然林"} url={"https://croud-travel.pages.dev/tochigi-itamuro-solo-retreat-therapeutic-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="tochigi-itamuro-solo-retreat-therapeutic-onsen-stay" />
 </div>

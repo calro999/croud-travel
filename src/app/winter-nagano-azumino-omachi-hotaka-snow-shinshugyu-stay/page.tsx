@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション＆雪見露天名宿5選',
-  description: '冠雪した北アルプス後立山連峰（爺ヶ岳・鹿島槍ヶ岳・常念岳）が紺碧の冬空に映える11〜1月の安曇野・大町エリア。',
+  title: '【冬の長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション',
+  description: '冠雪した北アルプス後立山連峰（爺ヶ岳・鹿島槍ヶ岳・常念岳）が紺碧の冬空に映える11〜1月の安曇野・大町エリア。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '安曇野 イルミネーション, 大町温泉郷 宿, 穂高神社 初詣, アルプスあづみの公園, 信州サーモン, 信州プレミアム牛, 大町温泉郷 露天風呂, 白馬 パウダースノー, 11月 12月 1月 長野 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション＆雪見露天名宿5選',
-    description: '冠雪した北アルプス後立山連峰（爺ヶ岳・鹿島槍ヶ岳・常念岳）が紺碧の冬空に映える11〜1月の安曇野・大町エリア。',
+    title: '【冬の長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション',
+    description: '冠雪した北アルプス後立山連峰（爺ヶ岳・鹿島槍ヶ岳・常念岳）が紺碧の冬空に映える11〜1月の安曇野・大町エリア。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -155,7 +155,7 @@ export default function NaganoAzuminoOmachiPage() {
     "a": "大町温泉郷は、北アルプス高瀬渓谷の奥深くに湧き出る秘湯「葛温泉（くずおんせん）」から引き湯された豊富な源泉を使用しています。泉質は「単純温泉（低張性・弱アルカリ性・高温泉）」で、無色透明で匂いも少なく、肌への刺激が非常に穏やかなのが特徴です。「美肌の湯」としても知られ、乳幼児からお年寄りまで安心して長湯を楽しめます。高温泉のため冬の冷え切った身体の芯までポカポカと温まり、湯上がり後も温かさが長く持続します。"
   },
   {
-    "q": "冬の安曇野で絶対に味わうべき地元グルメは何ですか？",
+    "q": "冬の安曇野でぜひ味わうべき地元グルメは何ですか？",
     "a": "冬の安曇野で特におすすめなのが「信州サーモン」と「信州プレミアム牛肉」、そして「冬の新そば」です。信州サーモンは長野県水産試験場が開発したブランド魚で、きめ細やかな肉質と適度な脂の乗り、とろけるような舌触りが特徴で、刺身でも加熱しても絶品です。また、長野県独自の美味しさ基準（オレイン酸含有率）をクリアした信州プレミアム牛は、ステーキやすき焼きで甘みある脂の旨味を堪能できます。さらに、11月以降に味わえる名水手打ちの「信州安曇野新そば」は香り高く、温かい「とうじ蕎麦」や「鴨南蛮」で味わうのも冬の醍醐味です。"
   }
 ];
@@ -170,7 +170,7 @@ export default function NaganoAzuminoOmachiPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay/"
         },
-        "headline": "【11・12・1月長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション＆雪見露天名宿5選",
+        "headline": "【冬の長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション",
         "description": "冠雪した北アルプス後立山連峰（爺ヶ岳・鹿島槍ヶ岳・常念岳）が紺碧の冬空に映える11〜1月の安曇野・大町エリア。信濃国三之宮・穂高神社での雪の初詣や、国営アルプスあづみの公園を彩る県内最大級の光のイルミネーション。高瀬渓谷・葛温泉の名湯を引き込む大町温泉郷＆穂高温泉郷の雪見露天風呂、そして信州サーモンや信州プレミアム牛肉を堪能できる厳選名宿5選を徹底特集します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/7149/7149.jpg",
         "datePublished": "2026-10-25T21:00:00+09:00",
@@ -254,6 +254,13 @@ export default function NaganoAzuminoOmachiPage() {
             11月〜1月限定・白銀の北アルプス冬特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight md:leading-snug text-balance">「11・12・1月長野」安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション＆雪見露天名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-xs sm:text-sm md:text-base leading-relaxed max-w-3xl mx-auto font-medium">
             白銀に冠雪した北アルプスの山並みが広がる安曇野平野。信濃国三之宮・穂高神社での初詣と、満天の星空の下で輝く県内最大級のあづみの公園イルミネーション。葛温泉の名湯を引き込む大町温泉郷の雪見露天と信州牛グルメを満喫する冬の休日へ。
           </p>
@@ -266,7 +273,7 @@ export default function NaganoAzuminoOmachiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション＆雪見露天名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay/"} />
+        <ShareButtons title={"【冬の長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション"} url={"https://croud-travel.pages.dev/winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -388,7 +395,7 @@ export default function NaganoAzuminoOmachiPage() {
         <section className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200 shadow-sm space-y-6">
           <div className="border-l-4 border-emerald-600 pl-4">
             <span className="text-xs font-bold text-emerald-700 tracking-wider uppercase">Local Food & Culture</span>
-            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の安曇野・大町で絶対に味わうべき三大味覚：信州サーモン・信州プレミアム牛・新そば</h2>
+            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の安曇野・大町でぜひ味わうべき三大味覚：信州サーモン・信州プレミアム牛・新そば</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-stone-700">
@@ -529,7 +536,17 @@ export default function NaganoAzuminoOmachiPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション＆雪見露天名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay/"} />
+        <ShareButtons title={"【冬の長野】安曇野＆大町温泉郷！白銀の北アルプス後立山連峰と穂高神社初詣・光のイルミネーション"} url={"https://croud-travel.pages.dev/winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-azumino-omachi-hotaka-snow-shinshugyu-stay" />
 </div>

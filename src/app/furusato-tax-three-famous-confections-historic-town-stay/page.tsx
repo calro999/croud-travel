@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   keywords: '日本三大銘菓・伝統和菓子文化特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大銘菓＆城下町の伝統茶寮・老舗和菓子文化宿×ふるさと納税厳選ガイド金沢・長岡・京都',
-    description: '茶道文化と職人技が生んだ和菓子の最高峰！石川金沢「長生殿」加賀前田家の茶の湯と山中温泉吉祥やまなか、新潟長岡「越乃雪」越後藩主を癒やした淡雪の口どけと蓬平温泉和泉屋、京都「京銘菓文化」御所御用達の至高の甘美と京都祇園料理旅館花楽。日本三大銘菓の城下町と名湯を巡る大人の甘美ステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '茶道文化と職人技が生んだ和菓子の最高峰！石川金沢「長生殿」加賀前田家の茶の湯と山中温泉吉祥やまなか、新潟長岡「越乃雪」越後藩主を癒やした淡雪の口どけと蓬平温泉和泉屋、京都「京銘菓文化」御所御用達の至高の甘美と京都祇園料理旅館花楽。日本三大銘菓の城下町と名湯を巡る大人の甘美ステイを楽天ふるさと納税宿泊…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-famous-confections-historic-town-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大銘菓・伝統和菓子文化特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大銘菓＆城下町茶寮宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             千利休以来の茶の湯の精神が受け継がれ、各大名家の庇護のもとで独自の発展を遂げた「日本三大銘菓」の街――加賀前田家の豊かな文化政策のもと、森八の三代目八幡太郎道清が創案した落雁の王様「長生殿」を誇る石川の城下町「金沢」、長岡藩三代藩主・牧野忠辰の病を平癒させたことから名付けられた越後特産の餅粉と和三盆が織りなす「越乃雪」の大和屋が息づく新潟「長岡」、そして平安遷都以来の公家文化と禅寺の茶礼が融合し、亀末廣の京のよすがや鍵善良房のくずきりなど無数の名菓を紡ぎ出してきた古都「京都」。名水と厳選素材、職人の研ぎ澄まされた感性によって作られる銘菓は、旅のひとときに格別の深みを与えてくれます。茶室や庭園を備えた格式ある料理旅館や名湯宿を拠点に、お茶と和菓子のマリアージュと郷土懐石に心洗われる贅沢なひとときを楽天ふるさと納税でお楽しみください。
           </p>
@@ -184,7 +191,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「山中温泉 吉祥やまなか」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「山中温泉 吉祥やまなか」へは、加賀温泉駅・小松空港から無料送迎あり（要予約/定時便） 車 加賀ICより14分。最寄りの加賀温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「山中温泉 吉祥やまなか」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「山中温泉 吉祥やまなか」は『清流と名湯、美食に包まれるラグジュアリー宿。山中温泉の文化に触れ、心ほどける静寂の滞在。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「山中温泉 吉祥やまなか」と「よもぎひら温泉 和泉屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「山中温泉 吉祥やまなか」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「山中温泉 吉祥やまなか」へは、加賀温泉駅・小松空港から無料送迎あり（要予約/定時便） 車 加賀ICより14分。最寄りの加賀温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「山中温泉 吉祥やまなか」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「山中温泉 吉祥やまなか」は『清流と名湯、美食に包まれるラグジュアリー宿。山中温泉の文化に触れ、心ほどける静寂の滞在。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「山中温泉 吉祥やまなか」と「よもぎひら温泉 和泉屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -671,6 +678,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大銘菓＆城下町の伝統茶寮・老舗和菓子文化宿×ふるさと納税厳選ガイド金沢・長岡・京都"} url={"https://croud-travel.pages.dev/furusato-tax-three-famous-confections-historic-town-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-famous-confections-historic-town-stay" />
 </div>

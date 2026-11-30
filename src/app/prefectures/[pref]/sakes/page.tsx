@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
   const prefInfo = getPrefectureBySlug(pref);
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
-  if (!prefInfo) return { title: "ページが見つかりません" };
+  if (!prefInfo) return { title: "Sakes情報が見つかりません" };
 
   return {
     title: `【2026年最新】${prefInfo.name}の銘酒・地酒・日本酒＆名醸蔵おすすめ比較ランキング | 旅宿クラウド`,
@@ -82,23 +82,12 @@ export default async function PrefectureSakesPage({ params }: { params: Promise<
     }
   ];
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": faqList.map(item => ({
-      "@type": "Question",
-      "name": item.q,
-      "acceptedAnswer": { "@type": "Answer", "text": item.a }
-    }))
-  };
-
+  
   return (
     <div className="space-y-10 max-w-4xl mx-auto">
       {/* 構造化データ */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
       {/* パンくずリスト */}
       <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center flex-wrap gap-2">
         <Link href="/" className="hover:text-teal-800 transition">ホーム</Link>
@@ -122,6 +111,13 @@ export default async function PrefectureSakesPage({ params }: { params: Promise<
         </div>
 
         <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight text-white">{prefInfo.name}の銘酒・地酒・日本酒＆名醸蔵おすすめ比較ランキング</h1>
+        <div className="my-2 flex items-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-100 text-stone-600 border border-stone-200">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
         <p className="text-indigo-100/90 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
           清冽な雪解け水や極上の名水、恵まれた酒米、そして代々受け継がれてきた杜氏（とうじ）の技が光る{prefInfo.name}の地酒。旅先の温泉宿での晩酌や、大切な方へのお土産、ご自宅でじっくり味わいたい至高の純米大吟醸や限定銘柄を徹底比較して紹介します。
@@ -279,6 +275,15 @@ export default async function PrefectureSakesPage({ params }: { params: Promise<
           </Link>
         </div>
       </section>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> Sakes情報が見つかりませんの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

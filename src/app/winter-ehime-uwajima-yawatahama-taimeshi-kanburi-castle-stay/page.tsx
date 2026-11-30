@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選',
-  description: '四国南予の歴史と海の幸に酔いしれる11〜1月の冬旅ガイド。日本に12基しか残らない現存天守「宇和島城」の冬の静寂と伊達十万石の城下町散策。',
+  title: '【冬の愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選',
+  description: '四国南予の歴史と海の幸に酔いしれる11〜1月の冬旅ガイド。日本に12基しか残らない現存天守「宇和島城」の冬の静寂と伊達十万石の城下町散策。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '宇和島鯛めし 本場, 宇和島城 現存天守, 宇和海 寒ブリ, 八幡浜ちゃんぽん, 南予 ホテル, 宇和島 オリエンタルホテル, クレメント宇和島, だてまぐろ, 愛媛 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ehime-uwajima-yawatahama-taimeshi-kanburi-castle-stay/"
   },
   openGraph: {
-    title: '【11・12・1月愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選',
-    description: '四国南予の歴史と海の幸に酔いしれる11〜1月の冬旅ガイド。日本に12基しか残らない現存天守「宇和島城」の冬の静寂と伊達十万石の城下町散策。',
+    title: '【冬の愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選',
+    description: '四国南予の歴史と海の幸に酔いしれる11〜1月の冬旅ガイド。日本に12基しか残らない現存天守「宇和島城」の冬の静寂と伊達十万石の城下町散策。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ehime-uwajima-yawatahama-taimeshi-kanburi-castle-stay/',
     type: 'article',
     images: [
@@ -42,7 +42,7 @@ export default function EhimeUwajimaYawatahamaWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選",
+        "headline": "【冬の愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選",
         "description": "四国南予の歴史と海の幸に酔いしれる11〜1月の冬旅ガイド。日本に12基しか残らない現存天守「宇和島城」の冬の静寂と伊達十万石の城下町散策。宇和海の荒波で脂が乗り切った真鯛に生卵と甘辛タレを絡める本場「宇和島鯛めし」や、真冬が旬の「宇和海寒ブリ」「だてまぐろ（本マグロ）」、極甘の南予みかん、そして八幡浜港のソウルフード「八幡浜ちゃんぽん」。宇和島・八幡浜の観光拠点として最適な厳選ホテル・温泉宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/789/789.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function EhimeUwajimaYawatahamaWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "宇和島の「宇和島鯛めし」は一般的な鯛めし（炊き込みご飯）と何が違うのですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "愛媛県の鯛めしには大きく分けて2つの文化があります。松山など中予・東予地方の鯛めしは、土鍋や釜で鯛を一尾丸ごとご飯と一緒に炊き込む「炊き込み型」ですが、宇和島をはじめとする南予地方の「宇和島鯛めし」は、新鮮な真鯛の生の刺身を、醤油・みりん・出汁を合わせた特製ダレに生卵、ゴマ、刻みネギ、大葉などとともに絡め、アツアツの白ご飯の上にタレごとかけて食べる「海鮮丼スタイル（生鯛型）」です。その昔、伊予水軍や漁師たちが船の上で火を使わずに手早く食べた「海賊料理（日振島発祥）」がルーツとされ、冬の引き締まった真鯛のぷりぷりとした歯ごたえと濃厚な卵タレの旨味は格別です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の宇和島城（現存天守）の見どころと、見学時の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "宇和島城は、藤堂高虎によって築かれ、後に伊達政宗の長男・伊達秀宗を初代とする宇和島伊達家が治めた城で、日本全国に12基しか現存しない貴重な江戸時代の木造天守（国指定重要文化財）を有します。冬の宇和島城は木々の葉が落ち、天守の美しい白壁と破風の意匠が際立ちます。標高約74mの城山山頂にある天守からは、冬の澄んだ空気の下で穏やかな宇和海と宇和島市街を360度見渡せます。登城道は石段が続くため、歩きやすい靴での散策が必須です。冬の朝は石段に霜が降りて滑りやすくなることがあるため足元にご注意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "八幡浜名物の「八幡浜ちゃんぽん」とはどのようなご当地グルメですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "八幡浜ちゃんぽんは、長崎の白濁した豚骨スープのちゃんぽんとは異なり、鶏ガラや鰹節、昆布などでとった「黄金色に澄んだあっさり醤油風味の和風出汁」が特徴です。具材には、八幡浜の特産品である蒲鉾や削りかまぼこ、豚肉、キャベツ、モヤシ、玉ねぎなどがたっぷり盛られ、太めのもちもちとした中華麺と合わせます。昭和30年代に八幡浜港の飲食店で考案され、九州と四国を結ぶフェリーの港町として栄えた歴史の中で独自の麺文化として発展しました。冬の寒い日にスープを飲み干せば身体の芯から温まります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月〜1月の南予地方の気候と、冬の特産品（みかん・柑橘）の旬は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "愛媛県南予エリアは瀬戸内海および宇和海に面し、基本的には太平洋側の比較的温暖な気候ですが、12〜1月には関門海峡や関崎を抜ける強い季節風が吹き込み、体感温度がぐっと下がります。平野部での積雪は稀ですが、山間部（鬼北町や久万高原方面）へ向かう場合は路面凍結に備えてスタッドレスタイヤがあると安心です。また、11〜1月は南予が誇る「極上みかん」の最盛期です。11月には濃厚な甘みの温州みかん（日の丸みかん、真穴みかん）、12月〜1月には紅まどんな、甘平（かんぺい）、伊予柑などが次々と出荷され、道の駅や産直市では箱買いする観光客で賑わいます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "宇和島・八幡浜を巡る1泊2日の冬の王道モデルコースを教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】JR特急宇和海または松山自動車道で八幡浜へ到着 → 道の駅「八幡浜みなっと」で新鮮な海産物市場を見学＆八幡浜ちゃんぽんのランチ → 海岸沿いの絶景ドライブルートを通り宇和島へ移動（車約40分） → 伊達家の名園「天赦園」で冬の竹林散策 → 宇和島市内のホテルにチェックイン → 夕食は名店で「本場宇和島鯛めし」「太刀魚の巻焼き」「宇和海寒ブリ刺身」と地酒を満喫。【2日目】ホテルで温かい郷土朝食 → 朝の澄んだ空気の中「宇和島城」へ登城し現存天守と宇和海の冬景色を一望 → 「きさいや広場」で特産みかんやじゃこ天のお土産を購入 → 帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -286,13 +245,20 @@ export default function EhimeUwajimaYawatahamaWinterPage() {
               <span>11月・12月・1月冬の四国南予旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">愛媛・宇和島＆八幡浜・南予<br className="hidden sm:inline" /> 現存天守「宇和島城」冬情趣と伊達十万石の城下町！<br className="hidden sm:inline" /> 本場「宇和島鯛めし」・宇和海寒ブリ＆南予名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-cyan-100 leading-relaxed drop-shadow">
               日本に12基しか現存しない木造天守が澄んだ冬空に凛とそびえる宇和島城。リアス海岸が育む真冬の極上「真鯛」を生卵と秘伝ダレで味わう本場宇和島鯛めしや、脂の乗った宇和海寒ブリ、八幡浜ちゃんぽん。城下町の歴史と海鮮グルメに浸る冬の南予紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-uwajima-yawatahama-taimeshi-kanburi-castle-stay/"} />
+        <ShareButtons title={"【冬の愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-uwajima-yawatahama-taimeshi-kanburi-castle-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -341,7 +307,7 @@ export default function EhimeUwajimaYawatahamaWinterPage() {
           {/* Section: Spots to visit */}
           <section className="bg-slate-100 rounded-3xl p-6 md:p-10 space-y-6">
             <h3 className="text-xl md:text-2xl font-bold text-slate-900 flex items-center gap-2"><Compass className="w-6 h-6 text-cyan-600" />
-              <span>冬の南予・宇和島＆八幡浜で絶対に訪れたい見どころ</span></h3>
+              <span>冬の南予・宇和島＆八幡浜でぜひ訪れたい見どころ</span></h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 space-y-2">
                 <h4 className="font-bold text-slate-900 text-base text-cyan-900 flex items-center gap-1.5"><Building className="w-4 h-4 text-cyan-600" />
@@ -573,7 +539,17 @@ export default function EhimeUwajimaYawatahamaWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-uwajima-yawatahama-taimeshi-kanburi-castle-stay/"} />
+        <ShareButtons title={"【冬の愛媛】宇和島城の冬情趣と本場「宇和島鯛めし」・宇和海寒ブリ！八幡浜ちゃんぽん＆南予の名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-uwajima-yawatahama-taimeshi-kanburi-castle-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ehime-uwajima-yawatahama-taimeshi-kanburi-castle-stay" />
 </div>

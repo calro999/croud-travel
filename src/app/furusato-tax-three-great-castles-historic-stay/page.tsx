@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大名城・歴史紀行特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大名城＆不落の巨城を望む城見ステイ×ふるさと納税厳選ガイド熊本・名古屋・大阪',
-    description: '戦国武将たちの夢と最高峰の築城技術が宿る日本の名城巡り！熊本「熊本城」加藤清正の武者返しと石垣を望むホテル日航熊本、愛知「名古屋城」徳川尾張藩の金鯱天守と名古屋観光ホテル、大阪「大阪城」豊臣秀吉の栄華と広大な緑に抱かれるホテルニューオータニ大阪。歴史ロマンと夜のライトアップ、豪華ディナーを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '戦国武将たちの夢と最高峰の築城技術が宿る日本の名城巡り！熊本「熊本城」加藤清正の武者返しと石垣を望むホテル日航熊本、愛知「名古屋城」徳川尾張藩の金鯱天守と名古屋観光ホテル、大阪「大阪城」豊臣秀吉の栄華と広大な緑に抱かれるホテルニューオータニ大阪。歴史ロマンと夜のライトアップ、豪華ディナーを楽天ふるさ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-castles-historic-stay/',
     siteName: 'トラベルポータル',
@@ -156,6 +156,13 @@ export default function Page() {
             日本三大名城・歴史紀行特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大名城＆不落の巨城を望む城見ステイ×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             戦国から江戸の天下泰平へと移り変わる激動の時代に築かれ、日本の築城技術の極致を示す「日本三大名城」――武者返しと呼ばれる美しい反りの石垣と加藤清正の軍事要塞としての知恵が詰まった熊本の「熊本城」、徳川家康が天下普請で築かせ壮麗な金鯱が天を衝く尾張徳川家の居城・愛知の「名古屋城」、そして豊臣秀吉が威信をかけて築き大坂の陣の歴史を今に刻む難攻不落の要塞・大阪の「大阪城」。ライトアップされた天守を客室やレストランから眺め、城下町の極上グルメを堪能する特別なひとときを楽天ふるさと納税でお楽しみください。
           </p>
@@ -183,7 +190,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテル日航熊本」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテル日航熊本」へは、ＪＲ鹿児島本線「熊本駅」から市電約１５分「通町筋」下車０分／九州自動車道 熊本ＩＣより約８ｋｍ／鶴屋百貨店向い側。最寄りの熊本駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテル日航熊本」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテル日航熊本」は『熊本城と市街を一望、贅沢な眺望と上質なサービスで心に残るホテルステイを。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテル日航熊本」と「名古屋観光ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテル日航熊本」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル日航熊本」へは、ＪＲ鹿児島本線「熊本駅」から市電約１５分「通町筋」下車０分／九州自動車道 熊本ＩＣより約８ｋｍ／鶴屋百貨店向い側。最寄りの熊本駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテル日航熊本」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル日航熊本」は『熊本城と市街を一望、贅沢な眺望と上質なサービスで心に残るホテルステイを。 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル日航熊本」と「名古屋観光ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リードセクション */}
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200/80 space-y-4">
@@ -405,7 +412,7 @@ export default function Page() {
                 函館・摩耶山・稲佐山。
               </p>
             </Link>
-            <Link href="/furusato-tax-three-great-torii-sacred-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-torii-gates-sacred-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大鳥居＆古都の聖域・参道名宿×ふるさと納税完全ガイド
               </div>
@@ -562,7 +569,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -615,6 +622,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-castles-historic-stay" />
 </div>
   );

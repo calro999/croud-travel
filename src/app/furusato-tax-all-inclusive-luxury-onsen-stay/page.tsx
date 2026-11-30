@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-all-inclusive-luxury-onsen-stay/' },
   openGraph: {
     title: 'オールインクルーシブで財布を気にせず寛ぐ極上温泉宿×ふるさと納税厳選ガイド作並・箱根宮ノ下・磐梯熱海',
-    description: 'チェックインからチェックアウトまで追加料金ゼロ！生ビール・ワイン・地酒のフリーフローや湯上がりアイス、上質なサロンでのカフェタイムを心ゆくまで堪能。広瀬川の渓流露天風呂と暖炉ラウンジが魅力の仙台作並「ゆづくしSalon一の坊」、全室露天風呂付き離れで極上のプライベートステイを提供する「Nazuna箱根宮ノ下」、福島の銘酒と美肌湯に酔いしれる磐梯熱海「浅香荘」。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    description: 'チェックインからチェックアウトまで追加料金ゼロ！生ビール・ワイン・地酒のフリーフローや湯上がりアイス、上質なサロンでのカフェタイムを心ゆくまで堪能。広瀬川の渓流露天風呂と暖炉ラウンジが魅力の仙台作並「ゆづくしSalon一の坊」、全室露天風呂付き離れで極上のプライベートステイを提供する「Nazuna箱…',
     url: baseUrl + '/furusato-tax-all-inclusive-luxury-onsen-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoAllInclusiveLuxuryStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」へは、最寄駅／ＪＲ仙山線「作並駅」無料送迎あり 要事前予約 仙台駅～作並駅（快速約30分）作並駅～一の坊（送迎車で約5分）。最寄りの作並駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」は『新客室“Seyryu”2023年4月OPEN オールインクルーシブで過ごす、里山リトリート。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」と「Ｎａｚｕｎａ箱根宮ノ下」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」へは、最寄駅／ＪＲ仙山線「作並駅」無料送迎あり 要事前予約 仙台駅～作並駅（快速約30分）作並駅～一の坊（送迎車で約5分）。最寄りの作並駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」は『新客室“Seyryu”2023年4月OPEN オールインクルーシブで過ごす、里山リトリートステイ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「仙台・作並温泉 ゆづくしＳａｌｏｎ一の坊」と「Ｎａｚｕｎａ箱根宮ノ下」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoAllInclusiveLuxuryStayPage() {
             オールインクルーシブ＆フリーフロー極上温泉宿特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">オールインクルーシブで財布を気にせず寛ぐ極上温泉宿×ふるさと納税厳選ガイド作並・箱根宮ノ下・磐梯熱海</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             「滞在中にドリンク代やアクティビティ代を気にせず、心の底からリラックスしたい」――そんな大人の旅人から圧倒的な支持を集めているのが「オールインクルーシブスタイルの温泉宿」です。チェックインした瞬間からウェルカムドリンクと特製スイーツが振る舞われ、湯上がり処では冷えた生ビールやアイスキャンディーが自由に楽しめ、夕食時のアルコールペアリングはもちろん、夜のバータイムやお夜食まで全てが無料。追加精算の煩わしさから完全に解放される快適さは一度体験すると病みつきになります。渓流沿いの露天風呂と広大なサロンで思い思いの時間を過ごせる仙台作並温泉の「ゆづくしSalon一の坊」、全室に専用露天風呂を備え上質な和モダン空間でフリーフローを満喫できる「Nazuna箱根宮ノ下」、そして福島の誇る美酒と源泉かけ流しを味わい尽くす磐梯熱海温泉の「浅香荘」。プレミアムなサービスが充実している分、通常料金は高めに設定されていますが、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を活用すれば、実質自己負担2,000円で驚くほどお得に滞在可能です。何もしない贅沢に身を委ねる、最高峰のオールインクルーシブ温泉旅へ出かけましょう。
           </p>
@@ -217,7 +224,7 @@ export default function FurusatoAllInclusiveLuxuryStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -580,6 +587,16 @@ export default function FurusatoAllInclusiveLuxuryStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"オールインクルーシブで財布を気にせず寛ぐ極上温泉宿×ふるさと納税厳選ガイド作並・箱根宮ノ下・磐梯熱海"} url={"https://croud-travel.pages.dev/furusato-tax-all-inclusive-luxury-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-all-inclusive-luxury-onsen-stay" />
 </div>

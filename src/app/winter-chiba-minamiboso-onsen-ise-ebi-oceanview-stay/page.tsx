@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天＆貸切風呂の宿5選',
+  title: '【冬の千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天',
   description: '11月から12月にかけて、東京湾アクアラインで都心からわずか90分で訪れることができる房総半島南部「南房総温泉郷（鴨川・小湊・千倉・館山・白浜）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '南房総 温泉 宿泊, 千葉 温泉 11月 12月, 鴨川館, 満ちてくる心の宿 吉夢, 網元の宿 ろくや, 休暇村館山, 白浜オーシャンリゾート, 房州伊勢海老 宿, 房総 避寒旅行, 太平洋 絶景露天風呂 千葉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/"
   },
   openGraph: {
-    title: '【11・12月千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天＆貸切風呂の宿5選',
+    title: '【冬の千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天',
     description: '11月から12月にかけて、東京湾アクアラインで都心からわずか90分で訪れることができる房総半島南部「南房総温泉郷（鴨川・小湊・千倉・館山・白浜）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,7 +68,7 @@ export default function ChibaMinamibosoWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/"
         },
-        "headline": "【11・12月千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天＆貸切風呂の宿5選",
+        "headline": "【冬の千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天",
         "description": "11月から12月にかけて、東京湾アクアラインで都心からわずか90分で訪れることができる房総半島南部「南房総温泉郷（鴨川・小湊・千倉・館山・白浜）」は、黒潮がもたらす温暖な海洋性気候に包まれ、冬の厳しい寒さを逃れて穏やかな海風を感じられる関東屈指の避寒リゾートです。11・12月は秋に解禁された名物「房州伊勢海老」が最も甘みと身の締まりを極める最盛期を迎え、金目鯛の姿煮や房州アワビ、朝獲れ地魚姿造りが食卓を彩ります。太平洋の水平線から昇る神々しい朝焼けを露天風呂から独占する、初冬の南房総おすすめ名旅館・絶景リゾート5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/51733/51733.jpg",
         "datePublished": "2026-10-25T08:00:00+09:00",
@@ -110,54 +110,7 @@ export default function ChibaMinamibosoWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "千葉・南房総の11月・12月の気温や気候、冬の過ごしやすさは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南房総半島は黒潮（暖流）の影響を強く受けるため、本州の中でも特に温暖な海洋性気候に恵まれています。11月の平均最高気温は17〜19℃、最低気温は9〜12℃前後で、日中はコートがいらない小春日和の日も多く見られます。12月に入っても最高気温は13〜15℃、最低気温は4〜7℃程度と、東京都心や北関東に比べて2〜3℃高く、氷点下になったり雪が降ることは極めて稀です。冬の厳しい寒さや積雪を気にせず、海沿いのドライブや展望露天風呂、海岸散策を楽しめるため、関東で最も気軽な冬の避寒地として高い人気を誇ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月に南房総で旬を迎える「房州伊勢海老」の特徴と美味しい食べ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "千葉県は三重県と並ぶ日本トップクラスの伊勢海老の水揚げ量を誇ります。房総の伊勢海老は8月の禁漁明けから漁が始まりますが、水温が下がる11月から12月にかけては、荒波に耐えるために身がぎゅっと引き締まり、グリシンなどの甘みアミノ酸が蓄積して一年で最も美味しくなります。おすすめの食べ方は、透き通った身の弾力と強い甘みを楽しめる「活造り（刺身）」、殻ごと香ばしく焼いて味噌の風味を引き立てる「鬼殻焼き」、そして頭のミソから極上の出汁が出る「伊勢海老の味噌汁」です。多くの旅館ではこれらを網羅した伊勢海老尽くし会席を提供しています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南房総温泉郷（鴨川・小湊・千倉・白浜・館山）の泉質と効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南房総エリアの温泉は、主に「含硫黄-ナトリウム-塩化物・炭酸水素塩冷鉱泉」や「弱アルカリ性塩化物泉」が多く湧出しています。海水に似た塩分を含む塩化物泉は、入浴すると肌の表面に塩の被膜を作って体温を閉じ込めるため、冬でも湯冷めしにくく「温まりの湯」として親しまれています。また、炭酸水素塩成分や硫黄成分を含む温泉は古い角質を軟化させて洗い流す美肌効果があり、湯上がりは肌がスベスベになると評判です。太平洋の雄大な水平線を眺めながら潮風を受けて入る露天風呂は、自律神経を整えるリラクゼーション効果も抜群です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京・横浜方面からのアクセス方法とおすすめドライブルートは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東京湾アクアラインを利用すれば、都心から南房総までは車でわずか約90分〜2時間と極めてスムーズです。川崎浮島JCTからアクアラインを経由し、館山自動車道・富津館山道路を利用して富浦ICや君津ICへ直行できます。公共交通機関を利用する場合は、JR東京駅から特急「わかしお」で安房鴨川駅まで約1時間50分、またはJR新宿・東京駅から館山・白浜行きの高速バス「なのはな号」「房総なのはな号」が頻発しており、乗り換えなしで快適にアクセスできます。海ほたるPAでの絶景休憩を挟んだドライブも冬旅の定番です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の南房総で合わせて楽しみたい周辺観光スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "初冬の南房総は見どころが満載です。シャチのダイナミックなパフォーマンスで全国的に知られる「鴨川シーワールド」、日蓮聖人生誕の霊場として名高い「大本山 誕生寺」と国の特別天然記念物・鯛の群れを鑑賞する「鯛の浦遊覧船」、南房総最南端の白亜の灯台「野島埼灯台」とその岩場にある「朝日と夕日が見える岬のベンチ」、そして12月中旬から早くも始まる千倉・白浜の「花摘み（ストック、ポピー、菜の花）」など、冬の寒さを忘れさせる明るく風光明媚な観光が楽しめます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function ChibaMinamibosoWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月千葉・南房総温泉郷】<br className="hidden sm:inline" />
             温暖避寒旅と旬の伊勢海老・房州地魚＆太平洋絶景露天の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             都心からアクアラインでわずか90分。黒潮がもたらす冬の暖かな海風と、11・12月に最も甘みを増す房州伊勢海老・金目鯛。太平洋の水平線から昇る朝日に包まれる極上リトリート。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天＆貸切風呂の宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/"} />
+        <ShareButtons title={"【冬の千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -616,7 +576,17 @@ export default function ChibaMinamibosoWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天＆貸切風呂の宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/"} />
+        <ShareButtons title={"【冬の千葉・南房総温泉郷の温暖避寒旅と旬の伊勢海老・房州地魚】太平洋パノラマ絶景露天"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-chiba-minamiboso-onsen-ise-ebi-oceanview-stay" />
 </div>

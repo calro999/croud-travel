@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣＆幻の「間人ガニ」・伊根寒ブリ名宿5選',
-  description: '「海の京都」丹後地方が幻想的な雪化粧に包まれる11〜1月の冬紀行。日本三景・天橋立が白銀をまとう奇跡の絶景「幻雪の飛龍観」。',
+  title: '【冬の京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣',
+  description: '「海の京都」丹後地方が幻想的な雪化粧に包まれる11〜1月の冬紀行。日本三景・天橋立が白銀をまとう奇跡の絶景「幻雪の飛龍観」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '天橋立 雪景色, 飛龍観 冬, 伊根の舟屋 冬, 間人ガニ 丹後, 伊根 寒ブリしゃぶ, 元伊勢籠神社 初詣, 天橋立ホテル, 文珠荘, 玄妙庵',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-tango-amanohashidate-ine-funaya-taizagani-kanburi-stay/"
   },
   openGraph: {
-    title: '【11・12・1月京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣＆幻の「間人ガニ」・伊根寒ブリ名宿5選',
-    description: '「海の京都」丹後地方が幻想的な雪化粧に包まれる11〜1月の冬紀行。日本三景・天橋立が白銀をまとう奇跡の絶景「幻雪の飛龍観」。',
+    title: '【冬の京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣',
+    description: '「海の京都」丹後地方が幻想的な雪化粧に包まれる11〜1月の冬紀行。日本三景・天橋立が白銀をまとう奇跡の絶景「幻雪の飛龍観」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-tango-amanohashidate-ine-funaya-taizagani-kanburi-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function KyotoTangoWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣＆幻の「間人ガニ」・伊根寒ブリ名宿5選",
+    "headline": "【冬の京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣",
     "description": "「海の京都」丹後地方が幻想的な雪化粧に包まれる11〜1月の冬紀行。日本三景・天橋立が白銀をまとう奇跡の絶景「幻雪の飛龍観」、伊根湾に佇む重要伝統的建造物群「伊根の舟屋」の静謐な雪景色、丹後国一ノ宮「元伊勢 籠神社」新春初詣。間人港の小型船わずか5隻が命がけで獲る緑タグの幻「間人ガニ（たいざがに）」と、脂が乗った「伊根の寒ブリ」しゃぶしゃぶ。天橋立温泉や夕日ヶ浦温泉で冬の贅を極める厳選名宿5選を徹底解説します。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/16816/16816.jpg",
     "datePublished": "2026-10-25T15:00:00+09:00",
@@ -283,6 +283,13 @@ export default function KyotoTangoWinterPage() {
             <span>関西・海の京都 丹後路 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">「天橋立」幻雪の飛龍観と伊根の舟屋雪景色<br className="hidden md:inline" /> 元伊勢籠神社初詣＆幻の「間人ガニ」・伊根寒ブリ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             千年の都・京都の奥深き海の表象、丹後。日本三景「天橋立」の白砂青松が雪化粧する奇跡の「幻雪の飛龍観」に包まれる11月から1月、丹後国一ノ宮「元伊勢 籠神社」には清冽な新春の気が満ち渡ります。海に浮かぶ重要伝統的建造物群「伊根の舟屋」の静謐な雪景色。そして間人港わずか5隻の小型船が命を賭して水揚げする緑タグの王者「間人ガニ（たいざがに）」と、脂の乗った「伊根の寒ブリ」。五感震える冬の至極へ誘います。
           </p>
@@ -301,7 +308,7 @@ export default function KyotoTangoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣＆幻の「間人ガニ」・伊根寒ブリ名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-amanohashidate-ine-funaya-taizagani-kanburi-stay/"} />
+        <ShareButtons title={"【冬の京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-amanohashidate-ine-funaya-taizagani-kanburi-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -674,7 +681,17 @@ export default function KyotoTangoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣＆幻の「間人ガニ」・伊根寒ブリ名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-amanohashidate-ine-funaya-taizagani-kanburi-stay/"} />
+        <ShareButtons title={"【冬の京都】「天橋立」幻雪の飛龍観と伊根の舟屋雪景色！元伊勢籠神社初詣"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-amanohashidate-ine-funaya-taizagani-kanburi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-tango-amanohashidate-ine-funaya-taizagani-kanburi-stay" />
 </div>

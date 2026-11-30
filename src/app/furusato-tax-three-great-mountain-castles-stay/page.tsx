@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-mountain-castles-stay/" },
-  title: '日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税厳選ガイド大和高取城・美濃岩村城・備中松山城',
+  title: '日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税',
   description: '雲海に浮かぶ天空の要塞！奈良「大和高取城」日本一の比高390mとカンデオホテルズ奈良橿原、岐阜恵那「美濃岩村城」標高717m日本一高い山城と天然温泉岩寿荘、岡山高梁「備中松山城」現存天守唯一の山城と吉備高原リゾートホテル。日本三大山城の壮大な石垣群と雲海パノラマを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
   keywords: '日本三大山城・天空の要塞特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税厳選ガイド大和高取城・美濃岩村城・備中松山城',
+    title: '日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税',
     description: '雲海に浮かぶ天空の要塞！奈良「大和高取城」日本一の比高390mとカンデオホテルズ奈良橿原、岐阜恵那「美濃岩村城」標高717m日本一高い山城と天然温泉岩寿荘、岡山高梁「備中松山城」現存天守唯一の山城と吉備高原リゾートホテル。日本三大山城の壮大な石垣群と雲海パノラマを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-mountain-castles-stay/',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大山城・天空の要塞特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大山城＆天空の雲海要塞宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             戦国から江戸初期にかけて標高数百メートルの山上に築かれ、天険の要害と驚異の石垣土木技術を今に伝える「日本三大山城」――城下町との比高が約390mと日本一を誇り「南郷に雪降るかと見れば雪ではござらぬ高取の城」と謳われた奈良の「大和高取城」、標高717mに位置し日本一高い場所にある山城として六段壁の石垣美と女城主の哀話が残る岐阜恵那の「美濃岩村城」、そして標高430mの臥牛山頂に現存12天守の中で唯一現存する山城天守を持ち秋冬の早朝には見事な雲海に浮かぶ岡山の「備中松山城」。鬱蒼とした森の中に突然現れる巨大な石垣の遺構は、中世武士たちの執念とロマンを肌で感じさせます。山麓のホテルや隠れ家温泉旅館を拠点に、早朝の雲海展望台アタックや飛鳥・美濃・備中の郷土料理を味わう特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -177,14 +184,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税厳選ガイド大和高取城・美濃岩村城・備中松山城"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-mountain-castles-stay/"} />
+        <ShareButtons title={"日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-mountain-castles-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」へは、大和八木駅より徒歩3分 ＜近鉄難波駅より特急で35分・京都駅より特急で50分＞吉野の紅葉まで特急で約50分♪。最寄りの大和八木駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」は『最上階に大展望風呂を備えるジャパンクールデザインホテル／全室禁煙。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」と「吉備高原リゾートホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」へは、大和八木駅より徒歩3分 ＜近鉄難波駅より特急で35分・京都駅より特急で50分＞吉野の紅葉まで特急で約50分♪。最寄りの大和八木駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」は『最上階に大展望風呂を備えるジャパンクールデザインホテル／全室禁煙。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＣＡＮＤＥＯ ＨＯＴＥＬＳ奈良橿原」と「吉備高原リゾートホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -389,7 +396,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-water-castles-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-water-castles-seaside-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大水城＆名城パノラマ宿×ふるさと納税完全ガイド
               </div>
@@ -398,7 +405,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-bridges-history-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-bridges-heritage-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大名橋＆歴史街道宿×ふるさと納税完全ガイド
               </div>
@@ -541,11 +548,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税厳選ガイド大和高取城・美濃岩村城・備中松山城"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-mountain-castles-stay/"} />
+        <ShareButtons title={"日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-mountain-castles-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -598,6 +605,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-mountain-castles-stay" />
 </div>
   );

@@ -7,10 +7,10 @@ import seasonalData from '@/data/all_seasonal_rakuten_hotels.json';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-ise-kumano-sacred-power-spot-stay/" },
-  title: 'お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前宿ガイド',
+  title: 'お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前',
   description: '一生に一度はお伊勢参り、よみがえりの聖地・熊野三山、神々の集う出雲大社。日本屈指の聖地を巡る祈願の旅を楽天ふるさと納税で賢く予約。早朝参拝に便利な門前宿や禊の温泉宿完全ガイド。',
   openGraph: {
-    title: 'お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前宿ガイド',
+    title: 'お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前',
     description: '一生に一度はお伊勢参り、よみがえりの聖地・熊野三山、神々の集う出雲大社。日本屈指の聖地を巡る祈願の旅を楽天ふるさと納税で賢く予約。早朝参拝に便利な門前宿や禊の温泉宿完全ガイド。',
     type: 'article',
   },
@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」へは、近鉄「鵜方駅」下車、送迎バス（予約制）１５分～船３分(有料）、伊勢自動車道 伊勢西ＩＣ～６０分～船３分(有料）。最寄りの鵜方駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」は『◆船で3分の温泉宿◆地下1,300メートルから湧く天然療養温泉と伊勢海老・松阪牛・旬の海の。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」と「伊勢志摩 二見浦 夫婦岩前 旅館 大石屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」へは、近鉄「鵜方駅」下車、送迎バス（予約制）１５分～船３分(有料）、伊勢自動車道 伊勢西ＩＣ～６０分～船３分(有料）。最寄りの鵜方駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」は『◆船で3分の温泉宿◆地下1,300メートルから湧く天然療養温泉と伊勢海老・松阪牛・旬の海の幸を満喫！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「風待ちの湯福寿荘 伊勢志摩の温泉旅館＜渡鹿野島＞」と「伊勢志摩 二見浦 夫婦岩前 旅館 大石屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -77,7 +77,14 @@ export default function Page() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             ふるさと納税×聖地巡礼・パワースポット宿
           </div>
-          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前宿ガイド</h1>
+          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             日本人の心のふるさと「伊勢神宮」、深い緑の石畳が祈りの道として世界遺産に登録された「熊野古道と熊野三山」、そして八百万の神々が集い良縁を結ぶ「出雲大社」。古くから「一生に一度はお参りしたい」と人々が列をなした日本屈指の聖地を巡る旅は、日頃の感謝を捧げ、新たな活力を授かる特別なスピリチュアルトリップです。こうした聖地巡礼で最もおすすめしたいのが、静寂に包まれた「早朝参拝」が叶う門前町の宿や、参拝前に心身を清める「禊（みそぎ）の湯」を持つ温泉旅館への宿泊です。楽天ふるさと納税のトラベルクーポンを活用すれば、自治体への寄付を通じて伝統ある神域の保全に貢献しつつ、老舗旅館や格式あるホテルに実質30％割引でステイ可能。松阪牛や伊勢海老、勝浦の生まぐろ、日本海の出雲そばなど門前町のごちそうを味わい、清らかな心で未来への一歩を踏み出す旅へ出かけませんか。
           </p>
@@ -99,7 +106,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前宿ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-ise-kumano-sacred-power-spot-stay/"} />
+        <ShareButtons title={"お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前"} url={"https://croud-travel.pages.dev/furusato-tax-ise-kumano-sacred-power-spot-stay/"} />
       </div>
 
         {/* 制度解説・攻略ポイントセクション */}
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: ise_shrine_stay */}
+        ,{/* セクション: ise_shrine_stay */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -601,11 +608,11 @@ export default function Page() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前宿ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-ise-kumano-sacred-power-spot-stay/"} />
+        <ShareButtons title={"お伊勢参り＆熊野古道をふるさと納税でお得に旅する！日本最強パワースポット巡礼と心洗われる老舗門前"} url={"https://croud-travel.pages.dev/furusato-tax-ise-kumano-sacred-power-spot-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-ise-kumano-sacred-power-spot-stay" />
 </div>
         </section>

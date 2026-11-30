@@ -58,6 +58,13 @@ export default function Page() {
             日本三大銘石・庭園芸術特集
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6 leading-tight">日本三大銘石＆枯山水庭園・名湯宿×ふるさと納税ガイド ｜ 日本全国・旅宿クラウド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-normal">
             大自然の悠久の造形、日本庭園を格上げする奇跡の銘石！新潟「佐渡赤玉石」世界遺産佐渡金山と旅館かもめ荘、岐阜「揖斐川石」菊花石や水石の最高峰と養老温泉滝元館遊季の里、京都「鴨川真黒石」枯山水の侘び寂びと嵐山温泉彩四季の宿花筏。日本三大銘石が魅せる石と庭の美学を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。
           </p>
@@ -82,7 +89,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「小木温泉 旅館かもめ荘 ＜佐渡島＞」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「小木温泉 旅館かもめ荘 ＜佐渡島＞」へは、JR新潟駅→佐渡汽船新潟港～佐渡両津港→車で６０分。最寄りの直江津駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「小木温泉 旅館かもめ荘 ＜佐渡島＞」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「小木温泉 旅館かもめ荘 ＜佐渡島＞」は『100％源泉かけ流し天然温泉×新鮮な魚介類を堪能♪港近くの静かな住宅地に建つペンション風の。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「小木温泉 旅館かもめ荘 ＜佐渡島＞」と「養老温泉 滝元館 遊季の里」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「小木温泉 旅館かもめ荘 ＜佐渡島＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「小木温泉 旅館かもめ荘 ＜佐渡島＞」へは、JR新潟駅→佐渡汽船新潟港～佐渡両津港→車で６０分。最寄りの直江津駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「小木温泉 旅館かもめ荘 ＜佐渡島＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「小木温泉 旅館かもめ荘 ＜佐渡島＞」は『100％源泉かけ流し天然温泉×新鮮な魚介類を堪能♪港近くの静かな住宅地に建つペンション風の平屋建て。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「小木温泉 旅館かもめ荘 ＜佐渡島＞」と「養老温泉 滝元館 遊季の里」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Lead */}
         <section className="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 backdrop-blur shadow-2xl">
@@ -231,7 +238,7 @@ export default function Page() {
                 </div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">岐阜県揖斐川町・養老町ふるさと納税：水石の王「揖斐川石・菊花石」と濃尾平野パノラマ・養老温泉滝元館遊季の里</h3>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  揖斐川の急流が育んだ奇石の数々。谷汲山華厳寺の門前を訪ねた後は、養老の滝の近くに佇む「養老温泉 滝元館 遊季の里」で、濃尾平野の夜景を一望する露天風呂と最高級飛騨牛しゃぶしゃぶに舌鼓を打ちます。
+                  揖斐川の急流が育んだ奇石の数々。谷汲山華厳寺の門前を訪ねた後は、養老の滝の近くに佇む「養老温泉 滝元館 遊季の里」で、濃尾平野の夜景を一望する露天風呂と極上飛騨牛しゃぶしゃぶに舌鼓を打ちます。
                 </p>
               </div>
 
@@ -398,7 +405,7 @@ export default function Page() {
             </Link>
             <Link
               key="1"
-              href="/furusato-tax-three-great-gardens-heritage-luxury-stay/"
+              href="/furusato-tax-three-great-gardens-heritage-stay/"
               className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition flex flex-col justify-between group"
             >
               <div>
@@ -686,6 +693,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大銘石＆枯山水庭園・名湯宿×ふるさと納税ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-famous-stones-gardens-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-famous-stones-gardens-stay" />
 </div>

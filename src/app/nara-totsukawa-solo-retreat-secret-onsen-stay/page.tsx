@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/nara-totsukawa-solo-retreat-secret-onsen-stay/" },
-  title: "日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の…",
+  title: "日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野",
   description: '全国初の「源泉かけ流し宣言」の村・奈良・十津川温泉郷！美肌の硫黄泉と広大な敷地を誇るリゾート「十津川温泉 ホテル昴」、二津野湖畔の静寂と手作り山菜・川魚料理が心温まる「ゑびす荘」、家庭的なもてなしと良質な天然温泉の「旅館平谷荘」を楽天API最新データに基づき徹底比較。',
   keywords: '十津川温泉 一人旅 宿,十津川 ホテル 一人 温泉,ホテル昴 十津川,ゑびす荘 十津川,平谷荘,十津川 ひとり旅 おこもり',
   openGraph: {
-    title: "日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の…",
+    title: "日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野",
     description: '全国初の「源泉かけ流し宣言」の村・奈良・十津川温泉郷！美肌の硫黄泉と広大な敷地を誇るリゾート「十津川温泉 ホテル昴」、二津野湖畔の静寂と手作り山菜・川魚料理が心温まる「ゑびす荘」、家庭的なもてなしと良質な天然温泉の「旅館平谷荘」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/nara-totsukawa-solo-retreat-secret-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -65,7 +65,7 @@ export default function ArticlePage() {
       <main className="max-w-4xl mx-auto px-4 py-8 sm:py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の吊り橋！紀伊山地秘境厳選3宿」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の吊り橋！紀伊山地秘境厳選3宿エリアでは、「十津川温泉　ホテル昴」（楽天評価★4.36・クチコミ463件、所在地：奈良県吉野郡十津川村平谷909-4）をはじめとする宿を拠点にし、最寄り駅（八木）やアクセス条件（近鉄八木駅より奈良交通バス新宮駅行き～十津川温泉下車（約４時間）／京奈和五条ICよりＲ２４～Ｒ１６８で１００分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「十津川温泉郷　ゑびす荘」は1名あたり¥13,800〜）や駐車場条件（有り　１８０台　無料　自由）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の吊り橋！紀伊山地秘境厳選3宿」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の吊り橋！紀伊山地秘境厳選3宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             奈良・十津川温泉郷ひとり旅＆紀伊山地秘境おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり」100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の吊り橋！紀伊山地秘境厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の…"} url={"https://croud-travel.pages.dev/nara-totsukawa-solo-retreat-secret-onsen-stay/"} />
+        <ShareButtons title={"日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野"} url={"https://croud-travel.pages.dev/nara-totsukawa-solo-retreat-secret-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -487,7 +494,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野参詣道小辺路・谷瀬の…"} url={"https://croud-travel.pages.dev/nara-totsukawa-solo-retreat-secret-onsen-stay/"} />
+        <ShareButtons title={"日本一広い村・十津川温泉郷ひとり旅・源泉かけ流し宣言おこもり：100%完全かけ流し・世界遺産熊野"} url={"https://croud-travel.pages.dev/nara-totsukawa-solo-retreat-secret-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="nara-totsukawa-solo-retreat-secret-onsen-stay" />
 </div>

@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「聖徳太子開創の霊峰・信貴山朝護孫子寺と世界一の福寅」2026-2027年冬の奈良・生駒＆信貴山！信貴山温泉と大和牛・ぼたん鍋名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>大阪と奈良の境界にそびえる生駒山地の南端、標高437mの信貴山（しぎさん）の山懐に広がる「信貴山朝護孫子寺（ちょうごそんしじ）」。今から約1400年前、聖徳太子が物部守屋討伐の戦勝祈願をした際、天空に毘沙門天王が現れ必勝の秘法を授けたのが「寅の年・寅の日・寅の刻」であったと伝わり、毘沙門天信仰の総本山として全国に知られます。境内入口で参拝客を出迎えるのは、首を振る巨大な「世界一福寅（張子の寅）」。一歩足を踏み入れれば、金運・商売繁盛・開運招福の強い気が満ち溢れ、新春初詣には関西一円から膨大な参拝者が訪れます。</p>

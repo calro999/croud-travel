@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【12・1月滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋＆近江牛名宿5選',
+  title: '【冬の滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋',
   description: '冬の奥琵琶湖・高島市は、まるで北欧の童話世界のように静謐で美しい白銀の絶景に包まれます。マキノ高原へと真っ直ぐ続く全長2.4km・約500本。',
   keywords: 'マキノ ホテル, 高島市 旅館, メタセコイア並木 雪景色, 白鬚神社 初日の出, 天然鴨鍋 滋賀, 近江牛 すき焼き, 奥琵琶湖マキノグランドパークホテル, おごと温泉 びわこ緑水亭, 12月 1月 滋賀 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay/"
   },
   openGraph: {
-    title: '【12・1月滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋＆近江牛名宿5選',
+    title: '【冬の滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋',
     description: '冬の奥琵琶湖・高島市は、まるで北欧の童話世界のように静謐で美しい白銀の絶景に包まれます。マキノ高原へと真っ直ぐ続く全長2.4km・約500本。',
     url: 'https://croud-travel.pages.dev/winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay/',
     siteName: '地域の宿探訪',
@@ -149,7 +149,7 @@ export default function ShigaTakashimaMakinoWinterPage() {
     "a": "白鬚神社は近江最古の大社で、延命長寿や交通安全の神様として新春初詣に多くの参拝者が訪れます。元旦の初日の出は例年7時00分前後で、琵琶湖に浮かぶ朱塗りの大鳥居越しに昇る神々しい朝日は息を呑む絶景です。注意点として、社殿と湖中大鳥居の間を通る国道161号線は交通量が非常に多く大変危険なため、道路の横断は禁止されています。社殿側の境内にある展望台「藍湖白髭台（おうみしらひげだい）」から安全に鳥居を遥拝してください。"
   },
   {
-    "q": "冬の高島で絶対に味わいたい郷土料理「天然鴨鍋」とは？",
+    "q": "冬の高島でぜひ味わいたい郷土料理「天然鴨鍋」とは？",
     "a": "冬の琵琶湖に飛来する野生の真鴨（マガモ）を使った「天然鴨鍋」は、江戸時代から続く冬の滋賀の最高峰の味覚です。飼育された合鴨とは異なり、天然の真鴨は赤身が引き締まり、コク深く甘みのある上質な脂が特徴です。セリや白ネギ、地元高島の発酵調味料や特製出汁で煮込む鴨鍋は、一口食べれば体の芯からポカポカと温まり、深い滋味が五臓六腑に染み渡ります。"
   },
   {
@@ -168,7 +168,7 @@ export default function ShigaTakashimaMakinoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay/"
         },
-        "headline": "【12・1月滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋＆近江牛名宿5選",
+        "headline": "【冬の滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋",
         "description": "冬の奥琵琶湖・高島市は、まるで北欧の童話世界のように静謐で美しい白銀の絶景に包まれます。マキノ高原へと真っ直ぐ続く全長2.4km・約500本の「メタセコイア並木」は、枝に純白の雪の花を咲かせた息を呑むスノーロードへと変貌。「近江の厳島」と称される白鬚神社の湖中大鳥居から昇る新春の初日の出と厳かな初詣、冬の滋賀が誇る究極の郷土鍋「天然鴨鍋」と日本三大和牛「近江牛すき焼き」。奥琵琶湖畔の美景リゾートとおごと温泉の名湯を味わう厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function ShigaTakashimaMakinoWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">高島＆マキノ・白鬚神社！<br className="hidden sm:inline" /> 白銀のメタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋＆近江牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             まるで北欧の森へと迷い込んだかのような幻想的な冬の奥琵琶湖・高島市。全長2.4km・約500本の巨木が雪をまとう「マキノ高原メタセコイア並木」の息を呑む白銀スノーロード。「近江の厳島」白鬚神社の湖中大鳥居から昇る神々しい新春の初日の出と初詣。冬の滋賀が誇る究極の郷土鍋「天然鴨鍋」と日本三大和牛「近江牛すき焼き」、奥琵琶湖畔のリゾートとおごと温泉の名湯に癒やされる至福の冬旅をお届けします。
@@ -260,7 +267,7 @@ export default function ShigaTakashimaMakinoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【12・1月滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋＆近江牛名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay/"} />
+        <ShareButtons title={"【冬の滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋"} url={"https://croud-travel.pages.dev/winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -625,7 +632,17 @@ export default function ShigaTakashimaMakinoWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【12・1月滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋＆近江牛名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay/"} />
+        <ShareButtons title={"【冬の滋賀】高島＆マキノ・白鬚神社！白銀のマキノ高原メタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋"} url={"https://croud-travel.pages.dev/winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shiga-takashima-makino-metasequoia-snow-shirahige-stay" />
 </div>

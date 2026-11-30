@@ -202,6 +202,13 @@ export default function AsoKumamotoCarFreePage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight font-journal-serif text-amber-50">「熊本・阿蘇 車なし観光 1泊2日」<br className="hidden sm:inline" /> 特急あそぼーい！＆産交バスで行くカルデラ大自然旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-amber-100/90 max-w-3xl leading-relaxed">
             「阿蘇は大自然すぎてマイカーやレンタカーがないと無理」と思っていませんか？実は熊本駅から大人気観光特急「あそぼーい！」に乗り、阿蘇駅前から路線バスと火口シャトルを乗り継げば、草千里ヶ浜の絶景・火口の煙・名物あか牛丼まで、運転ストレスゼロで贅沢に満喫できます！
@@ -432,7 +439,7 @@ export default function AsoKumamotoCarFreePage() {
                           {hotel.hotelName}
                         </div>
                       )}
-                      {hotel.hotelMinCharge && hotel.hotelMinCharge > 0 && (
+                      ,{hotel.hotelMinCharge && hotel.hotelMinCharge > 0 && (
                         <span className="absolute bottom-2 right-2 text-[10px] font-black bg-stone-950/90 text-amber-300 px-2 py-0.5 rounded shadow">
                           1名 ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                         </span>
@@ -446,7 +453,7 @@ export default function AsoKumamotoCarFreePage() {
                             🚉 {hotel.nearestStation}駅
                           </span>
                         )}
-                        {hotel.reviewAverage && hotel.reviewAverage > 0 && (
+                        ,{hotel.reviewAverage && hotel.reviewAverage > 0 && (
                           <span className="text-amber-600 font-black">
                             ⭐ {hotel.reviewAverage} ({hotel.reviewCount}件)
                           </span>
@@ -461,7 +468,7 @@ export default function AsoKumamotoCarFreePage() {
                         </p>
                       )}
 
-                      {hotel.access && (
+                      ,{hotel.access && (
                         <p className="text-[10px] text-stone-500">
                           📍 {hotel.access}
                         </p>
@@ -535,6 +542,16 @@ export default function AsoKumamotoCarFreePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"熊本・阿蘇 車なし観光 1泊2日モデルコース：観光特急あそぼーい！＆産交バスで行くカルデラ大自然旅"} url={"https://croud-travel.pages.dev/aso-kumamoto-car-free-trip-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="aso-kumamoto-car-free-trip-guide" />
 </div>

@@ -1,5 +1,5 @@
 ---
-title: "【プラン2】【12月】越後湯沢おすすめ温泉宿10選｜越後湯沢おすすめ10選！温泉と美食プラン"
+title: "【12月】湯沢高原おすすめ温泉宿10選｜雪景色・温泉と冬の味覚プラン"
 url: "https://croud-travel.pages.dev/posts/december-niigata-yuzawa-10selection/"
 hotel_name: "越後湯沢おすすめ温泉宿10選"
 prefecture: "新潟県"
@@ -10,7 +10,7 @@ review_count: 2470
 last_modified: "2026-11-20"
 ---
 
-# 【プラン2】【12月】越後湯沢おすすめ温泉宿10選｜越後湯沢おすすめ10選！温泉と美食プラン
+# 【12月】湯沢高原おすすめ温泉宿10選｜雪景色・温泉と冬の味覚プラン
 
 - **URL**: https://croud-travel.pages.dev/posts/december-niigata-yuzawa-10selection/
 - **宿泊施設・特集名**: 越後湯沢おすすめ温泉宿10選

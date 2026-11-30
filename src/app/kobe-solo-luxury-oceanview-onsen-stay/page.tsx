@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/kobe-solo-luxury-oceanview-onsen-stay/" },
-  title: '神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食！海風に癒やされる大人のおこもり宿 厳選3選',
-  description: '「異国情緒あふれる神戸港の夜景を眺めながら、静かにワインを傾けたい」「上質な天然温泉とスパで心身を極限までリフレッシュしたい」。そんなソロトラベラーへ。270度海に囲まれた天然温泉旅館「神戸みなと温泉 蓮」、全室70㎡以上・ジャグジー付きの最高峰「ホテル ラ・スイート神戸ハーバーランド」、全室バルコニー付きで海に浮かぶような「神戸メリケンパークオリエンタルホテル」を徹底特集。',
+  title: '神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食',
+  description: '「異国情緒あふれる神戸港の夜景を眺めながら、静かにワインを傾けたい」「上質な天然温泉とスパで心身を極限までリフレッシュしたい」。そんなソロトラベラーへ。270度海に囲まれた天然温泉旅館「神戸みなと温泉 蓮」、全室70㎡以上・ジャグジー付きの最高峰「ホテル ラ・スイート神戸ハーバーランド」、全室バルコニー付きで…',
   keywords: '神戸 一人旅 ホテル 高級,神戸 温泉 ホテル 一人,神戸みなと温泉 蓮 宿泊,ホテル ラ・スイート神戸ハーバーランド 一人,神戸港 夜景 ホテル',
   openGraph: {
-    title: '神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食！海風に癒やされる大人のおこもり宿 厳選3選',
-    description: '「異国情緒あふれる神戸港の夜景を眺めながら、静かにワインを傾けたい」「上質な天然温泉とスパで心身を極限までリフレッシュしたい」。そんなソロトラベラーへ。270度海に囲まれた天然温泉旅館「神戸みなと温泉 蓮」、全室70㎡以上・ジャグジー付きの最高峰「ホテル ラ・スイート神戸ハーバーランド」、全室バルコニー付きで海に浮かぶような「神戸メリケンパークオリエンタルホテル」を徹底特集。',
+    title: '神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食',
+    description: '「異国情緒あふれる神戸港の夜景を眺めながら、静かにワインを傾けたい」「上質な天然温泉とスパで心身を極限までリフレッシュしたい」。そんなソロトラベラーへ。270度海に囲まれた天然温泉旅館「神戸みなと温泉 蓮」、全室70㎡以上・ジャグジー付きの最高峰「ホテル ラ・スイート神戸ハーバーランド」、全室バルコニー付きで…',
     url: 'https://croud-travel.pages.dev/kobe-solo-luxury-oceanview-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -24,8 +24,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食！海風に癒やされる大人のおこもり宿 厳選3選',
-    description: '「異国情緒あふれる神戸港の夜景を眺めながら、静かにワインを傾けたい」「上質な天然温泉とスパで心身を極限までリフレッシュしたい」。そんなソロトラベラーへ。270度海に囲まれた天然温泉旅館「神戸みなと温泉 蓮」、全室70㎡以上・ジャグジー付きの最高峰「ホテル ラ・スイート神戸ハーバーランド」、全室バルコニー付きで海に浮かぶような「神戸メリケンパークオリエンタルホテル」を徹底特集。',
+    headline: '神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食',
+    description: '「異国情緒あふれる神戸港の夜景を眺めながら、静かにワインを傾けたい」「上質な天然温泉とスパで心身を極限までリフレッシュしたい」。そんなソロトラベラーへ。270度海に囲まれた天然温泉旅館「神戸みなと温泉 蓮」、全室70㎡以上・ジャグジー付きの最高峰「ホテル ラ・スイート神戸ハーバーランド」、全室バルコニー付きで…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・出張調査班',
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>神戸・オーシャンビュー＆天然温泉ご褒美特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「神戸ひとり旅・港町ご褒美泊」ハーバーランド夜景・地下天然温泉・極上朝食！海風に癒やされる大人のおこもり宿 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           「異国情緒あふれる神戸港の夜景を眺めながら、静かにワインを傾けたい」「上質な天然温泉とスパで心身を極限までリフレッシュしたい」。そんなソロトラベラーへ。270度海に囲まれた天然温泉旅館「神戸みなと温泉 蓮」、全室70㎡以上・ジャグジー付きの最高峰「ホテル ラ・スイート神戸ハーバーランド」、全室バルコニー付きで海に浮かぶような「神戸メリケンパークオリエンタルホテル」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食！海風に癒やされる大人のおこもり宿 厳選3選"} url={"https://croud-travel.pages.dev/kobe-solo-luxury-oceanview-onsen-stay/"} />
+        <ShareButtons title={"神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食"} url={"https://croud-travel.pages.dev/kobe-solo-luxury-oceanview-onsen-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -212,7 +219,7 @@ export default function ArticlePage() {
                   
                   <div className="bg-white p-3.5 rounded-xl border border-stone-200/60 space-y-1">
                     <p className="text-xs font-bold text-amber-950">夜景を眺めながらバブルバスを楽しめる大型ジャグジーバス</p>
-                    <p className="text-xs text-stone-600 leading-relaxed">アロマの香りに包まれて優雅なバスタイム。最高級のバスアメニティとともに贅沢なひとときを過ごせます。</p>
+                    <p className="text-xs text-stone-600 leading-relaxed">アロマの香りに包まれて優雅なバスタイム。極上のバスアメニティとともに贅沢なひとときを過ごせます。</p>
                   </div>
                   
                   <div className="bg-white p-3.5 rounded-xl border border-stone-200/60 space-y-1">
@@ -424,7 +431,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -443,7 +450,7 @@ export default function ArticlePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「淡路島 車なし観光ガイド」 高速バス＆無料シャトルで回る！西海岸カフェ・ニジゲンノモリ・洲本温泉</span>
             </a>
-            <a href="/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/arima-hyoe-koyokaku-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵衛向陽閣・御所坊・月光園鴻朧館</span>
             </a>
@@ -478,7 +485,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食！海風に癒やされる大人のおこもり宿 厳選3選"} url={"https://croud-travel.pages.dev/kobe-solo-luxury-oceanview-onsen-stay/"} />
+        <ShareButtons title={"神戸ひとり旅・港町ご褒美泊：ハーバーランド夜景・地下天然温泉・極上朝食"} url={"https://croud-travel.pages.dev/kobe-solo-luxury-oceanview-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kobe-solo-luxury-oceanview-onsen-stay" />
 </div>

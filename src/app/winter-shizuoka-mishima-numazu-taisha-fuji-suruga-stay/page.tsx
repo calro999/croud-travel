@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選',
-  description: '冬の三島・沼津は、大気が一年で最も澄み渡り、純白の冠雪を抱く富士山と紺碧の駿河湾が圧巻のコントラストを描く至高のシーズン。',
+  title: '【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚',
+  description: '冬の三島・沼津は、大気が一年で最も澄み渡り、純白の冠雪を抱く富士山と紺碧の駿河湾が圧巻のコントラストを描く至高のシーズン。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '三島 ホテル, 沼津 ホテル, 三嶋大社 初詣, 富士山 絶景, 三島スカイウォーク, 沼津港 深海魚, 富士山三島東急ホテル, ドーミーイン三島, ホテル天坊, 11月 12月 1月 静岡 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/"
   },
   openGraph: {
-    title: '【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選',
-    description: '冬の三島・沼津は、大気が一年で最も澄み渡り、純白の冠雪を抱く富士山と紺碧の駿河湾が圧巻のコントラストを描く至高のシーズン。',
+    title: '【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚',
+    description: '冬の三島・沼津は、大気が一年で最も澄み渡り、純白の冠雪を抱く富士山と紺碧の駿河湾が圧巻のコントラストを描く至高のシーズン。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/179020/179020.jpg' , alt: "【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/179020/179020.jpg' , alt: "【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚"}]
   }
 };
 
@@ -150,7 +150,7 @@ export default function ShizuokaMishimaPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選",
+        "headline": "【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚",
         "description": "冬の三島・沼津は、大気が一年で最も澄み渡り、純白の冠雪を抱く富士山と紺碧の駿河湾が圧巻のコントラストを描く至高のシーズン。11月下旬の富士山雪化粧から1月の伊豆国一宮・三嶋大社新春初詣まで、源頼朝旗揚げの勝運パワーが満ち溢れます。日本最長吊橋・三島スカイウォークからの富士パノラマ、沼津港で冬に本番を迎える深海魚（本タカアシガニ・アカザエビ）や寒真鯛、箱根西麓三島野菜を堪能し、富士山展望風呂や中伊豆の名湯で温まる冬旅。楽天APIから最新取得した信頼の厳選宿5選を徹底特集します。",
         "url": 'https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/',
         "publisher": {
@@ -200,7 +200,7 @@ export default function ShizuokaMishimaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選",
+    "headline": "【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚",
     "description": "冬の三島・沼津は、大気が一年で最も澄み渡り、純白の冠雪を抱く富士山と紺碧の駿河湾が圧巻のコントラストを描く至高のシーズン。11月下旬の富士山雪化粧から1月の伊豆国一宮・三嶋大社新春初詣まで、源頼朝旗揚げの勝運パワーが満ち溢れます。日本最長吊橋・三島スカイウォークからの富士パノラマ、沼津港で冬に本番を迎える深海魚（本タカアシガニ・アカザエビ）や寒真鯛、箱根西麓三島野菜を堪能し、富士山展望風呂や中伊豆の名湯で温まる冬旅。楽天APIから最新取得した信頼の厳選宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/",
     "publisher": {
@@ -214,7 +214,7 @@ export default function ShizuokaMishimaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選", "item": "https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚", "item": "https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/" }
     ]
   };
 
@@ -235,6 +235,13 @@ export default function ShizuokaMishimaPage() {
             11月・12月・1月冬の特選旅｜静岡・三島＆沼津・伊豆の国
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！<br className="hidden sm:inline" /> 駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             首都圏から東海道新幹線でわずか45分。冬の三島・沼津は、澄み切った大気の中に純白の雪を被った富士山が鮮やかにそびえ立ち、紺碧の駿河湾と息を呑む絶景のコントラストを描く特別な季節です。源頼朝旗揚げの宮・三嶋大社での新春開運初詣、日本最長大吊橋「三島スカイウォーク」からの白銀富士パノラマ、沼津港で旬を迎える駿河湾の深海魚や寒魚の贅沢グルメ。富士山を望む展望風呂や伊豆長岡の名湯で温まる冬旅へご案内します。
           </p>
@@ -246,7 +253,7 @@ export default function ShizuokaMishimaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/"} />
+        <ShareButtons title={"【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚"} url={"https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -556,7 +563,17 @@ export default function ShizuokaMishimaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚・沼津港寒魚と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/"} />
+        <ShareButtons title={"【冬の三島沼津】冬の三嶋大社新春開運初詣＆富士山スカイウォーク絶景！駿河湾深海魚"} url={"https://croud-travel.pages.dev/winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-mishima-numazu-taisha-fuji-suruga-stay" />
 </div>

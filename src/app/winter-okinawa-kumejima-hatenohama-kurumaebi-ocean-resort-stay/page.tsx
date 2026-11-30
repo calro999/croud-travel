@@ -6,14 +6,14 @@ import Link from 'next/link';
 import { MapPin, Calendar, ExternalLink, HelpCircle, ChevronRight, ShieldCheck, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾートホテル5選',
+  title: '冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾー',
   description: 'エメラルドグリーンの大海原に浮かぶ白砂の天国「はての浜」の冬クルーズ！冬に旬の最盛期を迎える「久米島産極上活車海老」の踊り食いや塩焼き、海洋深層水温浴スパで心身を解きほぐす至高の南国冬リゾート5選。',
   keywords: ['沖縄県冬旅行', '久米島・はての浜', '冬温泉', '2026', '2027', '雪景色', '冬の味覚', '楽天トラベル', 'ふるさと納税'],
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-okinawa-kumejima-hatenohama-kurumaebi-ocean-resort-stay/',
   },
   openGraph: {
-    title: '冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾートホテル5選',
+    title: '冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾー',
     description: 'エメラルドグリーンの大海原に浮かぶ白砂の天国「はての浜」の冬クルーズ！冬に旬の最盛期を迎える「久米島産極上活車海老」の踊り食いや塩焼き、海洋深層水温浴スパで心身を解きほぐす至高の南国冬リゾート5選。',
     url: 'https://croud-travel.pages.dev/winter-okinawa-kumejima-hatenohama-kurumaebi-ocean-resort-stay/',
     siteName: '旅宿クラウド',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 export default function WinterFeaturePage() {
-  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "冬でも「はての浜」へのツアーは催行されていますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、冬期も毎日ツアー船が運航されています（泊フィッシャリーナ発）。冬は北風の影響で海況が荒れる日もありますが、天候が穏やかな日は夏以上の驚異的な透明度を誇るエメラルドグリーンの絶景に出会えます。防風ジャケットを着用して参加するのがおすすめです。"}}, {"@type": "Question", "name": "久米島名物の「車海老」はどこで食べられますか？", "acceptedAnswer": {"@type": "Answer", "text": "久米島島内の多くの居酒屋やホテル内レストラン、車海老養殖場直営の食事処で堪能できます。特に11月から1月は活車海老の出荷最盛期のため、刺身（踊り食い）、塩焼き、天ぷら、車海老ドッグなど多彩な料理を味わえます。島内の人気店は予約が必須です。"}}, {"@type": "Question", "name": "冬の久米島で海に入ることはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "ウェットスーツを着用すれば、冬でもシュノーケリングやダイビングが十分に楽しめます。冬の久米島近海はプランクトンが少なく透明度が30mを超える日も多く、マンタやウミガメとの遭遇率も高まります。海水浴ではなく温浴を楽しみたい方は、海洋深層水を利用したホテルの大浴場やスパが最適です。"}}]};
+  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Q. 冬でも「はての浜」へのツアーは催行されていますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、冬期も毎日ツアー船が運航されています（泊フィッシャリーナ発）。冬は北風の影響で海況が荒れる日もありますが、天候が穏やかな日は夏以上の驚異的な透明度を誇るエメラルドグリーンの絶景に出会えます。防風ジャケットを着用して参加するのがおすすめです。"}}, {"@type": "Question", "name": "Q. 久米島名物の「車海老」はどこで食べられますか？", "acceptedAnswer": {"@type": "Answer", "text": "久米島島内の多くの居酒屋やホテル内レストラン、車海老養殖場直営の食事処で堪能できます。特に11月から1月は活車海老の出荷最盛期のため、刺身（踊り食い）、塩焼き、天ぷら、車海老ドッグなど多彩な料理を味わえます。島内の人気店は予約が必須です。"}}, {"@type": "Question", "name": "Q. 冬の久米島で海に入ることはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "ウェットスーツを着用すれば、冬でもシュノーケリングやダイビングが十分に楽しめます。冬の久米島近海はプランクトンが少なく透明度が30mを超える日も多く、マンタやウミガメとの遭遇率も高まります。海水浴ではなく温浴を楽しみたい方は、海洋深層水を利用したホテルの大浴場やスパが最適です。"}}]};
   const breadcrumbJsonLd = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev"}, {"@type": "ListItem", "position": 2, "name": "沖縄県の観光・温泉宿", "item": "https://croud-travel.pages.dev/prefectures/okinawa"}, {"@type": "ListItem", "position": 3, "name": "【冬の静寂はての浜と日本一の車海老三昧】2026-2027年冬の久米島！海洋深層水スパと絶景リゾートホテル5選", "item": "https://croud-travel.pages.dev/winter-okinawa-kumejima-hatenohama-kurumaebi-ocean-resort-stay/"}]};
 
   return (
@@ -65,6 +65,13 @@ export default function WinterFeaturePage() {
               <span>2026-2027年 冬季限定・厳選名宿特集</span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-balance">「冬の静寂はての浜と日本一の車海老三昧」2026-2027年冬の久米島！海洋深層水スパと絶景リゾートホテル5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-2xl mx-auto text-xs sm:text-sm text-stone-300 leading-relaxed text-pretty">
               沖縄本島から西へ約100km、飛行機でわずか30分で辿り着ける離島・久米島（くめじま）。夏の賑わいが落ち着いた11月から1月、この島は冬の平均気温が18〜21度と春のように過ごしやすく、大人が静かにリフレッシュするための隠れ家リゾートへと姿を変えます。冬の久米島を訪れる最大の特権は、一年で最も海の透明度が高まる季節に「はての浜」を訪れられること。エメラルドグリーンに輝く広大な海原に、純白の砂州だけが360度広がる光景はまさに息を呑む奇跡の美しさです。さらに久米島は、全国一の養殖生産量を誇る「車海老の島」。11月から1月はまさに活車海老の旬のピークであり、ピチピチと跳ねる踊り食いや香ばしい塩焼きは悶絶ものの旨さ。水深612mから汲み上げる清らかな海洋深層水スパで癒やされる、極上の南国冬旅をご案内します。
             </p>
@@ -81,7 +88,7 @@ export default function WinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾートホテル5選"} url={"https://croud-travel.pages.dev/winter-okinawa-kumejima-hatenohama-kurumaebi-ocean-resort-stay/"} />
+        <ShareButtons title={"冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾー"} url={"https://croud-travel.pages.dev/winter-okinawa-kumejima-hatenohama-kurumaebi-ocean-resort-stay/"} />
       </div>
 
         {/* 魅力・おすすめ理由 */}
@@ -174,7 +181,7 @@ export default function WinterFeaturePage() {
                   </div>
 
                   <p className="mt-3 text-xs sm:text-sm text-stone-600 leading-relaxed">
-                    久米島屈指の夕日名所「シンリ浜」の波打ち際に佇む最高級リゾートホテル。全室がオーシャンビューで設計され、プライベートバルコニーからは東シナ海の青い水平線と、夕暮れ時に空と海が茜色に染まりゆく圧倒的なサンセットを堪能できます。大浴場には久米島沖の海洋深層水をブレンドしたお湯が注がれ、ミネラルたっぷりの湯が身体を芯から解きほぐします。レストランでは、久米島特産の活車海老や久米島赤鶏、沖縄県産黒毛和牛を贅沢に使ったフレンチ会席が供され、南国の夜をラグジュアリーに彩ります。
+                    久米島屈指の夕日名所「シンリ浜」の波打ち際に佇む極上リゾートホテル。全室がオーシャンビューで設計され、プライベートバルコニーからは東シナ海の青い水平線と、夕暮れ時に空と海が茜色に染まりゆく圧倒的なサンセットを堪能できます。大浴場には久米島沖の海洋深層水をブレンドしたお湯が注がれ、ミネラルたっぷりの湯が身体を芯から解きほぐします。レストランでは、久米島特産の活車海老や久米島赤鶏、沖縄県産黒毛和牛を贅沢に使ったフレンチ会席が供され、南国の夜をラグジュアリーに彩ります。
                   </p>
 
                   <ul className="mt-3 space-y-1 text-xs text-stone-600">
@@ -549,7 +556,7 @@ export default function WinterFeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾートホテル5選"} url={"https://croud-travel.pages.dev/winter-okinawa-kumejima-hatenohama-kurumaebi-ocean-resort-stay/"} />
+        <ShareButtons title={"冬の静寂はての浜と日本一の車海老三昧：2026-2027年冬の久米島！海洋深層水スパと絶景リゾー"} url={"https://croud-travel.pages.dev/winter-okinawa-kumejima-hatenohama-kurumaebi-ocean-resort-stay/"} />
       </div>
       </main>
     </>

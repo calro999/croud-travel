@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: '日本三古湯・白砂青松の白良浜が美しい和歌山県南紀白浜温泉を楽天ふるさと納税でお得に満喫！全室スイートの夢の城「ホテル川久」、白良浜徒歩1分・二つの自家源泉を持つ「紀州・白浜温泉 むさし」、オーシャンビュー展望露天風呂の「白良荘グランドホテル」を徹底比較。白浜町トラベルクーポン活用術を網羅。',
   keywords: '南紀白浜温泉 ふるさと納税,ホテル川久 クーポン ふるさと納税,白浜温泉 むさし 宿泊,白良荘グランドホテル ふるさと納税,白浜町 ふるさと納税 旅行',
   alternates: {
-    canonical: "https://croud-travel.pages.dev/furusato-tax-shirahama-ocean-resort-luxury-stay/",
+    canonical: "https://croud-travel.pages.dev/furusato-tax-shirahama-onsen-ocean-adventure-stay/",
   },
   openGraph: {
     title: "南紀白浜温泉をふるさと納税でお得に旅する！白良浜オーシャンビュー＆名門リゾート特集",
@@ -50,7 +50,7 @@ export default function FurusatoArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「白浜温泉 ホテル川久」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「白浜温泉 ホテル川久」へは、JR白浜駅から車で約10分※無料送迎バス運行／南紀白浜空港から車で約10分／大阪から車で阪和道南紀田辺IC経由で約2時間。最寄りの白浜駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「白浜温泉 ホテル川久」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「白浜温泉 ホテル川久」は『紀州の食材をふんだんに使った 王様のビュッフェ 開宴！オーシャンビュースイートの宮殿リゾー。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「白浜温泉 ホテル川久」と「紀州・白浜温泉 むさし」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「白浜温泉 ホテル川久」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「白浜温泉 ホテル川久」へは、JR白浜駅から車で約10分※無料送迎バス運行／南紀白浜空港から車で約10分／大阪から車で阪和道南紀田辺IC経由で約2時間。最寄りの白浜駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「白浜温泉 ホテル川久」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「白浜温泉 ホテル川久」は『紀州の食材をふんだんに使った 王様のビュッフェ 開宴！オーシャンビュースイートの宮殿リゾートへ！ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「白浜温泉 ホテル川久」と「紀州・白浜温泉 むさし」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -77,6 +77,13 @@ export default function FurusatoArticlePage() {
           <span>和歌山県白浜町 ふるさと納税・名湯宿特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">南紀白浜温泉をふるさと納税でお得に旅する！白良浜オーシャンビュー＆名門リゾート特集！アドベンチャーワールド観光宿ガイド｜ホテル川久・むさし・白良荘グランドホテル</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
           日本三古湯・白砂青松の白良浜が美しい和歌山県南紀白浜温泉を楽天ふるさと納税でお得に満喫！全室スイートの夢の城「ホテル川久」、白良浜徒歩1分・二つの自家源泉を持つ「紀州・白浜温泉 むさし」、オーシャンビュー展望露天風呂の「白良荘グランドホテル」を徹底比較。白浜町トラベルクーポン活用術を網羅。
         </p>
@@ -615,6 +622,16 @@ export default function FurusatoArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"南紀白浜温泉をふるさと納税でお得に旅する！白良浜オーシャンビュー＆名門リゾート特集"} url={"https://croud-travel.pages.dev/furusato-tax-shirahama-onsen-ocean-adventure-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 南紀白浜温泉をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-shirahama-onsen-ocean-adventure-stay" />
 </div>

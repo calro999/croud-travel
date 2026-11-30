@@ -68,46 +68,8 @@ export default function GinzanWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamagata-ginzan-onsen-snow-taisho-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "銀山温泉の初雪と積雪の時期はいつ頃ですか？11月や12月の雪景色はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "銀山温泉では例年11月中旬から下旬にかけて初雪が観測されます。本格的に木造建築の屋根や道路に雪が積もり、白銀の絶景が広がるのは12月上旬から中旬以降です。12月下旬になると積雪が1メートル前後に達することもあり、水墨画のような完璧な雪景色とガス灯のコントラストが楽しめます。11月中旬〜下旬は晩秋の落ち葉と粉雪が混ざり合う風情ある情景に出会えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の銀山温泉へのアクセス方法と雪道運転の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の銀山温泉周辺は豪雪地帯のため、自家用車やレンタカーでの通行にはスタッドレスタイヤの装着が絶対必須です。道路凍結や吹雪によるホワイトアウトも頻発するため、冬期はJR奥羽本線（山形新幹線）大石田駅から路線バス「銀山はながさ号」を利用するか、各宿泊旅館の無料送迎バス（事前予約制）を利用するのが最も安全で確実です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬期に銀山温泉に宿泊する最大のメリットは何ですか？日帰り観光との違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "銀山温泉では混雑緩和のため、冬期の夕方以降に日帰り観光客の入場規制やシャトルバス運行制限が実施される場合があります。温泉街の旅館に宿泊していれば、日帰り客が去った後の静寂な夜のガス灯景観や、翌朝の誰もいない白銀の街並みを心ゆくまで独占して散策・撮影できるという圧倒的な特権があります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名物グルメ「尾花沢牛（雪降り和牛尾花沢）」とはどのようなお肉ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "尾花沢牛は山形県尾花沢市の厳しい冬の寒暖差を乗り越えて育つ最高級黒毛和牛です。特に冬の寒さに耐えるために身にまとう極上の霜降りは「粉雪のようなサシ」と称され、融点が低いため口に含んだ瞬間に甘みと旨味がジュワッと広がります。すき焼き、しゃぶしゃぶ、ステーキなど、宿ごとのこだわりの調理法で供されます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-yamagata-ginzan-onsen-snow-taisho-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function GinzanWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月銀山温泉の初雪と大正浪漫】<br className="hidden sm:inline" />
             白銀の温泉街に灯るガス灯と尾花沢牛会席・極上雪見宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             しんしんと降り積もる初雪が、銀山川沿いの木造三層四層の旅館群を白く染め上げる。黄昏の藍色の空に灯るオレンジ色のガス灯、湯けむり立ち上る雪見露天、そしてとろける極上の尾花沢牛に酔いしれる至高の冬宵へ。
           </p>
@@ -346,7 +315,7 @@ export default function GinzanWinterPage() {
               <div className="w-12 h-12 rounded-xl bg-rose-100 text-rose-800 flex items-center justify-center font-bold text-lg">
                 02
               </div>
-              <h3 className="text-lg font-bold text-stone-900">最高級ブランド「尾花沢牛」の会席</h3>
+              <h3 className="text-lg font-bold text-stone-900">極上ブランド「尾花沢牛」の会席</h3>
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
                 寒暖差が生む極上のサシ「雪降り和牛尾花沢」。口に入れた瞬間に溶け出す甘い脂と深いコクを、すき焼きやしゃぶしゃぶで心ゆくまで堪能。
               </p>
@@ -757,7 +726,7 @@ export default function GinzanWinterPage() {
           {/* 関連特集リンクカード */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             <Link 
-              href="/winter-zao-snow-monster-ice-tree-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="p-4 rounded-2xl bg-stone-50 hover:bg-amber-50/60 border border-stone-200 hover:border-amber-300 transition-all space-y-1.5 group"
             >
               <span className="text-[11px] font-bold text-sky-800 bg-sky-100/80 px-2 py-0.5 rounded">山形冬特集</span>
@@ -804,6 +773,16 @@ export default function GinzanWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月銀山温泉の初雪と大正浪漫】白銀の温泉街に灯るガス灯と尾花沢牛会席・極上雪見宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-ginzan-onsen-snow-taisho-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-ginzan-onsen-snow-taisho-stay" />
 </div>

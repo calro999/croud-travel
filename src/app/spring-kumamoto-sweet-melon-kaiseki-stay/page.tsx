@@ -7,11 +7,11 @@ import { Star, MapPin, Sparkles, CheckCircle2, ChevronRight, Award, ExternalLink
 
 export const metadata: Metadata = {
   title: '糖度際立つ春メロン！肥後グリーン会席＆阿蘇カルデラ大パノラマ温泉宿5選',
-  description: '2026年最新！果汁あふれる熊本特産「肥後グリーンメロン」デザート＆赤牛溶岩焼き会席！阿蘇五岳や雲海を一望する絶景露天風呂付き名宿5選。',
+  description: '2026年最新！果汁あふれる熊本特産「肥後グリーンメロン」デザート＆赤牛溶岩焼き会席！阿蘇五岳や雲海を一望する絶景露天風呂付き名宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: ["2026年", "日本全国", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
     title: '糖度際立つ春メロン！肥後グリーン会席＆阿蘇カルデラ大パノラマ温泉宿5選',
-    description: '2026年最新！果汁あふれる熊本特産「肥後グリーンメロン」デザート＆赤牛溶岩焼き会席！阿蘇五岳や雲海を一望する絶景露天風呂付き名宿5選。',
+    description: '2026年最新！果汁あふれる熊本特産「肥後グリーンメロン」デザート＆赤牛溶岩焼き会席！阿蘇五岳や雲海を一望する絶景露天風呂付き名宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/spring-kumamoto-sweet-melon-kaiseki-stay/',
   },
@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 熊本特産肥後グリーン×阿蘇カルデラ絶景露天
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「糖度際立つ春メロン（肥後グリーン会席＆阿蘇カルデラ大パノラマ温泉宿5選）」糖度際立つ春メロン！肥後グリーン会席＆阿蘇カルデラ大パノラマ温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             ジューシーで強い甘みが口いっぱいに広がる熊本県産ブランドメロン「肥後グリーン」。名物あか牛の溶岩焼きステーキ会席とともに堪能し、阿蘇の大カルデラや雄大な外輪山を一望するパノラマ露天風呂に癒やされる火の国ステイ。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「阿蘇内牧温泉 御料理旅館 親和苑」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「阿蘇内牧温泉 御料理旅館 親和苑」へは、肥後豊肥線 阿蘇駅より車で１５分程／肥後豊肥線 内牧駅より車で１５分程。最寄りの阿蘇駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「阿蘇内牧温泉 御料理旅館 親和苑」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「阿蘇内牧温泉 御料理旅館 親和苑」は『料理長が贈る美味しい芸術！源泉掛け流し 露天風呂（男女別）／貸切家族風呂／離れ露天風呂付。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「阿蘇内牧温泉 御料理旅館 親和苑」と「阿蘇 梅園 ＳＰＡ ＲＥＳＯＲＴ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「阿蘇内牧温泉 御料理旅館 親和苑」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「阿蘇内牧温泉 御料理旅館 親和苑」へは、肥後豊肥線 阿蘇駅より車で１５分程／肥後豊肥線 内牧駅より車で１５分程。最寄りの阿蘇駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「阿蘇内牧温泉 御料理旅館 親和苑」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「阿蘇内牧温泉 御料理旅館 親和苑」は『料理長が贈る美味しい芸術！【源泉掛け流し】露天風呂（男女別）／貸切家族風呂／離れ露天風呂付客室あり。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「阿蘇内牧温泉 御料理旅館 親和苑」と「阿蘇 梅園 ＳＰＡ ＲＥＳＯＲＴ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -870,6 +877,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"糖度際立つ春メロン！肥後グリーン会席＆阿蘇カルデラ大パノラマ温泉宿5選"} url={"https://croud-travel.pages.dev/spring-kumamoto-sweet-melon-kaiseki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 糖度際立つ春メロンの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="spring-kumamoto-sweet-melon-kaiseki-stay" />
 </div>

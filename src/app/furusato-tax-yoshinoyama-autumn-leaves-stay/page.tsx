@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】世界遺産・吉野山の秋色グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和牛会席｜ふるさと納税で泊まれる名宿ガイド',
+  title: '【12/31締切】世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和',
   description: '10月下旬〜11月下旬にかけて山裾から山頂へと色づく吉野山。桜の名所が冬の温泉情緒の海と化す秋の幽玄な景色と、吉野の秘湯・大和牛・吉野葛料理をふるさと納税で楽しむ贅沢ステイ。',
   keywords: ["世界遺産", "大和牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yoshinoyama-autumn-leaves-stay/",
   },
   openGraph: {
-    title: '【12/31締切】世界遺産・吉野山の秋色グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和牛会席｜ふるさと納税で泊まれる名宿ガイド',
+    title: '【12/31締切】世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和',
     description: '10月下旬〜11月下旬にかけて山裾から山頂へと色づく吉野山。桜の名所が冬の温泉情緒の海と化す秋の幽玄な景色と、吉野の秘湯・大和牛・吉野葛料理をふるさと納税で楽しむ贅沢ステイ。',
     url: 'https://croud-travel.pages.dev/furusato-tax-yoshinoyama-autumn-leaves-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "吉野・吉野山・洞川の冬の温泉と観光時期はいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月下旬〜11月下旬の標高差が織りなすロングラン冬の温泉情緒と歴史ある奥吉野の名湯が見頃となります。標高差がある地域では高所から山麓へと約1ヶ月にわたり美しいグラデーションを楽しめます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ふるさと納税の楽天トラベルクーポンはどのように利用できますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "寄付完了後、最短翌日〜数日以内に楽天トラベルの会員アカウントに宿泊クーポンが付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊代金割引が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "10月〜11月の吉野・吉野山・洞川旅行における服装や持ち物の注意点は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "秋の吉野・吉野山・洞川は日中と朝晩の寒暖差が非常に大きくなります。日中は長袖シャツや軽いジャケットで快適ですが、早朝・夜間や散策時は厚手のフリース、ダウンジャケット、手袋などの防寒着を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "吉野・吉野山・洞川の冬の温泉と観光時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年10月下旬〜11月下旬の標高差が織りなすロングラン冬の温泉情緒と歴史ある奥吉野の名湯が見頃となります。標高の高い山頂付近から徐々に色づきが始まり、山麓の温泉街へと冬の温泉情緒前線が降りてくるため、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "秋の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の吉野・吉野山・洞川は朝晩の冷え込みが厳しくなります。脱ぎ着しやすいフリースや厚手のジャケット、歩きやすいスニーカーやトレッキングシューズの着用をおすすめします。"}}]
   };
 
 
@@ -103,6 +78,13 @@ export default function Page() {
             </span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】世界遺産・吉野山の秋色グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             下千本から奥千本へ、山肌を黄金と朱に染め上げる錦秋の吉野山。静寂の隠れ宿で味わう大和牛と吉野の伝統。
           </p>
@@ -456,7 +438,7 @@ export default function Page() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -518,7 +500,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -571,6 +553,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-yoshinoyama-autumn-leaves-stay" />
 </div>
   );

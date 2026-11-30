@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色・冬の日本海名物「寒鱈どんがら汁」＆名湯5選',
-  description: '白銀の静寂に包まれる国宝羽黒山五重塔と出羽三山神社三神合祭殿での厳かな雪の初詣。酒田の象徴・山居倉庫の雪化粧ケヤキ並木や。',
+  title: '【冬の山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色',
+  description: '白銀の静寂に包まれる国宝羽黒山五重塔と出羽三山神社三神合祭殿での厳かな雪の初詣。酒田の象徴・山居倉庫の雪化粧ケヤキ並木や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '出羽三山 初詣, 羽黒山 五重塔 冬, 寒鱈どんがら汁, 湯野浜温泉 宿, 酒田 山居倉庫 雪景色, 鶴岡 旅館, 萬国屋, 九兵衛旅館, 庄内牛, 11月 12月 1月 山形 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay/"
   },
   openGraph: {
-    title: '【11・12・1月山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色・冬の日本海名物「寒鱈どんがら汁」＆名湯5選',
-    description: '白銀の静寂に包まれる国宝羽黒山五重塔と出羽三山神社三神合祭殿での厳かな雪の初詣。酒田の象徴・山居倉庫の雪化粧ケヤキ並木や。',
+    title: '【冬の山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色',
+    description: '白銀の静寂に包まれる国宝羽黒山五重塔と出羽三山神社三神合祭殿での厳かな雪の初詣。酒田の象徴・山居倉庫の雪化粧ケヤキ並木や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -50,12 +50,12 @@ export default function YamagataSakataTsuruokaPage() {
               access: "ＪＲ　鶴岡駅より車で２5分、定期バスで４０分／庄内空港より車で１０分",
               special: "水平線に沈む絶景の夕陽を全てのお部屋から。 庄内の豊かな海の幸、山の幸を生かした極上の美食宿。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F56286%2F56286.html",
-              story: "創業文化十年（1813年）、二百年以上の長きにわたり文人墨客や皇族を迎えてきた湯野浜温泉随一の老舗迎賓館「ＫＡＭＥＹＡ ＨＯＴＥＬ（旧・亀や）」。日本海の白砂青松が広がる海岸線に建ち、冬の凛とした空気の中、全室から雄大な日本海の白波と水平線を一望できます。宿の象徴である大浴場と露天風呂には、海辺から湧く美肌の塩化物泉がこんこんと注がれ、湯船に身を沈めながら冬の日本海の荒波が織りなすドラマチックな夕景を眺める時間は格別の贅沢。料理はユネスコ食文化創造都市鶴岡の誇りを凝縮した創作和食会席で、冬の庄内浜で水揚げされる寒鱈を白子や肝とともに仕立てた逸品や、庄内豚、最高級庄内牛の陶板焼きなど、伝統と革新が美しく融合した至福の美食体験を約束します。",
+              story: "創業文化十年（1813年）、二百年以上の長きにわたり文人墨客や皇族を迎えてきた湯野浜温泉随一の老舗迎賓館「ＫＡＭＥＹＡ ＨＯＴＥＬ（旧・亀や）」。日本海の白砂青松が広がる海岸線に建ち、冬の凛とした空気の中、全室から雄大な日本海の白波と水平線を一望できます。宿の象徴である大浴場と露天風呂には、海辺から湧く美肌の塩化物泉がこんこんと注がれ、湯船に身を沈めながら冬の日本海の荒波が織りなすドラマチックな夕景を眺める時間は格別の贅沢。料理はユネスコ食文化創造都市鶴岡の誇りを凝縮した創作和食会席で、冬の庄内浜で水揚げされる寒鱈を白子や肝とともに仕立てた逸品や、庄内豚、極上庄内牛の陶板焼きなど、伝統と革新が美しく融合した至福の美食体験を約束します。",
               roomTip: "オーシャンビュープレミアム客室。床から天井まで広がるワイドな窓越しに冬の日本海の躍動を眺め、シモンズ社製特注ベッドで深い眠りに浸れます。",
               gourmetTip: "「庄内冬の美味極み会席」。冬旬の寒鱈料理と厳選庄内牛のステーキ、鶴岡の在来冬野菜を取り入れた料理長渾身の特選コース。",
               highlights: [
                 "創業二百年の老舗迎賓館・全室オーシャンビューと日本海の夕景露天",
-                "ユネスコ食文化創造都市の技・寒鱈白子料理と最高級庄内牛ステーキ",
+                "ユネスコ食文化創造都市の技・寒鱈白子料理と極上庄内牛ステーキ",
                 "開湯千年の名湯塩化物泉・羽黒山初詣や加茂水族館へのアクセス拠点"
               ]
             },
@@ -170,7 +170,7 @@ export default function YamagataSakataTsuruokaPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay/"
         },
-        "headline": "【11・12・1月山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色・冬の日本海名物「寒鱈どんがら汁」＆名湯5選",
+        "headline": "【冬の山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色",
         "description": "白銀の静寂に包まれる国宝羽黒山五重塔と出羽三山神社三神合祭殿での厳かな雪の初詣。酒田の象徴・山居倉庫の雪化粧ケヤキ並木や、荒海日本海が育む冬の至宝「寒鱈どんがら汁」の濃厚な旨味。ユネスコ食文化創造都市・鶴岡の伝統郷土料理と庄内牛、日本海を望む湯野浜温泉や名湯湯田川・温海温泉の雪見露天に癒やされる厳選宿5選を徹底特集します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/56286/56286.jpg",
         "datePublished": "2026-10-25T21:00:00+09:00",
@@ -254,6 +254,13 @@ export default function YamagataSakataTsuruokaPage() {
             11月〜1月限定・庄内の冬の神域＆極上味覚特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight md:leading-snug text-balance">「11・12・1月山形」酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色・冬の日本海名物「寒鱈どんがら汁」＆名湯5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-xs sm:text-sm md:text-base leading-relaxed max-w-3xl mx-auto font-medium">
             白銀の静寂に佇む国宝羽黒山五重塔と出羽三山神社の雪の初詣。酒田・山居倉庫の雪化粧ケヤキ並木と、冬の日本海の王者「寒鱈」を白子・肝ごと豪快に味わう熱々どんがら汁。湯野浜・湯田川・温海温泉の極上雪見露天へご案内します。
           </p>
@@ -266,7 +273,7 @@ export default function YamagataSakataTsuruokaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色・冬の日本海名物「寒鱈どんがら汁」＆名湯5選"} url={"https://croud-travel.pages.dev/winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay/"} />
+        <ShareButtons title={"【冬の山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色"} url={"https://croud-travel.pages.dev/winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -283,7 +290,7 @@ export default function YamagataSakataTsuruokaPage() {
               山形県北西部に位置する庄内平野（酒田市・鶴岡市）。霊峰・出羽三山と鳥海山に抱かれ、西側を日本海の荒波に洗われるこの地域は、冬になると別世界のような神聖な静寂と豊かな食の喜びに満たされます。その象徴が出羽三山の主峰・羽黒山です。ミシュラン・グリーンガイド・ジャポンで三ツ星を獲得した杉並木の参道は、冬になると純白の雪に包まれ、杉木立の間に佇む国宝「羽黒山五重塔」は息を呑むような厳かさを放ちます。山頂の三神合祭殿で行われる新年の初詣は、修験道の聖地ならではの澄み切った霊気に満ち、一年の再生と開運を願う人々の信仰を集めています。
             </p>
             <p>
-              そして、冬の庄内を訪れたなら絶対に味わうべき究極の郷土料理が、12月から1月にかけて最盛期を迎える「寒鱈どんがら汁」です。産卵のために荒波の日本海を回遊する丸々と太った真鱈（寒鱈）は、身の引き締まりはもちろん、濃厚な肝（アブラ）とクリーミーな白子（アブラタラ）が格別。頭や骨、皮に至るまで豪快にぶつ切りにし、丸ごと味噌仕立てで煮込んだどんがら汁は、濃厚なコクと磯の香りが身体の芯まで染み渡り、冬の寒さを一瞬で忘れさせてくれます。
+              そして、冬の庄内を訪れたならぜひ味わうべき究極の郷土料理が、12月から1月にかけて最盛期を迎える「寒鱈どんがら汁」です。産卵のために荒波の日本海を回遊する丸々と太った真鱈（寒鱈）は、身の引き締まりはもちろん、濃厚な肝（アブラ）とクリーミーな白子（アブラタラ）が格別。頭や骨、皮に至るまで豪快にぶつ切りにし、丸ごと味噌仕立てで煮込んだどんがら汁は、濃厚なコクと磯の香りが身体の芯まで染み渡り、冬の寒さを一瞬で忘れさせてくれます。
             </p>
             <p>
               港町・酒田では、明治の米蔵である「山居倉庫」のケヤキ並木が雪化粧し、水墨画のような情緒を醸し出します。宿泊拠点には、日本海の荒波と夕陽を望む開湯千年の「湯野浜温泉」、竹林の静寂と毎分1,000リットルの自噴泉を誇る「湯田川温泉」、渓流沿いの風格ある「温海温泉」など名湯が揃い、雪見露天風呂と庄内の銘酒「初孫」「楯野川」を楽しむ贅沢な夜が待っています。
@@ -388,7 +395,7 @@ export default function YamagataSakataTsuruokaPage() {
         <section className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200 shadow-sm space-y-6">
           <div className="border-l-4 border-sky-600 pl-4">
             <span className="text-xs font-bold text-sky-700 tracking-wider uppercase">Local Food & Culture</span>
-            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の庄内で絶対に味わうべき三大味覚：寒鱈どんがら汁・庄内牛・酒田ラーメン</h2>
+            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の庄内でぜひ味わうべき三大味覚：寒鱈どんがら汁・庄内牛・酒田ラーメン</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-stone-700">
@@ -508,10 +515,10 @@ export default function YamagataSakataTsuruokaPage() {
         <section className="bg-stone-100 rounded-3xl p-6 md:p-8 space-y-4">
           <h3 className="text-sm font-bold text-stone-900 uppercase tracking-wider">あわせて読みたい！東北の冬景色＆温泉特集</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-xs">
-            <Link href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/" className="p-3 bg-white rounded-xl hover:text-sky-700 shadow-xs transition">
+            <Link href="/posts/zao-onsen-yamagata-ranking-hotels-guide/" className="p-3 bg-white rounded-xl hover:text-sky-700 shadow-xs transition">
               ❄️ 蔵王温泉＆スノーモンスター樹氷・米沢牛名宿
             </Link>
-            <Link href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/" className="p-3 bg-white rounded-xl hover:text-sky-700 shadow-xs transition">
+            <Link href="/posts/ginzan-onsen-obanazawa-hotels-guide/" className="p-3 bg-white rounded-xl hover:text-sky-700 shadow-xs transition">
               🏮 銀山温泉！大正ロマンの雪景色とガス灯・山形牛
             </Link>
             <Link href="/winter-akita-yokote-kamakura-oyasukyo-shigakko-inaniwa-stay/" className="p-3 bg-white rounded-xl hover:text-sky-700 shadow-xs transition">
@@ -529,7 +536,17 @@ export default function YamagataSakataTsuruokaPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色・冬の日本海名物「寒鱈どんがら汁」＆名湯5選"} url={"https://croud-travel.pages.dev/winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay/"} />
+        <ShareButtons title={"【冬の山形】酒田＆鶴岡・羽黒山！出羽三山神社の雪の初詣と山居倉庫雪景色"} url={"https://croud-travel.pages.dev/winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-sakata-tsuruoka-hagurosan-kandara-stay" />
 </div>

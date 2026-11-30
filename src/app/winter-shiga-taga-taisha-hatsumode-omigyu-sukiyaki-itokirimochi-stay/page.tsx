@@ -165,37 +165,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "多賀大社の初詣の混雑を避けるためのおすすめ時間帯は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "大晦日23:00から元旦未明、および三が日の日中（10:30〜15:30）は境内参道や周辺道路が大変混雑します。ゆったりと参拝したい場合は、早朝（朝7:00〜8:30）または夕方（16:30以降）のお参りが狙い目です。また、1月4日以降の平日であれば混雑も落ち着き、厳かな神域の空気を心ゆくまで味わうことができます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "名物「糸切餅」の特徴とどこで買えるか教えてください。",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "糸切餅は、米粉で作ったきめ細かく柔らかい白餅に赤と青の3本のラインを引き、中に甘さ控えめの漉し餡を包んで、刃物を使わずに弓の弦（現在は専用の糸）で一口大に切り分ける伝統和菓子です。多賀大社の門前町にある「多賀や」や「莚寿堂本舗」でできたてが販売されており、お土産はもちろん、その場で温かいお茶とともに味わうことができます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "冬の近江牛を最も美味しく堪能できるおすすめの食べ方は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "冬の近江牛は、脂の融点が低いため「すき焼き」や「しゃぶしゃぶ」で味わうのが最も旨味を引き出せます。熱を通すことで肉の甘みと芳醇な香りが広がり、とろけるような柔らかさを実感できます。彦根城下町の老舗精肉店直営レストランや温泉旅館で提供される本格すき焼き会席がおすすめです。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -233,6 +203,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「近江国第一の古社・多賀大社新春初詣と名物糸切餅」2026-2027年冬の滋賀・多賀＆彦根！冬の極上近江牛すき焼きと美肌天然温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               「お伊勢参らばお多賀へ参れ」と称えられる近江国随一の古社「多賀大社」新春初詣！延命長寿のお多賀杓子と名物糸切餅、国宝彦根城の冬景色。冬の極上霜降り「近江牛すき焼き」や鴨鍋、湖東の豊かな天然温泉で身体の芯から温まる冬の厳選名宿5選。
@@ -256,7 +233,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>
@@ -433,7 +410,7 @@ export default function Page() {
                   </div>
                   <div className="w-full space-y-3">
                     <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                      彦根の琵琶湖岸に広がる、愛犬とともに最高峰のステイを楽しめるハイエンドリゾートホテル。すべての客室から遮るもののない広大なマザーレイク琵琶湖の絶景が広がり、冬の澄んだ湖面の輝きに心が洗われます。愛犬同伴はもちろん、一般の旅行客にとっても極上のサービスと空間を提供。夕食には地元滋賀の最高級近江牛や契約農家の朝採れ野菜を使った目にも鮮やかな創作和会席が並び、心温まる至福の夜を約束します。
+                      彦根の琵琶湖岸に広がる、愛犬とともに最高峰のステイを楽しめるハイエンドリゾートホテル。すべての客室から遮るもののない広大なマザーレイク琵琶湖の絶景が広がり、冬の澄んだ湖面の輝きに心が洗われます。愛犬同伴はもちろん、一般の旅行客にとっても極上のサービスと空間を提供。夕食には地元滋賀の極上近江牛や契約農家の朝採れ野菜を使った目にも鮮やかな創作和会席が並び、心温まる至福の夜を約束します。
                     </p>
                     <ul className="text-xs text-stone-700 space-y-1 bg-stone-50 p-3 rounded-xl border border-stone-100">
                       <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>広大な琵琶湖を目の前に臨む全室オーシャンビュー（レイクビュー）の贅沢空間</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>愛犬と最高の時間を共有できる専用ドッグランや充実のドッグアメニティ</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>近江牛や滋賀の厳選旬食材をシェフが美しく仕立てる本格和会席ディナー</span></li>

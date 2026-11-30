@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席＆清流雪見露天の宿5選',
-  description: '11月から12月にかけて上州・群馬の奥座敷「四万温泉」は、四万川や奥四万湖が年間で最も澄み渡る奇跡のコバルトブルー「四万ブルー」を湛え。',
+  title: '【冬の群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席',
+  description: '11月から12月にかけて上州・群馬の奥座敷「四万温泉」は、四万川や奥四万湖が年間で最も澄み渡る奇跡のコバルトブルー「四万ブルー」を湛え。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '四万温泉 宿泊, 四万温泉 11月 12月, 積善館 四万温泉, 四万やまぐち館, 四万たむら, 柏屋旅館 四万, 豊島屋 四万温泉, 四万ブルー, 上州牛 すき焼き 宿, 群馬 温泉 冬旅',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/"
   },
   openGraph: {
-    title: '【11・12月群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席＆清流雪見露天の宿5選',
-    description: '11月から12月にかけて上州・群馬の奥座敷「四万温泉」は、四万川や奥四万湖が年間で最も澄み渡る奇跡のコバルトブルー「四万ブルー」を湛え。',
+    title: '【冬の群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席',
+    description: '11月から12月にかけて上州・群馬の奥座敷「四万温泉」は、四万川や奥四万湖が年間で最も澄み渡る奇跡のコバルトブルー「四万ブルー」を湛え。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function ShimaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/"
         },
-        "headline": "【11・12月群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席＆清流雪見露天の宿5選",
+        "headline": "【冬の群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席",
         "description": "11月から12月にかけて上州・群馬の奥座敷「四万温泉」は、四万川や奥四万湖が年間で最も澄み渡る奇跡のコバルトブルー「四万ブルー」を湛え、渓谷の木々が晩秋の落葉から初雪の白銀へと移ろう幽玄の季節を迎えます。「四万の病を癒やす霊泉」として開湯1200年の歴史を誇る名湯は、胃腸病や美肌に効能高い弱食塩・硫酸塩泉。日本最古の木造湯宿建築として名高い積善館をはじめ、四万川の渓流沿いに佇む自家源泉掛け流しの名旅館、甘みあふれる群馬の特選上州牛や冬の旬菜会席を堪能する極上宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/76361/76361.jpg",
         "datePublished": "2026-10-25T06:00:00+09:00",
@@ -110,54 +110,7 @@ export default function ShimaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "四万温泉の11月・12月の気候や気温、積雪状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "群馬県北西部の山あいに位置する四万温泉（標高約650m〜750m）は、11月に入ると急速に冷え込みが進みます。11月上旬から中旬は最高気温が10〜14℃、最低気温は2〜5℃前後で、晩秋の澄み切った冷気の中で紅葉の落ち葉と四万ブルーの鮮やかな対比が楽しめます。11月下旬からは初雪が観測される年があり、12月に入ると最高気温5℃前後、朝晩は氷点下（-2〜-5℃）まで下がります。12月中旬以降は本格的な積雪期に入り、路面凍結や20〜40cm程度の積雪となる日が増えます。厚手のダウンコート、保温機能インナー、防滑性のあるスノーブーツや手袋・マフラーなどの万全の防寒具をご準備ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "四万温泉の泉質の特徴と「四万の病を癒やす」と言われる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "四万温泉は平安時代の延暦年間（788〜806年）、征夷大将軍・坂上田村麻呂が東征の折に入浴した伝説や、永延3年（989年）源頼光の家臣・碓氷貞光が夢枕で童子から「四万の病を癒やす霊泉を授ける」とのお告げを受け発見したという開湯伝説が残る名湯です。泉質は「ナトリウム・カルシウム-塩化物・硫酸塩温泉（低張性中性高温泉）」。塩分が肌を包んで保温効果を高め、硫酸塩が肌のキメを整えて潤いを与えるため「日本三大美肌の湯」にも数えられます。さらに弱食塩泉の特性から、昔から「草津の上がり湯」として愛され、飲泉による慢性胃腸病の改善効果も医学的に広く認められています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「四万ブルー」とは何ですか？11月・12月も見られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「四万ブルー」とは、四万川やその上流にある奥四万湖（四万川ダム）の湖面に見られる、息をのむほど深いコバルトブルー・エメラルドグリーンの水色のことです。水中に含まれる微細なケイ酸やアロフェンというアルミニウムケイ酸塩粒子に太陽光の青い波長が散乱することと、極めて高い透明度によって生じます。秋から冬（11月〜12月）は降雨量が少なくなり水中のプランクトンも減少するため、年間を通じて透明度が最も高まる時期です。特に晴天の午前中から昼過ぎにかけて、初雪の白銀と澄み渡る群青色の水面が織りなす息をのむ絶景パノラマに出会えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京方面からのアクセス方法と、冬道の運転・タイヤの注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "公共交通機関を利用する場合、東京駅八重洲通りから四万温泉直行の高速バス「四万温泉号」（関越交通）が毎日運行しており、乗り換えなし約3時間30分で温泉街中心部に直着するため、冬道の運転が不安な方に最もおすすめです。電車の場合はJR上野駅から特急「草津・四万」で中之条駅まで約2時間、そこから路線バスで約40分です。自家用車で訪れる場合は関越自動車道・渋川伊香保ICから国道353号を経由して約60分ですが、11月下旬以降は峠道や日陰・橋梁部で路面凍結が発生するため、必ずスタッドレスタイヤ（またはタイヤチェーン携行）を装着してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "四万温泉で味わうべき冬の味覚やご当地グルメは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "四万温泉の冬の味覚の主役は、群馬県が世界に誇る最高峰の黒毛和牛「上州牛」です。豊かな自然と清流で育まれた上州牛は、きめ細かなサシと赤身の凝縮した旨味が特徴で、冬のすき焼き、しゃぶしゃぶ、ステーキで至福の美味を誇ります。また、冬が最盛期となる甘みたっぷりの「下仁田ねぎ」、群馬特産の歯ごたえ豊かな「生芋こんにゃく」、四万川の清流で育つ「岩魚や山女魚の塩焼き」、具だくさんの郷土料理「おっきりこみ（幅広うどんの煮込み）」などが温泉街の旅館や食事処で楽しめます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function ShimaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月群馬・四万温泉】<br className="hidden sm:inline" />
             神秘の四万ブルーと千二百年霊泉・積善館の歴史美＆上州牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             四万の病を癒やすと伝わる千二百年の霊泉郷。四万川が澄み切る初冬の奇跡のコバルトブルーを仰ぎ、重要文化財積善館のノスタルジーと特選上州牛の会席料理に心奪われる大人の冬湯治。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席＆清流雪見露天の宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/"} />
+        <ShareButtons title={"【冬の群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席"} url={"https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -616,7 +576,17 @@ export default function ShimaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席＆清流雪見露天の宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/"} />
+        <ShareButtons title={"【冬の群馬・四万温泉の神秘の四万ブルーと千二百年霊泉】積善館の歴史情緒・上州牛会席"} url={"https://croud-travel.pages.dev/winter-gunma-shima-onsen-shima-blue-sekizenkan-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-shima-onsen-shima-blue-sekizenkan-stay" />
 </div>

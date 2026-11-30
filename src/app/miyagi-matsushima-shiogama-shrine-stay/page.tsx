@@ -52,6 +52,13 @@ export default function Page() {
             <span>MATSUSHIMA & SHIOGAMA GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「宮城・松島＆塩竈・塩竈神社」日本三景松島湾・国宝瑞厳寺＆三陸生マグロ寿司宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             松尾芭蕉が『おくのほそ道』で絶賛した日本三景の筆頭「松島」。白砂青松の島々が海に浮かぶパノラマと、伊達政宗が桃山美術の粋を結集して再建した「国宝 瑞厳寺」。朱塗りの透かし橋を渡る「五大堂」。隣接する塩竈は、平安時代から続く奥州筆頭の大社「鹽竈神社」が鎮座し、日本有数の生マグロ水揚げ量を誇る美食の湊町。三陸の海風と宮城の歴史美に心酔する松島塩竈ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「旅館 松島」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「旅館 松島」へは、新幹線 新横浜駅より横浜市営地下鉄で蒔田駅下車徒歩3分 その他路線 横浜駅より横浜市営地下鉄乗り換えで徒歩3分。最寄りの蒔田（神奈川）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「旅館 松島」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「旅館 松島」は『閑静な環境ですが、地下鉄一本で観光地・繁華街へ出られます☆畳と木のぬくもりの中で寛ぎのひと。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「旅館 松島」と「松島温泉 ホテル大松荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「旅館 松島」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「旅館 松島」へは、新幹線 新横浜駅より横浜市営地下鉄で蒔田駅下車徒歩3分 その他路線 横浜駅より横浜市営地下鉄乗り換えで徒歩3分。最寄りの蒔田（神奈川）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「旅館 松島」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「旅館 松島」は『閑静な環境ですが、地下鉄一本で観光地・繁華街へ出られます☆畳と木のぬくもりの中で寛ぎのひとときを♪ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「旅館 松島」と「松島温泉 ホテル大松荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -787,6 +794,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"宮城・松島＆塩竈：日本三景松島クルーズ・塩竈神社＆生マグロ・牡蠣宿 厳選ガイド"} url={"https://croud-travel.pages.dev/miyagi-matsushima-shiogama-shrine-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="miyagi-matsushima-shiogama-shrine-stay" />
 </div>

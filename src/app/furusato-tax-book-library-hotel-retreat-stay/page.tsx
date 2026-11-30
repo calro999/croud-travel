@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税厳選ガイド播磨福崎・神保町・名古屋',
+  title: '数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税',
   description: '活字の海に溺れ、お気に入りの一冊と夜を明かす贅沢！民俗学者・柳田國男ゆかりの歴史建築を再生したブックホテル「NIPPONIA 播磨福崎 蔵書の館」、古書の街・神保町に佇み本を愉しむための隠れ家デザインホテル「BOOK HOTEL 神保町」、',
   keywords: ["ブックホテル×ふるさと納税", "2026年最新", "播磨福崎", "神保町", "名古屋", "温泉宿", "宿泊予約"],
   alternates: { canonical: baseUrl + '/furusato-tax-book-library-hotel-retreat-stay/' },
   openGraph: {
-    title: '数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税厳選ガイド播磨福崎・神保町・名古屋',
-    description: '活字の海に溺れ、お気に入りの一冊と夜を明かす贅沢！民俗学者・柳田國男ゆかりの歴史建築を再生したブックホテル「NIPPONIA 播磨福崎 蔵書の館」、古書の街・神保町に佇み本を愉しむための隠れ家デザインホテル「BOOK HOTEL 神保町」、24時間営業のブックカフェと読書専用客室を備える「ランプライトブックスホテル名古屋」。おこもり読書ステイを、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税',
+    description: '活字の海に溺れ、お気に入りの一冊と夜を明かす贅沢！民俗学者・柳田國男ゆかりの歴史建築を再生したブックホテル「NIPPONIA 播磨福崎 蔵書の館」、古書の街・神保町に佇み本を愉しむための隠れ家デザインホテル「BOOK HOTEL 神保町」、24時間営業のブックカフェと読書専用客室を備える「ランプライ…',
     url: baseUrl + '/furusato-tax-book-library-hotel-retreat-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoBookLibraryHotelStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」へは、ＪＲ播但線 福崎駅よりお車にて約１０分。最寄りの福崎駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」は『２０２０年１１月ＮＥＷ ＯＰＥＮ！３００年前の建築美を残す指定重要有形文化財で宿泊を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」と「ＢＯＯＫ ＨＯＴＥＬ 神保町」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」へは、ＪＲ播但線 福崎駅よりお車にて約１０分。最寄りの福崎駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」は『２０２０年１１月ＮＥＷ ＯＰＥＮ！３００年前の建築美を残す指定重要有形文化財で宿泊を。 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＮＩＰＰＯＮＩＡ 播磨福崎 蔵書の館」と「ＢＯＯＫ ＨＯＴＥＬ 神保町」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoBookLibraryHotelStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             本に囲まれて眠る至福のブックホテル特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税厳選ガイド播磨福崎・神保町・名古屋</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             日々の仕事やスマートフォンの通知から離れ、静かな空間で一冊の本とじっくり向き合う――現代人にとってこれ以上ない贅沢なリフレッシュが「ブックホテル（泊まれる本屋・ライブラリーホテル）」での滞在です。ロビーから廊下、客室に至るまで数千冊もの本が美しく並び、普段は手に取らないような文学作品、アートブック、写真集、エッセイとの偶然の出逢い（セレンディピティ）が待っています。日本民俗学の父・柳田國男の生誕地で三百年の歴史を誇る大庄屋旧邸宅を再生し、民俗学や妖怪・日本の歴史に関する稀少な蔵書に囲まれて暮らすように泊まる兵庫県「NIPPONIA 播磨福崎 蔵書の館」、世界一の本の街・神田神保町に位置し、選書専門スタッフが厳選した書籍とともに本の世界に沈み込む体験を提供する「BOOK HOTEL 神保町」、そして「本を読むためにデザインされた客室」と24時間オープンのブックカフェを併設する愛知県「ランプライトブックスホテル名古屋」。お気に入りのドリンクを片手にベッドの中で活字を追い、眠くなったらそのまま心地よい眠りに落ちる夢のような休日を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使って実質2,000円で賢く予約し、心豊かな読書トリップへ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoBookLibraryHotelStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税厳選ガイド播磨福崎・神保町・名古屋"} url={"https://croud-travel.pages.dev/furusato-tax-book-library-hotel-retreat-stay/"} />
+        <ShareButtons title={"数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-book-library-hotel-retreat-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -216,7 +223,7 @@ export default function FurusatoBookLibraryHotelStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -450,7 +457,7 @@ export default function FurusatoBookLibraryHotelStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税厳選ガイド播磨福崎・神保町・名古屋」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -579,7 +586,17 @@ export default function FurusatoBookLibraryHotelStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税厳選ガイド播磨福崎・神保町・名古屋"} url={"https://croud-travel.pages.dev/furusato-tax-book-library-hotel-retreat-stay/"} />
+        <ShareButtons title={"数千冊の本に囲まれて眠る至福の読書リトリート＆ブックホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-book-library-hotel-retreat-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-book-library-hotel-retreat-stay" />
 </div>

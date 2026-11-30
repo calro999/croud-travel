@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tokyo-shizuoka-hamamatsu-bus-vs-shinkansen-guide/" },
-  title: "東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース",
+  title: "東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ",
   description: "東京から静岡・浜松へ安く行くには？東海道新幹線「こだま・ひかり」と東名高速バスの料金・所要時間を徹底比較！片道1,800円台〜行ける高速バスを活用し、本場浜松うなぎ、浜松餃子、舘山寺温泉を満喫する1泊2日モデルコース。",
   keywords: ["東京〜静岡", "浜松", "新幹線こだま", "vs", "浜名湖1泊2日モデルコース", "温泉宿", "宿泊予約"],
   openGraph: {
-    title: "東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース",
+    title: "東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ",
     description: "東京から静岡・浜松へ安く行くには？東海道新幹線「こだま・ひかり」と東名高速バスの料金・所要時間を徹底比較！片道1,800円台〜行ける高速バスを活用し、本場浜松うなぎ、浜松餃子、舘山寺温泉を満喫する1泊2日モデルコース。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース",
+    title: "東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ",
     description: "東京から静岡・浜松へ安く行くには？東海道新幹線「こだま・ひかり」と東名高速バスの料金・所要時間を徹底比較！片道1,800円台〜行ける高速バスを活用し、本場浜松うなぎ、浜松餃子、舘山寺温泉を満喫する1泊2日モデルコース。",
   }
 };
@@ -161,13 +161,20 @@ export default function HighwayBusArticlePage() {
             </span>
           </div>
           <h1 className="text-2xl md:text-4xl font-black font-journal-serif tracking-tight leading-tight text-white">「東京〜静岡・浜松」新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-cyan-100/90 leading-relaxed font-medium">
             東海道新幹線なら東京〜浜松約1時間25分・片道約8,450円（往復約16,900円）。東名高速バスなら片道約1,800円〜3,500円！往復で1万円以上浮くため、本場「浜松うな重特上」や浜名湖一望の舘山寺温泉ホテルをランクアップするスマートな旅。
           </p>
         </div>
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-shizuoka-hamamatsu-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ"} url={"https://croud-travel.pages.dev/tokyo-shizuoka-hamamatsu-bus-vs-shinkansen-guide/"} />
       </div>
 
       {/* 📊 交通手段・料金・所要時間の徹底比較テーブル */}
@@ -198,7 +205,7 @@ export default function HighwayBusArticlePage() {
                 <tr key={idx} className={idx === 0 ? "bg-amber-50/50 hover:bg-amber-50" : "hover:bg-slate-50/60"}>
                   <td className="py-4 px-4 font-black text-slate-900 whitespace-nowrap">
                     {idx === 0 && <span className="mr-1 text-amber-600 font-black">★最安</span>}
-                    {row.mode}
+                    ,{row.mode}
                   </td>
                   <td className="py-4 px-4 font-bold text-amber-700 whitespace-nowrap">
                     <div>{row.price}</div>
@@ -312,7 +319,7 @@ export default function HighwayBusArticlePage() {
                         {hotel.hotelName}
                       </div>
                     )}
-                    {hotel.hotelMinCharge > 0 && (
+                    ,{hotel.hotelMinCharge > 0 && (
                       <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                         ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                       </span>
@@ -351,9 +358,9 @@ export default function HighwayBusArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -591,7 +598,17 @@ export default function HighwayBusArticlePage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ＆浜名湖1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-shizuoka-hamamatsu-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"東京〜静岡・浜松：新幹線こだま vs 高速バス徹底比較！片道1,800円〜行く浜松うなぎ"} url={"https://croud-travel.pages.dev/tokyo-shizuoka-hamamatsu-bus-vs-shinkansen-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="tokyo-shizuoka-hamamatsu-bus-vs-shinkansen-guide" />
 </div>

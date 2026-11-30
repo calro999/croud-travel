@@ -4,11 +4,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: "嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐！茶香る歴史宿厳選ガイド",
+  title: "嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐",
   description: '日本三大美肌の湯として名高い佐賀県・嬉野温泉を楽天ふるさと納税でお得に旅する！二万坪の広大な敷地を誇る「和多屋別荘」、吉村順三設計の美学が光る大正十四年創業の名門「大正屋」、日本初のお茶風呂を愉しむ「茶心の宿 和楽園」を徹底比較。とろける温泉湯豆腐・佐賀牛会席・嬉野市トラベルクーポン活用術を網羅。',
   keywords: '嬉野温泉 ふるさと納税,嬉野温泉 美肌 旅館,和多屋別荘 ふるさと納税,大正屋 嬉野 クーポン,嬉野市 ふるさと納税 宿泊',
   openGraph: {
-    title: "嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐！茶香る歴史宿厳選ガイド",
+    title: "嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐",
     description: '日本三大美肌の湯として名高い佐賀県・嬉野温泉を楽天ふるさと納税でお得に旅する！二万坪の広大な敷地を誇る「和多屋別荘」、吉村順三設計の美学が光る大正十四年創業の名門「大正屋」、日本初のお茶風呂を愉しむ「茶心の宿 和楽園」を徹底比較。とろける温泉湯豆腐・佐賀牛会席・嬉野市トラベルクーポン活用術を網羅。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-ureshino-onsen-bihada-tofu-stay/',
@@ -45,7 +45,7 @@ export default function FurusatoTaxArticle() {
     <main className="min-h-screen bg-stone-50 text-stone-900 leading-relaxed font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「嬉野温泉 和多屋別荘」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「嬉野温泉 和多屋別荘」へは、JR嬉野温泉駅から車で5分/長崎自動車道 嬉野ICより約5分。最寄りの武雄温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「嬉野温泉 和多屋別荘」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「嬉野温泉 和多屋別荘」は『嬉野WELL-BEING「河畔サウナ」「色写経」「創香室」等館内で体験できるアクティビティ』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「嬉野温泉 和多屋別荘」と「嬉野温泉 大正屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「嬉野温泉 和多屋別荘」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「嬉野温泉 和多屋別荘」へは、JR嬉野温泉駅から車で5分/長崎自動車道 嬉野ICより約5分。最寄りの武雄温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「嬉野温泉 和多屋別荘」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「嬉野温泉 和多屋別荘」は『嬉野WELL-BEING「河畔サウナ」「色写経」「創香室」等館内で体験できるアクティビティが充実。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「嬉野温泉 和多屋別荘」と「嬉野温泉 大正屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -57,7 +57,14 @@ export default function FurusatoTaxArticle() {
             <span>•</span>
             <span>自治体公認 宿泊割引</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐！茶香る歴史宿厳選ガイド｜和多屋別荘・大正屋・茶心の宿和楽園</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐｜和多屋別荘・大正屋・茶心の宿和楽園</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base max-w-2xl mx-auto pt-2 leading-relaxed">
             日本三大美肌の湯として名高い佐賀県・嬉野温泉を楽天ふるさと納税でお得に旅する！二万坪の広大な敷地を誇る「和多屋別荘」、吉村順三設計の美学が光る大正十四年創業の名門「大正屋」、日本初のお茶風呂を愉しむ「茶心の宿 和楽園」を徹底比較。とろける温泉湯豆腐・佐賀牛会席・嬉野市トラベルクーポン活用術を網羅。
           </p>
@@ -71,7 +78,7 @@ export default function FurusatoTaxArticle() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐！茶香る歴史宿厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-ureshino-onsen-bihada-tofu-stay/"} />
+        <ShareButtons title={"嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐"} url={"https://croud-travel.pages.dev/furusato-tax-ureshino-onsen-bihada-tofu-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-12">
@@ -206,7 +213,7 @@ export default function FurusatoTaxArticle() {
             </div>
           
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -302,7 +309,7 @@ export default function FurusatoTaxArticle() {
                     <p className="text-stone-600 leading-relaxed">吹き抜けの高い天井とガラス張りの大浴場。目の前に流れる滝と手入れされた庭園を眺めながら、極上の美肌温泉に浸かる贅沢な時間が流れます。</p>
                   </div>
                   <div className="bg-stone-50 p-3.5 rounded-xl border border-stone-200/60">
-                    <h5 className="font-bold text-stone-900 mb-1 flex items-center gap-1.5">元祖「大正屋特製どうふ」の朝食と最高級佐賀牛会席</h5>
+                    <h5 className="font-bold text-stone-900 mb-1 flex items-center gap-1.5">元祖「大正屋特製どうふ」の朝食と極上佐賀牛会席</h5>
                     <p className="text-stone-600 leading-relaxed">専用工場で作られる自慢の豆腐を温泉水で煮込んだ朝の温泉湯豆腐。夕食にはA5ランク佐賀牛や有明海の海の幸を取り入れた正統派日本料理を味わえます。</p>
                   </div>
                 </div>
@@ -444,7 +451,7 @@ export default function FurusatoTaxArticle() {
 
             <div className="bg-stone-50 rounded-2xl p-5 border border-stone-200/60 space-y-2">
               <h3 className="font-bold text-stone-900 text-base flex items-center gap-2"><span className="text-amber-600">◆</span> 嬉野茶畑の茶空間「茶室テラス」での絶景ティータイム</h3>
-              <p className="text-stone-700 text-sm leading-relaxed">緑豊かな茶畑の中に設けられたプライベートな屋外茶室テラス「茶空間」。専属の茶農家が淹れる最高級の嬉野茶を、絶景を眺めながら味わう非日常の体験が人気です。</p>
+              <p className="text-stone-700 text-sm leading-relaxed">緑豊かな茶畑の中に設けられたプライベートな屋外茶室テラス「茶空間」。専属の茶農家が淹れる極上の嬉野茶を、絶景を眺めながら味わう非日常の体験が人気です。</p>
             </div>
 
             <div className="bg-stone-50 rounded-2xl p-5 border border-stone-200/60 space-y-2">
@@ -644,7 +651,17 @@ export default function FurusatoTaxArticle() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐！茶香る歴史宿厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-ureshino-onsen-bihada-tofu-stay/"} />
+        <ShareButtons title={"嬉野温泉をふるさと納税でお得に旅する！日本三大美肌の湯＆名物とろける温泉湯豆腐"} url={"https://croud-travel.pages.dev/furusato-tax-ureshino-onsen-bihada-tofu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 嬉野温泉をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-ureshino-onsen-bihada-tofu-stay" />
 </div>

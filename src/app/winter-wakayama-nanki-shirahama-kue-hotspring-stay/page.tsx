@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選',
+  title: '【冬の南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選',
   description: '万葉集や日本書紀にも記された日本三古湯の一つ、和歌山県・南紀白浜温泉。11月から12月にかけて脂が乗り切る幻の超高級魚「紀州本クエ鍋」、太平洋を茜色に染める雄大な冬の夕陽、波打ち際の絶景露天風呂、そして特選熊野牛を味わい尽くす冬の名宿ガイド。',
   keywords: '南紀白浜温泉 宿泊 11月 12月, クエ鍋 白浜 旅館, 本クエ 白浜 温泉, ホテル川久 白浜, 浜千鳥の湯 海舟, 白良荘グランドホテル, 白良浜 イルミネーション 冬, 熊野牛 白浜',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-wakayama-nanki-shirahama-kue-hotspring-stay/",
   },
   openGraph: {
-    title: '【11・12月南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選',
+    title: '【冬の南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選',
     description: '万葉集や日本書紀にも記された日本三古湯の一つ、和歌山県・南紀白浜温泉。11月から12月にかけて脂が乗り切る幻の超高級魚「紀州本クエ鍋」、太平洋を茜色に染める雄大な冬の夕陽、波打ち際の絶景露天風呂、そして特選熊野牛を味わい尽くす冬の名宿ガイド。',
     url: 'https://croud-travel.pages.dev/winter-wakayama-nanki-shirahama-kue-hotspring-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/14111/14111.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選",
+        alt: "【冬の南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function ShirahamaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-wakayama-nanki-shirahama-kue-hotspring-stay#article",
-        "headline": "【11・12月南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選",
+        "headline": "【冬の南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選",
         "description": "万葉集や日本書紀にも記された日本三古湯の一つ、和歌山県・南紀白浜温泉。11月から12月にかけて脂が乗り切る幻の超高級魚「紀州本クエ鍋」、太平洋を茜色に染める雄大な冬の夕陽、波打ち際の絶景露天風呂、そして特選熊野牛を味わい尽くす冬の名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/14111/14111.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -152,11 +152,11 @@ export default function ShirahamaWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F14111%2F14111.html",
               story: "田辺湾を望む岬の突端にそびえ立ち、世界各国の匠の技が結集した「泊まれる美術館」と称される最高峰の名館「白浜温泉 ホテル川久」。総工費約400億円を投じて建てられた城郭風の館内は、22.5金箔約5万枚が貼られた黄金のロビー天井や、サルバドール・ダリの絵画など超一級の美術品で埋め尽くされています。温泉サロン「ROYAL SPA」では、田辺湾の穏やかな海を望むオープンテラスデッキや邸宅リビング風呂で、日本三古湯・白浜の名湯を優雅に堪能。全室スイートの贅沢な客室で、冬の海を眺めながら過ごす滞在は、世界中どこにもない唯一無二の感動をもたらします。",
               roomTip: "全室80平米以上のオールスイート客室。ヨーロッパ調の優雅なインテリアと大きなピクチャーウィンドウから、初冬の澄んだ田辺湾の海景色を一望できます。",
-              gourmetTip: "「王様のビュッフェ」または創作フレンチ・和食会席。冬の目玉はなんといっても紀州本クエ料理。料理人が目の前で調理するクエの煮付けやクエ鍋、近海マグロの解体ショー、最高級熊野牛ステーキなど、豪華絢爛な美食のフルコースを堪能できます。",
+              gourmetTip: "「王様のビュッフェ」または創作フレンチ・和食会席。冬の目玉はなんといっても紀州本クエ料理。料理人が目の前で調理するクエの煮付けやクエ鍋、近海マグロの解体ショー、極上熊野牛ステーキなど、豪華絢爛な美食のフルコースを堪能できます。",
               highlights: [
                 "総工費400億の美術館ホテル＆全室スイートルームの圧倒的ラグジュアリー空間",
                 "田辺湾を望む温泉サロン「ROYAL SPA」＆22.5金箔の黄金ロビー天井",
-                "豪華「王様のビュッフェ」＆冬の天然本クエ料理と最高級熊野牛ステーキの饗宴"
+                "豪華「王様のビュッフェ」＆冬の天然本クエ料理と極上熊野牛ステーキの饗宴"
               ]
             },
             {
@@ -262,6 +262,13 @@ export default function ShirahamaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月南紀白浜温泉の太平洋絶景と名湯】<br className="hidden sm:inline" />
             白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             万葉の昔から歴代天皇が湯治に訪れた日本三古湯・南紀白浜温泉。11月から旬を迎える「幻の高級魚・紀州本クエ」の濃厚な旨味。水平線に沈む黄金の夕陽を眺める海辺のインフィニティ露天風呂と、白良浜の冬のイルミネーションを愉しむ至福旅。
           </p>
@@ -272,7 +279,7 @@ export default function ShirahamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-nanki-shirahama-kue-hotspring-stay/"} />
+        <ShareButtons title={"【冬の南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-nanki-shirahama-kue-hotspring-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -675,7 +682,17 @@ export default function ShirahamaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-nanki-shirahama-kue-hotspring-stay/"} />
+        <ShareButtons title={"【冬の南紀白浜温泉の太平洋絶景と名湯】白良浜夕陽と日本三古湯・幻の天然本クエ鍋＆熊野牛の宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-nanki-shirahama-kue-hotspring-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-wakayama-nanki-shirahama-kue-hotspring-stay" />
 </div>

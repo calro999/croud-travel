@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび＆源泉美肌の宿5選',
-  description: '11月下旬から12月にかけて富山県・庄川峡は、両岸の断崖絶壁が白銀の雪化粧をまとい、水墨画のような幽玄の冬景色が広がります。',
+  title: '【冬の富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび',
+  description: '11月下旬から12月にかけて富山県・庄川峡は、両岸の断崖絶壁が白銀の雪化粧をまとい、水墨画のような幽玄の冬景色が広がります。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '庄川温泉 宿泊, 庄川峡遊覧船 冬, 富山 11月 12月 温泉, 庄川温泉郷 宿, 人肌の宿 川金, 三楽園, ゆめつづり, となみ野庄川荘一萬亭, 五箇山温泉 赤尾館, 富山湾 紅ズワイガニ 宿, 氷見 寒ブリ 庄川温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/"
   },
   openGraph: {
-    title: '【11・12月富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび＆源泉美肌の宿5選',
-    description: '11月下旬から12月にかけて富山県・庄川峡は、両岸の断崖絶壁が白銀の雪化粧をまとい、水墨画のような幽玄の冬景色が広がります。',
+    title: '【冬の富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび',
+    description: '11月下旬から12月にかけて富山県・庄川峡は、両岸の断崖絶壁が白銀の雪化粧をまとい、水墨画のような幽玄の冬景色が広がります。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function ShogawaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/"
         },
-        "headline": "【11・12月富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび＆源泉美肌の宿5選",
+        "headline": "【冬の富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび",
         "description": "11月下旬から12月にかけて富山県・庄川峡は、両岸の断崖絶壁が白銀の雪化粧をまとい、水墨画のような幽玄の冬景色が広がります。庄川峡遊覧船（小牧ダム〜大牧）から望む雪景色と湖面の水鏡、開湯以来湯治客を癒やし続ける庄川清流温泉・鳥越温泉のにごり湯や炭酸泉、11月に本格シーズンを迎える富山湾の紅ズワイガニ、氷見・新湊直送の脂が乗った極上寒ブリの刺身とブリしゃぶ、宝石のような白えびのかき揚げ、富山牛のサーロインを堪能する名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/10937/10937.jpg",
         "datePublished": "2026-10-25T04:00:00+09:00",
@@ -110,54 +110,7 @@ export default function ShogawaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "庄川温泉郷の11月・12月の気温や気候、初雪の時期はいつ頃ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "庄川温泉郷（富山県砺波市）の11月上旬から中旬は紅葉の終盤から晩秋の気候で、最高気温は12〜16℃、朝晩は5〜8℃前後まで下がります。11月下旬になると山沿いから初雪が降り始め、12月に入ると最高気温も5〜8℃、最低気温は氷点下近くまで冷え込み、庄川峡周辺にも本格的な積雪が見られます。厚手のダウンコート、手袋、マフラー、滑り止め付きの防寒ブーツを必ず準備してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の庄川峡遊覧船（大牧温泉コース）は11月・12月も運航していますか？見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "庄川峡遊覧船は年中無休で運航しており、11月下旬から12月にかけての初冬シーズンは特に人気があります。小牧ダムから大牧温泉の間を約1時間で往復する定期航路では、両岸の断崖絶壁に積もる白雪とエメラルドグリーンの湖面が織りなす「水墨画のような絶景」を暖房の効いた船内やデッキから鑑賞できます。湖面が風で波立たない日は、雪景色が湖面に鏡のように映り込む神秘的な水鏡が見られます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の富山・庄川周辺を車でドライブする際の注意点とノーマルタイヤでの可否は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月中旬以降の庄川温泉郷や五箇山・白川郷方面へのアクセスは、ノーマルタイヤでの走行は極めて危険です。特に庄川沿いの国道156号線や山間部のトンネル出入口、橋梁部は路面凍結（ブラックアイスバーン）が発生しやすくなります。11月下旬〜4月上旬は必ずスタッドレスタイヤを装着してください。雪道運転に不安がある方は、北陸新幹線・新高岡駅から路線バスやタクシーを利用するのが安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の庄川温泉郷で楽しめる冬の富山グルメ（海の幸・山の幸）は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月は富山湾の「紅ズワイガニ漁」が最盛期を迎え、さらに11月下旬からは「氷見の寒ブリ」「新湊の寒ブリ」の宣言が出され、極上の脂が乗った寒ブリが楽しめます。庄川温泉郷では、これら富山湾の海の幸（寒ブリ刺身・ブリしゃぶ・白えび・紅ズワイガニ）に加え、庄川清流で育った名物「落ち鮎（子持ち鮎）」の塩焼きや甘露煮、富山牛のステーキ、五箇山堅豆腐など、海と山の恵みが一度に味わえる贅沢な季節です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "庄川温泉郷の泉質と美肌効果について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "庄川温泉郷には複数の源泉があり、主にアルカリ性単純温泉、炭酸水素塩泉、含鉄炭酸泉、硫酸塩泉などが湧出しています。アルカリ性のお湯は角質を優しく落とし肌をつるつるにするクレンジング効果があり、鳥越温泉の三楽園のように炭酸鉄泉と白湯の2種類の泉質を持つ宿では、血行促進と肌の保湿を同時に得られます。湯冷めしにくく身体の芯まで温まるため、冬の冷え性改善や疲労回復に最適です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function ShogawaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月富山・庄川温泉郷】<br className="hidden sm:inline" />
             雪見庄川峡遊覧船と富山湾紅ズワイガニ・寒ブリ・白えびの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             水墨画のように静まり返る庄川峡の断崖絶壁とエメラルドグリーンの水鏡。開湯以来の美肌名湯に身を委ね、旬を迎えた富山湾の紅ズワイガニ、寒ブリ、白えびを堪能する大人の冬旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび＆源泉美肌の宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/"} />
+        <ShareButtons title={"【冬の富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび"} url={"https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -620,7 +580,17 @@ export default function ShogawaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび＆源泉美肌の宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/"} />
+        <ShareButtons title={"【冬の富山・庄川温泉郷の雪見庄川峡遊覧船と冬の味覚】富山湾紅ズワイガニ・寒ブリ・白えび"} url={"https://croud-travel.pages.dev/winter-toyama-shogawa-onsen-snow-cruise-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-toyama-shogawa-onsen-snow-cruise-crab-stay" />
 </div>

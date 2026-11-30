@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税厳選ガイド志摩英虞湾・南三陸・伊根の舟屋の贅沢旅',
+  title: 'リアス式海岸＆伊勢海老・鮑の海宿×ふるさと納税ガイド志摩・南三陸・伊根',
   description: '日本屈指の入江美と海の幸！三重志摩「英虞湾」の夕映え多島美と本場伊勢海老・鮑づくし会席、宮城「南三陸」のリアス海岸インフィニティ露天風呂と鮑踊り焼き、京都「伊根の舟屋」の海に浮かぶ重要伝統建築ステイ。楽天ふるさと納税宿泊クーポンでお得に楽しむオーシャンガイド。',
   keywords: ["夕映えリアス式海岸", "伊勢海老", "鮑料理の海宿×ふるさと納税", "2026年最新", "志摩英虞湾", "南三陸", "伊根の舟屋の贅沢旅"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-rias-coast-ise-ebi-abalone-ocean-stay/"
   },
   openGraph: {
-    title: '夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税厳選ガイド志摩英虞湾・南三陸・伊根の舟屋の贅沢旅',
+    title: 'リアス式海岸＆伊勢海老・鮑の海宿×ふるさと納税ガイド志摩・南三陸・伊根',
     description: '日本屈指の入江美と海の幸！三重志摩「英虞湾」の夕映え多島美と本場伊勢海老・鮑づくし会席、宮城「南三陸」のリアス海岸インフィニティ露天風呂と鮑踊り焼き、京都「伊根の舟屋」の海に浮かぶ重要伝統建築ステイ。楽天ふるさと納税宿泊クーポンでお得に楽しむオーシャンガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-rias-coast-ise-ebi-abalone-ocean-stay/',
     type: 'article',
@@ -56,6 +56,13 @@ export default function FurusatoFeaturePage() {
             <span>リアス式海岸・伊勢海老鮑特集</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             波穏やかな入江と複雑な岬が織りなすリアス海岸。真珠筏が浮かぶ三重の英虞湾、ダイナミックな断崖と太平洋が広がる三陸海岸、そして海の上に直接家が建ち並ぶ京都伊根の舟屋。リアス式海岸の豊かな海は、栄養豊富なプランクトンを育み、伊勢海老や肉厚の天然鮑など最高峰の海の幸をもたらします。夕暮れ時に海一面が黄金色に染まるマジックアワーを露天風呂から眺め、豪快な海鮮会席に舌鼓を打つ極上の旅を、楽天ふるさと納税でお得に実現しましょう。
           </p>
@@ -78,7 +85,7 @@ export default function FurusatoFeaturePage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税厳選ガイド志摩英虞湾・南三陸・伊根の舟屋の贅沢旅"} url={"https://croud-travel.pages.dev/furusato-tax-rias-coast-ise-ebi-abalone-ocean-stay/"} />
+        <ShareButtons title={"夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-rias-coast-ise-ebi-abalone-ocean-stay/"} />
       </div>
 
       {/* メリット3選 */}
@@ -638,9 +645,9 @@ export default function FurusatoFeaturePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税厳選ガイド志摩英虞湾・南三陸・伊根の舟屋の贅沢旅：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税厳選ガイド志摩英虞湾・南三陸・伊根の舟屋の贅沢旅」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -717,7 +724,7 @@ export default function FurusatoFeaturePage() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税厳選ガイド志摩英虞湾・南三陸・伊根の舟屋の贅沢旅エリアの宿泊施設別スペック＆滞在チェックポイント</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税エリアの宿泊施設別スペック＆滞在チェックポイント</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -853,7 +860,7 @@ export default function FurusatoFeaturePage() {
           </div></section>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税厳選ガイド志摩英虞湾・南三陸・伊根の舟屋の贅沢旅"} url={"https://croud-travel.pages.dev/furusato-tax-rias-coast-ise-ebi-abalone-ocean-stay/"} />
+        <ShareButtons title={"夕映えリアス式海岸＆伊勢海老・鮑料理の海宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-rias-coast-ise-ebi-abalone-ocean-stay/"} />
       </div>
       
       {/* ❓ よくある質問 FAQ（構造化データ＆表示部） */}
@@ -863,40 +870,7 @@ export default function FurusatoFeaturePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "志摩英虞湾や南紀の海宿で、解禁期の伊勢海老まつり会席や鮑尽くしプランにも使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、秋から冬にかけて旬を迎える天然伊勢海老の活造りプランや、豪華海鮮フルコース宿泊プランに全額充当できます。高単価になりがちな海鮮極上プランこそ、寄付額3万〜10万円のクーポン活用が最も効果的です。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. すでに予約している宿泊にもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。"}}, {"@type": "Question", "name": "Q. ワンストップ特例申請の提出期限はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。"}}, {"@type": "Question", "name": "Q. 宿泊クーポンの有効期限はどのくらいありますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。"}}, {"@type": "Question", "name": "Q. 志摩英虞湾や南紀の海宿で、解禁期の伊勢海老まつり会席や鮑尽くしプランにも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、秋から冬にかけて旬を迎える天然伊勢海老の活造りプランや、豪華海鮮フルコース宿泊プランに全額充当できます。高単価になりがちな海鮮極上プランこそ、寄付額3万〜10万円のクーポン活用が最も効果的です。"}}]
           })
         }}
       />
@@ -926,6 +900,16 @@ export default function FurusatoFeaturePage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-rias-coast-ise-ebi-abalone-ocean-stay" />
 </div>
   );

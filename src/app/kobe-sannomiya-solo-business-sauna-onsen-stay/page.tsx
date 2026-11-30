@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/kobe-sannomiya-solo-business-sauna-onsen-stay/" },
-  title: '神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿',
+  title: '神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛',
   description: '新神戸駅から地下鉄で1駅、大阪梅田からもJR新快速で21分！日本サウナ界の至宝・フィンランドサウナ＆露天水風呂を誇る「神戸サウナ＆スパ」、ライフスタイル型のお洒落ラウンジと快適ステイの「ザ ロイヤルパーク キャンバス 神戸三宮」、駅近で抜群の安心感と広々客室を誇る「ダイワロイネットホテル神戸三宮」を徹底比較。',
   keywords: '神戸 三宮 出張 ホテル,神戸 サウナ ホテル,神戸サウナ＆スパ,ザロイヤルパークキャンバス神戸三宮,ダイワロイネットホテル神戸三宮,三宮 サウナ ひとり旅',
   openGraph: {
-    title: '神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿',
+    title: '神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛',
     description: '新神戸駅から地下鉄で1駅、大阪梅田からもJR新快速で21分！日本サウナ界の至宝・フィンランドサウナ＆露天水風呂を誇る「神戸サウナ＆スパ」、ライフスタイル型のお洒落ラウンジと快適ステイの「ザ ロイヤルパーク キャンバス 神戸三宮」、駅近で抜群の安心感と広々客室を誇る「ダイワロイネットホテル神戸三宮」を徹底比較。',
     url: 'https://croud-travel.pages.dev/kobe-sannomiya-solo-business-sauna-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿',
+    headline: '神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛',
     description: '新神戸駅から地下鉄で1駅、大阪梅田からもJR新快速で21分！日本サウナ界の至宝・フィンランドサウナ＆露天水風呂を誇る「神戸サウナ＆スパ」、ライフスタイル型のお洒落ラウンジと快適ステイの「ザ ロイヤルパーク キャンバス 神戸三宮」、駅近で抜群の安心感と広々客室を誇る「ダイワロイネットホテル神戸三宮」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -48,7 +48,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「神戸サウナ＆スパ」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「神戸サウナ＆スパ」へは、ＪＲ・阪急・阪神・市営地下鉄「三宮駅」から徒歩５分、新神戸駅から一駅です。最寄りの三宮駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「神戸サウナ＆スパ」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「神戸サウナ＆スパ」は『各線三宮駅から５分。天然温泉・サウナを24時間ご利用可 メインサウナリニューアル完成!』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「神戸サウナ＆スパ」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「神戸サウナ＆スパ」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「神戸サウナ＆スパ」へは、ＪＲ・阪急・阪神・市営地下鉄「三宮駅」から徒歩５分、新神戸駅から一駅です。最寄りの三宮駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「神戸サウナ＆スパ」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「神戸サウナ＆スパ」は『各線三宮駅から５分。天然温泉・サウナを24時間ご利用可 メインサウナリニューアル完成! 荷物を解き、落ち着いた室内でまず一息つく。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「神戸サウナ＆スパ」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -74,6 +74,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「神戸三宮出張・極上サウナステイ」サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.13 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -94,7 +101,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿"} url={"https://croud-travel.pages.dev/kobe-sannomiya-solo-business-sauna-onsen-stay/"} />
+        <ShareButtons title={"神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛"} url={"https://croud-travel.pages.dev/kobe-sannomiya-solo-business-sauna-onsen-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -432,9 +439,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -617,7 +624,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛！関西屈指の洗練都市を極める厳選3宿"} url={"https://croud-travel.pages.dev/kobe-sannomiya-solo-business-sauna-onsen-stay/"} />
+        <ShareButtons title={"神戸三宮出張・極上サウナステイ：サウナシュラン殿堂の聖地・異人館港町夜景・神戸牛"} url={"https://croud-travel.pages.dev/kobe-sannomiya-solo-business-sauna-onsen-stay/"} />
       </div>
       </main>
   );

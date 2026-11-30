@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【12・1月京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」＆里山雪見温泉名宿5選',
+  title: '【冬の京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」',
   description: '日本の原風景が色濃く残る京都府南丹市「美山かやぶきの里」。12〜1月は茅葺き屋根の上に純白の雪が降り積もり、昔話の世界のような静寂と温もりに包まれます。',
   keywords: '美山かやぶきの里 冬, 美山雪灯廊, ぼたん鍋 美山, 湯の花温泉 旅館, 渓山閣, すみや亀峰菴, 翠泉, 丹波牛, 河鹿荘, 12月 1月 京都 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay/"
   },
   openGraph: {
-    title: '【12・1月京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」＆里山雪見温泉名宿5選',
+    title: '【冬の京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」',
     description: '日本の原風景が色濃く残る京都府南丹市「美山かやぶきの里」。12〜1月は茅葺き屋根の上に純白の雪が降り積もり、昔話の世界のような静寂と温もりに包まれます。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay/',
     siteName: '地域の宿探訪',
@@ -124,7 +124,7 @@ export default function KyotoMiyamaTanbaWinterPage() {
               access: "電車の場合：ＪＲ亀岡駅よりバスにて約20分",
               special: "“特別なおもてなし”と“繊細な飾りあふれる膳に心躍る”そんな『上質の大人のひととき』をごゆるりと",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F141382%2F141382.html",
-              story: "わずか13室のみの贅沢な空間で、極上のプライベート感と最高峰の京会席を提供するスモールラグジュアリー「京YUNOHANA RESORT 翠泉（すいせん）」。小学生以下の宿泊をご遠慮いただく大人のための隠れ宿として、静寂を愛する旅行者から圧倒的な支持を集めています。全館に畳が敷き詰められ、客室や貸切露天風呂には湯の花温泉の美肌の湯が満たされています。夕食は個室食事処で一品一品丁寧に運ばれる極上の京会席。冬期は寒ブリ、ズワイガニ、丹波牛、フグなど最高級の冬食材が繊細な盛り付けで提供され、五感すべてで冬の京都を堪能できます。きめ細やかなもてなしと静寂に包まれた、記念日にふさわしい至高の宿です。",
+              story: "わずか13室のみの贅沢な空間で、極上のプライベート感と最高峰の京会席を提供するスモールラグジュアリー「京YUNOHANA RESORT 翠泉（すいせん）」。小学生以下の宿泊をご遠慮いただく大人のための隠れ宿として、静寂を愛する旅行者から圧倒的な支持を集めています。全館に畳が敷き詰められ、客室や貸切露天風呂には湯の花温泉の美肌の湯が満たされています。夕食は個室食事処で一品一品丁寧に運ばれる極上の京会席。冬期は寒ブリ、ズワイガニ、丹波牛、フグなど極上の冬食材が繊細な盛り付けで提供され、五感すべてで冬の京都を堪能できます。きめ細やかなもてなしと静寂に包まれた、記念日にふさわしい至高の宿です。",
               roomTip: "翠泉スイート（露天風呂付き）。リビングとベッドルームを備えた広々とした空間に専用露天風呂を完備し、至福のお籠もりステイ。",
               gourmetTip: "「冬の極み京会席」。料理長が厳選した丹波牛フィレ肉と冬の日本海の幸を贅沢に織り交ぜた、芸術品のような料理の数々。",
               highlights: [
@@ -172,7 +172,7 @@ export default function KyotoMiyamaTanbaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay/"
         },
-        "headline": "【12・1月京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」＆里山雪見温泉名宿5選",
+        "headline": "【冬の京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」",
         "description": "日本の原風景が色濃く残る京都府南丹市「美山かやぶきの里」。12〜1月は茅葺き屋根の上に純白の雪が降り積もり、昔話の世界のような静寂と温もりに包まれます。1月下旬には集落全体が雪灯籠の柔らかな光に照らされる「美山雪灯廊」が開幕。丹波地方の冬の王様・天然猪肉の熱々「ぼたん鍋」や丹波牛、湯の花温泉の美肌露天風呂を満喫できる厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -238,6 +238,13 @@ export default function KyotoMiyamaTanbaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">美山かやぶきの里＆丹波！<br className="hidden sm:inline" /> 白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」＆里山雪見温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             京都市内から車で約1時間半、大自然に囲まれた京都府南丹市美山町。重厚な茅葺き屋根が軒を連ねる「美山かやぶきの里」は、冬になると一面の白銀世界へと姿を変え、昔話の絵本から抜け出したようなノスタルジックな静寂に包まれます。1月下旬に開催される幻想の「美山雪灯廊」、丹波山系の豊かな森が育んだ冬の味覚の最高峰・天然猪肉の熱々「ぼたん鍋」、そして亀岡・湯の花温泉の美肌雪見露天風呂。心も体もじんわり温まる、冬の京都の隠れ里へご案内します。
@@ -264,7 +271,7 @@ export default function KyotoMiyamaTanbaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【12・1月京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」＆里山雪見温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay/"} />
+        <ShareButtons title={"【冬の京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」"} url={"https://croud-travel.pages.dev/winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -630,7 +637,17 @@ export default function KyotoMiyamaTanbaWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【12・1月京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」＆里山雪見温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay/"} />
+        <ShareButtons title={"【冬の京都】美山かやぶきの里＆丹波！白銀の茅葺き集落雪景色と雪灯廊・冬の最高峰「天然ぼたん鍋」"} url={"https://croud-travel.pages.dev/winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-miyama-kayabuki-snow-botannabe-tanba-stay" />
 </div>

@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-roof-tile-towns-stay/" },
-  title: '日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税厳選ガイド淡路瓦・三州瓦・石州瓦',
+  title: '日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税',
   description: '日本の屋根を守り抜いた匠の技と伝統の景観！兵庫「淡路瓦」いぶし銀の風情と淡路牛・あわかん釣りと家族の体験型旅館、愛知「三州瓦」日本一の瓦産地・刈谷エースイン刈谷、島根「石州瓦」日本海の夕日に輝く赤瓦の町並みとMASCOS HOTEL。',
   keywords: '日本三大瓦の町・伝統窯元特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税厳選ガイド淡路瓦・三州瓦・石州瓦',
-    description: '日本の屋根を守り抜いた匠の技と伝統の景観！兵庫「淡路瓦」いぶし銀の風情と淡路牛・あわかん釣りと家族の体験型旅館、愛知「三州瓦」日本一の瓦産地・刈谷エースイン刈谷、島根「石州瓦」日本海の夕日に輝く赤瓦の町並みとMASCOS HOTEL。日本三大瓦の町を巡る工芸と美食の旅を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税',
+    description: '日本の屋根を守り抜いた匠の技と伝統の景観！兵庫「淡路瓦」いぶし銀の風情と淡路牛・あわかん釣りと家族の体験型旅館、愛知「三州瓦」日本一の瓦産地・刈谷エースイン刈谷、島根「石州瓦」日本海の夕日に輝く赤瓦の町並みとMASCOS HOTEL。日本三大瓦の町を巡る工芸と美食の旅を楽天ふるさと納税宿泊クーポンで…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-roof-tile-towns-stay/',
     siteName: 'トラベルポータル',
@@ -160,6 +160,13 @@ export default function Page() {
             日本三大瓦の町・伝統窯元特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大瓦の町＆伝統美・窯元めぐり宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             台風や豪雪、塩害など厳しい日本の気候風土から家々を守り、独特の街並み景観を生み出してきた「日本三大瓦（日本三大瓦産地）」――400年の歴史を誇りキメ細やかな粘土で焼かれる美しいいぶし銀の輝きが特徴の兵庫の「淡路瓦」、三河湾の良質な土と一大窯業地帯として日本一の生産シェアを誇る愛知高浜の「三州瓦」、そして来待釉薬を使って約1300度の高温で焼かれ日本海の夕日に映える独特の赤褐色が美しい島根石見の「石州瓦」。瓦粘土を使った体験工房や歴史ある窯元の小路を散策すれば、伝統工芸の奥深さと職人たちの誇りが伝わってきます。瓦の町周辺の温泉宿を拠点に、淡路島名物の淡路牛や鯛料理、三河湾の海の幸、山陰の日本海鮮魚を堪能する旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -180,14 +187,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税厳選ガイド淡路瓦・三州瓦・石州瓦"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-roof-tile-towns-stay/"} />
+        <ShareButtons title={"日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-roof-tile-towns-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「あわかん～釣りと家族の体験型旅館～」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「あわかん～釣りと家族の体験型旅館～」へは、全室Wi-Fi無料 お車 洲本I.C.下りて約15分 高速バス ＪＲ三宮、新神戸より洲本BCまで約９０分。最寄りの洲本駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「あわかん～釣りと家族の体験型旅館～」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「あわかん～釣りと家族の体験型旅館～」は『お子様支持率NO1の理由はお子様は王様なのだ！あわかん～釣りと家族の体験型旅館～。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「あわかん～釣りと家族の体験型旅館～」と「エースイン刈谷」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「あわかん～釣りと家族の体験型旅館～」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「あわかん～釣りと家族の体験型旅館～」へは、全室Wi-Fi無料 お車 洲本I.C.下りて約15分 高速バス ＪＲ三宮、新神戸より洲本BCまで約９０分。最寄りの洲本駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「あわかん～釣りと家族の体験型旅館～」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「あわかん～釣りと家族の体験型旅館～」は『お子様支持率NO1の理由はお子様は王様なのだ！あわかん～釣りと家族の体験型旅館～。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「あわかん～釣りと家族の体験型旅館～」と「エースイン刈谷」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -544,11 +551,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税厳選ガイド淡路瓦・三州瓦・石州瓦"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-roof-tile-towns-stay/"} />
+        <ShareButtons title={"日本三大瓦の町＆美しいいぶし銀の街並み・赤瓦景観と名湯美食宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-roof-tile-towns-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -601,6 +608,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-roof-tile-towns-stay" />
 </div>
   );

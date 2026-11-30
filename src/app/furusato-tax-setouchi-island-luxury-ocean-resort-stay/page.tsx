@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税厳選ガイド小豆島・鞆の浦・生口島',
+  title: '穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税',
   description: '鏡のように穏やかな青い海、点在する島々のシルエット、心地よい潮風。東洋のエーゲ海と称される瀬戸内海の極上リゾートを厳選！潮の満ち引きで現れるエンジェルロードが目の前の「小豆島国際ホテル」、仙酔島と弁天島を望む全室温泉露天風呂付き大人の隠れ家「鞆の浦温泉 汀邸 遠音近音」、',
   keywords: ["2026年最新", "小豆島", "鞆の浦", "生口島", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-setouchi-island-luxury-ocean-resort-stay/' },
   openGraph: {
-    title: '穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税厳選ガイド小豆島・鞆の浦・生口島',
-    description: '鏡のように穏やかな青い海、点在する島々のシルエット、心地よい潮風。東洋のエーゲ海と称される瀬戸内海の極上リゾートを厳選！潮の満ち引きで現れるエンジェルロードが目の前の「小豆島国際ホテル」、仙酔島と弁天島を望む全室温泉露天風呂付き大人の隠れ家「鞆の浦温泉 汀邸 遠音近音」、しまなみ海道・生口島の豪商屋敷を再生した世界的ラグジュアリー旅館「Azumi Setoda」。オリーブ牛や鯛・タコなど瀬戸内の美食とともに、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税',
+    description: '鏡のように穏やかな青い海、点在する島々のシルエット、心地よい潮風。東洋のエーゲ海と称される瀬戸内海の極上リゾートを厳選！潮の満ち引きで現れるエンジェルロードが目の前の「小豆島国際ホテル」、仙酔島と弁天島を望む全室温泉露天風呂付き大人の隠れ家「鞆の浦温泉 汀邸 遠音近音」、しまなみ海道・生口島の豪商屋…',
     url: baseUrl + '/furusato-tax-setouchi-island-luxury-ocean-resort-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoSetouchiIslandResortStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「小豆島国際ホテル ＜小豆島＞」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「小豆島国際ホテル ＜小豆島＞」へは、土庄港よりお車にて約７分。最寄りの高松（香川）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「小豆島国際ホテル ＜小豆島＞」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「小豆島国際ホテル ＜小豆島＞」は『小豆島で最もエンジェルロードに近いオーシャンビュー絶景リゾート。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「小豆島国際ホテル ＜小豆島＞」と「鞆の浦温泉 汀邸 遠音近音」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「小豆島国際ホテル ＜小豆島＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「小豆島国際ホテル ＜小豆島＞」へは、土庄港よりお車にて約７分。最寄りの高松（香川）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「小豆島国際ホテル ＜小豆島＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「小豆島国際ホテル ＜小豆島＞」は『小豆島で最もエンジェルロードに近いオーシャンビュー絶景リゾート。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「小豆島国際ホテル ＜小豆島＞」と「鞆の浦温泉 汀邸 遠音近音」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoSetouchiIslandResortStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             瀬戸内多島美＆絶景アイランドリゾート特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税厳選ガイド小豆島・鞆の浦・生口島</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             本州と四国に抱かれた瀬戸内海は、世界でも類を見ない穏やかな波と大小無数の島々が織りなす「多島美（たとうび）」の絶景エリア。温暖な気候と豊かなオリーブ畑、レモン畑が広がり、まるで地中海のリゾートを訪れたかのような心地よい開放感に満ちています。1日2回の干潮時にだけ海の中から砂の道が現れる奇跡の絶景「エンジェルロード」に隣接し全室オーシャンビューを誇る香川県「小豆島国際ホテル」、万葉の昔から潮待ちの港として栄え、坂本龍馬ゆかりの鞆の浦で仙酔島を望み全室露天風呂を備える広島県「汀邸 遠音近音」、そしてアマンの創業者エイドリアン・ゼッカ氏が手掛け、瀬戸田の製塩豪商・堀内家の旧邸宅を洗練された美意識で蘇らせた世界最高峰の宿「Azumi Setoda」。瀬戸内海の豊かな海の幸やオリーブ牛、柑橘類を味わいながら過ごす滞在は、日常の喧騒で疲れた心を優しく包み込んでくれます。人気の瀬戸内ラグジュアリー宿に、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期間3年）を使って実質2,000円で滞在し、心豊かな島時間を体験しましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoSetouchiIslandResortStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税厳選ガイド小豆島・鞆の浦・生口島"} url={"https://croud-travel.pages.dev/furusato-tax-setouchi-island-luxury-ocean-resort-stay/"} />
+        <ShareButtons title={"穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-setouchi-island-luxury-ocean-resort-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoSetouchiIslandResortStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -450,7 +457,7 @@ export default function FurusatoSetouchiIslandResortStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税厳選ガイド小豆島・鞆の浦・生口島」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -579,7 +586,17 @@ export default function FurusatoSetouchiIslandResortStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税厳選ガイド小豆島・鞆の浦・生口島"} url={"https://croud-travel.pages.dev/furusato-tax-setouchi-island-luxury-ocean-resort-stay/"} />
+        <ShareButtons title={"穏やかな海と多島美に癒やされる瀬戸内アイランドリゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-setouchi-island-luxury-ocean-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-setouchi-island-luxury-ocean-resort-stay" />
 </div>

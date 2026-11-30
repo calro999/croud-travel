@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ＆新潟地酒の宿5選',
+  title: '【冬の月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ',
   description: '国内第2位の硫黄含有量を誇り、神秘のエメラルドグリーンに輝く越後の名湯「月岡温泉」。「もっと美人になれる温泉」と謳われる美肌の湯に浸かり、11月下旬の初雪から12月の白銀雪景色を望む雪見露天風呂、A5ランク村上牛と日本海の寒ブリ、新潟新酒地酒を味わう名宿5選。',
   keywords: '月岡温泉 宿泊 11月 12月, 月岡温泉 エメラルドグリーン 硫黄泉, 白玉の湯 華鳳, 白玉の湯 泉慶, 摩周 月岡, ホテル清風苑, 村上牛 新潟 冬 温泉, 雪見露天風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay/",
   },
   openGraph: {
-    title: '【11・12月月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ＆新潟地酒の宿5選',
+    title: '【冬の月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ',
     description: '国内第2位の硫黄含有量を誇り、神秘のエメラルドグリーンに輝く越後の名湯「月岡温泉」。「もっと美人になれる温泉」と謳われる美肌の湯に浸かり、11月下旬の初雪から12月の白銀雪景色を望む雪見露天風呂、A5ランク村上牛と日本海の寒ブリ、新潟新酒地酒を味わう名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/32388/32388.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ＆新潟地酒の宿5選",
+        alt: "【冬の月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ",
       }
     ],
   },
@@ -69,7 +69,7 @@ export default function TsukiokaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay#article",
-        "headline": "【11・12月月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ＆新潟地酒の宿5選",
+        "headline": "【冬の月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ",
         "description": "国内第2位の硫黄含有量を誇り、神秘のエメラルドグリーンに輝く越後の名湯「月岡温泉」。「もっと美人になれる温泉」と謳われる美肌の湯に浸かり、11月下旬の初雪から12月の白銀雪景色を望む雪見露天風呂、A5ランク村上牛と日本海の寒ブリ、新潟新酒地酒を味わう名宿5選。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/32388/32388.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -91,54 +91,8 @@ export default function TsukiokaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "月岡温泉のお湯が『エメラルドグリーン』に輝く理由と美肌効果は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "月岡温泉は、日本全国の温泉の中でも第2位（自噴温泉としては実質トップクラス）の遊離硫化水素（硫黄成分）含有量を誇ります。湧き出した瞬間は無色透明ですが、空気に触れて硫黄成分が微細なコロイド粒子に変化し、太陽光の波長が散乱されることで、息をのむほど鮮やかなエメラルドグリーンに発色します。泉質は含硫黄-ナトリウム-塩化物温泉（弱アルカリ性）。余分な角質を取り除いて肌を滑らかにするピーリング効果と、塩分による高い保湿・保温効果を併せ持つため、『もっと美人になれる温泉』『不老長寿の湯』として古くから絶賛されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "月岡温泉の11月・12月の雪景色や降雪時期は？スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "月岡温泉が位置する新発田市は越後平野の東部にあり、11月中旬までは平野部で雪が積もることは稀ですが、11月下旬になると山沿いから初雪が降り始めます。12月に入ると本格的な冬景色となり、庭園露天風呂の木々や屋根に純白の雪が積もる美しい『雪見風呂』のシーズンが到来します。11月下旬以降にお車で訪れる場合は、高速道路（関越道・北陸道・日本海東北道）および一般道ともに冬用タイヤ規制や凍結路面が発生するため、必ずスタッドレスタイヤを装着してお越しください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新潟の最高峰黒毛和牛『村上牛』とはどのようなお肉ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "『村上牛（むらかみぎゅう）』は、新潟県北部の村上市や関川村で丹精込めて育てられた黒毛和牛の中でも、肉質等級が最高ランクのA4・A5ランクに格付けされたものだけに名乗ることが許される超希少ブランド牛です。コシヒカリの稲わらなど良質な飼料と清らかな雪解け水で育てられ、赤身にきめ細かく散りばめられたサシは融点が低く、口に入れた瞬間にとろけるような柔らかさと芳醇な甘みが広がります。月岡温泉の名宿では、ステーキやしゃぶしゃぶ、陶板焼きとして贅沢に供されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京や関西から月岡温泉へのアクセス方法は？新幹線利用時のルートは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東京駅からは上越新幹線で『新潟駅』まで最速約1時間30分〜1時間40分。新潟駅からJR白新線に乗換えて『豊栄駅（とよさかえき）』まで約15〜20分。豊栄駅からは月岡温泉行きの直行シャトルバスが運行されており、約20分で温泉街へ到着します（東京から合計約2時間30分）。また新潟駅や新発田駅からレンタカーを利用するルートも快適です。関西・名古屋方面からは東海道新幹線または飛行機（新潟空港）経由でアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "月岡温泉街の散策スポットや名物『足湯湯足美（ゆたび）』について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "温泉街の中心部には、入浴料無料の大型足湯施設『あしゆ 湯足美（ゆたび）』があり、夜間は和傘の美しいライトアップが実施されます。また温泉街には、新潟全酒蔵の地酒の試飲ができる『新潟地酒 蔵』、新潟特産の干物や珍味を炭火で炙って食べられる『新潟地魚 旨』、煎餅の手焼きや絵付け体験ができる『新潟米 煎』など、新潟の魅力を五感で体験できるテーマショップが点在しており、浴衣姿で情緒ある街歩きが楽しめます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay#hotels",
         "itemListElement": [
@@ -300,6 +254,13 @@ export default function TsukiokaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月月岡温泉のエメラルド美肌名湯と初冬味覚】<br className="hidden sm:inline" />
             国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ＆新潟地酒の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             国内第2位の硫黄含有量を誇り、神秘のエメラルドグリーンに輝く「白玉の湯」。11月下旬の初雪から12月の白銀雪化粧へと移ろう越後の原風景。とろける極上肉「村上牛」と日本海の寒ブリ、新米コシヒカリと搾りたて地酒に心酔する初冬の名宿ガイド。
           </p>
@@ -310,7 +271,7 @@ export default function TsukiokaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ＆新潟地酒の宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay/"} />
+        <ShareButtons title={"【冬の月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ"} url={"https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -687,7 +648,7 @@ export default function TsukiokaWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-emerald-200 transition">あわら温泉 庭園露天風呂と黄色いタグ付き越前がにの宿</h3>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-emerald-900/80 hover:bg-emerald-900 p-4 rounded-2xl transition border border-emerald-800/50 block group"
             >
               <span className="text-xs text-emerald-300 font-semibold block mb-1">山形・銀山</span>
@@ -702,7 +663,17 @@ export default function TsukiokaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ＆新潟地酒の宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay/"} />
+        <ShareButtons title={"【冬の月岡温泉のエメラルド美肌名湯と初冬味覚】国内屈指の硫黄泉雪見露天と村上牛・初冬寒ブリ"} url={"https://croud-travel.pages.dev/winter-niigata-tsukioka-onsen-emerald-bihada-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-niigata-tsukioka-onsen-emerald-bihada-stay" />
 </div>

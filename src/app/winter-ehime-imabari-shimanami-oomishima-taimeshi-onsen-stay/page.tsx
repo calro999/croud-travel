@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選',
+  title: '【冬の今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選',
   description: '冬の瀬戸内海は澄み渡る青空と多島美が最も美しく輝く季節。世界初の三連吊橋「来島海峡大橋」が架かる愛媛県今治市と、日本総鎮守・大山祇神社が鎮座する大三島。',
   keywords: '今治 ホテル, しまなみ海道 ホテル, 大山祇神社 初詣, 来島海峡大橋 絶景, 鈍川温泉, 今治国際ホテル, GLAMPROOK しまなみ, 来島天然真鯛, 11月 12月 1月 愛媛 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選',
+    title: '【冬の今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選',
     description: '冬の瀬戸内海は澄み渡る青空と多島美が最も美しく輝く季節。世界初の三連吊橋「来島海峡大橋」が架かる愛媛県今治市と、日本総鎮守・大山祇神社が鎮座する大三島。',
     url: 'https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay/',
     type: 'article'
@@ -165,14 +165,14 @@ export default function EhimeImabariWinterFeaturePage() {
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "【11・12・1月今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選",
+            "name": "【冬の今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選",
             "item": 'https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay/'
           }
         ]
       },
       {
         "@type": "Article",
-        "headline": "【11・12・1月今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選",
+        "headline": "【冬の今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選",
         "description": "冬の瀬戸内海は澄み渡る青空と多島美が最も美しく輝く季節。世界初の三連吊橋「来島海峡大橋」が架かる愛媛県今治市と、日本総鎮守・大山祇神社が鎮座する大三島。激流で引き締まる冬の最高峰「来島海峡天然真鯛」の鯛めしや鯛鍋、伊予牛、今治鉄板焼き鳥に舌鼓を打ち、美肌の名湯「鈍川温泉」や「湯ノ浦温泉」で心身を温める。楽天APIから最新取得した信頼の名宿5選を徹底特集します。",
         "author": {
           "@type": "Organization",
@@ -188,53 +188,7 @@ export default function EhimeImabariWinterFeaturePage() {
         },
         "datePublished": "2026-11-01",
         "dateModified": "2026-11-15"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬（11月〜1月）のしまなみ海道（来島海峡大橋・亀老山）の景観と寒さの特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "瀬戸内海は年間を通じて温暖な気候ですが、11月下旬から1月にかけては日本海側のような豪雪や極端な冷え込みは少なく、冬晴れ（快晴）の日が多いのが大きな魅力です。大気の透明度が高いため、来島海峡大橋の雄大な幾何学模様や、大島・亀老山（きろうさん）展望台からのパノラマビューは一年で最も遠くまで澄み渡り、遠く西日本最高峰・石鎚山の雪化粧した連峰まで見渡せます。ただし、海峡部や橋の上は海風が強く吹き抜けるため、体感温度は低くなります。防風性の高いマウンテンパーカーやダウンジャケット、手袋を準備しておくのがおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "日本総鎮守「大山祇神社（大三島）」の新春初詣（1月）の由緒と見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大山祇神社は全国に約1万社ある山祇神社や三島神社の総本社で、「日本総鎮守」の扁額を掲げる日本屈指のパワースポットです。境内中央には樹齢約2,600年の天然記念物「雨乞いの楠」が神々しくそびえ立ち、パワースポットとして知られます。また併設の宝物館（紫陽殿・国宝館）には、源頼朝、源義経、武蔵坊弁慶、巴御前、河野通有など歴代の武将が奉納した国宝・重要文化財指定の甲冑や刀剣が日本全国の約8割近く収蔵されています。新春には開運厄除け、必勝祈願、家内安全を祈る参拝者で賑わい、大三島の穏やかな冬景色とともに厳かな時間を過ごせます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の「来島海峡天然真鯛」が特に美味しい理由と、名物グルメ「今治鯛めし」の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "来島海峡は日本三大急潮の一つに数えられ、最大潮流が10ノット（時速約18km）にも達する激流の海です。この激流にもまれて泳ぐ天然真鯛は骨が太く身が引き締まり、冬の低水温を乗り切るためにたっぷりと上質な脂を蓄えます。愛媛の鯛めしには、松山・今治風の「炊き込み鯛めし」と、宇和島風の「生の鯛刺身をタレと卵に絡める鯛めし」の2種類がありますが、今治では土鍋や釜でふっくらと炊き上げた鯛めしが冬の定番。出汁を吸ったご飯と鯛の旨みが口いっぱいに広がり、最後に熱々の出汁をかけて鯛茶漬けにするのも極上の味わいです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "今治市内の温泉地「鈍川温泉」と「湯ノ浦温泉」の特徴や違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「鈍川温泉（にぶかわおんせん）」は今治市郊外の山あいに位置し、道後温泉と並ぶ伊予の三名湯。pH9.9という非常に強いアルカリ性単純泉で、石鹸のように肌の角質を落とす「美人の湯」として有名です。静かな渓谷美と名物キジ鍋・猪鍋が楽しめます。一方の「湯ノ浦温泉」は瀬戸内海を見晴らす高台に位置し、四国で初めて国民保養温泉地に指定された名湯百選の地。弱アルカリ性のラドン・フッ素を含む泉質で、神経痛や疲労回復、冷え性に優れています。山の秘湯風情なら鈍川、海沿いのリゾート感なら湯ノ浦と、好みに応じて選べます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬のしまなみ海道の観光ルートやレンタカー移動の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬のしまなみ海道（西瀬戸自動車道）は高速道路として全線開通しており、凍結や積雪による通行止めは年に数回程度と極めて稀です。今治駅から大島（亀老山）、伯方島、大三島（大山祇神社）までは車で片道約30〜45分程度と非常にアクセス良好。ドライブウェイとしての快適さは日本随一です。サイクリングを楽しむ場合は冬の海風対策としてウィンドブレーカーや防風手袋が必須ですが、冬の澄んだ瀬戸内海と島々の景観を爽快に楽しむことができます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
 
@@ -253,6 +207,13 @@ export default function EhimeImabariWinterFeaturePage() {
             11月・12月・1月冬の特選旅｜愛媛・今治＆しまなみ海道
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！<br className="hidden sm:inline" /> 来島天然真鯛と名湯に寛ぐ厳選宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             瀬戸内海の多島美を貫く「しまなみ海道」。冬は青空の澄み渡る日が多く、来島海峡大橋の幾何学美と紺碧の海、遠く白雪の石鎚山連峰が織りなす大パノラマが最も鮮やかに望める奇跡のシーズンです。日本総鎮守・大山祇神社での新春開運初詣、来島海峡の激流に育まれた冬の最高峰「寒真鯛」の鯛めしや鯛ちり鍋、伊予牛、今治鉄板焼き鳥。伊予の三名湯「鈍川温泉」や「湯ノ浦温泉」の美肌湯に癒やされる特別な冬旅をご提案します。
           </p>
@@ -264,7 +225,7 @@ export default function EhimeImabariWinterFeaturePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay/"} />
+        <ShareButtons title={"【冬の今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -594,7 +555,17 @@ export default function EhimeImabariWinterFeaturePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay/"} />
+        <ShareButtons title={"【冬の今治】冬の来島海峡絶景＆日本総鎮守・大山祇神社新春初詣！来島天然真鯛と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ehime-imabari-shimanami-oomishima-taimeshi-onsen-stay" />
 </div>

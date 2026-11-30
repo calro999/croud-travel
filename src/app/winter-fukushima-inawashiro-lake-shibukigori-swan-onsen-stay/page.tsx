@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【12・1月福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏・福島牛名宿5選',
+  title: '【冬の福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏',
   description: '厳冬期の福島・猪苗代湖は、大自然が創り出す奇跡の氷結アート「しぶき氷」と、シベリアから飛来する数千羽の優雅な白鳥たちが出迎える幻想的な白銀の世界です。',
   keywords: '猪苗代湖 ホテル, 磐梯熱海温泉 旅館, 猪苗代湖 しぶき氷, 猪苗代湖 白鳥, 磐梯山 雪景色, ホテルリステル猪苗代, ホテル華の湯, 四季彩一力, 守田屋, 12月 1月 福島 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay/"
   },
   openGraph: {
-    title: '【12・1月福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏・福島牛名宿5選',
+    title: '【冬の福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏',
     description: '厳冬期の福島・猪苗代湖は、大自然が創り出す奇跡の氷結アート「しぶき氷」と、シベリアから飛来する数千羽の優雅な白鳥たちが出迎える幻想的な白銀の世界です。',
     url: 'https://croud-travel.pages.dev/winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay/',
     siteName: '地域の宿探訪',
@@ -86,7 +86,7 @@ export default function FukushimaInawashiroBandaiWinterPage() {
               access: "ＪＲ郡山駅より磐梯西線乗換、磐梯熱海駅（１５分）下車、徒歩５分/磐越自動車道磐梯熱海ICより１０分",
               special: "創業100年！季節の花木を愛でる日本庭園の眺望。温泉と自慢の料理で至福のひと時を。 ワーケーション可",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F27936%2F27936.html",
-              story: "皇族や文人墨客にも愛されてきた創業百余年の老舗高級旅館「磐梯熱海温泉 四季彩 一力（いちりき）」。五百川に面した広大な日本庭園「水輪園」を抱き、冬には見事な雪吊りと白銀の雪景色が静寂の中に浮かび上がります。客室の大きな窓からは一枚の日本画のような雪庭が広がり、日常の喧騒を完全に忘れさせてくれます。大浴場や露天風呂に注ぐ名湯は源泉かけ流し。ぬくもりのある木造りの湯船で五百川のせせらぎを聞きながら極上の雪見風呂を堪能できます。夕食は旬の最高級食材を贅沢に用いた本格懐石料理。冬の日本海の寒魚や福島牛、手打ち蕎麦が美しい器に彩られ、至高の時間を演出します。",
+              story: "皇族や文人墨客にも愛されてきた創業百余年の老舗高級旅館「磐梯熱海温泉 四季彩 一力（いちりき）」。五百川に面した広大な日本庭園「水輪園」を抱き、冬には見事な雪吊りと白銀の雪景色が静寂の中に浮かび上がります。客室の大きな窓からは一枚の日本画のような雪庭が広がり、日常の喧騒を完全に忘れさせてくれます。大浴場や露天風呂に注ぐ名湯は源泉かけ流し。ぬくもりのある木造りの湯船で五百川のせせらぎを聞きながら極上の雪見風呂を堪能できます。夕食は旬の極上食材を贅沢に用いた本格懐石料理。冬の日本海の寒魚や福島牛、手打ち蕎麦が美しい器に彩られ、至高の時間を演出します。",
               roomTip: "庭園露天風呂付き客室。雪化粧した名園「水輪園」を独占しながら、誰にも邪魔されず名湯に浸かる究極のプライベートステイ。",
               gourmetTip: "料理長渾身の「冬の特選会席」。厳選黒毛和牛のしゃぶしゃぶやすき焼き、冬の旬魚の造り、地元の美酒ペアリングが秀逸。",
               highlights: [
@@ -168,7 +168,7 @@ export default function FukushimaInawashiroBandaiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay/"
         },
-        "headline": "【12・1月福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏・福島牛名宿5選",
+        "headline": "【冬の福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏",
         "description": "厳冬期の福島・猪苗代湖は、大自然が創り出す奇跡の氷結アート「しぶき氷」と、シベリアから飛来する数千羽の優雅な白鳥たちが出迎える幻想的な白銀の世界です。湖畔の天神浜では強い西風と波しぶきが樹木を凍りつかせ、巨大な氷の彫刻のような絶景が出現。冠雪した秀峰・磐梯山を背に、開湯800年を誇る「萩姫伝説」の名湯・磐梯熱海温泉の美肌雪見露天風呂で体の芯まで温まる至福のひととき。会津地鶏、新鮮な極上馬刺し、福島牛すき焼きの美食を堪能する厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function FukushimaInawashiroBandaiWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">猪苗代湖＆磐梯熱海温泉！<br className="hidden sm:inline" /> 奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏・福島牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             厳冬期の猪苗代湖（天鏡湖）は、氷点下の強風と波しぶきが岸辺の樹木を凍らせて創り出す奇跡の自然氷結アート「しぶき氷」と、シベリアから飛来する数千羽の優雅な白鳥たちが出迎える白銀の別世界。冠雪した秀峰・磐梯山を望み、開湯800年「萩姫伝説」の美肌湯・磐梯熱海温泉で極上の雪見風呂に浸かる。会津地鶏、極上馬刺し、福島牛の贅沢な味覚を味わう至高の冬旅へご案内します。
@@ -260,7 +267,7 @@ export default function FukushimaInawashiroBandaiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【12・1月福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏・福島牛名宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay/"} />
+        <ShareButtons title={"【冬の福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏"} url={"https://croud-travel.pages.dev/winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -625,7 +632,17 @@ export default function FukushimaInawashiroBandaiWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【12・1月福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏・福島牛名宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay/"} />
+        <ShareButtons title={"【冬の福島】猪苗代湖＆磐梯熱海温泉！奇跡の「しぶき氷」と白鳥飛来・雪見露天風呂と会津地鶏"} url={"https://croud-travel.pages.dev/winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukushima-inawashiro-lake-shibukigori-swan-onsen-stay" />
 </div>

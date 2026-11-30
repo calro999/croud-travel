@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天・冬のどぐろ塩焼き＆新潟和牛会席の宿5選',
+  title: '【冬の新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天',
   description: '11月から12月にかけて新潟県・妙高山麓は、標高2,454mの日本百名山・妙高山が初雪の白銀に輝き、豪雪地帯ならではの純白の冬景色が広がります。',
   keywords: '赤倉温泉 宿泊, 妙高高原 11月 12月, 赤倉観光ホテル, ホテル太閤, 赤倉ホテル, お宿ふるや, 香風館, 妙高山 雪景色, 赤倉温泉 美肌の湯, 新潟 のどぐろ 宿, にいがた和牛 赤倉温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/"
   },
   openGraph: {
-    title: '【11・12月新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天・冬のどぐろ塩焼き＆新潟和牛会席の宿5選',
+    title: '【冬の新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天',
     description: '11月から12月にかけて新潟県・妙高山麓は、標高2,454mの日本百名山・妙高山が初雪の白銀に輝き、豪雪地帯ならではの純白の冬景色が広がります。',
     url: 'https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -45,7 +45,7 @@ const faqList = [
   },
   {
     "q": "冬の妙高高原を車で訪れる際の注意点は？冬用タイヤはいつから必要ですか？",
-    "a": "11月中旬以降の妙高高原エリアへのドライブは、スタッドレスタイヤの装着が絶対に不可欠です。上信越自動車道（妙高高原ICや信濃町IC周辺）では冬用タイヤ規制が頻繁に実施されます。また、温泉街へ続く坂道やカーブは路面凍結（アイスバーン）や圧雪路面となるため、四輪駆動（4WD）車が推奨されます。運転に自信がない方は、北陸新幹線・上越妙高駅からえちごトキめき鉄道に乗り換え、妙高高原駅から各宿の送迎バスや路線バスを利用するのが最も安全です。"
+    "a": "11月中旬以降の妙高高原エリアへのドライブは、スタッドレスタイヤの装着がぜひ不可欠です。上信越自動車道（妙高高原ICや信濃町IC周辺）では冬用タイヤ規制が頻繁に実施されます。また、温泉街へ続く坂道やカーブは路面凍結（アイスバーン）や圧雪路面となるため、四輪駆動（4WD）車が推奨されます。運転に自信がない方は、北陸新幹線・上越妙高駅からえちごトキめき鉄道に乗り換え、妙高高原駅から各宿の送迎バスや路線バスを利用するのが最も安全です。"
   },
   {
     "q": "11月・12月に赤倉温泉で味わえる新潟の冬の旬グルメは何ですか？",
@@ -68,7 +68,7 @@ export default function AkakuraOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/"
         },
-        "headline": "【11・12月新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天・冬のどぐろ塩焼き＆新潟和牛会席の宿5選",
+        "headline": "【冬の新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天",
         "description": "11月から12月にかけて新潟県・妙高山麓は、標高2,454mの日本百名山・妙高山が初雪の白銀に輝き、豪雪地帯ならではの純白の冬景色が広がります。文化13年（1816年）開湯、妙高山北地獄谷から湧き出る源泉は、「肌を滑らかにする炭酸水素塩泉」と「肌を保湿しコーティングする硫酸塩泉」を併せ持つ日本有数のダブル美肌温泉。創業1937年のクラシックリゾートからの雪海パノラマ、日本海・直江津港や能生漁港から直送される高級魚「冬のどぐろ」の塩焼きや刺身、とろける霜降りの「にいがた和牛」、妙高・魚沼産コシヒカリの新米と地酒を味わう至高の妙高名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/32250/32250.jpg",
         "datePublished": "2026-10-25T04:00:00+09:00",
@@ -110,54 +110,7 @@ export default function AkakuraOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "妙高赤倉温泉の11月・12月の気候や気温、積雪状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "妙高高原（赤倉温泉）は標高約700〜1,000mの高冷地に位置し、日本有数の豪雪地帯として知られます。11月上旬から最低気温が0℃近くまで下がり、11月中旬には妙高山（標高2,454m）が本格冠雪、11月下旬には温泉街にも初雪が舞います。12月に入ると平年で数十センチから1メートル以上の積雪となり、完全な白銀の世界となります。最高気温でも0〜3℃、夜間はマイナス5℃以下まで冷え込むため、ダウンジャケット、防寒インナー、防水防寒ブーツが必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "赤倉温泉のお湯が「ダブル美肌の湯」と呼ばれる理由と泉質の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "赤倉温泉の源泉は妙高山の中腹・北地獄谷から引湯されており、泉質は「カルシウム・マグネシウム・ナトリウム-硫酸塩・炭酸水素塩温泉（低張性 中性 高温泉）」です。炭酸水素塩泉は肌の古い角質や皮脂を優しく洗い流す「クレンジング作用（美白・つるつる効果）」があり、硫酸塩泉は肌に潤いを与えて乾燥を防ぐ「保湿・保水ベール作用」を持っています。この2つの美肌泉質を併せ持つため、一度の入浴で角質ケアとスキンケアが同時に完了する奇跡の名湯と称されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の妙高高原を車で訪れる際の注意点は？冬用タイヤはいつから必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月中旬以降の妙高高原エリアへのドライブは、スタッドレスタイヤの装着が絶対に不可欠です。上信越自動車道（妙高高原ICや信濃町IC周辺）では冬用タイヤ規制が頻繁に実施されます。また、温泉街へ続く坂道やカーブは路面凍結（アイスバーン）や圧雪路面となるため、四輪駆動（4WD）車が推奨されます。運転に自信がない方は、北陸新幹線・上越妙高駅からえちごトキめき鉄道に乗り換え、妙高高原駅から各宿の送迎バスや路線バスを利用するのが最も安全です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月に赤倉温泉で味わえる新潟の冬の旬グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の新潟はまさに美食の宝庫です。日本海で水揚げされる「のどぐろ（アカムツ）」は初冬から真冬にかけて脂の乗りが最高潮に達し、香ばしい塩焼きやお造りが格別です。また、とろけるような肉質と上質な脂が特徴の「にいがた和牛」、秋に収穫されたばかりのツヤツヤの「妙高・魚沼産新米コシヒカリ」、新潟の冬の郷土料理「のっぺ汁」などが楽しめます。妙高市内の蔵元（千代の光、鮎正宗、君の井）が醸す初冬の新酒（しぼりたて）とのペアリングも格別です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "赤倉観光ホテルからの「雲海」は11月・12月にも見られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "標高1,000mに建つ赤倉観光ホテルからは、11月から12月上旬にかけても条件が揃えば見事な雲海が発生します。特に「前日に雨や雪が降り、翌朝が晴れて風がなく、放射冷却で冷え込んだ早朝」に善光寺平や野尻湖周辺に濃い霧が溜まり、雲海が出現しやすくなります。白銀に輝く北信越の山々と雲海が朝日を浴びて黄金色に染まる光景は、一生の思い出に残る絶景です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function AkakuraOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月新潟・妙高赤倉温泉】<br className="hidden sm:inline" />
             初雪の妙高山とダブル美肌露天・冬のどぐろ＆新潟和牛会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             開湯200余年、炭酸水素塩泉と硫酸塩泉が織りなす極上の美肌名湯。初雪に染まる霊峰・妙高山の雄姿を仰ぎ、冬の日本海から届く極上のどぐろとにいがた和牛を味わう至高の雪国リゾート。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天・冬のどぐろ塩焼き＆新潟和牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/"} />
+        <ShareButtons title={"【冬の新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天"} url={"https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -620,7 +580,17 @@ export default function AkakuraOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天・冬のどぐろ塩焼き＆新潟和牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/"} />
+        <ShareButtons title={"【冬の新潟・妙高赤倉温泉の初雪妙高山と開湯200年名湯】硫酸塩・炭酸水素塩のダブル美肌露天"} url={"https://croud-travel.pages.dev/winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-niigata-myoko-akakura-onsen-snow-nodoguro-stay" />
 </div>

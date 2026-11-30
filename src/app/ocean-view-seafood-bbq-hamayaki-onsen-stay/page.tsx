@@ -48,24 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "絶景オーシャンビュー＆海鮮浜焼き温泉宿の旅行でおすすめの予約時期やタイミングは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "人気の日程（連休や週末）は1〜2ヶ月前には満室になることが多いため、早期予約（早割プラン）の利用がおすすめです。また楽天トラベルの「5と0のつく日」キャンペーンを活用すると最大20%オフのクーポンが併用でき、最もお得に予約できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "絶景オーシャンビュー＆海鮮浜焼き温泉宿の宿選びで失敗しないためのポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "宿泊者レビューのお風呂・お食事・接客評価が4.3以上の宿を選ぶと満足度が非常に高くなります。またアクセス手段（送迎バスの有無など）やプランに含まれる特典を事前に確認しておくと安心です。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「熱海温泉 海辺の宿 長濱苑」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「熱海温泉 海辺の宿 長濱苑」へは、■ＪＲ伊東線 伊豆多賀駅より＜徒歩5分＞急坂あり ■熱海駅～バス２５分 バス停「長浜」目の前。最寄りの伊豆多賀駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「熱海温泉 海辺の宿 長濱苑」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「熱海温泉 海辺の宿 長濱苑」は『潮風に吹かれる温泉宿で伊豆の新鮮な海の幸を堪能！天然温泉の貸切風呂で優雅なひと時をお過ごしください。 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「熱海温泉 海辺の宿 長濱苑」と「湯野浜温泉 竹屋ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
   const hotels: any[] = [
@@ -173,6 +156,13 @@ export default function Page() {
             <span>海鮮浜焼き×絶景オーシャンビュー</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight font-journal-serif leading-tight">海を望む絶景オーシャンビュー＆獲れたて海鮮浜焼き・磯料理が自慢の温泉宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base leading-relaxed">
             どこまでも続く青い海と水平線を眺めながら、旬のサザエやホタテ、伊勢海老を目の前で香ばしく焼き上げる浜焼きバイキング＆舟盛り磯会席。波音をBGMに湯浴みを楽しむ至福のオーシャンフロント温泉宿を厳選しました。
           </p>
@@ -589,6 +579,16 @@ export default function Page() {
         </div>
       </main>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="ocean-view-seafood-bbq-hamayaki-onsen-stay" />
 </div>
   );

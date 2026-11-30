@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ＆寒ブリしゃぶしゃぶの宿5選',
+  title: '【冬の天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ',
   description: '日本三景の筆頭・京都府丹後天橋立。11月6日の冬のズワイガニ漁解禁とともに美食の最高峰シーズンが開幕に合わせて訪れたい周辺の厳選宿をまとめました。',
   keywords: '天橋立 宿泊 11月 12月, 天橋立 カニ 解禁, 間人ガニ 旅館 天橋立, 松葉ガニ カニ刺し 天橋立, 天橋立温泉 文珠荘 北野屋, 天橋立 冬 雪景色 飛龍観, 寒ブリしゃぶしゃぶ 丹後',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay/",
   },
   openGraph: {
-    title: '【11・12月天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ＆寒ブリしゃぶしゃぶの宿5選',
+    title: '【冬の天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ',
     description: '日本三景の筆頭・京都府丹後天橋立。11月6日の冬のズワイガニ漁解禁とともに美食の最高峰シーズンが開幕に合わせて訪れたい周辺の厳選宿をまとめました。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/76913/76913.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ＆寒ブリしゃぶしゃぶの宿5選",
+        alt: "【冬の天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function AmanohashidateWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay#article",
-        "headline": "【11・12月天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ＆寒ブリしゃぶしゃぶの宿5選",
+        "headline": "【冬の天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ",
         "description": "日本三景の筆頭・京都府丹後天橋立。11月6日の冬のズワイガニ漁解禁とともに美食の最高峰シーズンが開幕。松並木にうっすらと初雪が降り積もる「白砂青松の幻雪景」、地下1,500mから湧き出る茶褐色の美肌湯「天橋立温泉」、そして幻の極上「間人ガニ（たいざがに）」や丹後若狭湾の寒ブリしゃぶしゃぶを味わう至高の冬名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/76913/76913.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function AmanohashidateWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "丹後・天橋立の冬のズワイガニ漁解禁日と旬の時期は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "京都府丹後地方や日本海側のズワイガニ漁は、毎年『11月6日0時』に一斉に解禁されます。11月上旬から翌年3月下旬までが松葉ガニのシーズンですが、特に11月中旬〜12月下旬はカニの身入りが良く、雌ガニ（コッペガニ・セコガニ）の内子・外子を味わえる貴重な時期です。京都府間人（たいざ）港で水揚げされる幻の『間人ガニ（緑タグ）』や舞鶴港の『津居山ガニ』など、極上のブランドガニが各宿の会席を彩ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "天橋立の雪景色（白砂青松の幻雪景）はいつ頃見られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天橋立で雪景色が見られるのは、例年12月上旬から2月にかけてです。約5,000本の松並木にうっすらと純白の雪が降り積もり、青い海と白い砂浜、雪をかぶった緑の松が織りなす光景は『幻雪の天橋立』と呼ばれ、日本三景の中でも屈指の幽玄な美しさを誇ります。天橋立ビューランド（南側・飛龍観）や傘松公園（北側・昇龍観）の展望台から見下ろす雪のパノラマは息をのむ絶景です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "京都駅や大阪駅からのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR京都駅からは特急『はしだて』号で乗り換えなし約2時間5分で天橋立駅に到着します。JR新大阪駅・大阪駅からは特急『こうのとり』で福知山駅乗り換え、京都丹後鉄道で約2時間15分です。お車の場合は京都縦貫自動車道が全線開通しているため、京都市内から約1時間30分〜2時間、大阪市内から約2時間とドライブも快適。12月中旬以降にお車でお越しの際はスタッドレスタイヤの装着をおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "天橋立温泉の泉質と特徴は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天橋立温泉は1999年に地下1,500メートルから湧出した比較的新しい名湯で、『神妙の湯』の別名を持ちます。泉質は含塩化土類食塩泉（ナトリウム-塩化物泉）で、空気に触れると微かに茶褐色を帯びるのが特徴です。海水のミネラルと塩分を豊富に含み、とろりとした湯ざわりで肌がしっとりすべすべになる『美肌の湯』として知られます。塩分が膜を作るため保温効果が極めて高く、冬でも湯冷めしません。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay#hotels",
         "itemListElement": [
@@ -288,6 +250,13 @@ export default function AmanohashidateWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月天橋立の白砂青松雪景色とカニ漁解禁】<br className="hidden sm:inline" />
             日本三景を望む冬の美肌湯・幻の間人ガニ＆寒ブリしゃぶしゃぶの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月6日、日本海のズワイガニ漁解禁で美食の最盛期を迎える「海の京都・丹後天橋立」。雪化粧した約5,000本の松並木が海を渡る奇跡の絶景。茶褐色のとろみある天橋立温泉に癒やされ、幻の間人ガニと極上寒ブリに酔いしれる冬の至高旅。
           </p>
@@ -298,7 +267,7 @@ export default function AmanohashidateWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ＆寒ブリしゃぶしゃぶの宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ"} url={"https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -723,7 +692,17 @@ export default function AmanohashidateWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ＆寒ブリしゃぶしゃぶの宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の天橋立の白砂青松雪景色とカニ漁解禁】日本三景を望む冬の美肌湯・幻の間人ガニ"} url={"https://croud-travel.pages.dev/winter-kyoto-amanohashidate-matsuba-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-amanohashidate-matsuba-crab-stay" />
 </div>

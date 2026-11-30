@@ -26694,7 +26694,7 @@
       ]
     }
   },
-  "kumamoto-kurokawa-onsen-stay": {
+  "posts/kurokawa-famous-things-gourmet-hotels-guide": {
     "kurokawa_river": {
       "label": "田の原川沿い・川端通りの老舗木造旅館",
       "query": "黒川温泉 川端通り 旅館 露天風呂 熊本",
@@ -27479,7 +27479,7 @@
       ]
     }
   },
-  "hyogo-kinosaki-onsen-stay": {
+  "hyogo-kinosaki-solo-retreat-onsen-stay": {
     "kinosaki_river_walk": {
       "label": "大谿川・柳並木沿いの風情ある老舗旅館",
       "query": "城崎温泉 柳並木 旅館 露天風呂 兵庫",
@@ -28239,7 +28239,7 @@
       ]
     }
   },
-  "oita-yufuin-kinrin-lake-stay": {
+  "oita-yufuin-kinrin-lake-retreat-stay": {
     "kinrin_lake_walk": {
       "label": "金鱗湖周辺・朝霧を望む静寂の隠れ家宿",
       "query": "由布院 金鱗湖 旅館 露天風呂 温泉 湯布院",
@@ -29659,7 +29659,7 @@
       ]
     }
   },
-  "yamagata-ginzan-onsen-retro-stay": {
+  "posts/ginzan-onsen-obanazawa-hotels-guide": {
     "ginzan_river_side": {
       "label": "銀山川沿い・大正ロマン木造建築の老舗宿",
       "query": "銀山温泉 旅館 露天風呂 山形 尾花沢",
@@ -35354,7 +35354,7 @@
       ]
     }
   },
-  "miyazaki-takachiho-gorge-myth-stay": {
+  "miyazaki-takachiho-gorge-myth-power-stay": {
     "takachiho_gorge_boat": {
       "label": "高千穂峡・真名井の滝周辺の風情ある名門宿",
       "query": "高千穂 旅館 温泉",
@@ -48487,7 +48487,7 @@
       ]
     }
   },
-  "saga-karatsu-yobuko-squid-stay": {
+  "saga-karatsu-yobuko-genkai-squid-stay": {
     "karatsu_castle_matsubara_stay": {
       "label": "唐津城＆虹の松原一望・唐津湾オーシャンビュー名旅館",
       "query": "唐津 温泉 旅館 佐賀 宿泊",
@@ -62647,7 +62647,7 @@
       ]
     }
   },
-  "nagano-hakuba-tsugaike-alps-stay": {
+  "nagano-hakuba-happo-tsugaike-alps-stay": {
     "hakuba_mountain_resort_stay": {
       "label": "白馬八方尾根＆岩岳至近・北アルプス展望マウンテンリゾート",
       "query": "白馬 ホテル リゾート 温泉 八方 露天風呂 宿泊 長野",
@@ -92224,7 +92224,7 @@
       ]
     }
   },
-  "hiroshima-miyajima-itsukushima-shrine-stay": {
+  "hiroshima-miyajima-itsukushima-stay": {
     "itsukushima_floating_torii_stay": {
       "label": "世界遺産宮島・嚴島神社海上大鳥居ライトアップ宿",
       "query": "宮島 嚴島神社 旅館 温泉",
@@ -100009,7 +100009,7 @@
       ]
     }
   },
-  "kumamoto-amakusa-sakitsu-dolphin-islands-stay": {
+  "kumamoto-amakusa-islands-sakitsu-stay": {
     "sakitsu_church_world_heritage_stay": {
       "label": "世界遺産・天草の崎津集落（海の天主堂）＆キリシタン史跡宿",
       "query": "天草 旅館 温泉 下島",
@@ -100574,7 +100574,7 @@
       ]
     }
   },
-  "nagano-azumino-wasabi-hotaka-art-stay": {
+  "nagano-azumino-wasabi-hotaka-stay": {
     "daio_wasabi_farm_watermill_stay": {
       "label": "大王わさび農場・蓼川水車小屋＆湧水クリアカヤック体験宿",
       "query": "安曇野 ホテル 温泉 リゾート",
@@ -101459,7 +101459,7 @@
       ]
     }
   },
-  "kagoshima-ibusuki-sand-bath-kaimondake-stay": {
+  "kagoshima-ibusuki-sand-onsen-stay": {
     "ibusuki_natural_sand_bath_stay": {
       "label": "世界唯一・天然砂むし温泉「砂楽」＆錦江湾オーシャンビュー名湯宿",
       "query": "指宿温泉 旅館 砂むし 露天風呂",
@@ -119060,7 +119060,7 @@
       ]
     }
   },
-  "furusato-tax-three-great-medicinal-baths-onsen-stay": {
+  "furusato-tax-three-great-medicinal-springs-healing-stay": {
     "kusatsu_yakuto": {
       "label": "群馬県草津町ふるさと納税・日本三大名泉草津温泉の強酸性硫黄泉と湯畑散策名宿",
       "hotels": [
@@ -121314,7 +121314,7 @@
       ]
     }
   },
-  "furusato-tax-three-great-sand-dunes-resort-stay": {
+  "furusato-tax-three-great-sand-dunes-coastal-stay": {
     "tottori_dune": {
       "label": "鳥取県鳥取市ふるさと納税・日本最大の起伏を誇る鳥取砂丘と日本海旬鮮会席温泉リゾート",
       "hotels": [
@@ -121648,7 +121648,7 @@
       ]
     }
   },
-  "furusato-tax-three-great-illuminations-resort-stay": {
+  "furusato-tax-three-great-illuminations-stay": {
     "ashikaga_illumi": {
       "label": "栃木県足利市ふるさと納税・日本三大イルミネーションあしかがフラワーパーク光の花の庭ホテル",
       "hotels": [
@@ -122528,7 +122528,7 @@
   "star_achi": [],
   "star_bisei": [],
   "star_ishigaki": [],
-  "furusato-tax-three-great-rapids-river-activity-stay": {
+  "furusato-tax-three-great-rapids-river-boat-stay": {
     "rapid_mogami": {
       "label": "山形県戸沢村・大蔵村ふるさと納税・日本三大急流最上川舟下りと芭蕉ゆかりの峡谷温泉宿",
       "hotels": [
@@ -125933,7 +125933,7 @@
       ]
     }
   },
-  "furusato-tax-three-great-pine-groves-ocean-stay": {
+  "furusato-tax-three-great-pine-groves-stay": {
     "pine_miho": {
       "label": "静岡県静岡市清水区ふるさと納税・世界文化遺産「三保松原」羽衣の松越しの富士山展望と駿河湾海の幸ホテル",
       "hotels": [
@@ -126150,7 +126150,7 @@
       ]
     }
   },
-  "furusato-tax-three-sacred-mountains-sky-resort-stay": {
+  "furusato-tax-three-sacred-mountains-stay": {
     "mountain_fuji": {
       "label": "山梨県富士河口湖町ふるさと納税・日本三霊山富士山を仰ぐ逆さ富士パノラマリゾート＆甲州ワイン牛会席",
       "hotels": [
@@ -126968,7 +126968,7 @@
       ]
     }
   },
-  "furusato-tax-three-great-ports-waterfront-luxury-stay": {
+  "furusato-tax-three-great-beautiful-ports-stay": {
     "port_kobe": {
       "label": "兵庫県神戸市中央区ふるさと納税・開港150年の国際貿易港「神戸港」メリケンパークパノラマと神戸牛鉄板焼きホテル",
       "hotels": [
@@ -137174,7 +137174,7 @@
       }
     ]
   },
-  "furusato-tax-three-great-terraced-paddy-rice-harvest-stay": {
+  "furusato-tax-three-great-terraced-rice-fields-stay": {
     "hotels": [
       {
         "hotelNo": 72823,
@@ -137475,7 +137475,7 @@
       }
     ]
   },
-  "furusato-tax-three-great-valley-train-views-scenic-stay": {
+  "furusato-tax-three-great-train-views-scenic-stay": {
     "hotels": [
       {
         "hotelNo": 8838,
@@ -137561,7 +137561,7 @@
       }
     ]
   },
-  "furusato-tax-three-great-ancient-salt-trails-heritage-stay": {
+  "furusato-tax-three-great-ancient-trails-historic-stay": {
     "hotels": [
       {
         "hotelNo": 68532,
@@ -137776,7 +137776,7 @@
       }
     ]
   },
-  "furusato-tax-three-great-ancient-glass-craft-towns-stay": {
+  "furusato-tax-three-great-glass-craft-towns-stay": {
     "hotels": [
       {
         "hotelNo": 20682,
@@ -138838,7 +138838,7 @@
       "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F104794%2F104794.html"
     }
   },
-  "furusato-tax-retro-onsen-town-yukata-walk-stay": {
+  "posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide": {
     "kinosaki_yukata_walk": {
       "hotelNo": 79381,
       "hotelName": "城崎温泉　料理旅館　よしはる",
@@ -141523,7 +141523,7 @@
       "curatorLabel": "松本市ふるさと納税・北アルプス梓川の絶景を望む樽風呂足湯と自家源泉かけ流し"
     }
   },
-  "furusato-tax-dog-friendly-dogrun-luxury-resort-stay": {
+  "furusato-tax-dog-friendly-luxury-onsen-stay": {
     "izu_dog_resort": {
       "hotelNo": 147196,
       "hotelName": "愛犬と微笑む温泉リゾート　ウブドの森　伊豆高原",
@@ -144484,7 +144484,7 @@
       "curatorLabel": "京都市ふるさと納税・嵐山大井川のほとり！伝統の京料理と嵐山温泉露天風呂を愉しむ料理旅館"
     }
   },
-  "furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay": {
+  "posts/arima-hyoe-koyokaku-guide": {
     "arima_hyoe": {
       "hotelNo": 8636,
       "hotelName": "有馬温泉　兵衛向陽閣",
@@ -144650,7 +144650,7 @@
       "curatorLabel": "軽井沢町ふるさと納税・旧軽井沢銀座へ徒歩圏！大人のクラシックリゾートと本格フレンチ"
     }
   },
-  "furusato-tax-kinugawa-onsen-valley-view-luxury-stay": {
+  "posts/theme-baby-family-welcome-onsen-guide": {
     "kinugawa_asaya_honten": {
       "hotelNo": 8643,
       "hotelName": "鬼怒川温泉　あさや",
@@ -146144,7 +146144,7 @@
       "curatorLabel": "那須町ふるさと納税・那須高原の雄大な自然を一望！三種の源泉とアクアヴィーナス・豪華バイキング（サンバレー那須）"
     }
   },
-  "furusato-tax-kinosaki-onsen-sotoyu-crab-stay": {
+  "posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide": {
     "kinosaki_nishimuraya": {
       "hotelNo": 75399,
       "hotelName": "城崎温泉　西村屋本館",
@@ -146476,7 +146476,7 @@
       "curatorLabel": "伊東市ふるさと納税・竹林に佇む数寄屋造りの料亭旅館！全室源泉かけ流し風呂付きの贅沢な大人の隠れ家"
     }
   },
-  "furusato-tax-kinugawa-onsen-valley-luxury-stay": {
+  "posts/theme-baby-family-welcome-onsen-guide": {
     "kinugawa_asaya": {
       "hotelNo": 8643,
       "hotelName": "鬼怒川温泉　あさや",
@@ -146808,7 +146808,7 @@
       "curatorLabel": "白浜町ふるさと納税・太平洋の夕陽を望む高台リゾート！最上階展望露天風呂と和歌山グリル料理"
     }
   },
-  "furusato-tax-kurokawa-onsen-nyuto-tegata-stay": {
+  "posts/kurokawa-famous-things-gourmet-hotels-guide": {
     "kurokawa_yamamizuki": {
       "hotelNo": 136864,
       "hotelName": "黒川温泉　山あいの宿　山みず木",
@@ -147306,7 +147306,7 @@
       "curatorLabel": "別府市ふるさと納税・南畑湧出の豊富な名湯！鬼山地獄を望む西日本屈指の大露天風呂「鬼面の湯」"
     }
   },
-  "furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay": {
+  "posts/arima-hyoe-koyokaku-guide": {
     "arima_koyokaku": {
       "hotelNo": 8636,
       "hotelName": "有馬温泉　兵衛向陽閣",
@@ -159938,7 +159938,7 @@
       "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F2160%2F2160.html"
     }
   ],
-  "organic-wine-fermentation-spa-vineyard-stay": [
+  "organic-wine-vineyard-retreat-spa-stay": [
     {
       "hotelNo": 142842,
       "hotelName": "三国温泉　展望自慢の料理旅館　はれや旅館",

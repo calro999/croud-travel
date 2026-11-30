@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老＆天然車海老会席の宿5選',
-  description: '11月から12月にかけて東シナ海に沈む茜色の夕陽が最も美しく輝く熊本「天草」と開湯700年の名湯「下田温泉」。',
+  title: '【冬の天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老',
+  description: '11月から12月にかけて東シナ海に沈む茜色の夕陽が最も美しく輝く熊本「天草」と開湯700年の名湯「下田温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '天草 下田温泉 宿泊, 下田温泉 11月 12月, 天草下田温泉 望洋閣, 天空の船, 五足のくつ, ホテル竜宮, アレグリアガーデンズ天草, 天草伊勢海老, 天草車海老, 東シナ海 夕陽 露天風呂, 﨑津集落 世界遺産',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay/",
   },
   openGraph: {
-    title: '【11・12月天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老＆天然車海老会席の宿5選',
-    description: '11月から12月にかけて東シナ海に沈む茜色の夕陽が最も美しく輝く熊本「天草」と開湯700年の名湯「下田温泉」。',
+    title: '【冬の天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老',
+    description: '11月から12月にかけて東シナ海に沈む茜色の夕陽が最も美しく輝く熊本「天草」と開湯700年の名湯「下田温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/13996/13996.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老＆天然車海老会席の宿5選",
+        alt: "【冬の天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老",
       }
     ],
   },
@@ -50,7 +50,7 @@ const faqList = [
     "a": "天草下田温泉は、今から約700年前の正平年間、傷ついた一羽の白鷺が湧き出る湯に浸かって傷を癒やして飛び去ったのを見て村人が発見したと伝えられる古湯です。下田温泉の全ての旅館で「完全源泉掛け流し」が守られており、塩素消毒や循環ろ過を行わないピュアな温泉水が注がれています。泉質はナトリウム-炭酸水素塩・塩化物泉。無色透明で滑らかな湯触りがあり、切り傷や皮膚病に効く「白鷺の湯」として、国の国民保養温泉地にも指定されています。"
   },
   {
-    "q": "11月・12月に天草で絶対に味わうべき旬の味覚は何ですか？",
+    "q": "11月・12月に天草でぜひ味わうべき旬の味覚は何ですか？",
     "a": "冬の天草はまさに『海鮮グルメの黄金期』です。筆頭は例年秋から冬にかけて解禁され、身がぎっしり詰まって甘みが増す「天草伊勢海老」。さらに天草が発祥の地とされる「車海老」は、冬に身が最も引き締まり、活きたまま殻を剥いて食べる踊り食いや塩焼きは絶品です。また、冬の高級魚「天草とらふぐ」の薄造りやてっちり鍋、幻の巨大地鶏「天草大王」の水炊き、熊本特産の「あか牛」ステーキなど、冬ならではの極上食材が目白押しです。"
   },
   {
@@ -70,7 +70,7 @@ export default function AmakusaOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay#article",
-        "headline": "【11・12月天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老＆天然車海老会席の宿5選",
+        "headline": "【冬の天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老",
         "description": "11月から12月にかけて東シナ海に沈む茜色の夕陽が最も美しく輝く熊本「天草」と開湯700年の名湯「下田温泉」。日本の夕陽百選に選ばれる海岸沿いの絶景露天風呂や100%源泉掛け流しの白鷺古湯、旬の極上「天草伊勢海老」「天然車海老」「天草とらふぐ」の豪快海鮮会席、世界遺産・﨑津集落の初冬風情を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/13996/13996.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function AmakusaOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "天草・下田温泉の11月・12月の気候はどうですか？冬でも暖かいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天草地域は九州西岸の海洋性気候に属し、年間を通して比較的温暖ですが、11月下旬から12月にかけては海風が吹くと体感温度が下がります。11月の日中最高気温は16℃〜18℃前後、朝晩は8℃〜10℃程度。12月に入ると最高気温は12℃〜14℃、最低気温は4℃〜6℃程度となります。雪が積もることは極めて稀ですが、東シナ海からの冷たい季節風に備えて、ウインドブレーカーや風を通さない厚手のコート、ストールを用意しておくと安心です。冬は空気が非常に澄むため、年間で最も夕陽が美しく見えるベストシーズンです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "天草下田温泉の歴史と泉質・特徴について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天草下田温泉は、今から約700年前の正平年間、傷ついた一羽の白鷺が湧き出る湯に浸かって傷を癒やして飛び去ったのを見て村人が発見したと伝えられる古湯です。下田温泉の全ての旅館で「完全源泉掛け流し」が守られており、塩素消毒や循環ろ過を行わないピュアな温泉水が注がれています。泉質はナトリウム-炭酸水素塩・塩化物泉。無色透明で滑らかな湯触りがあり、切り傷や皮膚病に効く「白鷺の湯」として、国の国民保養温泉地にも指定されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月に天草で絶対に味わうべき旬の味覚は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の天草はまさに『海鮮グルメの黄金期』です。筆頭は例年秋から冬にかけて解禁され、身がぎっしり詰まって甘みが増す「天草伊勢海老」。さらに天草が発祥の地とされる「車海老」は、冬に身が最も引き締まり、活きたまま殻を剥いて食べる踊り食いや塩焼きは絶品です。また、冬の高級魚「天草とらふぐ」の薄造りやてっちり鍋、幻の巨大地鶏「天草大王」の水炊き、熊本特産の「あか牛」ステーキなど、冬ならではの極上食材が目白押しです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "世界文化遺産『﨑津（さきつ）集落』とはどんな場所ですか？下田温泉からのアクセスは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産として2018年にユネスコ世界文化遺産に登録された﨑津集落は、禁教期にも日本の伝統的な漁村の中でアワビやタイラギの貝殻をマリア像に見立てて密かに信仰を守り続けた歴史的な集落です。漁港のすぐそばにゴシック様式の「﨑津教会」が凛と佇む光景は日本のどこにもない独特の風情を醸し出しています。下田温泉からは車で約20〜25分でアクセスでき、冬の静かな散策に最適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "熊本市内や福岡方面から天草への行き方を教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "熊本市内からは九州自動車道「松橋IC」を降りて国道266号・324号（天草五橋）を経由して下田温泉まで車で約2時間〜2時間半です。公共交通機関の場合、JR熊本駅から観光特急「A列車で行こう」または普通列車で三角駅へ向かい（約40分）、三角港から松島や本渡行きの定期航路・シークルーズやバスに乗り継ぐルートが風情豊かでおすすめです。また、福岡空港や熊本空港から天草エアライン（AMX）を利用すれば、天草空港までわずか30分で直行できます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function AmakusaOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月天草・下田温泉の冬名湯と夕陽海鮮】<br className="hidden sm:inline" />
             東シナ海サンセット露天と白鷺古湯・冬の伊勢海老＆天然車海老会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初冬の澄んだ水平線に沈みゆく日本の夕陽百選の落日。開湯700年を誇る天草下田温泉の100%源泉掛け流し露天風呂に浸かり、冬に最も甘みと身の締まりを極める天草伊勢海老・活車海老・とらふぐを堪能する至福の島旅。
           </p>
@@ -311,7 +272,7 @@ export default function AmakusaOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老＆天然車海老会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay/"} />
+        <ShareButtons title={"【冬の天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老"} url={"https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -664,7 +625,7 @@ export default function AmakusaOnsenWinterPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-kumamoto-kurokawa-yuakari-illumination-stay/"
+              href="/winter-kumamoto-kurokawa-onsen-yuakari-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-amber-300 font-semibold block mb-1">熊本・黒川温泉</span>
@@ -692,7 +653,7 @@ export default function AmakusaOnsenWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-amber-200 transition">霧島温泉郷 龍馬ゆかりの硫黄泉と極上黒豚しゃぶしゃぶの宿</h3>
             </Link>
             <Link 
-              href="/winter-yufuin-morning-mist-lake-kinrin-stay/"
+              href="/posts/198983/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-amber-300 font-semibold block mb-1">大分・由布院</span>
@@ -707,7 +668,17 @@ export default function AmakusaOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老＆天然車海老会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay/"} />
+        <ShareButtons title={"【冬の天草・下田温泉の冬名湯と夕陽海鮮】東シナ海サンセット露天と白鷺古湯・冬の伊勢海老"} url={"https://croud-travel.pages.dev/winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kumamoto-amakusa-shimoda-onsen-sunset-seafood-stay" />
 </div>

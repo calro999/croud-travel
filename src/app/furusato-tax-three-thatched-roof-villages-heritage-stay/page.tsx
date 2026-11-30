@@ -58,6 +58,13 @@ export default function Page() {
             日本三大茅葺きの里・古民家遺産特集
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6 leading-tight">日本三大茅葺きの里＆原風景ノスタルジー宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-normal">
             日本人の心のふるさと、茅葺き屋根が連なる奇跡の風景！京都「美山かやぶきの里」清流美山川と料理旅館枕川楼、福島「大内宿」江戸の宿場町とねぎそば・会津湯野上温泉ホテル大坂屋、岐阜「白川郷合掌造り集落」世界遺産の豪雪集落と天然温泉白川郷の湯。日本三大茅葺きの里（三大合掌・茅葺き集落）の温もりを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。
           </p>
@@ -82,7 +89,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「京都美山 料理旅館 枕川楼」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「京都美山 料理旅館 枕川楼」へは、JR山陰線 日吉駅よりバス60分、京都縦貫自動車道 園部ICより車50分、京都市内より車90分。最寄りの園部駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「京都美山 料理旅館 枕川楼」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「京都美山 料理旅館 枕川楼」は『美山川を望む料理宿 こころ洗われる風景と美食と星空露天風呂を満喫。＜ベビー＆キッズ大歓迎！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「京都美山 料理旅館 枕川楼」と「会津湯野上温泉 ホテル大坂屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「京都美山 料理旅館 枕川楼」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都美山 料理旅館 枕川楼」へは、JR山陰線 日吉駅よりバス60分、京都縦貫自動車道 園部ICより車50分、京都市内より車90分。最寄りの園部駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「京都美山 料理旅館 枕川楼」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都美山 料理旅館 枕川楼」は『【美山川を望む料理宿】こころ洗われる風景と美食と星空露天風呂を満喫。＜ベビー＆キッズ大歓迎！＞。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都美山 料理旅館 枕川楼」と「会津湯野上温泉 ホテル大坂屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Lead */}
         <section className="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 backdrop-blur shadow-2xl">
@@ -298,7 +305,7 @@ export default function Page() {
                 </div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">岐阜県白川村ふるさと納税：世界遺産の合掌造りと白山連峰パノラマ「白川郷」と天然温泉白川郷の湯ステイ</h3>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  国の宝・世界遺産白川郷荻町集落。展望台から集落全景を見渡した後は、白川郷内で唯一の天然温泉宿「白川郷の湯」で、庄川のせせらぎを聞く露天風呂と最高級A5ランク飛騨牛ステーキ会席を満喫します。
+                  国の宝・世界遺産白川郷荻町集落。展望台から集落全景を見渡した後は、白川郷内で唯一の天然温泉宿「白川郷の湯」で、庄川のせせらぎを聞く露天風呂と極上A5ランク飛騨牛ステーキ会席を満喫します。
                 </p>
               </div>
 
@@ -510,7 +517,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">会津漆器の艶やかな器と郷土会席：伝統美学！東山温泉・芦ノ牧温泉の歴史名湯宿5選</span>
             </a>
-            <a href="/winter-fukushima-bandaiatami-onsen-hagihime-fukushimagyu-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/176762/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月福島・磐梯熱海温泉】萩姫伝説の美肌ぬる湯・初冬猪苗代湖の白鳥と極上福島牛・地酒を味わう名宿5選</span>
             </a>
@@ -686,6 +693,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大茅葺きの里＆原風景ノスタルジー宿×ふるさと納税ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-three-thatched-roof-villages-heritage-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-thatched-roof-villages-heritage-stay" />
 </div>

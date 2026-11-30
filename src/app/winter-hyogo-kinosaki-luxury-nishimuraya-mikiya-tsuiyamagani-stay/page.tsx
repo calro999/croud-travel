@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: `【城崎温泉・極上松葉ガニ宿5選】雪の柳並木と創業160年名門・津居山ガニ解禁ステイ`,
-  description: `11月上旬に待望の松葉ガニ漁が解禁！城崎の目と鼻の先にある津居山港で日帰り水揚げされる最高級ブランド「青タグ津居山ガニ」の聖地・城崎温泉。創業160年の歴史と格調高い純日本建築を誇る名門「西村屋本館」や、文豪・志賀直哉ゆかりの国登録有形文化財「三木屋」、広大な森林庭園の「招月庭」。雪舞う柳並木と情緒あふれる外湯めぐり、極上の活蟹刺しや甲羅焼きを堪能する冬の決定版5選。`,
+  description: `11月に松葉ガニ漁解禁！青タグ津居山ガニの聖地・城崎温泉。創業160年の歴史と格調高い純日本建築を誇る名門「西村屋本館」や文化財「三木屋」。雪舞う柳並木と情緒ある外湯めぐり、極上の活蟹刺しや甲羅焼きを堪能する冬の決定版5選。`,
   openGraph: {
     title: `【城崎温泉・極上松葉ガニ宿5選】雪の柳並木と創業160年名門・津居山ガニ解禁ステイ`,
-    description: `11月上旬に待望の松葉ガニ漁が解禁！城崎の目と鼻の先にある津居山港で日帰り水揚げされる最高級ブランド「青タグ津居山ガニ」の聖地・城崎温泉。創業160年の歴史と格調高い純日本建築を誇る名門「西村屋本館」や、文豪・志賀直哉ゆかりの国登録有形文化財「三木屋」、広大な森林庭園の「招月庭」。雪舞う柳並木と情緒あふれる外湯めぐり、極上の活蟹刺しや甲羅焼きを堪能する冬の決定版5選。`,
+    description: `11月に松葉ガニ漁解禁！青タグ津居山ガニの聖地・城崎温泉。創業160年の歴史と格調高い純日本建築を誇る名門「西村屋本館」や文化財「三木屋」。雪舞う柳並木と情緒ある外湯めぐり、極上の活蟹刺しや甲羅焼きを堪能する冬の決定版5選。`,
     url: `https://croud-travel.pages.dev/winter-hyogo-kinosaki-luxury-nishimuraya-mikiya-tsuiyamagani-stay/`,
     siteName: 'トラベルNAVI',
     locale: 'ja_JP',
@@ -35,7 +35,7 @@ export default function Page() {
       "name": "城崎温泉の「津居山ガニ（ついやまがに）」とは他の松葉ガニと何が違うのですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "津居山ガニは、城崎温泉から車で約10分の津居山港に水揚げされるズワイガニです。小型漁船で操業するため、日帰り操業（その日の朝獲れたカニを夕方にセリにかける）が可能で、大型船が数日かけて獲るカニに比べて圧倒的な鮮度と甘みを誇ります。品質基準を満たした最高級品には青色のタグが装着されます。"
+        "text": "津居山ガニは、城崎温泉から車で約10分の津居山港に水揚げされるズワイガニです。小型漁船で操業するため、日帰り操業（その日の朝獲れたカニを夕方にセリにかける）が可能で、大型船が数日かけて獲るカニに比べて圧倒的な鮮度と甘みを誇ります。品質基準を満たした極上品には青色のタグが装着されます。"
       }
     },
     {
@@ -107,8 +107,15 @@ export default function Page() {
               2026-2027年冬 厳選特集
             </div>
             <h1 className="text-2xl md:text-4xl font-black tracking-tight leading-tight md:leading-snug">【城崎温泉・極上松葉ガニ宿5選】雪の柳並木と創業160年名門・津居山ガニ解禁ステイ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto text-left md:text-center pt-2">
-              11月上旬のズワイガニ漁解禁とともに、年間で最も華やかで贅沢な季節を迎える城崎温泉。目と鼻の先にある津居山港で日帰り水揚げされる最高級ブランド「青タグ津居山ガニ」は、鮮度と身の詰まりが別格の芸術品です。大谿川沿いの雪舞う柳並木と太鼓橋、カランコロンと響く下駄の音、そして創業160年の歴史を誇る名門「西村屋本館」や志賀直哉ゆかりの「三木屋」。本物の活蟹料理と七田の外湯めぐりを満喫する冬の決定版をお届けします。
+              11月上旬のズワイガニ漁解禁とともに、年間で最も華やかで贅沢な季節を迎える城崎温泉。目と鼻の先にある津居山港で日帰り水揚げされる極上ブランド「青タグ津居山ガニ」は、鮮度と身の詰まりが別格の芸術品です。大谿川沿いの雪舞う柳並木と太鼓橋、カランコロンと響く下駄の音、そして創業160年の歴史を誇る名門「西村屋本館」や志賀直哉ゆかりの「三木屋」。本物の活蟹料理と七田の外湯めぐりを満喫する冬の決定版をお届けします。
             </p>
           </div>
         </header>
@@ -149,7 +156,7 @@ export default function Page() {
 
             <div className="bg-amber-50/70 p-4 md:p-5 rounded-xl border border-amber-200/80 text-sm text-slate-700 leading-relaxed">
               <p className="font-bold text-amber-950 mb-1">🍴 但馬牛ステーキと冬の味覚の饗宴</p>
-              神戸牛や松阪牛の素牛となる最高級ブランド「但馬牛」のステーキと松葉ガニの豪華競演。山陰の冬の恵みを五感で味わえます。
+              神戸牛や松阪牛の素牛となる極上ブランド「但馬牛」のステーキと松葉ガニの豪華競演。山陰の冬の恵みを五感で味わえます。
             </div>
           </section>
 
@@ -199,7 +206,7 @@ export default function Page() {
             </div>
 
             <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
-              <p>兵庫県豊岡市城崎町、日本海に近い大谿川（おおたにがわ）沿いに開けた1300年の歴史を誇る名湯。奈良時代の養老4年（720年）に道智上人の祈祷によって湧出したと伝えられ、志賀直哉の名作短編『城の崎にて』の舞台としても名高い文学の街です。川沿いの柳並木と風情ある太鼓橋、浴衣姿に下駄の音が響く温泉街には『一の湯』『御所の湯』など個性豊かな7つの外湯が点在。11月上旬の冬のズワイガニ漁解禁とともに、隣接する津居山港で日帰り水揚げされる最高級ブランド『青タグ津居山ガニ』を求めて全国から食通が集まります。</p>
+              <p>兵庫県豊岡市城崎町、日本海に近い大谿川（おおたにがわ）沿いに開けた1300年の歴史を誇る名湯。奈良時代の養老4年（720年）に道智上人の祈祷によって湧出したと伝えられ、志賀直哉の名作短編『城の崎にて』の舞台としても名高い文学の街です。川沿いの柳並木と風情ある太鼓橋、浴衣姿に下駄の音が響く温泉街には『一の湯』『御所の湯』など個性豊かな7つの外湯が点在。11月上旬の冬のズワイガニ漁解禁とともに、隣接する津居山港で日帰り水揚げされる極上ブランド『青タグ津居山ガニ』を求めて全国から食通が集まります。</p>
               <p className="bg-amber-50/60 p-4 rounded-xl border border-amber-100 text-amber-900 font-medium">
                 雪舞う大谿川の柳並木を歩き、情緒あふれる外湯めぐりと風情ある温泉街の散策を楽しんだあとは、歴史ある純日本建築の老舗宿へ。温かなもてなしと良質な温泉に癒やされ、青いタグが輝く活津居山ガニの刺身・焼き・茹で・甲羅酒を堪能する最高の冬の一夜が始まります。
               </p>
@@ -210,7 +217,7 @@ export default function Page() {
           <section className="space-y-8">
             <div className="border-b border-slate-200 pb-4">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-3"><span className="text-amber-600">◆</span>
-                <span>厳選の最高級宿5選</span></h2>
+                <span>厳選の極上宿5選</span></h2>
               <p className="text-slate-500 text-xs md:text-sm mt-1">
                 ※宿泊料金・クチコミ評価は楽天トラベル公式生データ連携
               </p>
@@ -220,7 +227,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第1位
+                厳選極上宿 第1位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">城崎温泉　西村屋本館</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -284,7 +291,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第2位
+                厳選極上宿 第2位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">城崎温泉　西村屋ホテル招月庭</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -348,7 +355,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第3位
+                厳選極上宿 第3位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">城崎温泉　登録有形文化財の宿　三木屋</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -387,13 +394,13 @@ export default function Page() {
               <div className="my-6">
                 <h4 className="text-base font-bold text-slate-900 mb-3 flex items-center gap-2">極上のおもてなし＆滞在ポイント</h4>
                 <ul className="space-y-2 bg-amber-50/40 p-4 rounded-xl border border-amber-100/60">
-                  <li className="flex items-start gap-2 text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">✔</span><span>創業三百年の歴史を誇り、文豪・志賀直哉が滞在し名作『城の崎にて』を執筆したことで全国に名を知られる文化財の宿です。</span></li><li className="flex items-start gap-2 text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">✔</span><span>手入れの行き届いた約三百坪の日本庭園を臨む数寄屋造りの客室。ブックラウンジなど現代の洗練が心地よく調和しています。</span></li><li className="flex items-start gap-2 text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">✔</span><span>夕食は津居山ガニをはじめとする日本海の冬の海の幸や最高級但馬牛を贅沢に仕立てた季節会席。歴史の温もりに浸る滞在が楽しめます。</span></li>
+                  <li className="flex items-start gap-2 text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">✔</span><span>創業三百年の歴史を誇り、文豪・志賀直哉が滞在し名作『城の崎にて』を執筆したことで全国に名を知られる文化財の宿です。</span></li><li className="flex items-start gap-2 text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">✔</span><span>手入れの行き届いた約三百坪の日本庭園を臨む数寄屋造りの客室。ブックラウンジなど現代の洗練が心地よく調和しています。</span></li><li className="flex items-start gap-2 text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">✔</span><span>夕食は津居山ガニをはじめとする日本海の冬の海の幸や極上但馬牛を贅沢に仕立てた季節会席。歴史の温もりに浸る滞在が楽しめます。</span></li>
                 </ul>
               </div>
 
               <div className="bg-slate-50 p-4 rounded-xl border-l-4 border-amber-500 text-xs md:text-sm text-slate-600 italic mb-6">
                 <span className="font-bold text-slate-700 not-italic block mb-1">宿泊者のクチコミ体験談</span>
-                「大満足全てが最高級でした!また泊まりたいです!大満足」
+                「大満足全てが極上でした!また泊まりたいです!大満足」
               </div>
 
               <div className="pt-2">
@@ -412,7 +419,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第4位
+                厳選極上宿 第4位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">城崎温泉　ときわ別館</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -476,7 +483,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第5位
+                厳選極上宿 第5位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">城崎温泉　泉翠（せんすい）</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -565,7 +572,7 @@ export default function Page() {
             <h3 className="font-bold text-slate-900 text-base md:text-lg mb-2 flex items-start gap-2"><span className="text-amber-600 font-extrabold">Q.</span>
               <span>城崎温泉の「津居山ガニ（ついやまがに）」とは他の松葉ガニと何が違うのですか？</span></h3>
             <p className="text-sm text-slate-700 leading-relaxed pl-6">
-              津居山ガニは、城崎温泉から車で約10分の津居山港に水揚げされるズワイガニです。小型漁船で操業するため、日帰り操業（その日の朝獲れたカニを夕方にセリにかける）が可能で、大型船が数日かけて獲るカニに比べて圧倒的な鮮度と甘みを誇ります。品質基準を満たした最高級品には青色のタグが装着されます。
+              津居山ガニは、城崎温泉から車で約10分の津居山港に水揚げされるズワイガニです。小型漁船で操業するため、日帰り操業（その日の朝獲れたカニを夕方にセリにかける）が可能で、大型船が数日かけて獲るカニに比べて圧倒的な鮮度と甘みを誇ります。品質基準を満たした極上品には青色のタグが装着されます。
             </p>
           </div>
 
@@ -595,7 +602,7 @@ export default function Page() {
               <span>楽天ふるさと納税で賢く泊まる！高級宿クーポン活用法</span>
             </div>
             <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-              憧れの最高級宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
+              憧れの極上宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
               兵庫県豊岡市への楽天ふるさと納税では、西村屋本館や招月庭、三木屋など城崎温泉を代表する憧れの名旅館で使える宿泊クーポンが最大30%還元されます。冬の味覚・津居山ガニと但馬牛を堪能する最高峰の温泉旅行をお得にお楽しみいただけます。
               寄附金額の最大30%相当が宿泊割引クーポンとして即時付与され、有効期間も3年間と長いため、年末の寄附枠を活かして記念日やご褒美旅行の宿泊費を大幅に抑えることができます。
             </p>
@@ -617,7 +624,7 @@ export default function Page() {
             <ul className="space-y-2">
               
           <li className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition flex items-center justify-between">
-            <a href="/winter-shizuoka-izu-shuzenji-luxury-asaba-sora-onsen-stay/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
+            <a href="/posts/theme-solo-travel-heya-shoku-onsen-guide/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
               静岡・伊豆修善寺温泉の最高峰離れ宿と天城軍鶏・伊豆伊勢海老名宿
             </a>
             <span className="text-amber-500 text-sm font-bold ml-2">→</span>

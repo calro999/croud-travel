@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚しゃぶしゃぶ＆もとぶ牛・恩納村絶景スパリゾート5選',
+  title: '【冬の沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚',
   description: '11月から1月、沖縄本島（恩納村・本部・名護）は、平均気温20℃前後の快適な気候に恵まれ、喧騒を離れて大人の贅沢な時間を過ごせる冬の楽園となります。',
   keywords: '沖縄 ホエールウォッチング, ハレクラニ沖縄, ハイアットリージェンシー瀬良垣, ルネッサンスリゾートオキナワ, ホテルモントレ沖縄, 美ら海水族館 冬, アグー豚 しゃぶしゃぶ, もとぶ牛 ステーキ, 11月 12月 1月 沖縄旅行, 恩納村 リゾートホテル',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-okinawa-onna-motobu-whalewatching-agu-resort-stay/"
   },
   openGraph: {
-    title: '【11・12・1月沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚しゃぶしゃぶ＆もとぶ牛・恩納村絶景スパリゾート5選',
+    title: '【冬の沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚',
     description: '11月から1月、沖縄本島（恩納村・本部・名護）は、平均気温20℃前後の快適な気候に恵まれ、喧騒を離れて大人の贅沢な時間を過ごせる冬の楽園となります。',
     url: 'https://croud-travel.pages.dev/winter-okinawa-onna-motobu-whalewatching-agu-resort-stay/',
     siteName: '旅宿クラウド',
@@ -122,10 +122,10 @@ export default function OkinawaOnnaMotobuWinterPage() {
       },
       {
         '@type': 'Question',
-        name: "冬の沖縄で絶対に食べるべきご当地グルメは何ですか？",
+        name: "冬の沖縄でぜひ食べるべきご当地グルメは何ですか？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "冬の沖縄グルメの筆頭は、幻のブランド豚「やんばる島豚あぐー」の熱々しゃぶしゃぶです。アグー豚は一般的な豚肉と比べて旨み成分（グルタミン酸）が豊富でコレステロールが低く、脂身が驚くほど甘くさっぱりしています。昆布や鰹の和風出汁やシークヮーサーポン酢でいただくしゃぶしゃぶは冬の体に染み渡ります。さらに、本部町でビール粕を飼料に育つ最高級黒毛和牛「もとぶ牛」のステーキ、濃厚な沖縄そば、冬に旬を迎える養殖車海老の塩焼きも外せません。"
+          text: "冬の沖縄グルメの筆頭は、幻のブランド豚「やんばる島豚あぐー」の熱々しゃぶしゃぶです。アグー豚は一般的な豚肉と比べて旨み成分（グルタミン酸）が豊富でコレステロールが低く、脂身が驚くほど甘くさっぱりしています。昆布や鰹の和風出汁やシークヮーサーポン酢でいただくしゃぶしゃぶは冬の体に染み渡ります。さらに、本部町でビール粕を飼料に育つ極上黒毛和牛「もとぶ牛」のステーキ、濃厚な沖縄そば、冬に旬を迎える養殖車海老の塩焼きも外せません。"
         }
       },
       {
@@ -251,8 +251,8 @@ export default function OkinawaOnnaMotobuWinterPage() {
     "a": "夏休みの混雑時期とは異なり、11月〜1月のオフシーズンは館内を非常にゆったりと鑑賞できます。「黒潮の海」大水槽の正面シートに座り、世界最大の魚類ジンベエザメやナンヨウマンタが悠然と泳ぐ姿を何時間でも静かに眺められるのは冬ならではの特権です。また、海洋博公園内のオキちゃん劇場（イルカショー）や熱帯ドリームセンター（冬のラン展）も快適に散策できます。美ら海水族館の近くにある「備瀬のフクギ並木」では、木漏れ日の中を水牛車に乗って巡る癒やしの冬散歩も大人気です。"
   },
   {
-    "q": "冬の沖縄で絶対に食べるべきご当地グルメは何ですか？",
-    "a": "冬の沖縄グルメの筆頭は、幻のブランド豚「やんばる島豚あぐー」の熱々しゃぶしゃぶです。アグー豚は一般的な豚肉と比べて旨み成分（グルタミン酸）が豊富でコレステロールが低く、脂身が驚くほど甘くさっぱりしています。昆布や鰹の和風出汁やシークヮーサーポン酢でいただくしゃぶしゃぶは冬の体に染み渡ります。さらに、本部町でビール粕を飼料に育つ最高級黒毛和牛「もとぶ牛」のステーキ、濃厚な沖縄そば、冬に旬を迎える養殖車海老の塩焼きも外せません。"
+    "q": "冬の沖縄でぜひ食べるべきご当地グルメは何ですか？",
+    "a": "冬の沖縄グルメの筆頭は、幻のブランド豚「やんばる島豚あぐー」の熱々しゃぶしゃぶです。アグー豚は一般的な豚肉と比べて旨み成分（グルタミン酸）が豊富でコレステロールが低く、脂身が驚くほど甘くさっぱりしています。昆布や鰹の和風出汁やシークヮーサーポン酢でいただくしゃぶしゃぶは冬の体に染み渡ります。さらに、本部町でビール粕を飼料に育つ極上黒毛和牛「もとぶ牛」のステーキ、濃厚な沖縄そば、冬に旬を迎える養殖車海老の塩焼きも外せません。"
   },
   {
     "q": "冬の沖縄旅行の服装や持ち物のポイントは？",
@@ -284,6 +284,13 @@ export default function OkinawaOnnaMotobuWinterPage() {
             11月・12月・1月 冬の沖縄・ホエールウォッチング＆恩納村スパリゾート特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月沖縄」冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚しゃぶしゃぶ＆もとぶ牛・恩納村絶景スパリゾート5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             真冬の寒さを忘れさせる平均20℃の南国パラダイス。12月下旬からは大迫力のザトウクジラが来遊する感動のホエールウォッチングが開幕。澄み渡る美ら海水族館の静かな鑑賞、やんばる島豚あぐーの出汁しゃぶしゃぶと極上もとぶ牛。恩納村の最高峰ラグジュアリースパで過ごす至高の冬旅をお届けします。
           </p>
@@ -295,7 +302,7 @@ export default function OkinawaOnnaMotobuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚しゃぶしゃぶ＆もとぶ牛・恩納村絶景スパリゾート5選"} url={"https://croud-travel.pages.dev/winter-okinawa-onna-motobu-whalewatching-agu-resort-stay/"} />
+        <ShareButtons title={"【冬の沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚"} url={"https://croud-travel.pages.dev/winter-okinawa-onna-motobu-whalewatching-agu-resort-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -310,13 +317,13 @@ export default function OkinawaOnnaMotobuWinterPage() {
           
           <div className="space-y-4 text-stone-700 leading-relaxed text-sm sm:text-base">
             <p>
-              日本列島が厳しい寒波と大雪に包まれる11月から1月、沖縄本島は日中の平均気温が約18℃〜22℃という快適な気候に恵まれます。夏のような蒸し暑さや台風の心配がなく、抜けるような青空と心地よい潮風が吹き抜けるこの季節は、旅慣れた大人たちがこぞって訪れる「日本最高峰の避寒リゾートシーズン」です。夏のピーク時の喧騒が落ち着き、最高級ホテルのプールサイドやオーシャンビューテラスで、波の音をBGMに贅沢な読書やスパトリートメントを堪能できます。
+              日本列島が厳しい寒波と大雪に包まれる11月から1月、沖縄本島は日中の平均気温が約18℃〜22℃という快適な気候に恵まれます。夏のような蒸し暑さや台風の心配がなく、抜けるような青空と心地よい潮風が吹き抜けるこの季節は、旅慣れた大人たちがこぞって訪れる「日本最高峰の避寒リゾートシーズン」です。夏のピーク時の喧騒が落ち着き、極上ホテルのプールサイドやオーシャンビューテラスで、波の音をBGMに贅沢な読書やスパトリートメントを堪能できます。
             </p>
             <p>
               冬の沖縄の最大のハイライトは、毎年12月下旬から開幕する「ホエールウォッチング」です。極北の海から暖かい沖縄近海（慶良間諸島沖や本部町沖）へと、出産と子育てのために回遊してくる野生のザトウクジラ。体長約15メートルの巨体が水面を突き破ってジャンプする「ブリーチング」や、母クジラが子クジラに寄り添って泳ぐ微笑ましい姿は、息を呑む感動を与えてくれます。遭遇率は驚異の98%以上を誇り、世界中からナチュラリストが集まります。
             </p>
             <p>
-              さらに冬の沖縄は食の魅力も最高潮。肌寒い夜にいただく「やんばる島豚あぐー」の熱々出汁しゃぶしゃぶは、脂身の融点が低く、口の中でとろける甘みと上品な旨みが格別です。オリオンビールの粕を飼料に育つ最高級黒毛和牛「もとぶ牛」のステーキ、冬に旬を迎える大粒の車海老など、心も体も温まる美食が待っています。恩納村のラグジュアリーホテルに滞在し、温水インドアプールや天然温泉スパで寛ぐ至福の冬のリトリートをご案内します。
+              さらに冬の沖縄は食の魅力も最高潮。肌寒い夜にいただく「やんばる島豚あぐー」の熱々出汁しゃぶしゃぶは、脂身の融点が低く、口の中でとろける甘みと上品な旨みが格別です。オリオンビールの粕を飼料に育つ極上黒毛和牛「もとぶ牛」のステーキ、冬に旬を迎える大粒の車海老など、心も体も温まる美食が待っています。恩納村のラグジュアリーホテルに滞在し、温水インドアプールや天然温泉スパで寛ぐ至福の冬のリトリートをご案内します。
             </p>
           </div>
 
@@ -604,7 +611,7 @@ export default function OkinawaOnnaMotobuWinterPage() {
               <p className="font-bold text-stone-800">真冬の寒さを忘れる南国アイランドリゾート＆極上ビーチステイ</p>
             </Link>
             <Link 
-              href="/traditional-okinawa-ishigaki-beef-yaeyama-stay/" 
+              href="/traditional-okinawa-ishigaki-beef-stay/" 
               className="bg-white p-4 rounded-xl shadow-2xs hover:shadow-xs transition border border-stone-200/60 block space-y-1"
             >
               <span className="text-teal-700 font-bold block text-[10px]">沖縄・八重山諸島</span>
@@ -640,7 +647,17 @@ export default function OkinawaOnnaMotobuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚しゃぶしゃぶ＆もとぶ牛・恩納村絶景スパリゾート5選"} url={"https://croud-travel.pages.dev/winter-okinawa-onna-motobu-whalewatching-agu-resort-stay/"} />
+        <ShareButtons title={"【冬の沖縄】冬の楽園リゾート！12月下旬開幕「ホエールウォッチング」と美ら海水族館・冬のアグー豚"} url={"https://croud-travel.pages.dev/winter-okinawa-onna-motobu-whalewatching-agu-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-okinawa-onna-motobu-whalewatching-agu-resort-stay" />
 </div>

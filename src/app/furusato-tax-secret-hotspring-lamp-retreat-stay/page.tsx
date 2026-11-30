@@ -7,10 +7,10 @@ import seasonalData from '@/data/all_seasonal_rakuten_hotels.json';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-secret-hotspring-lamp-retreat-stay/" },
-  title: '秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス名湯旅',
+  title: '秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス',
   description: 'スマホを置いて、ランプの灯りとせせらぎに包まれる。群馬・法師温泉、徳島・祖谷温泉、青森・酸ヶ湯温泉の国登録有形文化財宿や秘境野天風呂を厳選。実質2,000円で叶える本物の秘湯デジタルデトックス旅。',
   openGraph: {
-    title: '秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス名湯旅',
+    title: '秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス',
     description: 'スマホを置いて、ランプの灯りとせせらぎに包まれる。群馬・法師温泉、徳島・祖谷温泉、青森・酸ヶ湯温泉の国登録有形文化財宿や秘境野天風呂を厳選。実質2,000円で叶える本物の秘湯デジタルデトックス旅。',
     type: 'article',
   },
@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「法師温泉 長寿館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「法師温泉 長寿館」へは、上越新幹線 上毛高原駅より猿ヶ京乗り換え法師温泉行きバスで５０分／関越自動車道 月夜野ＩＣより２５ｋｍ（約４０分）。最寄りの上毛高原駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「法師温泉 長寿館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「法師温泉 長寿館」は『≪国登録有形文化財≫敷き詰められた玉石の間から湧き上がる純度100％の源泉かけ流し温泉。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「法師温泉 長寿館」と「新祖谷温泉 ホテルかずら橋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「法師温泉 長寿館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「法師温泉 長寿館」へは、上越新幹線 上毛高原駅より猿ヶ京乗り換え法師温泉行きバスで５０分／関越自動車道 月夜野ＩＣより２５ｋｍ（約４０分）。最寄りの上毛高原駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「法師温泉 長寿館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「法師温泉 長寿館」は『≪国登録有形文化財≫敷き詰められた玉石の間から湧き上がる純度100％の源泉かけ流し温泉。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「法師温泉 長寿館」と「新祖谷温泉 ホテルかずら橋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -77,7 +77,14 @@ export default function Page() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             ふるさと納税×秘境・ランプの秘湯宿
           </div>
-          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス名湯旅</h1>
+          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             スマートフォンが絶え間なく通知を鳴らし、画面から目を離せない現代社会。情報過多に疲れた脳と身体を真に癒やしてくれるのは、電波の届かない山奥にぽつんと佇む「本物の秘湯宿」です。明治時代に建てられた総ヒバ造りの湯船の底から自然湧出する群馬・法師温泉、急峻な断崖絶壁をケーブルカーで下った谷底に湧く徳島・祖谷温泉、そして豪雪地帯の八甲田山中で湯治文化を守り続ける青森・酸ヶ湯温泉。夕暮れとともに灯されるランプのやわらかな炎を眺め、ブナの原生林を渡る風の音を聞きながら湯船に体を沈めれば、凝り固まった日常の緊張がすっと溶け出していくのを感じます。楽天ふるさと納税のトラベルクーポンを使えば、山奥の維持管理にコストがかかる秘湯宿に実質30％割引で宿泊可能。都会では決して味わえない、贅沢な静寂と素朴なおもてなしへご案内します。
           </p>
@@ -99,7 +106,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス名湯旅"} url={"https://croud-travel.pages.dev/furusato-tax-secret-hotspring-lamp-retreat-stay/"} />
+        <ShareButtons title={"秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス"} url={"https://croud-travel.pages.dev/furusato-tax-secret-hotspring-lamp-retreat-stay/"} />
       </div>
 
         {/* 制度解説・攻略ポイントセクション */}
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: houshi_secret_onsen */}
+        ,{/* セクション: houshi_secret_onsen */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -554,7 +561,7 @@ export default function Page() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/winter-aomori-hachinohe-kabushima-ginsaba-senbeijiru-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12・1月青森】八戸前沖銀鯖と本場せんべい汁・八食センター七輪村買い出し＆蕪島神社初詣・太平洋一望の八戸名宿5選</span>
             </a>
@@ -562,7 +569,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【青森・弘前】弘前城桜・津軽りんご＆三味線宿 完全ガイド ｜ 日本全国・旅宿クラウド</span>
             </a>
-            <a href="/autumn-budget-aomori-hachinohe-tanesashi-senbeijiru-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">八戸：種差海岸の秋風散策と八戸せんべい汁！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
@@ -601,11 +608,11 @@ export default function Page() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス名湯旅"} url={"https://croud-travel.pages.dev/furusato-tax-secret-hotspring-lamp-retreat-stay/"} />
+        <ShareButtons title={"秘湯・ランプの宿をふるさと納税でお得に旅する！電波の届かぬ渓谷野天風呂で過ごすデジタルデトックス"} url={"https://croud-travel.pages.dev/furusato-tax-secret-hotspring-lamp-retreat-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-secret-hotspring-lamp-retreat-stay" />
 </div>
         </section>

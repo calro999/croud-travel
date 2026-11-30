@@ -68,46 +68,8 @@ export default function OnogawaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamagata-onogawa-yonezawa-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamagata-onogawa-yonezawa-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "小野川温泉への冬のアクセス方法と雪道運転の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山形新幹線「米沢駅」から小野川温泉行きの山交バスで約25分です。新幹線を利用すれば東京駅から米沢駅まで約2時間10分で到着できます。11月下旬以降は米沢市内および山間部で積雪や凍結路面が発生するため、お車の場合はスタッドレスタイヤが必須です。雪道運転に不慣れな方は新幹線と路線バスまたはタクシーの利用を推奨します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "小野川温泉の泉質や美肌効果について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小野川温泉は開湯1200年の歴史を持ち、平安の美女・小野小町が父を探す旅の途中で病を癒やしたと伝えられる名湯です。泉質は含硫黄-ナトリウム・カルシウム-塩化物泉で、ラジウムも含有しています。塩分が汗の蒸発を防ぐため湯冷めしにくく、豊富なメタケイ酸が肌の角質を滑らかにして潤いを与えるため「美人をつくる美肌の湯」として名高いです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "米沢牛すき焼きの美味しさの秘密とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "米沢牛は吾妻連峰の清らかな伏流水と、置賜盆地特有の厳しい寒暖差の中で32ヶ月以上丹精込めて長期肥育された黒毛和牛です。融点が低いきめ細やかな霜降り脂は人肌で溶けるほどで、特製の醤油ダレでさっと煮ると口いっぱいに上品な甘みとコクが広がります。冬の寒さの中でいただく熱々のすき焼きは日本最高峰の肉料理です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の名物「小野川豆もやし」やかまくら体験とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小野川豆もやしは、温泉熱と温泉水のみを利用して室（むろ）で育てる300年以上の歴史を持つ冬の伝統野菜です。長さ30cm以上あり、豆の香ばしさとシャキシャキとした驚くべき歯ごたえが特徴。例年冬期には温泉街に職人が雪で作る巨大なかまくらが設置され、かまくらの中で温かい豆もやしラーメンを食べる名物体験が楽しめます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-yamagata-onogawa-yonezawa-beef-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function OnogawaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月米沢牛すき焼きと小野川温泉】<br className="hidden sm:inline" />
             小野小町ゆかりの美肌名湯とかまくら雪見宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             白銀の里山に立ち上る湯けむりと、平安の美女・小野小町を癒やした奇跡の美肌硫黄泉。日本三大和牛「米沢牛」のとろける極上すき焼きと冬限定の豆もやしに心まで温まる贅沢旅へ。
           </p>
@@ -330,7 +299,7 @@ export default function OnogawaWinterPage() {
         <section className="space-y-6">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-bold text-rose-700 uppercase tracking-widest">Winter Delights</span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-stone-900">冬の小野川温泉・米沢で絶対に外せない3つの魅力</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-stone-900">冬の小野川温泉・米沢で見逃せない3つの魅力</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-3">
@@ -643,7 +612,7 @@ export default function OnogawaWinterPage() {
           {/* 関連特集リンクカード */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             <Link 
-              href="/winter-zao-snow-monster-ice-tree-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="p-4 rounded-2xl bg-stone-50 hover:bg-rose-50/60 border border-stone-200 hover:border-rose-300 transition-all space-y-1.5 group"
             >
               <span className="text-[11px] font-bold text-cyan-800 bg-cyan-100/80 px-2 py-0.5 rounded">山形冬の絶景</span>
@@ -691,6 +660,16 @@ export default function OnogawaWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月米沢牛すき焼きと小野川温泉】小野小町ゆかりの美肌名湯とかまくら雪見宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-onogawa-yonezawa-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-onogawa-yonezawa-beef-stay" />
 </div>

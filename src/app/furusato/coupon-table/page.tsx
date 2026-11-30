@@ -40,50 +40,10 @@ export default function CouponTablePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "ふるさと納税の年間締め切りはいつですか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "ふるさと納税の当年度控除対象となる寄付の締め切りは「12月31日 23:59（決済完了）」です。楽天ふるさと納税ではクレジットカード決済等で即時完了するため、大晦日の夜でも間に合いますが、アクセス集中を避けてお早めの寄付をおすすめします。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "ワンストップ特例申請書の提出締め切りはいつですか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "寄付した翌年の「1月10日（必着）」です。期限までに自治体へ申請書および本人確認書類が届かない場合は、確定申告を行う必要があります。なお、多くの自治体がスマートフォンでマイナンバーカードを読み取る「オンラインワンストップ申請」に対応しており、年末年始でもオンラインで完結可能です。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "すでに予約済みの宿泊にあとからクーポンを適用できますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "はい、楽天トラベルでは予約完了後でもマイページの予約詳細画面から「あとからクーポン適用」が可能です。部屋を先に確保しておき、後から寄付してクーポンを適用することができます。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "年末年始やお盆などの繁忙期（ハイシーズン）でも使えますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "楽天ふるさと納税トラベルクーポンには原則として利用除外日は設定されていません。ホテルの空室があれば、年末年始・ゴールデンウィーク・お盆・紅葉シーズンでも利用可能です（一部の特別プラン等を除く）。"
-        }
-      }
-    ]
-  };
-
+  
   return (
     <div className="space-y-12 max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
       {/* パンくずリスト */}
       <nav aria-label="Breadcrumb" className="text-xs text-emerald-950/60 flex items-center gap-2">
         <Link href="/" className="hover:text-emerald-900 transition underline underline-offset-2">ホーム</Link>
@@ -102,6 +62,13 @@ export default function CouponTablePage() {
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-black font-journal-serif text-emerald-950 leading-tight">
           主要20自治体 ふるさと納税旅行クーポン横断比較表
         </h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-xs md:text-sm text-emerald-950/75 leading-relaxed max-w-3xl">
           草津、箱根、軽井沢、別府、由布院など、当サイトで人気の高い温泉地・リゾートを抱える全国20自治体の楽天トラベルふるさと納税宿泊クーポンを横断比較しました。寄付額ごとのクーポン額面（最大30%還元）、対象エリア、有効期限、除外日条件、提携宿ガイドをご確認いただけます。
         </p>
@@ -461,6 +428,15 @@ export default function CouponTablePage() {
         hotelName="ふるさと納税 自治体宿泊クーポン"
         price="主要20自治体・最大30%割引"
       />
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

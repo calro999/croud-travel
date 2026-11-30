@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本一遅い冬景色と名湯を愛でる！伊豆修善寺竹林の小径＆熱海梅園冬の温泉まつり名門旅館×ふるさと納税厳選ガイド静岡',
+  title: '日本一遅い冬景色と名湯を愛でる！伊豆修善寺竹林の小径＆熱海梅園冬の温泉まつり名門旅館×ふるさと納税',
   description: '11月中旬〜12月上旬に見頃を迎える「日本一遅い冬の観光名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園冬景色まつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
   keywords: ["2026年末・冬休み対応", "静岡", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shuzenji-atami-late-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】日本一遅い冬景色と名湯を愛でる！伊豆修善寺竹林の小径＆熱海梅園冬の温泉まつり名門旅館×ふるさと納税厳選ガイド静岡',
+    title: '日本一遅い冬景色と名湯を愛でる！伊豆修善寺竹林の小径＆熱海梅園冬の温泉まつり名門旅館×ふるさと納税',
     description: '11月中旬〜12月上旬に見頃を迎える「日本一遅い冬の観光名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園冬景色まつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shuzenji-atami-late-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -48,7 +48,7 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「修善寺温泉 国の登録文化財の宿 新井旅館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「修善寺温泉 国の登録文化財の宿 新井旅館」へは、伊豆箱根鉄道線 修善寺駅よりバスまたはタクシーで10分／東名・新東名高速 沼津ICより伊豆縦貫道経由45分。最寄りの修善寺駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「修善寺温泉 国の登録文化財の宿 新井旅館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「修善寺温泉 国の登録文化財の宿 新井旅館」は『ミシュランで二つ星の竹林の小径まで徒歩2分、修善寺温泉の中心で観光に便利です。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「修善寺温泉 国の登録文化財の宿 新井旅館」と「修善寺温泉 瑞の里 〇久旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「修善寺温泉 国の登録文化財の宿 新井旅館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「修善寺温泉 国の登録文化財の宿 新井旅館」へは、伊豆箱根鉄道線 修善寺駅よりバスまたはタクシーで10分／東名・新東名高速 沼津ICより伊豆縦貫道経由45分。最寄りの修善寺駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「修善寺温泉 国の登録文化財の宿 新井旅館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「修善寺温泉 国の登録文化財の宿 新井旅館」は『ミシュランで二つ星の竹林の小径まで徒歩2分、修善寺温泉の中心で観光に便利です。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「修善寺温泉 国の登録文化財の宿 新井旅館」と「修善寺温泉 瑞の里 〇久旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -68,7 +68,14 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               修善寺＆熱海・11月下旬〜12月の遅冬の温泉情緒と伊豆名門温泉旅館特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本一遅い冬景色と名湯を愛でる！伊豆修善寺竹林の小径＆熱海梅園冬の温泉まつり名門旅館×ふるさと納税厳選ガイド静岡</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">日本一遅い冬景色と名湯を愛でる！伊豆修善寺竹林の小径＆熱海梅園冬の温泉まつり名門旅館×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               11月中旬〜12月上旬に見頃を迎える「日本一遅い冬の観光名所」伊豆修善寺温泉（竹林の小径・修禅寺庭園）＆熱海梅園冬景色まつり！国の登録有形文化財「新井旅館」、円をテーマにした寛ぎ宿「〇久旅館」、本格料亭旅館「柳生の庄」。伊豆の金目鯛と天城軍鶏を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -309,7 +316,7 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
 
             <div key="shuzenji_yagyu" className="bg-white rounded-3xl border border-stone-200/90 shadow-md overflow-hidden hover:shadow-xl transition duration-300">
               <div className="bg-gradient-to-r from-amber-700 to-amber-900 text-amber-50 px-6 py-3 text-xs md:text-sm font-bold flex justify-between items-center">
-                <span>静岡県伊豆市・二千坪の竹林庭園に佇む全十五室の数寄屋離れ！本格京風懐石を極める最高級料亭宿</span>
+                <span>静岡県伊豆市・二千坪の竹林庭園に佇む全十五室の数寄屋離れ！本格京風懐石を極める極上料亭宿</span>
                 <span className="bg-amber-500/30 text-amber-200 text-xs px-2.5 py-0.5 rounded-full border border-amber-400/40">厳選名宿 第3選</span>
               </div>
               <div className="p-6 md:p-8 space-y-6">
@@ -341,7 +348,7 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
                   </div>
                   <div className="md:col-span-6 space-y-4">
                     <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-                      修善寺の奥座敷、二千坪もの広大な竹林に囲まれたわずか15室の最高級料亭旅館。日本の伝統建築の粋を集めた数寄屋造りの客室からは静寂な竹林庭園を一望。露天風呂「武蔵の湯」「つうの湯」では竹林を渡る風の音を聞きながら名湯に浸れます。京都で修行を積んだ料理長が腕を振るう本格京風懐石料理は、全国の食通を唸らせる至高の味わい。極上のプライベートと贅沢を極めた大人の隠れ宿です。
+                      修善寺の奥座敷、二千坪もの広大な竹林に囲まれたわずか15室の極上料亭旅館。日本の伝統建築の粋を集めた数寄屋造りの客室からは静寂な竹林庭園を一望。露天風呂「武蔵の湯」「つうの湯」では竹林を渡る風の音を聞きながら名湯に浸れます。京都で修行を積んだ料理長が腕を振るう本格京風懐石料理は、全国の食通を唸らせる至高の味わい。極上のプライベートと贅沢を極めた大人の隠れ宿です。
                     </p>
                     <div className="bg-stone-50 rounded-xl p-4 border border-stone-200/60 text-xs space-y-1.5 text-stone-600">
                       <div><strong className="text-stone-800">♨️ 温泉・特徴：</strong> 修善寺温泉の奥にある閑静な旅館。本格懐石料理と露天風呂が好評。露天風呂付客室や離れもおすすめ。</div>
@@ -577,7 +584,7 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -630,6 +637,16 @@ export default function FurusatoShuzenjiAtamiLateAutumnLeavesStayPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 日本一遅い冬景色と名湯を愛でるの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-shuzenji-atami-late-autumn-leaves-stay" />
 </div>
         </section>

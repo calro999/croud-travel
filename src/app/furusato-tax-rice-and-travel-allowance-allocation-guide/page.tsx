@@ -68,6 +68,13 @@ export default function FurusatoTaxAllocationGuidePage() {
           <h1 className="text-2xl sm:text-4xl font-extrabold text-stone-950 font-journal-serif leading-tight">
             {metadata.title}
           </h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
             ふるさと納税で最も定番かつ実用的な「お米（定期便など）」と、日常の疲れを癒やす「旅行・温泉宿泊クーポン」。
             「生活費の節約のために全部お米にするべきか」「せっかくの制度だから旅行に使いたいが、米も欲しい」と悩む方が後を絶ちません。
@@ -191,7 +198,7 @@ export default function FurusatoTaxAllocationGuidePage() {
             上限額を計算して、お米と憧れの温泉宿を両方手に入れよう
           </h2>
           <p className="text-xs sm:text-sm text-amber-50 max-w-xl mx-auto leading-relaxed">
-            楽天ふるさと納税なら、楽天ポイント還元も受けられて実質2,000円以上のメリットを獲得できます。
+            楽天ふるさと納税なら、旅行代金の直接割引が受けられて実質2,000円以上のメリットを獲得できます。
           </p>
           <div className="pt-2">
             <a
@@ -340,7 +347,7 @@ export default function FurusatoTaxAllocationGuidePage() {
               </div>
             </div>
             <p>
-              このように、日々の食卓を支える「実利（米）」と、人生の豊かな思い出を紡ぐ「感動（旅）」を緻密に組み合わせることで、納税という制度を最高級のライフスタイル向上ツールへと昇華させることができます。
+              このように、日々の食卓を支える「実利（米）」と、人生の豊かな思い出を紡ぐ「感動（旅）」を緻密に組み合わせることで、納税という制度を極上のライフスタイル向上ツールへと昇華させることができます。
             </p>
           </div>
         </section>
@@ -351,6 +358,15 @@ export default function FurusatoTaxAllocationGuidePage() {
         affiliateUrl={AFFILIATE_FURUSATO_URL}
         hotelName="楽天ふるさと納税 クーポン＆返礼品"
       />
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

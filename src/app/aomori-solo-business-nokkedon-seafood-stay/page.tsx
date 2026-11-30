@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/aomori-solo-business-nokkedon-seafood-stay/" },
-  title: '青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテル 厳選3選',
+  title: '青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテ',
   description: '本州最北のターミナル・青森県青森市！「新町通り中心・広々バスルームと快適デスク完備」の「ダイワロイネットホテル青森」、アスパム通り沿いでシモンズベッドと青森りんご朝食が自慢の「リッチモンドホテル青森」、ウォーターフロント至近の「ホテルJALシティ青森」を徹底特集。',
   keywords: '青森 出張 ホテル おすすめ,青森 一人旅 ホテル,のっけ丼 ホテル 青森駅,ダイワロイネットホテル青森 宿泊,リッチモンドホテル青森 朝食',
   openGraph: {
-    title: '青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテル 厳選3選',
+    title: '青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテ',
     description: '本州最北のターミナル・青森県青森市！「新町通り中心・広々バスルームと快適デスク完備」の「ダイワロイネットホテル青森」、アスパム通り沿いでシモンズベッドと青森りんご朝食が自慢の「リッチモンドホテル青森」、ウォーターフロント至近の「ホテルJALシティ青森」を徹底特集。',
     url: 'https://croud-travel.pages.dev/aomori-solo-business-nokkedon-seafood-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテル 厳選3選',
+    headline: '青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテ',
     description: '本州最北のターミナル・青森県青森市！「新町通り中心・広々バスルームと快適デスク完備」の「ダイワロイネットホテル青森」、アスパム通り沿いでシモンズベッドと青森りんご朝食が自慢の「リッチモンドホテル青森」、ウォーターフロント至近の「ホテルJALシティ青森」を徹底特集。',
     author: {
       '@type': 'Organization',
@@ -49,7 +49,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ダイワロイネットホテル青森」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ダイワロイネットホテル青森」へは、「青森駅」より徒歩約5分。最寄りの青森駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ダイワロイネットホテル青森」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ダイワロイネットホテル青森」は『駅から徒歩約5分の好立地◆全室バス・トイレ別◆フィットネスジム◆コンビニ◆自然豊かな青森で。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ダイワロイネットホテル青森」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ダイワロイネットホテル青森」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ダイワロイネットホテル青森」へは、「青森駅」より徒歩約5分。最寄りの青森駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ダイワロイネットホテル青森」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ダイワロイネットホテル青森」は『駅から徒歩約5分の好立地◆全室バス・トイレ別◆フィットネスジム◆コンビニ◆自然豊かな青森で寛ぎステイ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ダイワロイネットホテル青森」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>青森・出張＆のっけ丼・陸奥湾海鮮特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「青森出張＆港町ひとり旅」青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテル 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           本州最北のターミナル・青森県青森市！「新町通り中心・広々バスルームと快適デスク完備」の「ダイワロイネットホテル青森」、アスパム通り沿いでシモンズベッドと青森りんご朝食が自慢の「リッチモンドホテル青森」、ウォーターフロント至近の「ホテルJALシティ青森」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテル 厳選3選"} url={"https://croud-travel.pages.dev/aomori-solo-business-nokkedon-seafood-stay/"} />
+        <ShareButtons title={"青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテ"} url={"https://croud-travel.pages.dev/aomori-solo-business-nokkedon-seafood-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -206,7 +213,7 @@ export default function ArticlePage() {
                 <div className="grid gap-3 sm:grid-cols-3">
                   
                   <div className="bg-white p-3.5 rounded-xl border border-stone-200/60 space-y-1">
-                    <p className="text-xs font-bold text-amber-950">シモンズ社製最高級ベッドと加湿空気清浄機を全室に完備</p>
+                    <p className="text-xs font-bold text-amber-950">シモンズ社製極上ベッドと加湿空気清浄機を全室に完備</p>
                     <p className="text-xs text-stone-600 leading-relaxed">遮音性に優れた静かな客室。出張の夜をぐっすり眠って翌朝スッキリと目覚められます。</p>
                   </div>
                   
@@ -357,7 +364,7 @@ export default function ArticlePage() {
 
         {/* よくある質問 FAQ */}
 
-        {/* 関連リンク・ナビゲーション */}
+        ,{/* 関連リンク・ナビゲーション */}
         <div className="text-center pt-8 border-t border-stone-200">
           <Link
             href="/"
@@ -438,7 +445,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテル 厳選3選"} url={"https://croud-travel.pages.dev/aomori-solo-business-nokkedon-seafood-stay/"} />
+        <ShareButtons title={"青森出張＆港町ひとり旅：青森駅近・のっけ丼・陸奥湾ホタテ・十和田牛！本州最北の拠点で整う極上ホテ"} url={"https://croud-travel.pages.dev/aomori-solo-business-nokkedon-seafood-stay/"} />
       </div>
       </main>
   );

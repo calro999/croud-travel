@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選',
+  title: '【冬の埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選',
   description: '都心から特急でわずか40分、北欧の冬情趣と豊かな山林が広がる埼玉・飯能＆奥武蔵の11〜1月冬旅特集。宮沢湖畔を光と音で包むムーミンバレーパー。',
   keywords: 'ムーミンバレーパーク イルミネーション 冬, 名栗温泉 大松閣, 休暇村 奥武蔵, 武州和牛 埼玉, 飯能 ホテル, 北欧サウナ 埼玉, 奥武蔵 温泉, 冬 旅行 埼玉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選',
+    title: '【冬の埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選',
     description: '都心から特急でわずか40分、北欧の冬情趣と豊かな山林が広がる埼玉・飯能＆奥武蔵の11〜1月冬旅特集。宮沢湖畔を光と音で包むムーミンバレーパー。',
     url: 'https://croud-travel.pages.dev/winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function SaitamaHannoNaguriWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選",
+        "headline": "【冬の埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選",
         "description": "都心から特急でわずか40分、北欧の冬情趣と豊かな山林が広がる埼玉・飯能＆奥武蔵の11〜1月冬旅特集。宮沢湖畔を光と音で包むムーミンバレーパークの幻想的イルミネーション「ウィンターワンダーランド」、入間川上流・名栗渓谷に湧く老舗の名湯「名栗温泉」、フィンランド式薪火サウナ、極上の肉質を誇る埼玉の銘柄牛「武州和牛」と奥武蔵ジビエ鍋。冬の贅沢な休息に最適な厳選ホテル・温泉宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/32035/32035.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function SaitamaHannoNaguriWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬の「ムーミンバレーパーク」イルミネーション（ウィンターワンダーランド）の見どころと開催期間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "ムーミンバレーパークの冬のイベント「ウィンターワンダーランド」は、毎年11月上旬から翌年1月中旬・下旬にかけて開催されます。宮沢湖畔の豊かな森と湖が、北欧のオーロラをイメージした光の演出やプロジェクションマッピング、イルミネーション街道で幻想的に彩られます。ムーミン屋敷が鮮やかにライトアップされ、冬眠から目覚めたキャラクターたちによる冬限定のショーや、スナフキンのテント周辺の焚き火エリアなど、冬の北欧童話の世界に迷い込んだかのような体験が楽しめます。夜間は湖畔の冷え込みが厳しいため、厚手のコート、手袋、カイロなど真冬の防寒対策が必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "奥武蔵の秘湯「名栗温泉（大松閣など）」の泉質と冬の効能について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "名栗温泉は、入間川（名栗川）の上流部に位置する山あいの温泉地で、泉質は低張性弱アルカリ性冷鉱泉です。古くから切り傷や筋肉痛、疲労回復、冷え性の改善に優れた効果がある「療養泉」として親しまれてきました。源泉温度が低いため、薪やボイラーで適温に加温して浴用されますが、湯あたりが非常に柔らかく、肌にしっとりと吸い付くような優しい感触が特徴です。冬の寒さで強張った筋肉を芯から解きほぐし、湯上がり後もポカポカとした温もりが長く持続します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "埼玉のブランド和牛「武州和牛（ぶしゅうわぎゅう）」とはどのようなお肉ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "武州和牛は、埼玉県の指定農家によって丹精込めて肥育される黒毛和種の高品質ブランド牛です。鮮やかな紅色の赤身に、細かく均一に入ったサシ（霜降り）が特徴で、脂の融点が低いため口の中でさらりととろけます。甘みのある芳醇な香りと、噛むほどに溢れ出す濃厚な肉汁が絶妙で、冬は陶板焼き、しゃぶしゃぶ、すき焼きで味わうのが最高です。飯能や奥武蔵の旅館・ホテルでは、地元の原木椎茸や根菜類とともに冬の会席料理の主役として提供されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "池袋から飯能・奥武蔵へのアクセス方法と、電車での観光のポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "池袋駅から西武池袋線の特急「Laview（ラビュー）」を利用すれば、飯能駅まで乗り換えなしで最短40分で到着します。大きな車窓から冬の景色を楽しみながら快適に移動できます。飯能駅北口からはムーミンバレーパーク（メッツァビレッジ）直行バスが毎日運行（所要約13分）しており、車がなくても非常にスムーズにアクセス可能です。名栗温泉方面へ向かう場合は、飯能駅北口から国際興業バスの名栗車庫・名郷行きを利用するか、宿の無料送迎バス（大松閣など要予約）を利用するのが便利です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "飯能＆奥武蔵を巡る1泊2日の冬の王道モデルコースを教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】池袋駅から特急ラビューで飯能駅へ（11:00着） → 駅前で「飯能うどん」ランチ → 路線バスで「メッツァビレッジ」へ移動し北欧雑貨散策 → 14:00「ムーミンバレーパーク」入場 → 夕方から「ウィンターワンダーランド」の幻想的なイルミネーションを鑑賞 → バスで飯能駅へ戻り、名栗温泉または奥武蔵の宿へチェックイン → 温泉＆フィンランド式サウナで極上のととのい → 武州和牛と冬野菜会席に舌鼓。【2日目】清々しい冬の森で朝の深呼吸＆朝食 → チェックアウト後、秩父・奥武蔵の玄関口「高麗神社」へ新春初詣＆出世開運祈願 → 地元野菜が集まる農産物直売所で冬野菜や西川材工芸品を購入 → 帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -286,13 +245,20 @@ export default function SaitamaHannoNaguriWinterPage() {
               <span>11月・12月・1月冬の北欧イルミ＆奥武蔵温泉特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">埼玉・飯能＆名栗温泉・奥武蔵<br className="hidden sm:inline" /> ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！<br className="hidden sm:inline" /> 薪火サウナと武州和牛を味わう厳選名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-emerald-100 leading-relaxed drop-shadow">
               池袋から特急ラビューでわずか40分。宮沢湖畔の森を彩るムーミンバレーパークの幻想的な冬イルミネーションと、名栗渓谷に佇む木の温もり溢れる名湯宿。本格フィンランド式薪火サウナと埼玉の極上黒毛和牛「武州和牛」に癒やされる冬のリトリート。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay/"} />
+        <ShareButtons title={"【冬の埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -578,7 +544,17 @@ export default function SaitamaHannoNaguriWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay/"} />
+        <ShareButtons title={"【冬の埼玉】ムーミンバレーパーク冬イルミ＆名栗温泉の秘湯！奥武蔵の薪火サウナと武州和牛名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-saitama-hanno-naguri-onsen-moomin-illumination-bushugyu-stay" />
 </div>

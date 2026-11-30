@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛＆投汁そばの宿5選',
+  title: '【冬の白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛',
   description: '北アルプス乗鞍岳の山懐、標高1,400メートルの深い原生林に抱かれた日本屈指の秘湯「白骨温泉」。「3日入れば3年風邪をひかない」と謳われる乳。',
   keywords: '白骨温泉 宿泊 11月 12月, 白骨温泉 乳白色 露天風呂, 泡の湯 白骨, 湯元齋藤旅館, 白船荘 新宅旅館, 信州プレミアム牛 投汁そば, 北アルプス 雪見温泉, 長野 秘湯',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay/",
   },
   openGraph: {
-    title: '【11・12月白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛＆投汁そばの宿5選',
+    title: '【冬の白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛',
     description: '北アルプス乗鞍岳の山懐、標高1,400メートルの深い原生林に抱かれた日本屈指の秘湯「白骨温泉」。「3日入れば3年風邪をひかない」と謳われる乳。',
     url: 'https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/56929/56929.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛＆投汁そばの宿5選",
+        alt: "【冬の白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛",
       }
     ],
   },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 const faqList = [
   {
     "q": "白骨温泉の11月・12月の積雪状況やアクセスは？スタッドレスタイヤは必須？",
-    "a": "白骨温泉は標高約1,400メートルの高地に位置するため、平地よりも気温が大幅に低くなります。11月上旬から中旬には初雪が降り、11月下旬からは本格的な雪道となります。12月は完全な白銀の積雪・凍結路面となるため、お車の場合は【スタッドレスタイヤの装着が絶対に必須】です。四駆車がより安心ですが、二駆の場合はチェーンも携行してください。運転に不安のある方は、松本駅・新島々駅からの路線バス（アルピコ交通）を利用するのが最も安全で確実です。"
+    "a": "白骨温泉は標高約1,400メートルの高地に位置するため、平地よりも気温が大幅に低くなります。11月上旬から中旬には初雪が降り、11月下旬からは本格的な雪道となります。12月は完全な白銀の積雪・凍結路面となるため、お車の場合は【スタッドレスタイヤの装着がぜひ必須】です。四駆車がより安心ですが、二駆の場合はチェーンも携行してください。運転に不安のある方は、松本駅・新島々駅からの路線バス（アルピコ交通）を利用するのが最も安全で確実です。"
   },
   {
     "q": "なぜ白骨温泉のお湯は『乳白色』になるのですか？",
@@ -65,7 +65,7 @@ export default function ShirahoneWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay#article",
-        "headline": "【11・12月白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛＆投汁そばの宿5選",
+        "headline": "【冬の白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛",
         "description": "北アルプス乗鞍岳の山懐、標高1,400メートルの深い原生林に抱かれた日本屈指の秘湯「白骨温泉」。「3日入れば3年風邪をひかない」と謳われる乳白色の炭酸水素塩泉。11月中旬の初雪から12月の白銀静寂世界に浸る雪見露天風呂と、信州プレミアム牛＆名物投汁そばに心温まる名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/56929/56929.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function ShirahoneWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "白骨温泉の11月・12月の積雪状況やアクセスは？スタッドレスタイヤは必須？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "白骨温泉は標高約1,400メートルの高地に位置するため、平地よりも気温が大幅に低くなります。11月上旬から中旬には初雪が降り、11月下旬からは本格的な雪道となります。12月は完全な白銀の積雪・凍結路面となるため、お車の場合は【スタッドレスタイヤの装着が絶対に必須】です。四駆車がより安心ですが、二駆の場合はチェーンも携行してください。運転に不安のある方は、松本駅・新島々駅からの路線バス（アルピコ交通）を利用するのが最も安全で確実です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "なぜ白骨温泉のお湯は『乳白色』になるのですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "白骨温泉の源泉は、地下から湧き出た瞬間は完全に透明です。しかし、湯の中に大量の『炭酸水素イオン』と『カルシウムイオン』、そして微量の硫黄成分が含まれており、空気に触れて温度や圧力が変化することで炭酸カルシウムの微粒子が結晶化します。この微粒子が光を乱反射（チンダル現象）させるため、人の目には神秘的な乳白色や淡いエメラルドグリーンに見えるのです。浴槽や配管に真っ白な石灰質の湯の花が付着することも白骨温泉ならではの特徴です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "『3日入れば、3年風邪をひかない』と言われる理由は？効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "古くから白骨温泉に伝わるこの言い伝えは、弱酸性〜中性の含硫黄-カルシウム・マグネシウム-炭酸水素塩温泉という極めて優れた泉質に由来します。硫黄成分と炭酸ガスが末梢血管を拡張して血流を劇的に改善し、カルシウムが鎮静効果をもたらすため、短期間の入浴でも免疫力と自然治癒力が大きく高まります。また胃腸病にも優れた効能があり、飲泉所では飲むことも認められています（名物「温泉粥」として宿で提供されます）。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "信州の冬の名物『投汁そば（とうじそば）』とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "投汁そばとは、白骨温泉の麓に位置する奈川（ながわ）地域に古くから伝わる伝統の郷土料理です。小分けにした冷たい蕎麦を、竹で編んだ『投じ籠（とうじかご）』に入れ、季節の山菜やキノコ、地鶏などの具材がたっぷり入った熱々の醤油仕立ての鍋つゆにサッとくぐらせて（投じて）温めていただきます。厳しい冬の寒さを乗り切るための温かい知恵が詰まった極上の信州グルメです。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay#hotels",
         "itemListElement": [
@@ -288,6 +250,13 @@ export default function ShirahoneWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月白骨温泉の北アルプス初冬雪景色と乳白色秘湯】<br className="hidden sm:inline" />
             3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛＆投汁そばの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             北アルプス乗鞍岳の東山麓、標高1,400メートルの深い渓谷に抱かれた奇跡の霊泉「白骨温泉」。炭酸カルシウムが結晶化してミルクブルーに輝く神秘の湯船。11月中旬の初雪から12月の白銀静寂世界に浸り、霜降り信州プレミアム牛と郷土伝統の投汁そばに舌鼓を打つ極上の秘湯ステイ。
           </p>
@@ -298,7 +267,7 @@ export default function ShirahoneWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛＆投汁そばの宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay/"} />
+        <ShareButtons title={"【冬の白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛"} url={"https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -699,7 +668,17 @@ export default function ShirahoneWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛＆投汁そばの宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay/"} />
+        <ShareButtons title={"【冬の白骨温泉の北アルプス初冬雪景色と乳白色秘湯】3日入れば3年風邪ひかぬ霊泉・信州プレミアム牛"} url={"https://croud-travel.pages.dev/winter-nagano-shirahone-onsen-milky-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-shirahone-onsen-milky-snow-stay" />
 </div>

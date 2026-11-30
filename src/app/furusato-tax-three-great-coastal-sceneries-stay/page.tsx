@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-coastal-sceneries-stay/" },
-  title: '日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税厳選ガイド天橋立・三保松原・気比の松原',
+  title: '日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税',
   description: '白砂と幾千の青松が描く日本の原風景！京都宮津「天橋立」日本三景股のぞきパノラマと和のリゾート文珠荘、静岡「三保松原」世界遺産富士山と羽衣の松望む風景美術館日本平ホテル、福井敦賀「気比の松原」万葉の海浜とホテルルートイン敦賀駅前。',
   keywords: '日本三大白砂青松・海浜絶景特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税厳選ガイド天橋立・三保松原・気比の松原',
-    description: '白砂と幾千の青松が描く日本の原風景！京都宮津「天橋立」日本三景股のぞきパノラマと和のリゾート文珠荘、静岡「三保松原」世界遺産富士山と羽衣の松望む風景美術館日本平ホテル、福井敦賀「気比の松原」万葉の海浜とホテルルートイン敦賀駅前。日本三大白砂青松（三大松原名勝）のシーサイドオーシャンビューを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税',
+    description: '白砂と幾千の青松が描く日本の原風景！京都宮津「天橋立」日本三景股のぞきパノラマと和のリゾート文珠荘、静岡「三保松原」世界遺産富士山と羽衣の松望む風景美術館日本平ホテル、福井敦賀「気比の松原」万葉の海浜とホテルルートイン敦賀駅前。日本三大白砂青松（三大松原名勝）のシーサイドオーシャンビューを楽天ふるさ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-coastal-sceneries-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大白砂青松・海浜絶景特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大白砂青松＆海岸絶景パノラマ宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             日本古来の歌枕として万葉集や百人一首に詠まれ、絵画や庭園の理想景とされてきた「日本三大白砂青松（三大松原）」――神が天と地を架けるために創ったという神話が残り約5000本の松が砂州を覆う日本三景・京都の「天橋立」、駿河湾越しに仰ぎ見る霊峰富士と波打ち際の松林が世界文化遺産の構成資産に登録された静岡の「三保松原」、そして聖徳太子の時代に一夜にして出現したという伝説が残り敦賀湾の穏やかな波とアカマツ・クロマツが広がる福井の「気比の松原」。寄せては返す波の音と潮の香り、そして緑の松のコントラストは、日本人の美意識の原点と言えます。松原や海を一望する海辺のリゾートホテルや老舗料理旅館に泊まり、日本海の松葉ガニや駿河湾の桜えび・駿河湾鮮魚を味わう特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -177,14 +184,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税厳選ガイド天橋立・三保松原・気比の松原"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-coastal-sceneries-stay/"} />
+        <ShareButtons title={"日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-coastal-sceneries-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「天橋立温泉 和のリゾート 文珠荘」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「天橋立温泉 和のリゾート 文珠荘」へは、京都丹後鉄道 天橋立駅より徒歩3分。最寄りの天橋立駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「天橋立温泉 和のリゾート 文珠荘」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「天橋立温泉 和のリゾート 文珠荘」は『日本三景天橋立の運河に佇む宿。2023年春サウナ付大浴場誕生。新しい和のリゾートをお楽しみ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「天橋立温泉 和のリゾート 文珠荘」と「日本平ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「天橋立温泉 和のリゾート 文珠荘」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天橋立温泉 和のリゾート 文珠荘」へは、京都丹後鉄道 天橋立駅より徒歩3分。最寄りの天橋立駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「天橋立温泉 和のリゾート 文珠荘」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天橋立温泉 和のリゾート 文珠荘」は『日本三景天橋立の運河に佇む宿。2023年春サウナ付大浴場誕生。新しい和のリゾートをお楽しみください。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天橋立温泉 和のリゾート 文珠荘」と「日本平ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -212,7 +219,7 @@ export default function Page() {
                 <span>丹後松葉ガニ＆寒ブリ、駿河湾桜えび＆清水マグロ、越前ガニ＆若狭ふぐ</span>
               </div>
               <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-                豊かな海浜が育んだ最高級の海の幸を、宿自慢の本格会席で心ゆくまで堪能。
+                豊かな海浜が育んだ極上の海の幸を、宿自慢の本格会席で心ゆくまで堪能。
               </p>
             </div>
             
@@ -540,9 +547,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税厳選ガイド天橋立・三保松原・気比の松原：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税厳選ガイド天橋立・三保松原・気比の松原」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -592,7 +599,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税厳選ガイド天橋立・三保松原・気比の松原」各宿の強みと基本情報</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税」各宿の強みと基本情報</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -669,7 +676,17 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税厳選ガイド天橋立・三保松原・気比の松原"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-coastal-sceneries-stay/"} />
+        <ShareButtons title={"日本三大白砂青松＆海の絶景パノラマ・海岸リゾート温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-coastal-sceneries-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-coastal-sceneries-stay" />
 </div>

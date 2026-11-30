@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税厳選ガイド伊豆高原・那須高原・びわ湖長浜',
+  title: '愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税',
   description: '大切な家族である愛犬と我慢なしの贅沢ステイ！バリ風ラグジュアリー温泉と愛犬用ビュッフェ・室内外ドッグランを誇る「ウブドの森 伊豆高原」、那須の森に佇む全室離れコテージと広大な天然芝ドッグラン「ホテルフォレストヒルズ那須」、',
   keywords: ["2026年最新", "伊豆高原", "那須高原", "びわ湖長浜", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/' },
   openGraph: {
-    title: '愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税厳選ガイド伊豆高原・那須高原・びわ湖長浜',
-    description: '大切な家族である愛犬と我慢なしの贅沢ステイ！バリ風ラグジュアリー温泉と愛犬用ビュッフェ・室内外ドッグランを誇る「ウブドの森 伊豆高原」、那須の森に佇む全室離れコテージと広大な天然芝ドッグラン「ホテルフォレストヒルズ那須」、全室レイクビュー＆客室温泉露天風呂付き最高峰ドッグリゾート「レジーナリゾートびわ湖長浜」。愛犬用アメニティ完備の名宿を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税',
+    description: '大切な家族である愛犬と我慢なしの贅沢ステイ！バリ風ラグジュアリー温泉と愛犬用ビュッフェ・室内外ドッグランを誇る「ウブドの森 伊豆高原」、那須の森に佇む全室離れコテージと広大な天然芝ドッグラン「ホテルフォレストヒルズ那須」、全室レイクビュー＆客室温泉露天風呂付き最高峰ドッグリゾート「レジーナリゾートび…',
     url: baseUrl + '/furusato-tax-dog-friendly-dogrun-luxury-resort-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoDogFriendlyResortStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」へは、お車 小田原厚木道路小田原ICより国道135号線約105分/ 電車 伊豆高原駅より車で10分（タクシー代一部補助あり）。最寄りの伊豆高原駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」は『30kg以上 大型犬 ２頭以上 でも泊まれる温泉リゾート。愛犬と一緒に海外旅行気分を満喫。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」と「那須温泉 ホテルフォレストヒルズ那須 ｗｉｔｈ ＤＯＧＳ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」へは、お車 小田原厚木道路小田原ICより国道135号線約105分/ 電車 伊豆高原駅より車で10分（タクシー代一部補助あり）。最寄りの伊豆高原駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」は『30kg以上 大型犬 ２頭以上 でも泊まれる温泉リゾート。愛犬と一緒に海外旅行気分を満喫。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「愛犬と微笑む温泉リゾート ウブドの森 伊豆高原」と「那須温泉 ホテルフォレストヒルズ那須 ｗｉｔｈ ＤＯＧＳ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoDogFriendlyResortStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             愛犬同伴＆広大ドッグラン付き極上リゾートホテル特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税厳選ガイド伊豆高原・那須高原・びわ湖長浜</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             旅行に行きたいけれど、大切な家族である愛犬をペットホテルに預けるのはかわいそう……そんな愛犬家の願いを100％叶えてくれるのが「愛犬同伴特化型ラグジュアリー温泉リゾート」です。客室はもちろん、ロビー、レストラン、テラスに至るまで愛犬と一緒に過ごせるよう設計されており、ノーリードで思いきり走り回れる広大な天然芝ドッグランやアジリティ、雨の日でも安心な屋内ドッグランを完備。さらに愛犬専用の天然温泉バスタブや、プロの料理人が栄養バランスを考えて手作りする愛犬用ビュッフェまで用意されています。伊豆高原の静かな森に佇みバリ島のウブドを思わせる癒やしの空間と充実の愛犬サービスを誇る「ウブドの森 伊豆高原」、那須高原の豊かな自然林に囲まれ全室がコテージ仕様でプライベートドッグラン付き客室も揃う「ホテルフォレストヒルズ那須 with DOGS」、そして日本最大の湖・琵琶湖の湖畔に建ち全室が温泉露天風呂付き＆愛犬と琵琶湖を一望できる「レジーナリゾートびわ湖長浜」。愛犬との絆を深める極上のリゾート旅を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、家族みんなで笑顔になれる旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoDogFriendlyResortStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税厳選ガイド伊豆高原・那須高原・びわ湖長浜"} url={"https://croud-travel.pages.dev/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/"} />
+        <ShareButtons title={"愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoDogFriendlyResortStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -580,7 +587,17 @@ export default function FurusatoDogFriendlyResortStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税厳選ガイド伊豆高原・那須高原・びわ湖長浜"} url={"https://croud-travel.pages.dev/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/"} />
+        <ShareButtons title={"愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 愛犬とずっと一緒の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-dog-friendly-dogrun-luxury-resort-stay" />
 </div>

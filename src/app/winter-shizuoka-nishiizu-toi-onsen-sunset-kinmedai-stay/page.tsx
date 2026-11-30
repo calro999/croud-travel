@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老・日本一早咲きの土肥桜露天を巡る名宿5選',
-  description: '11月から1月、温暖な黒潮が洗う西伊豆最古の名湯「土肥（とい）温泉」は、駿河湾の彼方に雪化粧した富士山を望む絶景と。',
+  title: '【冬の静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老',
+  description: '11月から1月、温暖な黒潮が洗う西伊豆最古の名湯「土肥（とい）温泉」は、駿河湾の彼方に雪化粧した富士山を望む絶景と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '土肥温泉 宿泊, 土肥桜 宿, 西伊豆 夕日 富士山 ホテル, 寒金目鯛 姿煮 宿, 湯の花亭 土肥, 富岳群青, 粋松亭, 11月 12月 1月 静岡旅行, 西伊豆 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/"
   },
   openGraph: {
-    title: '【11・12・1月静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老・日本一早咲きの土肥桜露天を巡る名宿5選',
-    description: '11月から1月、温暖な黒潮が洗う西伊豆最古の名湯「土肥（とい）温泉」は、駿河湾の彼方に雪化粧した富士山を望む絶景と。',
+    title: '【冬の静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老',
+    description: '11月から1月、温暖な黒潮が洗う西伊豆最古の名湯「土肥（とい）温泉」は、駿河湾の彼方に雪化粧した富士山を望む絶景と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -50,7 +50,7 @@ export default function ShizuokaNishiizuToiOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/"
         },
-        "headline": "【11・12・1月静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老・日本一早咲きの土肥桜露天を巡る名宿5選",
+        "headline": "【冬の静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老",
         "description": "11月から1月、温暖な黒潮が洗う西伊豆最古の名湯「土肥（とい）温泉」は、駿河湾の彼方に雪化粧した富士山を望む絶景と、冬の最高峰の海の幸が揃う黄金シーズンを迎えます。空気が澄み渡る初冬から真冬にかけての夕暮れ時、海と空を茜色から黄金色へと染め上げる「西伊豆の夕日」と富士山のシルエットは、息を呑むほどドラマチックな美しさ。さらに12月中旬から蕾をほころばせ、1月中旬には満開を迎える「日本一早咲きの土肥桜（といざくら）」は、極濃ピンクの花びらが冬の碧空に映える奇跡の風物詩です。湯量豊富な弱アルカリ性のカルシウム・ナトリウム-硫酸塩・塩化物温泉は、冷えた体を芯から温める名湯。夕食には脂の乗り切った名物「寒金目鯛の姿煮」や甘み溢れる「伊勢海老」、あわびの踊り焼き、近隣の戸田港から届く深海魚・高足ガニが食卓を彩ります。冬花見と夕日絶景、海の美食を満喫できる厳選5宿をご案内します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/64790/64790.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -94,13 +94,7 @@ export default function ShizuokaNishiizuToiOnsenWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay#faq",
-        "mainEntity": [{"@type":"Question","name":"日本一早咲きの桜「土肥桜（といざくら）」の見頃や特徴は？河津桜との違いは何ですか？","acceptedAnswer":{"@type":"Answer","text":"土肥桜は、伊豆半島で有名な「河津桜」よりもさらに約半月〜1ヶ月早く咲く【日本一早咲きの桜】です。例年12月中旬頃から蕾がほころび始め、1月中旬から2月中旬にかけて見頃を迎えます。花の特徴は、ソメイヨシノよりも濃い鮮やかなピンク色（紅色）で、1枝に6〜7個もの花が密集して下向きに咲くため、非常に華やかでボリューム感があります。メイン会場である「松原公園」や「土肥金山」を中心に温泉街各所に約400本が植えられており、冬の澄み切った青空や海とのコントラスト、夜間のライトアップが素晴らしい絶景を生み出します。"}},{"@type":"Question","name":"冬（11月・12月・1月）の西伊豆・土肥温泉の気候や道路状況、服装は？雪は降りますか？","acceptedAnswer":{"@type":"Answer","text":"西伊豆は黒潮が流れる駿河湾に面しているため、本州の中でも極めて温暖な海洋性気候です。真冬の12月や1月でも平野部や海岸沿いで雪が降ったり積もったりすることは極めて稀で、基本的にノーマルタイヤで快適にドライブを楽しむことができます。ただし、天城峠や伊豆スカイラインなどの標高の高い山越えルートを通る場合は、寒波の襲来時に凍結・降雪の可能性があるため、天気予報を確認し、必要に応じて沼津方面から海岸沿いを走る国道136号ルートを選択するのがおすすめです。"}},{"@type":"Question","name":"土肥温泉の泉質と美肌効果、歴史について教えてください。","acceptedAnswer":{"@type":"Answer","text":"土肥温泉は江戸時代慶長年間に土肥金山の開発中に湧き出たのが始まりとされる西伊豆最古の歴史ある温泉です。泉質は「カルシウム・ナトリウム-硫酸塩・塩化物温泉（低張性弱アルカリ性高温泉）」。無色透明でさらりとした優しい肌触りながら、塩化物泉特有の塩分パック効果で体の温もりが驚くほど長持ちします。さらに硫酸塩泉の働きにより肌にハリと弾力を与え、古い角質をやわらげるため「美肌と保温のダブル効果」が期待できる名湯です。"}},{"@type":"Question","name":"土肥温泉周辺の冬の見どころや観光スポットはどこですか？","acceptedAnswer":{"@type":"Answer","text":"世界一の巨大金塊（重さ250kg、時価約20億円超）に触れることができる「土肥金山」は必見の人気スポット。坑道内は年間を通じて約19℃と冬でも暖かく快適に見学できます。また、黄金色の夕日と海越しに富士山を望む絶景名所「旅人岬（たびびとみさき）」や、恋人の聖地として有名な「恋人岬」、ギネス認定の世界一の花時計がある「松原公園」など、冬の澄んだ大気の中で絶景を満喫できる名所が目白押しです。"}},{"@type":"Question","name":"東京や名古屋・大阪方面から土肥温泉へのアクセス方法は？","acceptedAnswer":{"@type":"Answer","text":"車の場合、東名高速道路「沼津IC」または新東名「長泉沼津IC」から伊豆縦貫自動車道〜修善寺道路を経由して国道136号で約60〜70分です。公共交通機関の場合、JR東海道新幹線「三島駅」から伊豆箱根鉄道駿豆線で「修善寺駅」へ行き、そこから東海バス（土肥・松崎行き）に乗り換えて約50分で土肥温泉に到着します。また、静岡市清水港と土肥港をわずか75分で結ぶ「駿河湾フェリー」を利用すれば、船上から雄大な富士山を眺めながらの快適な海上クルーズアクセスも可能です。"}}]
-      }
-    ]
+      }]
   };
 
   const hotelList = [
@@ -247,6 +241,13 @@ export default function ShizuokaNishiizuToiOnsenWinterPage() {
             11月・12月・1月限定 西伊豆の夕日富士＆日本一早咲き桜特集
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">「静岡・土肥温泉」西伊豆の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老・日本一早咲きの土肥桜露天を巡る名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-orange-100 text-sm sm:text-base leading-relaxed pt-2">
             空気が冴え渡る冬の西伊豆。駿河湾越しに望む冠雪の富士山と黄金色の夕日、1月中旬から満開を迎える日本一早咲きの「土肥桜」、そして脂が乗り切った寒金目鯛と伊勢海老を味わう至福の冬旅へ。
           </p>
@@ -258,7 +259,7 @@ export default function ShizuokaNishiizuToiOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老・日本一早咲きの土肥桜露天を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老"} url={"https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -555,7 +556,17 @@ export default function ShizuokaNishiizuToiOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老・日本一早咲きの土肥桜露天を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の静岡】西伊豆・土肥温泉の黄金夕日富士と極上寒金目鯛姿煮＆伊勢海老"} url={"https://croud-travel.pages.dev/winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-nishiizu-toi-onsen-sunset-kinmedai-stay" />
 </div>

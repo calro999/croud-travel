@@ -15,13 +15,13 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来！鹿島灘はまぐりと極上常陸牛名宿5選",
+  title: "関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来",
   description: "日本全国の鹿島神社の総本社・東国三社筆頭「鹿島神宮」の新春開運初詣！冬の水郷潮来・霞ヶ浦の静寂と、寒さとともに身が肥える「鹿島灘はまぐり」の網焼き・酒蒸し、茨城最高峰ブランド「常陸牛」を堪能する水郷鹿行の冬名宿5選。",
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ibaraki-kashima-jingu-hatsumode-itako-hamaguri-hitachigyu-stay/",
   },
   openGraph: {
-    title: "関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来！鹿島灘はまぐりと極上常陸牛名宿5選",
+    title: "関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来",
     description: "日本全国の鹿島神社の総本社・東国三社筆頭「鹿島神宮」の新春開運初詣！冬の水郷潮来・霞ヶ浦の静寂と、寒さとともに身が肥える「鹿島灘はまぐり」の網焼き・酒蒸し、茨城最高峰ブランド「常陸牛」を堪能する水郷鹿行の冬名宿5選。",
     url: "https://croud-travel.pages.dev/winter-ibaraki-kashima-jingu-hatsumode-itako-hamaguri-hitachigyu-stay/",
     siteName: "日本全国・旅宿クラウド",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来！鹿島灘はまぐりと極上常陸牛名宿5選",
+    title: "関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来",
     description: "日本全国の鹿島神社の総本社・東国三社筆頭「鹿島神宮」の新春開運初詣！冬の水郷潮来・霞ヶ浦の静寂と、寒さとともに身が肥える「鹿島灘はまぐり」の網焼き・酒蒸し、茨城最高峰ブランド「常陸牛」を堪能する水郷鹿行の冬名宿5選。",
     images: ["https://img.travel.rakuten.co.jp/share/HOTEL/178910/178910.jpg"],
   },
@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色」2026-2027年冬の茨城・鹿島＆潮来！鹿島灘はまぐりと極上常陸牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>太平洋の鹿島灘と広大な北浦・霞ヶ浦に挟まれた茨城県鹿行（ろっこう）地域。この地に鎮座する「鹿島神宮」は、神武天皇元年の創建と伝わる関東最古の古社であり、日本全国に約600社ある鹿島神社の総本社です。武神・武甕槌大神（たけみかづちのおおかみ）を祀り、「すべての始まりの地」「人生の道開き」として崇敬を集め、千葉の香取神宮、神栖の息栖神社とともに「東国三社」の筆頭を担います。冬の朝、杉木立がそびえる奥参道に立ち込める朝霧と、1日40万リットルもの清らかな湧水を湛える「御手洗池（みたらしいけ）」の静けさは、日々の雑踏を忘れさせる神聖な空気そのもの。</p>
@@ -166,7 +173,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来！鹿島灘はまぐりと極上常陸牛名宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-kashima-jingu-hatsumode-itako-hamaguri-hitachigyu-stay/"} />
+        <ShareButtons title={"関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来"} url={"https://croud-travel.pages.dev/winter-ibaraki-kashima-jingu-hatsumode-itako-hamaguri-hitachigyu-stay/"} />
       </div>
 
         {/* なぜこの冬訪れるべきか */}
@@ -199,7 +206,7 @@ export default function FeaturePage() {
                   <h3 className="font-bold text-stone-900 text-sm md:text-base">寒さで身が肥え旨味が凝縮！名物「鹿島灘はまぐり」と最高峰ブランド「常陸牛」の美食</h3>
                 </div>
                 <p className="text-xs md:text-sm text-stone-600 leading-relaxed pl-8">
-                  黒潮と親潮が交差する鹿島灘で育つ「鹿島灘はまぐり」は、大粒で肉厚、濃厚な甘みと潮の香りが特徴。冬に最も旨味が乗り、焼きはまぐりや鍋物で味わうとまさに絶品。さらに茨城が誇る最高級黒毛和牛「常陸牛」のすき焼きやすてーきを合わせ、贅を尽くした冬の晩餐が楽しめます。
+                  黒潮と親潮が交差する鹿島灘で育つ「鹿島灘はまぐり」は、大粒で肉厚、濃厚な甘みと潮の香りが特徴。冬に最も旨味が乗り、焼きはまぐりや鍋物で味わうとまさに絶品。さらに茨城が誇る極上黒毛和牛「常陸牛」のすき焼きやすてーきを合わせ、贅を尽くした冬の晩餐が楽しめます。
                 </p>
               </div>
             
@@ -717,7 +724,7 @@ export default function FeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来！鹿島灘はまぐりと極上常陸牛名宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-kashima-jingu-hatsumode-itako-hamaguri-hitachigyu-stay/"} />
+        <ShareButtons title={"関東最古の霊場・鹿島神宮新春初詣と水郷の冬景色：2026-2027年冬の茨城・鹿島＆潮来"} url={"https://croud-travel.pages.dev/winter-ibaraki-kashima-jingu-hatsumode-itako-hamaguri-hitachigyu-stay/"} />
       </div>
       </main>
     </>

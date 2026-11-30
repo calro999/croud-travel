@@ -23,14 +23,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション！小町通り冬グルメ＆相模湾絶景宿5選',
+  title: '【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション',
   description: '源氏ゆかりの武家古都「鶴岡八幡宮」の新春初詣と神苑ぼたん庭園に咲く可憐な冬牡丹（正月牡丹）。関東三大イルミネーション「江の島 湘南の宝石」シ。',
   keywords: '鎌倉, 鶴岡八幡宮, 初詣, 冬牡丹, 小町通り, 江の島, 湘南の宝石, シーキャンドル, 鎌倉プリンスホテル, ホテルメトロポリタン鎌倉, ブレスホテル, イルミネーション, 新春旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-kanagawa-kamakura-tsurugaoka-hachimangu-hatsumode-enoshima-stay/',
   },
   openGraph: {
-    title: '【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション！小町通り冬グルメ＆相模湾絶景宿5選',
+    title: '【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション',
     description: '源氏ゆかりの武家古都「鶴岡八幡宮」の新春初詣と神苑ぼたん庭園に咲く可憐な冬牡丹（正月牡丹）。関東三大イルミネーション「江の島 湘南の宝石」シ。',
     url: 'https://croud-travel.pages.dev/winter-kanagawa-kamakura-tsurugaoka-hachimangu-hatsumode-enoshima-stay/',
     siteName: 'トラベルマップ - 日本の観光名所＆ホテル厳選ガイド',
@@ -148,11 +148,6 @@ export default function KamakuraTsurugaokaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       {/* パンくずリスト */}
       <nav className="bg-white border-b border-slate-200">
         <div className="max-w-6xl mx-auto px-4 py-3 text-xs sm:text-sm text-slate-600 flex items-center gap-1.5 flex-wrap">
@@ -174,6 +169,13 @@ export default function KamakuraTsurugaokaPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight sm:leading-tight mb-6">「鎌倉・鶴岡八幡宮初詣＆湘南の宝石」<br className="hidden sm:inline" /> 冬牡丹咲く古都の祈りと江の島シーキャンドルの光！<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-200 via-pink-200 to-amber-200"> 小町通り冬グルメ＆相模湾絶景を味わう上質宿5選 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto mb-8">
             源頼朝が拓いた武家古都の象徴「鶴岡八幡宮」で清らかな新春を祈る初詣。源平池の畔、藁囲いの中で健気に花開く「神苑ぼたん庭園」の冬牡丹。江ノ電に揺られて海沿いを進めば、関東三大イルミネーション「江の島 湘南の宝石」が放つ宝石のような煌めきと茜色の夕富士。焼きたて団子や相模湾の冬魚を味わい、海辺のリゾートホテルで心洗われる冬旅を。
@@ -187,7 +189,7 @@ export default function KamakuraTsurugaokaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション！小町通り冬グルメ＆相模湾絶景宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-kamakura-tsurugaoka-hachimangu-hatsumode-enoshima-stay/"} />
+        <ShareButtons title={"【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション"} url={"https://croud-travel.pages.dev/winter-kanagawa-kamakura-tsurugaoka-hachimangu-hatsumode-enoshima-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -702,7 +704,7 @@ export default function KamakuraTsurugaokaPage() {
         {/* よくある質問（FAQ） */}
         
 
-        {/* 内部リンク・関連特集セクション */}
+        ,{/* 内部リンク・関連特集セクション */}
         <section className="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-md">
           <h2 className="text-lg sm:text-xl font-bold mb-4 flex items-center gap-2"><Heart className="w-5 h-5 text-rose-400" />
             あわせて読みたい！冬の神奈川・関東初詣＆イルミネーション特集</h2>
@@ -743,9 +745,18 @@ export default function KamakuraTsurugaokaPage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション！小町通り冬グルメ＆相模湾絶景宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-kamakura-tsurugaoka-hachimangu-hatsumode-enoshima-stay/"} />
+        <ShareButtons title={"【鎌倉・鶴岡八幡宮初詣＆湘南の宝石】冬牡丹咲く古都の祈りと江の島イルミネーション"} url={"https://croud-travel.pages.dev/winter-kanagawa-kamakura-tsurugaoka-hachimangu-hatsumode-enoshima-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

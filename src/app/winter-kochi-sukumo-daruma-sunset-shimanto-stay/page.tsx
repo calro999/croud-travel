@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ・四万十牛」と太平洋一望のリゾート温泉名宿5選',
+  title: '【冬の高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ',
   description: '冬の澄み切った大気と水平線が織りなす奇跡の光景を巡る11〜1月の高知西南・宿毛＆四万十特集。冬の宿毛湾を真っ赤に染め上げる蜃気楼の絶景「だる。',
   keywords: '宿毛 だるま夕日, 宿毛 寒ブリ 宿, 四万十川 冬 観光, 宿毛リゾート 椰子の湯, 宿毛 本マグロ, 四万十牛 宿, 沈下橋 ドライブ, 高知 冬 旅行, 四万十市 ホテル',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kochi-sukumo-daruma-sunset-shimanto-stay/"
   },
   openGraph: {
-    title: '【11・12・1月高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ・四万十牛」と太平洋一望のリゾート温泉名宿5選',
+    title: '【冬の高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ',
     description: '冬の澄み切った大気と水平線が織りなす奇跡の光景を巡る11〜1月の高知西南・宿毛＆四万十特集。冬の宿毛湾を真っ赤に染め上げる蜃気楼の絶景「だる。',
     url: 'https://croud-travel.pages.dev/winter-kochi-sukumo-daruma-sunset-shimanto-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function KochiSukumoShimantoWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ・四万十牛」と太平洋一望のリゾート温泉名宿5選",
+        "headline": "【冬の高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ",
         "description": "冬の澄み切った大気と水平線が織りなす奇跡の光景を巡る11〜1月の高知西南・宿毛＆四万十特集。冬の宿毛湾を真っ赤に染め上げる蜃気楼の絶景「だるま夕日」や、静寂に包まれる日本最後の清流「四万十川」の沈下橋。豊後水道の荒波が育む脂の乗った「宿毛寒ブリ」、養殖本マグロ、幻の「四万十牛」すき焼き。太平洋の絶景パノラマを望む温泉リゾートなど厳選名宿5選を徹底ガイドします。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/153227/153227.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,53 +87,7 @@ export default function KochiSukumoShimantoWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-kochi-sukumo-daruma-sunset-shimanto-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬の宿毛湾の奇跡「だるま夕日」とは？見頃の時期や時間帯・鑑賞スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「だるま夕日（だるま太陽）」とは、夕日が水平線に沈む直前、大気と海水温の大きな温度差によって下層の大気層で光が屈折し、海面からもうひとつの太陽がせり上がってダルマのようにくびれた二重の形に見える蜃気楼現象の一種です。日本の夕陽百選にも選ばれた宿毛湾は全国屈指の出現地として知られ、見頃は11月中旬から2月上旬にかけて。澄み切った晴天で、冷え込みが強く風の穏やかな日の日没時（17時前後）に発生確率が高まります。宿毛湾の大島・咸陽島（かんようとう）公園や道の駅すくもサニーサイドパーク、高台の「椰子の湯」露天風呂などが絶好の撮影・鑑賞スポットです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の「宿毛寒ブリ」と「宿毛産本マグロ」が特に絶品とされる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "宿毛湾は、暖流である黒潮と瀬戸内海から流れ込む豊後水道の荒波が激しくぶつかり合う日本有数の豊かな漁場です。潮流が非常に速いため、回遊する魚は身が引き締まり、冬の冷たい水温によって脂の乗りが最高潮に達します。冬の宿毛寒ブリは、マグロのトロにも匹敵する上品で甘い脂を蓄えており、刺身やしゃぶしゃぶで味わうと口の中でとろけます。また、宿毛湾の清浄な深海で丹精込めて育てられる養殖本マグロ（クロマグロ）は、全国の高級料亭や寿司店から高い評価を受ける極上品で、赤身の濃厚な旨味と大トロの芳醇な甘みが特徴です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の「四万十川」観光の魅力と沈下橋巡りのポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「日本最後の清流」と称される四万十川は、夏のアクティビティで有名ですが、冬は観光客が落ち着き、川のせせらぎと鳥の声だけが響く静寂に包まれます。冬期は川の水位が安定して透明度が格段に増し、川底の小石までくっきりと見える神秘的なエメラルドグリーンの水面を楽しめます。川の増水時に水面下に沈むよう欄干を設けていない「沈下橋」は、最下流の「佐田沈下橋（今成橋）」や映画の舞台にもなった「勝間沈下橋」などが代表的。冬の澄んだ青空と周囲の山々、青い清流が織りなす素朴で美しい日本の原風景をのんびりとドライブしながら巡ることができます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "高知西南（宿毛・四万十）への冬のアクセスと道路状況・気候は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "高知西南地域は黒潮の影響を受けるため、四国の中でも極めて温暖な太平洋側気候です。平野部や海岸沿いでは冬でも氷点下になることはほとんどなく、雪が積もる心配も通常はありません。高知龍馬空港または高知市内からは、高知自動車道および国道56号線を経由して車で約2時間〜2時間30分。高規格道路の延伸が進んでおり快適にドライブできます。ただし、朝晩の山間部や日没後の海岸沿いでは冷たい風が吹き抜けるため、防風性のあるジャケットやコートを用意しておくと安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "宿毛湾だるま夕日と四万十川を巡る冬の1泊2日おすすめモデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】高知市内または高知空港を出発 → 高知道を西へ進み窪川で名物仁井田米豚丼のランチ → 四万十市中村へ移動し「佐田沈下橋」で冬の清流美を鑑賞 → 国道56号を西進して宿毛市へ（車約40分） → 16:30頃に宿毛湾の咸陽島公園または「椰子の湯」露天風呂で奇跡の「だるま夕日」を待機・鑑賞 → 絶景露天風呂の温泉リゾートにチェックイン → 夕食に「極上宿毛寒ブリしゃぶしゃぶ＆宿毛産本マグロ・四万十牛会席」を堪能。【2日目】穏やかな宿毛湾の朝景を眺めながら朝食 → 四万十川河口から勝間沈下橋・岩間沈下橋へドライブ → 四万十の物産館でお土産購入（青のり、四万十栗菓子、土佐の地酒） → 黒潮町の海岸線ドライブを楽しんで帰路へ。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotelsList = [
@@ -286,13 +240,20 @@ export default function KochiSukumoShimantoWinterPage() {
               <span>11月・12月・1月冬の四国旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">高知・宿毛＆四万十<br className="hidden sm:inline" /> 奇跡の絶景「宿毛湾だるま夕日」と四万十川の冬情趣<br className="hidden sm:inline" /> 冬が旬の「宿毛寒ブリ・本マグロ・四万十牛」＆絶景名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-orange-100 leading-relaxed drop-shadow">
               冬の冷気と海水温が生み出す奇跡の蜃気楼現象「宿毛湾のだるま夕日」。エメラルドグリーンに澄み渡る清流・四万十川の沈下橋を巡り、豊後水道の荒波が育んだ極上の「宿毛寒ブリ」と本マグロ、幻の四万十牛に舌鼓を打つ冬の土佐西南の贅沢旅。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ・四万十牛」と太平洋一望のリゾート温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-sukumo-daruma-sunset-shimanto-stay/"} />
+        <ShareButtons title={"【冬の高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ"} url={"https://croud-travel.pages.dev/winter-kochi-sukumo-daruma-sunset-shimanto-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -617,7 +578,17 @@ export default function KochiSukumoShimantoWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ・四万十牛」と太平洋一望のリゾート温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-sukumo-daruma-sunset-shimanto-stay/"} />
+        <ShareButtons title={"【冬の高知】宿毛湾の奇跡「だるま夕日」と四万十川の冬旅！冬が旬の「宿毛寒ブリ・本マグロ"} url={"https://croud-travel.pages.dev/winter-kochi-sukumo-daruma-sunset-shimanto-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kochi-sukumo-daruma-sunset-shimanto-stay" />
 </div>

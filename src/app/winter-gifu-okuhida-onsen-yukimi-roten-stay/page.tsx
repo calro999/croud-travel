@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美・飛騨牛朴葉味噌焼き会席の宿5選',
-  description: '北アルプス穂高連峰の懐に抱かれた日本屈指の温泉天国・岐阜県奥飛騨温泉郷。11月下旬の初冠雪から12月の白銀世界へと移ろう初冬。',
+  title: '【冬の奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美',
+  description: '北アルプス穂高連峰の懐に抱かれた日本屈指の温泉天国・岐阜県奥飛騨温泉郷。11月下旬の初冠雪から12月の白銀世界へと移ろう初冬。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '奥飛騨温泉郷 宿泊 11月 12月, 奥飛騨 雪見露天風呂, 平湯温泉 福地温泉 新穂高温泉, 飛騨牛 朴葉味噌 旅館, 深山桜庵 孫九郎 槍見館, 新穂高ロープウェイ 冬, 奥飛騨 冬 ドライブ スタッドレスタイヤ',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay/",
   },
   openGraph: {
-    title: '【11・12月奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美・飛騨牛朴葉味噌焼き会席の宿5選',
-    description: '北アルプス穂高連峰の懐に抱かれた日本屈指の温泉天国・岐阜県奥飛騨温泉郷。11月下旬の初冠雪から12月の白銀世界へと移ろう初冬。',
+    title: '【冬の奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美',
+    description: '北アルプス穂高連峰の懐に抱かれた日本屈指の温泉天国・岐阜県奥飛騨温泉郷。11月下旬の初冠雪から12月の白銀世界へと移ろう初冬。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/65440/65440.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美・飛騨牛朴葉味噌焼き会席の宿5選",
+        alt: "【冬の奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美",
       }
     ],
   },
@@ -53,7 +53,7 @@ const faqList = [
     "a": "日本唯一の2階建てゴンドラが運行する新穂高ロープウェイは通年営業しています。標高2,156mの西穂高口駅屋上展望台からは、ミシュラン・グリーンガイド・ジャポンで二つ星を獲得した北アルプス（槍ヶ岳・穂高連峰・笠ヶ岳）の360度大雪山パノラマが眼前に迫ります。初冬は空気が極限まで澄み渡り、白銀に輝く峰々と青空のコントラストが一年で最も鮮やかです。山頂の気温は11月で0度〜氷点下5度、12月には氷点下10度以下まで冷え込むため、厳重な防寒着（ダウン、ニット帽、手袋、滑りにくい冬靴）が必須です。"
   },
   {
-    "q": "奥飛騨温泉郷で絶対に食べるべき冬の名物グルメは？",
+    "q": "奥飛騨温泉郷でぜひ食べるべき冬の名物グルメは？",
     "a": "飛騨が誇る黒毛和牛の最高峰『A5等級飛騨牛』です。特に、乾燥させた朴（ほお）の葉の上に自家製の特製味噌、ネギ、キノコ、飛騨牛を乗せて炭火で香ばしく焼き上げる『飛騨牛の朴葉味噌焼き』は、立ち上る甘香ばしい匂いと肉の融けるようなサシの甘みが白米やお酒に抜群に合います。また、清流で育つ岩魚（いわな）の塩焼きや香ばしい『骨酒』、奥飛騨サーモンのお造り、平湯の温泉水で茹でる『はんたい玉子（黄身が固く白身がとろりとした温泉卵）。』も必食の美味です。"
   }
 ];
@@ -65,7 +65,7 @@ export default function OkuhidaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay#article",
-        "headline": "【11・12月奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美・飛騨牛朴葉味噌焼き会席の宿5選",
+        "headline": "【冬の奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美",
         "description": "北アルプス穂高連峰の懐に抱かれた日本屈指の温泉天国・岐阜県奥飛騨温泉郷。11月下旬の初冠雪から12月の白銀世界へと移ろう初冬、毎分44,000リットルを超える圧倒的な湯量を誇る雪見大露天風呂と、極上A5等級飛騨牛の香ばしい朴葉味噌焼き・囲炉裏会席を五感で堪能する冬の名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/65440/65440.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function OkuhidaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "奥飛騨温泉郷の11月・12月の雪の状況と道路の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "奥飛騨温泉郷は標高約800m〜1,200mの豪雪山岳地帯に位置します。例年11月中旬に山頂付近が冠雪し、11月下旬〜12月上旬には温泉街にも本格的な積雪や路面凍結が発生します。お車で訪れる場合は必ずスタッドレスタイヤの装着またはタイヤチェーンの携行が義務付けられます。松本方面からの安房峠道路（国道158号トンネル）や高山方面からの国道158号は除雪体制が整っていますが、早朝・日没後のブラックアイスバーンには厳重な警戒が必要です。雪道運転に不慣れな方は、JR高山駅またはJR松本駅からの特急バス（濃飛バス・アルピコ交通）の利用が最も安全でおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "奥飛騨温泉郷（平湯・福地・新平湯・栃尾・新穂高）の泉質の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "奥飛騨温泉郷は5つの独立した温泉地から成り、湧出量は毎分44,000リットル以上と日本第2位を誇ります。平湯温泉は武田信玄ゆかりの歴史を持ち、含硫黄・炭酸水素塩泉で湯の花が舞う濁り湯。福地温泉は平安時代の村上天皇が湯治に訪れたと伝わる重曹泉・炭酸水素塩泉でエメラルドグリーンの美しい濁り湯が特徴。新穂高温泉は蒲田川沿いに単純温泉や塩化物泉が自噴し、日本一の露天風呂天国として知られます。多くの宿が自家源泉を複数本所有し、加水・加温なしの贅沢な源泉かけ流しを実現しています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の新穂高ロープウェイの運行状況と見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日本唯一の2階建てゴンドラが運行する新穂高ロープウェイは通年営業しています。標高2,156mの西穂高口駅屋上展望台からは、ミシュラン・グリーンガイド・ジャポンで二つ星を獲得した北アルプス（槍ヶ岳・穂高連峰・笠ヶ岳）の360度大雪山パノラマが眼前に迫ります。初冬は空気が極限まで澄み渡り、白銀に輝く峰々と青空のコントラストが一年で最も鮮やかです。山頂の気温は11月で0度〜氷点下5度、12月には氷点下10度以下まで冷え込むため、厳重な防寒着（ダウン、ニット帽、手袋、滑りにくい冬靴）が必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "奥飛騨温泉郷で絶対に食べるべき冬の名物グルメは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "飛騨が誇る黒毛和牛の最高峰『A5等級飛騨牛』です。特に、乾燥させた朴（ほお）の葉の上に自家製の特製味噌、ネギ、キノコ、飛騨牛を乗せて炭火で香ばしく焼き上げる『飛騨牛の朴葉味噌焼き』は、立ち上る甘香ばしい匂いと肉の融けるようなサシの甘みが白米やお酒に抜群に合います。また、清流で育つ岩魚（いわな）の塩焼きや香ばしい『骨酒』、奥飛騨サーモンのお造り、平湯の温泉水で茹でる『はんたい玉子（黄身が固く白身がとろりとした温泉卵）。』も必食の美味です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay#hotels",
         "itemListElement": [
@@ -254,11 +216,11 @@ export default function OkuhidaWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F54007%2F54007.html",
               story: "奥飛騨温泉郷の玄関口であり、武田信玄の家臣が白猿に教えられたという伝説を持つ平湯温泉の中心に建つ「奥飛騨 平湯温泉 岡田旅館」。創業から歴史を重ねる老舗宿でありながら、充実した施設とあたたかいおもてなしで高い支持を得ています。自慢は、木造の湯屋造りが美しい大浴殿と、開放感あふれる庭園露天風呂。毎分豊富な湧出量を誇る平湯の良質な源泉（ナトリウム・カルシウム・マグネシウム-炭酸水素塩・塩化物泉）が注がれ、湯の花が舞う肌触りの良いお湯が旅の疲れを解きほぐします。初冬の冷気の中、雪をかぶった庭園の木々を眺めながら入る露天風呂は風情満点。平湯バスターミナルからも徒歩約3分と、冬の公共交通機関での旅にも絶好の立地です。",
               roomTip: "数寄屋造りの趣ある「本館」のほか、贅を尽くした露天風呂付き客室「宵里（よいさと）」が人気。プライベートな空間で平湯の美肌湯を心ゆくまで満喫できます。",
-              gourmetTip: "料理長が腕を振るう季節の飛騨会席。最高級飛騨牛の陶板焼きやすき焼きをメインに、飛騨高山から仕入れる冬野菜、旬の日本海魚介をバランスよく取り入れた贅沢な献立です。",
+              gourmetTip: "料理長が腕を振るう季節の飛騨会席。極上飛騨牛の陶板焼きやすき焼きをメインに、飛騨高山から仕入れる冬野菜、旬の日本海魚介をバランスよく取り入れた贅沢な献立です。",
               highlights: [
                 "平湯温泉中心部の老舗宿＆湯屋造りの大浴殿と雪化粧した日本庭園露天風呂",
                 "平湯バスターミナル徒歩3分の好アクセス＆上質な露天風呂付き客室"
-                ,"最高級飛騨牛陶板焼き＆飛騨高山の冬野菜と日本海の旬魚が彩る会席料理"
+                ,"極上飛騨牛陶板焼き＆飛騨高山の冬野菜と日本海の旬魚が彩る会席料理"
               ]
             }
   ];
@@ -288,6 +250,13 @@ export default function OkuhidaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月奥飛騨温泉郷の雪見露天と北アルプス絶景】<br className="hidden sm:inline" />
             圧倒的湯量と雄大な山岳美・飛騨牛朴葉味噌焼き会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             槍ヶ岳・穂高連峰の麓に湧く毎分44,000Lの天然名湯。11月下旬の初雪から12月の白銀世界へと染まる渓谷で、息をのむ大自然と湯けむりに包まれる雪見露天風呂。香ばしい飛騨牛朴葉味噌焼きと囲炉裏の温もりに浸る至福の冬旅。
           </p>
@@ -298,7 +267,7 @@ export default function OkuhidaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美・飛騨牛朴葉味噌焼き会席の宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay/"} />
+        <ShareButtons title={"【冬の奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美"} url={"https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -399,7 +368,7 @@ export default function OkuhidaWinterPage() {
               <h3 className="font-bold text-stone-900 text-base flex items-center gap-2"><Car className="w-4 h-4 text-amber-600" />
                 自動車アクセスとスタッドレス必須条件</h3>
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                11月中旬以降にマイカーやレンタカーで奥飛騨温泉郷を訪れる場合、<strong>全行程でスタッドレスタイヤの装着が絶対に必須</strong>です。
+                11月中旬以降にマイカーやレンタカーで奥飛騨温泉郷を訪れる場合、<strong>全行程でスタッドレスタイヤの装着がぜひ必須</strong>です。
               </p>
               <div className="bg-amber-50 border border-amber-200/80 rounded-xl p-4 text-xs sm:text-sm text-amber-950 space-y-2">
                 <p className="font-semibold flex items-center gap-1.5 text-amber-800">
@@ -749,7 +718,17 @@ export default function OkuhidaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美・飛騨牛朴葉味噌焼き会席の宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay/"} />
+        <ShareButtons title={"【冬の奥飛騨温泉郷の雪見露天と北アルプス絶景】圧倒的湯量と雄大な山岳美"} url={"https://croud-travel.pages.dev/winter-gifu-okuhida-onsen-yukimi-roten-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gifu-okuhida-onsen-yukimi-roten-stay" />
 </div>

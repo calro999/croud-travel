@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯＆海辺展望露天の宿5選',
+  title: '【冬の京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯',
   description: '11月6日のカニ漁解禁を迎えると、京都府北部・丹後半島の西端に位置する夕日ヶ浦温泉（浜詰温泉）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '夕日ヶ浦温泉 宿泊, 夕日ヶ浦温泉 カニ 11月 12月, 佳松苑 夕日ヶ浦, 海花亭 花御前, 旅亭 櫂, 静花扇, 海舟 夕日ヶ浦, 松葉ガニ 間人ガニ 宿, 丹後 温泉 露天風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/"
   },
   openGraph: {
-    title: '【11・12月京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯＆海辺展望露天の宿5選',
+    title: '【冬の京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯',
     description: '11月6日のカニ漁解禁を迎えると、京都府北部・丹後半島の西端に位置する夕日ヶ浦温泉（浜詰温泉）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -45,7 +45,7 @@ const faqList = [
   },
   {
     "q": "11月に解禁される「松葉ガニ」と「間人ガニ」の違いは何ですか？",
-    "a": "「松葉ガニ」とは、山陰・北陸沖の日本海で水揚げされる成長した雄のズワイガニの地方名です。毎年11月6日に一斉にカニ漁が解禁され、3月下旬まで水揚げされます。その中でも「間人ガニ（たいざがに）」は、夕日ヶ浦温泉からほど近い丹後半島の間人港（京丹後市丹後町）に所属するわずか5隻の小型底引き網漁船によって日帰り漁で水揚げされる最高級ブランドガニです。漁場が近く獲れたその日のうちに生きたままセリにかけられるため、鮮度と身の締まり、味噌の濃厚さが格別で、緑色の認定タグが付けられて「幻の蟹」として高値で取引されます。夕日ヶ浦温泉では、間人ガニをはじめ、近隣の津居山港や柴山港、網野の厳選松葉ガニが宿ごとに贅沢に提供されます。"
+    "a": "「松葉ガニ」とは、山陰・北陸沖の日本海で水揚げされる成長した雄のズワイガニの地方名です。毎年11月6日に一斉にカニ漁が解禁され、3月下旬まで水揚げされます。その中でも「間人ガニ（たいざがに）」は、夕日ヶ浦温泉からほど近い丹後半島の間人港（京丹後市丹後町）に所属するわずか5隻の小型底引き網漁船によって日帰り漁で水揚げされる極上ブランドガニです。漁場が近く獲れたその日のうちに生きたままセリにかけられるため、鮮度と身の締まり、味噌の濃厚さが格別で、緑色の認定タグが付けられて「幻の蟹」として高値で取引されます。夕日ヶ浦温泉では、間人ガニをはじめ、近隣の津居山港や柴山港、網野の厳選松葉ガニが宿ごとに贅沢に提供されます。"
   },
   {
     "q": "京都・大阪方面からのアクセス方法と冬道運転の注意点は？",
@@ -68,7 +68,7 @@ export default function YuhigauraOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/"
         },
-        "headline": "【11・12月京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯＆海辺展望露天の宿5選",
+        "headline": "【冬の京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯",
         "description": "11月6日のカニ漁解禁を迎えると、京都府北部・丹後半島の西端に位置する夕日ヶ浦温泉（浜詰温泉）は、一年で最も活気と美食の熱気に包まれる松葉ガニの最盛期を迎えます。「日本の夕陽百選」に選定された白砂青松の浜詰海岸に沈む黄金の夕日と荒波打ち寄せる日本海の絶景を眺めながら、緑のタグで知られる幻の最高峰「間人ガニ（たいざがに）」や本場丹後松葉ガニの刺し・焼き・茹で・鍋のフルコースを堪能。「美人の湯」と称されるトロリとした弱アルカリ性単純温泉で冷えた身体を芯から温める、初冬の厳選海辺旅館5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29771/29771.jpg",
         "datePublished": "2026-10-25T06:00:00+09:00",
@@ -110,54 +110,7 @@ export default function YuhigauraOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "夕日ヶ浦温泉の11月・12月の気候や気温、雪の降り始めはいつ頃ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "京都府北部の丹後地方に位置する夕日ヶ浦温泉は、日本海特有の冬の気候となります。11月上旬から中旬は最高気温13〜17℃、最低気温7〜10℃前後で、日中は比較的過ごしやすい日が多いですが、海からの冷たい北風が吹き抜けます。11月下旬になると一気に気温が下がり、朝晩は3〜5℃前後まで冷え込みます。12月に入ると最高気温8〜10℃、朝晩は0〜3℃前後となり、12月中旬から下旬にかけて初雪や降雪が見られます。海辺のため風が強く体感温度がぐっと下がるため、風を通さない厚手のダウンコート、防風マフラー、手袋、保温性インナーの着用が必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "夕日ヶ浦温泉の泉質の特徴と「美人の湯」と呼ばれる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "夕日ヶ浦温泉（浜詰温泉）の泉質は「アルカリ性単純温泉（低張性アルカリ性高温泉）」。pH値が8.5以上のアルカリ性を示し、無色透明で肌触りが非常に滑らかでトロリとしているのが大きな特徴です。アルカリ性の温泉水には肌表面の古い角質や余分な皮脂をやさしく落とす天然のクレンジング効果があり、入浴直後から肌がつるつる・すべすべになることから「美人の湯」「美肌の湯」として女性客を中心に絶大な支持を集めています。刺激が少なく湯あたりしにくいため、初冬の冷えた体を長湯でじっくり温めるのに最適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月に解禁される「松葉ガニ」と「間人ガニ」の違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「松葉ガニ」とは、山陰・北陸沖の日本海で水揚げされる成長した雄のズワイガニの地方名です。毎年11月6日に一斉にカニ漁が解禁され、3月下旬まで水揚げされます。その中でも「間人ガニ（たいざがに）」は、夕日ヶ浦温泉からほど近い丹後半島の間人港（京丹後市丹後町）に所属するわずか5隻の小型底引き網漁船によって日帰り漁で水揚げされる最高級ブランドガニです。漁場が近く獲れたその日のうちに生きたままセリにかけられるため、鮮度と身の締まり、味噌の濃厚さが格別で、緑色の認定タグが付けられて「幻の蟹」として高値で取引されます。夕日ヶ浦温泉では、間人ガニをはじめ、近隣の津居山港や柴山港、網野の厳選松葉ガニが宿ごとに贅沢に提供されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "京都・大阪方面からのアクセス方法と冬道運転の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "電車を利用する場合、京都駅または新大阪駅からJR特急「はしだて」「こうのとり」で福知山または豊岡へ向かい、京都丹後鉄道に乗り換えて「夕日ヶ浦木津温泉駅」まで約2時間30分〜3時間です。駅からは多くの宿が無料送迎を行っています。車の場合は、京都縦貫自動車道を経由して「京丹後大宮IC」まで直結し、そこから一般道（国道312号・府道）で約30分とアクセスが大幅に向上しました。ただし、12月に入ると山間部（丹波・福知山周辺や丹後大宮付近）で路面凍結や積雪が発生するため、車で訪れる場合は必ずスタッドレスタイヤを装着してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「日本の夕陽百選」に選ばれた夕日ヶ浦の夕日を見るベストな時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "夕日ヶ浦海岸（浜詰海岸）は、約8kmにわたって緩やかな弧を描く白砂青松のロングビーチで、水平線にゆっくりと沈む夕日の美しさは「日本の夕陽百選」にも選定されています。11月・12月の日の入り時刻はおよそ16時40分〜17時00分頃です。日没の約30分前から空が茜色、紫、深い青へとグラデーションを描く「マジックアワー」が始まります。チェックインを16時前までに済ませ、客室のテラスや展望露天風呂、海岸の木製ブランコ「ゆらり」周辺から眺めるのが最もおすすめです。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -192,7 +145,7 @@ export default function YuhigauraOnsenWinterFeature() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F37429%2F37429.html",
               story: "美しい日本庭園を囲むように数寄屋造りの雅な回廊が広がる大人の癒やし宿「夕日ヶ浦温泉 海花亭 花御前（かいかてい はなごぜん）」。館内随所に配された季節の生け花や和のしつらえが、旅人の心を優しく解きほぐします。大浴場「滝林の湯」や庭園露天風呂には、弱アルカリ性の柔らかな美肌源泉が満ち、入浴後は肌が吸い付くようにしっとりと潤います。幻のブランド蟹として全国に名を馳せる近隣・間人港直送の「間人ガニ」を味わう特別プランも用意され、丹後屈指の美食ステイを約束してくれます。",
               roomTip: "庭園を望む離れ風和洋室または源泉露天風呂付き客室。木の温もりあふれる畳敷きの空間で、初冬の静寂と庭園美を独占できます。",
-              gourmetTip: "「最高級タグ付き松葉ガニ＆但馬牛贅沢会席」。熟練の料理人が焼き加減を見極める焼きガニと、芳醇な肉汁あふれる京都丹後但馬牛ステーキの極上マリアージュ。",
+              gourmetTip: "「極上タグ付き松葉ガニ＆但馬牛贅沢会席」。熟練の料理人が焼き加減を見極める焼きガニと、芳醇な肉汁あふれる京都丹後但馬牛ステーキの極上マリアージュ。",
               highlights: [
                 "美しい日本庭園を囲む数寄屋建築の雅な空間＆幻の間人ガニや丹後但馬牛の極上会席",
                 "弱アルカリ性の自家源泉美肌の湯＆四季折々の生け花が彩る優美な館内での静寂ステイ",
@@ -283,13 +236,20 @@ export default function YuhigauraOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月京都丹後・夕日ヶ浦温泉】<br className="hidden sm:inline" />
             日本海夕景と11月解禁松葉ガニ・幻の間人ガニ＆美人の湯の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             11月6日のカニ漁解禁で活気づく冬の丹後海岸。日本の夕陽百選に輝く雄大な水平線を望み、極上タグ付き松葉ガニととろり肌を潤す美肌湯に酔いしれる至高の冬旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯＆海辺展望露天の宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -619,7 +579,17 @@ export default function YuhigauraOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯＆海辺展望露天の宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の京都丹後・夕日ヶ浦温泉の日本海夕景と11月解禁松葉ガニ】本場間人ガニ・美人の湯"} url={"https://croud-travel.pages.dev/winter-kyoto-tango-yuhigaura-matsuba-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-tango-yuhigaura-matsuba-crab-stay" />
 </div>

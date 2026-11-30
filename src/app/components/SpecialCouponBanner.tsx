@@ -56,7 +56,7 @@ export default function SpecialCouponBanner({ variant = "prominent", className =
             毎月5・10・15・20・25・30日開催
           </span>
           <span className="text-amber-800 text-xs font-black tracking-tight">
-            最高級宿・人気温泉宿が最大20%OFF！
+            高級宿・人気温泉宿が最大20%OFF！
           </span>
         </div>
         <span className="text-[10px] font-bold text-amber-900/70 bg-amber-100 border border-amber-300 px-2.5 py-0.5 rounded-full">

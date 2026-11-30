@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大名湯・最高峰離れ特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大名湯の別邸＆極上離れ・客室露天風呂とおこもり贅沢宿×ふるさと納税厳選ガイド草津・有馬・下呂',
-    description: '日本三大名湯（草津・有馬・下呂）の最高峰ステイ！群馬草津「草津温泉 奈良屋」湯守が仕込む極上名湯と歴史情緒、兵庫有馬「有馬温泉 中の坊瑞苑」大人のための金泉銀泉露天風呂スイート、岐阜下呂「下呂温泉 水明館」飛騨川のせせらぎと臨川閣の客室温泉。日本三大名湯の格式ある別邸・離れ宿を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '日本三大名湯（草津・有馬・下呂）の最高峰ステイ！群馬草津「草津温泉 奈良屋」湯守が仕込む極上名湯と歴史情緒、兵庫有馬「有馬温泉 中の坊瑞苑」大人のための金泉銀泉露天風呂スイート、岐阜下呂「下呂温泉 水明館」飛騨川のせせらぎと臨川閣の客室温泉。日本三大名湯の格式ある別邸・離れ宿を楽天ふるさと納税宿泊ク…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-hotsprings-luxury-villas-stay/',
     siteName: 'トラベルポータル',
@@ -70,7 +70,7 @@ export default function Page() {
     "access": "神戸電鉄 有馬温泉駅より徒歩５分以内 ／ 大阪より１時間・神戸より３０分",
     "label": "兵庫県神戸市ふるさと納税・十三歳未満お断りの大人の隠れ家・金泉銀泉「有馬温泉 中の坊瑞苑」",
     "themeTitle": "兵庫県神戸市ふるさと納税：十三歳未満お断りの大人の静寂・金泉を独占する露天風呂付き客室「有馬温泉 中の坊 瑞苑」",
-    "themeDesc": "有馬温泉の中心に佇み、静けさと上質な寛ぎを追求した大人のための名門宿。客室露天風呂で有馬名物の濃厚な金泉を独り占めでき、最高級A5ランク神戸牛のフィレステーキや明石浦直送の海の幸を使った会席料理が絶品です。",
+    "themeDesc": "有馬温泉の中心に佇み、静けさと上質な寛ぎを追求した大人のための名門宿。客室露天風呂で有馬名物の濃厚な金泉を独り占めでき、極上A5ランク神戸牛のフィレステーキや明石浦直送の海の幸を使った会席料理が絶品です。",
     "revAvg": "4.7",
     "minCharge": "28,750"
   },
@@ -94,9 +94,9 @@ export default function Page() {
     "userReview": "館内の素晴らしさと温泉三昧で大満足水明館は一人旅にはちょっと泊まりにくい宿のイメージがあり今回初の宿泊をさせてもらいました。さすがに館内素晴らしく驚嘆せざるを得ませんでした.三箇所ある温泉もどれも。",
     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8886%2F8886.html",
     "access": "ＪＲ高山本線下呂駅より徒歩３分【下呂駅まで随時送迎バス有】／中央自動車道 中津川ＩＣよりＲ２５７で約６０分",
-    "label": "岐阜県下呂市ふるさと納税・飛騨川のせせらぎと最高級の客室露天「下呂温泉 水明館（臨川閣）」",
+    "label": "岐阜県下呂市ふるさと納税・飛騨川のせせらぎと極上の客室露天「下呂温泉 水明館（臨川閣）」",
     "themeTitle": "岐阜県下呂市ふるさと納税：飛騨川沿いの一万坪・客室温泉風呂を備えた最高峰フロア「下呂温泉 水明館（臨川閣）」",
-    "themeDesc": "日本三名湯・下呂温泉を代表する名旅館の最高級棟「臨川閣」。すべての客室に美肌の湯が注ぐ檜の内風呂を備え、飛騨牛のステーキや朴葉味噌焼き、伝統の技が光る京風会席料理をお部屋食で優雅に堪能できます。",
+    "themeDesc": "日本三名湯・下呂温泉を代表する名旅館の極上棟「臨川閣」。すべての客室に美肌の湯が注ぐ檜の内風呂を備え、飛騨牛のステーキや朴葉味噌焼き、伝統の技が光る京風会席料理をお部屋食で優雅に堪能できます。",
     "revAvg": "4.3",
     "minCharge": "8,250"
   }
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大名湯・最高峰離れ特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大名湯の別邸＆客室露天・極上おこもり宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             室町時代の僧・万里集九や江戸幕府の儒学者・林羅山によって選定され、古来より日本一の温泉として愛され続ける「日本三名湯」――日本屈指の酸性度と豊富な自噴湯量を誇り職人が湯守する群馬の「草津温泉」、太古の海水が地下深くから湧き出し鉄分と塩分が濃厚な金泉・銀泉の二つの湯を誇る兵庫の「有馬温泉」、そして美肌の湯として名高く無色透明のなめらかなアルカリ性単純温泉が肌を包み込む岐阜の「下呂温泉」。その中でも名門宿の特別フロアや離れ客室を厳選。誰にも邪魔されない客室露天風呂とプライベートダイニングで、上州牛・神戸牛・飛騨牛を味わい尽くす至高の休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -171,7 +178,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「草津温泉 奈良屋」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 奈良屋」へは、ＪＲ長野原草津口駅よりＪＲバスで草温泉へ２５分、下車後送迎バスあり。最寄りの軽井沢駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「草津温泉 奈良屋」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 奈良屋」は『湯畑すぐ。草津最古の源泉『白旗の湯』を楽しめる老舗宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 奈良屋」と「有馬温泉 中の坊 瑞苑」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「草津温泉 奈良屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 奈良屋」へは、ＪＲ長野原草津口駅よりＪＲバスで草温泉へ２５分、下車後送迎バスあり。最寄りの軽井沢駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「草津温泉 奈良屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 奈良屋」は『湯畑すぐ。草津最古の源泉『白旗の湯』を楽しめる老舗宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 奈良屋」と「有馬温泉 中の坊 瑞苑」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -196,7 +203,7 @@ export default function Page() {
                 <svg className="w-4 h-4 text-emerald-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
-                <span>上州黒毛和牛、最高級A5ランク神戸ビーフ、飛騨牛の炭火焼きステーキ会席</span>
+                <span>上州黒毛和牛、極上A5ランク神戸ビーフ、飛騨牛の炭火焼きステーキ会席</span>
               </div>
               <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
                 日本三大名湯エリアが誇る日本最高峰のブランド和牛食べ比べと、旬の懐石料理を満喫。
@@ -367,7 +374,7 @@ export default function Page() {
           <h2 className="text-lg md:text-xl font-bold text-slate-900 border-l-4 border-emerald-500 pl-3">あわせて読みたい全国の海岸美・名瀑・名湯別邸特集</h2>
           <div className="grid md:grid-cols-3 gap-4">
             
-            <Link href="/furusato-tax-three-great-daimyo-gardens-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-gardens-heritage-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三名園＆大名庭園風雅宿×ふるさと納税完全ガイド
               </div>
@@ -472,7 +479,7 @@ export default function Page() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/zao-onsen-yamagata-ranking-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月山形蔵王温泉の冬名湯と白銀の樹氷】初雪の強酸性硫黄泉露天と蔵王ロープウェイ・極上山形牛すき焼き＆郷土芋煮会席の宿5選</span>
             </a>
@@ -657,6 +664,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大名湯の別邸＆極上離れ・客室露天風呂とおこもり贅沢宿×ふるさと納税厳選ガイド草津・有馬・下呂"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-hotsprings-luxury-villas-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-hotsprings-luxury-villas-stay" />
 </div>

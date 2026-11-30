@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選',
-  description: '冬の港町・神戸は、澄み切った冷涼な空気が六甲山と神戸港の「1000万ドルの夜景」を最も眩しく煌めかせ。',
+  title: '【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名',
+  description: '冬の港町・神戸は、澄み切った冷涼な空気が六甲山と神戸港の「1000万ドルの夜景」を最も眩しく煌めかせ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '神戸 ホテル, 生田神社 初詣 ホテル, 神戸ルミナリエ, メリケンパーク 夜景, 神戸みなと温泉 蓮, ホテルオークラ神戸, ホテルラスイート神戸, 神戸牛 ステーキ, 11月 12月 1月 神戸 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/"
   },
   openGraph: {
-    title: '【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選',
-    description: '冬の港町・神戸は、澄み切った冷涼な空気が六甲山と神戸港の「1000万ドルの夜景」を最も眩しく煌めかせ。',
+    title: '【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名',
+    description: '冬の港町・神戸は、澄み切った冷涼な空気が六甲山と神戸港の「1000万ドルの夜景」を最も眩しく煌めかせ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/149298/149298.jpg' , alt: "【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/149298/149298.jpg' , alt: "【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名"}]
   }
 };
 
@@ -54,13 +54,13 @@ export default function HyogoKobePortWinterPage() {
               access: "ＪＲ神戸線・阪神線 元町駅から徒歩で10分。 新幹線 新神戸駅から 車で15分。",
               special: "神戸ポートタワーのとなり、35階建てホテル。夜景が自慢。ホテル～三宮間無料シャトルバス毎日運行",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1648%2F1648.html",
-              story: "メリケンパークのウォーターフロントに優雅にそびえ立つ、地上35階建ての白亜の高層ランドマーク「ホテルオークラ神戸」。神戸ポートタワーやハーバーランド、六甲山の稜線を望む圧倒的な眺望が魅力です。館内にはオークラ伝統の「親切と和」のおもてなしが息づき、冬の洗練された港町ステイを上質に演出。3階フランス料理「エメラルド」や鉄板焼「さざんか」では、最高級神戸牛や冬のフォアグラ、旬の魚介を用いた珠玉の料理が振る舞われます。生田神社や南京町へも車や徒歩ですぐアクセスでき、冬の神戸観光を優雅に満喫する拠点として選ばれ続ける名門です。",
+              story: "メリケンパークのウォーターフロントに優雅にそびえ立つ、地上35階建ての白亜の高層ランドマーク「ホテルオークラ神戸」。神戸ポートタワーやハーバーランド、六甲山の稜線を望む圧倒的な眺望が魅力です。館内にはオークラ伝統の「親切と和」のおもてなしが息づき、冬の洗練された港町ステイを上質に演出。3階フランス料理「エメラルド」や鉄板焼「さざんか」では、極上神戸牛や冬のフォアグラ、旬の魚介を用いた珠玉の料理が振る舞われます。生田神社や南京町へも車や徒歩ですぐアクセスでき、冬の神戸観光を優雅に満喫する拠点として選ばれ続ける名門です。",
               roomTip: "オーセンティックフロア・デラックスツイン。窓一面にポートタワーとモザイク観覧車のきらめく夜景が広がるロマンチックな空間。",
               gourmetTip: "鉄板焼「さざんか」。熟練シェフが目の前の鉄板で焼き上げる極上A5ランク神戸ビーフのサーロイン。芳醇な脂の甘みと赤身の旨味が口いっぱいに広がる贅沢。",
               highlights: [
                 "地上35階の白亜ランドマーク・オークラ伝統のおもてなし・ポートタワー正面の特等席ビュー",
                 "鉄板焼さざんかの特選神戸牛ステーキ・生田神社や南京町へのアクセス至便なウォーターフロント",
-                "優雅なロビーや日本庭園・伝統のフレンチや中国料理など多彩な美食が揃う最高級ホテル"
+                "優雅なロビーや日本庭園・伝統のフレンチや中国料理など多彩な美食が揃う極上ホテル"
               ]
             },
             {
@@ -92,8 +92,8 @@ export default function HyogoKobePortWinterPage() {
               access: "JR「神戸駅」より徒歩約10分／地下鉄海岸線「みなと元町駅」より徒歩約4分／阪神高速3号神戸線「京橋出入口」より車約5分",
               special: "全64室が70㎡以上の大型ジャグジー＆テラス付オーシャンンビュールームのラグジュアリーホテル。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F104705%2F104705.html",
-              story: "ハーバーランドの海辺に佇み、スモール・ラグジュアリー・ホテルズ・オブ・ザ・ワールド（SLH）に加盟する最高級ホテル「ホテル ラ・スイート神戸ハーバーランド」。全室70平米以上のスイート仕様で、すべての客室に大型ジャグジーバスとプライベートテラスを備えています。ジャグジーに身を委ねながら、窓越しにライトアップされたポートタワーや神戸海洋博物館の美しい夜景を眺める時間は、日常を完全に忘れさせる至福の体験。夕食はフレンチ「ル・クール神戸」で、兵庫五国の旬の恵みと神戸牛をエレガントなコースで味わい、女性の憧れを凝縮した贅沢なひとときを過ごせます。",
-              roomTip: "エグゼクティブスーペリア（70平米）。大型ブロアバス（ジャグジー）から神戸港の夜景を一望。シモンズ社製最高級ベッドと上質なアメニティ完備。",
+              story: "ハーバーランドの海辺に佇み、スモール・ラグジュアリー・ホテルズ・オブ・ザ・ワールド（SLH）に加盟する極上ホテル「ホテル ラ・スイート神戸ハーバーランド」。全室70平米以上のスイート仕様で、すべての客室に大型ジャグジーバスとプライベートテラスを備えています。ジャグジーに身を委ねながら、窓越しにライトアップされたポートタワーや神戸海洋博物館の美しい夜景を眺める時間は、日常を完全に忘れさせる至福の体験。夕食はフレンチ「ル・クール神戸」で、兵庫五国の旬の恵みと神戸牛をエレガントなコースで味わい、女性の憧れを凝縮した贅沢なひとときを過ごせます。",
+              roomTip: "エグゼクティブスーペリア（70平米）。大型ブロアバス（ジャグジー）から神戸港の夜景を一望。シモンズ社製極上ベッドと上質なアメニティ完備。",
               gourmetTip: "レストラン「ル・クール神戸」。兵庫県産の地産地消にこだわった本格フレンチ。特選神戸牛フィレ肉のロティと冬トリュフの薫り高いソースが絶品。",
               highlights: [
                 "全室70平米以上スイート・全室大型ジャグジーバス＆テラス完備・最高峰フレンチと極上神戸牛",
@@ -132,7 +132,7 @@ export default function HyogoKobePortWinterPage() {
     "a": "生田神社は1800年以上の歴史を誇り、「神戸（かんべ）」の地名の起源となった由緒ある神社です。稚日女尊（わかひるめのみこと）を祀り、縁結び・恋愛成就・開運厄除け・健康長寿の神様として関西屈指の人気を誇ります。三が日には約150万人もの初詣参拝客が訪れます。元旦の0:00〜3:00、および三が日の11:00〜15:00は拝殿前に入場規制がかかるほど混雑するため、混雑を避けるなら「早朝6:30〜8:30」または「夕方17:00以降」が比較的スムーズにお参りできます。名物の「水みくじ」を生田の森の池に浮かべて新年の運勢を占うのも人気です。"
   },
   {
-    "q": "冬の神戸で絶対に食べたい名物グルメ「神戸牛」の選び方や南京町のおすすめは？",
+    "q": "冬の神戸でぜひ食べたい名物グルメ「神戸牛」の選び方や南京町のおすすめは？",
     "a": "神戸を訪れたら外せないのが世界に誇る「神戸牛（神戸ビーフ）」です。厳しい認定基準をクリアした但馬牛の最高峰で、細やかな霜降り（サシ）が人肌の温度で溶け出す極上の柔らかさが特徴。冬は鉄板焼きステーキやすき焼き、しゃぶしゃぶで味わうのが最高です。また、元町の「南京町（中華街）」では、冬になると老舗「老祥記」の元祖豚饅頭（ぶたまん）や、熱々の小籠包、北京ダックの屋台に長い湯気が立ち上り、活気あふれる冬の食べ歩きが楽しめます。"
   },
   {
@@ -152,7 +152,7 @@ export default function HyogoKobePortWinterPage() {
         "@type": "WebPage",
         "@id": "https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay#webpage",
         "url": "https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/",
-        "name": "【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選",
+        "name": "【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名",
         "description": "冬の港町・神戸は、澄み切った冷涼な空気が六甲山と神戸港の「1000万ドルの夜景」を最も眩しく煌めかせ、希望の光を紡ぐ「神戸ルミナリエ」が街を優しく照らす特別な季節。縁結びと厄除けの古社「生田神社」の新春初詣、南京町の湯気立つ本格点心、世界最高峰の肉質を誇る神戸牛ステーキや鉄板焼、そして海を望む極上の天然温泉「神戸みなと温泉」。楽天APIから最新取得した神戸港・元町・三宮の海風薫る特選宿5選を徹底特集します。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -214,7 +214,7 @@ export default function HyogoKobePortWinterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選",
+    "headline": "【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名",
     "description": "冬の港町・神戸は、澄み切った冷涼な空気が六甲山と神戸港の「1000万ドルの夜景」を最も眩しく煌めかせ、希望の光を紡ぐ「神戸ルミナリエ」が街を優しく照らす特別な季節。縁結びと厄除けの古社「生田神社」の新春初詣、南京町の湯気立つ本格点心、世界最高峰の肉質を誇る神戸牛ステーキや鉄板焼、そして海を望む極上の天然温泉「神戸みなと温泉」。楽天APIから最新取得した神戸港・元町・三宮の海風薫る特選宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/",
     "publisher": {
@@ -228,7 +228,7 @@ export default function HyogoKobePortWinterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選", "item": "https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名", "item": "https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/" }
     ]
   };
 
@@ -250,6 +250,13 @@ export default function HyogoKobePortWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">生田神社新春開運初詣＆神戸ルミナリエ！<br className="hidden sm:inline" /> メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="max-w-4xl text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed font-normal">
             澄んだ海風と六甲山の稜線が際立つ、港町・神戸の年間最高峰のシーズン。1800年の歴史を誇る「生田神社」の新春縁結び・開運厄除け初詣、冬の街を優美な光で包み込む「神戸ルミナリエ」、ハーバーランドやメリケンパークの1000万ドルの冬夜景。熱々の南京町点心や本場神戸牛ステーキを味わい、海を望む極上ホテルと天然温泉で寛ぐ優雅な冬旅へ。
@@ -269,7 +276,7 @@ export default function HyogoKobePortWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/"} />
+        <ShareButtons title={"【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名"} url={"https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -613,7 +620,17 @@ export default function HyogoKobePortWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/"} />
+        <ShareButtons title={"【冬の神戸】生田神社新春開運初詣＆神戸ルミナリエ！メリケンパーク冬夜景と極上神戸牛に酔いしれる名"} url={"https://croud-travel.pages.dev/winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-kobe-port-ikuta-shrine-luminarie-beef-stay" />
 </div>

@@ -133,6 +133,13 @@ export default function FeaturePage() {
             秋の絶景鉄道特集・黒部峡谷トロッコ列車
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月下旬〜11月！黒部峡谷トロッコ電車紅葉】<br className="hidden sm:inline" />日本一のV字峡谷と宇奈月温泉おすすめ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             日本一深いV字峡谷をトロッコ電車で駆け抜ける大迫力の秋アドベンチャー！断崖絶壁を彩る紅葉グラデーションと、黒部川を望む名湯・宇奈月温泉の極上宿を徹底紹介。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "黒部峡谷トロッコ電車の紅葉見頃時期と運行期間は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "黒部峡谷の紅葉は例年10月下旬から11月中旬にかけて見頃を迎えます。山頂付近から徐々に峡谷の底へと紅葉が降りてくるため、長期間にわたって鮮やかな色彩が楽しめます。トロッコ電車の秋の運転期間は例年11月30日までとなっており、紅葉シーズンの普通客車（窓なし）は事前予約が推奨されます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "トロッコ電車の普通客車（窓なし）とリラックス客車（窓付き）の違いは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "普通客車（オープン型）は窓がなく、渓谷の澄んだ空気や風、迫力ある断崖の紅葉をダイレクトに肌で感じられる一番人気の客車です。一方、10月下旬〜11月は気温が下がるため、寒さが心配な方や小さな子ども連れ、ご年配の方には追加料金（1人600円程度）で利用できる窓付きのリラックス客車がおすすめです。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宇奈月温泉の泉質や特徴は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "黒部川の上流・黒薙温泉から引湯する無色透明の弱アルカリ性単純温泉です。「日本一の透明度」と称され、肌に優しく刺激が少ないため美肌の湯として古くから親しまれています。湯上がり後も身体がポカポカと温まるのが特徴です。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 黒部峡谷トロッコ電車の紅葉見頃時期と運行期間は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 黒部峡谷の紅葉は例年10月下旬から11月中旬にかけて見頃を迎えます。山頂付近から徐々に峡谷の底へと紅葉が降りてくるため、長期間にわたって鮮やかな色彩が楽しめます。トロッコ電車の秋の運転期間は例年11月30日までとなっており、紅葉シーズンの普通客車（窓なし）は事前予約が推奨されます。"}}, {"@type": "Question", "name": "Q. トロッコ電車の普通客車（窓なし）とリラックス客車（窓付き）の違いは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 普通客車（オープン型）は窓がなく、渓谷の澄んだ空気や風、迫力ある断崖の紅葉をダイレクトに肌で感じられる一番人気の客車です。一方、10月下旬〜11月は気温が下がるため、寒さが心配な方や小さな子ども連れ、ご年配の方には追加料金（1人600円程度）で利用できる窓付きのリラックス客車がおすすめです。"}}, {"@type": "Question", "name": "Q. 宇奈月温泉の泉質や特徴は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 黒部川の上流・黒薙温泉から引湯する無色透明の弱アルカリ性単純温泉です。「日本一の透明度」と称され、肌に優しく刺激が少ないため美肌の湯として古くから親しまれています。湯上がり後も身体がポカポカと温まるのが特徴です。"}}]
           }) }}
         />
         <script
@@ -382,7 +364,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月下旬〜11月！黒部峡谷トロッコ電車紅葉】日本一のV字峡谷と宇奈月温泉おすすめ宿5選"} url={"https://croud-travel.pages.dev/autumn-toyama-kurobe-gorge-torokko-unazuki-onsen-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: `【ニセコ雪見宿5選】羊蹄山を望む最高峰リゾート＆極上パウダースノー滞在記`,
-  description: `世界中のスキーヤーや富裕層が絶賛する「奇跡の粉雪（JAPOW）」が降り積もる冬の北海道ニセコ。雪化粧の蝦夷富士・羊蹄山を真正面に望む「雪ニセコ（Setsu Niseko）」や、世界的ラグジュアリーホテル「パーク ハイアット ニセコ HANAZONO」、源泉掛け流し客室温泉を備えたモダンリゾート。北海道産黒毛和牛や蝦夷鹿、噴火湾のタラバガニ・雲丹に舌鼓を打つ最高峰ウィンターステイ厳選5選。`,
+  description: `世界屈指の粉雪が降り積もる冬の北海道ニセコ。雪化粧の羊蹄山を真正面に望む「雪ニセコ」や世界的ラグジュアリーホテル「パーク ハイアット ニセコ HANAZONO」など、源泉掛け流し温泉や極上の黒毛和牛・タラバガニを堪能する最高峰ウィンターステイ厳選5選。`,
   openGraph: {
     title: `【ニセコ雪見宿5選】羊蹄山を望む最高峰リゾート＆極上パウダースノー滞在記`,
-    description: `世界中のスキーヤーや富裕層が絶賛する「奇跡の粉雪（JAPOW）」が降り積もる冬の北海道ニセコ。雪化粧の蝦夷富士・羊蹄山を真正面に望む「雪ニセコ（Setsu Niseko）」や、世界的ラグジュアリーホテル「パーク ハイアット ニセコ HANAZONO」、源泉掛け流し客室温泉を備えたモダンリゾート。北海道産黒毛和牛や蝦夷鹿、噴火湾のタラバガニ・雲丹に舌鼓を打つ最高峰ウィンターステイ厳選5選。`,
+    description: `世界屈指の粉雪が降り積もる冬の北海道ニセコ。雪化粧の羊蹄山を真正面に望む「雪ニセコ」や世界的ラグジュアリーホテル「パーク ハイアット ニセコ HANAZONO」など、源泉掛け流し温泉や極上の黒毛和牛・タラバガニを堪能する最高峰ウィンターステイ厳選5選。`,
     url: `https://croud-travel.pages.dev/winter-hokkaido-niseko-luxury-resort-parkhyatt-setsuniseko-yotei-stay/`,
     siteName: 'トラベルNAVI',
     locale: 'ja_JP',
@@ -107,6 +107,13 @@ export default function Page() {
               2026-2027年冬 厳選特集
             </div>
             <h1 className="text-2xl md:text-4xl font-black tracking-tight leading-tight md:leading-snug">【ニセコ雪見宿5選】羊蹄山を望む最高峰リゾート＆極上パウダースノー滞在記</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto text-left md:text-center pt-2">
               世界中のスキーヤーや富裕層が「JAPOW（奇跡の粉雪）」を求めて熱狂する冬の北海道ニセコ。眼前に聳え立つ白銀の蝦夷富士・羊蹄山の神々しいパノラマと、極上のパウダースノーが広がるゲレンデ。国際的ラグジュアリーホテルや源泉掛け流しの高級和風別荘で過ごし、北海道産黒毛和牛や蝦夷鹿、噴火湾のタラバガニ・雲丹に舌鼓を打つ、世界最高峰のウィンターリゾートステイをご提案します。
             </p>
@@ -210,7 +217,7 @@ export default function Page() {
           <section className="space-y-8">
             <div className="border-b border-slate-200 pb-4">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-3"><span className="text-amber-600">◆</span>
-                <span>厳選の最高級宿5選</span></h2>
+                <span>厳選の極上宿5選</span></h2>
               <p className="text-slate-500 text-xs md:text-sm mt-1">
                 ※宿泊料金・クチコミ評価は楽天トラベル公式生データ連携
               </p>
@@ -220,7 +227,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第1位
+                厳選極上宿 第1位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">雪ニセコ</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -284,7 +291,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第2位
+                厳選極上宿 第2位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">パークハイアットニセコＨＡＮＡＺＯＮＯ</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -348,7 +355,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第3位
+                厳選極上宿 第3位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">ニセコ昆布温泉鶴雅別荘　杢の抄</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -412,7 +419,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第4位
+                厳選極上宿 第4位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">木ニセコ</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -476,7 +483,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第5位
+                厳選極上宿 第5位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">綾ニセコ</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -595,7 +602,7 @@ export default function Page() {
               <span>楽天ふるさと納税で賢く泊まる！高級宿クーポン活用法</span>
             </div>
             <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-              憧れの最高級宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
+              憧れの極上宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
               北海道倶知安町やニセコ町への楽天ふるさと納税では、雪ニセコやパークハイアット、木ニセコなど世界的リゾートで使える宿泊クーポンが最大30%還元されます。世界最高峰のスノーステイをお得に楽しむ賢い活用法です。
               寄附金額の最大30%相当が宿泊割引クーポンとして即時付与され、有効期間も3年間と長いため、年末の寄附枠を活かして記念日やご褒美旅行の宿泊費を大幅に抑えることができます。
             </p>
@@ -617,7 +624,7 @@ export default function Page() {
             <ul className="space-y-2">
               
           <li className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition flex items-center justify-between">
-            <a href="/winter-shizuoka-izu-shuzenji-luxury-asaba-sora-onsen-stay/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
+            <a href="/posts/theme-solo-travel-heya-shoku-onsen-guide/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
               静岡・伊豆修善寺温泉の最高峰離れ宿と天城軍鶏・伊豆伊勢海老名宿
             </a>
             <span className="text-amber-500 text-sm font-bold ml-2">→</span>

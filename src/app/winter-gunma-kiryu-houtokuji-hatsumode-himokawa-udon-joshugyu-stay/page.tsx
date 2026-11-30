@@ -7,14 +7,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」＆上州牛・両毛名宿5選',
+  title: '【冬の群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」',
   description: '「西の西陣、東の桐生」と称された織物の都・桐生が最も静謐で趣深い表情を見せる11〜1月の冬旅特集。ピカピカに磨かれた本堂の漆床に雪景色や新春。',
   keywords: '宝徳寺 床もみじ, 宝徳寺 初詣, ひもかわうどん 桐生, 桐生新町 重伝建, 上州牛 すき焼き, パークイン桐生, 梨木館, 桐生 グルメ 冬, 群馬 初詣 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-kiryu-houtokuji-hatsumode-himokawa-udon-joshugyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」＆上州牛・両毛名宿5選',
+    title: '【冬の群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」',
     description: '「西の西陣、東の桐生」と称された織物の都・桐生が最も静謐で趣深い表情を見せる11〜1月の冬旅特集。ピカピカに磨かれた本堂の漆床に雪景色や新春。',
     url: 'https://croud-travel.pages.dev/winter-gunma-kiryu-houtokuji-hatsumode-himokawa-udon-joshugyu-stay/',
     type: 'article',
@@ -41,7 +41,7 @@ export default function GunmaKiryuWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」＆上州牛・両毛名宿5選",
+    "headline": "【冬の群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」",
     "description": "「西の西陣、東の桐生」と称された織物の都・桐生が最も静謐で趣深い表情を見せる11〜1月の冬旅特集。ピカピカに磨かれた本堂の漆床に雪景色や新春の光が映り込む名刹「宝徳寺」の新春特別祈祷、重要伝統的建造物群保存地区「桐生新町」ののこぎり屋根工場と白壁土蔵、幅十センチ以上にも及ぶ桐生名物「ひもかわうどん」の熱々肉汁仕立て、豊かな赤身と上質なサシを誇る「上州牛」すき焼き。桐生・みどり市エリアの滞在拠点に最適な厳選ホテル・名宿5選を徹底解説します。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8983/8983.jpg",
     "datePublished": "2026-10-25T12:00:00+09:00",
@@ -283,6 +283,13 @@ export default function GunmaKiryuWinterPage() {
             <span>上野国・群馬 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣<br className="hidden md:inline" /> 熱々「幅広ひもかわうどん」＆上州牛・両毛厳選名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             「西の西陣、東の桐生」と謳われた日本遺産の織物街・群馬県桐生市。11月から1月、赤城おろしの寒風が吹く冬の街は、凛とした静寂と温かい人情に包まれます。本堂の漆床に雪景色が映る名刹「宝徳寺」の新春厄除け祈願、のこぎり屋根工場と白壁土蔵が連なる桐生新町のレトロ散策、幅十センチを超える名物「ひもかわうどん」の熱々肉汁、そして濃厚な赤身肉の旨味が際立つ「上州牛」すき焼き。心と舌を震わせる冬の両毛旅をご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function GunmaKiryuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」＆上州牛・両毛名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-kiryu-houtokuji-hatsumode-himokawa-udon-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」"} url={"https://croud-travel.pages.dev/winter-gunma-kiryu-houtokuji-hatsumode-himokawa-udon-joshugyu-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -652,7 +659,17 @@ export default function GunmaKiryuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」＆上州牛・両毛名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-kiryu-houtokuji-hatsumode-himokawa-udon-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬】織物の都・桐生新町と床もみじの名刹「宝徳寺」新春初詣！冬の熱々「幅広ひもかわうどん」"} url={"https://croud-travel.pages.dev/winter-gunma-kiryu-houtokuji-hatsumode-himokawa-udon-joshugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-kiryu-houtokuji-hatsumode-himokawa-udon-joshugyu-stay" />
 </div>

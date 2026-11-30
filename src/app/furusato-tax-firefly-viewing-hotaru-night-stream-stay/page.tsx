@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税厳選ガイド熊本菊池・兵庫神鍋・神奈川湯河原',
+  title: '闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税',
   description: '澄み切った清流にだけ舞う初夏の光の芸術「ホタル（蛍）」。幻想的なホタルの乱舞を愛でる初夏の温泉旅を厳選！菊池渓谷の清流と名湯美肌の湯を誇る熊本県「菊池温泉 清流荘」、神鍋高原の清らかな渓流沿いにホタルが飛び交う兵庫県「ブルーリッジホテル」、',
   keywords: ["2026年最新", "熊本菊池", "兵庫神鍋", "神奈川湯河原", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-firefly-viewing-hotaru-night-stream-stay/' },
   openGraph: {
-    title: '闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税厳選ガイド熊本菊池・兵庫神鍋・神奈川湯河原',
-    description: '澄み切った清流にだけ舞う初夏の光の芸術「ホタル（蛍）」。幻想的なホタルの乱舞を愛でる初夏の温泉旅を厳選！菊池渓谷の清流と名湯美肌の湯を誇る熊本県「菊池温泉 清流荘」、神鍋高原の清らかな渓流沿いにホタルが飛び交う兵庫県「ブルーリッジホテル」、千歳川のせせらぎと万葉公園ほたるの宴が間近の神奈川県「湯河原温泉 万葉の里 白雲荘」。闇夜を照らす淡い光と川音に癒やされる特別な旅を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税',
+    description: '澄み切った清流にだけ舞う初夏の光の芸術「ホタル（蛍）」。幻想的なホタルの乱舞を愛でる初夏の温泉旅を厳選！菊池渓谷の清流と名湯美肌の湯を誇る熊本県「菊池温泉 清流荘」、神鍋高原の清らかな渓流沿いにホタルが飛び交う兵庫県「ブルーリッジホテル」、千歳川のせせらぎと万葉公園ほたるの宴が間近の神奈川県「湯河原…',
     url: baseUrl + '/furusato-tax-firefly-viewing-hotaru-night-stream-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoFireflyViewingStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「菊池温泉 木立ちの中の宿 清流荘」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「菊池温泉 木立ちの中の宿 清流荘」へは、九州道/植木ICより約20分(菊水ICより約40分) 肥後大津駅からタクシーで約30分 熊本空港から車で約30分。最寄りの熊本駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「菊池温泉 木立ちの中の宿 清流荘」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「菊池温泉 木立ちの中の宿 清流荘」は『清流・迫間川のほとりに建つ全9室、源泉掛け流しの癒しの湯宿。菊池米を使った美しい創作料理を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「菊池温泉 木立ちの中の宿 清流荘」と「神鍋温泉 自然に癒される高原ホテル ブルーリッジホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「菊池温泉 木立ちの中の宿 清流荘」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「菊池温泉 木立ちの中の宿 清流荘」へは、九州道/植木ICより約20分(菊水ICより約40分) 肥後大津駅からタクシーで約30分 熊本空港から車で約30分。最寄りの熊本駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「菊池温泉 木立ちの中の宿 清流荘」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「菊池温泉 木立ちの中の宿 清流荘」は『清流・迫間川のほとりに建つ全9室、源泉掛け流しの癒しの湯宿。菊池米を使った美しい創作料理を個室食で♪』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「菊池温泉 木立ちの中の宿 清流荘」と「神鍋温泉 自然に癒される高原ホテル ブルーリッジホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoFireflyViewingStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             清流ホタル観賞＆初夏の温泉リトリート宿特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税厳選ガイド熊本菊池・兵庫神鍋・神奈川湯河原</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             初夏（5月下旬〜6月下旬）のわずか数週間だけ、水清らかな渓流沿いで見られる奇跡の風物詩「ホタル（ゲンジボタル・ヘイケボタル）の乱舞」。都市部では決して見ることのできなくなった無数の光の筋が、水辺の草むらや夜空に優雅に舞い上がる光景は、息を呑むほど幻想的でノスタルジックな感動を呼び起こします。名水百選に輝く菊池渓谷から清らかな水が流れ込み、宿の目の前の川辺でホタルを鑑賞できる熊本県・菊池温泉の「木立ちの中の宿 清流荘」、神鍋高原の雄大な自然に囲まれ清流沿いのホタル散策と高原温泉リゾートを満喫できる兵庫県の「神鍋温泉 ブルーリッジホテル」、そして万葉集の時代から愛される湯河原温泉で、千歳川のせせらぎに耳を澄まし「万葉公園 ほたるの宴」へ徒歩で出かけられる名宿「万葉の里 白雲荘」。夜には幻想的なホタル鑑賞ツアーや夜風の散策を楽しみ、美肌の天然温泉と旬の初夏会席を味わう時間は、心洗われる最高のリフレッシュとなります。大人気の初夏限定ホタル観賞ステイを、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使って実質2,000円負担で賢く予約し、光のアートに包まれる旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoFireflyViewingStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税厳選ガイド熊本菊池・兵庫神鍋・神奈川湯河原"} url={"https://croud-travel.pages.dev/furusato-tax-firefly-viewing-hotaru-night-stream-stay/"} />
+        <ShareButtons title={"闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-firefly-viewing-hotaru-night-stream-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoFireflyViewingStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -580,7 +587,17 @@ export default function FurusatoFireflyViewingStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税厳選ガイド熊本菊池・兵庫神鍋・神奈川湯河原"} url={"https://croud-travel.pages.dev/furusato-tax-firefly-viewing-hotaru-night-stream-stay/"} />
+        <ShareButtons title={"闇夜に舞う無数の光の幻想！初夏のホタル観賞＆清流のせせらぎ温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-firefly-viewing-hotaru-night-stream-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 闇夜に舞う無数の光の幻想の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-firefly-viewing-hotaru-night-stream-stay" />
 </div>

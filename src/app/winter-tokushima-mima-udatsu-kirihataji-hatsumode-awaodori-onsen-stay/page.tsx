@@ -5,14 +5,14 @@ import Link from 'next/link';
 import { MapPin, Calendar, Star, ExternalLink, ChevronRight, Sparkles, Compass, ShieldCheck, Heart } from 'lucide-react';
 
 export const metadata = {
-  title: '藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川！阿波尾鶏地鶏鍋と清流温泉名宿5選',
+  title: '藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川',
   description: '江戸〜明治の藍商人たちが築いた重伝建「脇町・うだつの上がる町並み」の凛とした冬景色！四国八十八箇所第十番札所・切幡寺の五重塔新春初詣。徳島が誇る最高峰地鶏「阿波尾鶏」の水炊き・すき焼きと吉野川流域の美肌温泉に癒やされる冬の厳選名宿5選。',
   keywords: ['美馬・吉野川・阿波', '徳島県 温泉', '冬旅行', '初詣', '11月旅行', '12月旅行', '1月旅行', '宿泊予約', '楽天トラベル'],
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-tokushima-mima-udatsu-kirihataji-hatsumode-awaodori-onsen-stay/',
   },
   openGraph: {
-    title: '藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川！阿波尾鶏地鶏鍋と清流温泉名宿5選',
+    title: '藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川',
     description: '江戸〜明治の藍商人たちが築いた重伝建「脇町・うだつの上がる町並み」の凛とした冬景色！四国八十八箇所第十番札所・切幡寺の五重塔新春初詣。徳島が誇る最高峰地鶏「阿波尾鶏」の水炊き・すき焼きと吉野川流域の美肌温泉に癒やされる冬の厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-tokushima-mima-udatsu-kirihataji-hatsumode-awaodori-onsen-stay/',
     siteName: '冬の日本厳選旅行ガイド',
@@ -29,7 +29,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川！阿波尾鶏地鶏鍋と清流温泉名宿5選',
+    title: '藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川',
     description: '江戸〜明治の藍商人たちが築いた重伝建「脇町・うだつの上がる町並み」の凛とした冬景色！四国八十八箇所第十番札所・切幡寺の五重塔新春初詣。徳島が誇る最高峰地鶏「阿波尾鶏」の水炊き・すき焼きと吉野川流域の美肌温泉に癒やされる冬の厳選名宿5選。',
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/181667/181667.jpg'],
   },
@@ -165,37 +165,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "うだつの町並みの見学所要時間とおすすめの立ち寄りスポットは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "うだつの上がる町並み（南町通り）の散策所要時間は約60〜90分です。国指定重要文化財「吉田家住宅（藍商屋敷）」では当時の豪商の暮らしぶりを間近に見学でき、昭和初期のレトロな木造芝居小屋「オデオン座」も見応え十分。町並み内の古民家カフェで阿波番茶を味わうのもおすすめです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "四国霊場第十番・切幡寺の参拝のポイントと石段について教えてください。",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "切幡寺の本堂へは「男厄坂」「女厄坂」を含む合計333段の石段が続きます。石段を一歩一歩踏みしめて登ることで厄が落ちると言われていますが、足腰に不安がある場合は山上の駐車場まで車でアクセスすることも可能です。本堂奥にそびえる国宝級の重要文化財「大塔（二重塔）」の精緻な木造建築は必見です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「阿波尾鶏」と一般的な鶏肉の違いは何ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "阿波尾鶏は、徳島県の地鶏「阿波地鶏」の血統を引き、自然豊かな環境で80日以上かけて平飼いでゆったりと育てられるブランド地鶏です。特定JAS認定地鶏の中で日本一の出荷量を誇り、肉色は赤みを帯び、脂肪が少なく締まった肉質と、アミノ酸による深いコクと甘みが特徴です。鍋や焼き鳥でその違いが歴然と分かります。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -233,6 +203,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣」2026-2027年冬の徳島・美馬＆吉野川！阿波尾鶏地鶏鍋と清流温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               江戸〜明治の藍商人たちが築いた重伝建「脇町・うだつの上がる町並み」の凛とした冬景色！四国八十八箇所第十番札所・切幡寺の五重塔新春初詣。徳島が誇る最高峰地鶏「阿波尾鶏」の水炊き・すき焼きと吉野川流域の美肌温泉に癒やされる冬の厳選名宿5選。
@@ -240,7 +217,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川！阿波尾鶏地鶏鍋と清流温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-mima-udatsu-kirihataji-hatsumode-awaodori-onsen-stay/"} />
+        <ShareButtons title={"藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川"} url={"https://croud-travel.pages.dev/winter-tokushima-mima-udatsu-kirihataji-hatsumode-awaodori-onsen-stay/"} />
       </div>
 
         <main className="max-w-4xl mx-auto px-4 mt-10 space-y-12">
@@ -256,7 +233,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>
@@ -701,7 +678,7 @@ export default function Page() {
           </section>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川！阿波尾鶏地鶏鍋と清流温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-mima-udatsu-kirihataji-hatsumode-awaodori-onsen-stay/"} />
+        <ShareButtons title={"藍商人の白壁美・うだつの町並みと四国霊場切幡寺初詣：2026-2027年冬の徳島・美馬＆吉野川"} url={"https://croud-travel.pages.dev/winter-tokushima-mima-udatsu-kirihataji-hatsumode-awaodori-onsen-stay/"} />
       </div>
       </main>
       </article>

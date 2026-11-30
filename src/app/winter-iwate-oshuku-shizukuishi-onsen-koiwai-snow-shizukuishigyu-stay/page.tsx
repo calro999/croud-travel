@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛＆盛岡三大麺を味わう名宿5選',
+  title: '【冬の岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛',
   description: '11月から12月にかけて、秀峰・岩手山の雄大な裾野に広がる岩手県雫石町（しずくいしちょう）は、澄み切った初冬の空と白銀の雪化粧に彩られます。',
   keywords: '鶯宿温泉 宿泊, 雫石プリンスホテル, ホテル森の風 鶯宿, 川長, ゆとりろ雫石, あけぼの荘, 雫石牛, 小岩井農場 イルミネーション, 盛岡冷麺, 11月 12月 岩手温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay/"
   },
   openGraph: {
-    title: '【11・12月岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛＆盛岡三大麺を味わう名宿5選',
+    title: '【冬の岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛',
     description: '11月から12月にかけて、秀峰・岩手山の雄大な裾野に広がる岩手県雫石町（しずくいしちょう）は、澄み切った初冬の空と白銀の雪化粧に彩られます。',
     url: 'https://croud-travel.pages.dev/winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay/',
     siteName: '旅宿クラウド',
@@ -142,7 +142,7 @@ export default function WinterIwateOshukuPage() {
   const faqList = [
   {
     "q": "11月・12月の岩手・鶯宿温泉や雫石町の積雪状況、気温、冬道運転は？",
-    "a": "岩手県雫石町は奥羽山脈と岩手山に囲まれた高原地帯のため、例年11月上旬から中旬にかけて山沿いに初雪が降り、11月下旬には平野部でも積雪が見られます。12月に入ると完全な冬景色となり、積雪深は数十センチから1メートル規模に達します。11月の気温は最高8〜12℃、最低-1〜3℃ですが、12月は最高気温でも1〜4℃、早朝や夜間は-5℃〜-8℃まで冷え込みます。東北自動車道盛岡ICから国道46号を経由して雫石・鶯宿温泉へ向かう道路は除雪体制が整っていますが、早朝や夕方以降は圧雪・ブラックアイスバーンとなるため、11月中旬以降は高性能スタッドレスタイヤ（4WD車推奨）の装着が絶対に不可欠です。"
+    "a": "岩手県雫石町は奥羽山脈と岩手山に囲まれた高原地帯のため、例年11月上旬から中旬にかけて山沿いに初雪が降り、11月下旬には平野部でも積雪が見られます。12月に入ると完全な冬景色となり、積雪深は数十センチから1メートル規模に達します。11月の気温は最高8〜12℃、最低-1〜3℃ですが、12月は最高気温でも1〜4℃、早朝や夜間は-5℃〜-8℃まで冷え込みます。東北自動車道盛岡ICから国道46号を経由して雫石・鶯宿温泉へ向かう道路は除雪体制が整っていますが、早朝や夕方以降は圧雪・ブラックアイスバーンとなるため、11月中旬以降は高性能スタッドレスタイヤ（4WD車推奨）の装着がぜひ不可欠です。"
   },
   {
     "q": "東京や仙台からの鶯宿温泉・雫石へのアクセス方法と送迎バスの有無は？",
@@ -157,7 +157,7 @@ export default function WinterIwateOshukuPage() {
     "a": "鶯宿温泉は天正年間（約450年前）、加賀の国の旅人・加賀の助が川のほとりで一羽の傷ついた鶯が温泉の湧水に脚を浸して傷を癒やし、やがて元気に飛び立っていった光景を目撃したことから開湯されたと伝えられます。泉質は主にアルカリ性単純温泉および単純硫黄温泉。pH8.5〜8.9とアルカリ度が高く、余分な皮脂や角質を優しく落とす美肌効果があります。また毎分3,000リットル以上という豊富な湧出量を誇るため、加水・加温を行わない新鮮な源泉掛け流しを提供する宿が多く、神経痛、筋肉痛、五十肩、冷え性、疲労回復に優れた効能を発揮します。"
   },
   {
-    "q": "11月・12月に雫石・鶯宿温泉で絶対に食べるべきご当地グルメは何ですか？",
+    "q": "11月・12月に雫石・鶯宿温泉でぜひ食べるべきご当地グルメは何ですか？",
     "a": "雫石町は全国的にも有名なブランド黒毛和牛「雫石牛（しずくいしぎゅう）」の産地です。美しい霜降りと芳醇な赤身のコクを誇り、ステーキやすき焼きでその極上の柔らかさを堪能できます。また、車で30分の盛岡市街地と合わせて楽しみたいのが「盛岡三大麺（盛岡冷麺・盛岡じゃじゃ麺・わんこそば）」。冬でも温かいスープの温麺（温かい冷麺）や、辛味噌とネギが効いた熱々のじゃじゃ麺は身体を芯から温めてくれます。さらに小麦粉を練ってちぎり、鶏肉や根菜と煮込む岩手の伝統郷土料理「ひっつみ汁」や、小岩井農場の濃厚なチーズやソフトクリームも外せません。"
   }
 ];
@@ -174,7 +174,7 @@ export default function WinterIwateOshukuPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛＆盛岡三大麺を味わう名宿5選",
+        'headline': "【冬の岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛",
         'description': "11月から12月にかけて、秀峰・岩手山の雄大な裾野に広がる岩手県雫石町（しずくいしちょう）は、澄み切った初冬の空と白銀の雪化粧に彩られます。天正年間に一羽の傷ついた鶯（うぐいす）が川の湧水で傷を癒やしていたことから名付けられた「鶯宿温泉（おうしゅくおんせん）」は、開湯450余年の歴史を誇る名湯。毎分3,000リットル以上という圧倒的な湯量を誇り、肌に吸い付くようなアルカリ性単純温泉や単純硫黄泉が雪景色の中に湧き上がります。11月下旬から12月には、近隣の小岩井農場で東北最大級の光の祭典「銀河農場の夜（イルミネーション）」が開催され、白銀の大地ときらめく光の幻想的な競演が楽しめます。夕食には甘みと旨味が凝縮した「雫石牛」や「前沢牛」のステーキ、三陸直送の海の幸、盛岡冷麺やじゃじゃ麺などのご当地麺。初冬の岩手・雫石で極上の雪見風呂と美食に満たされる厳選名宿5選を詳しく紹介します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay/',
@@ -253,6 +253,13 @@ export default function WinterIwateOshukuPage() {
             <span className="block text-emerald-300 text-lg sm:text-2xl mt-3 font-normal">
               小岩井農場銀河農場の夜・極上雫石牛＆盛岡三大麺を味わう名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、秀峰・岩手山の雄大な裾野に広がる岩手県雫石町（しずくいしちょう）は、澄み切った初冬の空と白銀の雪化粧に彩られます。天正年間に一羽の傷ついた鶯（うぐいす）が川の湧水で傷を癒やしていたことから名付けられた「鶯宿温泉（おうしゅくおんせん）」は、開湯450余年の歴史を誇る名湯。毎分3,000リットル以上という圧倒的な湯量を誇り、肌に吸い付くようなアルカリ性単純温泉や単純硫黄泉が雪景色の中に湧き上がります。11月下旬から12月には、近隣の小岩井農場で東北最大級の光の祭典「銀河農場の夜（イルミネーション）」が開催され、白銀の大地ときらめく光の幻想的な競演が楽しめます。夕食には甘みと旨味が凝縮した「雫石牛」や「前沢牛」のステーキ、三陸直送の海の幸、盛岡冷麺やじゃじゃ麺などのご当地麺。初冬の岩手・雫石で極上の雪見風呂と美食に満たされる厳選名宿5選を詳しく紹介します。
@@ -275,7 +282,7 @@ export default function WinterIwateOshukuPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛＆盛岡三大麺を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay/"} />
+        <ShareButtons title={"【冬の岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛"} url={"https://croud-travel.pages.dev/winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -545,7 +552,17 @@ export default function WinterIwateOshukuPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛＆盛岡三大麺を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay/"} />
+        <ShareButtons title={"【冬の岩手・鶯宿温泉＆雫石】開湯450年の名湯と小岩井農場雪景色・極上雫石牛"} url={"https://croud-travel.pages.dev/winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-oshuku-shizukuishi-onsen-koiwai-snow-shizukuishigyu-stay" />
 </div>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ＆山口県産和牛の宿5選',
+  title: '【冬の長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ',
   description: '室町時代に住吉大明神の神託によって開かれた山口県最古の名湯「長門湯本温泉」。音信川のせせらぎと竹林の小径が冬の灯りに照らされる幻想的な温泉街。',
   keywords: '長門湯本温泉 宿泊 11月 12月, 長門湯本温泉 ふぐ 下関とらふぐ, 音信川 川床 冬灯り, 大谷山荘 長門湯本, 別邸 音信, 恩湯 美肌の湯, 山口 冬 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay/",
   },
   openGraph: {
-    title: '【11・12月長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ＆山口県産和牛の宿5選',
+    title: '【冬の長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ',
     description: '室町時代に住吉大明神の神託によって開かれた山口県最古の名湯「長門湯本温泉」。音信川のせせらぎと竹林の小径が冬の灯りに照らされる幻想的な温泉街。',
     url: 'https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/8178/8178.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ＆山口県産和牛の宿5選",
+        alt: "【冬の長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function NagatoWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay#article",
-        "headline": "【11・12月長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ＆山口県産和牛の宿5選",
+        "headline": "【冬の長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ",
         "description": "室町時代に住吉大明神の神託によって開かれた山口県最古の名湯「長門湯本温泉」。音信川のせせらぎと竹林の小径が冬の灯りに照らされる幻想的な温泉街。pH9.6を誇る化粧水のような美肌泉と、11月〜12月に最盛期を迎える本場下関直送の「活本とらふぐ」フルコースを堪能する名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8178/8178.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function NagatoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "長門湯本温泉の11月・12月の気候や降雪は？スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "長門湯本温泉は山口県北部の日本海側に位置しますが、積雪が多い地域ではありません。11月は秋の気配が残り日中は比較的過ごしやすいですが、朝晩は冷え込みます。12月に入ると冷たい日本海からの北風が吹き込み、時折みぞれや初雪が降る日もあります。幹線道路が長期間積雪・凍結することは稀ですが、12月中旬以降にお車で中国山地（美祢IC周辺など）を越えてお越しの際は、念のため冬用タイヤ（スタッドレスタイヤ）の装着またはチェーンの携行をおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "山口県の下関・仙崎の『本とらふぐ』の旬の時期は？なぜ冬が美味しい？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山口県は『ふく（福）』と呼ばれるフグの本場です。特に天然・極上の『本とらふぐ』は、水温が下がる11月から2月にかけて最も美味しくなります。寒さに耐えるために身が引き締まり、アミノ酸などの旨味成分が凝縮されるためです。薄く引いた透き通る『てっさ』は噛むほどに芳醇な甘みが広がり、熱々の『てっちり鍋』や骨付き身の唐揚げ、香ばしく炙ったヒレを入れた熱燗『ひれ酒』は、冬の長門湯本温泉でしか味わえない最高の贅沢です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "温泉街の中心にある立ち寄り公衆浴場『恩湯（おんとう）』とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "『恩湯』は長門湯本温泉のシンボルであり、開湯約600年の歴史を持つ元湯です。室町時代に住吉大明神からのお告げによって発見された伝説に由来し、神仏からいただいたご恩の湯として親しまれてきました。2020年に伝統的な木造建築でスタイリッシュにリニューアルされ、浴槽の底の岩盤からプクプクと自噴するぬるめの新鮮な源泉（足元湧出）に浸かることができます。泉質はpH9.9のアルカリ性単純温泉で、極上の美肌効果を誇ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新山口駅や山口宇部空港からのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山陽新幹線の停車駅である『新山口駅』から、長門湯本温泉直行の路線バス（おとずれ号等）が毎日運行しており、約60分で温泉街に到着します。またJR美祢線を利用して長門湯本駅下車、徒歩約10分というルートもあります。山口宇部空港からは乗り合いタクシーやレンタカーで約70分です。温泉街は歩いて巡れるコンパクトな規模で、音信川沿いの散策路が美しく整備されています。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay#hotels",
         "itemListElement": [
@@ -195,7 +157,7 @@ export default function NagatoWinterPage() {
               access: "★ＪＲ長門湯本駅より無料送迎あり（無料）※事前予約制",
               special: "昔ながらの湯治宿の風情と、機能的で上質なリゾートのエッセンスが融合した「湯治モダン」がコンセプトです",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F80652%2F80652.html",
-              story: "「湯治モダニズム」をコンセプトに掲げ、日本の伝統的な宿文化と現代のリゾート様式を昇華させた最高級の離れ宿「別邸 音信（おとずれ）」。わずか18室の客室はすべて露天風呂を備えたスイート仕様。池を配した水盤テラスや茶室、本格スパが揃い、凛とした初冬の静寂が館内全体を包み込みます。客室専用の露天風呂には、長門湯本の源泉がこんこんと注がれ、湯船から見上げる冬の星空は格別の美しさ。専任のスタッフによる細やかな気配りとともに、誰にも邪魔されない完全なプライベートステイが叶います。",
+              story: "「湯治モダニズム」をコンセプトに掲げ、日本の伝統的な宿文化と現代のリゾート様式を昇華させた極上の離れ宿「別邸 音信（おとずれ）」。わずか18室の客室はすべて露天風呂を備えたスイート仕様。池を配した水盤テラスや茶室、本格スパが揃い、凛とした初冬の静寂が館内全体を包み込みます。客室専用の露天風呂には、長門湯本の源泉がこんこんと注がれ、湯船から見上げる冬の星空は格別の美しさ。専任のスタッフによる細やかな気配りとともに、誰にも邪魔されない完全なプライベートステイが叶います。",
               roomTip: "水盤庭園を望むメゾネットスイートや広々としたテラス付き客室。初冬の冷気を感じながら、いつでも好きな時に専用露天風呂のぬくもりに身を委ねることができます。",
               gourmetTip: "料理長が一期一会の想いを込めて仕立てる至高の日本料理。冬の仙崎港で揚がる活本とらふぐの贅沢な刺身や白子焼き、幻の長州黒かしわ、A5ランク山口県産黒毛和牛の炭火焼きなど、器から盛り付けまで芸術品のような料理を個室で堪能。",
               highlights: [
@@ -288,6 +250,13 @@ export default function NagatoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月長門湯本温泉の冬情緒と名湯】<br className="hidden sm:inline" />
             音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ＆山口県産和牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             室町時代に応永の神託により拓かれた山口県最古の名湯「長門湯本温泉」。清流・音信川の川床と竹林が揺らめく灯りに包まれる初冬。pH9.6を誇る化粧水のような美肌泉と、11月〜12月に最盛期を迎える下関直送の極上「活本とらふぐ」フルコースに酔いしれる優雅な冬旅。
           </p>
@@ -298,7 +267,7 @@ export default function NagatoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ＆山口県産和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay/"} />
+        <ShareButtons title={"【冬の長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ"} url={"https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -699,7 +668,17 @@ export default function NagatoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ＆山口県産和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay/"} />
+        <ShareButtons title={"【冬の長門湯本温泉の冬情緒と名湯】音信川の冬灯りと開湯600年美肌泉・本場下関直送本とらふぐ"} url={"https://croud-travel.pages.dev/winter-yamaguchi-nagato-yumoto-onsen-fugu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamaguchi-nagato-yumoto-onsen-fugu-stay" />
 </div>

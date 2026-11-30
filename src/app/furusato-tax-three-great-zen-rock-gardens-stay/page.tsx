@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税厳選ガイド龍安寺・大仙院・龍源院',
+  title: '日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税',
   description: '水を用いずに石と白砂だけで山水の広大無辺な宇宙を表現する禅の美学「日本三大枯山水庭園」（京都右京・龍安寺方丈石庭、京都北区・大徳寺大仙院枯山水、京都北区・大徳寺龍源院一枝坦）。エリザベス女王も絶賛した15個の石の謎、室町禅宗庭園の最高峰、早朝の静寂座禅体験。',
   keywords: ["日本三大枯山水庭園", "2026年最新", "龍安寺", "大仙院", "龍源院", "温泉宿", "宿泊予約"],
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-zen-rock-gardens-stay/' },
   openGraph: {
-    title: '日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税厳選ガイド龍安寺・大仙院・龍源院',
-    description: '水を用いずに石と白砂だけで山水の広大無辺な宇宙を表現する禅の美学「日本三大枯山水庭園」（京都右京・龍安寺方丈石庭、京都北区・大徳寺大仙院枯山水、京都北区・大徳寺龍源院一枝坦）。エリザベス女王も絶賛した15個の石の謎、室町禅宗庭園の最高峰、早朝の静寂座禅体験。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ大人の古都マインドフルネス宿泊ガイド。',
+    title: '日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税',
+    description: '水を用いずに石と白砂だけで山水の広大無辺な宇宙を表現する禅の美学「日本三大枯山水庭園」（京都右京・龍安寺方丈石庭、京都北区・大徳寺大仙院枯山水、京都北区・大徳寺龍源院一枝坦）。エリザベス女王も絶賛した15個の石の謎、室町禅宗庭園の最高峰、早朝の静寂座禅体験。楽天ふるさと納税トラベルクーポンで実質2,…',
     url: baseUrl + '/furusato-tax-three-great-zen-rock-gardens-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoRound66ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「翠嵐ラグジュアリーコレクションホテル京都」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「翠嵐ラグジュアリーコレクションホテル京都」へは、京福電鉄嵐山本線 嵐山駅 より徒歩約６分 阪急嵐山線 嵐山駅 、JR山陰本線 嵯峨野線 嵯峨嵐山駅 より徒歩約15分。最寄りの嵐山（京福電気鉄道）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「翠嵐ラグジュアリーコレクションホテル京都」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「翠嵐ラグジュアリーコレクションホテル京都」は『京都の歴史に育まれた伝統とモダンの美が融け合う空間で、この地ならではの格別な体験をご提。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「翠嵐ラグジュアリーコレクションホテル京都」と「京都ブライトンホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「翠嵐ラグジュアリーコレクションホテル京都」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「翠嵐ラグジュアリーコレクションホテル京都」へは、京福電鉄嵐山本線 嵐山駅 より徒歩約６分 阪急嵐山線 嵐山駅 、JR山陰本線 嵯峨野線 嵯峨嵐山駅 より徒歩約15分。最寄りの嵐山（京福電気鉄道）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「翠嵐ラグジュアリーコレクションホテル京都」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「翠嵐ラグジュアリーコレクションホテル京都」は『京都の歴史に育まれた伝統とモダンの美が融け合う空間で、この地ならではの格別な体験をご提供いたします。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「翠嵐ラグジュアリーコレクションホテル京都」と「京都ブライトンホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound66ArticlePage() {
             日本三大枯山水・禅庭園と瞑想リトリート特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             一粒の水も使わず、箒の目立てによる白砂の波紋と、絶妙なバランスで配された巨石だけで、無限に広がる大海原や深山幽谷の山水を表現する「枯山水（かれさんすい）」。室町時代の禅僧たちが到達した、削ぎ落とされた引き算の美学の頂点に君臨するのが「日本三大枯山水庭園」です。どの角度から眺めても15個の石のうち1個が見えないという「不完全の美」を体現し、英国エリザベス女王も静かに見入った世界遺産・京都龍安寺の石庭。蓬莱山から流れ出す水が大海へと注ぐ人生の縮図を石組で劇的に描いた室町禅庭の最高峰・大徳寺大仙院。そして東洋一の白砂青松と苔の島が静寂の小宇宙を創り出す大徳寺龍源院の「一枝坦（いっしだん）」。縁側に腰を下ろし、小鳥のさえずりと竹の擦れ合う音に耳を傾けながら庭と対峙する時間は、日常の慌ただしさで散らかった思考をリセットし、澄み切った心の静寂を取り戻してくれます。京都の名勝庭園を借景にしたラグジュアリーホテルや名門数寄屋旅館で、四季の京会席と名湯に癒やされる特別な古都の休日。楽天ふるさと納税トラベルクーポンを活用して、深い知性と癒やしに出会う大人の禅リトリートへ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoRound66ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税厳選ガイド龍安寺・大仙院・龍源院"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-zen-rock-gardens-stay/"} />
+        <ShareButtons title={"日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-zen-rock-gardens-stay/"} />
       </div>
 
         {/* 3つの魅力・深掘り解説 */}
@@ -211,7 +218,7 @@ export default function FurusatoRound66ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -433,7 +440,7 @@ export default function FurusatoRound66ArticlePage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税厳選ガイド龍安寺・大仙院・龍源院」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -562,7 +569,17 @@ export default function FurusatoRound66ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税厳選ガイド龍安寺・大仙院・龍源院"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-zen-rock-gardens-stay/"} />
+        <ShareButtons title={"日本三大枯山水庭園＆白砂青松の禅の宇宙と瞑想リトリート名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-zen-rock-gardens-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-zen-rock-gardens-stay" />
 </div>

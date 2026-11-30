@@ -50,7 +50,7 @@ export default function FurusatoRound65ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「第一ホテル両国」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「第一ホテル両国」へは、都営地下鉄大江戸線両国駅直結(A1出入口)、JR総武線両国駅より徒歩8分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「第一ホテル両国」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「第一ホテル両国」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「第一ホテル両国」と「出雲・玉造温泉 白石家」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「第一ホテル両国」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「第一ホテル両国」へは、都営地下鉄大江戸線両国駅直結(A1出入口)、JR総武線両国駅より徒歩8分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「第一ホテル両国」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「第一ホテル両国」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「第一ホテル両国」と「出雲・玉造温泉 白石家」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound65ArticlePage() {
             日本三大相撲聖地・国技歴史とちゃんこ美食ステイ特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大相撲辻＆国技の歴史とちゃんこ鍋美食・伝統名門宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             力士たちの激しいぶつかり合いの地響き、土俵を清める塩の舞、そして観衆の地鳴りのような歓声。古代の農作物の豊凶を占う神事から発祥し、千数百年にわたって受け継がれてきた日本の国技・相撲。その歴史を語る上で欠かせない聖地が「日本三大相撲ゆかりの地」です。江戸時代に勧進相撲が定着し現在も大相撲の聖地として君臨する東京・両国回向院と国技館、日本書紀に記された力くらべの勝者・野見宿禰（のみのすくね）を祀り相撲の祖の地として崇敬される島根・出雲、そして古代の宮中相撲節会（せちえ）に連なる奉納相撲の舞台となった大阪・住吉大社。土俵の神聖な空気に触れ、元力士が腕を振るう本場の出汁が効いた名物ちゃんこ鍋に舌鼓を打った後は、老舗の名門ホテルや出雲神話の美肌温泉旅館で寛ぐ時間。楽天ふるさと納税の宿泊割引クーポンを活用すれば、有効期限3年のゆとりを活かして、控除上限内であれば自己負担実質2,000円で（寄付額の最大30%寄付額の最大30%分のクーポン）日本の伝統美と活力を五感でチャージする素晴らしい旅が叶います。
           </p>
@@ -211,7 +218,7 @@ export default function FurusatoRound65ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -563,6 +570,16 @@ export default function FurusatoRound65ArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大相撲辻＆国技の歴史とちゃんこ鍋美食・伝統名門宿×ふるさと納税厳選ガイド両国・出雲・住吉"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-sumo-heritage-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-sumo-heritage-onsen-stay" />
 </div>

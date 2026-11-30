@@ -6,15 +6,15 @@ import { Metadata } from 'next';
 import { Star, MapPin, CheckCircle2, Sparkles, Calendar, Utensils, Compass, ExternalLink, Snowflake, Flame, Building, ThermometerSun } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」・とちぎ和牛を堪能する名宿5選',
-  description: '11月から1月、木々の葉が落ち清澄な大気に包まれる日光山内は、世界遺産・日光東照宮が最も神聖な静寂を纏う季節です。',
+  title: '【冬の日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」',
+  description: '11月から1月、木々の葉が落ち清澄な大気に包まれる日光山内は、世界遺産・日光東照宮が最も神聖な静寂を纏う季節です。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '日光東照宮 冬 参拝, 日光東照宮 初詣 混雑, 日光湯波 会席 宿, とちぎ和牛 日光 温泉, 日光千姫物語, 日光金谷ホテル, 日光 星の宿, 小槌の宿 鶴亀大吉, 日光西町倶楽部あらとうと, 11月 12月 1月 日光旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」・とちぎ和牛を堪能する名宿5選',
-    description: '11月から1月、木々の葉が落ち清澄な大気に包まれる日光山内は、世界遺産・日光東照宮が最も神聖な静寂を纏う季節です。',
+    title: '【冬の日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」',
+    description: '11月から1月、木々の葉が落ち清澄な大気に包まれる日光山内は、世界遺産・日光東照宮が最も神聖な静寂を纏う季節です。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/41382/41382.jpg', width: 1200, height: 630, alt: '日光東照宮と日光温泉名宿' }]
@@ -146,7 +146,7 @@ export default function TochigiNikkoToshoguPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」・とちぎ和牛を堪能する名宿5選",
+    name: "【冬の日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」",
     description: "11月から1月、木々の葉が落ち清澄な大気に包まれる日光山内は、世界遺産・日光東照宮が最も神聖な静寂を纏う季節です。白銀の雪化粧に黄金と極彩色が際立つ国宝「陽明門」、静まり返る薬師堂に響く「鳴龍」の鈴音、徳川家康公を祀る奥宮への白銀杉並木の石段。新春には輪王寺や日光二荒山神社とともに数万人が訪れる新春初詣の聖地となります。寒さ深まる門前町で味わう名物「日光湯波会席」や極上の「とちぎ和牛」、身体の芯まで温もる日光温泉の雪見露天風呂を満喫できる厳選名宿5選を徹底紹介します。",
     url: 'https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/',
     breadcrumb: {
@@ -196,7 +196,7 @@ export default function TochigiNikkoToshoguPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」・とちぎ和牛を堪能する名宿5選",
+    "headline": "【冬の日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」",
     "description": "11月から1月、木々の葉が落ち清澄な大気に包まれる日光山内は、世界遺産・日光東照宮が最も神聖な静寂を纏う季節です。白銀の雪化粧に黄金と極彩色が際立つ国宝「陽明門」、静まり返る薬師堂に響く「鳴龍」の鈴音、徳川家康公を祀る奥宮への白銀杉並木の石段。新春には輪王寺や日光二荒山神社とともに数万人が訪れる新春初詣の聖地となります。寒さ深まる門前町で味わう名物「日光湯波会席」や極上の「とちぎ和牛」、身体の芯まで温もる日光温泉の雪見露天風呂を満喫できる厳選名宿5選を徹底紹介します。",
     "url": "https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/",
     "publisher": {
@@ -210,7 +210,7 @@ export default function TochigiNikkoToshoguPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」・とちぎ和牛を堪能する名宿5選", "item": "https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」", "item": "https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/" }
     ]
   };
 
@@ -237,6 +237,13 @@ export default function TochigiNikkoToshoguPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">白銀の国宝陽明門と静寂の杉並木古道<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-300 to-yellow-200"> 世界遺産・日光東照宮冬参拝＆名物湯波会席とちぎ和牛の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             凛とした冬の大気が漂う日光山内。雪化粧に包まれた国宝「陽明門」の精緻な彫刻美、徳川家康公が眠る奥宮への白銀の石段、そして新春の開運初詣。門前町の伝統息づく「日光湯波（ゆば）会席」と芳醇な「とちぎ和牛」、雪見の露天風呂に心ほどける珠玉の滞在をご案内します。
@@ -256,7 +263,7 @@ export default function TochigiNikkoToshoguPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」・とちぎ和牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/"} />
+        <ShareButtons title={"【冬の日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -389,7 +396,7 @@ export default function TochigiNikkoToshoguPage() {
               <h3 className="font-bold text-stone-900 text-base flex items-center gap-2"><Flame className="w-4 h-4 text-amber-700" />
                 澄んだ水と肥沃な大地が育む極上霜降り「とちぎ和牛」</h3>
               <p>
-                栃木県内の指定生産農家によって丹精込めて肥育された黒毛和牛のうち、格付基準A4・A5ランクを満たした最高級ブランド「とちぎ和牛」。きめ細やかなサシが細部まで美しく入り、融点が低いため舌の上でサラリととろけるような甘みと濃厚な赤身の旨味が広がります。冬の夕食には、地元のたまり醤油と合わせた割り下で煮込むすき焼きや、備長炭で香ばしく表面を焼き上げるフィレステーキが絶品。冷えた身体に確かな活力を与えてくれます。
+                栃木県内の指定生産農家によって丹精込めて肥育された黒毛和牛のうち、格付基準A4・A5ランクを満たした極上ブランド「とちぎ和牛」。きめ細やかなサシが細部まで美しく入り、融点が低いため舌の上でサラリととろけるような甘みと濃厚な赤身の旨味が広がります。冬の夕食には、地元のたまり醤油と合わせた割り下で煮込むすき焼きや、備長炭で香ばしく表面を焼き上げるフィレステーキが絶品。冷えた身体に確かな活力を与えてくれます。
               </p>
             </div>
           </div>
@@ -647,7 +654,17 @@ export default function TochigiNikkoToshoguPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」・とちぎ和牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/"} />
+        <ShareButtons title={"【冬の日光】世界遺産・日光東照宮の静謐な冬参拝＆新春初詣と名物「日光湯波会席」"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tochigi-nikko-toshogu-hatsumode-yuba-onsen-stay" />
 </div>

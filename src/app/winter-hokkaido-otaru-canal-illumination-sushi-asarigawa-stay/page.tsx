@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司＆道産牛会席を味わう冬の運河・温泉名宿5選',
-  description: '11月から12月にかけて、小樽は初雪が舞い散る運河沿いに約1万個の青色LEDが輝く冬の風物詩「小樽ゆき物語・青の運河」が開幕し。',
+  title: '【冬の北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司',
+  description: '11月から12月にかけて、小樽は初雪が舞い散る運河沿いに約1万個の青色LEDが輝く冬の風物詩「小樽ゆき物語・青の運河」が開幕し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '小樽温泉 宿泊, ホテルノイシュロス小樽, おたる宏楽園, 運河の宿おたるふる川, オーセントホテル小樽, ホテル武蔵亭, 小樽ゆき物語, 青の運河 11月 12月, 朝里川温泉, 小樽寿司',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay/"
   },
   openGraph: {
-    title: '【11・12月北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司＆道産牛会席を味わう冬の運河・温泉名宿5選',
-    description: '11月から12月にかけて、小樽は初雪が舞い散る運河沿いに約1万個の青色LEDが輝く冬の風物詩「小樽ゆき物語・青の運河」が開幕し。',
+    title: '【冬の北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司',
+    description: '11月から12月にかけて、小樽は初雪が舞い散る運河沿いに約1万個の青色LEDが輝く冬の風物詩「小樽ゆき物語・青の運河」が開幕し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -168,7 +168,7 @@ export default function WinterHokkaidoOtaruPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司＆道産牛会席を味わう冬の運河・温泉名宿5選",
+        'headline': "【冬の北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司",
         'description': "11月から12月にかけて、小樽は初雪が舞い散る運河沿いに約1万個の青色LEDが輝く冬の風物詩「小樽ゆき物語・青の運河」が開幕し、1年で最もロマンチックな季節を迎えます。明治・大正期の石造り倉庫群が雪化粧をまとい、ガス灯が揺れるノスタルジックな街並み散策の後は、小樽港で早朝水揚げされた冬の極上ウニ、活ホタテ、蝦夷前寿司、そして小樽奥座敷・朝里川温泉の森林に包まれた雪見露天風呂を満喫。日本海のパノラマ絶景を望む岬のホテルから歴史的風情が漂う運河畔の名宿まで、初冬の小樽を心ゆくまで味わい尽くす厳選名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay/',
@@ -225,6 +225,13 @@ export default function WinterHokkaidoOtaruPage() {
             <span className="block text-teal-300 text-lg sm:text-2xl mt-3 font-normal">
               小樽前浜極上寿司＆道産牛会席を味わう冬の運河・温泉名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、小樽は初雪が舞い散る運河沿いに約1万個の青色LEDが輝く「小樽ゆき物語・青の運河」が開幕し、息を呑むほどロマンチックな初冬の装いに包まれます。明治・大正期の石造り倉庫群が雪化粧をまとい、揺らめくガス灯が水面に映る情緒あふれる散策の後は、小樽港から届く冬の極上ウニ・イクラ・蝦夷前寿司、そして小樽奥座敷・朝里川温泉の清流沿いに湧く美肌の雪見露天風呂を満喫。日本海のパノラマ絶景を望む岬のホテルから歴史的風情が息づく運河畔の名宿まで、厳選5宿の魅力を徹底解説します。
@@ -247,7 +254,7 @@ export default function WinterHokkaidoOtaruPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司＆道産牛会席を味わう冬の運河・温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay/"} />
+        <ShareButtons title={"【冬の北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司"} url={"https://croud-travel.pages.dev/winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -605,7 +612,17 @@ export default function WinterHokkaidoOtaruPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司＆道産牛会席を味わう冬の運河・温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay/"} />
+        <ShareButtons title={"【冬の北海道・小樽の青の運河イルミネーションと朝里川雪見露天】小樽前浜極上寿司"} url={"https://croud-travel.pages.dev/winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-otaru-canal-illumination-sushi-asarigawa-stay" />
 </div>

@@ -89,6 +89,13 @@ export default function KusatsuPackingMistakesPage() {
             <span>⚠️</span> 実録！現地で青ざめる前に知っておくべきこと
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-[2.6rem] font-black tracking-tight leading-snug">「草津温泉で後悔したことワースト5」<br /> 銀製品が真っ黒に変色！？強酸性泉の落とし穴＆持ち物リスト</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-amber-100 text-sm md:text-base leading-relaxed max-w-2xl pt-2">
             日本屈指の天下の名湯・草津温泉。毎分3万リットル以上の湧出量とpH2.1前後の圧倒的な酸性度が魅力ですが、そのパワフルさゆえに「知らずに行って大失敗した…」と泣き寝入りする旅行者が後を絶ちません。実際のトラブル事例から学んで、万全の装備で出かけましょう！
           </p>
@@ -146,7 +153,7 @@ export default function KusatsuPackingMistakesPage() {
           </p>
           <div className="bg-amber-50/70 rounded-xl p-4 border border-amber-200 text-xs md:text-sm text-amber-950">
             <div className="font-bold text-amber-800 mb-1">📌 回避策：</div>
-            <p>目に入ったら絶対に擦らず、洗い場のシャワー（真水）で直ちに洗い流しましょう。洗顔は温泉水ではなく水道水で行うのが基本です。また、旅行前日はカミソリでの深剃りを避けるのが得策です。</p>
+            <p>目に入ったらぜひ擦らず、洗い場のシャワー（真水）で直ちに洗い流しましょう。洗顔は温泉水ではなく水道水で行うのが基本です。また、旅行前日はカミソリでの深剃りを避けるのが得策です。</p>
           </div>
         </div>
 
@@ -304,10 +311,10 @@ export default function KusatsuPackingMistakesPage() {
                   {hotel.reviewAverage && (
                     <span className="bg-amber-100 text-amber-900 text-xs font-extrabold px-2.5 py-1 rounded-full flex items-center gap-1">
                       ★ {hotel.reviewAverage.toFixed(2)}
-                      {hotel.reviewCount && <span className="font-normal text-amber-700">({hotel.reviewCount}件)</span>}
+                      ,{hotel.reviewCount && <span className="font-normal text-amber-700">({hotel.reviewCount}件)</span>}
                     </span>
                   )}
-                  {hotel.nearestStation && (
+                  ,{hotel.nearestStation && (
                     <span className="bg-slate-100 text-slate-600 text-xs px-2.5 py-1 rounded-full">
                       最寄: {hotel.nearestStation}
                     </span>
@@ -393,6 +400,16 @@ export default function KusatsuPackingMistakesPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"草津温泉で後悔したことワースト5：銀製品が真っ黒に変色！？強酸性泉の注意点＆必須持ち物チェックリスト"} url={"https://croud-travel.pages.dev/kusatsu-onsen-packing-mistakes-silver-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kusatsu-onsen-packing-mistakes-silver-guide" />
 </div>

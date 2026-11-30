@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能する名宿5選',
+  title: '【冬の高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能す',
   description: '11月から12月にかけて、四国最南端の足摺岬・足摺温泉郷は、初冬でも黒潮の暖流により温暖な気候に恵まれ、紺碧の太平洋が広がるダイナミックな断崖絶景と。',
   keywords: '足摺温泉 宿泊, 足摺岬 ホテル, 戻り鰹 藁焼き 高知, 土佐あかうし, 足摺 星空 11月 12月, 足摺国際ホテル, TheMana Village, アシズリテルメ, 足摺サニーサイドホテル, 味彩の宿 南国',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能する名宿5選',
+    title: '【冬の高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能す',
     description: '11月から12月にかけて、四国最南端の足摺岬・足摺温泉郷は、初冬でも黒潮の暖流により温暖な気候に恵まれ、紺碧の太平洋が広がるダイナミックな断崖絶景と。',
     url: 'https://croud-travel.pages.dev/winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,7 +68,7 @@ export default function KochiAshizuriWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay/"
         },
-        "headline": "【11・12月高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能する名宿5選",
+        "headline": "【冬の高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能す",
         "description": "11月から12月にかけて、四国最南端の足摺岬・足摺温泉郷は、初冬でも黒潮の暖流により温暖な気候に恵まれ、紺碧の太平洋が広がるダイナミックな断崖絶景と、澄み渡る夜空一面に広がる満天の星空・天の川の絶好の観賞シーズンを迎えます。弘法大師ゆかりの千二百年の歴史を誇る「あしずり温泉」は、美肌と保温に優れた名湯。夕食には脂がたっぷりと乗った冬の戻り鰹を豪快な炎で焼き上げる本場藁焼きタタキ、引き締まった身が絶品の清水サバ、赤身の芳醇な旨味が凝縮した幻の和牛「土佐あかうし」を味わう厳選名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8329/8329.jpg",
         "datePublished": "2026-10-25T13:00:00+09:00",
@@ -248,6 +248,13 @@ export default function KochiAshizuriWinterFeature() {
             11月・12月 四国最南端黒潮＆満天星空特集｜高知・足摺温泉郷
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬の黒潮絶景と満天の星空<br className="hidden sm:inline" /> 戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             四国最南端を洗う黒潮の温暖な風と、光害ゼロの夜空に降り注ぐ天の川。脂の乗った極上戻り鰹の藁焼きタタキと弘法大師ゆかりの千二百年名湯に浸かる、初冬の高知の贅沢旅。
           </p>
@@ -259,7 +266,7 @@ export default function KochiAshizuriWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay/"} />
+        <ShareButtons title={"【冬の高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能す"} url={"https://croud-travel.pages.dev/winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -585,7 +592,17 @@ export default function KochiAshizuriWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay/"} />
+        <ShareButtons title={"【冬の高知・足摺温泉郷の初冬黒潮絶景と満天星空】戻り鰹藁焼きタタキ＆幻の土佐あかうし会席を堪能す"} url={"https://croud-travel.pages.dev/winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kochi-ashizuri-onsen-ocean-starry-katsuo-tosa-beef-stay" />
 </div>

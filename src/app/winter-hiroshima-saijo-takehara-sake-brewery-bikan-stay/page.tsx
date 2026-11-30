@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名宿5選',
+  title: '【冬の広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名',
   description: '灘・伏見と並び称される日本三大銘醸地「西条酒蔵通り」が最も熱気を帯びる11〜1月の冬旅特集。赤レンガ煙突と白壁なまこ壁が連なる路地に立ち上る。',
   keywords: '西条 酒蔵通り 冬, 美酒鍋 西条, 竹原 町並み保存地区, 峠下牛, 東広島 ホテル, グリーンスカイホテル竹原, モーリス 西条, 新酒仕込み 広島, 安芸の小京都',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hiroshima-saijo-takehara-sake-brewery-bikan-stay/"
   },
   openGraph: {
-    title: '【11・12・1月広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名宿5選',
+    title: '【冬の広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名',
     description: '灘・伏見と並び称される日本三大銘醸地「西条酒蔵通り」が最も熱気を帯びる11〜1月の冬旅特集。赤レンガ煙突と白壁なまこ壁が連なる路地に立ち上る。',
     url: 'https://croud-travel.pages.dev/winter-hiroshima-saijo-takehara-sake-brewery-bikan-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function HiroshimaSaijoTakeharaWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名宿5選",
+        "headline": "【冬の広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名",
         "description": "灘・伏見と並び称される日本三大銘醸地「西条酒蔵通り」が最も熱気を帯びる11〜1月の冬旅特集。赤レンガ煙突と白壁なまこ壁が連なる路地に立ち上る新酒の吟醸香、蔵人の知恵から生まれた日本酒鍋「美酒鍋（びしゅなべ）」、安芸の小京都・竹原町並み保存地区の静寂と普明閣からの冬景色、竹原のブランド和牛「峠下牛」や瀬戸内の冬真鯛。東広島西条・竹原の滞在拠点に最適な厳選ホテル・名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/144995/144995.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function HiroshimaSaijoTakeharaWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬（11・12・1月）の西条酒蔵通りを訪れる最大の魅力と見どころは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月から1月にかけては、西条の酒蔵が一斉に冬の新酒（初しぼり）の仕込みに入る一年で最も活気にあふれる季節です。赤レンガの煙突から蒸米の白い湯気が立ち上り、通り一帯に甘く芳醇な吟醸香が漂います。各酒蔵の軒先には、新酒ができた合図である鮮やかな緑色の「杉玉（酒林）」が掛け替えられ、直売所では出来立ての無濾過生原酒や新酒粕が並びます。白壁となまこ壁、赤瓦の屋根が連なる風情ある酒蔵通りをゆっくり歩きながら、各蔵の仕込み水（名水）を飲み比べるのも冬ならではの贅沢な体験です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "西条名物の「美酒鍋（びしゅなべ）」とはどのような料理ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "美酒鍋は、酒造りの蔵人たちが冬の過酷な寒冷期に賄い料理として考案した西条独特の伝統鍋料理です。調理には水や出汁を一切使わず、たっぷりの日本酒と塩、黒胡椒のみで豚肉、鶏肉、砂肝、白菜、玉ねぎ、長ネギ、椎茸などの具材を鉄鍋で手早く炒め煮にします。アルコール分は強火で完全に蒸発するため、お酒が弱い方やお子様でも安心して召し上がれます。日本酒のアミノ酸と旨味が肉の臭みを消し、素材の甘みを最大限に引き出すため、あっさりしながらも深いコクがあり、冬に体を芯から温めてくれる逸品です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "安芸の小京都・竹原町並み保存地区の冬の見どころと散策の所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "竹原は江戸時代に製塩業や酒造業で栄えた豪商たちの屋敷が立ち並び、国の重要伝統的建造物群保存地区に選定されています。冬の竹原は観光客の喧騒が落ち着き、格子窓（竹原格子）や漆喰の白壁が静寂の中に際立ちます。京都の清水寺を模した舞台造りの「西方寺 普明閣」へ登れば、竹原の町並みと瀬戸内海の穏やかな冬景色を一望できます。頼山陽ゆかりの春風館や旧森川家住宅などの歴史的建造物見学を含め、散策の所要時間は約1時間半〜2時間程度が目安です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "竹原のブランド牛「峠下牛（たおしたぎゅう）」の特徴とおすすめの食べ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "峠下牛は、竹原市郊外の豊かな自然と清流に恵まれた峠下地区の牧場で丹精込めて育てられる広島の銘柄牛です。雌牛のみを長期肥育し、肉質はきめ細やかで上品な甘みのある脂、しっかりとした赤身のコクが際立ちます。地元の日本酒粕を配合した飼料を食べて育つため、肉の風味が芳醇で後味がすっきりしているのが特徴です。冬はステーキやローストビーフのほか、陶板焼きや地酒仕込みのすき焼きで味わうのが格別です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "広島空港や新幹線を利用した、西条・竹原1泊2日の冬の周遊アクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "広島空港は東広島市と竹原市のちょうど中間に位置し、空港から竹原駅へは乗り合いタクシーまたは路線バスで約30分、JR白市駅経由で西条駅へは約35分と抜群の近さです。新幹線利用の場合は東広島駅または広島駅・三原駅が起点となります。1日目に西条の酒蔵通りで新酒の試飲と美酒鍋を楽しみ、西条または竹原に宿泊。2日目に竹原の町並み保存地区を散策後、忠海港から大久野島に渡るか、安芸津の風光明媚な海岸線をドライブして広島空港・新幹線駅へ戻るコースが最も効率的でおすすめです。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -286,13 +245,20 @@ export default function HiroshimaSaijoTakeharaWinterPage() {
               <span>11月・12月・1月冬の酒蔵情緒＆小京都特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">広島・東広島西条＆竹原<br className="hidden sm:inline" /> 西条酒蔵通りの冬新酒仕込みと名物「美酒鍋」！<br className="hidden sm:inline" /> 安芸の小京都・竹原町並み保存地区＆厳選名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-amber-100 leading-relaxed drop-shadow">
               赤レンガ煙突の酒蔵群から立ち上る蒸米の湯気と青い杉玉。吟醸酒発祥の地・西条で味わう熱々の蔵人鍋「美酒鍋」と、江戸の豪商屋敷が静かに息づく安芸の小京都・竹原の町並み。冬の瀬戸内が誇る極上ブランド牛「峠下牛」と銘酒に酔いしれる大人の冬紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-hiroshima-saijo-takehara-sake-brewery-bikan-stay/"} />
+        <ShareButtons title={"【冬の広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名"} url={"https://croud-travel.pages.dev/winter-hiroshima-saijo-takehara-sake-brewery-bikan-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -578,7 +544,17 @@ export default function HiroshimaSaijoTakeharaWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-hiroshima-saijo-takehara-sake-brewery-bikan-stay/"} />
+        <ShareButtons title={"【冬の広島】西条酒蔵通りの冬新酒仕込み＆名物「美酒鍋」！安芸の小京都・竹原町並み保存地区と厳選名"} url={"https://croud-travel.pages.dev/winter-hiroshima-saijo-takehara-sake-brewery-bikan-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hiroshima-saijo-takehara-sake-brewery-bikan-stay" />
 </div>

@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド',
+  title: '中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛',
   description: '10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の冬旅。',
   keywords: ["中山道", "木曽路（妻籠宿", "馬籠宿）冬の街道歩き冬の温泉情緒", "木曽駒高原の美肌温泉", "信州木曽牛", "旅宿クラウドふるさと納税", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド',
+    title: '中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛',
     description: '10月中旬〜11月中旬に中山道の歴史ある宿場町を秋風と冬の温泉情緒が包む木曽路。妻籠宿・馬籠宿・奈良井宿のノスタルジーと、木曽御嶽山を望む天然温泉・信州木曽牛会席をふるさと納税で楽しむ大人の冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kisoji-tsumago-magome-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "木曽・妻籠宿・馬籠宿・奈良井宿の秋（10月〜11月）のベストシーズン・見頃はいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月中旬〜11月中旬の宿場町を彩る冬の温泉情緒と中山道の歴史ロマンが見頃のピークとなります。山々や渓谷のグラデーションとともに、旬を迎える地場食材を存分にお楽しみいただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは寄付後すぐに利用できますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、寄付完了後最短即日〜数日以内に楽天トラベルのマイクーポンに付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊補助が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の木曽・妻籠宿・馬籠宿・奈良井宿旅行における服装や持ち物のポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "10月〜11月の木曽・妻籠宿・馬籠宿・奈良井宿は朝晩の冷え込みが強まります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "木曽・妻籠宿・馬籠宿・奈良井宿の冬の見頃時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年10月中旬〜11月中旬の宿場町を彩る冬の温泉情緒と中山道の歴史ロマンが見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "冬の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の木曽・妻籠宿・馬籠宿・奈良井宿は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">中山道・木曽路（妻籠宿・馬籠宿）冬の街道歩き冬景色と名湯＆木曽駒高原の美肌温泉・信州木曽牛</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             江戸の面影残す妻籠・馬籠の石畳を彩る冬の木々。木曽ヒノキ香る名湯と信州木曽牛の滋味に満たされる旅。
           </p>
@@ -454,7 +436,7 @@ export default function Page() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -471,7 +453,7 @@ export default function Page() {
             </a>
             <a href="/furusato-tax-hida-furukawa-okuhida-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の冬の温泉情緒露天・最高級飛騨牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の冬の温泉情緒露天・極上飛騨牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/furusato-tax-kiso-valley-magome-tsumago-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -516,7 +498,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -569,6 +551,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-kisoji-tsumago-magome-autumn-stay" />
 </div>
   );

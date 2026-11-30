@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛＆北海道冬の三大蟹会席の宿5選',
+  title: '【冬の定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛',
   description: '修験僧・美泉定山がアイヌの人々に導かれ拓いた札幌の奥座敷「定山渓温泉」。11月下旬の初雪から12月の白銀雪景色へと移ろう豊平川渓谷。冷え切った身体の芯から温もる純生の塩化物泉と、道産和牛＆北海道冬の三大蟹（毛ガニ・ズワイ・タラバ）を堪能する名宿ガイド。',
   keywords: '定山渓温泉 宿泊 11月 12月, 定山渓温泉 三大蟹 道産和牛, 札幌 奥座敷 雪見露天風呂, 定山渓第一寶亭留 翠山亭, ぬくもりの宿 ふる川, 定山渓万世閣ホテルミリオーネ, 厨翠山, 北海道 冬 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay/",
   },
   openGraph: {
-    title: '【11・12月定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛＆北海道冬の三大蟹会席の宿5選',
+    title: '【冬の定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛',
     description: '修験僧・美泉定山がアイヌの人々に導かれ拓いた札幌の奥座敷「定山渓温泉」。11月下旬の初雪から12月の白銀雪景色へと移ろう豊平川渓谷。冷え切った身体の芯から温もる純生の塩化物泉と、道産和牛＆北海道冬の三大蟹（毛ガニ・ズワイ・タラバ）を堪能する名宿ガイド。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/875/875.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛＆北海道冬の三大蟹会席の宿5選",
+        alt: "【冬の定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛",
       }
     ],
   },
@@ -54,7 +54,7 @@ const faqList = [
   },
   {
     "q": "北海道の冬の味覚『三大蟹』とは何ですか？旬の時期は？",
-    "a": "北海道を代表する三大蟹とは『毛ガニ』『ズワイガニ』『タラバガニ』を指します。冬のオホーツク海や噴火湾で獲れる毛ガニは、甘みの強い繊細な身と濃厚なカニ味噌が詰まった最高級品。ズワイガニは上品で瑞々しい甘みと長い脚肉が特徴で、カニすきや焼きガニに最適。そしてタラバガニは太く弾力のある豪快な脚肉の食べ応えが魅力です。11月・12月はこれら三大蟹が勢揃いし、定山渓温泉の旅館で贅沢な食べ比べを楽しむことができます。"
+    "a": "北海道を代表する三大蟹とは『毛ガニ』『ズワイガニ』『タラバガニ』を指します。冬のオホーツク海や噴火湾で獲れる毛ガニは、甘みの強い繊細な身と濃厚なカニ味噌が詰まった極上品。ズワイガニは上品で瑞々しい甘みと長い脚肉が特徴で、カニすきや焼きガニに最適。そしてタラバガニは太く弾力のある豪快な脚肉の食べ応えが魅力です。11月・12月はこれら三大蟹が勢揃いし、定山渓温泉の旅館で贅沢な食べ比べを楽しむことができます。"
   }
 ];
 
@@ -65,7 +65,7 @@ export default function JozankeiWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay#article",
-        "headline": "【11・12月定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛＆北海道冬の三大蟹会席の宿5選",
+        "headline": "【冬の定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛",
         "description": "修験僧・美泉定山がアイヌの人々に導かれ拓いた札幌の奥座敷「定山渓温泉」。11月下旬の初雪から12月の白銀雪景色へと移ろう豊平川渓谷。冷え切った身体の芯から温もる純生の塩化物泉と、道産和牛＆北海道冬の三大蟹（毛ガニ・ズワイ・タラバ）を堪能する名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/875/875.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function JozankeiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "定山渓温泉の11月・12月の雪の量や気温は？服装の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "定山渓温泉は山間に位置するため、札幌市街地よりも気温が2〜3℃低くなります。例年11月上旬から中旬に初雪が観測され、11月下旬からは本格的な雪景色となります。12月に入ると完全な根雪（冬の間溶けずに残る雪）となり、平均気温は氷点下（最高でも0℃〜2℃、夜間はマイナス5℃以下）に達します。観光の際は、厚手のダウンコートや防風インナー、手袋、マフラーに加え、雪道や凍結路面で滑らないスノーブーツや防滑ソールの靴が必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "札幌駅や新千歳空港からの直行アクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR札幌駅バスターミナル（または駅前乗り場）から定山渓温泉直行バス「かっぱライナー号」（じょうてつバス）が毎日運行しており、約60分で到着します（予約制）。また普通路線バス「定山渓線」も約15分間隔で運行しています。新千歳空港からも定山渓温泉行きの直行バス「湯ったりライナー号」が運行しており、乗り換えなしで約100分で到着するため大変便利です。レンタカーの場合は冬期スタッドレスタイヤが標準装備されていますが、雪道運転に慣れていない方は直行バスの利用を強くおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "定山渓温泉の泉質『ナトリウム塩化物泉』の効能とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "定山渓温泉の主たる泉質は『ナトリウム―塩化物泉』です。無色透明でわずかに塩分を含んでおり、入浴すると塩分が肌の表面に薄い皮膜を形成します。この皮膜が汗の蒸発を防ぎ、保温・保湿効果を高めるため、湯上がり後も湯冷めしにくく『熱の湯』とも呼ばれます。神経痛や冷え性の改善、疲労回復に優れた効能があり、極寒の北海道の冬に最もふさわしい名湯です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "北海道の冬の味覚『三大蟹』とは何ですか？旬の時期は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "北海道を代表する三大蟹とは『毛ガニ』『ズワイガニ』『タラバガニ』を指します。冬のオホーツク海や噴火湾で獲れる毛ガニは、甘みの強い繊細な身と濃厚なカニ味噌が詰まった最高級品。ズワイガニは上品で瑞々しい甘みと長い脚肉が特徴で、カニすきや焼きガニに最適。そしてタラバガニは太く弾力のある豪快な脚肉の食べ応えが魅力です。11月・12月はこれら三大蟹が勢揃いし、定山渓温泉の旅館で贅沢な食べ比べを楽しむことができます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay#hotels",
         "itemListElement": [
@@ -288,6 +250,13 @@ export default function JozankeiWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月定山渓温泉の雪渓谷美と名湯】<br className="hidden sm:inline" />
             札幌の奥座敷・ナトリウム塩化物泉と道産和牛＆北海道冬の三大蟹会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             札幌駅からバスでわずか60分。支笏洞爺国立公園の白銀の原生林と豊平川の深い渓谷に佇む「定山渓温泉」。芯から温まるナトリウム塩化物泉の雪見露天風呂と、冬に旬を迎える極上毛ガニ・ズワイ・タラバの三大蟹、そしてとろける道産和牛を味わい尽くす至福の北国ステイ。
           </p>
@@ -298,7 +267,7 @@ export default function JozankeiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛＆北海道冬の三大蟹会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay/"} />
+        <ShareButtons title={"【冬の定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛"} url={"https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -684,7 +653,7 @@ export default function JozankeiWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-sky-200 transition">花巻温泉郷 白銀雪見露天と前沢牛＆白金豚の宿</h3>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-sky-900/80 hover:bg-sky-900 p-4 rounded-2xl transition border border-sky-800/50 block group"
             >
               <span className="text-xs text-sky-300 font-semibold block mb-1">山形・銀山</span>
@@ -699,7 +668,17 @@ export default function JozankeiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛＆北海道冬の三大蟹会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay/"} />
+        <ShareButtons title={"【冬の定山渓温泉の雪渓谷美と名湯】札幌の奥座敷・ナトリウム塩化物泉と道産和牛"} url={"https://croud-travel.pages.dev/winter-hokkaido-jozankei-onsen-snow-keikoku-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-jozankei-onsen-snow-keikoku-stay" />
 </div>

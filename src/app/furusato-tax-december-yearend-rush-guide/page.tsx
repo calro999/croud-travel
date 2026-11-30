@@ -38,50 +38,10 @@ export default function FurusatoDecemberYearendRushGuidePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "12月31日の何時何分までに寄付すれば今年分の控除に間に合いますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "12月31日 23:59までにクレジットカードやキャッシュレス決済等の決済手続きが完了している必要があります。大晦日の23時台はアクセス集中により決済サーバーが重くなる可能性があるため、23時00分頃までの完了を強く推奨します。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "銀行振込やコンビニ払いは12月31日でも間に合いますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "間に合わない可能性が高いです。銀行振込やコンビニ決済は「自治体側の入金確認日」が受領日となるため、多くの自治体で12月中旬〜下旬に受付が締め切られます。大晦日の駆け込みでは、必ず即時決済されるクレジットカードを利用してください。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "ワンストップ特例申請の提出期限（1月10日）に遅れたらどうなりますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "翌年1月10日の必着期限に遅れた場合でも、寄付自体が無効になるわけではありません。2月16日〜3月15日の期間中に税務署へ「確定申告」を行えば、問題なく所得税の還付と住民税の控除を受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "年末に急いで宿泊クーポンを寄付した場合、いつまでに旅行すればいいですか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "楽天トラベルのふるさと納税クーポンは、利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に駆け込みで寄付したクーポンは、来年のゴールデンウィーク・夏休み・年末年始や、再来年の旅行まで長期間じっくり利用できます。"
-        }
-      }
-    ]
-  };
-
+  
   return (
     <article className="max-w-5xl mx-auto px-4 py-8 text-slate-800 leading-relaxed font-sans space-y-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
       {/* パンくずリスト */}
       <nav aria-label="Breadcrumb" className="text-xs text-slate-500 flex items-center gap-2">
         <Link href="/" className="hover:text-amber-700 transition underline underline-offset-2">ホーム</Link>
@@ -100,6 +60,13 @@ export default function FurusatoDecemberYearendRushGuidePage() {
         <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
           【ふるさと納税12月駆け込み完全ガイド】31日23:59締切・失敗しない宿泊クーポン攻略
         </h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-sm md:text-base text-slate-600 leading-relaxed">
           12月のふるさと納税は年間の3〜5倍の寄付が集中する最大のピークです。支払方法別の決済締切、大晦日23時台のアクセス集中トラブル、翌年1月10日必着のワンストップ特例申請、そして「枠が余ったけれど何を選べばいいか分からない」を解決する楽天トラベル宿泊クーポンの活用法まで、失敗を防ぐ全ノウハウを凝縮しました。
         </p>
@@ -392,7 +359,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
 
         {/* 2. 残り枠の金額帯別おすすめ使い道 */}
 
-          {/* 残り枠3万・5万円ガイドへの相互リンク */}
+          ,{/* 残り枠3万・5万円ガイドへの相互リンク */}
           <div className="p-4 rounded-2xl bg-teal-50 border border-teal-200 my-4 text-xs">
             <span className="font-bold text-teal-900 block mb-1">💡 残り枠の消化に迷ったら：</span>
             <Link href="/furusato-tax-remaining-allowance-30000-50000-guide/" className="text-teal-800 hover:text-teal-950 font-bold underline">

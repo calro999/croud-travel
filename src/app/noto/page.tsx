@@ -25,7 +25,7 @@ interface Post {
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.dev";
 
 export const metadata: Metadata = {
-  title: "能登旅行 完全計画ガイド：1泊2日・2泊3日モデルコース＆和倉温泉・白米千枚田・能登島・能登丼・絶景宿おすすめ",
+  title: "能登旅行 完全計画ガイド：1泊2日・2泊3日モデルコース＆和倉温泉・白米千枚田・能登島・能登丼",
   description:
     "能登旅行の計画をステップバイステップで完全サポート！世界農業遺産・能登の里山里海の魅力、1泊2日/2泊3日ドライブ＆モデルコース、車なしアクセス、和倉温泉・白米千枚田（所要時間・ライトアップあぜの万灯）・のとじま水族館・輪島朝市・見附島、能登丼＆能登牡蠣・能登牛グルメから楽天トラベル予約可能な温泉宿まで網羅。",
   keywords: ["能登旅行", "完全計画ガイド", "1泊2日", "2泊3日モデルコース", "和倉温泉", "白米千枚田", "能登島"],
@@ -95,7 +95,7 @@ export default function NotoGuidePage() {
       a: "和倉温泉は開湯1200年の歴史を誇る開の湯・海の温泉です。日本一の老舗旅館「加賀屋」をはじめ、全室オーシャンビューの露天風呂付き客室を備えた高級旅館や、源泉掛け流しの大浴場がある和モダン温泉宿が集まっており、カップルデートや結婚記念日旅行に最高のロケーションです。"
     },
     {
-      q: "能登で絶対に食べたい名物グルメ「能登丼」や海の幸・お土産は？",
+      q: "能登でぜひ食べたい名物グルメ「能登丼」や海の幸・お土産は？",
       a: "能登半島の名物「能登丼」は、能登産の米・水・海の幸（寒ブリ、加能ガニ、サザエ）や能登牛を贅沢に盛り付け、特製の輪島塗箸がお土産として持ち帰れる人気の逸品です。また冬の「能登牡蠣の炭火焼き」や「揚浜式塩田」の天然塩、能登の地酒も大人気です。"
     },
     {
@@ -104,16 +104,7 @@ export default function NotoGuidePage() {
     }
   ];
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqList.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
-
+  
 
   const jsonLdArticle = {
     "@context": "https://schema.org",
@@ -133,8 +124,6 @@ export default function NotoGuidePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
       <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center gap-2">
         <Link href="/" className="hover:text-teal-800 transition">ホーム</Link>
         <span>/</span>
@@ -157,6 +146,13 @@ export default function NotoGuidePage() {
         </div>
 
         <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight text-white">「能登旅行 完全計画ガイド」<br /> <span className="bg-gradient-to-r from-amber-200 via-amber-300 to-teal-100 bg-clip-text text-transparent"> モデルコース・和倉温泉・白米千枚田・能登丼・宿選びから予約まで </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
         <p className="text-emerald-100/90 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
           日本海に突き出た美しい能登半島。「能登には何がある？」「白米千枚田の所要時間は？」「和倉温泉のおすすめ宿は？」「車なしでも楽しめる？」といった疑問をすべて解決。能登旅行の計画を7つのステップでスムーズにサポートします。
@@ -194,7 +190,7 @@ export default function NotoGuidePage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"能登旅行 完全計画ガイド：1泊2日・2泊3日モデルコース＆和倉温泉・白米千枚田・能登島・能登丼・絶景宿おすすめ"} url={"https://croud-travel.pages.dev/noto/"} />
+        <ShareButtons title={"能登旅行 完全計画ガイド：1泊2日・2泊3日モデルコース＆和倉温泉・白米千枚田・能登島・能登丼"} url={"https://croud-travel.pages.dev/noto/"} />
       </div>
 
       <section id="step1" className="scroll-mt-24 bg-white border border-emerald-950/10 rounded-3xl p-6 md:p-10 shadow-sm space-y-6">
@@ -541,7 +537,17 @@ export default function NotoGuidePage() {
       </section>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"能登旅行 完全計画ガイド：1泊2日・2泊3日モデルコース＆和倉温泉・白米千枚田・能登島・能登丼・絶景宿おすすめ"} url={"https://croud-travel.pages.dev/noto/"} />
+        <ShareButtons title={"能登旅行 完全計画ガイド：1泊2日・2泊3日モデルコース＆和倉温泉・白米千枚田・能登島・能登丼"} url={"https://croud-travel.pages.dev/noto/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="noto" />
 </div>

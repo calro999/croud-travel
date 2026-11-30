@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛・名物ほうとうを味わう名宿5選',
-  description: '11月から12月にかけて、山梨県南部・富士川の支流である下部川沿いに湯けむりを上げる「下部温泉」は、静謐な初冬の空気に包まれます。',
+  title: '【冬の山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛',
+  description: '11月から12月にかけて、山梨県南部・富士川の支流である下部川沿いに湯けむりを上げる「下部温泉」は、静謐な初冬の空気に包まれます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '下部温泉 旅館, 身延山久遠寺 宿泊, 下部ホテル, ホテル守田, 宿坊 山本坊, 元湯 橋本屋, 大黒屋, 武田信玄 隠し湯, ぬる湯治, 甲州牛, ほうとう, 11月 12月 山梨温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛・名物ほうとうを味わう名宿5選',
-    description: '11月から12月にかけて、山梨県南部・富士川の支流である下部川沿いに湯けむりを上げる「下部温泉」は、静謐な初冬の空気に包まれます。',
+    title: '【冬の山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛',
+    description: '11月から12月にかけて、山梨県南部・富士川の支流である下部川沿いに湯けむりを上げる「下部温泉」は、静謐な初冬の空気に包まれます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -153,7 +153,7 @@ export default function WinterYamanashiShimobePage() {
     "a": "身延山久遠寺は日蓮宗の総本山で、下部温泉から車で約15〜20分、または路線バスでアクセスできます。国の登録有形文化財である巨大な「三門」から本堂へ続く287段の石段「菩提梯（ぼだいてい）」は圧巻で、登り切ると悟りの境地に達すると言われます（足腰に不安のある方は無料の斜行エレベーターも利用可能）。本堂の天井に描かれた加山又造画伯の「黒龍」や五重塔は見逃せません。さらに身延山ロープウェイで登る山頂（標高1,153m）の奥之院思親閣からは、初冬の澄み渡る空気の中に富士山の雄大な白銀の姿を一望できます。参拝の所要時間は門前から山頂まで含めて約2〜3時間が目安です。"
   },
   {
-    "q": "11月・12月の下部温泉で絶対に味わうべき山梨の名物グルメは何ですか？",
+    "q": "11月・12月の下部温泉でぜひ味わうべき山梨の名物グルメは何ですか？",
     "a": "初冬の山梨で主役となるのは、何と言っても熱々の「名物ほうとう」です。平打ちの幅広うどんを、カボチャや大根、白菜、キノコなどの冬根菜とともに特製合わせ味噌で煮込んだ郷土鍋は、冷えた身体に染み渡る極上の美味しさです。また、きめ細やかなサシと芳醇な風味が自慢の銘柄牛「甲州牛」や、ワインの搾りかすを飼料に育った「甲州ワインビーフ」のステーキ・すき焼きも絶品。身延町名物の大豆の旨味が凝縮された「身延湯葉（ゆば）」の刺身や豆乳鍋、冬に熟成が進む甲州ワインとのペアリングも格別です。"
   },
   {
@@ -174,7 +174,7 @@ export default function WinterYamanashiShimobePage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛・名物ほうとうを味わう名宿5選",
+        'headline': "【冬の山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛",
         'description': "11月から12月にかけて、山梨県南部・富士川の支流である下部川沿いに湯けむりを上げる「下部温泉」は、静謐な初冬の空気に包まれます。戦国武将・武田信玄公が川中島の合戦で負った刀傷を癒やしたと伝わる名湯で、古くから湯治場として栄えてきました。最大の特徴は、体温に近い約30度のぬる湯源泉と、適度に温かい高温泉を交互に行き来する「ぬる湯治（交代浴）」。副交感神経を優位にし、身体の芯から疲労と凝りを解き放ちます。近隣には日蓮宗総本山「身延山久遠寺」が鎮座し、初冬の澄み渡る空気の中で厳かな参拝と白銀の富士山遠望が叶います。夕食には山梨の豊かな自然が育んだきめ細やかな霜降り「甲州牛」や「甲州ワインビーフ」の溶岩焼き、手打ちの平打ち麺を根菜と特製味噌で煮込んだ熱々の「名物ほうとう」、手作り身延湯葉など冬の身体を芯から温める逸品揃い。初冬の山梨で心身を解きほぐす厳選名宿5選を詳しく紹介します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay/',
@@ -253,6 +253,13 @@ export default function WinterYamanashiShimobePage() {
             <span className="block text-amber-300 text-lg sm:text-2xl mt-3 font-normal">
               初冬富士山の絶景・自噴源泉の交互浴と極上甲州牛・名物ほうとうを味わう名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、山梨県南部・富士川の支流である下部川沿いに湯けむりを上げる「下部温泉」は、静謐な初冬の空気に包まれます。戦国武将・武田信玄公が川中島の合戦で負った刀傷を癒やしたと伝わる名湯で、古くから湯治場として栄えてきました。最大の特徴は、体温に近い約30度のぬる湯源泉と、適度に温かい高温泉を交互に行き来する「ぬる湯治（交代浴）」。副交感神経を優位にし、身体の芯から疲労と凝りを解き放ちます。近隣には日蓮宗総本山「身延山久遠寺」が鎮座し、初冬の澄み渡る空気の中で厳かな参拝と白銀の富士山遠望が叶います。夕食には山梨の豊かな自然が育んだきめ細やかな霜降り「甲州牛」や「甲州ワインビーフ」の溶岩焼き、手打ちの平打ち麺を根菜と特製味噌で煮込んだ熱々の「名物ほうとう」、手作り身延湯葉など冬の身体を芯から温める逸品揃い。初冬の山梨で心身を解きほぐす厳選名宿5選を詳しく紹介します。
@@ -275,7 +282,7 @@ export default function WinterYamanashiShimobePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛・名物ほうとうを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay/"} />
+        <ShareButtons title={"【冬の山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛"} url={"https://croud-travel.pages.dev/winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -545,7 +552,17 @@ export default function WinterYamanashiShimobePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛・名物ほうとうを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay/"} />
+        <ShareButtons title={"【冬の山梨・下部温泉＆身延】武田信玄公の隠し湯とぬる湯治・初冬富士山と甲州牛"} url={"https://croud-travel.pages.dev/winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamanashi-shimobe-onsen-minobu-koshu-beef-stay" />
 </div>

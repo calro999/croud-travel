@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉',
+  title: '日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税',
   description: '海のない信州へと命の塩と海産物を運んだ険しくも美しい祈りと生活の道「日本三大塩の道」（新潟糸魚川〜長野松本・千国街道、愛知岡崎〜長野塩尻・三州街道、静岡相良〜長野茅野・秋葉街道）。石畳や杉木立の古道トレッキング、名湯白馬温泉や昼神温泉、炉端会席。',
   keywords: ["日本三大塩の道", "山の幸美食宿×ふるさと納税", "2026年最新", "千国", "三州", "秋葉", "温泉宿"],
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-ancient-salt-trails-heritage-stay/' },
   openGraph: {
-    title: '【12/31締切】日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉',
-    description: '海のない信州へと命の塩と海産物を運んだ険しくも美しい祈りと生活の道「日本三大塩の道」（新潟糸魚川〜長野松本・千国街道、愛知岡崎〜長野塩尻・三州街道、静岡相良〜長野茅野・秋葉街道）。石畳や杉木立の古道トレッキング、名湯白馬温泉や昼神温泉、炉端会席。楽天ふるさと納税トラベルクーポンで実質2,000円負担で巡る歴史ロマン宿泊ガイド。',
+    title: '日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税',
+    description: '海のない信州へと命の塩と海産物を運んだ険しくも美しい祈りと生活の道「日本三大塩の道」（新潟糸魚川〜長野松本・千国街道、愛知岡崎〜長野塩尻・三州街道、静岡相良〜長野茅野・秋葉街道）。石畳や杉木立の古道トレッキング、名湯白馬温泉や昼神温泉、炉端会席。楽天ふるさと納税トラベルクーポンで実質2,000円負担…',
     url: baseUrl + '/furusato-tax-three-great-ancient-salt-trails-heritage-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoRound64ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「白馬姫川温泉 白馬ハイランドホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「白馬姫川温泉 白馬ハイランドホテル」へは、ＪＲ白馬駅より徒歩２０分（無料送迎あり）／長野自動車道安曇野ＩＣより６０分／上信越自動車道長野ＩＣより６０分。最寄りの白馬駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「白馬姫川温泉 白馬ハイランドホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「白馬姫川温泉 白馬ハイランドホテル」は『地消地産！こだわり料理＆白馬唯一、白馬三山を一望できる２つの露天風呂で心も体もポカポカに。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「白馬姫川温泉 白馬ハイランドホテル」と「昼神温泉 湯多利の里 伊那華」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「白馬姫川温泉 白馬ハイランドホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「白馬姫川温泉 白馬ハイランドホテル」へは、ＪＲ白馬駅より徒歩２０分（無料送迎あり）／長野自動車道安曇野ＩＣより６０分／上信越自動車道長野ＩＣより６０分。最寄りの白馬駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「白馬姫川温泉 白馬ハイランドホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「白馬姫川温泉 白馬ハイランドホテル」は『地消地産！ こだわり料理＆白馬唯一、白馬三山を一望できる２つの露天風呂で心も体もポカポカに。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「白馬姫川温泉 白馬ハイランドホテル」と「昼神温泉 湯多利の里 伊那華」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoRound64ArticlePage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             日本三大塩の道・歴史古道と名湯ステイ特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             山国・信州に暮らす人々にとって、塩は生命を維持するために何としても手に入れなければならない最も尊い宝でした。日本海や太平洋の塩田で焚かれた塩を、歩荷（ぼっか）や牛馬の背に揺られて険しい峠を越えて運んだ歴史古道、それが「塩の道」です。「敵に塩を送る」の故事でも名高い日本海糸魚川から北アルプス山麓を縫って松本へと至る千国街道（ちくにかいどう）。三河湾の塩を信州伊那谷へと運び中馬（ちゅうま）が行き交った三州街道（足助街道）。そして遠州灘の塩とともに火防の神・秋葉神社への信仰者が踏み固めた秋葉街道。杉木立の石畳、今も残る常夜灯や道祖神、そして峠の茶屋跡。自らの足で古道を歩き、先人たちの過酷な歩みに思いを馳せた後は、沿線に湧き出る美肌の名湯に浸かり、日本海の海の幸と信州の山の幸が出会う郷土料理を味わうひととき。楽天ふるさと納税トラベルクーポンを活用して、深い歴史ロマンと大自然に抱かれる心豊かな古道温泉旅へ出かけましょう。
           </p>
@@ -211,7 +218,7 @@ export default function FurusatoRound64ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -515,7 +522,7 @@ export default function FurusatoRound64ArticlePage() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/autumn-budget-aomori-hachinohe-tanesashi-senbeijiru-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">八戸：種差海岸の秋風散策と八戸せんべい汁！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
@@ -563,6 +570,16 @@ export default function FurusatoRound64ArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿×ふるさと納税厳選ガイド千国・三州・秋葉"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-ancient-salt-trails-heritage-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-ancient-salt-trails-heritage-stay" />
 </div>

@@ -50,6 +50,13 @@ export default function AutumnBudgetHotelsPage() {
             <span>秋の脂の乗った極上戻り鰹＆ひろめ市場の屋台グルメ</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">「高知駅前」秋の戻り鰹塩たたき＆ひろめ市場！<br className="hidden sm:inline" />3,000円台〜泊まれる格安・高コスパ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-amber-100/90 max-w-2xl mx-auto leading-relaxed">
             秋に太平洋を南下する「戻り鰹」は、トロのように脂がのって濃厚な旨味が別格！豪快な藁焼きの炎で炙り、粗塩とニンニクスライスで食べる本場の塩たたき。屋台村「ひろめ市場」で土佐の地酒や屋台餃子を楽しみ、高知駅周辺で3,000円台〜泊まれる優良格安ホテルを厳選。
           </p>
@@ -564,7 +571,17 @@ export default function AutumnBudgetHotelsPage() {
         <ShareButtons title={"高知駅前：秋の戻り鰹塩たたき＆ひろめ市場！3,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-kochi-station-katsuo-hirome-market-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-kochi-station-katsuo-hirome-market-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 高知駅前：秋の戻り鰹塩たたき＆ひろめ市場の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-kochi-station-katsuo-hirome-market-hotels-stay" />
         </div>
 
       </main>

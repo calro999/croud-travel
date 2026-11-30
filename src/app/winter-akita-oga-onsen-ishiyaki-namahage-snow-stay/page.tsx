@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天＆海水の温まり湯の宿5選',
+  title: '【冬の秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天',
   description: '11月から12月にかけて日本海に突き出た秋田県・男鹿半島は、初冬の雷鳴とともに大群で沿岸に押し寄せる秋田の県魚「ハタハタ（雷魚）」の漁獲シー。',
   keywords: '男鹿温泉 宿泊, 男鹿温泉郷 11月 12月, 別邸つばき 男鹿, 元湯雄山閣, セイコーグランドホテル 男鹿, 男鹿観光ホテル, 男鹿ホテル, ハタハタ 温泉 宿, 石焼き鍋 男鹿, なまはげ 宿泊',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/"
   },
   openGraph: {
-    title: '【11・12月秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天＆海水の温まり湯の宿5選',
+    title: '【冬の秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天',
     description: '11月から12月にかけて日本海に突き出た秋田県・男鹿半島は、初冬の雷鳴とともに大群で沿岸に押し寄せる秋田の県魚「ハタハタ（雷魚）」の漁獲シー。',
     url: 'https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 const faqList = [
   {
     "q": "男鹿温泉郷の11月・12月の気候や気温、積雪状況はどうですか？",
-    "a": "日本海に突き出た男鹿半島は、海洋性気候の影響を受けつつも、11月下旬になるとシベリア高気圧からの強烈な寒気が流れ込み、初冬の厳しい寒風が吹き荒れます。11月上旬から中旬の最高気温は10〜14℃、最低気温は4〜7℃前後ですが、海からの強風により体感温度は氷点下近くまで下がります。11月下旬には「ブリ起こし」「ハタハタ荒れ」と呼ばれる激しい雷雨とともに初雪が降り、12月に入ると最高気温が3〜6℃、朝晩は氷点下（-1〜-3℃）となり、平野部でも20〜40cm程度の積雪が見られます。お出かけの際は、風を通さない完全防風・防水の厚手ダウンコート、保温インナー、マフラー、手袋、滑り止め付きスノーブーツが絶対に不可欠です。"
+    "a": "日本海に突き出た男鹿半島は、海洋性気候の影響を受けつつも、11月下旬になるとシベリア高気圧からの強烈な寒気が流れ込み、初冬の厳しい寒風が吹き荒れます。11月上旬から中旬の最高気温は10〜14℃、最低気温は4〜7℃前後ですが、海からの強風により体感温度は氷点下近くまで下がります。11月下旬には「ブリ起こし」「ハタハタ荒れ」と呼ばれる激しい雷雨とともに初雪が降り、12月に入ると最高気温が3〜6℃、朝晩は氷点下（-1〜-3℃）となり、平野部でも20〜40cm程度の積雪が見られます。お出かけの際は、風を通さない完全防風・防水の厚手ダウンコート、保温インナー、マフラー、手袋、滑り止め付きスノーブーツがぜひ不可欠です。"
   },
   {
     "q": "秋田の県魚「ハタハタ（雷魚・鰰）」の旬と男鹿での漁獲時期は？",
@@ -68,7 +68,7 @@ export default function OgaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/"
         },
-        "headline": "【11・12月秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天＆海水の温まり湯の宿5選",
+        "headline": "【冬の秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天",
         "description": "11月から12月にかけて日本海に突き出た秋田県・男鹿半島は、初冬の雷鳴とともに大群で沿岸に押し寄せる秋田の県魚「ハタハタ（雷魚）」の漁獲シーズンを迎え、半島全体が冬の到来の歓喜に包まれます。千度近くまで真っ赤に熱した地元の溶岩石（男鹿石）を木樽の出汁に一気に投入して瞬間沸騰させる男鹿の伝統漁師料理「名物・石焼き鍋」は、魚の旨味を閉じ込めた大迫力の郷土グルメ。さらに大晦日の伝統行事「なまはげ」の神秘的な文化に触れ、海水に近い高濃度の塩分を含み湯冷め知らずの「男鹿温泉（塩化物泉）」の雪見露天風呂に浸かる、初冬の男鹿半島厳選宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/20504/20504.jpg",
         "datePublished": "2026-10-25T07:00:00+09:00",
@@ -110,54 +110,7 @@ export default function OgaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "男鹿温泉郷の11月・12月の気候や気温、積雪状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日本海に突き出た男鹿半島は、海洋性気候の影響を受けつつも、11月下旬になるとシベリア高気圧からの強烈な寒気が流れ込み、初冬の厳しい寒風が吹き荒れます。11月上旬から中旬の最高気温は10〜14℃、最低気温は4〜7℃前後ですが、海からの強風により体感温度は氷点下近くまで下がります。11月下旬には「ブリ起こし」「ハタハタ荒れ」と呼ばれる激しい雷雨とともに初雪が降り、12月に入ると最高気温が3〜6℃、朝晩は氷点下（-1〜-3℃）となり、平野部でも20〜40cm程度の積雪が見られます。お出かけの際は、風を通さない完全防風・防水の厚手ダウンコート、保温インナー、マフラー、手袋、滑り止め付きスノーブーツが絶対に不可欠です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "秋田の県魚「ハタハタ（雷魚・鰰）」の旬と男鹿での漁獲時期は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "ハタハタはウロコがなく白身で淡白な旨味を持つ秋田のソウルフードで、初冬の雷が鳴る荒れた海に大群で産卵のため沿岸に押し寄せることから「雷魚（カミナリウオ）」とも呼ばれます。男鹿半島沿岸での接岸・漁期は例年「11月下旬から12月中旬」のわずか数週間。この時期に獲れるメスのハタハタは、お腹いっぱいに「ブリコ」と呼ばれる粘り気と強い弾力を持った卵を抱えており、噛むとプチプチと心地よい音が弾けます。新鮮なハタハタの塩焼き、味噌田楽、魚醤「しょっつる」を使った鍋料理、伝統の保存食「ハタハタ寿司」など、初冬の男鹿でしか味わえない究極の味覚です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "男鹿名物「石焼き料理（石焼き鍋）」とはどんな料理ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "男鹿の石焼き料理は、かつて男鹿の漁師が磯で獲れたての魚や海藻を木桶に入れ、焚き火で真っ赤に熱した地元の溶岩石（男鹿石・安山岩）を投げ入れて一瞬で沸騰させて作った豪快な漁師飯がルーツです。男鹿石は非常に硬質で、800〜1000度まで加熱しても割れない特性を持ちます。木桶に出汁と真鯛、ハタハタ、ネギなどを入れ、熱々の石を投入すると「ジュワァッ！」という爆発的な轟音と激しい湯気が立ち上り、一気にスープが沸騰します。瞬間的に熱を通すことで魚の旨味と甘みが身の中に閉じ込められ、身は驚くほどふっくら、スープは濃厚で滋味深く仕上がります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "男鹿温泉の泉質の特徴と「海水の温まり湯」と言われる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "男鹿温泉郷の泉質は「ナトリウム-塩化物温泉（高張性中性高温泉）」。地下深くの地層に閉じ込められた太古の海水が地熱で温められて湧き出していると考えられており、海水の塩分濃度に非常に近い成分構成を持っています。塩分（食塩）は皮膚に付着して汗の蒸発を防ぐ天然のコーティング膜を作るため、湯上がり後も体温が逃げず、ポカポカとした温もりが長時間持続する「熱の湯・温まりの湯」として知られます。寒風吹きすさぶ北東北の初冬においても湯冷め知らずで、リウマチ、神経痛、冷え性、切り傷の治癒や乾燥肌の保湿に絶大な効能を発揮します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "秋田空港・秋田駅からのアクセス方法と冬道運転の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鉄道を利用する場合、秋田駅からJR男鹿線（愛称：男鹿なまはげライン）で約55分の「羽立駅」または終点「男鹿駅」へ。そこから予約制の男鹿半島定期観光タクシー「なまはげシャトル」や路線バスを利用して約20分で男鹿温泉郷へ到着します。秋田空港からはレンタカーまたは秋田駅経由のリムジンバスを利用します。車の場合は秋田自動車道・昭和男鹿半島ICより国道101号経由で約40分ですが、11月下旬以降は日本海沿岸の強風による地吹雪や路面凍結（ブラックアイスバーン）、積雪が発生します。冬用スタッドレスタイヤの装着は絶対条件であり、視界不良時の減速運転を徹底してください。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function OgaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月秋田・男鹿温泉郷】<br className="hidden sm:inline" />
             初冬名物ハタハタと豪快石焼き鍋・なまはげ伝承＆雪見露天の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             初冬の雷鳴とともに押し寄せる秋田の県魚「ハタハタ」と、千度の溶岩石で瞬間沸騰させる豪快「石焼き鍋」。なまはげの魂が息づく半島で、海水の温まり湯と荒波雪見露天を満喫する男鹿旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天＆海水の温まり湯の宿5選"} url={"https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/"} />
+        <ShareButtons title={"【冬の秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天"} url={"https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -573,7 +533,7 @@ export default function OgaOnsenWinterFeature() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-red-300 font-semibold block mb-1">秋田・乳頭温泉郷</span>
@@ -616,7 +576,17 @@ export default function OgaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天＆海水の温まり湯の宿5選"} url={"https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/"} />
+        <ShareButtons title={"【冬の秋田・男鹿温泉郷の初冬名物ハタハタと豪快石焼き鍋】なまはげ伝承の里・日本海荒波雪見露天"} url={"https://croud-travel.pages.dev/winter-akita-oga-onsen-ishiyaki-namahage-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-akita-oga-onsen-ishiyaki-namahage-snow-stay" />
 </div>

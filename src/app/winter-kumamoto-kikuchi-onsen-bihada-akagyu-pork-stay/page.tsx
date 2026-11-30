@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ＆名水ポークを堪能する名宿5選',
-  description: '11月中旬から12月の初冬、阿蘇外輪山の北西麓に広がる熊本県菊池市は、澄み渡る初冬の青空と阿蘇の山並みが美しいコントラストを描き。',
+  title: '【冬の肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ',
+  description: '11月中旬から12月の初冬、阿蘇外輪山の北西麓に広がる熊本県菊池市は、澄み渡る初冬の青空と阿蘇の山並みが美しいコントラストを描き。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '菊池温泉 宿泊, 日本の名湯百選 化粧の湯, 熊本あか牛 ステーキ 宿, 菊池渓谷 初冬 散策, 菊池 笹乃家, 清流荘 菊池, 菊池名水ポーク, 11月 12月 熊本温泉旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kumamoto-kikuchi-onsen-bihada-akagyu-pork-stay/"
   },
   openGraph: {
-    title: '【11・12月肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ＆名水ポークを堪能する名宿5選',
-    description: '11月中旬から12月の初冬、阿蘇外輪山の北西麓に広がる熊本県菊池市は、澄み渡る初冬の青空と阿蘇の山並みが美しいコントラストを描き。',
+    title: '【冬の肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ',
+    description: '11月中旬から12月の初冬、阿蘇外輪山の北西麓に広がる熊本県菊池市は、澄み渡る初冬の青空と阿蘇の山並みが美しいコントラストを描き。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kumamoto-kikuchi-onsen-bihada-akagyu-pork-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -52,7 +52,7 @@ export default function KumamotoKikuchiValleyWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ＆名水ポークを堪能する名宿5選",
+        "headline": "【冬の肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ",
         "description": "11月中旬から12月の初冬、阿蘇外輪山の北西麓に広がる熊本県菊池市は、澄み渡る初冬の青空と阿蘇の山並みが美しいコントラストを描き、名水百選に輝く菊池川の清流が静かに輝く季節を迎えます。昭和29年、白龍が天に昇る神託によって開かれたと伝わる「菊池温泉（きくちおんせん）」は、「日本の名湯百選」と「日本の名水百選」にダブルで選ばれた九州屈指の美肌の湯処。泉質は無色透明のアルカリ性単純温泉で、お湯に触れた瞬間に誰もが驚くほど、美容液のようにトロリとした極上の肌ざわりを誇り、古くから「化粧の湯」「美肌の湯」として親しまれてきました。湧出量は毎分莫大で、温泉街のほとんどの宿が100%源泉かけ流しを実現しています。初冬の朝、凛とした清涼な空気に包まれる「菊池渓谷」では、エメラルドグリーンの淵や落葉を踏みしめる静かな散策が楽しめます。夕食には、阿蘇の広大な草原で育ったヘルシーで濃厚な旨味のブランド牛「熊本あか牛」のステーキや陶板焼き、名水で育まれたジューシーな「菊池銘柄豚（りんどうポーク等）」のしゃぶしゃぶ、冬の極甘「熊本いちご・ゆうべに」、名物極上馬刺しが贅沢に並びます。心と肌をとろとろに解きほぐす初冬の肥後温泉紀行を叶える厳選5宿を徹底ガイドします。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function KumamotoKikuchiValleyWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "菊池温泉が「化粧の湯」「日本の名湯百選」と呼ばれる理由と泉質の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "菊池温泉は、日本の名湯百選および日本の名水百選に選ばれた熊本屈指の名湯です。主泉質は無色透明のアルカリ性単純温泉（pH9.0〜9.2）。肌につけた瞬間に美容液や化粧水を直接肌に塗ったかのような驚くべき「とろみ」があり、石鹸を使わなくても肌の余分な皮脂や角質を優しく落としてくれる天然のクレンジング作用を持ちます。さらに天然保湿成分メタケイ酸を豊富に含むため、湯上がり後も肌がしっとりと潤い、「化粧の湯」「美肌の湯」として女性をはじめ全国の温泉愛好家から絶大な支持を集めています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の「菊池渓谷」の散策コースや見どころ、防寒対策は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "菊池渓谷は、阿蘇外輪山の北西麓に位置する約4kmの清流渓谷で、日本の森林浴の森百選や名水百選に認定されています。11月中旬の晩秋から12月の初冬にかけては、混雑が落ち着き、透明度抜群のエメラルドグリーンの淵（黎明の滝、紅葉ヶ瀬、四十三万滝）と、落葉が敷き詰められた静寂な遊歩道散策が楽しめます。標高が500〜800mと高いため、平地よりも気温が5℃ほど低くなります。初冬に訪れる際は、風を通さない厚手のコートや手袋、歩きやすいトレッキングシューズなどの防寒装備を用意してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "熊本が誇るブランド和牛「熊本あか牛」と「菊池名水ポーク」の味の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「熊本あか牛（褐毛和種）」は、阿蘇の大草原で放牧され豊かな牧草と名水で育つ熊本特産の和牛です。黒毛和牛に比べて赤身が多く、脂肪分が適度でヘルシー。噛むほどに芳醇なアミノ酸の旨味がじゅわりと溢れ出し、胃もたれしない上質な味わいが特徴です。また、「菊池銘柄豚（りんどうポークなど）」は、阿蘇の天然ミネラル豊富な伏流水と厳選された飼料で育てられ、臭みがなく脂身が極めて甘くジューシー。すき焼き、ステーキ、しゃぶしゃぶでそれぞれの真価を堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の熊本・菊池エリアの気候と道路状況、スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "菊池市街地や温泉街は平野部に位置するため、11月・12月でも極端な積雪はほとんどなく、ノーマルタイヤで問題なくアクセス可能です。ただし、朝晩の冷え込みにより放射冷却で気温が氷点下近くまで下がることがあり、橋の上や日陰では路面凍結に注意が必要です。なお、菊池温泉から阿蘇ミルクロードや大観峰方面の山岳ルートへ抜ける場合は、12月中旬以降積雪や凍結のおそれがあるため、山越えドライブを計画される際は冬用タイヤの装着またはチェーン携行が推奨されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "熊本駅や阿蘇くまもと空港から菊池温泉へのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "阿蘇くまもと空港からのアクセスが非常に良好で、レンタカーやタクシーで県道を経由して約30分で菊池温泉に到着します。熊本駅からは、熊本都市バスまたは産交バス（菊池温泉行き）に乗車し、約70分で温泉街中心部に直通します。車の場合は、九州自動車道「植木IC」から国道387号線を経由して約20分。福岡・博多方面からも九州道経由で約1時間20分と、週末の気軽な美肌温泉ドライブに最適な立地です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function KumamotoKikuchiValleyWinterPage() {
             11月・12月肥後初冬特集・日本の名湯百選化粧の湯＆あか牛探訪
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             pH9.0超の天然美容液のような極上とろみ源泉と、名水百選に輝く菊池川の清流。
             阿蘇の大自然が育んだ熊本あか牛ステーキと名水ポーク、初冬の菊池渓谷に癒やされる贅沢な肥後ステイ。
@@ -376,7 +337,7 @@ export default function KumamotoKikuchiValleyWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ＆名水ポークを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-kikuchi-onsen-bihada-akagyu-pork-stay/"} />
+        <ShareButtons title={"【冬の肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ"} url={"https://croud-travel.pages.dev/winter-kumamoto-kikuchi-onsen-bihada-akagyu-pork-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -688,7 +649,17 @@ export default function KumamotoKikuchiValleyWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ＆名水ポークを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-kikuchi-onsen-bihada-akagyu-pork-stay/"} />
+        <ShareButtons title={"【冬の肥後】日本の名湯百選「化粧の湯」の極上とろみ泉・初冬の菊池渓谷美＆熊本あか牛ステーキ"} url={"https://croud-travel.pages.dev/winter-kumamoto-kikuchi-onsen-bihada-akagyu-pork-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kumamoto-kikuchi-onsen-bihada-akagyu-pork-stay" />
 </div>

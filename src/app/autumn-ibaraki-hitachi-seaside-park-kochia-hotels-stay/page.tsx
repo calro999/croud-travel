@@ -133,6 +133,13 @@ export default function FeaturePage() {
             10月秋の絶景特集・コキアカーニバル
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月見頃！国営ひたち海浜公園コキア紅葉】<br className="hidden sm:inline" />みはらしの丘と勝田・大洗の人気宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             丘一面が深紅に染まる国営ひたち海浜公園の秋！混雑を回避して朝一番に楽しむ駅前拠点から、太平洋の潮騒と海の幸に寛ぐ大洗の絶景宿まで、楽天API公式データを基に厳選紹介します。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "国営ひたち海浜公園のコキアの紅葉見頃時期はいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "例年10月上旬から緑と赤のグラデーションが始まり、10月中旬から下旬にかけて「みはらしの丘」全体が鮮やかな深紅に染まり見頃のピークを迎えます。10月下旬から11月上旬には黄金色に移り変わるグラデーションも楽しめます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "コキアの混雑を避けるためのおすすめ宿泊エリアや移動方法は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "最寄りのJR勝田駅周辺（アパホテル〈ひたちなか勝田駅前〉など）に前泊するのが最もおすすめです。開園前の直行路線バスやタクシーで朝一番に西口・翼のゲートへ到着でき、渋滞や混雑を避けて澄んだ空気の中で撮影ができます。車旅なら大洗海岸エリアでの海鮮温泉ステイも人気です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "秋のひたち海浜公園散策の服装や持ち物のポイントは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "広大な敷地とみはらしの丘を歩いて登るため、歩きやすいスニーカーが必須です。10月の茨城沿岸部は海風が吹くと体感温度が下がるため、着脱しやすいマウンテンパーカーやカーディガン、ストールを用意しておくと安心です。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 国営ひたち海浜公園のコキアの紅葉見頃時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 例年10月上旬から緑と赤のグラデーションが始まり、10月中旬から下旬にかけて「みはらしの丘」全体が鮮やかな深紅に染まり見頃のピークを迎えます。10月下旬から11月上旬には黄金色に移り変わるグラデーションも楽しめます。"}}, {"@type": "Question", "name": "Q. コキアの混雑を避けるためのおすすめ宿泊エリアや移動方法は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 最寄りのJR勝田駅周辺（アパホテル〈ひたちなか勝田駅前〉など）に前泊するのが最もおすすめです。開園前の直行路線バスやタクシーで朝一番に西口・翼のゲートへ到着でき、渋滞や混雑を避けて澄んだ空気の中で撮影ができます。車旅なら大洗海岸エリアでの海鮮温泉ステイも人気です。"}}, {"@type": "Question", "name": "Q. 秋のひたち海浜公園散策の服装や持ち物のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 広大な敷地とみはらしの丘を歩いて登るため、歩きやすいスニーカーが必須です。10月の茨城沿岸部は海風が吹くと体感温度が下がるため、着脱しやすいマウンテンパーカーやカーディガン、ストールを用意しておくと安心です。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月見頃！国営ひたち海浜公園コキア紅葉】みはらしの丘と勝田・大洗の人気宿5選"} url={"https://croud-travel.pages.dev/autumn-ibaraki-hitachi-seaside-park-kochia-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

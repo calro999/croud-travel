@@ -56,6 +56,13 @@ export default function FurusatoFeaturePage() {
             <span>天然炭酸泉・発泡美肌湯特集</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">天然炭酸泉＆シュワシュワ美肌の湯宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             お湯に浸かった瞬間、肌に無数の微細な銀の泡が付着する「天然炭酸泉（二酸化炭素泉）」。炭酸ガスが皮膚から吸収されることで血管を広げ、低温でも驚くほど身体の芯からポカポカと温まり、美肌や疲労回復に抜群の効果を発揮します。日本でもごく限られた地域でしか湧出しない貴重な高濃度炭酸泉の宿を、楽天ふるさと納税のトラベルクーポンでお得に賢く訪れてみませんか。
           </p>
@@ -110,7 +117,7 @@ export default function FurusatoFeaturePage() {
             <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 font-bold mb-4">
               03
             </div>
-            <h3 className="text-lg font-bold text-stone-200 mb-2">大分豊後牛・飛騨牛・神戸牛などご当地最高級ブランド牛会席</h3>
+            <h3 className="text-lg font-bold text-stone-200 mb-2">大分豊後牛・飛騨牛・神戸牛などご当地極上ブランド牛会席</h3>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
               名湯の地が誇る日本最高峰のブランド和牛と、清らかな水で育まれた山里の幸・川魚会席を地酒と堪能できます。
             </p>
@@ -863,40 +870,7 @@ export default function FurusatoFeaturePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "大分県竹田市の長湯温泉など日本屈指の炭酸泉宿で、湯治目的の連泊プランにもクーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルで予約できる2泊以上の連泊湯治割引プランや自炊・ヘルシー御膳付きプランにもクーポンが適用可能です。高濃度の天然炭酸泉を心ゆくまで堪能する湯治ステイを格安で実現できます。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. すでに予約している宿泊にもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。"}}, {"@type": "Question", "name": "Q. ワンストップ特例申請の提出期限はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。"}}, {"@type": "Question", "name": "Q. 宿泊クーポンの有効期限はどのくらいありますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。"}}, {"@type": "Question", "name": "Q. 大分県竹田市の長湯温泉など日本屈指の炭酸泉宿で、湯治目的の連泊プランにもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、楽天トラベルで予約できる2泊以上の連泊湯治割引プランや自炊・ヘルシー御膳付きプランにもクーポンが適用可能です。高濃度の天然炭酸泉を心ゆくまで堪能する湯治ステイを格安で実現できます。"}}]
           })
         }}
       />
@@ -926,6 +900,16 @@ export default function FurusatoFeaturePage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-carbonated-spring-effervescent-onsen-stay" />
 </div>
   );

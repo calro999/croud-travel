@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理＆白老牛を味わうレイクサイド名宿5選',
-  description: '11月から1月、日本最北の不凍湖・支笏湖は、水質日本一に幾度も輝いた透明度が極限まで高まり。',
+  title: '【冬の北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理',
+  description: '11月から1月、日本最北の不凍湖・支笏湖は、水質日本一に幾度も輝いた透明度が極限まで高まり。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '支笏湖 冬 旅行, 支笏湖氷濤まつり ホテル, 支笏湖温泉 宿, しこつ湖鶴雅リゾートスパ 水の謌, 丸駒温泉旅館 足元湧出, 支笏湖第一寶亭留 翠山亭, レイクサイドヴィラ翠明閣, 休暇村 支笏湖, 支笏湖ブルー, ヒメマス チップ料理, 白老牛 ステーキ, 11月 12月 1月 北海道旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-hyoto-blue-onsen-himemasu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理＆白老牛を味わうレイクサイド名宿5選',
-    description: '11月から1月、日本最北の不凍湖・支笏湖は、水質日本一に幾度も輝いた透明度が極限まで高まり。',
+    title: '【冬の北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理',
+    description: '11月から1月、日本最北の不凍湖・支笏湖は、水質日本一に幾度も輝いた透明度が極限まで高まり。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-hyoto-blue-onsen-himemasu-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -152,10 +152,10 @@ export default function HokkaidoShikotsukoHyotoWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F9563%2F9563.html",
               story: "支笏湖畔の豊かな森に佇み、「水の謌（うた）」をテーマに健康と癒やしを追求した鶴雅グループの最高峰リゾートホテル「しこつ湖鶴雅リゾートスパ 水の謌」。館内に一歩足を踏み入れると、心地よい水のせせらぎと温炉の炎が旅人を優しく包み込みます。重曹泉を豊富に含んだ大浴場「しほろの湯」は、肌の不要な角質を落としてみずみずしく整える極上の「美肌の湯」。夕食は北海道各地の契約農家や港から届く新鮮な冬食材を活かしたヘルシービュッフェ、または料理長が一皿一皿に美意識を込めた繊細な和食会席。ピローギャラリーで自分に合った枕を選べる快眠サポートや、洗練されたスパトリートメントなど、五感のすべてが浄化される至福のステイが約束されます。",
               roomTip: "温泉露天風呂付き和洋室。支笏湖の清らかな冬の大気を感じながら、誰にも気兼ねなく名湯に浸かる贅沢な時間を堪能できます。",
-              gourmetTip: "「水の謌・特選創作会席」。冬の支笏湖名物ヒメマス（チップ）のお造りや焼き物、近隣の白老町が誇る最高級黒毛和牛「白老牛」のグリルを味わえます。",
+              gourmetTip: "「水の謌・特選創作会席」。冬の支笏湖名物ヒメマス（チップ）のお造りや焼き物、近隣の白老町が誇る極上黒毛和牛「白老牛」のグリルを味わえます。",
               highlights: [
                 "鶴雅リゾート最高峰の癒やし・大浴場しほろの湯とヘルシー美食＆スパトリートメント",
-                "支笏湖名物ヒメマス（チップ）のお造りと最高級白老牛グリルの特選創作会席",
+                "支笏湖名物ヒメマス（チップ）のお造りと極上白老牛グリルの特選創作会席",
                 "新千歳空港から車で40分の至便アクセス・北海道冬旅の最初や最後の拠点に最適"
               ]
             },
@@ -284,6 +284,13 @@ export default function HokkaidoShikotsukoHyotoWinterPage() {
             11月・12月・1月 冬の北海道・支笏湖ブルー＆氷濤まつり・美肌温泉特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月北海道」千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理＆白老牛を味わうレイクサイド名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             日本最北の不凍湖が魅せる奇跡の輝き「支笏湖ブルー」。透明度日本一を誇るカルデラ湖が純白の雪山に抱かれ、1月下旬には巨大な氷の彫刻が立ち並ぶ「氷濤まつり」が開幕します。冷気に包まれた静寂の森で、足元から湧き出る大正創業の秘湯や、トロリとした重曹泉の美肌温泉に浸かる至福。冬の名物ヒメマス（チップ）の繊細な旨味と極上の白老牛会席を堪能し、新千歳空港からわずか40分で出逢える北の大自然リゾートへご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function HokkaidoShikotsukoHyotoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理＆白老牛を味わうレイクサイド名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-hyoto-blue-onsen-himemasu-stay/"} />
+        <ShareButtons title={"【冬の北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-hyoto-blue-onsen-himemasu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -319,7 +326,7 @@ export default function HokkaidoShikotsukoHyotoWinterPage() {
               そして1月下旬、支笏湖の冬のハイライトとなる「千歳・支笏湖氷濤まつり」が幕を開けます。支笏湖の清らかな湖水をスプリンクラーで吹き付け、何昼夜もかけて凍らせて造り上げる巨大な氷の宮殿やトンネル、氷のタワー群。昼は天然の青い光を放ち、夜は青や緑、紫の幻想的なイルミネーションに照らし出され、まるでおとぎ話の氷の王国に迷い込んだかのような非日常の感動を呼び起こします。
             </p>
             <p>
-              氷の世界で冷え切った体を解きほぐすのは、支笏湖畔に湧き出る極上の温泉です。ナトリウム-炭酸水素塩泉のとろりとした重曹泉は、入浴するだけで肌が滑らかに整う美肌の湯。さらに湖西岸の丸駒温泉では、支笏湖の水位と連動する全国的にも極めて珍しい足元湧出露天風呂で、雪景色を眺めながら歴史ある秘湯の湯浴みが叶います。夕食には、冬の清流で身を引き締めた名物ヒメマス（チップ）や、最高級黒毛和牛「白老牛」を味わい尽くす。アクセス至便でありながら本物の北海道の冬の神秘に浸れる、究極のレイクサイドトリップをお約束します。
+              氷の世界で冷え切った体を解きほぐすのは、支笏湖畔に湧き出る極上の温泉です。ナトリウム-炭酸水素塩泉のとろりとした重曹泉は、入浴するだけで肌が滑らかに整う美肌の湯。さらに湖西岸の丸駒温泉では、支笏湖の水位と連動する全国的にも極めて珍しい足元湧出露天風呂で、雪景色を眺めながら歴史ある秘湯の湯浴みが叶います。夕食には、冬の清流で身を引き締めた名物ヒメマス（チップ）や、極上黒毛和牛「白老牛」を味わい尽くす。アクセス至便でありながら本物の北海道の冬の神秘に浸れる、究極のレイクサイドトリップをお約束します。
             </p>
           </div>
         </section>
@@ -646,7 +653,7 @@ export default function HokkaidoShikotsukoHyotoWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-aomori-hachinohe-kabushima-ginsaba-senbeijiru-stay/" 
+              href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" 
               className="p-4 rounded-2xl bg-white border border-stone-200 hover:border-indigo-400 hover:shadow-xs transition-all group block"
             >
               <span className="text-indigo-800 font-bold text-xs block mb-1">青森・八戸蕪島</span>
@@ -675,7 +682,17 @@ export default function HokkaidoShikotsukoHyotoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理＆白老牛を味わうレイクサイド名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-hyoto-blue-onsen-himemasu-stay/"} />
+        <ShareButtons title={"【冬の北海道】千歳支笏湖ブルーの冬絶景・支笏湖氷濤まつりと美肌の湯・冬の名物ヒメマス（チップ）料理"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-hyoto-blue-onsen-himemasu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-shikotsuko-hyoto-blue-onsen-himemasu-stay" />
 </div>

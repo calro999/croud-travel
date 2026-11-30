@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+  title: '唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉',
   description: '11月2日〜4日に豪華絢爛な曳山が巡行する「唐津くんち」。呼子名物の透明な活きイカ姿造りと最高峰の佐賀牛・伊万里牛、唐津湾を一望する天然温泉をふるさと納税で堪能する秋の佐賀・北松浦旅。',
   keywords: ["唐津湾オーシャンビュー温泉", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-karatsu-kunchi-yobuko-autumn-stay/",
   },
   openGraph: {
-    title: '唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド',
+    title: '唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉',
     description: '11月2日〜4日に豪華絢爛な曳山が巡行する「唐津くんち」。呼子名物の透明な活きイカ姿造りと最高峰の佐賀牛・伊万里牛、唐津湾を一望する天然温泉をふるさと納税で堪能する秋の佐賀・北松浦旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-karatsu-kunchi-yobuko-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉",
     "description": "11月2日〜4日に豪華絢爛な曳山が巡行する「唐津くんち」。呼子名物の透明な活きイカ姿造りと最高峰の佐賀牛・伊万里牛、唐津湾を一望する天然温泉をふるさと納税で堪能する秋の佐賀・北松浦旅。",
     "author": {
       "@type": "Organization",
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "唐津・呼子・唐津湾の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年11月上旬の唐津くんち秋祭りと玄界灘の旬魚・呼子活イカが見頃のピークとなります。山々や街並みの美しい秋景色とともに、旬を迎える地場食材を存分にお楽しみいただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、寄付完了後最短即日〜数日以内に楽天トラベルのマイクーポンに付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊補助が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "秋の唐津・呼子・唐津湾旅行における服装や持ち物のポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "10月〜11月の唐津・呼子・唐津湾は朝夕の寒暖差が大きくなります。日中は快適な服装で問題ありませんが、朝夕の散策や露天風呂への移動時には防寒着（フリースやジャケット等）を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "唐津・呼子・唐津湾の秋の見頃時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年11月上旬の唐津くんち秋祭りと玄界灘の旬魚・呼子活イカが見頃となります。標高差や気候に合わせて色づきが移り変わり、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "秋の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の唐津・呼子・唐津湾は朝夕の冷え込みが予想されます。日中は薄手のアウターで快適ですが、早朝や夜間、散策時には厚手のフリースやジャケット、歩きやすい靴をご用意ください。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             秋の唐津を彩る絢爛豪華な曳山まつり。玄界灘の絶景露天風呂と呼子の透き通る活イカに感動する秋の佐賀路。
           </p>
@@ -121,7 +103,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-karatsu-kunchi-yobuko-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"唐津くんち（11月国重要無形民俗文化財）の熱気と呼子イカ・唐津湾オーシャンビュー温泉 | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-karatsu-kunchi-yobuko-autumn-stay/"}]}) }}
       />
         {/* Intro Section */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-12">
@@ -201,7 +183,7 @@ export default function Page() {
             <div>
               <h5 className="font-bold text-stone-800 text-sm mb-1 flex items-center gap-1.5">料理のこだわり・秋の旬会席</h5>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                呼子直送の透き通る活きイカ姿造り（後造り天ぷら付き）、最高級A5ランク佐賀牛ステーキ、玄界灘の旬魚お造り、唐津Qサバ
+                呼子直送の透き通る活きイカ姿造り（後造り天ぷら付き）、極上A5ランク佐賀牛ステーキ、玄界灘の旬魚お造り、唐津Qサバ
               </p>
             </div>
             <div>
@@ -453,7 +435,7 @@ export default function Page() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -515,7 +497,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -568,6 +550,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-karatsu-kunchi-yobuko-autumn-stay" />
 </div>
   );

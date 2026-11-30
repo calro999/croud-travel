@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大岬・絶景オーシャン特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大岬＆地球の丸みを感じる断崖・絶景パノラマ海宿×ふるさと納税厳選ガイド知床岬・足摺岬・佐多岬',
-    description: '日本列島の果てに突き出た壮大な絶景岬！世界自然遺産の断崖とオホーツクの海原「知床岬」ウトロ温泉知床第一ホテル、黒潮打ち寄せる太平洋270度パノラマと白亜の灯台「足摺岬」足摺国際ホテル、本州最南端からエメラルドブルーの錦江湾と開聞岳を望む「佐多岬」指宿白水館。日本三大岬のダイナミックな景観美と海の幸を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '日本列島の果てに突き出た壮大な絶景岬！世界自然遺産の断崖とオホーツクの海原「知床岬」ウトロ温泉知床第一ホテル、黒潮打ち寄せる太平洋270度パノラマと白亜の灯台「足摺岬」足摺国際ホテル、本州最南端からエメラルドブルーの錦江湾と開聞岳を望む「佐多岬」指宿白水館。日本三大岬のダイナミックな景観美と海の幸を…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-capes-ocean-panorama-stay/',
     siteName: 'トラベルポータル',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大岬・絶景オーシャン特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大岬＆地球の丸みを感じる断崖海宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             大海原に向かって突き出し、地球の丸みを実感できるほどの壮大なスケールを誇る「日本三大岬」――流氷が運ぶ栄養が命を育みヒグマやオジロワシが息づく手つかずの原生自然が広がる北海道の「知床岬」、黒潮が激しく打ち寄せる高さ80mもの海食崖の上に白亜の灯台が立ち270度の大パノラマが広がる高知の「足摺岬」、そして霧島錦江湾国立公園の南端に位置しソテツの自生林を抜けた先にエメラルドグリーンの海と開聞岳が広がる鹿児島の「佐多岬」。海と空が溶け合う最果ての絶景を巡った後は、三陸やオホーツク・黒潮の旬魚、名湯露天風呂に癒やされる特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -171,7 +178,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ウトロ温泉 知床第一ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ウトロ温泉 知床第一ホテル」へは、女満別空港から車で約2時間、ＪＲ知床斜里駅より車で50分。最寄りの知床斜里駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ウトロ温泉 知床第一ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ウトロ温泉 知床第一ホテル」は『ウトロ温泉の高台にあり、夕日に映えるオホーツク海を一望する知床の絶景自慢ホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ウトロ温泉 知床第一ホテル」と「あしずり温泉郷 足摺国際ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ウトロ温泉 知床第一ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ウトロ温泉 知床第一ホテル」へは、女満別空港から車で約2時間、ＪＲ知床斜里駅より車で50分。最寄りの知床斜里駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ウトロ温泉 知床第一ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ウトロ温泉 知床第一ホテル」は『ウトロ温泉の高台にあり、夕日に映えるオホーツク海を一望する知床の絶景自慢ホテル。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ウトロ温泉 知床第一ホテル」と「あしずり温泉郷 足摺国際ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -367,7 +374,7 @@ export default function Page() {
           <h2 className="text-lg md:text-xl font-bold text-slate-900 border-l-4 border-emerald-500 pl-3">あわせて読みたい全国の絶景岬・古代湖・自然回廊特集</h2>
           <div className="grid md:grid-cols-3 gap-4">
             
-            <Link href="/furusato-tax-three-great-rapid-currents-strait-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-rapid-tidal-currents-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大急潮＆激流うず潮パノラマ宿×ふるさと納税完全ガイド
               </div>
@@ -657,6 +664,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大岬＆地球の丸みを感じる断崖・絶景パノラマ海宿×ふるさと納税厳選ガイド知床岬・足摺岬・佐多岬"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-capes-ocean-panorama-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-capes-ocean-panorama-stay" />
 </div>

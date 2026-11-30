@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【12・1月福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台・黄色タグ付き本場「越前がに」フルコース＆絶景温泉宿5選',
+  title: '【冬の福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台',
   description: '冬の日本海の荒波が打ち寄せる断崖絶壁に清楚な水仙の花々が咲き乱れる12〜1月の福井・越前海岸。日本三大水仙群生地の絶景を巡る「越前水仙まつり。',
   keywords: '越前水仙まつり, 越前がに 宿, 越前海岸 旅館, 越前岬 観光, 黄色タグ 越前蟹, 越前温泉 ホテル, せいこがに 福井, 劔神社 初詣, 12月 1月 福井 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukui-echizen-coast-suisen-crab-misaki-stay/"
   },
   openGraph: {
-    title: '【12・1月福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台・黄色タグ付き本場「越前がに」フルコース＆絶景温泉宿5選',
+    title: '【冬の福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台',
     description: '冬の日本海の荒波が打ち寄せる断崖絶壁に清楚な水仙の花々が咲き乱れる12〜1月の福井・越前海岸。日本三大水仙群生地の絶景を巡る「越前水仙まつり。',
     url: 'https://croud-travel.pages.dev/winter-fukui-echizen-coast-suisen-crab-misaki-stay/',
     siteName: '地域の宿探訪',
@@ -170,7 +170,7 @@ export default function FukuiEchizenCoastPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-fukui-echizen-coast-suisen-crab-misaki-stay/"
         },
-        "headline": "【12・1月福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台・黄色タグ付き本場「越前がに」フルコース＆絶景温泉宿5選",
+        "headline": "【冬の福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台",
         "description": "冬の日本海の荒波が打ち寄せる断崖絶壁に清楚な水仙の花々が咲き乱れる12〜1月の福井・越前海岸。日本三大水仙群生地の絶景を巡る「越前水仙まつり」や越前岬灯台からの雄大な水平線、織田信長ゆかりの越前二宮・劔神社での雪の初詣。そして本場越前町が誇る黄色いブランドタグ付き「越前がに」の茹でたて極上フルコースと、海を目前に望む塩化物泉の露天風呂に癒やされる厳選宿5選を徹底特集します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/14121/14121.jpg",
         "datePublished": "2026-10-25T21:00:00+09:00",
@@ -253,7 +253,14 @@ export default function FukuiEchizenCoastPage() {
             <Flower2 className="w-3.5 h-3.5 text-amber-400" />
             12月〜1月限定・冬の越前プレミアム特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight md:leading-snug text-balance">【12・1月福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台・黄色タグ付き本場「越前がに」フルコース＆絶景温泉宿5選</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight md:leading-snug text-balance">【冬の福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-xs sm:text-sm md:text-base leading-relaxed max-w-3xl mx-auto font-medium">
             激しく砕け散る冬の日本海の荒波と、断崖を埋め尽くす可憐な越前水仙の芳香。本場越前町ならではの黄色いタグ付き活越前がにの極上フルコースと、海に浸かるような絶景露天風呂を愉しむ贅沢な冬旅をご案内します。
           </p>
@@ -266,7 +273,7 @@ export default function FukuiEchizenCoastPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【12・1月福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台・黄色タグ付き本場「越前がに」フルコース＆絶景温泉宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-echizen-coast-suisen-crab-misaki-stay/"} />
+        <ShareButtons title={"【冬の福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台"} url={"https://croud-travel.pages.dev/winter-fukui-echizen-coast-suisen-crab-misaki-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -388,7 +395,7 @@ export default function FukuiEchizenCoastPage() {
         <section className="bg-white rounded-3xl p-6 md:p-10 border border-stone-200 shadow-sm space-y-6">
           <div className="border-l-4 border-amber-600 pl-4">
             <span className="text-xs font-bold text-amber-700 tracking-wider uppercase">Local Food & Culture</span>
-            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の越前町で絶対に味わうべき三大味覚：黄色タグ越前がに・せいこがに・越前そば</h2>
+            <h2 className="text-xl md:text-2xl font-black text-stone-900 mt-1">冬の越前町でぜひ味わうべき三大味覚：黄色タグ越前がに・せいこがに・越前そば</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-stone-700">
@@ -529,7 +536,17 @@ export default function FukuiEchizenCoastPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【12・1月福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台・黄色タグ付き本場「越前がに」フルコース＆絶景温泉宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-echizen-coast-suisen-crab-misaki-stay/"} />
+        <ShareButtons title={"【冬の福井】越前海岸＆越前町！日本海に咲く「越前水仙まつり」群生美と越前岬灯台"} url={"https://croud-travel.pages.dev/winter-fukui-echizen-coast-suisen-crab-misaki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukui-echizen-coast-suisen-crab-misaki-stay" />
 </div>

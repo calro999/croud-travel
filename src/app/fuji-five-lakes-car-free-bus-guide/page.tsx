@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/fuji-five-lakes-car-free-bus-guide/" },
-  title: "富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海・浅間神社モデルコース",
+  title: "富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海",
   description: "車なしでも富士五湖は満喫できる！河口湖周遊バス（レッドライン/グリーンライン）、富士山パノラマロープウェイ、新倉山浅間公園の絶景、河口湖駅徒歩圏＆送迎付きの温泉ホテルを徹底解説。",
   keywords: ["富士五湖", "河口湖", "車なし観光ガイド", "周遊バス", "富士急行で回る！逆さ富士", "忍野八海", "浅間神社モデルコース"],
   openGraph: {
-    title: "富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海・浅間神社モデルコース",
+    title: "富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海",
     description: "車なしでも富士五湖は満喫できる！河口湖周遊バス（レッドライン/グリーンライン）、富士山パノラマロープウェイ、新倉山浅間公園の絶景、河口湖駅徒歩圏＆送迎付きの温泉ホテルを徹底解説。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海・浅間神社モデルコース",
+    title: "富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海",
     description: "車なしでも富士五湖は満喫できる！河口湖周遊バス（レッドライン/グリーンライン）、富士山パノラマロープウェイ、新倉山浅間公園の絶景、河口湖駅徒歩圏＆送迎付きの温泉ホテルを徹底解説。",
   }
 };
@@ -184,24 +184,6 @@ export default function FujiFiveLakesCarFreeBusGuidePage() {
   return (
     <div className="space-y-12 max-w-5xl mx-auto pb-16 font-sans text-slate-800">
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": travelHacks.map(item => ({
-              "@type": "Question",
-              "name": item.q,
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": item.a
-              }
-            }))
-          })
-        }}
-      />
-
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       {/* ヒーローセクション（Teal & Lake Green Palette） */}
@@ -222,6 +204,13 @@ export default function FujiFiveLakesCarFreeBusGuidePage() {
           </div>
 
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white drop-shadow-sm">「富士五湖・河口湖 車なし観光ガイド」<br /> <span className="text-teal-200">周遊バス・富士急行で回る！逆さ富士・忍野八海・浅間神社モデルコース</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-teal-50 leading-relaxed font-medium pt-2">
             「富士五湖を巡りたいけれど運転が不安…」そんな心配は一切無用です！河口湖駅をハブとして、15分間隔で走る周遊バス（レッドライン/グリーンライン）やレトロな富士急行線を乗り継げば、車がなくても忍野八海、新倉山浅間公園、天上山パノラマロープウェイの絶景を効率よく巡ることができます。
@@ -240,7 +229,7 @@ export default function FujiFiveLakesCarFreeBusGuidePage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海・浅間神社モデルコース"} url={"https://croud-travel.pages.dev/fuji-five-lakes-car-free-bus-guide/"} />
+        <ShareButtons title={"富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海"} url={"https://croud-travel.pages.dev/fuji-five-lakes-car-free-bus-guide/"} />
       </div>
       </section>
 
@@ -421,15 +410,15 @@ export default function FujiFiveLakesCarFreeBusGuidePage() {
                           NO IMAGE
                         </div>
                       )}
-                      {hotel.nearestStation && (
+                      ,{hotel.nearestStation && (
                         <span className="absolute top-3 left-3 bg-teal-800/90 backdrop-blur-sm text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
                           🚉 {hotel.nearestStation}駅アクセス
                         </span>
                       )}
-                      {hotel.reviewAverage && (
+                      ,{hotel.reviewAverage && (
                         <span className="absolute top-3 right-3 bg-amber-500 text-white text-[11px] font-black px-2.5 py-1 rounded-full shadow flex items-center gap-1">
                           ★ {hotel.reviewAverage.toFixed(1)}
-                          {hotel.reviewCount && (
+                          ,{hotel.reviewCount && (
                             <span className="text-[9px] opacity-80">({hotel.reviewCount})</span>
                           )}
                         </span>
@@ -452,7 +441,7 @@ export default function FujiFiveLakesCarFreeBusGuidePage() {
                             <span className="">{hotel.access}</span>
                           </div>
                         )}
-                        {hotel.address1 && hotel.address2 && (
+                        ,{hotel.address1 && hotel.address2 && (
                           <div className="flex items-center gap-1.5 text-[11px] text-slate-400">
                             <span className="shrink-0">📍</span>
                             <span>{hotel.address1}{hotel.address2}</span>
@@ -514,7 +503,17 @@ export default function FujiFiveLakesCarFreeBusGuidePage() {
       </section>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海・浅間神社モデルコース"} url={"https://croud-travel.pages.dev/fuji-five-lakes-car-free-bus-guide/"} />
+        <ShareButtons title={"富士五湖・河口湖 車なし観光ガイド：周遊バス・富士急行で回る！逆さ富士・忍野八海"} url={"https://croud-travel.pages.dev/fuji-five-lakes-car-free-bus-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="fuji-five-lakes-car-free-bus-guide" />
 </div>

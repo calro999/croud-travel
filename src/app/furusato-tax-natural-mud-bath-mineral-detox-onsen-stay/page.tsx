@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税厳選ガイド八幡平後生掛・霧島・別府鉄輪',
+  title: '天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税',
   description: '地球のマグマの恵み・天然ミネラルたっぷりの泥に包まれる究極の美肌湯！「馬で来て足駄で帰る」と称される八幡平の名湯泥風呂（火山泥湿湯）「後生掛温泉」、天然泥パックの元祖として乳白色の泥を全身に塗る鹿児島「さくらさくら温泉」、',
   keywords: ["湯治名旅館×ふるさと納税", "2026年最新", "八幡平後生掛", "霧島", "別府鉄輪", "温泉宿", "宿泊予約"],
   alternates: { canonical: baseUrl + '/furusato-tax-natural-mud-bath-mineral-detox-onsen-stay/' },
   openGraph: {
-    title: '天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税厳選ガイド八幡平後生掛・霧島・別府鉄輪',
-    description: '地球のマグマの恵み・天然ミネラルたっぷりの泥に包まれる究極の美肌湯！「馬で来て足駄で帰る」と称される八幡平の名湯泥風呂（火山泥湿湯）「後生掛温泉」、天然泥パックの元祖として乳白色の泥を全身に塗る鹿児島「さくらさくら温泉」、鉄輪温泉名物の美肌クレイ泥湯と地獄蒸し郷土料理が評判の「別府・鉄輪 神丘温泉 豊山荘」。お肌が生まれ変わる極上の泥湯ステイを、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税',
+    description: '地球のマグマの恵み・天然ミネラルたっぷりの泥に包まれる究極の美肌湯！「馬で来て足駄で帰る」と称される八幡平の名湯泥風呂（火山泥湿湯）「後生掛温泉」、天然泥パックの元祖として乳白色の泥を全身に塗る鹿児島「さくらさくら温泉」、鉄輪温泉名物の美肌クレイ泥湯と地獄蒸し郷土料理が評判の「別府・鉄輪 神丘温泉 …',
     url: baseUrl + '/furusato-tax-natural-mud-bath-mineral-detox-onsen-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoNaturalMudBathStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「後生掛温泉」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「後生掛温泉」へは、鹿角八幡平ICより車で45分。最寄りの鹿角花輪駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「後生掛温泉」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「後生掛温泉」は『開湯300年。古くから『馬で来て、足駄で帰る、後生掛』と謡われる八幡平国立公園内に佇む一軒』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「後生掛温泉」と「どろ湯の旅籠さくらさくら温泉 霧島神宮温泉郷」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「後生掛温泉」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「後生掛温泉」へは、鹿角八幡平ICより車で45分。最寄りの鹿角花輪駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「後生掛温泉」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「後生掛温泉」は『開湯300年。古くから『馬で来て、足駄で帰る、後生掛』と謡われる八幡平国立公園内に佇む一軒』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「後生掛温泉」と「どろ湯の旅籠さくらさくら温泉 霧島神宮温泉郷」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoNaturalMudBathStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             天然泥パック＆泥湯温泉デトックス名宿特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税厳選ガイド八幡平後生掛・霧島・別府鉄輪</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             地下深くの火山活動によって噴き出す、微細なミネラル成分を豊富に含んだ天然の温泉泥「泥湯（どろゆ・クレイバス）」。通常の温泉水とは比較にならないほど高い吸着力と保温力を持ち、毛穴の奥の皮脂や老廃物をすっきりと取り除きながら、ミネラルを肌の角質層深くまで届けてくれる天然のエステ・デトックス温泉です。湯底から湧き出す温かい火山泥に身を沈めると、とろりとした独特の浮力と心地よい重みで全身の緊張がほどけ、洗い流した後の肌は驚くほど滑らかで吸い付くような陶器肌へと生まれ変わります。十和田八幡平国立公園の標高約1,000mに位置し、「馬で来て足駄で帰る（不自由な身体で来ても下駄で元気に歩いて帰れる）」と語り継がれる名物泥風呂（火山泥湿湯）や箱蒸し風呂を誇る秋田県「後生掛温泉」、硫黄成分をたっぷり含んだ天然の泥パックを顔や全身に塗って乾かす元祖泥湯リゾートとして全国の美肌ファンに愛される鹿児島県「さくらさくら温泉」、そして日本屈指の湯量を誇る別府鉄輪で良質な鉱泥クレイと名物の地獄蒸し料理を堪能できる「神丘温泉 豊山荘」。地球の命の息吹を肌で感じる稀少な泥湯宿を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、極上の再生美肌旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoNaturalMudBathStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税厳選ガイド八幡平後生掛・霧島・別府鉄輪"} url={"https://croud-travel.pages.dev/furusato-tax-natural-mud-bath-mineral-detox-onsen-stay/"} />
+        <ShareButtons title={"天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-natural-mud-bath-mineral-detox-onsen-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoNaturalMudBathStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -580,7 +587,17 @@ export default function FurusatoNaturalMudBathStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税厳選ガイド八幡平後生掛・霧島・別府鉄輪"} url={"https://croud-travel.pages.dev/furusato-tax-natural-mud-bath-mineral-detox-onsen-stay/"} />
+        <ShareButtons title={"天然ミネラル泥パックで全身ツルツル美肌！極上泥湯温泉＆湯治名旅館×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-natural-mud-bath-mineral-detox-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 天然ミネラル泥パックで全身ツルツル美肌の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-natural-mud-bath-mineral-detox-onsen-stay" />
 </div>

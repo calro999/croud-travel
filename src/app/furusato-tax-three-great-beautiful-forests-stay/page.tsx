@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-forests-stay/" },
-  title: '【12/31締切】日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税厳選ガイド青森ヒバ・秋田スギ・木曽ヒノキ',
+  title: '日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税',
   description: '深呼吸したくなる天然木のアロマと原生林の静寂！青森下北半島「青森ヒバ」日本最大の美林とプラザホテルむつ、秋田白神「天然秋田スギ」樹齢200年超の巨木と白神山地ホテルゆとりあ藤里、長野木曽路「木曽ヒノキ」伊勢神宮のご神木を育む御杣山とおん宿蔦屋。',
   keywords: '日本三大美林・森林浴リトリート特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '【12/31締切】日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税厳選ガイド青森ヒバ・秋田スギ・木曽ヒノキ',
-    description: '深呼吸したくなる天然木のアロマと原生林の静寂！青森下北半島「青森ヒバ」日本最大の美林とプラザホテルむつ、秋田白神「天然秋田スギ」樹齢200年超の巨木と白神山地ホテルゆとりあ藤里、長野木曽路「木曽ヒノキ」伊勢神宮のご神木を育む御杣山とおん宿蔦屋。日本三大美林のフィトンチッドに包まれるリトリート旅を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税',
+    description: '深呼吸したくなる天然木のアロマと原生林の静寂！青森下北半島「青森ヒバ」日本最大の美林とプラザホテルむつ、秋田白神「天然秋田スギ」樹齢200年超の巨木と白神山地ホテルゆとりあ藤里、長野木曽路「木曽ヒノキ」伊勢神宮のご神木を育む御杣山とおん宿蔦屋。日本三大美林のフィトンチッドに包まれるリトリート旅を楽天…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-forests-stay/',
     siteName: 'トラベルポータル',
@@ -159,9 +159,16 @@ export default function Page() {
           <div className="inline-block bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-semibold px-3 py-1 rounded-full mb-2">
             日本三大美林・森林浴リトリート特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税厳選ガイド青森ヒバ・秋田スギ・木曽ヒノキ</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
-            悠久の時を生き抜いた日本を代表する最高級木材の原生林「日本三大美林」――下北半島の厳しい風雪に耐え抗菌・リラックス効果抜群のヒノキチオールを豊富に含む青森の「青森ヒバ」、出羽山地から白神山地にかけての厳しい寒暖差が美しい年輪と真紅の木肌を育てる秋田の「天然秋田スギ」、そして尾張徳川家が「木一本、首一つ」と厳格に保護し伊勢神宮の式年遷宮のご神木として使われる長野の「木曽ヒノキ」。木々の放つ芳醇なアロマ（フィトンチッド）に包まれて歩く森林セラピーは、現代人の乱れた自律神経を整え深い安らぎをもたらします。総ヒバ風呂やヒノキ風呂を備えた温泉宿で寛ぎ、大間マグロ・比内地鶏・信州牛と木曽蕎麦を味わう極上の休日を楽天ふるさと納税でお楽しみください。
+            悠久の時を生き抜いた日本を代表する極上木材の原生林「日本三大美林」――下北半島の厳しい風雪に耐え抗菌・リラックス効果抜群のヒノキチオールを豊富に含む青森の「青森ヒバ」、出羽山地から白神山地にかけての厳しい寒暖差が美しい年輪と真紅の木肌を育てる秋田の「天然秋田スギ」、そして尾張徳川家が「木一本、首一つ」と厳格に保護し伊勢神宮の式年遷宮のご神木として使われる長野の「木曽ヒノキ」。木々の放つ芳醇なアロマ（フィトンチッド）に包まれて歩く森林セラピーは、現代人の乱れた自律神経を整え深い安らぎをもたらします。総ヒバ風呂やヒノキ風呂を備えた温泉宿で寛ぎ、大間マグロ・比内地鶏・信州牛と木曽蕎麦を味わう極上の休日を楽天ふるさと納税でお楽しみください。
           </p>
 
           <div className="pt-6">
@@ -187,7 +194,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「プラザホテル むつ ＪＲ大湊線下北駅前」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「プラザホテル むつ ＪＲ大湊線下北駅前」へは、ＪＲ大湊線下北駅から徒歩3分。最寄りの下北駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「プラザホテル むつ ＪＲ大湊線下北駅前」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「プラザホテル むつ ＪＲ大湊線下北駅前」は『★浴室に窓のついたビューバスルームあり★JR下北駅より徒歩3分！恐山観光にも便利な好立地♪。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「プラザホテル むつ ＪＲ大湊線下北駅前」と「白神山地 ホテルゆとりあ藤里」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「プラザホテル むつ ＪＲ大湊線下北駅前」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「プラザホテル むつ ＪＲ大湊線下北駅前」へは、ＪＲ大湊線下北駅から徒歩3分。最寄りの下北駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「プラザホテル むつ ＪＲ大湊線下北駅前」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「プラザホテル むつ ＪＲ大湊線下北駅前」は『★浴室に窓のついたビューバスルームあり★JR下北駅より徒歩3分！恐山観光にも便利な好立地♪ 荷物を解き、落ち着いた室内でまず一息つく。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「プラザホテル むつ ＪＲ大湊線下北駅前」と「白神山地 ホテルゆとりあ藤里」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -392,7 +399,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-gorges-scenery-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-gorges-canyon-onsen-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大渓谷美＆清流大自然絶景宿×ふるさと納税完全ガイド
               </div>
@@ -492,7 +499,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">青森の奥座敷・浅虫温泉ひとり旅・陸奥湾夕日おこもり：開湯1200年名湯・津軽三味線生演奏・名物陸奥湾ホタテづくし！青い森鉄道直通の海辺厳選3宿</span>
             </a>
-            <a href="/autumn-budget-aomori-hachinohe-station-tanesashi-senbeijiru-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">八戸駅・本八戸：種差海岸の秋絶景＆館鼻岸壁朝市・せんべい汁！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
@@ -548,7 +555,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -601,6 +608,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-beautiful-forests-stay" />
 </div>
   );

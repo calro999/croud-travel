@@ -133,6 +133,13 @@ export default function FeaturePage() {
             秋のパノラマ絶景特集・日本最長ドラゴンドラ
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月中旬〜11月上旬！苗場ドラゴンドラ紅葉】<br className="hidden sm:inline" />日本最長ゴンドラ空中散歩と越後湯沢名湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             全長5,481m、約25分間の空中散歩！二居湖のエメラルドグリーンと燃えるような錦秋の山並みを眼下に見下ろす絶景ゴンドラ。新米コシヒカリと越後湯沢温泉の極上ステイ。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "苗場ドラゴンドラの紅葉見頃時期や営業期間は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "例年10月上旬から11月上旬にかけて運行されます。紅葉の見頃ピークは10月中旬〜下旬頃です。標高差約425mを約25分かけて移動するため、山頂側の田代高原から山麓の苗場高原へと紅葉前線が移り変わり、期間中いつでも鮮やかなグラデーションが楽しめます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ドラゴンドラへのアクセスや越後湯沢駅からの移動方法は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "上越新幹線の越後湯沢駅東口から、紅葉運行期間中に苗場プリンスホテル・ドラゴンドラ行きの路線バスやシャトルバス（約40〜50分）が運行されます。車の場合は関越自動車道月夜野ICまたは湯沢ICから約35分です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "秋のドラゴンドラ乗車時の服装や防寒対策は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "山頂の田代高原は標高約1,346mに達するため、10月は気温が10℃以下まで下がり強い風が吹く日もあります。ゴンドラ内や山頂散策には風を通さないウインドブレーカーやダウンジャケット、手袋、歩きやすいスニーカーの着用が必須です。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 苗場ドラゴンドラの紅葉見頃時期や営業期間は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 例年10月上旬から11月上旬にかけて運行されます。紅葉の見頃ピークは10月中旬〜下旬頃です。標高差約425mを約25分かけて移動するため、山頂側の田代高原から山麓の苗場高原へと紅葉前線が移り変わり、期間中いつでも鮮やかなグラデーションが楽しめます。"}}, {"@type": "Question", "name": "Q. ドラゴンドラへのアクセスや越後湯沢駅からの移動方法は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 上越新幹線の越後湯沢駅東口から、紅葉運行期間中に苗場プリンスホテル・ドラゴンドラ行きの路線バスやシャトルバス（約40〜50分）が運行されます。車の場合は関越自動車道月夜野ICまたは湯沢ICから約35分です。"}}, {"@type": "Question", "name": "Q. 秋のドラゴンドラ乗車時の服装や防寒対策は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 山頂の田代高原は標高約1,346mに達するため、10月は気温が10℃以下まで下がり強い風が吹く日もあります。ゴンドラ内や山頂散策には風を通さないウインドブレーカーやダウンジャケット、手袋、歩きやすいスニーカーの着用が必須です。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月中旬〜11月上旬！苗場ドラゴンドラ紅葉】日本最長ゴンドラ空中散歩と越後湯沢名湯宿5選"} url={"https://croud-travel.pages.dev/autumn-niigata-echigo-yuzawa-dragondola-momiji-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

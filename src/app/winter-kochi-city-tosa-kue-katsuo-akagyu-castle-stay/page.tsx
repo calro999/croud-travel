@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし＆高知城冬ライトアップ・桂浜初日の出・天然温泉宿5選',
-  description: '11月から1月、南国土佐・高知は、荒波の太平洋が育む幻の高級魚「天然クエ（九絵）」の濃厚な旨みと、脂の乗り切った戻り鰹の藁焼き塩タタキ。',
+  title: '【冬の高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし',
+  description: '11月から1月、南国土佐・高知は、荒波の太平洋が育む幻の高級魚「天然クエ（九絵）」の濃厚な旨みと、脂の乗り切った戻り鰹の藁焼き塩タタキ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '高知 クエ鍋, 高知 鰹タタキ, 高知城 冬 ライトアップ, 城西館, 高知 三翠園, 土佐御苑, ドーミーイン高知, 土佐あかうし, 11月 12月 1月 高知旅行, 桂浜 初日の出',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kochi-city-tosa-kue-katsuo-akagyu-castle-stay/"
   },
   openGraph: {
-    title: '【11・12・1月高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし＆高知城冬ライトアップ・桂浜初日の出・天然温泉宿5選',
-    description: '11月から1月、南国土佐・高知は、荒波の太平洋が育む幻の高級魚「天然クエ（九絵）」の濃厚な旨みと、脂の乗り切った戻り鰹の藁焼き塩タタキ。',
+    title: '【冬の高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし',
+    description: '11月から1月、南国土佐・高知は、荒波の太平洋が育む幻の高級魚「天然クエ（九絵）」の濃厚な旨みと、脂の乗り切った戻り鰹の藁焼き塩タタキ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kochi-city-tosa-kue-katsuo-akagyu-castle-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -101,7 +101,7 @@ export default function KochiCityTosaKueWinterPage() {
         name: "高知の冬の味覚の王様「天然クエ（九絵）」とはどんな魚ですか？旬の時期は？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "クエ（九絵）は「クエを食ったら他の魚は食えん」と食通に言わしめるハタ科の最高級白身魚です。水深の深い岩礁に単独で生息し、漁獲量が極めて少ないことから「幻の高級魚」と呼ばれます。高知沖の黒潮で育つ天然クエは、寒さが本格化する11月から1月、2月にかけて極上の脂を蓄えます。フグの淡白な歯ごたえとアンコウの濃厚なゼラチン質（コラーゲン）を併せ持ち、火を通すとホロリとほどける白身と、皮と身の間のトロッとしたゼラチン質が絶品です。昆布出汁でシンプルに煮立てる「クエ鍋（クエちり）」は、骨やアラから極上のスープが溶け出し、最後の雑炊までため息が出るほどの美味です。"
+          text: "クエ（九絵）は「クエを食ったら他の魚は食えん」と食通に言わしめるハタ科の極上白身魚です。水深の深い岩礁に単独で生息し、漁獲量が極めて少ないことから「幻の高級魚」と呼ばれます。高知沖の黒潮で育つ天然クエは、寒さが本格化する11月から1月、2月にかけて極上の脂を蓄えます。フグの淡白な歯ごたえとアンコウの濃厚なゼラチン質（コラーゲン）を併せ持ち、火を通すとホロリとほどける白身と、皮と身の間のトロッとしたゼラチン質が絶品です。昆布出汁でシンプルに煮立てる「クエ鍋（クエちり）」は、骨やアラから極上のスープが溶け出し、最後の雑炊までため息が出るほどの美味です。"
         }
       },
       {
@@ -240,7 +240,7 @@ export default function KochiCityTosaKueWinterPage() {
   const faqListItems = [
   {
     "q": "高知の冬の味覚の王様「天然クエ（九絵）」とはどんな魚ですか？旬の時期は？",
-    "a": "クエ（九絵）は「クエを食ったら他の魚は食えん」と食通に言わしめるハタ科の最高級白身魚です。水深の深い岩礁に単独で生息し、漁獲量が極めて少ないことから「幻の高級魚」と呼ばれます。高知沖の黒潮で育つ天然クエは、寒さが本格化する11月から1月、2月にかけて極上の脂を蓄えます。フグの淡白な歯ごたえとアンコウの濃厚なゼラチン質（コラーゲン）を併せ持ち、火を通すとホロリとほどける白身と、皮と身の間のトロッとしたゼラチン質が絶品です。昆布出汁でシンプルに煮立てる「クエ鍋（クエちり）」は、骨やアラから極上のスープが溶け出し、最後の雑炊までため息が出るほどの美味です。"
+    "a": "クエ（九絵）は「クエを食ったら他の魚は食えん」と食通に言わしめるハタ科の極上白身魚です。水深の深い岩礁に単独で生息し、漁獲量が極めて少ないことから「幻の高級魚」と呼ばれます。高知沖の黒潮で育つ天然クエは、寒さが本格化する11月から1月、2月にかけて極上の脂を蓄えます。フグの淡白な歯ごたえとアンコウの濃厚なゼラチン質（コラーゲン）を併せ持ち、火を通すとホロリとほどける白身と、皮と身の間のトロッとしたゼラチン質が絶品です。昆布出汁でシンプルに煮立てる「クエ鍋（クエちり）」は、骨やアラから極上のスープが溶け出し、最後の雑炊までため息が出るほどの美味です。"
   },
   {
     "q": "冬（11月〜1月）でも高知名物の「鰹（カツオ）のタタキ」は美味しいですか？",
@@ -284,6 +284,13 @@ export default function KochiCityTosaKueWinterPage() {
             11月・12月・1月 冬の南国土佐・天然クエ鍋＆高知城ライトアップ特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月高知」冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし＆高知城冬ライトアップ・桂浜初日の出・天然温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             荒れ狂う黒潮が育む白身魚の最高峰「天然クエ」。骨から溶け出す濃厚なコラーゲンスープと極上の白身、藁の強火で香ばしく炙る戻り鰹の塩タタキ、幻の和牛・土佐あかうし。夜空に照らされる現存天守・高知城のライトアップやひろめ市場の賑わい、城下の名湯に浸かる至福の冬旅をお届けします。
           </p>
@@ -295,7 +302,7 @@ export default function KochiCityTosaKueWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし＆高知城冬ライトアップ・桂浜初日の出・天然温泉宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-city-tosa-kue-katsuo-akagyu-castle-stay/"} />
+        <ShareButtons title={"【冬の高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし"} url={"https://croud-travel.pages.dev/winter-kochi-city-tosa-kue-katsuo-akagyu-castle-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -328,7 +335,7 @@ export default function KochiCityTosaKueWinterPage() {
                 幻の深海魚「天然クエ鍋」
               </div>
               <p className="text-xs text-stone-600 leading-relaxed">
-                黒潮の岩礁深くで獲れる最高級魚。コラーゲンたっぷりの皮と芳醇な出汁、締めの雑炊まで至高。
+                黒潮の岩礁深くで獲れる極上魚。コラーゲンたっぷりの皮と芳醇な出汁、締めの雑炊まで至高。
               </p>
             </div>
             <div className="bg-red-50/50 rounded-2xl p-4 border border-red-100 space-y-2">
@@ -640,7 +647,17 @@ export default function KochiCityTosaKueWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし＆高知城冬ライトアップ・桂浜初日の出・天然温泉宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-city-tosa-kue-katsuo-akagyu-castle-stay/"} />
+        <ShareButtons title={"【冬の高知】冬の幻の高級魚「天然クエ鍋」と脂の乗る戻り鰹・土佐あかうし"} url={"https://croud-travel.pages.dev/winter-kochi-city-tosa-kue-katsuo-akagyu-castle-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kochi-city-tosa-kue-katsuo-akagyu-castle-stay" />
 </div>

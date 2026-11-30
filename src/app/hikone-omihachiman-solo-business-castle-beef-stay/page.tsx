@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/hikone-omihachiman-solo-business-castle-beef-stay/" },
-  title: '彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳選3宿',
+  title: '彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳',
   description: '京都駅からJR新快速で約40〜50分！国宝彦根城の中堀に面し城見露天風呂と近江牛ダイニングが揃う「彦根キャッスル リゾート＆スパ」、近江八幡駅直結で快適デスクワークと広々客室を誇る「ホテルニューオウミ」、JR彦根駅東口目の前の好立地な「コンフォートホテル彦根」を徹底比較。',
   keywords: '彦根 出張 ホテル,近江八幡 ホテル 一人旅,彦根キャッスルリゾート,ホテルニューオウミ,コンフォートホテル彦根,近江牛 彦根城 水郷めぐり',
   openGraph: {
-    title: '彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳選3宿',
+    title: '彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳',
     description: '京都駅からJR新快速で約40〜50分！国宝彦根城の中堀に面し城見露天風呂と近江牛ダイニングが揃う「彦根キャッスル リゾート＆スパ」、近江八幡駅直結で快適デスクワークと広々客室を誇る「ホテルニューオウミ」、JR彦根駅東口目の前の好立地な「コンフォートホテル彦根」を徹底比較。',
     url: 'https://croud-travel.pages.dev/hikone-omihachiman-solo-business-castle-beef-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳選3宿',
+    headline: '彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳',
     description: '京都駅からJR新快速で約40〜50分！国宝彦根城の中堀に面し城見露天風呂と近江牛ダイニングが揃う「彦根キャッスル リゾート＆スパ」、近江八幡駅直結で快適デスクワークと広々客室を誇る「ホテルニューオウミ」、JR彦根駅東口目の前の好立地な「コンフォートホテル彦根」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -75,6 +75,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「彦根・近江八幡出張」国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.12 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -95,7 +102,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳選3宿"} url={"https://croud-travel.pages.dev/hikone-omihachiman-solo-business-castle-beef-stay/"} />
+        <ShareButtons title={"彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳"} url={"https://croud-travel.pages.dev/hikone-omihachiman-solo-business-castle-beef-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -413,7 +420,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -428,7 +435,7 @@ export default function ArticlePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">高島＆マキノ・白鬚神社！ 白銀のメタセコイア並木雪景色と湖中大鳥居初詣・天然鴨鍋＆近江牛名宿5選</span>
             </a>
-            <a href="/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-dog-friendly-luxury-onsen-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税厳選ガイド伊豆高原・那須高原・びわ湖長浜</span>
             </a>
@@ -467,7 +474,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳選3宿"} url={"https://croud-travel.pages.dev/hikone-omihachiman-solo-business-castle-beef-stay/"} />
+        <ShareButtons title={"彦根・近江八幡出張：国宝彦根城ビュー・名湯城見風呂・極上近江牛グルメ！湖東ビジネスを格上げする厳"} url={"https://croud-travel.pages.dev/hikone-omihachiman-solo-business-castle-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="hikone-omihachiman-solo-business-castle-beef-stay" />
 </div>

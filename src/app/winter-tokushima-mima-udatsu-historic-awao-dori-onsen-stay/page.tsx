@@ -120,6 +120,13 @@ export default function Page() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-stone-900 leading-tight">「藍商のうだつの町並みと阿波尾鶏鍋」2026-2027年冬の徳島・美馬！吉野川展望温泉と老舗名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pt-1">
             重伝建の白壁と装飾瓦が白銀に映える「脇町うだつの町並み」の冬風情！徳島が誇る極上地鶏「阿波尾鶏」の水炊きや冬の美馬そば、吉野川の清流を見下ろす天然温泉でぬくもる心安らぐ冬の歴史旅名宿5選。
@@ -130,7 +137,7 @@ export default function Page() {
       </div>
 
         {/* 導入解説セクション */}
-        {/* 宿一覧セクション */}
+        ,{/* 宿一覧セクション */}
         <section className="max-w-4xl mx-auto px-4 space-y-8 mb-12">
           <div className="text-center space-y-2">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-900">美馬・脇町・吉野川 厳選の温泉＆名宿5選</h2>

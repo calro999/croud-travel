@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 京都伏見酒蔵巡り×名水京料理
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「名水と酒蔵の歴史薫る街。京都伏見の酒蔵巡り＆名水仕込み京料理の風情宿5選」名水と酒蔵の歴史薫る街。京都伏見の酒蔵巡り＆名水仕込み京料理の風情宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             柳並木が揺れる宇治川派流と白壁土蔵が連なる風情ある伏見の街並み。銘酒を生み出す名水で丁寧に仕込まれた京料理と日本酒ペアリング、十石舟クルーズを愉しみ、古都の情緒あふれるモダン空間で寛ぐ大人の京都旅。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」へは、JR「京都駅」八条口より徒歩にて約３分。最寄りの京都駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」は『2021年開業！Wi-Fi全室無料。京都駅八条口から徒歩約3分。京都の今を感じるホテルです。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」と「ベッセルホテルカンパーナ京都五条｜サウナ付大浴場」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」へは、JR「京都駅」八条口より徒歩にて約３分。最寄りの京都駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」は『2021年開業！Wi-Fi全室無料。京都駅八条口から徒歩約3分。京都の今を感じるホテルです。 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口」と「ベッセルホテルカンパーナ京都五条｜サウナ付大浴場」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -628,7 +635,7 @@ export default function FeatureDetailPage() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/furusato-tax-shuzenji-bamboo-autumn-leaves-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/theme-solo-travel-heya-shoku-onsen-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">伊豆の小京都・修善寺温泉の竹林の小径紅葉＆桂川もみじ散策！登録文化財名宿×ふるさと納税厳選ガイド静岡</span>
             </a>
@@ -870,6 +877,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"名水と酒蔵の歴史薫る街。京都伏見の酒蔵巡り＆名水仕込み京料理の風情宿5選"} url={"https://croud-travel.pages.dev/traditional-kyoto-fushimi-sake-brewery-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="traditional-kyoto-fushimi-sake-brewery-stay" />
 </div>

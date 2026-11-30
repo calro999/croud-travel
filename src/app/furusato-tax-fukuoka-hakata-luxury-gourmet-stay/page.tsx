@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "福岡・博多をふるさと納税でお得に旅する！駅直結ラグジュアリー＆天然温泉スパ！もつ鍋・水炊き美食特集",
-    description: 'アジアのリーダー都市・九州最大の美食シティ福岡県福岡市を楽天ふるさと納税でお得に贅沢ステイ！JR博多駅直結・屋上温泉スパ＆アウトドアプールの「都ホテル 博多」、キャナルシティ直結の国際的ラグジュアリー「グランドハイアット福岡」、博多湾オーシャンビューの「ヒルトン福岡シーホーク」を徹底比較。福岡市トラベルクーポン活用術を網羅。',
+    description: 'アジアのリーダー都市・九州最大の美食シティ福岡県福岡市を楽天ふるさと納税でお得に贅沢ステイ！JR博多駅直結・屋上温泉スパ＆アウトドアプールの「都ホテル 博多」、キャナルシティ直結の国際的ラグジュアリー「グランドハイアット福岡」、博多湾オーシャンビューの「ヒルトン福岡シーホーク」を徹底比較。福岡市トラ…',
     url: 'https://croud-travel.pages.dev/furusato-tax-fukuoka-hakata-luxury-gourmet-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -50,7 +50,7 @@ export default function FurusatoArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「都ホテル博多」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「都ホテル博多」へは、博多駅直結！徒歩約１分。最寄りの博多駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「都ホテル博多」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「都ホテル博多」は『さあ、都心のリゾートへ！ここは、いつでも夏休み。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「都ホテル博多」と「ヒルトン福岡シーホーク」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「都ホテル博多」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「都ホテル博多」へは、博多駅直結！徒歩約１分。最寄りの博多駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「都ホテル博多」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「都ホテル博多」は『さあ、都心のリゾートへ！ここは、いつでも夏休み。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「都ホテル博多」と「ヒルトン福岡シーホーク」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -77,6 +77,13 @@ export default function FurusatoArticlePage() {
           <span>福岡県福岡市（博多・天神） ふるさと納税・名湯宿特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">福岡・博多をふるさと納税でお得に旅する！駅直結ラグジュアリー＆天然温泉スパ！もつ鍋・水炊き美食特集｜都ホテル博多・グランドハイアット・ヒルトンシーホーク</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
           アジアのリーダー都市・九州最大の美食シティ福岡県福岡市を楽天ふるさと納税でお得に贅沢ステイ！JR博多駅直結・屋上温泉スパ＆アウトドアプールの「都ホテル 博多」、キャナルシティ直結の国際的ラグジュアリー「グランドハイアット福岡」、博多湾オーシャンビューの「ヒルトン福岡シーホーク」を徹底比較。福岡市トラベルクーポン活用術を網羅。
         </p>
@@ -615,6 +622,16 @@ export default function FurusatoArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"福岡・博多をふるさと納税でお得に旅する！駅直結ラグジュアリー＆天然温泉スパ！もつ鍋・水炊き美食特集"} url={"https://croud-travel.pages.dev/furusato-tax-fukuoka-hakata-luxury-gourmet-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 福岡・博多をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-fukuoka-hakata-luxury-gourmet-stay" />
 </div>

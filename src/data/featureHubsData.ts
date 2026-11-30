@@ -11,11 +11,11 @@ export interface FeatureHubMeta {
 export const FEATURE_HUBS_DATA: FeatureHubMeta[] = [
   // 季節・紅葉・秋旅
   {
-    slug: "autumn-leaves",
-    title: "【全国】紅葉露天風呂＆絶景温泉旅館 完全ガイド",
-    shortTitle: "🍁 紅葉露天風呂＆絶景温泉特集",
+    slug: "winter-travel-special",
+    title: "【全国】冬の絶景温泉＆冬の美食満喫特集まとめ 500選",
+    shortTitle: "❄️ 冬の絶景温泉＆冬旅特集",
     theme: "紅葉・秋旅",
-    description: "全国屈指の紅葉名所と湯船から錦秋の絶景を一望できる人気露天風呂付き旅館ガイド。",
+    description: "カニ・ふぐ・雪見温泉・初詣・冬の味覚など、全国エリア別・目的別の冬旅特集を一挙網羅！",
     keywords: ["紅葉", "露天風呂", "秋", "絶景", "温泉", "日光", "箱根", "嵐山", "黒川温泉"],
     recommendedPrefSlugs: ["tochigi", "kanagawa", "kyoto", "kumamoto", "akita", "gunma", "nagano"]
   },

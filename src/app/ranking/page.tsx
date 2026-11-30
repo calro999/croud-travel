@@ -132,10 +132,17 @@ export default function RankingPage() {
             <span className="bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-300 bg-clip-text text-transparent">
               総合ランキングTOP50
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-emerald-100/90 text-sm md:text-base leading-relaxed font-medium">
             3,200件超の旅宿アーカイブから、宿泊者満足度★4.5以上の宿だけを厳選。
-            「絶対に外したくない特別な旅行」「大切な記念日やご褒美ステイ」に自信を持っておすすめできる全国最高峰の名宿を一挙公開します。
+            「ぜひ外したくない特別な旅行」「大切な記念日やご褒美ステイ」に自信を持っておすすめできる全国最高峰の名宿を一挙公開します。
           </p>
 
           <div className="pt-3 flex flex-wrap items-center gap-3">
@@ -296,6 +303,15 @@ export default function RankingPage() {
         hotelName="全国宿泊総合ランキングTOP50"
         price="最安値プラン＆限定クーポン"
       />
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

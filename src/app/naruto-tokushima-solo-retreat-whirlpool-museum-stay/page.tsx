@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/naruto-tokushima-solo-retreat-whirlpool-museum-stay/" },
-  title: '鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂！鳴門海峡を望む極上リゾート厳選3宿',
+  title: '鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂',
   description: '徳島空港や高速鳴門バス停からアクセス良好！鳴門海峡のオーシャンビューと阿波山海の幸バイキングを誇る「アオアヲ ナルト リゾート」、全室にジャグジー露天風呂を備える大人の隠れ家「リゾートホテル モアナコースト」、JR徳島駅直結の最高峰シティホテル「ＪＲホテルクレメント徳島」を徹底比較。',
   keywords: '鳴門 一人旅 ホテル,アオアヲナルトリゾート ひとり,モアナコースト 宿泊,JRホテルクレメント徳島,大塚国際美術館 鳴門の渦潮',
   openGraph: {
-    title: '鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂！鳴門海峡を望む極上リゾート厳選3宿',
+    title: '鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂',
     description: '徳島空港や高速鳴門バス停からアクセス良好！鳴門海峡のオーシャンビューと阿波山海の幸バイキングを誇る「アオアヲ ナルト リゾート」、全室にジャグジー露天風呂を備える大人の隠れ家「リゾートホテル モアナコースト」、JR徳島駅直結の最高峰シティホテル「ＪＲホテルクレメント徳島」を徹底比較。',
     url: 'https://croud-travel.pages.dev/naruto-tokushima-solo-retreat-whirlpool-museum-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂！鳴門海峡を望む極上リゾート厳選3宿',
+    headline: '鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂',
     description: '徳島空港や高速鳴門バス停からアクセス良好！鳴門海峡のオーシャンビューと阿波山海の幸バイキングを誇る「アオアヲ ナルト リゾート」、全室にジャグジー露天風呂を備える大人の隠れ家「リゾートホテル モアナコースト」、JR徳島駅直結の最高峰シティホテル「ＪＲホテルクレメント徳島」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -75,6 +75,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「鳴門・徳島ひとり旅・南欧風おこもり」鳴門の渦潮・大塚国際美術館・全室客室露天風呂！鳴門海峡を望む極上リゾート厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.12 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -95,7 +102,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂！鳴門海峡を望む極上リゾート厳選3宿"} url={"https://croud-travel.pages.dev/naruto-tokushima-solo-retreat-whirlpool-museum-stay/"} />
+        <ShareButtons title={"鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂"} url={"https://croud-travel.pages.dev/naruto-tokushima-solo-retreat-whirlpool-museum-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -414,7 +421,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -468,7 +475,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂！鳴門海峡を望む極上リゾート厳選3宿"} url={"https://croud-travel.pages.dev/naruto-tokushima-solo-retreat-whirlpool-museum-stay/"} />
+        <ShareButtons title={"鳴門・徳島ひとり旅・南欧風おこもり：鳴門の渦潮・大塚国際美術館・全室客室露天風呂"} url={"https://croud-travel.pages.dev/naruto-tokushima-solo-retreat-whirlpool-museum-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="naruto-tokushima-solo-retreat-whirlpool-museum-stay" />
 </div>

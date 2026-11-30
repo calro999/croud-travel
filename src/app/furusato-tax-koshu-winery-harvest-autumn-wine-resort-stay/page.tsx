@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイド2026」',
+  title: '11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイ',
   description: '10〜11月は日本ワイン発祥の地・山梨甲州勝沼がもっとも輝く収穫と新酒（山梨ヌーボー）のシーズン！約30軒の個性豊かなワイナリーでの試飲巡りと、美肌の名湯・石和温泉の掛け流し湯に癒やされる「ホテル古柏園」「ホテル平安」「中村屋旅館」。甲州牛ステーキとワインのマリアージュを、',
   keywords: ["11月3日解禁！山梨ヌーボー", "ふるさと納税", "2026", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-koshu-winery-harvest-autumn-wine-resort-stay/"
   },
   openGraph: {
-    title: '11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイド2026」',
-    description: '10〜11月は日本ワイン発祥の地・山梨甲州勝沼がもっとも輝く収穫と新酒（山梨ヌーボー）のシーズン！約30軒の個性豊かなワイナリーでの試飲巡りと、美肌の名湯・石和温泉の掛け流し湯に癒やされる「ホテル古柏園」「ホテル平安」「中村屋旅館」。甲州牛ステーキとワインのマリアージュを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイ',
+    description: '10〜11月は日本ワイン発祥の地・山梨甲州勝沼がもっとも輝く収穫と新酒（山梨ヌーボー）のシーズン！約30軒の個性豊かなワイナリーでの試飲巡りと、美肌の名湯・石和温泉の掛け流し湯に癒やされる「ホテル古柏園」「ホテル平安」「中村屋旅館」。甲州牛ステーキとワインのマリアージュを、楽天ふるさと納税トラベルク…',
     url: 'https://croud-travel.pages.dev/furusato-tax-koshu-winery-harvest-autumn-wine-resort-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -48,7 +48,7 @@ export default function FurusatoKoshuWineryHarvestStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「石和温泉 ホテル古柏園」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「石和温泉 ホテル古柏園」へは、ＪＲ中央線 石和温泉駅下車徒歩7分、高速バス徒歩１０分（送迎無料）。最寄りの石和温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「石和温泉 ホテル古柏園」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「石和温泉 ホテル古柏園」は『楽天ブロンズアワード2025受賞★甲州会席が好評の宿◆展望ラウンジで山梨ワインを堪能！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「石和温泉 ホテル古柏園」と「石和温泉 ホテル平安」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「石和温泉 ホテル古柏園」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「石和温泉 ホテル古柏園」へは、ＪＲ中央線 石和温泉駅下車徒歩7分、高速バス徒歩１０分（送迎無料）。最寄りの石和温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「石和温泉 ホテル古柏園」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「石和温泉 ホテル古柏園」は『楽天ブロンズアワード2025受賞★甲州会席が好評の宿◆展望ラウンジで山梨ワインを堪能！ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「石和温泉 ホテル古柏園」と「石和温泉 ホテル平安」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -68,7 +68,14 @@ export default function FurusatoKoshuWineryHarvestStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               山梨甲州勝沼ワイナリー新酒ワイン＆石和名湯リゾート特集
             </span>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイド2026」</h1>
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-serif tracking-tight leading-snug">11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10〜11月は日本ワイン発祥の地・山梨甲州勝沼がもっとも輝く収穫と新酒（山梨ヌーボー）のシーズン！約30軒の個性豊かなワイナリーでの試飲巡りと、美肌の名湯・石和温泉の掛け流し湯に癒やされる「ホテル古柏園」「ホテル平安」「中村屋旅館」。甲州牛ステーキとワインのマリアージュを、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
@@ -87,7 +94,7 @@ export default function FurusatoKoshuWineryHarvestStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイド2026」"} url={"https://croud-travel.pages.dev/furusato-tax-koshu-winery-harvest-autumn-wine-resort-stay/"} />
+        <ShareButtons title={"11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイ"} url={"https://croud-travel.pages.dev/furusato-tax-koshu-winery-harvest-autumn-wine-resort-stay/"} />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
@@ -95,7 +102,7 @@ export default function FurusatoKoshuWineryHarvestStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">ぶどう畑が黄金に染まる勝沼の丘、樽から注がれる出来立て新酒。美肌温泉と甲州牛マリアージュに酔いしれる秋の休日</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            日本ワインの銘醸地として世界から注目を集める山梨県・甲州市勝沼および笛吹市エリア。10月から11月にかけては、ぶどうの収穫が最盛期を迎え、毎年11月3日には出来立ての新酒「山梨ヌーボー（甲州・マスカット・ベーリーA）」が一斉に解禁されます。丘一面に広がるぶどう畑が秋色に色づく中、歴史あるワイナリーを巡って限定ワインや搾りたてのぶどうジュースを試飲し、お気に入りの一本を見つける旅はワイン愛好家にとって至福の体験。そして観光の後は、山梨屈指の湧出量を誇る「石和温泉」のアルカリ性単純温泉でゆったりと湯浴み。さらりとして肌に優しい名湯でリフレッシュした後は、最高級「甲州牛」の鉄板焼きや溶岩焼きとともに、地元ソムリエが厳選した勝沼ワインとの極上ペアリングを心ゆくまで満喫できます。屋上展望露天風呂から甲府盆地の夜景と南アルプスを望む「ホテル古柏園」、広大な日本庭園と自家源泉掛け流しの大浴場を誇る「ホテル平安」、そして勝沼ぶどうの丘やワイナリーへのアクセス抜群な老舗「中村屋旅館」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して実質自己負担2,000円でお得に予約し、芳醇な秋のワインリゾート旅へ出かけましょう。
+            日本ワインの銘醸地として世界から注目を集める山梨県・甲州市勝沼および笛吹市エリア。10月から11月にかけては、ぶどうの収穫が最盛期を迎え、毎年11月3日には出来立ての新酒「山梨ヌーボー（甲州・マスカット・ベーリーA）」が一斉に解禁されます。丘一面に広がるぶどう畑が秋色に色づく中、歴史あるワイナリーを巡って限定ワインや搾りたてのぶどうジュースを試飲し、お気に入りの一本を見つける旅はワイン愛好家にとって至福の体験。そして観光の後は、山梨屈指の湧出量を誇る「石和温泉」のアルカリ性単純温泉でゆったりと湯浴み。さらりとして肌に優しい名湯でリフレッシュした後は、極上「甲州牛」の鉄板焼きや溶岩焼きとともに、地元ソムリエが厳選した勝沼ワインとの極上ペアリングを心ゆくまで満喫できます。屋上展望露天風呂から甲府盆地の夜景と南アルプスを望む「ホテル古柏園」、広大な日本庭園と自家源泉掛け流しの大浴場を誇る「ホテル平安」、そして勝沼ぶどうの丘やワイナリーへのアクセス抜群な老舗「中村屋旅館」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して実質自己負担2,000円でお得に予約し、芳醇な秋のワインリゾート旅へ出かけましょう。
           </p>
         </section>
 
@@ -520,7 +527,7 @@ export default function FurusatoKoshuWineryHarvestStayPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「山梨・八ヶ岳＆清里高原」清里テラス・萌木の村＆八ヶ岳南麓・星空温泉リゾート 厳選ガイド</span>
             </a>
-            <a href="/autumn-budget-yamanashi-kofu-station-shosenkyo-houtou-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-yamanashi-kofu-wine-houtou-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「甲府駅前」昇仙峡の錦秋＆名物ほうとう！3,000円台〜泊まれる格安・高コスパ宿5選</span>
             </a>
@@ -555,11 +562,11 @@ export default function FurusatoKoshuWineryHarvestStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイド2026」"} url={"https://croud-travel.pages.dev/furusato-tax-koshu-winery-harvest-autumn-wine-resort-stay/"} />
+        <ShareButtons title={"11月3日解禁！山梨ヌーボー＆甲州勝沼ワイナリー巡り×石和温泉美食リゾート「ふるさと納税厳選ガイ"} url={"https://croud-travel.pages.dev/furusato-tax-koshu-winery-harvest-autumn-wine-resort-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -612,6 +619,16 @@ export default function FurusatoKoshuWineryHarvestStayPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 11月3日解禁の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-koshu-winery-harvest-autumn-wine-resort-stay" />
 </div>
         </section>

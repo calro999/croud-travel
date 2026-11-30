@@ -134,6 +134,13 @@ export default function FeaturePage() {
             <span>SUP体験＆オーシャンビュー温泉</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight drop-shadow-md">「絶景SUP＆マリンリゾート」海を一望するインフィニティ温泉とオーシャンフロント宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base md:text-xl text-stone-100 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
             透明度抜群の海で楽しむスタンドアップパドルボード（SUP）体験！海上に立って海上散歩を楽しんだ後は、水平線と一体になるインフィニティ露天風呂と獲れたて海の幸ディナーを満喫する爽快リゾート旅。
           </p>
@@ -155,7 +162,7 @@ export default function FeaturePage() {
       <main className="max-w-5xl mx-auto px-4 py-8 md:py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」へは、伊豆高原駅よりバス17分 バス停より徒歩10分。最寄りの伊豆高原駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」は『伊豆シャボテン動物公園がゼロ距離！大室山を身近に体感できる全室オーシャンビューのホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」と「伊豆ホテル リゾート＆スパ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」へは、伊豆高原駅よりバス17分 バス停より徒歩10分。最寄りの伊豆高原駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」は『伊豆シャボテン動物公園がゼロ距離！大室山を身近に体感できる全室オーシャンビューのホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＳＫＹ－ＨＩＬＬ ＨＯＴＥＬ 伊豆高原」と「伊豆ホテル リゾート＆スパ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -399,7 +406,7 @@ export default function FeaturePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">いわき湯本温泉ひとり旅・三函の名湯おこもり：日本三古湯・毎分5トン自噴硫黄泉・常磐もの海鮮！フラガール温泉郷厳選3宿</span>
             </a>
-            <a href="/furusato-tax-three-great-valley-train-views-scenic-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-three-great-train-views-scenic-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三大渓谷鉄道＆嵯峨野トロッコ・大井川SL・只見線の絶景鉄道旅と名湯宿×ふるさと納税厳選ガイド京都・静岡・福島</span>
             </a>
@@ -435,6 +442,16 @@ export default function FeaturePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"絶景SUP＆マリンリゾート：海を一望するインフィニティ温泉とオーシャンフロント宿5選"} url={"https://croud-travel.pages.dev/super-panoramic-coastal-sup-surfing-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="super-panoramic-coastal-sup-surfing-stay" />
 </div>

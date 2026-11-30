@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/miyagi-naruko-solo-retreat-onsen-stay/" },
-  title: '鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿',
+  title: '鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美',
   description: '国内11種類の泉質のうち8種類が湧く奇跡の温泉郷・鳴子！エメラルドグリーンなど日によって湯色が変化する硫黄泉が評判の老舗「鳴子ホテル」、源蔵の湯など多彩な湯処を誇る名門「鳴子観光ホテル」、秋の宮温泉郷の渓流沿いで極上の静寂を味わう「稲住温泉」を徹底比較。',
   keywords: '鳴子温泉 一人旅 宿,鳴子 ホテル 一人 温泉,鳴子ホテル,鳴子観光ホテル,稲住温泉,鳴子峡 こけし ひとり旅',
   openGraph: {
-    title: '鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿',
+    title: '鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美',
     description: '国内11種類の泉質のうち8種類が湧く奇跡の温泉郷・鳴子！エメラルドグリーンなど日によって湯色が変化する硫黄泉が評判の老舗「鳴子ホテル」、源蔵の湯など多彩な湯処を誇る名門「鳴子観光ホテル」、秋の宮温泉郷の渓流沿いで極上の静寂を味わう「稲住温泉」を徹底比較。',
     url: 'https://croud-travel.pages.dev/miyagi-naruko-solo-retreat-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿',
+    headline: '鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美',
     description: '国内11種類の泉質のうち8種類が湧く奇跡の温泉郷・鳴子！エメラルドグリーンなど日によって湯色が変化する硫黄泉が評判の老舗「鳴子ホテル」、源蔵の湯など多彩な湯処を誇る名門「鳴子観光ホテル」、秋の宮温泉郷の渓流沿いで極上の静寂を味わう「稲住温泉」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             宮城・鳴子温泉ひとり旅＆多彩泉質湯治おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「鳴子温泉ひとり旅・湯めぐりこけしおこもり」日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿"} url={"https://croud-travel.pages.dev/miyagi-naruko-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美"} url={"https://croud-travel.pages.dev/miyagi-naruko-solo-retreat-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -359,7 +366,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -421,9 +428,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -607,7 +614,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美！千年の湯治場で心ほぐれる極上厳選3宿"} url={"https://croud-travel.pages.dev/miyagi-naruko-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"鳴子温泉ひとり旅・湯めぐりこけしおこもり：日本屈指の多種泉質・源蔵の湯・鳴子峡渓谷美"} url={"https://croud-travel.pages.dev/miyagi-naruko-solo-retreat-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="miyagi-naruko-solo-retreat-onsen-stay" />
 </div>

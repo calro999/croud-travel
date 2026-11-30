@@ -72,6 +72,13 @@ export default function KusatsuVsIkahoPage() {
     <main className="max-w-4xl mx-auto px-4 py-12 md:py-16 text-slate-800">
       <header className="mb-12">
         <h1 className="font-journal-serif text-3xl md:text-5xl font-bold text-emerald-900 leading-tight mb-6">「草津温泉 vs 伊香保温泉 どっちがいい？」<br className="hidden md:block"/>泉質・街歩き・アクセス・宿を7項目で徹底比較</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-lg text-slate-600 leading-relaxed bg-emerald-50 p-6 rounded-3xl border border-emerald-100">
           群馬県が誇る日本屈指の二大名湯、「草津温泉」と「伊香保温泉」。
           週末の温泉旅行を計画する際、「ぶっちゃけどっちがいいの？」と迷う方も多いはず。
@@ -243,13 +250,13 @@ export default function KusatsuVsIkahoPage() {
           <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
             <h3 className="font-bold text-slate-800 mb-2">Q. 冬場（12月〜3月）にノーマルタイヤの車で行けますか？</h3>
             <p className="text-sm text-slate-600 leading-relaxed">
-              草津温泉は標高約1,200mの豪雪地帯に位置するため、冬期はスタッドレスタイヤまたはチェーンが絶対に必須です。ノーマルタイヤの場合は都内からの直行高速バスを利用するのが最も安全で確実です。
+              草津温泉は標高約1,200mの豪雪地帯に位置するため、冬期はスタッドレスタイヤまたはチェーンがぜひ必須です。ノーマルタイヤの場合は都内からの直行高速バスを利用するのが最も安全で確実です。
             </p>
           </div>
         </div>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"草津温泉と伊香保温泉、電車とバスだけで行くならどっちが楽？","acceptedAnswer":{"@type":"Answer","text":"所要時間の手軽さなら伊香保温泉（新宿・東京から高速バスで約2時間30分）、乗り換えなしの直行高速バスが充実している点では草津温泉（バスタ新宿・東京駅から直行便で約3時間30分〜4時間）も非常に快適です。どちらも車なしで完全に回ることができます。"}},{"@type":"Question","name":"カップルや女子旅で行くならどちらがおすすめですか？","acceptedAnswer":{"@type":"Answer","text":"石段街のレトロな雰囲気や射的、水沢うどんのランチ、おしゃれなカフェ巡りを楽しみたいなら伊香保温泉がおすすめ。夜の湯畑ライトアップや圧倒的な硫黄泉の湯浴み、外湯巡りを楽しみたいなら草津温泉が最適です。"}},{"@type":"Question","name":"草津と伊香保、1泊2日で両方ハシゴすることは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"レンタカーや自家用車であれば約1時間〜1時間20分で移動可能なため、1日目昼に伊香保石段街を散策し、夕方に草津温泉の宿にチェックインするハシゴ旅行も大人気です。公共交通機関の場合は高崎駅・渋川駅経由で約2時間〜2時間半で移動できます。"}},{"@type":"Question","name":"冬場（12月〜3月）にノーマルタイヤの車で行けますか？","acceptedAnswer":{"@type":"Answer","text":"草津温泉は標高約1,200mの豪雪地帯に位置するため、冬期はスタッドレスタイヤまたはチェーンが絶対に必須です。ノーマルタイヤの場合は都内からの直行高速バスを利用するのが最も安全で確実です。伊香保温泉も降雪・凍結リスクがあるため冬用タイヤを推奨します。"}}]}) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「泉質・街歩き・アクセス・宿を7項目で徹底比較」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 草津温泉 vs 伊香保温泉 どっちがいい？：泉質・街歩き・アクセス・宿を7項目で徹底比較エリアでは、「草津温泉　湯畑展望露天の宿　ぬ志勇旅館（ぬしゆうりょかん）」（楽天評価★4.39・クチコミ567件、所在地：群馬県吾妻郡草津町446）をはじめとする宿を拠点にし、最寄り駅（長野原草津口）やアクセス条件（長野原草津口駅から草津温泉行きバスで約２０分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 宿泊予約時は最安料金目安（例：「伊香保温泉　大衆旅館　ふくぜん」は1名あたり¥6,400〜）や駐車場条件（有り　１４台　無料　予約不要）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
         />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -288,7 +295,7 @@ export default function KusatsuVsIkahoPage() {
       )}
         
 
-        {/* FAQ Section */}
+        ,{/* FAQ Section */}
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />

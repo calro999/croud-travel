@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮＆伊豆牛石焼きステーキを満喫するオーシャンビュー名宿5選',
-  description: '11月から12月にかけて、伊豆半島東海岸の熱川温泉（あたがわおんせん）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
+  title: '【冬の静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮',
+  description: '11月から12月にかけて、伊豆半島東海岸の熱川温泉（あたがわおんせん）の魅力とおすすめ宿泊施設を詳しくご紹介します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '熱川温泉 宿泊, 熱川プリンスホテル, 熱川館, ホテルカターラ, 熱川ハイツ, 吉祥CAREN, 地金目鯛姿煮, 水平線日の出 11月 12月, 伊豆牛, 東伊豆',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay/"
   },
   openGraph: {
-    title: '【11・12月静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮＆伊豆牛石焼きステーキを満喫するオーシャンビュー名宿5選',
-    description: '11月から12月にかけて、伊豆半島東海岸の熱川温泉（あたがわおんせん）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
+    title: '【冬の静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮',
+    description: '11月から12月にかけて、伊豆半島東海岸の熱川温泉（あたがわおんせん）の魅力とおすすめ宿泊施設を詳しくご紹介します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -122,7 +122,7 @@ export default function WinterShizuokaAtagawaPage() {
               access: "伊豆熱川駅より送迎有り（13:30～16:00）",
               special: "大自然の中のかけ流し天然温泉と極上のスパトリートメントにフレンチ懐石。身体と心に安らぎのご褒美を。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F38120%2F38120.html",
-              story: "熱川温泉のすぐ隣、東伊豆・北川（ほっかわ）温泉の海岸沿い高台に佇み、相模灘を一望する絶景インフィニティ露天風呂と極上のフレンチ懐石で名高い最高級スモールラグジュアリー旅館「伊豆北川温泉 お祝いの宿 吉祥ＣＡＲＥＮ（カレン）」。館内は和の優雅さと洋の快適性が美しく調和した大人の隠れ家。宿の代名詞である空中露天風呂「碧海」や「望海」は、海と空に溶け込むかのようなインフィニティ設計で、初冬の海原を黄金色に染めるサンライズや月夜のムーンロードは言葉を失う美しさです。夕食は伊豆の海山の幸を繊細なフレンチの手法で昇華させた「フレンチ懐石」。伊豆名物の金目鯛や伊勢海老、天城鹿肉や黒毛和牛が芸術的なコース仕立てで運ばれ、記念日や大人の贅沢旅に最高峰の評価を得ています。",
+              story: "熱川温泉のすぐ隣、東伊豆・北川（ほっかわ）温泉の海岸沿い高台に佇み、相模灘を一望する絶景インフィニティ露天風呂と極上のフレンチ懐石で名高い極上スモールラグジュアリー旅館「伊豆北川温泉 お祝いの宿 吉祥ＣＡＲＥＮ（カレン）」。館内は和の優雅さと洋の快適性が美しく調和した大人の隠れ家。宿の代名詞である空中露天風呂「碧海」や「望海」は、海と空に溶け込むかのようなインフィニティ設計で、初冬の海原を黄金色に染めるサンライズや月夜のムーンロードは言葉を失う美しさです。夕食は伊豆の海山の幸を繊細なフレンチの手法で昇華させた「フレンチ懐石」。伊豆名物の金目鯛や伊勢海老、天城鹿肉や黒毛和牛が芸術的なコース仕立てで運ばれ、記念日や大人の贅沢旅に最高峰の評価を得ています。",
               roomTip: "展望風呂付き客室またはコーナースイート。プライベートバルコニーから相模灘の水平線を一望し、アロマ香る極上の空間で大人のリラクゼーションを堪能。",
               gourmetTip: "「吉祥フレンチ懐石・冬の贅」。伊豆近海産地金目鯛のポワレ・サフランソース、伊勢海老のグリル、黒毛和牛ロース肉のロティ、冬の伊豆柑橘デザート。",
               highlights: [
@@ -168,7 +168,7 @@ export default function WinterShizuokaAtagawaPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮＆伊豆牛石焼きステーキを満喫するオーシャンビュー名宿5選",
+        'headline': "【冬の静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮",
         'description': "11月から12月にかけて、伊豆半島東海岸の熱川温泉（あたがわおんせん）は、約100度の高温泉が吹き出す温泉櫓（やぐら）から白い湯けむりが温泉街一面に立ち上り、初冬の温泉情緒が最高潮を迎えます。相模灘と正面に浮かぶ伊豆大島の水平線から昇る劇的な日の出を望む絶景露天風呂、南国情緒と温もりあふれる熱川バナナワニ園や温泉玉子作り体験。そして冬に向けて最も脂が乗り旨味が凝縮する名物「地金目鯛」のこってり甘辛姿煮やしゃぶしゃぶ、ジューシーな伊豆牛ステーキ、伊勢海老を味わう厳選オーシャンビュー名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay/',
@@ -225,6 +225,13 @@ export default function WinterShizuokaAtagawaPage() {
             <span className="block text-teal-300 text-lg sm:text-2xl mt-3 font-normal">
               名物地金目鯛姿煮＆伊豆牛石焼きステーキを満喫するオーシャンビュー名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、東伊豆の熱川温泉は約100度の高温泉が噴き出す温泉櫓から白い湯けむりが街一面に立ち込める初冬の温泉情緒に包まれます。相模灘と伊豆大島の水平線から昇る神々しい日の出を望む絶景露天風呂、温泉玉子作りや足湯散策。そして脂が乗り切った東伊豆名物「地金目鯛」のこってり姿煮やしゃぶしゃぶ、伊豆牛ステーキを心ゆくまで堪能する厳選オーシャンビュー名宿5選を徹底解説します。
@@ -247,7 +254,7 @@ export default function WinterShizuokaAtagawaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮＆伊豆牛石焼きステーキを満喫するオーシャンビュー名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮"} url={"https://croud-travel.pages.dev/winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -605,7 +612,17 @@ export default function WinterShizuokaAtagawaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮＆伊豆牛石焼きステーキを満喫するオーシャンビュー名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の静岡・熱川温泉＆東伊豆の湯けむりと水平線日の出露天】名物地金目鯛姿煮"} url={"https://croud-travel.pages.dev/winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-atagawa-onsen-ocean-sunrise-kinmedai-stay" />
 </div>

@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay/" },
-  title: "新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席",
-  description: '上越新幹線で東京から最速約70分！川端康成の小説『雪国』の舞台として知られる越後湯沢温泉。四季折々の野花と畳敷きの温もりが心地よい「松泉閣花月」、谷川連峰の大パノラマと自家源泉かけ流しを誇る高台の名宿「一望千里 御湯宿 中屋」、大露天風呂と充実設備で気軽に滞在できる「湯沢東映ホテル」を楽天API最新データに基づき徹底比較。',
+  title: "新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂",
+  description: '上越新幹線で東京から最速約70分！川端康成の小説『雪国』の舞台として知られる越後湯沢温泉。四季折々の野花と畳敷きの温もりが心地よい「松泉閣花月」、谷川連峰の大パノラマと自家源泉かけ流しを誇る高台の名宿「一望千里 御湯宿 中屋」、大露天風呂と充実設備で気軽に滞在できる「湯沢東映ホテル」を楽天API最新データに基…',
   keywords: '越後湯沢温泉 一人旅 宿,越後湯沢 ホテル 一人 温泉,松泉閣花月 一人旅,御湯宿 中屋,湯沢東映ホテル,越後湯沢 ひとり旅 おこもり',
   openGraph: {
-    title: "新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席",
-    description: '上越新幹線で東京から最速約70分！川端康成の小説『雪国』の舞台として知られる越後湯沢温泉。四季折々の野花と畳敷きの温もりが心地よい「松泉閣花月」、谷川連峰の大パノラマと自家源泉かけ流しを誇る高台の名宿「一望千里 御湯宿 中屋」、大露天風呂と充実設備で気軽に滞在できる「湯沢東映ホテル」を楽天API最新データに基づき徹底比較。',
+    title: "新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂",
+    description: '上越新幹線で東京から最速約70分！川端康成の小説『雪国』の舞台として知られる越後湯沢温泉。四季折々の野花と畳敷きの温もりが心地よい「松泉閣花月」、谷川連峰の大パノラマと自家源泉かけ流しを誇る高台の名宿「一望千里 御湯宿 中屋」、大露天風呂と充実設備で気軽に滞在できる「湯沢東映ホテル」を楽天API最新データに基…',
     url: 'https://croud-travel.pages.dev/niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -23,8 +23,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席！白銀の温泉郷厳選3宿',
-    description: '上越新幹線で東京から最速約70分！川端康成の小説『雪国』の舞台として知られる越後湯沢温泉。四季折々の野花と畳敷きの温もりが心地よい「松泉閣花月」、谷川連峰の大パノラマと自家源泉かけ流しを誇る高台の名宿「一望千里 御湯宿 中屋」、大露天風呂と充実設備で気軽に滞在できる「湯沢東映ホテル」を楽天API最新データに基づき徹底比較。',
+    headline: '新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂！白銀の温泉郷厳選3宿',
+    description: '上越新幹線で東京から最速約70分！川端康成の小説『雪国』の舞台として知られる越後湯沢温泉。四季折々の野花と畳敷きの温もりが心地よい「松泉閣花月」、谷川連峰の大パノラマと自家源泉かけ流しを誇る高台の名宿「一望千里 御湯宿 中屋」、大露天風呂と充実設備で気軽に滞在できる「湯沢東映ホテル」を楽天API最新データに基…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・出張調査班',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             新潟・越後湯沢温泉ひとり旅＆雪国文学湯治おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり」新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席！白銀の温泉郷厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席"} url={"https://croud-travel.pages.dev/niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay/"} />
+        <ShareButtons title={"新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂"} url={"https://croud-travel.pages.dev/niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -360,14 +367,14 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/autumn-budget-niigata-station-echigo-sake-shinmai-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-niigata-station-shinmai-sake-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">新潟駅前：新米コシヒカリ＆越後地酒利き酒・万代橋！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
@@ -422,9 +429,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席！白銀の温泉郷厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂！白銀の温泉郷厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席！白銀の温泉郷厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂！白銀の温泉郷厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -546,7 +553,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席"} url={"https://croud-travel.pages.dev/niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay/"} />
+        <ShareButtons title={"新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂"} url={"https://croud-travel.pages.dev/niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay" />
 </div>

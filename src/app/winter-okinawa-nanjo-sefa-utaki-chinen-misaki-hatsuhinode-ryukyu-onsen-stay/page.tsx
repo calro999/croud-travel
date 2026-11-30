@@ -5,13 +5,13 @@ import Link from 'next/link';
 import { Star, MapPin, Calendar, Compass, ShieldCheck, Heart, Sparkles, ExternalLink, ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城！美ら海絶景と琉球温泉・あぐー豚名宿5選',
+  title: '琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城',
   description: '琉球王国最高の聖地・世界遺産「斎場御嶽」の新春開運祈願と、神の島・久高島を仰ぐ知念岬の感動初日の出！冬でも平均気温18℃前後の心地よい南城市。太平洋を望む絶景天然温泉やあぐー豚しゃぶしゃぶ・近海魚料理に癒やされる冬の南沖縄厳選リゾート名宿5選。',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-okinawa-nanjo-sefa-utaki-chinen-misaki-hatsuhinode-ryukyu-onsen-stay/',
   },
   openGraph: {
-    title: '琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城！美ら海絶景と琉球温泉・あぐー豚名宿5選',
+    title: '琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城',
     description: '琉球王国最高の聖地・世界遺産「斎場御嶽」の新春開運祈願と、神の島・久高島を仰ぐ知念岬の感動初日の出！冬でも平均気温18℃前後の心地よい南城市。太平洋を望む絶景天然温泉やあぐー豚しゃぶしゃぶ・近海魚料理に癒やされる冬の南沖縄厳選リゾート名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-okinawa-nanjo-sefa-utaki-chinen-misaki-hatsuhinode-ryukyu-onsen-stay/',
     siteName: '冬の日本厳選旅行ガイド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城！美ら海絶景と琉球温泉・あぐー豚名宿5選',
+    title: '琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城',
     description: '琉球王国最高の聖地・世界遺産「斎場御嶽」の新春開運祈願と、神の島・久高島を仰ぐ知念岬の感動初日の出！冬でも平均気温18℃前後の心地よい南城市。太平洋を望む絶景天然温泉やあぐー豚しゃぶしゃぶ・近海魚料理に癒やされる冬の南沖縄厳選リゾート名宿5選。',
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/187553/187553.jpg'],
   },
@@ -135,38 +135,7 @@ export default function Page() {
           "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F75371%2F75371.html"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://croud-travel.pages.dev/winter-okinawa-nanjo-sefa-utaki-chinen-misaki-hatsuhinode-ryukyu-onsen-stay#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "冬の沖縄旅行の最大の魅力は何ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "冬の沖縄は台風の心配がほぼゼロで、湿度が低く非常に過ごしやすいのが大きな魅力です。真夏の強い日差しに邪魔されることなく世界遺産や自然散策をじっくり満喫でき、航空券やリゾートホテルの価格も落ち着くため、上質な滞在をリーズナブルに楽しめます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "斎場御嶽を参拝する際のマナーや注意点はありますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "斎場御嶽は現在も地元の方々にとって極めて神聖な祈りの場（拝所）です。大声での会話や岩肌への落書き、立ち入り禁止区域への侵入は固く禁じられています。露出の多い服装を避け、敬虔な気持ちで静かに歩きましょう。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "知念岬で初日の出を見る場合のポイントは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元旦の日の出時刻は例年7:15頃です。周辺の駐車場は6:00過ぎから混み合いますので、日の出の45分前には到着しておくことをおすすめします。海風が冷たいため防寒具をしっかり着用してください。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -204,6 +173,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold leading-tight tracking-tight text-white drop-shadow-sm">「琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出」2026-2027年冬の沖縄・南城！美ら海絶景と琉球温泉・あぐー豚名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-cyan-100/90 leading-relaxed max-w-3xl pt-2">
               琉球王国最高の聖地・世界遺産「斎場御嶽」の新春開運祈願と、神の島・久高島を仰ぐ知念岬の感動初日の出！冬でも平均気温18℃前後の心地よい南城市。太平洋を望む絶景天然温泉やあぐー豚しゃぶしゃぶ・近海魚料理に癒やされる冬の南沖縄厳選リゾート名宿5選。
@@ -211,7 +187,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城！美ら海絶景と琉球温泉・あぐー豚名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-nanjo-sefa-utaki-chinen-misaki-hatsuhinode-ryukyu-onsen-stay/"} />
+        <ShareButtons title={"琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城"} url={"https://croud-travel.pages.dev/winter-okinawa-nanjo-sefa-utaki-chinen-misaki-hatsuhinode-ryukyu-onsen-stay/"} />
       </div>
 
         {/* メインコンテンツエリア */}
@@ -739,7 +715,7 @@ export default function Page() {
         </div>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城！美ら海絶景と琉球温泉・あぐー豚名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-nanjo-sefa-utaki-chinen-misaki-hatsuhinode-ryukyu-onsen-stay/"} />
+        <ShareButtons title={"琉球最高の聖地・斎場御嶽新春祈願と知念岬初日の出：2026-2027年冬の沖縄・南城"} url={"https://croud-travel.pages.dev/winter-okinawa-nanjo-sefa-utaki-chinen-misaki-hatsuhinode-ryukyu-onsen-stay/"} />
       </div>
       </article>
     </>

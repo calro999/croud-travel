@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/event-expedition-oshi-live-comfort-stay/" },
-  title: 'ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル 厳選3選',
-  description: '東京ドーム、Zepp Shinjuku、ぴあアリーナMM・Kアリーナ横浜などでのライブや観劇・フェス遠征を最高の思い出に！ドーム目の前でうちわも入る限定プランがある「東京ドームホテル」、歌舞伎町タワー直結で大画面スピーカー搭載の「HOTEL GROOVE SHINJUKU」、みなとみらいのライブ会場へ徒歩圏の「横浜東急REIホテル」を徹底特集。',
+  title: 'ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル',
+  description: '東京ドーム、Zepp Shinjuku、ぴあアリーナMM・Kアリーナ横浜などでのライブや観劇・フェス遠征を最高の思い出に！ドーム目の前でうちわも入る限定プランがある「東京ドームホテル」、歌舞伎町タワー直結で大画面スピーカー搭載の「HOTEL GROOVE SHINJUKU」、みなとみらいのライブ会場へ徒歩圏の…',
   keywords: '東京ドーム 遠征 ホテル,推し活 ホテル 東京,ライブ遠征 ホテル おすすめ,ぴあアリーナ ホテル,HOTEL GROOVE SHINJUKU 遠征',
   openGraph: {
-    title: 'ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル 厳選3選',
-    description: '東京ドーム、Zepp Shinjuku、ぴあアリーナMM・Kアリーナ横浜などでのライブや観劇・フェス遠征を最高の思い出に！ドーム目の前でうちわも入る限定プランがある「東京ドームホテル」、歌舞伎町タワー直結で大画面スピーカー搭載の「HOTEL GROOVE SHINJUKU」、みなとみらいのライブ会場へ徒歩圏の「横浜東急REIホテル」を徹底特集。',
+    title: 'ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル',
+    description: '東京ドーム、Zepp Shinjuku、ぴあアリーナMM・Kアリーナ横浜などでのライブや観劇・フェス遠征を最高の思い出に！ドーム目の前でうちわも入る限定プランがある「東京ドームホテル」、歌舞伎町タワー直結で大画面スピーカー搭載の「HOTEL GROOVE SHINJUKU」、みなとみらいのライブ会場へ徒歩圏の…',
     url: 'https://croud-travel.pages.dev/event-expedition-oshi-live-comfort-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -24,8 +24,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル 厳選3選',
-    description: '東京ドーム、Zepp Shinjuku、ぴあアリーナMM・Kアリーナ横浜などでのライブや観劇・フェス遠征を最高の思い出に！ドーム目の前でうちわも入る限定プランがある「東京ドームホテル」、歌舞伎町タワー直結で大画面スピーカー搭載の「HOTEL GROOVE SHINJUKU」、みなとみらいのライブ会場へ徒歩圏の「横浜東急REIホテル」を徹底特集。',
+    headline: 'ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル',
+    description: '東京ドーム、Zepp Shinjuku、ぴあアリーナMM・Kアリーナ横浜などでのライブや観劇・フェス遠征を最高の思い出に！ドーム目の前でうちわも入る限定プランがある「東京ドームホテル」、歌舞伎町タワー直結で大画面スピーカー搭載の「HOTEL GROOVE SHINJUKU」、みなとみらいのライブ会場へ徒歩圏の…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・ホテル調査班',
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>ライブ遠征・推し活特化特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「ライブ・舞台遠征泊」会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           東京ドーム、Zepp Shinjuku、ぴあアリーナMM・Kアリーナ横浜などでのライブや観劇・フェス遠征を最高の思い出に！ドーム目の前でうちわも入る限定プランがある「東京ドームホテル」、歌舞伎町タワー直結で大画面スピーカー搭載の「HOTEL GROOVE SHINJUKU」、みなとみらいのライブ会場へ徒歩圏の「横浜東急REIホテル」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル 厳選3選"} url={"https://croud-travel.pages.dev/event-expedition-oshi-live-comfort-stay/"} />
+        <ShareButtons title={"ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル"} url={"https://croud-travel.pages.dev/event-expedition-oshi-live-comfort-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -424,7 +431,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -478,7 +485,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル 厳選3選"} url={"https://croud-travel.pages.dev/event-expedition-oshi-live-comfort-stay/"} />
+        <ShareButtons title={"ライブ・舞台遠征泊：会場徒歩すぐ＆大画面ミラーリング・推し活応援！遠征民のための快適拠点ホテル"} url={"https://croud-travel.pages.dev/event-expedition-oshi-live-comfort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="event-expedition-oshi-live-comfort-stay" />
 </div>

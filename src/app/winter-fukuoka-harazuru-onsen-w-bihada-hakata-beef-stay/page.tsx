@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選',
+  title: '【冬の福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選',
   description: '11月から12月にかけて、福岡市内から高速で約60分、九州一の大河・筑後川のほとりに佇む「原鶴温泉（はらづるおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '原鶴温泉 宿泊, 福岡 温泉 11月 12月, 原鶴温泉 泰泉閣, 延命館, ホテルパーレンス小野屋, 原鶴グランドスカイホテル, 六峰舘, 博多和牛 宿, W美肌の湯, 筑後川 絶景露天',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選',
+    title: '【冬の福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選',
     description: '11月から12月にかけて、福岡市内から高速で約60分、九州一の大河・筑後川のほとりに佇む「原鶴温泉（はらづるおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,7 +68,7 @@ export default function FukuokaHarazuruWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay/"
         },
-        "headline": "【11・12月福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選",
+        "headline": "【冬の福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選",
         "description": "11月から12月にかけて、福岡市内から高速で約60分、九州一の大河・筑後川のほとりに佇む「原鶴温泉（はらづるおんせん）」は、川面に初冬の朝霧が立ち込め、柿やすだちが実る筑後平野の豊かな風情に包まれます。原鶴温泉の最大の魅力は、角質を落とす「弱アルカリ性単純温泉」と、美白効果を高める「単純硫黄泉」という2つの美肌成分を併せ持つ全国的にも極めて希少な「W美肌の湯（ダブル美肌の湯）」。冬の冷えや乾燥で疲れた肌を驚くほど滑らかに潤す名湯と、福岡が誇る最高峰「博多和牛」のすき焼きや陶板焼き、朝倉の旬の冬野菜をふんだんに使った会席料理を堪能できる、厳選の名旅館・温泉ホテル5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/37876/37876.jpg",
         "datePublished": "2026-10-25T10:00:00+09:00",
@@ -248,6 +248,13 @@ export default function FukuokaHarazuruWinterFeature() {
             11月・12月 冬の美肌温泉＆筑後路美食特集｜福岡・原鶴温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">筑後川冬情緒と奇跡のW美肌の湯<br className="hidden sm:inline" /> 博多和牛会席＆掛け流し展望露天の湯巡り宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             博多から車で約60分。弱アルカリ性×単純硫黄泉が織りなす「奇跡のW美肌の湯」。朝霧が煙る筑後川の絶景と最高峰「博多和牛」を味わう至福の初冬旅。
           </p>
@@ -259,7 +266,7 @@ export default function FukuokaHarazuruWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay/"} />
+        <ShareButtons title={"【冬の福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -584,7 +591,7 @@ export default function FukuokaHarazuruWinterFeature() {
               <h3 className="text-sm font-bold group-hover:text-violet-200 transition">南国温暖避寒と鬼の洗濯板絶景・最高峰宮崎牛＆伊勢海老の宿</h3>
             </Link>
             <Link 
-              href="/winter-kumamoto-kurokawa-yuakari-illumination-stay/"
+              href="/winter-kumamoto-kurokawa-onsen-yuakari-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-violet-300 font-semibold block mb-1">熊本・黒川温泉</span>
@@ -613,7 +620,17 @@ export default function FukuokaHarazuruWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay/"} />
+        <ShareButtons title={"【冬の福岡・原鶴温泉の筑後川冬情緒と奇跡のW美肌の湯】博多和牛会席＆掛け流し展望露天の湯巡り宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukuoka-harazuru-onsen-w-bihada-hakata-beef-stay" />
 </div>

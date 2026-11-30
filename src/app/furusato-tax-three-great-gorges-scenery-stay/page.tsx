@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   keywords: '日本三大渓谷・奇岩清流特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大渓谷美＆エメラルドグリーンの清流・奇岩絶景宿×ふるさと納税厳選ガイド清津峡・黒部峡谷・大杉谷',
-    description: '大自然が刻んだ圧倒的造形美！新潟十日町「清津峡」巨大柱状節理のパノラマトンネルと清津峡温泉いろりとほたるの宿せとぐち、富山黒部「黒部峡谷」トロッコ電車で行く大峡谷と宇奈月温泉老舗旅館延対寺荘、三重松阪・大台「大杉谷」手つかずの秘境原生渓谷とエースイン松阪。日本三大渓谷の絶景と清流の癒やしを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '大自然が刻んだ圧倒的造形美！新潟十日町「清津峡」巨大柱状節理のパノラマトンネルと清津峡温泉いろりとほたるの宿せとぐち、富山黒部「黒部峡谷」トロッコ電車で行く大峡谷と宇奈月温泉老舗旅館延対寺荘、三重松阪・大台「大杉谷」手つかずの秘境原生渓谷とエースイン松阪。日本三大渓谷の絶景と清流の癒やしを楽天ふるさ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-gorges-scenery-stay/',
     siteName: 'トラベルポータル',
@@ -160,6 +160,13 @@ export default function Page() {
             日本三大渓谷・奇岩清流特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大渓谷美＆清流大自然絶景宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             何万年もの歳月をかけて清流が岩を削り出して生み出した「日本三大渓谷美」――国の名勝・天然記念物に指定され、水鏡のトンネルアートで世界中から注目を集める新潟十日町の「清津峡」、北アルプスの険しい峰々を縫うようにトロッコ電車が走り抜ける日本一深いV字峡の富山「黒部峡谷」、そして吉野熊野国立公園の最奥部に位置し、滝と原生林が織りなす近畿最後の秘境・三重の「大杉谷」。垂直に聳え立つ岩肌のダイナミズム、川面を渡る清々しい風、そしてエメラルドグリーンに輝く水面は、訪れる人の五感を澄み渡らせてくれます。清流の息吹を感じる温泉宿を拠点に、新潟コシヒカリ・富山湾の白えび・三重の松阪牛を味わう至福の絶景旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -187,7 +194,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「清津峡温泉 いろりとほたるの宿せとぐち」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「清津峡温泉 いろりとほたるの宿せとぐち」へは、上越新幹線越後湯沢駅下車 車で２５分／関越自動車道 ・塩沢石打インターより 車で２０分。最寄りの越後湯沢駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「清津峡温泉 いろりとほたるの宿せとぐち」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「清津峡温泉 いろりとほたるの宿せとぐち」は『最大22時間滞在可能 昭和初期の建築で過ごす 囲炉裏の空間で田舎料理 美しい景色 蛍の季節。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「清津峡温泉 いろりとほたるの宿せとぐち」と「宇奈月温泉の老舗旅館 延対寺荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「清津峡温泉 いろりとほたるの宿せとぐち」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「清津峡温泉 いろりとほたるの宿せとぐち」へは、上越新幹線越後湯沢駅下車 車で２５分／関越自動車道 ・塩沢石打インターより 車で２０分。最寄りの越後湯沢駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「清津峡温泉 いろりとほたるの宿せとぐち」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「清津峡温泉 いろりとほたるの宿せとぐち」は『最大22時間滞在可能 昭和初期の建築で過ごす 囲炉裏の空間で田舎料理 美しい景色 蛍の季節も―。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「清津峡温泉 いろりとほたるの宿せとぐち」と「宇奈月温泉の老舗旅館 延対寺荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -401,7 +408,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-waterfalls-resort-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-waterfalls-onsen-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大名瀑＆豪快な滝見リゾート宿×ふるさと納税完全ガイド
               </div>
@@ -548,7 +555,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -601,6 +608,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-gorges-scenery-stay" />
 </div>
   );

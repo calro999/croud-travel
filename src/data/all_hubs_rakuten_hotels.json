@@ -4341,7 +4341,7 @@
       ]
     }
   },
-  "shizuoka": {
+  "prefectures/shizuoka": {
     "atami_ryokan": {
       "label": "熱海温泉・オーシャンビュー温泉旅館",
       "query": "熱海 温泉 旅館 露天風呂",
@@ -4967,7 +4967,7 @@
       ]
     }
   },
-  "gunma": {
+  "prefectures/gunma": {
     "kusatsu_ryokan": {
       "label": "草津温泉・湯畑周辺名湯旅館",
       "query": "草津温泉 旅館 湯畑",
@@ -5593,7 +5593,7 @@
       ]
     }
   },
-  "nagano": {
+  "prefectures/nagano": {
     "karuizawa_hotel": {
       "label": "軽井沢・高原リゾートホテル",
       "query": "軽井沢 リゾートホテル おすすめ",
@@ -7246,7 +7246,7 @@
       ]
     }
   },
-  "mie": {
+  "prefectures/mie": {
     "ise_ryokan": {
       "label": "伊勢神宮参拝・おはらい町周辺宿",
       "query": "伊勢神宮 参拝 ホテル 旅館",
@@ -12280,7 +12280,7 @@
       ]
     }
   },
-  "tochigi": {
+  "prefectures/tochigi": {
     "nikko_hotel": {
       "label": "世界遺産日光東照宮・鬼怒川温泉宿",
       "query": "日光東照宮 ホテル 温泉 旅館",
@@ -13282,7 +13282,7 @@
       ]
     }
   },
-  "ishikawa": {
+  "prefectures/ishikawa": {
     "kanazawa_station": {
       "label": "金沢駅周辺・アクセス抜群ホテル",
       "query": "金沢駅 ホテル おすすめ",

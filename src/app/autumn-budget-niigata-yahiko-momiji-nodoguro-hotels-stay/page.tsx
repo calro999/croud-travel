@@ -50,6 +50,13 @@ export default function AutumnBudgetNiigataHotelsPage() {
             <span>弥彦公園紅葉谷＆新米コシヒカリ・のどぐろ</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">「新潟」弥彦紅葉谷＆極上のどぐろを満喫！<br className="hidden sm:inline" />3,000円台〜泊まれる格安・高コスパ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-teal-100/90 max-w-2xl mx-auto leading-relaxed">
             ライトアップされた朱色の太鼓橋にモミジが降り注ぐ「弥彦公園もみじ谷」。秋の日本海で脂が乗り切った高級魚のどぐろの塩焼きや刺身、そして収穫されたばかりのピカピカの新米コシヒカリ！新潟駅前の超コスパホテルに泊まり、秋の食と絶景を贅沢に味わいましょう。
           </p>
@@ -463,7 +470,7 @@ export default function AutumnBudgetNiigataHotelsPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>立体駐車場・外部提携駐車場あり◆普通車1泊1,200円・バイク1泊1,000円</p>
                   <p className="text-amber-800 font-semibold"><strong>【楽天トラベル項目別評価】</strong>サービス ★4.27 ／ 立地 ★4.33 ／ 部屋 ★4.27 ／ 設備 ★4.23 ／ 風呂 ★4.24 ／ 食事 ★4.56</p>
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💬 <strong>宿泊者クチコミ抜粋：</strong>「朝食がすばらしい!出張で全国のビジネスホテルを利用してますが、今回初めてこちらのホテルに宿泊。朝食のパフォーマンスの高さに驚きました。新潟市に泊まる事があれば、絶対にリピしたいと思います!」
+                    💬 <strong>宿泊者クチコミ抜粋：</strong>「朝食がすばらしい!出張で全国のビジネスホテルを利用してますが、今回初めてこちらのホテルに宿泊。朝食のパフォーマンスの高さに驚きました。新潟市に泊まる事があれば、ぜひリピしたいと思います!」
                   </blockquote>
                 </div>
               </div>
@@ -473,7 +480,17 @@ export default function AutumnBudgetNiigataHotelsPage() {
         <ShareButtons title={"新潟：弥彦公園の紅葉谷と極上のどぐろ！3,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-niigata-yahiko-momiji-nodoguro-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-niigata-yahiko-momiji-nodoguro-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 新潟：弥彦公園の紅葉谷と極上のどぐろの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-niigata-yahiko-momiji-nodoguro-hotels-stay" />
         </div>
 
       </main>

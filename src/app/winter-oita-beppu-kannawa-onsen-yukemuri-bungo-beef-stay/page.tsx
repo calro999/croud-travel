@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛＆関アジ関サバ会席の宿5選',
+  title: '【冬の別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛',
   description: '11月から12月にかけて冷気により街一面の湯けむりが最も美しく立ち昇る日本一の湧出量を誇る大分「別府温泉郷」と湯治情緒漂う「鉄輪（かんなわ）温泉」。',
   keywords: '別府温泉 宿泊, 鉄輪温泉 11月 12月, 杉乃井ホテル, 潮騒の宿 晴海, 山荘 神和苑, ホテル白菊, 花べっぷ, 鉄輪 湯けむり展望台, 豊後牛 ステーキ, 関アジ 関サバ 刺身, 地獄蒸し料理',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛＆関アジ関サバ会席の宿5選',
+    title: '【冬の別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛',
     description: '11月から12月にかけて冷気により街一面の湯けむりが最も美しく立ち昇る日本一の湧出量を誇る大分「別府温泉郷」と湯治情緒漂う「鉄輪（かんなわ）温泉」。',
     url: 'https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/5547/5547.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛＆関アジ関サバ会席の宿5選",
+        alt: "【冬の別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛",
       }
     ],
   },
@@ -59,7 +59,7 @@ const faqList = [
   },
   {
     "q": "冬の別府で食べるべき高級魚『関アジ・関サバ』の特徴と旬は？",
-    "a": "「関アジ」「関サバ」は、大分県の佐賀関沖（豊後水道）の潮流が非常に激しい「速吸の瀬戸（はやすひのせと）」で一本釣りされる最高級ブランド魚です。激流で育つため身が引き締まり、回遊せずプランクトンを豊富に食べるため脂の乗りが抜群。特に11月から12月は冬の寒さで脂が最高潮に達するゴールデンシーズンです。新鮮な身は透き通るような弾力があり、一般的なアジやサバとは一線を画す極上の刺身を味わえます。"
+    "a": "「関アジ」「関サバ」は、大分県の佐賀関沖（豊後水道）の潮流が非常に激しい「速吸の瀬戸（はやすひのせと）」で一本釣りされる極上ブランド魚です。激流で育つため身が引き締まり、回遊せずプランクトンを豊富に食べるため脂の乗りが抜群。特に11月から12月は冬の寒さで脂が最高潮に達するゴールデンシーズンです。新鮮な身は透き通るような弾力があり、一般的なアジやサバとは一線を画す極上の刺身を味わえます。"
   }
 ];
 
@@ -70,7 +70,7 @@ export default function BeppuOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay#article",
-        "headline": "【11・12月別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛＆関アジ関サバ会席の宿5選",
+        "headline": "【冬の別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛",
         "description": "11月から12月にかけて冷気により街一面の湯けむりが最も美しく立ち昇る日本一の湧出量を誇る大分「別府温泉郷」と湯治情緒漂う「鉄輪（かんなわ）温泉」。海抜ゼロメートルから高原まで広がる雄大な別府湾の初冬の朝焼けを望む絶景露天風呂、伝統の地獄蒸し料理、大分が誇る豊後水道の荒波で育った「関アジ・関サバ」の活造りや「豊後牛（おおいた和牛）」の極上ステーキを堪能する至高の名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5547/5547.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function BeppuOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "別府温泉と鉄輪（かんなわ）温泉の違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "別府市には「別府八湯（別府、鉄輪、観海寺、明礬、柴石、亀川、浜脇、堀田）」と呼ばれる8つの代表的な温泉郷が存在します。その中でも「鉄輪温泉」は、鎌倉時代に一遍上人が開いたとされる最も湯治情緒の濃い温泉街です。街のあちこちから勢いよく噴き出す白い湯煙、石畳の小路、伝統の「地獄蒸し風呂」や無料の足湯・足蒸しなど、昔ながらの温泉文化が色濃く残っています。一方、観海寺や海沿いの別府温泉は、別府湾を一望する大型パノラマリゾートホテルやラグジュアリーな隠れ宿が多く、眺望やエンターテインメント性に優れています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の別府の気候や服装は？寒さは厳しいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "別府市は瀬戸内海気候に属するため、比較的温暖ですが、11月下旬から12月にかけては海からの北風や鶴見岳からの吹き下ろしにより体感温度がぐっと下がります。11月の平均気温は日中15℃前後、朝晩は8℃前後。12月になると日中11℃前後、朝晩は3℃〜5℃程度まで冷え込みます。冬の冷たい空気があるからこそ、街中に立ち上る湯煙が一層白く濃く見え、絶景の湯煙夜景を楽しむことができます。観光の際は風を通さない厚手のコートやジャケット、マフラーをご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "『鉄輪湯けむり展望台』から見る夜景の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鉄輪温泉街を見下ろす「湯けむり展望台」は、国の重要文化的景観に選定され、日本夜景遺産にも登録されている別府屈指の絶景スポットです。特に11月から12月は外気温が低いため、家庭や旅館の温泉排気口から立ち昇る湯煙の量が年間で最もダイナミックになります。週末の夜には湯煙が色鮮やかにライトアップされ、市街地の夜景や別府湾の灯りと織りなす幻想的な風景は息をのむ美しさです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "別府名物『地獄蒸し』とはどのような料理ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「地獄蒸し」とは、約100度の天然温泉の噴気（スチーム）を利用して、食材を一気に蒸し上げる鉄輪温泉伝統の調理法です。温泉のミネラル分と微量な塩分が食材に移ることで、野菜は驚くほど甘く、肉や魚介は余分な脂が落ちてジューシーに仕上がります。「地獄蒸し工房 鉄輪」などでは観光客が自分で食材を持ち込んで蒸し体験を楽しむこともでき、ヘルシーで旨味の詰まった冬のごちそうとして大人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の別府で食べるべき高級魚『関アジ・関サバ』の特徴と旬は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「関アジ」「関サバ」は、大分県の佐賀関沖（豊後水道）の潮流が非常に激しい「速吸の瀬戸（はやすひのせと）」で一本釣りされる最高級ブランド魚です。激流で育つため身が引き締まり、回遊せずプランクトンを豊富に食べるため脂の乗りが抜群。特に11月から12月は冬の寒さで脂が最高潮に達するゴールデンシーズンです。新鮮な身は透き通るような弾力があり、一般的なアジやサバとは一線を画す極上の刺身を味わえます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function BeppuOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月別府・鉄輪温泉の冬湯けむりと海鮮美食】<br className="hidden sm:inline" />
             初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛＆関アジ関サバ会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             毎分十万リットルを誇るおんせん県おおいたの至宝。冷気により白く輝く鉄輪の湯煙、海抜ゼロメートルから高原まで広がる別府湾の初冬絶景露天、旬を迎えた関アジ関サバと豊後牛ステーキを堪能する極上冬旅。
           </p>
@@ -311,7 +272,7 @@ export default function BeppuOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛＆関アジ関サバ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay/"} />
+        <ShareButtons title={"【冬の別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛"} url={"https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -731,7 +692,17 @@ export default function BeppuOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛＆関アジ関サバ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay/"} />
+        <ShareButtons title={"【冬の別府・鉄輪温泉の冬湯けむりと海鮮美食】初冬の別府湾絶景露天・鉄輪湯けむり展望と極上豊後牛"} url={"https://croud-travel.pages.dev/winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-oita-beppu-kannawa-onsen-yukemuri-bungo-beef-stay" />
 </div>

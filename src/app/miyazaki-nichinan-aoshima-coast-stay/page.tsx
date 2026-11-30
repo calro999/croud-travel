@@ -8,17 +8,17 @@ import path from "path";
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/miyazaki-nichinan-aoshima-coast-stay/" },
   title: "宮崎・日南海岸＆青島：青島神社・鬼の洗濯板＆サンメッセ日南モアイ・宮崎牛宿 厳選ガイド",
-  description: "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、最高級宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
+  description: "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、極上宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
   keywords: ["宮崎", "日南海岸", "青島", "青島神社", "鬼の洗濯板", "サンメッセ日南モアイ", "宮崎牛宿"],
   openGraph: {
     title: "宮崎・日南海岸＆青島：青島神社・鬼の洗濯板＆サンメッセ日南モアイ・宮崎牛宿 厳選ガイド",
-    description: "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、最高級宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
+    description: "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、極上宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "宮崎・日南海岸＆青島：青島神社・鬼の洗濯板＆サンメッセ日南モアイ・宮崎牛宿 厳選ガイド",
-    description: "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、最高級宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
+    description: "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、極上宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
   }
 };
 
@@ -73,7 +73,7 @@ export default function MicroTouristHubPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【宮崎・日南海岸＆青島】青島神社・鬼の洗濯板＆サンメッセ日南モアイ・宮崎牛宿 完全ガイド ｜ 日本全国・旅宿クラウド",
-    "description": "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、最高級宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
+    "description": "南国のパームツリーと神話の海岸線・宮崎日南海岸＆青島エリア完全特化！国指定天然記念物「青島・鬼の洗濯板」、サンメッセ日南の完全復刻モアイ像、鵜戸神宮の運玉投げ、青島天然温泉、極上宮崎牛＆日南一本釣りカツオ宿を徹底解説。",
     "url": "https://croud-travel.pages.dev/miyazaki-nichinan-aoshima-coast-stay/",
     "publisher": {
       "@type": "Organization",
@@ -101,6 +101,13 @@ export default function MicroTouristHubPage() {
             NICHINAN & AOSHIMA GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「宮崎・日南海岸＆青島」青島神社・鬼の洗濯板＆サンメッセ日南モアイ・宮崎牛宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-amber-100/90 leading-relaxed">
             どこまでも続く青い太平洋とフェニックスの並木道「宮崎・日南海岸」。周囲1.5kmの聖なる島「青島」を囲む奇岩・鬼の洗濯板。洞窟の中に本殿が鎮座する鵜戸神宮。トロピカルなリゾート温泉と、日本一の宮崎牛ステーキを味わう南国ステイ。
           </p>
@@ -182,7 +189,7 @@ export default function MicroTouristHubPage() {
                               {hotel.hotelName}
                             </div>
                           )}
-                          {hotel.hotelMinCharge > 0 && (
+                          ,{hotel.hotelMinCharge > 0 && (
                             <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                               ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                             </span>
@@ -237,6 +244,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"宮崎・日南海岸＆青島：青島神社・鬼の洗濯板＆サンメッセ日南モアイ・宮崎牛宿 厳選ガイド"} url={"https://croud-travel.pages.dev/miyazaki-nichinan-aoshima-coast-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="miyazaki-nichinan-aoshima-coast-stay" />
 </div>

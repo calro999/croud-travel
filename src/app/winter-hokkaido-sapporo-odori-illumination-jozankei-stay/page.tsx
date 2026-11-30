@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔いしれる名宿5選',
-  description: '冬の札幌は大通公園を幻想的な光で埋め尽くす「さっぽろホワイトイルミネーション」や「ミュンヘン・クリスマス市」、すすきのの活気。',
+  title: '【冬の北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔い',
+  description: '冬の札幌は大通公園を幻想的な光で埋め尽くす「さっぽろホワイトイルミネーション」や「ミュンヘン・クリスマス市」、すすきのの活気。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '札幌 ホテル, 定山渓温泉 旅館, さっぽろホワイトイルミネーション, ミュンヘンクリスマス市, JRタワーホテル日航札幌, 京王プラザホテル札幌, 札幌グランドホテル, 定山渓第一寶亭留 翠山亭, 章月グランドホテル, 11月 12月 1月 北海道 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-sapporo-odori-illumination-jozankei-stay/"
   },
   openGraph: {
-    title: '【11・12・1月北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔いしれる名宿5選',
-    description: '冬の札幌は大通公園を幻想的な光で埋め尽くす「さっぽろホワイトイルミネーション」や「ミュンヘン・クリスマス市」、すすきのの活気。',
+    title: '【冬の北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔い',
+    description: '冬の札幌は大通公園を幻想的な光で埋め尽くす「さっぽろホワイトイルミネーション」や「ミュンヘン・クリスマス市」、すすきのの活気。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-sapporo-odori-illumination-jozankei-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -150,7 +150,7 @@ export default function SapporoJozankeiWinterPage() {
   },
   {
     "q": "札幌の冬グルメの代表格とおすすめの楽しみ方は？",
-    "a": "冬の札幌で絶対に味わいたいのが、冷えた体を芯から温める「札幌味噌ラーメン（濃厚な白味噌ベースに炒め野菜と生姜が乗ったスタイル）」、「スープカレー（熱々のスパイシーなスープに大ぶり道産野菜とチキン）」、そして冬に甘みと脂が最高潮に達する「真鱈の白子（タチ）」「真ホッケ」「毛ガニ・ボタンエビ」です。さらに夜のすすきの文化として定着した「シメパフェ（夜パフェ）」も冬に暖房の効いた店内で味わうのが格別の醍醐味です。"
+    "a": "冬の札幌でぜひ味わいたいのが、冷えた体を芯から温める「札幌味噌ラーメン（濃厚な白味噌ベースに炒め野菜と生姜が乗ったスタイル）」、「スープカレー（熱々のスパイシーなスープに大ぶり道産野菜とチキン）」、そして冬に甘みと脂が最高潮に達する「真鱈の白子（タチ）」「真ホッケ」「毛ガニ・ボタンエビ」です。さらに夜のすすきの文化として定着した「シメパフェ（夜パフェ）」も冬に暖房の効いた店内で味わうのが格別の醍醐味です。"
   },
   {
     "q": "札幌市内観光（大通・時計台・もいわ山）と定山渓温泉を1泊2日で効率よく巡るモデルコースは？",
@@ -168,7 +168,7 @@ export default function SapporoJozankeiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-sapporo-odori-illumination-jozankei-stay/"
         },
-        "headline": "【11・12・1月北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔いしれる名宿5選",
+        "headline": "【冬の北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔い",
         "description": "冬の札幌は大通公園を幻想的な光で埋め尽くす「さっぽろホワイトイルミネーション」や「ミュンヘン・クリスマス市」、すすきのの活気、そして車で約50分の奥座敷・定山渓温泉の雪見露天風呂が同時に楽しめる絶景シーズン。本場の熱々札幌味噌ラーメンや道産海鮮丼、シメパフェ文化まで満喫できる冬の北海道王道トリップ。楽天APIから最新取得した札幌駅・大通・定山渓の極上宿5選を徹底特集します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function SapporoJozankeiWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">さっぽろホワイトイルミネーション＆定山渓雪見露天！<br className="hidden sm:inline" /> 札幌味噌ラーメンと北の味覚に酔いしれる名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             初雪が舞い降りる11月下旬から白銀のピークを迎える1月にかけて、札幌の街は大通公園を彩る幻想的な光の絨毯「さっぽろホワイトイルミネーション」とドイツの香りが漂う「ミュンヘン・クリスマス市」で一年で最もロマンチックな季節を迎えます。都会の光の祭典と熱気あふれるすすきのグルメを堪能した後は、原生林に抱かれた札幌の奥座敷・定山渓温泉へ。しんしんと降り積もる雪を眺めながらの名湯かけ流し露天風呂は、北国ならではの極上体験です。
@@ -260,7 +267,7 @@ export default function SapporoJozankeiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔いしれる名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-sapporo-odori-illumination-jozankei-stay/"} />
+        <ShareButtons title={"【冬の北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔い"} url={"https://croud-travel.pages.dev/winter-hokkaido-sapporo-odori-illumination-jozankei-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -603,7 +610,17 @@ export default function SapporoJozankeiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔いしれる名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-sapporo-odori-illumination-jozankei-stay/"} />
+        <ShareButtons title={"【冬の北海道】さっぽろホワイトイルミネーション＆定山渓雪見露天！札幌味噌ラーメンと北の味覚に酔い"} url={"https://croud-travel.pages.dev/winter-hokkaido-sapporo-odori-illumination-jozankei-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-sapporo-odori-illumination-jozankei-stay" />
 </div>

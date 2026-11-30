@@ -157,6 +157,13 @@ export default function Page() {
             日本三大薬湯・万病平癒特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大薬湯＆極上湯治リトリート宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             温泉大国・日本に数千ある温泉地の中でも、群を抜く有効成分の濃さと卓越した効能によって古くから「日本三大薬湯」と称えられてきた三名湯――pH2前後の強酸性で驚異の殺菌力を誇り湯畑からもうもうと湯煙が立ち上る群馬の「草津温泉」、活断層の深部から地熱と圧力によって湧き出し海水の約1.5〜2倍の塩分と鉄分を含む茶褐色の名湯・兵庫の「有馬温泉（金泉）」、そして約1200万年前の化石海水が閉じ込められて湧き出しホウ酸含有量が日本一と称される豪雪地帯の秘湯・新潟十日町の「松之山温泉」。ひとたび湯船に身を沈めれば、濃厚な泉質が肌を包み込み、湯上がり後も温もりが何時間も持続します。歴史ある名門旅館や木造の風情ある湯宿に泊まり、滋味あふれる郷土料理とともに心身を根本からリセットする極上の休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -184,7 +191,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「草津温泉 ホテル一井」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 ホテル一井」へは、ＪＲ吾妻線 長野原草津口駅より路線バス２５分。最寄りの長野原草津口駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「草津温泉 ホテル一井」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 ホテル一井」は『20室のみの湯畑眺望客室は希少！すき焼きやライブキッチンでのお寿司などを楽しめるビュッフェ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「草津温泉 ホテル一井」と「有馬温泉 兵衛向陽閣」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「草津温泉 ホテル一井」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 ホテル一井」へは、ＪＲ吾妻線 長野原草津口駅より路線バス２５分。最寄りの長野原草津口駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「草津温泉 ホテル一井」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 ホテル一井」は『20室のみの湯畑眺望客室は希少！すき焼きやライブキッチンでのお寿司などを楽しめるビュッフェが話題。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「草津温泉 ホテル一井」と「有馬温泉 兵衛向陽閣」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -670,6 +677,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大薬湯＆万病平癒・極上の濃厚泉質湯治リトリート宿×ふるさと納税厳選ガイド草津・有馬・松之山"} url={"https://croud-travel.pages.dev/furusato-tax-three-medicinal-hotsprings-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-medicinal-hotsprings-stay" />
 </div>

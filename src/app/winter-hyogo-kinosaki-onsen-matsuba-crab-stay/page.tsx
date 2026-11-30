@@ -68,46 +68,8 @@ export default function KinosakiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hyogo-kinosaki-onsen-matsuba-crab-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hyogo-kinosaki-onsen-matsuba-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "城崎温泉のカニ漁解禁日と最も美味しい時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日本海のズワイガニ漁は毎年11月6日に一斉解禁されます。11月上旬から12月下旬にかけては初物の活ズワイガニが出回り、身の引き締まりと甘みが最高潮に達するベストシーズンです。特に地元・津居山港で日帰り操業の小型船が水揚げする「津居山ガニ（青タグ付き）」は抜群の鮮度を誇ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「津居山ガニ（青色タグ）」と一般的なズワイガニの違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "津居山（ついやま）ガニは、城崎温泉から車で約10分の津居山港で水揚げされる松葉ガニです。漁場が港から近いため、獲れたその日のうちに生きたまま港へ戻る「日帰り漁」が行われており、鮮度落ちが極めて少ないのが最大の特徴。厳しい品質基準をクリアした活ガニにのみ青いプラスチックタグが装着され、最高峰のブランドガニとして全国の料亭で重宝されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "城崎温泉の名物「7つの外湯めぐり」の利用方法と料金は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "城崎温泉の旅館に宿泊すると、チェックイン時に「ゆめぱ（デジタル外湯入浴券）」が渡されます。このパスがあれば、宿泊当日のチェックインから翌朝10:00（または15:30）まで、温泉街にある7つの外湯（一の湯、御所の湯、鴻の湯、さとの湯、地蔵湯、柳湯、まんだら湯）に何度でも無料で入り放題となります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の城崎温泉の外湯めぐりで湯冷めしないコツと持ち物は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の夜は雪が舞い気温が氷点下近くまで下がります。浴衣の上に必ず宿の丹前や半纏（はんてん）を羽織り、首元にマフラーを巻きましょう。湯冷めを防ぐポイントは「上がる直前に熱めの湯船にしっかり浸かること」。また、宿のフェイスタオル、バスタオル、濡れたタオルを入れる防水巾着袋、小銭入れを忘れずにご持参ください。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-hyogo-kinosaki-onsen-matsuba-crab-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function KinosakiWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11月解禁！城崎温泉の青タグ津居山ガニ】<br className="hidden sm:inline" />
             名物7つの外湯めぐりと極上活ズワイガニ会席宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月6日解禁の青タグ付き津居山ガニを、カニ刺し・焼きガニ・茹で姿・カニすきで食べ尽くす贅沢。雪舞う柳並木を浴衣と下駄でカラコロ歩く「7大外湯めぐり」へ。
           </p>
@@ -552,7 +521,7 @@ export default function KinosakiWinterPage() {
             </div>
             <div>
               <span className="text-xs font-bold text-cyan-800 uppercase tracking-widest">Seafood & Wagyu</span>
-              <h2 className="text-xl sm:text-2xl font-bold text-stone-900">冬の城崎温泉で絶対に食べ尽くしたい贅沢グルメ4選</h2>
+              <h2 className="text-xl sm:text-2xl font-bold text-stone-900">冬の城崎温泉でぜひ食べ尽くしたい贅沢グルメ4選</h2>
             </div>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -691,6 +660,16 @@ export default function KinosakiWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11月解禁！城崎温泉の青タグ津居山ガニ】名物7つの外湯めぐりと極上活ズワイガニ会席宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-kinosaki-onsen-matsuba-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-kinosaki-onsen-matsuba-crab-stay" />
 </div>

@@ -193,6 +193,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 祖谷のかずら橋×ケーブルカー谷底秘湯
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「日本三大秘境のスリルと絶景（祖谷のかずら橋＆断崖ケーブルカー露天の秘境宿5選）」日本三大秘境のスリルと絶景！祖谷のかずら橋＆断崖ケーブルカー露天の秘境宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             深いV字谷に架かるスリル満点の「祖谷のかずら橋」。専用ケーブルカーで断崖絶壁を下った先にある秘境の谷底露天風呂や、阿波牛・阿波尾鶏、名物祖谷蕎麦を囲む囲炉裏会席で、日本の原風景に浸る徳島・祖谷の旅。
           </p>
@@ -205,7 +212,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」へは、ＪＲ三宮駅またはＪＲ舞子駅より福良行きバス 終点より徒歩5分。最寄りの三宮駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」は『創業160年の老舗料理旅館！当館名物料理「鯛めん」＆美肌の湯 潮崎温泉 を堪能あれ◎』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」と「白地温泉 小西旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」へは、ＪＲ三宮駅またはＪＲ舞子駅より福良行きバス 終点より徒歩5分。最寄りの三宮駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」は『創業160年の老舗料理旅館！当館名物料理「鯛めん」＆美肌の湯 潮崎温泉 を堪能あれ◎』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「南あわじ温泉郷 潮崎の湯 やぶ萬旅館 ＜淡路島＞」と「白地温泉 小西旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2"><Award className="w-6 h-6 text-amber-600" />
@@ -863,6 +870,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大秘境のスリルと絶景！祖谷のかずら橋＆断崖ケーブルカー露天の秘境宿5選"} url={"https://croud-travel.pages.dev/super-panoramic-canyon-bridge-walk-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 日本三大秘境のスリルと絶景の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="super-panoramic-canyon-bridge-walk-stay" />
 </div>

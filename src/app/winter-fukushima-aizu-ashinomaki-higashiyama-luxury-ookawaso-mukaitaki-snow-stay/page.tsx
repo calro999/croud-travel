@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: `【会津・東山＆芦ノ牧温泉高級宿5選】渓谷雪見露天風呂と会津馬刺し・文化財名宿旅`,
-  description: `一面の銀世界に包まれる奥会津の冬。大川渓谷の断崖に立ち、吹き抜けのロビーに浮かぶ三味線の浮き舞台や段々の絶景露天風呂が名高い「会津芦ノ牧温泉 大川荘」。国の登録有形文化財第1号に指定され、冬の中庭に無数の竹筒ろうそくが灯る「会津東山温泉 向瀧」。湯川のせせらぎと深々と降る雪を眺める雪見風呂、極上の会津馬刺しや福島牛、厳冬の仕込み地酒に酔いしれる会津の名宿厳選5選。`,
+  description: `一面の銀世界に包まれる奥会津。渓谷美と浮き舞台が名高い「会津芦ノ牧温泉 大川荘」や文化財建築と雪見風呂を誇る「会津東山温泉 向瀧」。雪景色を眺める名湯と極上の会津馬刺し・福島牛、仕込み地酒に酔いしれる会津の名宿厳選5選。`,
   openGraph: {
     title: `【会津・東山＆芦ノ牧温泉高級宿5選】渓谷雪見露天風呂と会津馬刺し・文化財名宿旅`,
-    description: `一面の銀世界に包まれる奥会津の冬。大川渓谷の断崖に立ち、吹き抜けのロビーに浮かぶ三味線の浮き舞台や段々の絶景露天風呂が名高い「会津芦ノ牧温泉 大川荘」。国の登録有形文化財第1号に指定され、冬の中庭に無数の竹筒ろうそくが灯る「会津東山温泉 向瀧」。湯川のせせらぎと深々と降る雪を眺める雪見風呂、極上の会津馬刺しや福島牛、厳冬の仕込み地酒に酔いしれる会津の名宿厳選5選。`,
+    description: `一面の銀世界に包まれる奥会津。渓谷美と浮き舞台が名高い「会津芦ノ牧温泉 大川荘」や文化財建築と雪見風呂を誇る「会津東山温泉 向瀧」。雪景色を眺める名湯と極上の会津馬刺し・福島牛、仕込み地酒に酔いしれる会津の名宿厳選5選。`,
     url: `https://croud-travel.pages.dev/winter-fukushima-aizu-ashinomaki-higashiyama-luxury-ookawaso-mukaitaki-snow-stay/`,
     siteName: 'トラベルNAVI',
     locale: 'ja_JP',
@@ -107,6 +107,13 @@ export default function Page() {
               2026-2027年冬 厳選特集
             </div>
             <h1 className="text-2xl md:text-4xl font-black tracking-tight leading-tight md:leading-snug">【会津・東山＆芦ノ牧温泉高級宿5選】渓谷雪見露天風呂と会津馬刺し・文化財名宿旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto text-left md:text-center pt-2">
               白銀の世界へと美しく染まる奥会津の冬。大川渓谷の断崖に立ち、吹き抜けのロビーに浮かぶ三味線の浮き舞台が話題を呼んだ芦ノ牧温泉「大川荘」と、国の登録有形文化財第1号に指定され、中庭の雪景色に無数の竹筒ろうそくが灯る東山温泉「向瀧」。渓流の瀬音と深々と降り積もる雪を眺めながら入る絶景の雪見風呂、極上の会津馬刺しや福島牛、伝統の郷土料理「こづゆ」、厳冬に仕込まれる会津の銘酒に酔いしれる、冬の会津の旅情あふれる名宿へご案内します。
             </p>
@@ -210,7 +217,7 @@ export default function Page() {
           <section className="space-y-8">
             <div className="border-b border-slate-200 pb-4">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-3"><span className="text-amber-600">◆</span>
-                <span>厳選の最高級宿5選</span></h2>
+                <span>厳選の極上宿5選</span></h2>
               <p className="text-slate-500 text-xs md:text-sm mt-1">
                 ※宿泊料金・クチコミ評価は楽天トラベル公式生データ連携
               </p>
@@ -220,7 +227,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第1位
+                厳選極上宿 第1位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">会津芦ノ牧温泉　大川荘</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -284,7 +291,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第2位
+                厳選極上宿 第2位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">会津東山温泉　向瀧</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -348,7 +355,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第3位
+                厳選極上宿 第3位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">会津・東山温泉　御宿　東鳳（オリックスホテルズ＆リゾーツ）</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -412,7 +419,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第4位
+                厳選極上宿 第4位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">会津東山温泉　庄助の宿　瀧の湯</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -476,7 +483,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第5位
+                厳選極上宿 第5位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">会津芦ノ牧温泉　丸峰観光ホテル</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -595,7 +602,7 @@ export default function Page() {
               <span>楽天ふるさと納税で賢く泊まる！高級宿クーポン活用法</span>
             </div>
             <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-              憧れの最高級宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
+              憧れの極上宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
               福島県会津若松市への楽天ふるさと納税では、大川荘や向瀧、御宿東鳳など会津を代表する名旅館で使える宿泊クーポンが最大30%還元されます。奥会津の幻想的な雪景色と会津牛・馬刺しを味わう冬旅をお得にお楽しみいただけます。
               寄附金額の最大30%相当が宿泊割引クーポンとして即時付与され、有効期間も3年間と長いため、年末の寄附枠を活かして記念日やご褒美旅行の宿泊費を大幅に抑えることができます。
             </p>
@@ -617,7 +624,7 @@ export default function Page() {
             <ul className="space-y-2">
               
           <li className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition flex items-center justify-between">
-            <a href="/winter-shizuoka-izu-shuzenji-luxury-asaba-sora-onsen-stay/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
+            <a href="/posts/theme-solo-travel-heya-shoku-onsen-guide/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
               静岡・伊豆修善寺温泉の最高峰離れ宿と天城軍鶏・伊豆伊勢海老名宿
             </a>
             <span className="text-amber-500 text-sm font-bold ml-2">→</span>

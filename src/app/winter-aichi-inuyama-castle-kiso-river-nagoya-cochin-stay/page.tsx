@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣！名美肌湯「白帝の湯」と本場名古屋コーチンを堪能する名宿5選',
+  title: '【冬の愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣',
   description: '冬の愛知・犬山は、木曽川の断崖にそびえる現存最古の木造天守「国宝犬山城」が凛とした青空と朝霧に映える絶景ロケーションとともに楽しむ宿泊ガイドです。',
   keywords: '犬山 ホテル, 国宝犬山城 冬景色, 三光稲荷神社 初詣, 犬山温泉 白帝の湯, 名古屋コーチン 鍋, ホテルインディゴ犬山有楽苑, 灯屋迎帆楼, 11月 12月 1月 愛知 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aichi-inuyama-castle-kiso-river-nagoya-cochin-stay/"
   },
   openGraph: {
-    title: '【11・12・1月愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣！名美肌湯「白帝の湯」と本場名古屋コーチンを堪能する名宿5選',
+    title: '【冬の愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣',
     description: '冬の愛知・犬山は、木曽川の断崖にそびえる現存最古の木造天守「国宝犬山城」が凛とした青空と朝霧に映える絶景ロケーションとともに楽しむ宿泊ガイドです。',
     url: 'https://croud-travel.pages.dev/winter-aichi-inuyama-castle-kiso-river-nagoya-cochin-stay/',
     type: 'article',
@@ -82,7 +82,7 @@ export default function AichiInuyamaPage() {
               roomTip: "キャッスルビューラグジュアリースイート。テラスの半露天風呂に浸かりながら国宝犬山城を見上げる至福のプライベート空間。",
               gourmetTip: "「迎帆楼名物・迎帆会席」。純系名古屋コーチンの深い旨みと、厳選された冬の黒毛和牛、旬の川魚が織りなす最高峰の日本料理。",
               highlights: [
-                "全室木曽川＆犬山城ビュー半露天風呂付き・大正創業老舗の最高級おもてなし・贅沢な全16室",
+                "全室木曽川＆犬山城ビュー半露天風呂付き・大正創業老舗の極上おもてなし・贅沢な全16室",
                 "純系名古屋コーチンと極上飛騨牛の月替わり特選懐石・厳選地酒とのマリアージュ",
                 "朝霧に浮かぶ国宝犬山城の幻想風景・記念日やご褒美旅にふさわしい至高のプライベート"
               ]
@@ -231,6 +231,13 @@ export default function AichiInuyamaPage() {
             11月・12月・1月冬の特選旅｜愛知・犬山＆木曽川
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣！<br className="hidden sm:inline" /> 名美肌湯「白帝の湯」と本場名古屋コーチンを堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-stone-200/90 leading-relaxed max-w-4xl mb-8">
             木曽川の清流と断崖の上に屹立する現存最古の木造天守・国宝犬山城。11月から1月にかけての冬は、澄み切った青空に白帝城が凛とそびえ立ち、朝霧に煙る幻想的な水辺の風景が広がります。ハート絵馬と銭洗いで名高い三光稲荷神社での新春開運祈願、江戸の風情を色濃く残す城下町の散策。そして弱アルカリ性の美肌湯「白帝の湯」に癒やされ、日本三大地鶏・名古屋コーチンの極上鍋を味わう特別な冬旅へご案内します。
           </p>
@@ -242,7 +249,7 @@ export default function AichiInuyamaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣！名美肌湯「白帝の湯」と本場名古屋コーチンを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-inuyama-castle-kiso-river-nagoya-cochin-stay/"} />
+        <ShareButtons title={"【冬の愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣"} url={"https://croud-travel.pages.dev/winter-aichi-inuyama-castle-kiso-river-nagoya-cochin-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -585,7 +592,17 @@ export default function AichiInuyamaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣！名美肌湯「白帝の湯」と本場名古屋コーチンを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-inuyama-castle-kiso-river-nagoya-cochin-stay/"} />
+        <ShareButtons title={"【冬の愛知】現存最古の木造天守・国宝犬山城の冬絶景＆三光稲荷神社新春初詣"} url={"https://croud-travel.pages.dev/winter-aichi-inuyama-castle-kiso-river-nagoya-cochin-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aichi-inuyama-castle-kiso-river-nagoya-cochin-stay" />
 </div>

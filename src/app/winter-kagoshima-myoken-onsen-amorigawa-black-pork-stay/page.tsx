@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月鹿児島・妙見温泉】天降川渓流の自噴炭酸泉露天と初冬の静寂・極上鹿児島黒豚しゃぶしゃぶと黒毛和牛を堪能する名宿5選',
+  title: '【鹿児島】妙見温泉！天降川の自噴炭酸泉露天と鹿児島黒豚・黒毛和牛の名宿5選',
   description: '11月から12月にかけて、霧島連山の麓を流れる清流・天降川（あもりがわ）沿いに湯けむりを上げる「妙見温泉」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '妙見温泉 旅館, 妙見石原荘, 鳥遊ぶ森の宿 ふたり静, きらく温泉, 田島本館, 妙見温泉 ねむ, 自噴炭酸泉, 天降川 露天風呂, 鹿児島黒豚しゃぶしゃぶ, 鹿児島黒牛, 11月 12月 鹿児島温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay/"
   },
   openGraph: {
-    title: '【11・12月鹿児島・妙見温泉】天降川渓流の自噴炭酸泉露天と初冬の静寂・極上鹿児島黒豚しゃぶしゃぶと黒毛和牛を堪能する名宿5選',
+    title: '【鹿児島】妙見温泉！天降川の自噴炭酸泉露天と鹿児島黒豚・黒毛和牛の名宿5選',
     description: '11月から12月にかけて、霧島連山の麓を流れる清流・天降川（あもりがわ）沿いに湯けむりを上げる「妙見温泉」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay/',
     siteName: '旅宿クラウド',
@@ -177,7 +177,7 @@ export default function KagoshimaMyokenPage() {
     "a": "鹿児島県は南国に位置するため、11月の日中は16〜20℃前後と穏やかな小春日和となる日が多いですが、朝晩は天降川沿いの渓谷特有の冷気により5〜8℃前後まで冷え込みます。12月に入ると最高気温も10〜14℃程度となり、朝晩は冷え込みが強まります。基本的には秋〜初冬用のコートやジャケット、セーターを用意すれば快適に過ごせます。豪雪地帯ではないため通常期に雪道運転の心配はほぼありませんが、霧島山高千穂峰方面へ標高を上げる場合は念のため朝晩の凍結に注意してください。"
   },
   {
-    "q": "初冬の妙見温泉・霧島エリアで絶対に味わうべき鹿児島名物グルメは？",
+    "q": "初冬の妙見温泉・霧島エリアでぜひ味わうべき鹿児島名物グルメは？",
     "a": "何と言っても全国にその名を轟かせる「かごしま黒豚」は必食です。サツマイモを与えて丹念に育てられた黒豚は、白身（脂身）の旨味と甘みが抜群で、特製出汁にくぐらせるしゃぶしゃぶやすき焼きは絶品。さらに「和牛能力共進会」で日本一に輝いた「鹿児島黒牛」のステーキや溶岩焼き、天降川の清流で育った鮎の塩焼き、鮮度抜群のきびなごのお造り、本場薩摩揚げ、そして芳醇な香りの本格芋焼酎とのマリアージュは旅の最高の醍醐味です。"
   },
   {
@@ -215,6 +215,13 @@ export default function KagoshimaMyokenPage() {
             <span>11・12月 冬の極上秘湯旅特集</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white leading-tight tracking-tight drop-shadow-md">鹿児島・霧島妙見温泉＆安良川<br className="hidden sm:inline" /> 天降川渓流の自噴炭酸泉露天と極上黒豚しゃぶしゃぶ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-stone-200 text-sm sm:text-base max-w-3xl leading-relaxed drop-shadow-xs">
             11月から澄み渡る南国の冬へ。天降川の川面と一体化する直下自噴炭酸水素塩泉、清流のせせらぎに包まれる静寂の隠れ家、本物のかごしま黒豚しゃぶしゃぶと日本一の鹿児島黒牛を味わい尽くす旅。
           </p>
@@ -236,7 +243,7 @@ export default function KagoshimaMyokenPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月鹿児島・妙見温泉】天降川渓流の自噴炭酸泉露天と初冬の静寂・極上鹿児島黒豚しゃぶしゃぶと黒毛和牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay/"} />
+        <ShareButtons title={"【冬の鹿児島・妙見温泉】天降川渓流の自噴炭酸泉露天と初冬の静寂・極上鹿児島黒豚しゃぶしゃぶと黒毛"} url={"https://croud-travel.pages.dev/winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay/"} />
       </div>
 
       {/* Breadcrumbs */}
@@ -250,10 +257,6 @@ export default function KagoshimaMyokenPage() {
 
       {/* Main Content Area */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 mt-6">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"妙見温泉の泉質の特徴や、炭酸水素塩泉の美肌効果について教えてください。","acceptedAnswer":{"@type":"Answer","text":"妙見温泉は天降川沿いに多数の源泉が自噴しており、主な泉質はナトリウム・カルシウム・マグネシウム-炭酸水素塩泉（中性〜弱アルカリ性）です。微細な炭酸ガスと豊富なメタケイ酸を含んでおり、「清涼の湯」「美肌の湯」として知られます。古い角質を優しく落とすクレンジング作用と、炭酸ガスによる血行促進作用が同時に得られるため、入浴後は肌が驚くほど滑らかになり、湯上がり後も身体の芯までポカポカとした温もりが長く持続します。"}},{"@type":"Question","name":"11月・12月の妙見温泉の気候や気温、服装の注意点は？","acceptedAnswer":{"@type":"Answer","text":"鹿児島県は南国に位置するため、11月の日中は16〜20℃前後と穏やかな小春日和となる日が多いですが、朝晩は天降川沿いの渓谷特有の冷気により5〜8℃前後まで冷え込みます。12月に入ると最高気温も10〜14℃程度となり、朝晩は冷え込みが強まります。基本的には秋〜初冬用のコートやジャケット、セーターを用意すれば快適に過ごせます。豪雪地帯ではないため通常期に雪道運転の心配はほぼありませんが、霧島山高千穂峰方面へ標高を上げる場合は念のため朝晩の凍結に注意してください。"}},{"@type":"Question","name":"初冬の妙見温泉・霧島エリアで絶対に味わうべき鹿児島名物グルメは？","acceptedAnswer":{"@type":"Answer","text":"何と言っても全国にその名を轟かせる「かごしま黒豚」は必食です。サツマイモを与えて丹念に育てられた黒豚は、白身（脂身）の旨味と甘みが抜群で、特製出汁にくぐらせるしゃぶしゃぶやすき焼きは絶品。さらに「和牛能力共進会」で日本一に輝いた「鹿児島黒牛」のステーキや溶岩焼き、天降川の清流で育った鮎の塩焼き、鮮度抜群のきびなごのお造り、本場薩摩揚げ、そして芳醇な香りの本格芋焼酎とのマリアージュは旅の最高の醍醐味です。"}},{"@type":"Question","name":"妙見温泉周辺の初冬のおすすめ観光スポットは？","acceptedAnswer":{"@type":"Answer","text":"車で約25分の場所には、坂本龍馬とお龍が日本初の新婚旅行で訪れたことでも名高い「霧島神宮」（国宝本殿・拝殿・幣殿）があり、初冬の厳かな杉木立と荘厳な朱塗りの社殿が心を洗ってくれます。また、天降川沿いには犬飼滝や和気神社、丸尾滝などの名所が点在。さらに車で30分ほどの霧島温泉市場で温泉蒸し料理を味わったり、高千穂河原で霧島連山の雄大な火山景観を望むドライブもおすすめです。"}},{"@type":"Question","name":"鹿児島空港や新幹線駅からのアクセス方法と所要時間は？","acceptedAnswer":{"@type":"Answer","text":"妙見温泉は全国の温泉地の中でもトップクラスのアクセスの良さを誇ります。鹿児島空港から車またはタクシーでわずか約15〜20分（路線バスでも約25分）。九州新幹線の停車駅であるJR鹿児島中央駅からは、日豊本線特急「きりしま」でJR隼人駅まで約30分、隼人駅からタクシーまたは路線バスで約15分で到着します。羽田や伊丹から飛行機を利用すれば、空港到着から30分足らずで秘湯の露天風呂に浸かることができる利便性が大きな魅力です。"}}]}) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【11・12月鹿児島・妙見温泉】極上鹿児島黒豚しゃぶしゃぶと！名宿5選","item":"https://croud-travel.pages.dev/winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay/"}]}) }}
@@ -596,7 +599,17 @@ export default function KagoshimaMyokenPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月鹿児島・妙見温泉】天降川渓流の自噴炭酸泉露天と初冬の静寂・極上鹿児島黒豚しゃぶしゃぶと黒毛和牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay/"} />
+        <ShareButtons title={"【冬の鹿児島・妙見温泉】天降川渓流の自噴炭酸泉露天と初冬の静寂・極上鹿児島黒豚しゃぶしゃぶと黒毛"} url={"https://croud-travel.pages.dev/winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagoshima-myoken-onsen-amorigawa-black-pork-stay" />
 </div>

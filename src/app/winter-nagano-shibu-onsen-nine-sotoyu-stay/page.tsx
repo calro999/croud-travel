@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー・信州プレミアム牛と地酒の宿5選',
-  description: '開湯1300年、下駄の音がカランコロンと響く長野県・信州渋温泉。11月の晩秋の冷気から12月の雪舞う石畳の温泉街へ。',
+  title: '【冬の渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー',
+  description: '開湯1300年、下駄の音がカランコロンと響く長野県・信州渋温泉。11月の晩秋の冷気から12月の雪舞う石畳の温泉街へ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '渋温泉 宿泊 11月 12月, 渋温泉 九湯めぐり, 歴史の宿 金具屋 予約, 渋温泉 外湯めぐり 鍵, 信州プレミアム牛 旅館, 地獄谷野猿公苑 スノーモンキー 渋温泉, 渋温泉 冬 雪景色',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay/",
   },
   openGraph: {
-    title: '【11・12月渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー・信州プレミアム牛と地酒の宿5選',
-    description: '開湯1300年、下駄の音がカランコロンと響く長野県・信州渋温泉。11月の晩秋の冷気から12月の雪舞う石畳の温泉街へ。',
+    title: '【冬の渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー',
+    description: '開湯1300年、下駄の音がカランコロンと響く長野県・信州渋温泉。11月の晩秋の冷気から12月の雪舞う石畳の温泉街へ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/32044/32044.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー・信州プレミアム牛と地酒の宿5選",
+        alt: "【冬の渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function ShibuWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay#article",
-        "headline": "【11・12月渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー・信州プレミアム牛と地酒の宿5選",
+        "headline": "【冬の渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー",
         "description": "開湯1300年、下駄の音がカランコロンと響く長野県・信州渋温泉。11月の晩秋の冷気から12月の雪舞う石畳の温泉街へ。宿泊者限定のマスターキーで巡る名物「厄除巡浴九湯めぐり」、登録有形文化財の木造建築・歴史の宿金具屋を照らす灯り、そして極上の信州プレミアム牛肉と地酒を味わう冬の風情あふれる名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/32044/32044.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function ShibuWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "渋温泉名物の「厄除巡浴九湯めぐり」の仕組みと利用方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "渋温泉の宿泊者だけが体験できる特別な外湯めぐりです。チェックイン時に宿泊宿から『外湯巡り専用のマスターキー』を預かります。石畳の通りに点在する一番湯『初湯』から九番湯『大湯』までの9つの外湯の鍵を開けて入浴できます。各外湯に備え付けの朱印を『巡浴手ぬぐい（各宿や土産物店で販売）』に押し、最後に温泉街の高台にある『渋高薬師』へ参拝して印をいただくことで、満願成就・厄除け・安産育児・不老長寿のご利益があると古くから信仰されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "渋温泉の11月・12月の気候と積雪状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "志賀高原の麓に位置する渋温泉は、11月上旬から朝晩の冷え込みが厳しくなり、11月下旬には山沿いで初雪が舞います。12月に入ると温泉街の石畳や木造建築の屋根にも本格的な積雪が見られ、美しい雪景色が広がります。冬の気温は日中でも2〜6度、朝晩は氷点下まで下がります。石畳の道は凍結して滑りやすくなるため、宿で貸し出される丹前・羽織の着用に加え、歩きやすい防滑ブーツや厚手の靴下の持参が強く推奨されます。車の場合はスタッドレスタイヤが必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "地獄谷野猿公苑（スノーモンキー）へは渋温泉からどうやって行けますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "渋温泉から地獄谷野猿公苑の入口（上林温泉・野猿公苑専用駐車場）までは、車やタクシーで約5〜10分、路線バスなら約7分です。そこから野猿公苑までは、雪に覆われた美しい杉林の遊歩道を徒歩で片道約30〜35分歩きます。11月下旬〜12月は野生のニホンザルが厳しい寒さを凌ぐために天然温泉に肩まで浸かる『スノーモンキー』の愛らしい姿を高確率で観察できます。遊歩道は雪やぬかるみがあるため、防水性のあるスノーブーツと防寒具が必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "渋温泉で味わうべきご当地グルメや名産品は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "長野県が誇るブランド黒毛和牛『信州プレミアム牛』やすき焼き、信州の清流で育つ『信州サーモン』のお造りは各宿の会席料理の花形です。また、温泉街では湯けむりの中で蒸し上げられる熱々の『温泉まんじゅう（うずまきパン等）』の食べ歩きや、北信州の十割手打ち蕎麦、志賀高原の湧水で仕込まれた銘酒『縁喜（玉村本店）』の地酒やクラフトビールも大人気です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay#hotels",
         "itemListElement": [
@@ -288,6 +250,13 @@ export default function ShibuWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月渋温泉の厄除巡浴九湯めぐりと石畳情緒】<br className="hidden sm:inline" />
             木造建築が彩る冬のノスタルジー・信州プレミアム牛と地酒の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             下駄の音が心地よく響く石畳の小路。宿泊者だけに許された外湯の鍵を手に巡る「九湯めぐり」で厄を祓い、湯上がりに灯る金具屋の木造楼閣に見惚れる。極上信州牛と手打ち蕎麦、地酒に酔いしれる心温まる冬の温泉旅。
           </p>
@@ -298,7 +267,7 @@ export default function ShibuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー・信州プレミアム牛と地酒の宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay/"} />
+        <ShareButtons title={"【冬の渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー"} url={"https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -749,7 +718,17 @@ export default function ShibuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー・信州プレミアム牛と地酒の宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay/"} />
+        <ShareButtons title={"【冬の渋温泉の厄除巡浴九湯めぐりと石畳情緒】木造建築が彩る冬のノスタルジー"} url={"https://croud-travel.pages.dev/winter-nagano-shibu-onsen-nine-sotoyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-shibu-onsen-nine-sotoyu-stay" />
 </div>

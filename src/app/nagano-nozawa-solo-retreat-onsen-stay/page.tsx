@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/nagano-nozawa-solo-retreat-onsen-stay/" },
-  title: '野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿',
+  title: '野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛',
   description: '天然温泉100%かけ流しの聖地・野沢温泉！名湯「熊の手洗湯」に直結する唯一の宿「お宿てらゆ」、高台から野沢の山並みを一望する展望露天風呂が評判の「野沢グランドホテル」、自家源泉の温もりと家庭的なおもてなしの「げんたろう屋」を楽天API最新データに基づき徹底比較。',
   keywords: '野沢温泉 一人旅 宿,野沢温泉 ホテル 一人,お宿てらゆ,野沢グランドホテル,げんたろう屋,野沢 外湯めぐり ひとり旅',
   openGraph: {
-    title: '野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿',
+    title: '野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛',
     description: '天然温泉100%かけ流しの聖地・野沢温泉！名湯「熊の手洗湯」に直結する唯一の宿「お宿てらゆ」、高台から野沢の山並みを一望する展望露天風呂が評判の「野沢グランドホテル」、自家源泉の温もりと家庭的なおもてなしの「げんたろう屋」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/nagano-nozawa-solo-retreat-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿',
+    headline: '野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛',
     description: '天然温泉100%かけ流しの聖地・野沢温泉！名湯「熊の手洗湯」に直結する唯一の宿「お宿てらゆ」、高台から野沢の山並みを一望する展望露天風呂が評判の「野沢グランドホテル」、自家源泉の温もりと家庭的なおもてなしの「げんたろう屋」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -65,7 +65,7 @@ export default function ArticlePage() {
       <main className="max-w-4xl mx-auto px-4 py-8 sm:py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             長野・野沢温泉ひとり旅＆十三外湯めぐりおこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「野沢温泉ひとり旅・十三外湯めぐりおこもり」麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿"} url={"https://croud-travel.pages.dev/nagano-nozawa-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛"} url={"https://croud-travel.pages.dev/nagano-nozawa-solo-retreat-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -341,7 +348,7 @@ export default function ArticlePage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -362,9 +369,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -548,7 +555,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛！信信濃のスキーと湯治の里厳選3宿"} url={"https://croud-travel.pages.dev/nagano-nozawa-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"野沢温泉ひとり旅・十三外湯めぐりおこもり：麻釜の湯けむり・源泉かけ流し硫黄泉・信州牛"} url={"https://croud-travel.pages.dev/nagano-nozawa-solo-retreat-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="nagano-nozawa-solo-retreat-onsen-stay" />
 </div>

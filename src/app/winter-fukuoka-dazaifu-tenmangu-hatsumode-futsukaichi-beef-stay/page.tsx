@@ -6,14 +6,14 @@ import { Metadata } from 'next';
 import { Star, MapPin, CheckCircle2, Sparkles, Calendar, Utensils, Compass, ExternalLink, Snowflake, Flame, Building, ThermometerSun } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」・万葉の古湯二日市温泉と博多和牛の名宿5選',
+  title: '【冬の福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」',
   description: '11月から1月、福岡・太宰府は本格的な受験シーズンの合格祈願と、新春三が日に200万人以上が訪れる日本屈指の初詣で最も熱気と神気に包まれる季。',
   keywords: '太宰府天満宮 初詣 混雑, 太宰府 合格祈願 宿泊, 梅ヶ枝餅 名物, 二日市温泉 旅館, 博多和牛 宿, 大丸別荘, HOTEL CULTIA 太宰府, ルートイングランティア太宰府, 扇屋旅館, 二日市グリーンホテル, 11月 12月 1月 福岡旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/"
   },
   openGraph: {
-    title: '【11・12・1月福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」・万葉の古湯二日市温泉と博多和牛の名宿5選',
+    title: '【冬の福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」',
     description: '11月から1月、福岡・太宰府は本格的な受験シーズンの合格祈願と、新春三が日に200万人以上が訪れる日本屈指の初詣で最も熱気と神気に包まれる季。',
     url: 'https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/',
     type: 'article',
@@ -33,7 +33,7 @@ export default function FukuokaDazaifuFutsukaichiPage() {
               access: "「福岡空港」より高速バスで約30分　「博多駅」よりＪＲ線利用で20分　「福岡天神駅」より西鉄電車利用で30分",
               special: "◇博多駅から20分◇源泉かけ流し天然温泉◇和の心を継ぐ宿【福岡】◇",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F38630%2F38630.html",
-              story: "慶応元年（1865年）創業、万葉集の時代から湧き出づる二日市温泉に三千坪の壮大な日本庭園を抱く老舗中の老舗旅館「二日市温泉 大丸別荘」。昭和天皇をはじめ皇族方や多くの文人墨客が宿泊した格式高い純和風の迎賓館です。玉石が敷き詰められた名物の大浴場には、単純弱放射能温泉（ラドン温泉）の柔らかな源泉が惜しみなく掛け流され、冬の寒さに縮こまった心身を芯から解きほぐします。夕食は四季の旬材と最高級の「博多和牛」を上品に仕立てた伝統の京風会席料理。太宰府天満宮への初詣や合格祈願の旅にふさわしい、格式と静寂に満ちた別世界が広がります。",
+              story: "慶応元年（1865年）創業、万葉集の時代から湧き出づる二日市温泉に三千坪の壮大な日本庭園を抱く老舗中の老舗旅館「二日市温泉 大丸別荘」。昭和天皇をはじめ皇族方や多くの文人墨客が宿泊した格式高い純和風の迎賓館です。玉石が敷き詰められた名物の大浴場には、単純弱放射能温泉（ラドン温泉）の柔らかな源泉が惜しみなく掛け流され、冬の寒さに縮こまった心身を芯から解きほぐします。夕食は四季の旬材と極上の「博多和牛」を上品に仕立てた伝統の京風会席料理。太宰府天満宮への初詣や合格祈願の旅にふさわしい、格式と静寂に満ちた別世界が広がります。",
               roomTip: "大正亭・特別室。大正ロマンの優美な建築美と雪吊りの日本庭園を望み、歴史の重みに抱かれる最上級の滞在が叶います。",
               gourmetTip: "「大丸伝統・博多和牛会席」。きめ細やかなサシの博多和牛ステーキを中心に、玄界灘の冬の鮮魚や季節の炊き合わせが彩る老舗の味。",
               highlights: [
@@ -53,7 +53,7 @@ export default function FukuokaDazaifuFutsukaichiPage() {
               special: "【博多駅より車で30分】太宰府天満宮の門前町に溶け込 む”CULTURE”ホテル。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F177090%2F177090.html",
               story: "太宰府天満宮の門前町に佇み、江戸末期から明治にかけて建てられた歴史ある町家や古民家を再生した分散型ブティックホテル「HOTEL CULTIA 太宰府」。天満宮の参道まで徒歩数分というロケーションにあり、早朝や夜の静寂に包まれた境内を独り占めできる特別な体験が待っています。客室は歴史的な梁や漆喰の趣を残しつつ、現代の快適性を融合させた上質な大人の空間。夕食はかつての酒蔵や奥庭を望むダイニングで味わうフレンチ。地元福岡・太宰府の冬野菜や博多和牛をフレンチの技法で昇華させた至高のディナーに酔いしれます。",
-              roomTip: "蔵スイートルーム。重厚な蔵の扉や高い天井が醸し出す非日常の空間に、最高級ベッドと檜風呂を備えた贅沢な隠れ家。",
+              roomTip: "蔵スイートルーム。重厚な蔵の扉や高い天井が醸し出す非日常の空間に、極上ベッドと檜風呂を備えた贅沢な隠れ家。",
               gourmetTip: "「太宰府テロワール・冬のフレンチフルコース」。地元契約農家の冬根菜と極上博多和牛のロースト、福岡の旬の恵みが織りなす創作皿。",
               highlights: [
                 "太宰府天満宮参道沿いの歴史的町家を再生・夜や早朝の静寂な境内を独占できる特別な宿",
@@ -146,7 +146,7 @@ export default function FukuokaDazaifuFutsukaichiPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」・万葉の古湯二日市温泉と博多和牛の名宿5選",
+    name: "【冬の福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」",
     description: "11月から1月、福岡・太宰府は本格的な受験シーズンの合格祈願と、新春三が日に200万人以上が訪れる日本屈指の初詣で最も熱気と神気に包まれる季節を迎えます。菅原道真公を祀る全国約1万2000社の総本宮「太宰府天満宮」では、屋根に緑が茂る美しい現代の仮殿や、道真公を慕って咲く御神木「飛梅（とびうめ）」が冬の境内を神聖に彩ります。参道で頬張る出来立て熱々の名物「梅ヶ枝餅」、万葉集に詠まれた開湯1300年の九州最古の名湯「二日市温泉」、そしてとろける旨味の「博多和牛」や名物水炊き。学業成就と開運を願う冬の厳選名宿5選をご紹介します。",
     url: 'https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/',
     breadcrumb: {
@@ -196,7 +196,7 @@ export default function FukuokaDazaifuFutsukaichiPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」・万葉の古湯二日市温泉と博多和牛の名宿5選",
+    "headline": "【冬の福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」",
     "description": "11月から1月、福岡・太宰府は本格的な受験シーズンの合格祈願と、新春三が日に200万人以上が訪れる日本屈指の初詣で最も熱気と神気に包まれる季節を迎えます。菅原道真公を祀る全国約1万2000社の総本宮「太宰府天満宮」では、屋根に緑が茂る美しい現代の仮殿や、道真公を慕って咲く御神木「飛梅（とびうめ）」が冬の境内を神聖に彩ります。参道で頬張る出来立て熱々の名物「梅ヶ枝餅」、万葉集に詠まれた開湯1300年の九州最古の名湯「二日市温泉」、そしてとろける旨味の「博多和牛」や名物水炊き。学業成就と開運を願う冬の厳選名宿5選をご紹介します。",
     "url": "https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/",
     "publisher": {
@@ -210,7 +210,7 @@ export default function FukuokaDazaifuFutsukaichiPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」・万葉の古湯二日市温泉と博多和牛の名宿5選", "item": "https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」", "item": "https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/" }
     ]
   };
 
@@ -237,6 +237,13 @@ export default function FukuokaDazaifuFutsukaichiPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">天神さまの祈りと熱々梅ヶ枝餅、万葉の古湯<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-200 via-sky-200 to-amber-200"> 太宰府天満宮合格祈願・初詣＆二日市温泉・博多和牛の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             学問の神様・菅原道真公を祀る全国総本宮「太宰府天満宮」。受験合格祈願と200万人が集う新春初詣の熱気、話題の仮殿と早咲きの御神木「飛梅」、香ばしい名物「梅ヶ枝餅」。そして万葉集にも詠まれた開湯1300年の名湯「二日市温泉」と極上「博多和牛」に癒やされる珠玉の冬旅へご案内します。
@@ -256,7 +263,7 @@ export default function FukuokaDazaifuFutsukaichiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」・万葉の古湯二日市温泉と博多和牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/"} />
+        <ShareButtons title={"【冬の福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」"} url={"https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -647,7 +654,17 @@ export default function FukuokaDazaifuFutsukaichiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」・万葉の古湯二日市温泉と博多和牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/"} />
+        <ShareButtons title={"【冬の福岡】学問の神様・太宰府天満宮の合格祈願＆新春200万人初詣と名物「梅ヶ枝餅」"} url={"https://croud-travel.pages.dev/winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukuoka-dazaifu-tenmangu-hatsumode-futsukaichi-beef-stay" />
 </div>

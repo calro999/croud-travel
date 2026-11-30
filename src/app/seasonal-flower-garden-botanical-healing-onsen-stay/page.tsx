@@ -48,24 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "四季の名園＆花巡り日本庭園温泉宿の旅行でおすすめの予約時期やタイミングは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "人気の日程（連休や週末）は1〜2ヶ月前には満室になることが多いため、早期予約（早割プラン）の利用がおすすめです。また楽天トラベルの「5と0のつく日」キャンペーンを活用すると最大20%オフのクーポンが併用でき、最もお得に予約できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "四季の名園＆花巡り日本庭園温泉宿の宿選びで失敗しないためのポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "宿泊者レビューのお風呂・お食事・接客評価が4.3以上の宿を選ぶと満足度が非常に高くなります。またアクセス手段（送迎バスの有無など）やプランに含まれる特典を事前に確認しておくと安心です。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「中ノ沢温泉 庭園露天風呂の宿 朝日屋旅館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「中ノ沢温泉 庭園露天風呂の宿 朝日屋旅館」へは、ＪＲ磐越西線 猪苗代駅より路線バスで３０分、又は車で２０分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「中ノ沢温泉 庭園露天風呂の宿 朝日屋旅館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「中ノ沢温泉 庭園露天風呂の宿 朝日屋旅館」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「中ノ沢温泉 庭園露天風呂の宿 朝日屋旅館」と「鳴子温泉郷 極上の貸切露天風呂 旅館大沼」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
   const hotels: any[] = [
@@ -173,6 +156,13 @@ export default function Page() {
             <span>四季の名園×花巡り温泉</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight font-journal-serif leading-tight">四季折々の花畑と名園美に包まれる！美しい日本庭園と美肌温泉で心潤す花巡り宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base leading-relaxed">
             春の桜やツツジ、初夏の紫陽花、秋の紅葉、冬の寒椿まで。丹精込めて手入れされた広大な日本庭園や四季折々の花々を愛でながら、湯量豊富な美肌の湯に浸かる贅沢。花の香りと鳥のさえずりに包まれる優美な温泉宿をご紹介します。
           </p>
@@ -346,7 +336,7 @@ export default function Page() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/winter-kumamoto-kurokawa-yuakari-illumination-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/winter-kumamoto-kurokawa-onsen-yuakari-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【12月開幕！黒川温泉「湯あかり」竹灯籠】渓流を照らす幻想の竹あかりと名湯宿5選</span>
             </a>
@@ -589,6 +579,16 @@ export default function Page() {
         </div>
       </main>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 四季折々の花畑と名園美に包まれるの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="seasonal-flower-garden-botanical-healing-onsen-stay" />
 </div>
   );

@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛・越前がにを味わう名宿5選',
-  description: '冬の福井・永平寺は、樹齢数百年を数える杉木立と回廊が純白の雪に包まれ、770余年の歴史を誇る禅の祈りが厳かに響き渡る静寂の聖地。',
+  title: '【冬の福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛',
+  description: '冬の福井・永平寺は、樹齢数百年を数える杉木立と回廊が純白の雪に包まれ、770余年の歴史を誇る禅の祈りが厳かに響き渡る静寂の聖地。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '永平寺 ホテル, 永平寺 親禅の宿 柏樹關, 福井 永平寺 初詣, 越前おろしそば, 若狭牛, 越前がに, コートヤードバイマリオット福井, 11月 12月 1月 福井 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukui-eiheiji-snow-zen-echizen-oroshi-soba-wakasa-beef-stay/"
   },
   openGraph: {
-    title: '【11・12・1月福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛・越前がにを味わう名宿5選',
-    description: '冬の福井・永平寺は、樹齢数百年を数える杉木立と回廊が純白の雪に包まれ、770余年の歴史を誇る禅の祈りが厳かに響き渡る静寂の聖地。',
+    title: '【冬の福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛',
+    description: '冬の福井・永平寺は、樹齢数百年を数える杉木立と回廊が純白の雪に包まれ、770余年の歴史を誇る禅の祈りが厳かに響き渡る静寂の聖地。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-fukui-eiheiji-snow-zen-echizen-oroshi-soba-wakasa-beef-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/173065/173065.jpg', width: 1200, height: 630, alt: '大本山永平寺の雪景色と静寂の回廊' }]
@@ -40,7 +40,7 @@ export default function FukuiEiheijiPage() {
               access: "ＪＲ　福井駅よりお車にて約３０分",
               special: "「旅館と宿坊の中間」をコンセプトとし、快適な設備・サービスと本格的な坐禅など禅の世界が体験できます",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F173065%2F173065.html",
-              story: "曹洞宗大本山永平寺の門前に静かに佇む「永平寺 親禅の宿 柏樹關（はくじゅかん）」は、伝統ある宿坊の清らかな精神性と、上質な和モダン旅館の快適性を融合させた唯一無二の宿です。冬の朝、雪化粧した杉並木を抜けて永平寺の法堂へと向かい、修行僧（雲水）たちの読経が響き渡る早朝の「朝課（朝のお勤め）」に参加できるのは宿泊者だけの特別な体験。館内には越前和紙や越前焼を散りばめた静謐な空間が広がり、開山道元禅師の教えを受け継ぐ本格的な坐禅体験も可能。夕食には永平寺監修の精進料理をベースに、厳選された福井の旬魚や最高級若狭牛の陶板焼きを組み合わせた滋味深いお料理が振る舞われ、心洗われる冬の滞在が叶います。",
+              story: "曹洞宗大本山永平寺の門前に静かに佇む「永平寺 親禅の宿 柏樹關（はくじゅかん）」は、伝統ある宿坊の清らかな精神性と、上質な和モダン旅館の快適性を融合させた唯一無二の宿です。冬の朝、雪化粧した杉並木を抜けて永平寺の法堂へと向かい、修行僧（雲水）たちの読経が響き渡る早朝の「朝課（朝のお勤め）」に参加できるのは宿泊者だけの特別な体験。館内には越前和紙や越前焼を散りばめた静謐な空間が広がり、開山道元禅師の教えを受け継ぐ本格的な坐禅体験も可能。夕食には永平寺監修の精進料理をベースに、厳選された福井の旬魚や極上若狭牛の陶板焼きを組み合わせた滋味深いお料理が振る舞われ、心洗われる冬の滞在が叶います。",
               roomTip: "和洋室「柏樹の間」。越前漆器や越前和紙が彩る上質な和モダン空間。窓外に広がる雪の木立を眺めながら静かな瞑想の時間を。",
               gourmetTip: "「永平寺監修・精進会席＆若狭牛ステーキ」。胡麻豆腐や季節の根菜を丁寧に仕立てた精進料理と、とろける若狭牛の極上マリアージュ。",
               highlights: [
@@ -231,8 +231,15 @@ export default function FukuiEiheijiPage() {
             11月・12月・1月冬の特選旅｜福井・永平寺＆福井市
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">曹洞宗大本山永平寺の雪静寂＆新春開運参拝！<br className="hidden sm:inline" /> 名物越前おろしそばと極上若狭牛・越前がにを味わう名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-stone-200/90 leading-relaxed max-w-4xl mb-8">
-            樹齢数百年の巨杉が天を突き、白銀の回廊に読経の声が響き渡る曹洞宗大本山永平寺。道元禅師が開創した770余年の祈りの聖地は、冬になると凛とした静けさに満たされ、訪れる者の心を深く洗います。新春の開運参拝や坐禅体験、傘松閣の華麗な天井画。そして冬の越前が誇る大根辛味の越前おろしそば、甘みとろける最高級黒毛和牛「若狭牛」、冬の味覚の王者「越前がに」。北陸新幹線でアクセスが向上した福井で、心と身体を整える厳選宿をご紹介します。
+            樹齢数百年の巨杉が天を突き、白銀の回廊に読経の声が響き渡る曹洞宗大本山永平寺。道元禅師が開創した770余年の祈りの聖地は、冬になると凛とした静けさに満たされ、訪れる者の心を深く洗います。新春の開運参拝や坐禅体験、傘松閣の華麗な天井画。そして冬の越前が誇る大根辛味の越前おろしそば、甘みとろける極上黒毛和牛「若狭牛」、冬の味覚の王者「越前がに」。北陸新幹線でアクセスが向上した福井で、心と身体を整える厳選宿をご紹介します。
           </p>
           <div className="flex flex-wrap gap-4 text-xs sm:text-sm text-stone-300">
             <span className="flex items-center gap-1.5"><MapPin className="w-4 h-4 text-teal-400" /> 福井県吉田郡永平寺町・福井市</span>
@@ -242,7 +249,7 @@ export default function FukuiEiheijiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛・越前がにを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-eiheiji-snow-zen-echizen-oroshi-soba-wakasa-beef-stay/"} />
+        <ShareButtons title={"【冬の福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛"} url={"https://croud-travel.pages.dev/winter-fukui-eiheiji-snow-zen-echizen-oroshi-soba-wakasa-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -585,7 +592,17 @@ export default function FukuiEiheijiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛・越前がにを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-eiheiji-snow-zen-echizen-oroshi-soba-wakasa-beef-stay/"} />
+        <ShareButtons title={"【冬の福井】曹洞宗大本山永平寺の雪静寂＆新春開運参拝！名物越前おろしそばと極上若狭牛"} url={"https://croud-travel.pages.dev/winter-fukui-eiheiji-snow-zen-echizen-oroshi-soba-wakasa-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukui-eiheiji-snow-zen-echizen-oroshi-soba-wakasa-beef-stay" />
 </div>

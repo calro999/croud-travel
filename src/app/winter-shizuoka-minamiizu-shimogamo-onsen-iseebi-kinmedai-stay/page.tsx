@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り＆脂が乗った地金目鯛姿煮・水仙まつりを巡る名宿5選',
+  title: '【冬の南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り',
   description: '11月から12月にかけて寒風が吹き始める本州において、黒潮が洗う伊豆半島最南端の「南伊豆・下賀茂温泉＆弓ヶ浜」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '南伊豆 宿泊, 下賀茂温泉 旅館, 弓ヶ浜 温泉, 伊勢海老 祭り 南伊豆, 地金目鯛 姿煮, 季一遊 南伊豆, 爪木崎 水仙まつり, 避寒 温泉旅行, 11月 12月 伊豆旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-minamiizu-shimogamo-onsen-iseebi-kinmedai-stay/"
   },
   openGraph: {
-    title: '【11・12月南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り＆脂が乗った地金目鯛姿煮・水仙まつりを巡る名宿5選',
+    title: '【冬の南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り',
     description: '11月から12月にかけて寒風が吹き始める本州において、黒潮が洗う伊豆半島最南端の「南伊豆・下賀茂温泉＆弓ヶ浜」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-minamiizu-shimogamo-onsen-iseebi-kinmedai-stay/',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function ShizuokaMinamiizuShimogamoWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り＆脂が乗った地金目鯛姿煮・水仙まつりを巡る名宿5選",
+        "headline": "【冬の南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り",
         "description": "11月から12月にかけて寒風が吹き始める本州において、黒潮が洗う伊豆半島最南端の「南伊豆・下賀茂温泉＆弓ヶ浜」は、初冬でも平均気温15℃前後というポカポカとした温暖な気候に恵まれた屈指の避寒温泉リゾートです。青野川沿いの至る所から100℃近い純白の湯煙が立ちのぼり、ソテツやヤシの木が揺れる南国情緒と、情緒あふれる数寄屋造りの温泉宿が共存する独特の景観が旅人を迎えます。下賀茂温泉の泉質は、豊富な塩分とカルシウムを含む良質な塩化物泉。湯船に身を沈めれば塩分が肌の表面にヴェールを作り、冷たい海風を遮って体の芯からポカポカとした保温効果がいつまでも持続します。そして初冬の南伊豆で最大のハイライトが、10月から12月にかけて最盛期を迎える「伊勢海老」。引き締まった身の甘みと濃厚な味噌を味わう姿造りや鬼殻焼き、翌朝の贅沢な伊勢海老味噌汁はまさに感動の美食体験です。さらに冬に最も脂が乗りコクを増す「地金目鯛の煮付け」やしゃぶしゃぶ、温泉熱を利用して育てられる極甘の「温泉メロン」、12月中旬から爪木崎の断崖に300万本が咲き誇る「水仙まつり」など、初冬の南伊豆を満喫できる厳選宿5選を詳しく紹介します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function ShizuokaMinamiizuShimogamoWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の南伊豆の気候と気温、服装の目安は？本当に暖かいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南伊豆エリア（下賀茂温泉・弓ヶ浜・石廊崎）は、本州の南端近くに位置し沖合を流れる黒潮の影響を直接受けるため、本州の中で最も温暖な避寒地の一つです。11月の最高気温は約17〜20℃、12月でも約14〜17℃と、東京や横浜に比べて2〜4℃高く、日中は晴天であれば薄手のセーターやカーディガン1枚で快適に過ごせます。雪が降ることはほぼ皆無で、凍結の心配も海岸線沿いはほとんどありません。ただし朝晩や海風の強い海岸では冷え込むため、脱ぎ着しやすいジャケットやストールをお持ちください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南伊豆の「伊勢海老まつり」や伊勢海老の旬の時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南伊豆町は静岡県内でも有数の伊勢海老の水揚げ量を誇ります。毎年秋の禁漁明け（9月中旬）から漁が始まり、例年9月下旬から12月上旬にかけて町全体で「南伊豆町伊勢海老まつり」が開催されます。特に11月から12月は水温の低下とともに伊勢海老の身がぎゅっと引き締まり、甘みと味噌のコクが最も深まるベストシーズンです。多くの旅館で1人1匹以上の伊勢海老が付いた豪華会席プランが提供されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "下賀茂温泉の泉質と特徴、周辺の湯煙風景について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "下賀茂温泉は、青野川沿いの至る所から泉温約100℃前後の熱湯と白い湯煙が勢いよく立ちのぼる高温のナトリウム・カルシウム-塩化物温泉です。塩分濃度が高いため湯冷めしにくく、冷え性や関節痛に優れた効果を発揮します。温泉熱は宿泊施設だけでなく、名産の「温泉メロン」栽培や熱帯植物園の暖房、町民の暖房給湯にも利用されており、湯煙とヤシの木が織りなす南国情緒あふれる独特の風景が魅力です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "12月中旬から開催される「爪木崎水仙まつり」の見どころとアクセスは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "下田市の爪木崎（つめきざき）は、須崎半島の先端に位置する日本有数の水仙の名所です。毎年12月中旬から翌年1月下旬にかけて、海岸沿いの丘陵地一面に約300万本もの野生の野水仙（ニホンズイセン）が咲き乱れます。澄み渡る初冬の青空と太平洋の青、白い水仙の花畑、そして甘く清々しい香りが風に乗って漂う光景は圧巻です。下賀茂温泉や弓ヶ浜からは車で約25〜30分、下田駅からも臨時路線バスが運行されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南伊豆・下賀茂温泉へのアクセス方法と、伊豆急下田駅からの交通機関は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "公共交通機関の場合は、東京駅から特急「サフィール踊り子」または「踊り子」で伊豆急下田駅まで直通約2時間30分〜2時間45分。伊豆急下田駅からは東海バス（下賀茂行きまたは石廊崎オーシャンパーク行き）に乗車し、下賀茂温泉まで約20分、弓ヶ浜温泉まで約25分です。車の場合は、新東名「長泉沼津IC」または東名「沼津IC」から伊豆縦貫道・伊豆中央道・修善寺道路・国道414号を経由して約90〜100分。初冬のドライブコースとしても海岸美が爽快です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function ShizuokaMinamiizuShimogamoWinterPage() {
             11月・12月初冬の南伊豆避寒＆伊勢海老・金目鯛特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             黒潮が運ぶ温暖な気候と、弓ヶ浜の白砂青松・下賀茂の立ちのぼる湯煙。
             初冬に甘みと旨味が凝縮する本場伊勢海老の姿造り、地金目鯛の姿煮、300万本の水仙が香る避寒リゾートへ。
@@ -376,7 +337,7 @@ export default function ShizuokaMinamiizuShimogamoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り＆脂が乗った地金目鯛姿煮・水仙まつりを巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-minamiizu-shimogamo-onsen-iseebi-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り"} url={"https://croud-travel.pages.dev/winter-shizuoka-minamiizu-shimogamo-onsen-iseebi-kinmedai-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -581,7 +542,7 @@ export default function ShizuokaMinamiizuShimogamoWinterPage() {
               <h3 className="font-bold text-stone-900 text-sm flex items-center gap-2"><Flower2 className="w-4 h-4 text-teal-700" />
                 下賀茂温泉熱栽培の完熟メロン＆扇屋製菓のメロンパフェ</h3>
               <p>
-                下賀茂温泉街を代表する老舗和洋菓子店「扇屋製菓」では、100℃の温泉熱ハウスで大切に育てられた最高級マスクメロンを使った贅沢スイーツが楽しめます。看板メニューの「温泉メロンパフェ」や「メロンロールケーキ」「メロン最中」は、濃厚な果汁と豊かな香りが凝縮した逸品。併設カフェでのイートインやお土産のテイクアウトにおすすめです。
+                下賀茂温泉街を代表する老舗和洋菓子店「扇屋製菓」では、100℃の温泉熱ハウスで大切に育てられた極上マスクメロンを使った贅沢スイーツが楽しめます。看板メニューの「温泉メロンパフェ」や「メロンロールケーキ」「メロン最中」は、濃厚な果汁と豊かな香りが凝縮した逸品。併設カフェでのイートインやお土産のテイクアウトにおすすめです。
               </p>
             </div>
 
@@ -651,7 +612,7 @@ export default function ShizuokaMinamiizuShimogamoWinterPage() {
                 地金目鯛の姿煮・しゃぶしゃぶ
               </div>
               <p className="text-xs text-stone-600 leading-relaxed">
-                伊豆諸島近海で日帰り漁により一本釣りされる最高級ブランド「地金目鯛（じきんめ）」。冬に最も脂が乗り、真っ赤な皮と純白の身が美しい逸品です。甘辛い秘伝のタレでふっくら煮付けた姿煮や、サッと出汁に通すしゃぶしゃぶで至福の舌触りを堪能できます。
+                伊豆諸島近海で日帰り漁により一本釣りされる極上ブランド「地金目鯛（じきんめ）」。冬に最も脂が乗り、真っ赤な皮と純白の身が美しい逸品です。甘辛い秘伝のタレでふっくら煮付けた姿煮や、サッと出汁に通すしゃぶしゃぶで至福の舌触りを堪能できます。
               </p>
             </div>
 
@@ -749,7 +710,17 @@ export default function ShizuokaMinamiizuShimogamoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り＆脂が乗った地金目鯛姿煮・水仙まつりを巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-minamiizu-shimogamo-onsen-iseebi-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の南伊豆＆下賀茂温泉】温暖な避寒リゾートと湯煙南国情緒・旬の伊勢海老姿造り"} url={"https://croud-travel.pages.dev/winter-shizuoka-minamiizu-shimogamo-onsen-iseebi-kinmedai-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-minamiizu-shimogamo-onsen-iseebi-kinmedai-stay" />
 </div>

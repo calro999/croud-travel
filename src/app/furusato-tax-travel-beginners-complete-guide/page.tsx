@@ -7,12 +7,12 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '超初心者向け：ふるさと納税で旅行・ホテルに安く泊まる完全マニュアル｜仕組み・お金の流れ・失敗しない使い方を深掘り特集',
+  title: '超初心者向け：ふるさと納税で旅行・ホテルに安く泊まる完全マニュアル｜仕組み・お金の流れ',
   description: 'ふるさと納税を一度も使ったことがない完全初心者でも大丈夫！「なぜ旅行代金が安くなるのか」「実質2,000円ってどういうこと？」「確定申告なしでスマホで終わるワンストップ特例」「予約済みの宿へのあとから適用方法」まで、失敗ゼロで誰でもできる手順をステップバイステップで完全解説。',
   keywords: ["超初心者向け", "ふるさと納税で旅行", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: { canonical: baseUrl + '/furusato-tax-travel-beginners-complete-guide/' },
   openGraph: {
-    title: '超初心者向け：ふるさと納税で旅行・ホテルに安く泊まる完全マニュアル｜仕組み・お金の流れ・失敗しない使い方を深掘り特集',
+    title: '超初心者向け：ふるさと納税で旅行・ホテルに安く泊まる完全マニュアル｜仕組み・お金の流れ',
     description: 'ふるさと納税を一度も使ったことがない完全初心者でも大丈夫！仕組み、お金の流れ、確定申告不要のワンストップ特例、予約済みのホテルへの適用法まで完全解説。',
     url: baseUrl + '/furusato-tax-travel-beginners-complete-guide',
     siteName: '旅宿クラウド',
@@ -21,52 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function FurusatoTaxTravelBeginnersGuide() {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'ふるさと納税で旅行できる仕組みはどうなっていますか？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: '旅行先の自治体に寄付を行うと、返礼品として「楽天トラベルクーポン（寄付額の最大30％相当）」が即時〜数日で付与されます。さらに、寄付した金額のうち2,000円を超える部分は翌年の所得税・住民税から控除されるため、実質2,000円の負担だけで数万円分の旅行割引を受けられます。',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: '会社員ですが、確定申告をしないと利用できませんか？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'いいえ、確定申告は不要です。「ワンストップ特例制度」を使えば、寄付時にオンライン（マイナンバーカードをスマホで読み取るだけ）で申請が5分で完了します。年間5自治体までの寄付であれば確定申告の必要は一切ありません。',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'すでに予約してしまった旅行やホテルにも使えますか？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'はい、使えます。楽天トラベルの「クーポンあとから適用」機能により、すでに予約済みの宿泊であっても、チェックイン前であれば寄付後に獲得したクーポンを後から適用して宿泊代金を割引できます。',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'クーポンの有効期限はどれくらいですか？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: '楽天ふるさと納税トラベルクーポンの有効期限は「発行から3年間」です。年末の駆け込みで寄付枠を消化しておき、翌年や翌々年の大型連休、記念日旅行にゆっくり使うことができます。',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: '初心者が特に注意すべき失敗ポイントは何ですか？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: '最も多い失敗は「寄付先自治体とホテルの所在地の不一致」「楽天IDと住民税を払っている本人の名義違い」「年間控除上限額の超過」の3点です。泊まりたい宿がどの市町村にあるかを必ず確認し、寄付上限額シミュレーターで上限を確認した上で、税金を納めている本人の楽天アカウントから寄付を行ってください。',
-        },
-      },
-    ],
-  };
 
   const jsonLdBreadcrumb = {
     '@context': 'https://schema.org',
@@ -95,8 +49,7 @@ export default function FurusatoTaxTravelBeginnersGuide() {
   return (
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <div className="max-w-4xl mx-auto">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
+              <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
         
 
@@ -115,6 +68,13 @@ export default function FurusatoTaxTravelBeginnersGuide() {
             はじめてのふるさと納税トラベル 完全攻略
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-serif mb-6 leading-snug tracking-tight text-amber-50">「超初心者向け」ふるさと納税で旅行・ホテルに安く泊まる完全マニュアル</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base leading-relaxed mb-6">
             「ふるさと納税って聞くけど、手続きが難しそう」「確定申告なんてやったことがない」「本当に安くなるの？」とためらっていませんか？<br />
             実は、会社員なら<strong>マイナンバーカードをスマホでピッとするだけ（確定申告なし）</strong>で、たった2,000円の自己負担で憧れの温泉旅館や高級リゾートに数万円引きで泊まることができます。<br />
@@ -487,7 +447,7 @@ export default function FurusatoTaxTravelBeginnersGuide() {
         {/* セクション7: FAQ */}
         
 
-        {/* 次のアクション案内（ハブページへの強力な導線） */}
+        ,{/* 次のアクション案内（ハブページへの強力な導線） */}
         <section className="bg-gradient-to-r from-stone-900 via-amber-950 to-stone-900 text-white rounded-3xl p-8 md:p-10 shadow-xl border border-amber-900/40 text-center mb-12">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold font-serif mb-3 text-amber-50">仕組みが分かったら、泊まりたい宿を探してみよう！</h2>
           <p className="text-stone-300 text-xs sm:text-sm mb-6 max-w-2xl mx-auto leading-relaxed">
@@ -605,6 +565,16 @@ export default function FurusatoTaxTravelBeginnersGuide() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"超初心者向け：ふるさと納税で旅行・ホテルに安く泊まる完全マニュアル"} url={"https://croud-travel.pages.dev/furusato-tax-travel-beginners-complete-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-travel-beginners-complete-guide" />
 </div>

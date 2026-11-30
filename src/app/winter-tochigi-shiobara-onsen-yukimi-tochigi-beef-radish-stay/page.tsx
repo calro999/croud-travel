@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席＆旬の塩原高原大根を味わう老舗宿5選',
-  description: '11月から12月にかけて、栃木県北部の那須連山山麓に広がる名湯「塩原温泉郷」は、箒川（ほうきがわ）沿いの渓谷が初雪に彩られ。',
+  title: '【冬の栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席',
+  description: '11月から12月にかけて、栃木県北部の那須連山山麓に広がる名湯「塩原温泉郷」は、箒川（ほうきがわ）沿いの渓谷が初雪に彩られ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '塩原温泉 宿泊, 塩原温泉 老舗旅館, 塩原温泉 雪見露天, とちぎ和牛 すき焼き, 塩原大根 11月 12月, 湯守田中屋, 湯の花荘, 明賀屋本館, 四季味亭ふじや, 光雲荘',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay/"
   },
   openGraph: {
-    title: '【11・12月栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席＆旬の塩原高原大根を味わう老舗宿5選',
-    description: '11月から12月にかけて、栃木県北部の那須連山山麓に広がる名湯「塩原温泉郷」は、箒川（ほうきがわ）沿いの渓谷が初雪に彩られ。',
+    title: '【冬の栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席',
+    description: '11月から12月にかけて、栃木県北部の那須連山山麓に広がる名湯「塩原温泉郷」は、箒川（ほうきがわ）沿いの渓谷が初雪に彩られ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function TochigiShiobaraWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay/"
         },
-        "headline": "【11・12月栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席＆旬の塩原高原大根を味わう老舗宿5選",
+        "headline": "【冬の栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席",
         "description": "11月から12月にかけて、栃木県北部の那須連山山麓に広がる名湯「塩原温泉郷」は、箒川（ほうきがわ）沿いの渓谷が初雪に彩られ、静寂と白い湯けむりが立ち込める情緒豊かな初冬を迎えます。千二百年以上の歴史を誇る「塩原十一湯」は、乳白色の硫黄泉から炭酸水素塩泉、弱食塩泉まで多彩な名湯が揃い、雪見露天風呂の風情は格別。さらに初冬に寒暖差で甘みが極限まで凝縮する名物「塩原高原大根」や、とろける霜降り「とちぎ和牛」のすき焼き・ステーキ会席を堪能する至極の老舗旅館5選を詳しく解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/31902/31902.jpg",
         "datePublished": "2026-10-25T12:00:00+09:00",
@@ -158,7 +158,7 @@ export default function TochigiShiobaraWinterFeature() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F10893%2F10893.html",
               story: "箒川の静かな渓流沿いにひっそりと佇み、全室が箒川に面した贅沢な造りで美食家たちに愛される高級割烹旅館「塩原温泉 割烹旅館 湯の花荘」。館内は数寄屋造りの洗練された和の美学で統一され、大人のプライベートステイにふさわしい落ち着いた空間が広がります。自家源泉から湧き出る弱食塩泉は、大浴場や露天風呂、客室露天風呂に完全掛け流しで注がれ、肌にしっとりと馴染む上質な泉質。湯の花荘最大の魅力は、割烹旅館の名に恥じない料理長渾身の月替わり日本料理。11月・12月には、とろけるような極上とちぎ和牛のヒレ肉やロース肉、寒さで甘さを増した塩原高原大根のしゃぶしゃぶ、那須の朝採れ冬野菜など、器や盛り付けの一品一品に芸術的な美意識が光る美食を個室料亭で堪能できます。",
               roomTip: "箒川の清流を眼下に望む露天風呂付き離れ客室または和洋特別室。テラスの湯船に浸かりながら、初冬の静寂な渓谷美と星空を心ゆくまで独り占め。",
-              gourmetTip: "「料理長特選・冬の極み割烹会席」。霜降り最高級とちぎ和牛の石焼きステーキ、塩原高原大根と寒鰤の粕汁仕立て、プレミアムヤシオマスの昆布締め、季節の土鍋ご飯。",
+              gourmetTip: "「料理長特選・冬の極み割烹会席」。霜降り極上とちぎ和牛の石焼きステーキ、塩原高原大根と寒鰤の粕汁仕立て、プレミアムヤシオマスの昆布締め、季節の土鍋ご飯。",
               highlights: [
                 "全室箒川リバービューの高級割烹旅館＆料理長厳選のとちぎ和牛と美肌の名湯",
                 "芸術品のような月替わり割烹会席＆旬の塩原高原大根とプレミアムヤシオマス",
@@ -248,6 +248,13 @@ export default function TochigiShiobaraWinterFeature() {
             11月・12月 箒川雪見露天＆名物塩原大根特集｜栃木・塩原温泉郷
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬箒川雪見露天と名湯十一湯巡り<br className="hidden sm:inline" /> 極上とちぎ和牛会席＆旬の塩原高原大根を味わう老舗宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             開湯1200年の歴史が息づく塩原渓谷。川岸に湧く野天風呂で初冬の雪景色を愛で、寒暖差で甘さを極めた塩原高原大根ととろけるとちぎ和牛に舌鼓を打つ極上の旅。
           </p>
@@ -259,7 +266,7 @@ export default function TochigiShiobaraWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席＆旬の塩原高原大根を味わう老舗宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay/"} />
+        <ShareButtons title={"【冬の栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席"} url={"https://croud-travel.pages.dev/winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -642,7 +649,17 @@ export default function TochigiShiobaraWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席＆旬の塩原高原大根を味わう老舗宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay/"} />
+        <ShareButtons title={"【冬の栃木・塩原温泉の初冬箒川雪見露天と名湯十一湯巡り】極上とちぎ和牛会席"} url={"https://croud-travel.pages.dev/winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tochigi-shiobara-onsen-yukimi-tochigi-beef-radish-stay" />
 </div>

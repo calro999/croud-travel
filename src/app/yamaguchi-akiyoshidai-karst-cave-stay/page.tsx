@@ -52,6 +52,13 @@ export default function Page() {
             <span>AKIYOSHIDAI & NAGATO HERITAGE GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「山口・秋吉台＆美祢・長門萩」秋芳洞地底探検・カルスト台地＆長門湯本温泉宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             三億年もの気の遠くなるような時間をかけてサンゴ礁から生まれた日本最大級のカルスト台地「秋吉台」。その地下100mに広がる巨大な地底迷宮「特別天然記念物 秋芳洞」。息を呑むほど透き通った名水百選「別府弁天池」のエメラルドブルー。そして清流・音信川（おとずれがわ）沿いに川床や足湯、外湯「恩湯」が灯る風情満点の温泉街「長門湯本温泉」。太古の地球の鼓動と最上の癒やしに出逢う山口ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「一の俣温泉グランドホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「一の俣温泉グランドホテル」へは、小月駅（新下関駅より 山陽本線新山口行で約10分）から無料シャトルバス有（要予約）※予約が無い場合には運行しておりません。最寄りの小月駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「一の俣温泉グランドホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「一の俣温泉グランドホテル」は『珍百景のひとつである名物の打たせ湯！まるで入る化粧水、ph10.0の温泉は県下No.1の美。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「一の俣温泉グランドホテル」と「川棚グランドホテル お多福」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「一の俣温泉グランドホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「一の俣温泉グランドホテル」へは、小月駅（新下関駅より 山陽本線新山口行で約10分）から無料シャトルバス有（要予約）※予約が無い場合には運行しておりません。最寄りの小月駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「一の俣温泉グランドホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「一の俣温泉グランドホテル」は『珍百景のひとつである名物の打たせ湯！まるで入る化粧水、ph10.0の温泉は県下No.1の美肌の湯。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「一の俣温泉グランドホテル」と「川棚グランドホテル お多福」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -787,6 +794,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"山口・秋吉台＆長門湯本：秋芳洞・カルスト台地＆音信川温泉宿 厳選ガイド"} url={"https://croud-travel.pages.dev/yamaguchi-akiyoshidai-karst-cave-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="yamaguchi-akiyoshidai-karst-cave-stay" />
 </div>

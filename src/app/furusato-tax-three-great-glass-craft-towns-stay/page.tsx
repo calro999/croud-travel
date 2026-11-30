@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大ガラス工芸・伝統美特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大ガラス工芸の町＆光の芸術・切子の輝きと風雅名宿×ふるさと納税厳選ガイド小樽・東京・鹿児島',
-    description: '光と色彩が織りなす工芸の最高峰！北海道「小樽切子・北一硝子」ランプ揺れる運河の街とオーセントホテル小樽、東京「江戸切子」繊細なカットが生む下町の技と浅草ビューホテルアネックス六区、鹿児島「薩摩切子」重厚なクリスタルと紅・藍のグラデーションに城山ホテル鹿児島。日本三大ガラス工芸の町を巡り、伝統の美と洗練されたホテルステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '光と色彩が織りなす工芸の最高峰！北海道「小樽切子・北一硝子」ランプ揺れる運河の街とオーセントホテル小樽、東京「江戸切子」繊細なカットが生む下町の技と浅草ビューホテルアネックス六区、鹿児島「薩摩切子」重厚なクリスタルと紅・藍のグラデーションに城山ホテル鹿児島。日本三大ガラス工芸の町を巡り、伝統の美と洗…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-glass-craft-towns-stay/',
     siteName: 'トラベルポータル',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大ガラス工芸・伝統美特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大ガラス工芸の町＆切子の輝きと名宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             卓越した職人技によってガラスに命を吹き込み、光の屈折と鮮やかな色彩で人々を魅了し続ける「日本三大ガラス工芸の町」――ニシン漁の浮き玉や石油ランプ製造から発展しレトロな洋館にガラスショップや工房が立ち並ぶ北海道の「小樽ガラス（小樽切子・北一硝子）」、江戸時代末期に発祥し十数種類の伝統文様を透明な色ガラスに精緻に刻み込む東京下町の「江戸切子」、そして薩摩藩主・島津斉彬が集成館事業で興し厚い色ガラスにグラデーションを施す「ぼかし」の技術で世界に誇る美を確立した鹿児島の「薩摩切子」。工房での吹きガラス体験やギャラリー鑑賞を堪能した後は、地域の美酒を切子のグラスで傾け、名湯露天風呂と郷土会席に酔いしれる上質な旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -171,7 +178,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「オーセントホテル小樽」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「オーセントホテル小樽」へは、ＪＲ小樽駅より徒歩5分 悪天候時は都通り商店街(屋根付き)をお歩き下さい 近隣コインパーキングも多数。最寄りの小樽駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「オーセントホテル小樽」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「オーセントホテル小樽」は『小樽駅より徒歩5分で観光便利♪海と街を望むノスタルジックなホテル。地産地消の美食も口コミ高。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「オーセントホテル小樽」と「浅草ビューホテル アネックス 六区」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「オーセントホテル小樽」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「オーセントホテル小樽」へは、ＪＲ小樽駅より徒歩5分 悪天候時は都通り商店街(屋根付き)をお歩き下さい 近隣コインパーキングも多数。最寄りの小樽駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「オーセントホテル小樽」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「オーセントホテル小樽」は『小樽駅より徒歩5分で観光便利♪海と街を望むノスタルジックなホテル。地産地消の美食も口コミ高評価！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「オーセントホテル小樽」と「浅草ビューホテル アネックス 六区」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -472,7 +479,7 @@ export default function Page() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/autumn-budget-hokkaido-obihiro-tokachi-butadon-onsen-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-hokkaido-obihiro-station-tokachi-butadon-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">帯広：十勝平野の実りの秋と名物豚丼！植物性モール温泉・2,000円台〜ホテル5選</span>
             </a>
@@ -657,6 +664,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大ガラス工芸の町＆光の芸術・切子の輝きと風雅名宿×ふるさと納税厳選ガイド小樽・東京・鹿児島"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-glass-craft-towns-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-glass-craft-towns-stay" />
 </div>

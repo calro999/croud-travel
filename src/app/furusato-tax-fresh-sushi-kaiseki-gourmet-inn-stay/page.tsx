@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-fresh-sushi-kaiseki-gourmet-inn-stay/' },
   openGraph: {
     title: '漁港直送の極上寿司会席＆職人握りを味わう名湯温泉宿×ふるさと納税厳選ガイド石川加賀・東伊豆熱川・伊東',
-    description: '海の幸の宝庫・日本海の新鮮魚介や相模灘の朝獲れ地魚を職人が目の前で握る！名勝鶴仙渓の絶景と加賀・能登の極上握りを味わう「山中温泉 かがり吉祥亭」、6つの自家源泉貸切風呂と伊豆の鮮魚寿司会席が自慢の「ふたりの湯宿 湯花満開」、伊東港直送の地魚握りと相模湾パノラマ露天風呂を誇る「伊東温泉 横浜藤よし伊豆店」。旬の地魚寿司と極上温泉を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で堪能する美食旅ガイド。',
+    description: '海の幸の宝庫・日本海の新鮮魚介や相模灘の朝獲れ地魚を職人が目の前で握る！名勝鶴仙渓の絶景と加賀・能登の極上握りを味わう「山中温泉 かがり吉祥亭」、6つの自家源泉貸切風呂と伊豆の鮮魚寿司会席が自慢の「ふたりの湯宿 湯花満開」、伊東港直送の地魚握りと相模湾パノラマ露天風呂を誇る「伊東温泉 横浜藤よし伊豆…',
     url: baseUrl + '/furusato-tax-fresh-sushi-kaiseki-gourmet-inn-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoFreshSushiKaisekiStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「山中温泉 かがり吉祥亭」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「山中温泉 かがり吉祥亭」へは、加賀温泉駅・小松空港から無料送迎あり（要予約/定時便） 車 加賀ICより16分。最寄りの加賀温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「山中温泉 かがり吉祥亭」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「山中温泉 かがり吉祥亭」は『≪全室リバービュー・夕食時飲み放題≫渓流沿いの露天風呂と旬の加賀料理を堪能。こおろぎ橋・ゆ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「山中温泉 かがり吉祥亭」と「伊豆熱川温泉 六つの貸切風呂を湯めぐり ふたりの湯宿 湯花満開」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「山中温泉 かがり吉祥亭」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「山中温泉 かがり吉祥亭」へは、加賀温泉駅・小松空港から無料送迎あり（要予約/定時便） 車 加賀ICより16分。最寄りの加賀温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「山中温泉 かがり吉祥亭」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「山中温泉 かがり吉祥亭」は『≪全室リバービュー・夕食時飲み放題≫渓流沿いの露天風呂と旬の加賀料理を堪能。こおろぎ橋・ゆげ街道すぐ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「山中温泉 かがり吉祥亭」と「伊豆熱川温泉 六つの貸切風呂を湯めぐり ふたりの湯宿 湯花満開」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoFreshSushiKaisekiStayPage() {
             港町市場直送・極上寿司会席＆名湯宿特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">漁港直送の極上寿司会席＆職人握りを味わう名湯温泉宿×ふるさと納税厳選ガイド石川加賀・東伊豆熱川・伊東</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             日本全国の旅先で「最も食べたいご当地グルメ」として常に上位に君臨するお寿司。特に有名な漁港や市場を擁する温泉地では、水揚げされたばかりの鮮度抜群な天然地魚を熟練の寿司職人が目の前で握ってくれる「寿司自慢の料理旅館」が食通たちの心を掴んで離しません。金沢・能登の豊かな海から直送されるのどぐろ、寒鰤、甘海老、加能ガニを贅沢に握る石川・加賀温泉郷の「かがり吉祥亭」。相模灘から揚がる金目鯛、アジ、伊勢海老を六つの源泉かけ流し貸切風呂とともに愉しめる伊豆熱川温泉の「ふたりの湯宿 湯花満開」。そして伊東港の朝獲れ地魚握りと高台からの絶景オーシャンビュー露天風呂が評判の「伊東温泉 横浜藤よし伊豆店」。一般的な会席料理とは一線を画す、海の恵みをダイレクトに味わう極上寿司コースと名湯の組み合わせは、まさに日本人の五感を満たす最高の贅沢です。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使えば、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの寿司オーベルジュに宿泊可能。旬の旨味が口いっぱいに広がる、贅沢な美食温泉紀行へ出かけましょう。
           </p>
@@ -217,7 +224,7 @@ export default function FurusatoFreshSushiKaisekiStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -581,6 +588,16 @@ export default function FurusatoFreshSushiKaisekiStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"漁港直送の極上寿司会席＆職人握りを味わう名湯温泉宿×ふるさと納税厳選ガイド石川加賀・東伊豆熱川・伊東"} url={"https://croud-travel.pages.dev/furusato-tax-fresh-sushi-kaiseki-gourmet-inn-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-fresh-sushi-kaiseki-gourmet-inn-stay" />
 </div>

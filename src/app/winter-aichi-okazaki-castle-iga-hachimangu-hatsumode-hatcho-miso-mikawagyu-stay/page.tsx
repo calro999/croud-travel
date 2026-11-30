@@ -5,13 +5,13 @@ import Link from 'next/link';
 import { Star, MapPin, Calendar, Compass, ShieldCheck, Heart, Sparkles, ExternalLink, ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎！本場八丁味噌鍋と三河牛会席名宿5選',
+  title: '徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎',
   description: '徳川家康公生誕の地・岡崎城と徳川将軍家祈願所「伊賀八幡宮」新春開運初詣！二社のみが守る伝統の八丁味噌蔵巡りと、冬に温まる濃厚八丁味噌鍋や三河牛すき焼き。三河の奥座敷や快適シティで過ごす冬の厳選名宿5選。',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-aichi-okazaki-castle-iga-hachimangu-hatsumode-hatcho-miso-mikawagyu-stay/',
   },
   openGraph: {
-    title: '徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎！本場八丁味噌鍋と三河牛会席名宿5選',
+    title: '徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎',
     description: '徳川家康公生誕の地・岡崎城と徳川将軍家祈願所「伊賀八幡宮」新春開運初詣！二社のみが守る伝統の八丁味噌蔵巡りと、冬に温まる濃厚八丁味噌鍋や三河牛すき焼き。三河の奥座敷や快適シティで過ごす冬の厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-aichi-okazaki-castle-iga-hachimangu-hatsumode-hatcho-miso-mikawagyu-stay/',
     siteName: '冬の日本厳選旅行ガイド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎！本場八丁味噌鍋と三河牛会席名宿5選',
+    title: '徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎',
     description: '徳川家康公生誕の地・岡崎城と徳川将軍家祈願所「伊賀八幡宮」新春開運初詣！二社のみが守る伝統の八丁味噌蔵巡りと、冬に温まる濃厚八丁味噌鍋や三河牛すき焼き。三河の奥座敷や快適シティで過ごす冬の厳選名宿5選。',
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/1192/1192.jpg'],
   },
@@ -164,37 +164,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "八丁味噌の蔵元見学は予約が必要ですか？冬のおすすめメニューは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "岡崎市八帖町にある「カクキュー八丁味噌の郷」や「まるや八丁味噌」では、予約なしでも随時工場・蔵見学を受け付けています（個人見学の場合）。見学後は巨大な木桶が並ぶ熟成蔵の歴史を学び、味噌汁の飲み比べが楽しめます。冬のランチには、併設レストランで味わう熱々の「八丁味噌煮込みうどん」や「味噌カツ」が絶品です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "伊賀八幡宮の初詣の混雑状況と見学ポイントは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "三が日の日中（10:00〜15:00）は家族連れや勝運祈願の参拝客で社前に行列ができます。静かに参拝したい場合は早朝（朝8:00〜9:30）が狙い目。家光公によって造営された朱塗りの随身門や蓮池に架かる石橋、漆塗りと極彩色が施された本殿の彫刻など、重要文化財の建築美は必見です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「みかわ牛」とはどのような牛肉ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "みかわ牛は、愛知県内の豊かな自然と清らかな水で丹精込めて育てられた黒毛和牛の統一ブランドです。厳格な基準をクリアしたA4・A5ランクのみが認定され、きめ細やかな霜降りと融点の低い良質な脂、芳醇な肉の甘みが特徴。八丁味噌の甘辛い割り下で煮込む「味噌すき焼き」は格別の贅沢です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -232,6 +202,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣」2026-2027年冬の愛知・岡崎！本場八丁味噌鍋と三河牛会席名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               徳川家康公生誕の地・岡崎城と徳川将軍家祈願所「伊賀八幡宮」新春開運初詣！二社のみが守る伝統の八丁味噌蔵巡りと、冬に温まる濃厚八丁味噌鍋や三河牛すき焼き。三河の奥座敷や快適シティで過ごす冬の厳選名宿5選。
@@ -239,7 +216,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎！本場八丁味噌鍋と三河牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-okazaki-castle-iga-hachimangu-hatsumode-hatcho-miso-mikawagyu-stay/"} />
+        <ShareButtons title={"徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎"} url={"https://croud-travel.pages.dev/winter-aichi-okazaki-castle-iga-hachimangu-hatsumode-hatcho-miso-mikawagyu-stay/"} />
       </div>
 
         <main className="max-w-4xl mx-auto px-4 mt-10 space-y-12">
@@ -255,7 +232,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>
@@ -713,7 +690,7 @@ export default function Page() {
           </section>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎！本場八丁味噌鍋と三河牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-okazaki-castle-iga-hachimangu-hatsumode-hatcho-miso-mikawagyu-stay/"} />
+        <ShareButtons title={"徳川家康生誕の城下町・岡崎城雪景色と伊賀八幡宮新春初詣：2026-2027年冬の愛知・岡崎"} url={"https://croud-travel.pages.dev/winter-aichi-okazaki-castle-iga-hachimangu-hatsumode-hatcho-miso-mikawagyu-stay/"} />
       </div>
       </main>
       </article>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒＆信州プレミアム牛の宿5選',
-  description: '11月から12月にかけて冷涼な澄み切った大気の中に冠雪の八ヶ岳と富士山がくっきりと浮かび上がる信州「諏訪湖」と「上諏訪温泉」。',
+  title: '【冬の諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒',
+  description: '11月から12月にかけて冷涼な澄み切った大気の中に冠雪の八ヶ岳と富士山がくっきりと浮かび上がる信州「諏訪湖」と「上諏訪温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '諏訪湖 上諏訪温泉 宿泊, 上諏訪温泉 11月 12月, 双泉の宿 朱白, 浜の湯, ホテル紅や, ぬのはん, 萃sui諏訪湖, 片倉館 千人風呂, 諏訪五蔵 新酒 試飲, 信州プレミアム牛 すき焼き, ワカサギ釣り ドーム船',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒＆信州プレミアム牛の宿5選',
-    description: '11月から12月にかけて冷涼な澄み切った大気の中に冠雪の八ヶ岳と富士山がくっきりと浮かび上がる信州「諏訪湖」と「上諏訪温泉」。',
+    title: '【冬の諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒',
+    description: '11月から12月にかけて冷涼な澄み切った大気の中に冠雪の八ヶ岳と富士山がくっきりと浮かび上がる信州「諏訪湖」と「上諏訪温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/52948/52948.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒＆信州プレミアム牛の宿5選",
+        alt: "【冬の諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function SuwaOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay#article",
-        "headline": "【11・12月諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒＆信州プレミアム牛の宿5選",
+        "headline": "【冬の諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒",
         "description": "11月から12月にかけて冷涼な澄み切った大気の中に冠雪の八ヶ岳と富士山がくっきりと浮かび上がる信州「諏訪湖」と「上諏訪温泉」。毎分万リットル級の圧倒的な湯量を誇る自家源泉や国重文・片倉館千人風呂、諏訪湖冬の風物詩ワカサギ釣り、甲州街道に佇む諏訪五蔵の搾りたて初冬新酒めぐり、極上の信州プレミアム牛肉すき焼き会席を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/52948/52948.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function SuwaOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "上諏訪温泉の11月・12月の気候や寒さはどのくらいですか？雪は降りますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "諏訪湖周辺は標高約759mの内陸性高冷地気候に属するため、11月に入ると朝晩の冷え込みが一段と厳しくなります。11月の平均気温は日中12℃前後ですが朝晩は氷点下に達することもあります。12月に入ると最高気温も5℃〜8℃程度、最低気温は氷点下3℃〜5℃にまで下がります。雪は11月下旬〜12月に初雪が降ることがあり、山沿いや峠道では路面凍結が発生します。お車で訪れる場合は必ずスタッドレスタイヤを装着してください。寒さが厳しい分、大気が乾燥して透明度が増し、諏訪湖越しに見る八ヶ岳や富士山の雪景色は年間で最も美しい輝きを放ちます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "上諏訪の歴史的建造物『片倉館（千人風呂）』とはどんな温泉ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "片倉館は昭和3年（1928年）、製糸王として名を馳せた片倉財閥の2代目片倉兼太郎が、地域住民の福祉と社交の場として建設した国の重要文化財です。ロマン漂う洋風建築の内部には、深さ1.1m、底に玉砂利が敷き詰められた大浴場「千人風呂」があり、立ったまま玉砂利の足裏マッサージ効果を感じながら湯浴みを楽しめます。ステンドグラスや彫刻に囲まれた大浴場は、映画『テルマエ・ロマエ』のロケ地としても全国的に有名です。上諏訪温泉の各宿から徒歩5〜10分で立ち寄り入浴が可能です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "『諏訪五蔵（すわごぞう）』の酒蔵めぐりとはどのようなものですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR上諏訪駅から徒歩圏内の甲州街道（国道20号線）沿い、わずか500mほどの短い区間に「真澄（宮坂醸造）」「舞姫」「麗人」「本金」「横笛」という5つの伝統ある名酒蔵が軒を連ねています。各蔵で「極楽セット」を購入すると、特製のお猪口を手に全蔵の自慢の日本酒を試飲して飲み比べることができます。特に11月から12月は、秋の熟成酒「秋あがり・ひやおろし」と、冬の仕込みによる「搾りたて初冬新酒」の両方が楽しめる日本酒ファンにとって最高のゴールデンシーズンです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の諏訪湖名物『ワカサギ釣り』は初心者や観光客でも楽しめますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はい、諏訪湖のワカサギ釣りは暖房やトイレを完備した快適な「ドーム船」が運航しているため、雨や雪、真冬の寒さでも快適に楽しめます。竿や仕掛け、エサのレンタルが一式揃っており、船頭さんが丁寧に釣り方を教えてくれるため、初心者やファミリーでも手ぶらで大漁を狙えます。釣ったワカサギは近隣の食堂で揚げたての天ぷらに調理してもらうこともでき、冬の諏訪湖ならではの美味しく楽しい体験として大人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "諏訪湖の『御神渡り（おみわたり）』とは何ですか？11月・12月に見られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "御神渡りとは、厳冬期に諏訪湖の全面結氷した氷が昼夜の寒暖差で膨張と収縮を繰り返し、氷の亀裂がせり上がって一本の筋となって湖面を走る神秘的な自然現象です。諏訪大社上社の男神（建御名方神）が下社の女神（八坂刀売神）のもとへ通った足跡と伝えられています。御神渡りが出現するのは真冬の最も冷え込む1月中旬から2月にかけてが中心ですが、11月・12月はその前段階として諏訪湖の冷気と冬鳥の飛来が始まり、湖畔の散策や温泉情緒が高まる重要な季節です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function SuwaOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月諏訪湖・上諏訪温泉の冬名湯と信州美食】<br className="hidden sm:inline" />
             諏訪湖一望露天と千人風呂・諏訪五蔵新酒＆信州プレミアム牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初冬の澄み切った大気に浮かぶ冠雪の八ヶ岳と富士山。毎分万リットルを誇る上諏訪温泉の湖畔露天風呂に浸かり、国重文・片倉館千人風呂、諏訪五蔵の搾りたて新酒めぐりと極上信州プレミアム牛すき焼きを堪能する大人の信州旅。
           </p>
@@ -311,7 +272,7 @@ export default function SuwaOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒＆信州プレミアム牛の宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay/"} />
+        <ShareButtons title={"【冬の諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒"} url={"https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -339,7 +300,7 @@ export default function SuwaOnsenWinterPage() {
             11月から12月の上諏訪温泉は、年間を通じて最も空気が澄み渡る季節。諏訪湖越しには雪化粧を施した八ヶ岳連峰の雄姿がくっきりと浮かび上がり、晴天の日には遠く富士山の荘厳な姿まで見渡せます。湖畔の露天風呂に肩まで浸かり、頬に冷涼な冬風を受けながら、茜色に染まる諏訪湖のサンセットを眺める時間はまさに至福です。
           </p>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-            さらに諏訪は、酒造りに最適な清らかな伏流水と霧ヶ峰からの冷気に恵まれた日本酒の名醸地。甲州街道沿いには「真澄」「舞姫」「麗人」「本金」「横笛」の「諏訪五蔵」が連なり、11月下旬からは秋の熟成酒と初冬の搾りたて新酒の双方が楽しめる最高のシーズンを迎えます。冬の諏訪湖名物ワカサギ釣りや、最高級の「信州プレミアム牛」すき焼きとともに、心温まる信州の冬を満喫できます。
+            さらに諏訪は、酒造りに最適な清らかな伏流水と霧ヶ峰からの冷気に恵まれた日本酒の名醸地。甲州街道沿いには「真澄」「舞姫」「麗人」「本金」「横笛」の「諏訪五蔵」が連なり、11月下旬からは秋の熟成酒と初冬の搾りたて新酒の双方が楽しめる最高のシーズンを迎えます。冬の諏訪湖名物ワカサギ釣りや、極上の「信州プレミアム牛」すき焼きとともに、心温まる信州の冬を満喫できます。
           </p>
           
           <div className="bg-sky-50/70 rounded-2xl p-5 border border-sky-200/70 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
@@ -549,7 +510,7 @@ export default function SuwaOnsenWinterPage() {
             </div>
           </div>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-            長野県独自の厳しい基準（オレイン酸含有率と脂肪交雑）をクリアした最高級黒毛和牛「信州プレミアム牛」。とろけるような口どけと、胃にもたれない上質な脂の甘みが特徴で、熱々のすき焼きや陶板ステーキでいただけば、旅の幸福感が最高潮に達します。
+            長野県独自の厳しい基準（オレイン酸含有率と脂肪交雑）をクリアした極上黒毛和牛「信州プレミアム牛」。とろけるような口どけと、胃にもたれない上質な脂の甘みが特徴で、熱々のすき焼きや陶板ステーキでいただけば、旅の幸福感が最高潮に達します。
           </p>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
             また初冬の諏訪湖といえば、獲れたて「ワカサギ」のサクサクとした天ぷら。ほのかな苦味と白身の繊細な甘みが、諏訪五蔵の辛口の日本酒と完璧に調和します。さらに香り高い新そば粉で打つ手打ち信州蕎麦、信州味噌で煮込む温かい郷土鍋など、寒い冬だからこそ心底染み渡る美食が揃っています。
@@ -711,7 +672,17 @@ export default function SuwaOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒＆信州プレミアム牛の宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay/"} />
+        <ShareButtons title={"【冬の諏訪湖・上諏訪温泉の冬名湯と信州美食】諏訪湖一望露天と千人風呂・諏訪五蔵新酒"} url={"https://croud-travel.pages.dev/winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-suwa-onsen-lake-view-shinshu-beef-stay" />
 </div>

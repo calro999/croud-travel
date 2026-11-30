@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」＆冬の琵琶湖名物・湖畔の絶景名宿5選',
+  title: '【冬の滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」',
   description: '11月から1月、滋賀県・湖東エリア（近江八幡・彦根）は、白銀に染まる国宝・彦根城天守の荘厳な雪化粧と、八幡堀や水郷の静謐な冬景色に包まれます。',
   keywords: '彦根城 雪景色, 近江八幡 水郷 冬, 近江牛 すき焼き, 彦根キャッスル リゾート＆スパ, 休暇村 近江八幡, 料亭旅館やす井, ホテルニューオウミ, ビワフロント彦根, 11月 12月 1月 滋賀旅行, 琵琶湖 冬 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shiga-omihachiman-hikone-snow-castle-omigyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」＆冬の琵琶湖名物・湖畔の絶景名宿5選',
+    title: '【冬の滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」',
     description: '11月から1月、滋賀県・湖東エリア（近江八幡・彦根）は、白銀に染まる国宝・彦根城天守の荘厳な雪化粧と、八幡堀や水郷の静謐な冬景色に包まれます。',
     url: 'https://croud-travel.pages.dev/winter-shiga-omihachiman-hikone-snow-castle-omigyu-stay/',
     siteName: '旅宿クラウド',
@@ -171,7 +171,7 @@ export default function ShigaOmihachimanHikoneWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F76886%2F76886.html",
               story: "琵琶湖国定公園内の静かな湖畔、名勝・宮ヶ浜に面して建つ天然温泉の絶景リゾート「休暇村 近江八幡」。目の前には雄大な琵琶湖が広がり、冬の澄んだ大気の中、対岸にそびえる雪化粧した比良山系（びわ湖バレイ方面）の山並みを一望できます。館内には自家源泉「宮ヶ浜温泉」の内湯や露天風呂を備え、肌に吸い付くような柔らかな湯が旅の疲れを優しく解きほぐします。夕食の名物は「近江牛ディナービュッフェ」または会席。職人が目の前で焼き上げる近江牛ステーキやすき焼き鍋、近江郷土料理が食べ放題で楽しめ、家族連れからカップルまで圧倒的な人気を誇ります。",
               roomTip: "東館レイクビュー客室。琵琶湖の水平線と沖島を望み、朝には水鳥たちが群れ飛ぶ美しい湖畔の情景を窓から眺められます。",
-              gourmetTip: "「近江牛プレミアムすき焼き会席」。特製割り下とザラメで仕立てる最高級近江牛ロースのすき焼きに舌鼓を打つ冬限定プラン。",
+              gourmetTip: "「近江牛プレミアムすき焼き会席」。特製割り下とザラメで仕立てる極上近江牛ロースのすき焼きに舌鼓を打つ冬限定プラン。",
               highlights: [
                 "琵琶湖宮ヶ浜天然温泉露天風呂・雪の比良山系パノラマと近江牛ディナービュッフェ",
                 "職人が目の前で焼く近江牛ステーキやすき焼き鍋・近江郷土料理が食べ放題の贅沢",
@@ -228,7 +228,7 @@ export default function ShigaOmihachimanHikoneWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F187651%2F187651.html",
               story: "2023年夏にグランドオープンした、琵琶湖畔の広大な敷地に広がるハイエンド温泉リゾート「蒼の湖邸 BIWAFRONT HIKONE（ビワフロント彦根）」。全室が琵琶湖を望むレイクビューで、テラスからは遮るもののないパノラマ冬景色が広がります。自家源泉「びわ湖彦根温泉」を引いた展望露天風呂やサウナでは、冬の澄み渡る空気と夕暮れの湖を眺めながら至福の温浴を堪能。夕食は近江の風土（テロワール）をテーマにした薪火料理や会席。冬の近江牛の薪焼きステーキや琵琶湖の冬魚、発酵食文化を取り入れた前菜など、滋賀の豊かな恵みをモダンに表現した一皿に魅了されます。",
               roomTip: "自家源泉露天風呂付きプレミアムテラスルーム。プライベートな露天風呂に浸かりながら、雪化粧の比良山系と琵琶湖を独占できます。",
-              gourmetTip: "「冬の近江テロワール薪火ディナー」。薪の芳しい煙をまとわせた最高級近江牛ランプ肉のローストと冬野菜のスープが絶品です。",
+              gourmetTip: "「冬の近江テロワール薪火ディナー」。薪の芳しい煙をまとわせた極上近江牛ランプ肉のローストと冬野菜のスープが絶品です。",
               highlights: [
                 "2023年開業の最高峰レイクサイドリゾート・自家源泉客室露天風呂と近江薪火料理",
                 "薪火でじっくり焼き上げる近江牛ローストと滋賀の発酵食文化・琵琶湖のテロワールディナー",
@@ -284,6 +284,13 @@ export default function ShigaOmihachimanHikoneWinterPage() {
             11月・12月・1月 冬の湖東・国宝彦根城雪景色＆近江牛すき焼き特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月滋賀」近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」＆冬の琵琶湖名物・湖畔の絶景名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             白銀の雪帽子を戴く国宝・彦根城天守の荘厳な姿。八幡堀や水郷の静謐な冬景色を巡るこたつ舟。400年以上の歴史を誇る日本三大和牛「近江牛」の極上すき焼き、冬の琵琶湖が育む本諸子の炭火焼き。比良山系の雪嶺を望む湖畔の天然温泉リゾートで心温まる冬旅をお届けします。
           </p>
@@ -295,7 +302,7 @@ export default function ShigaOmihachimanHikoneWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」＆冬の琵琶湖名物・湖畔の絶景名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-hikone-snow-castle-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-hikone-snow-castle-omigyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -552,7 +559,7 @@ export default function ShigaOmihachimanHikoneWinterPage() {
               <h3 className="font-bold text-stone-900 text-sm flex items-center gap-2"><Flame className="w-4 h-4 text-indigo-700" />
                 徳川将軍家を虜にした彦根藩の「反本丸（養生薬）」</h3>
               <p>
-                仏教の影響で肉食が固く禁じられていた江戸時代、彦根藩だけが幕府から牛の屠殺と皮の加工（太鼓や武具の製造）を公式に許されていました。その副産物である牛肉を味噌漬けにして「滋養強壮の薬」として幕府や大名に献上したのが近江牛の始まりです。寒さ厳しい冬を乗り切るための最高級の薬膳として珍重され、近代のブランド牛文化の礎を築きました。
+                仏教の影響で肉食が固く禁じられていた江戸時代、彦根藩だけが幕府から牛の屠殺と皮の加工（太鼓や武具の製造）を公式に許されていました。その副産物である牛肉を味噌漬けにして「滋養強壮の薬」として幕府や大名に献上したのが近江牛の始まりです。寒さ厳しい冬を乗り切るための極上の薬膳として珍重され、近代のブランド牛文化の礎を築きました。
               </p>
             </div>
 
@@ -640,7 +647,17 @@ export default function ShigaOmihachimanHikoneWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」＆冬の琵琶湖名物・湖畔の絶景名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-hikone-snow-castle-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀】近江八幡水郷雪景色＆国宝・彦根城雪化粧と日本三大和牛「近江牛すき焼き」"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-hikone-snow-castle-omigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shiga-omihachiman-hikone-snow-castle-omigyu-stay" />
 </div>

@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣・極上近江牛すき焼き＆長命寺温泉厳選名宿5選',
-  description: '近江商人の誇りが息づく重伝建の町並みと琵琶湖の冬景色！11〜1月は白壁土蔵や八幡堀の石垣が静寂な冬の空気に包まれ。',
+  title: '【冬の滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣',
+  description: '近江商人の誇りが息づく重伝建の町並みと琵琶湖の冬景色！11〜1月は白壁土蔵や八幡堀の石垣が静寂な冬の空気に包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '近江八幡 水郷めぐり, こたつ舟 近江八幡, 日牟禮八幡宮 初詣, 八幡山ロープウェー, 近江牛 すき焼き, 宮ヶ浜温泉, 休暇村 近江八幡, ホテルニューオウミ, たねやつぶら餅, 滋賀 冬 旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-shiga-omihachiman-suigo-himure-shrine-hatsumode-omigyu-stay/'
   },
   openGraph: {
-    title: '【11・12・1月滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣・極上近江牛すき焼き＆長命寺温泉厳選名宿5選',
-    description: '近江商人の誇りが息づく重伝建の町並みと琵琶湖の冬景色！11〜1月は白壁土蔵や八幡堀の石垣が静寂な冬の空気に包まれ。',
+    title: '【冬の滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣',
+    description: '近江商人の誇りが息づく重伝建の町並みと琵琶湖の冬景色！11〜1月は白壁土蔵や八幡堀の石垣が静寂な冬の空気に包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shiga-omihachiman-suigo-himure-shrine-hatsumode-omigyu-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function ShigaOmihachimanWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣・極上近江牛すき焼き＆長命寺温泉厳選名宿5選",
+    "headline": "【冬の滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣",
     "description": "近江商人の誇りが息づく重伝建の町並みと琵琶湖の冬景色！11〜1月は白壁土蔵や八幡堀の石垣が静寂な冬の空気に包まれ、重要文化的景観「近江八幡の水郷」では冬限定のこたつ舟に揺られながら枯葦の情緒豊かな水路を進みます。近江商人信仰の総本山「日牟禮八幡宮」での商売繁盛・新春初詣と、八幡山ロープウェーから見晴らす白銀の比良山系と琵琶湖の絶景。きめ細やかな霜降り極まる最高峰「近江牛すき焼き」や赤こんにゃく・丁字麩の郷土美食を味わい、琵琶湖畔の温泉宿や近江八幡のハイクオリティ名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/76886/76886.jpg",
     "datePublished": "2026-10-25T06:00:00+09:00",
@@ -87,53 +87,7 @@ export default function ShigaOmihachimanWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "冬の「近江八幡水郷めぐり」で体験できる「こたつ舟」の運行期間と魅力は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "国の重要文化的景観第1号に選定された「近江八幡の水郷」。網の目のように広がる水路を舟でめぐる水郷めぐりは、春の桜や青葦が有名ですが、12月〜3月上旬の冬期には舟の中に練炭こたつや電気こたつを設置した「こたつ舟」が運行されます。乗船者はぬくぬくのこたつに足を入れて温まりながら、船頭さんが竿一本で操る手漕ぎ舟に揺られます。黄金色に枯れた葦原の迷路のような水路、冬鳥たちの群れ、時折舞い散る粉雪の静寂は、冬の近江八幡ならではの風流極まる体験です。運行会社（元祖近江八幡水郷めぐり等）によって事前予約が必要な場合があるため、乗船前の確認をおすすめします。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "近江商人の守護神「日牟禮八幡宮」の新春初詣の見どころと名物「つぶら餅」とは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "日牟禮八幡宮（ひむれはちまんぐう）は、一条天皇の正暦2年（991年）に創建されたと伝わる古社で、近江商人の守護神として全国の商人から篤い信仰を集めてきました。御祭神は誉田別尊（応神天皇）ら三神。新春には商売繁盛、家内安全、厄除開運を祈願する大勢の参拝客が訪れます。巨木が茂る清浄な鎮守の森を抜けて朱塗りの楼門をくぐると、格式ある本殿が迎えてくれます。参拝後は鳥居前にある「たねや 日牟禮の舎」に立ち寄るのが定番。店頭の焼き台で職人が焼き上げる「つぶら餅」は、外はカリッと香ばしく中はもっちり、上品な粒あんが熱々で、冬の参拝客に愛される名物甘味です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "八幡山ロープウェーから望む冬の絶景と八幡山城跡の歴史は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "日牟禮八幡宮のすぐ隣から発着する「八幡山ロープウェー」。標高271mの八幡山山頂までは約4分の空中散歩です。山頂は安土城落城後、豊臣秀次が築いた「八幡山城」の跡地であり、現在は本丸跡に秀次菩提寺の村雲御所瑞龍寺門跡が建ちます。冬の展望館からは、眼下に広がる近江八幡の碁盤目状の町並み、西の湖の水郷、白銀に輝く琵琶湖の雄大なパノラマ、そして雪化粧をまとった比良山系や伊吹山まで360度の大絶景が広がります。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "本場で味わう最高峰「近江牛」の歴史と、冬に美味しいおすすめ料理は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "近江牛（おうみぎゅう）は、松阪牛・神戸牛と並ぶ日本三大和牛の一つで、約400年という日本で最も長い歴史を持つブランド和牛です。琵琶湖畔の豊かな水と肥沃な大地で育まれた牛は、きめ細かな霜降りと融点の低い良質な脂、芳醇な香りが特徴。冬の寒さの中で味わうなら、名店「千成亭」や「まるたけ近江西川」などでいただく「近江牛すき焼き」が最高峰です。近江八幡特産の「赤こんにゃく（三二酸化鉄で赤く染めた鉄分豊富なこんにゃく）」や「丁字麩（四角い車麩）」とともに濃厚な割り下で煮込み、とろけるような肉の甘みと旨味を堪能できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "琵琶湖畔の「宮ヶ浜温泉」の泉質・効能と冬の入浴の魅力は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "宮ヶ浜温泉（みやがはまおんせん）は、国民休暇村近江八幡に湧出する天然温泉。泉質は単純温泉（低張性・弱アルカリ性・低温泉）で、無色透明の肌に優しい柔らかなお湯です。刺激が少ないため子供から高齢者まで安心して長湯を楽しめ、神経痛・筋肉痛・疲労回復に優れた効果を発揮します。冬の展望露天風呂からは、朝日に照らされる琵琶湖の白波や、琵琶湖唯一の有人島「沖島」の冬景色を眺めながら贅沢な湯浴みが楽しめます。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function ShigaOmihachimanWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-amber-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -291,6 +240,13 @@ export default function ShigaOmihachimanWinterFeaturePage() {
               11月・12月・1月冬の近江湖東探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「滋賀・近江八幡」<br className="hidden sm:inline" /> 白壁土蔵佇む「近江八幡水郷めぐり」冬のこたつ舟！<br /> 千年の古社「日牟禮八幡宮」新春初詣・極上近江牛＆名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-stone-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               近江商人の誇りと美意識が息づく重要伝統的建造物群保存地区。重要文化的景観第1号に輝く「近江八幡の水郷」で、冬限定のこたつ舟に温もりながら枯葦の迷路をめぐる風流なひととき。商売繁盛を願う近江商人信仰の総本山「日牟禮八幡宮」新春初詣と、八幡山から望む白銀の琵琶湖・比良山系大パノラマ。本場ならではのとろける「近江牛すき焼き」と、琵琶湖畔の宮ヶ浜温泉名宿へご案内します。
             </p>
@@ -308,7 +264,7 @@ export default function ShigaOmihachimanWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣・極上近江牛すき焼き＆長命寺温泉厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-suigo-himure-shrine-hatsumode-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-suigo-himure-shrine-hatsumode-omigyu-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -580,7 +536,7 @@ export default function ShigaOmihachimanWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣・極上近江牛すき焼き＆長命寺温泉厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-suigo-himure-shrine-hatsumode-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀】白壁土蔵が佇む「近江八幡水郷めぐり」冬のこたつ舟！千年の古社「日牟禮八幡宮」新春初詣"} url={"https://croud-travel.pages.dev/winter-shiga-omihachiman-suigo-himure-shrine-hatsumode-omigyu-stay/"} />
       </div>
       </main>
       </article>

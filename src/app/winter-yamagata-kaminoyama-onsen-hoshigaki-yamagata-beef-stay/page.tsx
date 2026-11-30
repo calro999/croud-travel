@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き＆蔵王雪見露天の宿5選',
-  description: '11月から12月にかけて山形県上山市の奥座敷「かみのやま温泉」は、初冠雪を戴く蔵王連峰の雄大な稜線を背景に、古い武家屋敷や民家の軒先に鮮やかなオレンジ色の干し柿（つるし柿・紅柿）の暖簾が幾重にも吊るされる日本の原風景に包まれます。室町時代長禄2年（1558年）に月秀上人が傷を癒やす鶴を見つけて開湯したと伝わる「鶴の湯」は、ナトリウム・カルシウム-塩化物・硫酸塩泉で日本三大美肌の湯として名高い名泉。プロが選ぶ名旅館「日本の宿 古窯」や隠れ家旅館「名月荘」をはじめ、とろける脂が絶品の山形牛や米沢牛のすき焼き・ステーキ、山形名物芋煮を堪能する極上宿5選を徹底解説。',
+  title: '【冬の山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き',
+  description: '11月から12月にかけて山形県上山市の奥座敷「かみのやま温泉」は、初冠雪を戴く蔵王連峰の雄大な稜線を背景に、古い武家屋敷や民家の軒先に鮮やかなオレンジ色の干し柿（つるし柿・紅柿）の暖簾が幾重にも吊るされる日本の原風景に包まれます。室町時代長禄2年（1558年）に月秀上人が傷を癒やす鶴を見つけて開湯したと伝わる…',
   keywords: 'かみのやま温泉 宿泊, かみのやま温泉 11月 12月, 名月荘 かみのやま, 日本の宿 古窯, 葉山舘, 月岡ホテル, 月の池, 山形牛 すき焼き 宿, 紅柿 干し柿 山形, 蔵王 雪見露天風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き＆蔵王雪見露天の宿5選',
-    description: '11月から12月にかけて山形県上山市の奥座敷「かみのやま温泉」は、初冠雪を戴く蔵王連峰の雄大な稜線を背景に、古い武家屋敷や民家の軒先に鮮やかなオレンジ色の干し柿（つるし柿・紅柿）の暖簾が幾重にも吊るされる日本の原風景に包まれます。室町時代長禄2年（1558年）に月秀上人が傷を癒やす鶴を見つけて開湯したと伝わる「鶴の湯」は、ナトリウム・カルシウム-塩化物・硫酸塩泉で日本三大美肌の湯として名高い名泉。プロが選ぶ名旅館「日本の宿 古窯」や隠れ家旅館「名月荘」をはじめ、とろける脂が絶品の山形牛や米沢牛のすき焼き・ステーキ、山形名物芋煮を堪能する極上宿5選を徹底解説。',
+    title: '【冬の山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き',
+    description: '11月から12月にかけて山形県上山市の奥座敷「かみのやま温泉」は、初冠雪を戴く蔵王連峰の雄大な稜線を背景に、古い武家屋敷や民家の軒先に鮮やかなオレンジ色の干し柿（つるし柿・紅柿）の暖簾が幾重にも吊るされる日本の原風景に包まれます。室町時代長禄2年（1558年）に月秀上人が傷を癒やす鶴を見つけて開湯したと伝わる…',
     url: 'https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function KaminoyamaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/"
         },
-        "headline": "【11・12月山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き＆蔵王雪見露天の宿5選",
+        "headline": "【冬の山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き",
         "description": "11月から12月にかけて山形県上山市の奥座敷「かみのやま温泉」は、初冠雪を戴く蔵王連峰の雄大な稜線を背景に、古い武家屋敷や民家の軒先に鮮やかなオレンジ色の干し柿（つるし柿・紅柿）の暖簾が幾重にも吊るされる日本の原風景に包まれます。室町時代長禄2年（1558年）に月秀上人が傷を癒やす鶴を見つけて開湯したと伝わる「鶴の湯」は、ナトリウム・カルシウム-塩化物・硫酸塩泉で日本三大美肌の湯として名高い名泉。プロが選ぶ名旅館「日本の宿 古窯」や隠れ家旅館「名月荘」をはじめ、とろける脂が絶品の山形牛や米沢牛のすき焼き・ステーキ、山形名物芋煮を堪能する極上宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/67228/67228.jpg",
         "datePublished": "2026-10-25T07:00:00+09:00",
@@ -110,54 +110,7 @@ export default function KaminoyamaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "かみのやま温泉の11月・12月の気候や気温、積雪状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山形盆地の南端に位置するかみのやま温泉は、盆地特有の内陸性気候のため11月に入ると寒暖差が非常に大きくなります。11月上旬から中旬の平均最高気温は12〜16℃ですが、朝晩は3〜6℃まで冷え込みます。11月下旬になると西風に乗って蔵王山頂から初雪の便りが届き、12月に入ると最高気温が4〜7℃、朝晩は氷点下（-1〜-4℃）まで下がります。12月中旬以降は平野部でも本格的な雪景色となり、例年10〜30cm前後の積雪が記録されます。お出かけの際は、厚手のダウンコート、機能性保温インナー、マフラー、手袋に加え、路面の凍結（ブラックアイスバーン）に対応できる防滑・防水スノーブーツをご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "かみのやま温泉の「鶴の湯」の由来と美肌泉質の効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "かみのやま温泉の開湯は室町時代の長禄2年（1558年）。諸国を巡錫していた肥前の僧・月秀上人が、湿地帯の湧き湯で一羽の傷ついた丹頂鶴が脛（すね）の傷を癒やし、数日後に元気に飛び去る姿を目撃したのが始まりと伝えられ、別名「鶴の湯」と呼ばれています。泉質は「ナトリウム・カルシウム-塩化物・硫酸塩温泉（弱アルカリ性低張性高温泉）」。塩化物泉の成分が皮膚に塩のベールを作って体温の発散を防ぎ、硫酸塩泉が角質を柔らかくして肌の再生を促します。さらにpH8前後の弱アルカリ性が皮脂汚れを優しく落とすため、「三大美肌の湯」として入浴後のしっとりスベスベ感が長く持続します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "上山名物の「紅柿のつるし柿（干し柿暖簾）」はいつ頃見られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "上山市の特産である「紅柿（べにかき）」のつるし柿は、毎年11月上旬から収穫が始まり、11月中旬から12月中旬にかけてが最も美しい見頃のピークを迎えます。蔵王連峰の山裾に位置する三吉（さんぎょう）地区をはじめとする山里の民家や蔵の軒下に、皮をむいた鮮やかな朱色の柿が幾千本も暖簾のように吊るされます。初冬の蔵王から吹き下ろす冷たく乾燥した風「蔵王颪（おろし）」によって水分が抜け、自然の糖分が凝縮して濃厚な羊羹のような甘みへと熟成します。白銀の雪山と鮮やかな柿すだれのコントラストは、山形の初冬を象徴する絶景です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京方面からのアクセス方法と冬道運転の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "新幹線でのアクセスが非常に快適です。JR東京駅から「山形新幹線つばさ」に乗車すれば、乗り換えなし約2時間30分で「かみのやま温泉駅」に直着します。駅から温泉街の各旅館へは車で約5〜10分で、多くの宿が無料送迎サービスを行っています。自家用車の場合は東北中央自動車道・山形上山ICより約10〜15分ですが、11月下旬以降は峠道や高速道路、一般道で路面凍結や積雪が発生します。11月中旬以降にお越しの際は、必ず冬用スタッドレスタイヤを装着し、チェーンを携行して急ブレーキ・急ハンドルを避けた安全運転を心がけてください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "かみのやま温泉で味わえる「山形牛」と「米沢牛」、名物芋煮の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山形県南部は日本を代表する最高峰の黒毛和牛の産地です。「山形牛」は夏冬・昼夜の寒暖差が大きい風土で長期肥育され、きめ細やかなサシと芳醇な赤身のバランスが秀逸です。隣接する置賜地方の「米沢牛」とともに、初冬のすき焼きや陶板ステーキでとろけるような甘みを堪能できます。また、山形を代表するソウルフード「芋煮」は、内陸部（上山・山形市）では厳選牛肉と里芋、こんにゃく、ネギをベースに、隠し味の地酒と醤油で甘辛く煮込むのが伝統。肌寒い初冬の温泉街で味わう熱々の芋煮鍋は、身体の芯から温まる至福の郷土料理です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function KaminoyamaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月山形・かみのやま温泉】<br className="hidden sm:inline" />
             初冬の干し柿暖簾と開湯五百六十年美肌泉・山形牛すき焼きの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             蔵王連峰の初雪冠雪を望み、軒先をオレンジ色に染める伝統の紅柿すだれ。鶴が傷を癒やした室町開湯の美肌名湯と、とろける極上山形牛を味わう大人の初冬湯治。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き＆蔵王雪見露天の宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/"} />
+        <ShareButtons title={"【冬の山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き"} url={"https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -573,7 +533,7 @@ export default function KaminoyamaOnsenWinterFeature() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-amber-300 font-semibold block mb-1">山形・蔵王温泉</span>
@@ -587,7 +547,7 @@ export default function KaminoyamaOnsenWinterFeature() {
               <h3 className="text-sm font-bold group-hover:text-amber-200 transition">開湯九百年赤湯温泉と本場米沢牛・山形ワインを味わう名宿</h3>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-amber-300 font-semibold block mb-1">山形・銀山温泉</span>
@@ -616,7 +576,17 @@ export default function KaminoyamaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き＆蔵王雪見露天の宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/"} />
+        <ShareButtons title={"【冬の山形・かみのやま温泉の初冬風情と開湯五百六十年美肌泉】干し柿暖簾・特選山形牛すき焼き"} url={"https://croud-travel.pages.dev/winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-kaminoyama-onsen-hoshigaki-yamagata-beef-stay" />
 </div>

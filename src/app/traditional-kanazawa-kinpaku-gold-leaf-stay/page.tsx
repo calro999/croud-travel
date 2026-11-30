@@ -134,6 +134,13 @@ export default function FeaturePage() {
             <span>金沢金箔＆加賀会席名湯</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight drop-shadow-md">「金沢金箔エステ＆加賀会席」純金箔の贅沢スパ体験と山中・山代・粟津温泉の名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base md:text-xl text-stone-100 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
             金沢が誇る伝統工芸「金箔」を贅沢に使った黄金の金箔フェイシャルエステ＆金箔酒！開湯1300年の歴史を誇る加賀温泉郷（山中・山代・粟津）で、九谷焼の器で味わう極上加賀会席と名湯に浸る贅沢旅。
           </p>
@@ -155,7 +162,7 @@ export default function FeaturePage() {
       <main className="max-w-5xl mx-auto px-4 py-8 md:py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「加賀山代温泉 みどりの宿 萬松閣」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「加賀山代温泉 みどりの宿 萬松閣」へは、JR加賀温泉駅 車15分 無料送迎有 完全予約制 前日18時迄 迎え 14：50 15：50 16：50 17：50。最寄りの加賀温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「加賀山代温泉 みどりの宿 萬松閣」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「加賀山代温泉 みどりの宿 萬松閣」は『山代温泉の高台に位置する緑の自然に囲まれた宿。心まで潤う 源泉かけ流し温泉でリラックス♪。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「加賀山代温泉 みどりの宿 萬松閣」と「山代温泉 ゆ湯の宿 白山菖蒲亭」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「加賀山代温泉 みどりの宿 萬松閣」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「加賀山代温泉 みどりの宿 萬松閣」へは、JR加賀温泉駅 車15分 無料送迎有 完全予約制 前日18時迄 迎え 14：50 15：50 16：50 17：50。最寄りの加賀温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「加賀山代温泉 みどりの宿 萬松閣」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「加賀山代温泉 みどりの宿 萬松閣」は『山代温泉の高台に位置する緑の自然に囲まれた宿。心まで潤う 源泉かけ流し温泉でリラックス♪ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「加賀山代温泉 みどりの宿 萬松閣」と「山代温泉 ゆ湯の宿 白山菖蒲亭」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -435,6 +442,16 @@ export default function FeaturePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"金沢金箔エステ＆加賀会席：純金箔の贅沢スパ体験と山中・山代・粟津温泉の名宿5選"} url={"https://croud-travel.pages.dev/traditional-kanazawa-kinpaku-gold-leaf-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="traditional-kanazawa-kinpaku-gold-leaf-stay" />
 </div>

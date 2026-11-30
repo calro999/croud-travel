@@ -72,40 +72,7 @@ export default function MisasaCrabWinterPage() {
       {
         "@type": "FAQPage",
         "@id": "https://croud-travel.pages.dev/winter-tottori-misasa-onsen-matsuba-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "鳥取の「松葉ガニ」の解禁日と最も美味しい時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳥取県の松葉ガニ（ズワイガニの雄）漁は毎年11月6日に一斉解禁されます。11月中旬から12月下旬にかけては水揚げが最盛期を迎え、甲羅に身がぎっしりと詰まり、濃厚なカニ味噌と上品な甘みを楽しめる年間最高のシーズンとなります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "三朝温泉の「ラジウム温泉」の効能と効果的な入浴法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "三朝温泉は世界有数の高濃度ラドン含有量を誇ります。微量の放射線が細胞を活性化し新陳代謝や免疫力を高める「ホルミシス効果」で知られています。浸かるだけでなく、立ち上る湯気を鼻や口から深く吸い込む「吸気浴」、飲泉所で源泉を飲む「飲泉」を組み合わせることで、体の内外から温浴効果を体感できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬に車で三朝温泉へ向かう際、スタッドレスタイヤは必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "12月中旬以降は中国山地や鳥取県内の峠道（院庄IC〜三朝間の国道179号など）で積雪や路面凍結が発生しやすくなります。冬季は必ずスタッドレスタイヤを装着してください。公共交通機関をご利用の場合は、JR山陰本線倉吉駅から各宿の無料送迎バスや路線バス（約20分）が便利です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「タグ付き活松葉ガニ」と一般的なカニ料理の違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "境港や網代港で水揚げされた高品質な松葉ガニには、産地と船名を証明する「赤色や青色のタグ」が付けられます。冷凍物とは異なり、生きたまま宿へ運ばれるため、繊維が花のように開く「カニ刺し」や香ばしい「炭火焼きガニ」、濃厚な「甲羅酒」など、極上の鮮度でしか味わえない本物のカニ料理を堪能できます。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "Q. 鳥取の「松葉ガニ」の解禁日と最も美味しい時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "鳥取県の松葉ガニ（ズワイガニの雄）漁は毎年11月6日に一斉解禁されます。11月中旬から12月下旬にかけては水揚げが最盛期を迎え、甲羅に身がぎっしりと詰まり、濃厚なカニ味噌と上品な甘みを楽しめる年間最高のシーズンとなります。"}}, {"@type": "Question", "name": "Q. 三朝温泉の「ラジウム温泉」の効能と効果的な入浴法は？", "acceptedAnswer": {"@type": "Answer", "text": "三朝温泉は世界有数の高濃度ラドン含有量を誇ります。微量の放射線が細胞を活性化し新陳代謝や免疫力を高める「ホルミシス効果」で知られています。浸かるだけでなく、立ち上る湯気を鼻や口から深く吸い込む「吸気浴」、飲泉所で源泉を飲む「飲泉」を組み合わせることで、体の内外から温浴効果を体感できます。"}}, {"@type": "Question", "name": "Q. 冬に車で三朝温泉へ向かう際、スタッドレスタイヤは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "12月中旬以降は中国山地や鳥取県内の峠道（院庄IC〜三朝間の国道179号など）で積雪や路面凍結が発生しやすくなります。冬季は必ずスタッドレスタイヤを装着してください。公共交通機関をご利用の場合は、JR山陰本線倉吉駅から各宿の無料送迎バスや路線バス（約20分）が便利です。"}}, {"@type": "Question", "name": "Q. 「タグ付き活松葉ガニ」と一般的なカニ料理の違いは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "境港や網代港で水揚げされた高品質な松葉ガニには、産地と船名を証明する「赤色や青色のタグ」が付けられます。冷凍物とは異なり、生きたまま宿へ運ばれるため、繊維が花のように開く「カニ刺し」や香ばしい「炭火焼きガニ」、濃厚な「甲羅酒」など、極上の鮮度でしか味わえない本物のカニ料理を堪能できます。"}}]
       },
       {
         "@type": "ItemList",
@@ -235,7 +202,7 @@ export default function MisasaCrabWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F5840%2F5840.html",
               story: "大正9年（1920年）創業、昭和天皇をはじめ数々の皇族や与謝野鉄幹・晶子夫妻、島崎藤村ら多くの文人墨客が定宿とした三朝屈指の格式ある名門旅館。最大の自慢は、敷地内の日本庭園を取り囲むように配された「回遊式大庭園風呂 山水ノ湯」。右の湯・左の湯合わせて大小12もの異なる湯処があり、滝見露天風呂、歩行湯、洞窟風呂、ラドン蒸気風呂など、趣向を凝らした湯めぐりを館内だけで存分に楽しめます。伝統の京風会席に山陰の極上素材を融合させたお料理と、老舗ならではの洗練されたおもてなしはまさに圧巻です。",
               roomTip: "三朝川を望む特別室や数寄屋造りの客室は、欄間の彫刻や床の間のしつらえに至るまで日本の建築美が凝縮された贅沢な空間です。",
-              gourmetTip: "名物「特選活松葉ガニ尽くし会席」は、境港直送の最高級タグ付き松葉ガニを一人あたり丸ごと2杯使用。焼きガニの香ばしさと、繊細な甘みのカニ刺しは一生の思い出になる美味しさです。",
+              gourmetTip: "名物「特選活松葉ガニ尽くし会席」は、境港直送の極上タグ付き松葉ガニを一人あたり丸ごと2杯使用。焼きガニの香ばしさと、繊細な甘みのカニ刺しは一生の思い出になる美味しさです。",
               highlights: [
                 "大正9年創業！文人墨客に愛された老舗名宿。大小12の湯処を巡る「回遊式大庭園風呂 山水ノ湯」",
                 "料理長が腕を振るうタグ付き松葉ガニ姿茹でやカニすき鍋、鳥取和牛との贅沢な饗宴",
@@ -269,6 +236,13 @@ export default function MisasaCrabWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11月解禁！鳥取松葉ガニと三朝温泉】<br className="hidden sm:inline" />
             日本海直送タグ付き活ガニと世界屈指のラジウム名湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月6日、日本海の冬を告げる松葉ガニ漁が一斉解禁。境港直送のブランドタグ付き活カニをフルコースで味わい、「三日目の朝には病が治る」と伝わる奇跡のラジウム名湯で心身を解き放つ至福の山陰ステイ。
           </p>
@@ -534,7 +508,7 @@ export default function MisasaCrabWinterPage() {
               <h3 className="font-bold text-stone-900 text-sm flex items-center gap-2"><Utensils className="w-4 h-4 text-rose-700" />
                 タグ付き松葉ガニの「赤タグ」と「青タグ」の違い</h3>
               <p>
-                鳥取県境港・網代港で水揚げされた松葉ガニには「赤タグ」、お隣の兵庫県津居山港では「青タグ」、間人港では「緑タグ」が付きます。いずれも厳格な基準をクリアした最高品質のブランドガニであり、タグ付きを選ぶことが絶対に失敗しないカニ旅の鉄則です。
+                鳥取県境港・網代港で水揚げされた松葉ガニには「赤タグ」、お隣の兵庫県津居山港では「青タグ」、間人港では「緑タグ」が付きます。いずれも厳格な基準をクリアした最高品質のブランドガニであり、タグ付きを選ぶことがぜひ失敗しないカニ旅の鉄則です。
               </p>
             </div>
             <div className="space-y-2 bg-stone-50 p-5 rounded-2xl border border-stone-100">
@@ -737,6 +711,16 @@ export default function MisasaCrabWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11月解禁！鳥取松葉ガニと三朝温泉】日本海直送タグ付き活ガニと世界屈指のラジウム名湯宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-misasa-onsen-matsuba-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tottori-misasa-onsen-matsuba-crab-stay" />
 </div>

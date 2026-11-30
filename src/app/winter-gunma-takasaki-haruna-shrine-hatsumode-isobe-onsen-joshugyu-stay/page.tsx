@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ・上州牛すき焼き名宿5選',
-  description: '上州の山岳信仰と文豪が愛した名湯に温まる11〜1月の冬旅ガイド。奇岩と巨木がそびえ立つ関東屈指のパワースポット「榛名神社」の新春初詣や。',
+  title: '【冬の群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ',
+  description: '上州の山岳信仰と文豪が愛した名湯に温まる11〜1月の冬旅ガイド。奇岩と巨木がそびえ立つ関東屈指のパワースポット「榛名神社」の新春初詣や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '榛名神社 初詣, 磯部温泉 旅館, ホテル磯部ガーデン, ホテルココグラン高崎, メトロポリタン高崎, 高崎だるま 少林山達磨寺, 下仁田ネギ すき焼き, 上州牛, 群馬 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-takasaki-haruna-shrine-hatsumode-isobe-onsen-joshugyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ・上州牛すき焼き名宿5選',
-    description: '上州の山岳信仰と文豪が愛した名湯に温まる11〜1月の冬旅ガイド。奇岩と巨木がそびえ立つ関東屈指のパワースポット「榛名神社」の新春初詣や。',
+    title: '【冬の群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ',
+    description: '上州の山岳信仰と文豪が愛した名湯に温まる11〜1月の冬旅ガイド。奇岩と巨木がそびえ立つ関東屈指のパワースポット「榛名神社」の新春初詣や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gunma-takasaki-haruna-shrine-hatsumode-isobe-onsen-joshugyu-stay/',
     type: 'article',
     images: [
@@ -42,7 +42,7 @@ export default function GunmaTakasakiHarunaWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ・上州牛すき焼き名宿5選",
+        "headline": "【冬の群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ",
         "description": "上州の山岳信仰と文豪が愛した名湯に温まる11〜1月の冬旅ガイド。奇岩と巨木がそびえ立つ関東屈指のパワースポット「榛名神社」の新春初詣や、縁起だるま発祥の地「少林山達磨寺」でのだるま市。温泉マーク（♨）発祥の地として知られる安中・磯部温泉のナトリウム・塩化物炭酸水素塩泉で美肌湯浴み。冬に糖度が極まる本場「下仁田ネギ」と極上「上州牛」のすき焼き会席を堪能する名宿5選を詳しく解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29194/29194.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function GunmaTakasakiHarunaWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "関東屈指のパワースポット「榛名神社」の新春初詣の見どころと参拝の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "榛名神社は用明天皇元年（586年）創建と伝わる古刹で、妙義山・赤城山と並ぶ上毛三山の霊峰・榛名山の中腹に鎮座します。奇岩・巨岩に囲まれた約700mの参道には、国指定重要文化財の隋神門や神橋、樹齢600年の千本杉が立ち並び、深閑とした神気が漂います。特に本社・拝殿の後背にそびえ立つ巨岩「御姿岩（みすがたいわ）」と建物が一体となった光景は圧巻です。初詣の参拝時は、山間部のため気温が氷点下になることも多く、防寒対策（ダウンジャケット、手袋、カイロ）が必須です。また参道は石畳の緩やかな坂道や階段が続くため、凍結や霜に備えて滑りにくい歩きやすい靴でお出かけください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "安中・磯部温泉が「温泉記号（♨）発祥の地」と呼ばれる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "現在日本で広く使われている、湯気と温泉を描いた記号「♨（温泉マーク）」は、安中市の磯部温泉が発祥の地とされています。江戸時代の万治4年（1661年）、農民の土地争いを裁いた江戸幕府の評定所が下した公文書「上野国碓氷郡磯部村御林見分野絵図」に、磯部鉱泉の湧出場所を示す記号として現在の温泉マークの原形となる図が2つ描かれていたことが歴史的根拠です。磯部駅前には「日本最初の温泉記号発祥の地」の記念碑が建立されており、観光客の記念撮影スポットとなっています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "高崎の「少林山達磨寺」と縁起だるま（高崎だるま）の歴史・冬の行事は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "少林山達磨寺は、全国シェアの大多数を誇る「高崎だるま（縁起だるま）」の発祥の地として知られる黄檗宗の寺院です。天明の大飢饉の際、農民救済のために東岳和尚がだるまの木型を彫り、農家の副業として張り子だるま作りを教えたのが始まりとされます。毎年1月6日〜7日には、夜通し行われる有名な「七草大祭だるま市」が開催され、数万人の参拝客で境内が埋め尽くされます。鶴と亀の顔立ちを模した縁起の良いだるまを購入し、開眼の祈祷を受ける初詣は冬の上州の風物詩です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の群馬の絶品グルメ「下仁田ネギ」と「磯部せんべい」の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の群馬を代表する味覚が、安中市の隣に位置する下仁田町の特産「下仁田ネギ（殿様ネギ）」です。11月下旬から1月に収穫される下仁田ネギは、加熱すると独特の辛味が消え、とろけるような滑らかな食感と驚くほどの甘みが引き出されます。上州牛のすき焼き鍋に入れると、肉の旨味を吸って極上のご馳走になります。また、磯部温泉の名物「磯部せんべい」は、磯部鉱泉の炭酸ガスを含む温泉水と小麦粉、砂糖だけで焼き上げる伝統の銘菓。サクサクと軽く口溶けが良く、温泉街では焼き立ての温かいせんべいを食べ歩きできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "高崎・榛名神社・磯部温泉を巡る冬の1泊2日おすすめモデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】新幹線で高崎駅に到着 → 縁起だるま発祥の「少林山達磨寺」を参拝しだるま絵付け体験 → 国道406号・県道を経由して「榛名神社」へ移動（車約50分） → 神秘の巨岩と参道を歩き新春祈願 → 磯部温泉へ移動し老舗温泉旅館にチェックイン → 温泉マーク発祥の名湯で美肌露天風呂を満喫 → 夕食に「上州牛＆下仁田ネギのすき焼き会席」を堪能。【2日目】朝の清々しい碓氷川沿いを散歩＆温泉街で焼き立て「磯部せんべい」を食べ歩き → 国指定重要文化財「安中藩武家屋敷」見学 → 世界遺産「富岡製糸場」へ足を延ばすか高崎駅でお土産（高崎だるま、水沢うどん）を購入 → 帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -147,7 +106,7 @@ export default function GunmaTakasakiHarunaWinterPage() {
               access: "JR磯部駅から徒歩５分／上信越高速道 松井田・妙義IC～R18号で10分／北陸新幹線　安中棒名駅～タクシー25分",
               special: "【只今割引クーポン配布中】富岡製糸場・軽井沢の近く舌切雀伝説のお宿。4つの大浴場、露天付客室も充実",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F29194%2F29194.html",
-              story: "昔話「舌切雀」発祥の地として名高く、碓氷川の清流沿いに広大な敷地を誇る磯部温泉屈指の大型老舗旅館「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」。館内に入ると巨大な吹き抜けロビーが広がり、からくり人形による舌切雀伝説の人形劇が出迎えてくれます。宿最大の魅力は、趣の異なる3つの大浴場と露天風呂。塩化物炭酸水素塩泉の源泉は、肌の角質をやさしく洗い流す美肌作用と、塩分による抜群の保温効果を兼ね備えており、冬の寒風に晒された身体の芯までぽかぽかと温まります。夕食には、群馬が誇る最高級ブランド「上州牛」のすき焼き会席が登場。冬が旬のとろけるように甘い本場「下仁田ネギ」と上州牛の上質な霜降りが織りなす甘辛い鍋は、寒い季節の旅の至福のハイライトです。",
+              story: "昔話「舌切雀」発祥の地として名高く、碓氷川の清流沿いに広大な敷地を誇る磯部温泉屈指の大型老舗旅館「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」。館内に入ると巨大な吹き抜けロビーが広がり、からくり人形による舌切雀伝説の人形劇が出迎えてくれます。宿最大の魅力は、趣の異なる3つの大浴場と露天風呂。塩化物炭酸水素塩泉の源泉は、肌の角質をやさしく洗い流す美肌作用と、塩分による抜群の保温効果を兼ね備えており、冬の寒風に晒された身体の芯までぽかぽかと温まります。夕食には、群馬が誇る極上ブランド「上州牛」のすき焼き会席が登場。冬が旬のとろけるように甘い本場「下仁田ネギ」と上州牛の上質な霜降りが織りなす甘辛い鍋は、寒い季節の旅の至福のハイライトです。",
               roomTip: "碓氷川を眼下に望む寛ぎの和室または次の間付き特別室。冬の澄んだ川面と上州の穏やかな山並みを眺めながら寛げます。",
               gourmetTip: "「上州牛＆下仁田ネギの極上すき焼き会席」。冬期限定で極甘の下仁田ネギをたっぷり使い、芳醇な割り下で煮込む絶品郷土鍋。",
               highlights: [
@@ -286,13 +245,20 @@ export default function GunmaTakasakiHarunaWinterPage() {
               <span>11月・12月・1月冬の上州旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">群馬・高崎＆榛名・安中・磯部温泉<br className="hidden sm:inline" /> 奇岩の霊場「榛名神社」新春初詣＆少林山達磨寺！<br className="hidden sm:inline" /> 温泉記号発祥「磯部温泉」と下仁田ネギ・上州牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-amber-100 leading-relaxed drop-shadow">
               巨岩と杉木立が織りなす荘厳なパワースポット「榛名神社」の新春祈願。縁起だるま発祥の少林山達磨寺と、温泉マーク♨発祥の地・磯部温泉。冬にとろける甘さの下仁田ネギと上州牛すき焼きに舌鼓を打つ、心身が浄化される冬の上州紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ・上州牛すき焼き名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-takasaki-haruna-shrine-hatsumode-isobe-onsen-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ"} url={"https://croud-travel.pages.dev/winter-gunma-takasaki-haruna-shrine-hatsumode-isobe-onsen-joshugyu-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -341,7 +307,7 @@ export default function GunmaTakasakiHarunaWinterPage() {
           {/* Section: Spots to visit */}
           <section className="bg-slate-100 rounded-3xl p-6 md:p-10 space-y-6">
             <h3 className="text-xl md:text-2xl font-bold text-slate-900 flex items-center gap-2"><Compass className="w-6 h-6 text-amber-600" />
-              <span>冬の高崎・榛名・安中・磯部温泉で絶対に巡りたい名所</span></h3>
+              <span>冬の高崎・榛名・安中・磯部温泉でぜひ巡りたい名所</span></h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 space-y-2">
                 <h4 className="font-bold text-slate-900 text-base text-amber-900 flex items-center gap-1.5"><Building className="w-4 h-4 text-amber-600" />
@@ -573,7 +539,17 @@ export default function GunmaTakasakiHarunaWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ・上州牛すき焼き名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-takasaki-haruna-shrine-hatsumode-isobe-onsen-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬】奇岩の霊場「榛名神社」新春初詣と温泉記号発祥「磯部温泉」！下仁田ネギ"} url={"https://croud-travel.pages.dev/winter-gunma-takasaki-haruna-shrine-hatsumode-isobe-onsen-joshugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-takasaki-haruna-shrine-hatsumode-isobe-onsen-joshugyu-stay" />
 </div>

@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀座美食・最高峰ホテル名宿5選',
-  description: '11月中旬から1月にかけて、銀座・日比谷・有楽町は世界屈指の洗練と華やぎに満ちた冬の祝祭シーズンを迎えます。',
+  title: '【冬の東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀',
+  description: '11月中旬から1月にかけて、銀座・日比谷・有楽町は世界屈指の洗練と華やぎに満ちた冬の祝祭シーズンを迎えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '銀座 ホテル, 日比谷 イルミネーション, 東京クリスマスマーケット 日比谷, 帝国ホテル 東京, ザ ペニンシュラ東京, 三井ガーデンホテル銀座プレミア, 銀座 美食 すき焼き, 11月 12月 1月 東京 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay/"
   },
   openGraph: {
-    title: '【11・12・1月東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀座美食・最高峰ホテル名宿5選',
-    description: '11月中旬から1月にかけて、銀座・日比谷・有楽町は世界屈指の洗練と華やぎに満ちた冬の祝祭シーズンを迎えます。',
+    title: '【冬の東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀',
+    description: '11月中旬から1月にかけて、銀座・日比谷・有楽町は世界屈指の洗練と華やぎに満ちた冬の祝祭シーズンを迎えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -168,7 +168,7 @@ export default function TokyoGinzaHibiyaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay/"
         },
-        "headline": "【11・12・1月東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀座美食・最高峰ホテル名宿5選",
+        "headline": "【冬の東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀",
         "description": "11月中旬から1月にかけて、銀座・日比谷・有楽町は世界屈指の洗練と華やぎに満ちた冬の祝祭シーズンを迎えます。日比谷ステップ広場を幻想的なオーロラカラーで染め上げる「HIBIYA Magic Time Illumination」、日比谷公園の伝統的な「東京クリスマスマーケット」、そして銀座中央通りに輝くラグジュアリーメゾンのウインターディスプレイ。歌舞伎座の初春興行や極上の江戸前鮨・老舗すき焼きとともに味わう大人の東京冬滞在。楽天APIから最新取得した世界最高峰のホテル5選を徹底特集します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function TokyoGinzaHibiyaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">銀座＆日比谷！<br className="hidden sm:inline" /> HIBIYA Magic Timeイルミ＆クリスマスマーケットと銀座美食・最高峰ホテル名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             日比谷ステップ広場を幻想的なオーロラ光で包む「HIBIYA Magic Time Illumination」、本場ドイツの薫り漂う日比谷公園クリスマスマーケット、そして銀座中央通りに輝く世界的ジュエラーのイルミネーション。歌舞伎座の初春興行や名店の老舗すき焼き・江戸前鮨とともに味わう、世界最高峰のホテルステイをお届けします。
@@ -260,7 +267,7 @@ export default function TokyoGinzaHibiyaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀座美食・最高峰ホテル名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay/"} />
+        <ShareButtons title={"【冬の東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀"} url={"https://croud-travel.pages.dev/winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -603,7 +610,17 @@ export default function TokyoGinzaHibiyaWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀座美食・最高峰ホテル名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay/"} />
+        <ShareButtons title={"【冬の東京】銀座＆日比谷！HIBIYA Magic Timeイルミ＆東京クリスマスマーケットと銀"} url={"https://croud-travel.pages.dev/winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokyo-ginza-hibiya-illumination-christmas-market-luxury-stay" />
 </div>

@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/" },
-  title: '【12/31締切】冬景色と名湯渓谷＆雪見絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の名宿',
+  title: '冬景色と名湯渓谷＆雪見絶景露天風呂宿×ふるさと納税',
   description: '日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
   keywords: ["冬の温泉情緒渓谷", "2026年最新", "定山渓", "奥日光", "京都嵐山の秋色名宿", "温泉宿", "宿泊予約"],
   openGraph: {
-    title: '【12/31締切】冬景色と名湯渓谷＆雪見絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の名宿',
+    title: '冬景色と名湯渓谷＆雪見絶景露天風呂宿×ふるさと納税',
     description: '日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-autumn-foliage-gorge-onsen-stay/',
     siteName: '旅宿クラウド',
@@ -65,7 +65,14 @@ export default function FurusatoTaxPage() {
           <span className="inline-block px-4 py-1.5 rounded-full text-xs md:text-sm font-black bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 mb-5 shadow-lg shadow-amber-500/20">
             冬の温泉情緒渓谷・錦秋露天風呂特集
           </span>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】冬景色と名湯渓谷＆雪見絶景露天風呂宿×ふるさと納税厳選ガイド定山渓・奥日光・京都嵐山の名宿</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">冬景色と名湯渓谷＆雪見絶景露天風呂宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-lg text-slate-300 leading-relaxed font-medium">
             日本屈指の冬の観光名所！北海道定山渓豊平峡、栃木奥日光中禅寺湖、京都嵐山保津川の渓谷美を愛でる秋の特等席宿。赤や黄金色に染まる山々を客室や露天風呂から眺める錦秋ステイを楽天ふるさと納税宿泊クーポンでお得に予約する完全ガイド。
           </p>
@@ -90,7 +97,7 @@ export default function FurusatoTaxPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「定山渓温泉 定山渓第一寶亭留 翠山亭」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「定山渓温泉 定山渓第一寶亭留 翠山亭」へは、札幌より無料送迎バス運行（要予約）／ＪＲ札幌駅より車で60分／新千歳空港より車で約2時間。最寄りの札幌駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「定山渓温泉 定山渓第一寶亭留 翠山亭」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「定山渓温泉 定山渓第一寶亭留 翠山亭」は『全室温泉付客室／貸切サウナ誕生／ラウンジ＆ロビーリニューアル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「定山渓温泉 定山渓第一寶亭留 翠山亭」と「定山渓温泉 女性のための宿 翠蝶館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「定山渓温泉 定山渓第一寶亭留 翠山亭」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「定山渓温泉 定山渓第一寶亭留 翠山亭」へは、札幌より無料送迎バス運行（要予約）／ＪＲ札幌駅より車で60分／新千歳空港より車で約2時間。最寄りの札幌駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「定山渓温泉 定山渓第一寶亭留 翠山亭」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「定山渓温泉 定山渓第一寶亭留 翠山亭」は『全室温泉付客室／貸切サウナ誕生／ラウンジ＆ロビーリニューアル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「定山渓温泉 定山渓第一寶亭留 翠山亭」と「定山渓温泉 女性のための宿 翠蝶館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リード文ブロック */}
         <section className="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 md:p-10 shadow-xl relative overflow-hidden">
@@ -849,7 +856,7 @@ export default function FurusatoTaxPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -902,6 +909,16 @@ export default function FurusatoTaxPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 冬景色と名湯渓谷＆雪見絶景露天風呂宿の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-autumn-foliage-gorge-onsen-stay" />
 </div>
   );

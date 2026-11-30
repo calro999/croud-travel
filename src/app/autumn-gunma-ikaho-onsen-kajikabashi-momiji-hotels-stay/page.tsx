@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/",
   },
 
-  title: '秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」',
+  title: '秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2',
   description: '伊香保温泉屈指の紅葉名所「河鹿橋」の真紅のライトアップと365段の石段街。茶褐色の名湯「黄金の湯」と透明な「白銀の湯」を満喫できる厳選宿5選。香雲館、和心の宿大森、ホテル松本楼など人気旅館を徹底比較！',
   keywords: '伊香保温泉 紅葉, 河鹿橋 ライトアップ, 伊香保 石段街 旅館, 黄金の湯 宿, 伊香保温泉 香雲館, ホテル松本楼',
   openGraph: {
-    title: '秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」',
+    title: '秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2',
     description: '伊香保温泉屈指の紅葉名所「河鹿橋」の真紅のライトアップと365段の石段街。茶褐色の名湯「黄金の湯」を満喫！',
     type: 'article',
     url: 'https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/',
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 export default function IkahoOnsenAutumnPage() {
   return (
     <article className="min-h-screen bg-stone-50 text-stone-800 pb-20 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」\",\"description\":\"伊香保温泉屈指の紅葉名所「河鹿橋」の真紅のライトアップと365段の石段街。茶褐色の名湯「黄金の湯」と透明な「白銀の湯」を満喫できる厳選宿5選。香雲館、和心の宿大森、ホテル松本楼など人気旅館を徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」\",\"item\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」\",\"numberOfItems\":10,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"伊香保温泉旅の散策のコツ\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"伊香保温泉　香雲館\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"伊香保温泉　和心の宿　大森\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"伊香保温泉　ホテル松本楼\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"伊香保温泉　温泉宿　塚越屋七兵衛\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"伊香保温泉　いかほ秀水園\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"草津温泉（湯畑）\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"伊香保温泉（石段街）\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"富岡製糸場\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":10,\"name\":\"吹割の滝（ふきわれのたき）\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2\",\"description\":\"伊香保温泉屈指の紅葉名所「河鹿橋」の真紅のライトアップと365段の石段街。茶褐色の名湯「黄金の湯」と透明な「白銀の湯」を満喫できる厳選宿5選。香雲館、和心の宿大森、ホテル松本楼など人気旅館を徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2\",\"item\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2\",\"numberOfItems\":10,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"伊香保温泉旅の散策のコツ\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"伊香保温泉　香雲館\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"伊香保温泉　和心の宿　大森\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"伊香保温泉　ホテル松本楼\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"伊香保温泉　温泉宿　塚越屋七兵衛\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"伊香保温泉　いかほ秀水園\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"草津温泉（湯畑）\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"伊香保温泉（石段街）\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"富岡製糸場\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":10,\"name\":\"吹割の滝（ふきわれのたき）\",\"url\":\"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/\"}]}" }} />
       <div className="relative h-[480px] w-full overflow-hidden bg-stone-900">
         <Image
           src="https://img.travel.rakuten.co.jp/share/HOTEL/70871/70871.jpg"
@@ -42,6 +42,13 @@ export default function IkahoOnsenAutumnPage() {
             <span className="px-3 py-1 bg-stone-800 text-amber-300 text-xs font-medium rounded-full border border-amber-400/30">見頃目安: 10月下旬〜11月中旬</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-4 drop-shadow-md">「秋の伊香保温泉」河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-200 text-sm md:text-base max-w-3xl">
             朱塗りの太鼓橋「河鹿橋」を取り囲むモミジやカエデの艶やかな紅葉。夜間には幽玄なライトアップが行われ、昼夜で異なる表情を見せます。情緒あふれる365段の石段街と歴史ある名湯を心ゆくまで堪能できる宿をご紹介します。
           </p>
@@ -65,7 +72,7 @@ export default function IkahoOnsenAutumnPage() {
           </p>
         </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/"} />
+        <ShareButtons title={"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2"} url={"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/"} />
       </div>
 
         
@@ -319,9 +326,9 @@ export default function IkahoOnsenAutumnPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -502,10 +509,20 @@ export default function IkahoOnsenAutumnPage() {
             </div>
           </div></section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/"} />
+        <ShareButtons title={"秋の伊香保温泉：河鹿橋の紅葉ライトアップと石段街レトロ散策！黄金の湯を楽しむおすすめ名宿5選「2"} url={"https://croud-travel.pages.dev/autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-gunma-ikaho-onsen-kajikabashi-momiji-hotels-stay" />
         </div>
 
       </article>

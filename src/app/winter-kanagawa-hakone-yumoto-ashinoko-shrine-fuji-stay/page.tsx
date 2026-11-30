@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選',
-  description: '冬の箱根・芦ノ湖は空気が澄み渡り、純白の冠雪を抱く富士山と紺碧の湖水が奇跡的な美しさを織りなす極上の季節。',
+  title: '【冬の箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選',
+  description: '冬の箱根・芦ノ湖は空気が澄み渡り、純白の冠雪を抱く富士山と紺碧の湖水が奇跡的な美しさを織りなす極上の季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '箱根 ホテル, 箱根湯本 温泉 旅館, 芦ノ湖 ホテル, 箱根神社 初詣, 富士山 絶景 箱根, 湯本富士屋ホテル, 山のホテル, 天成園, 11月 12月 1月 箱根 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay/"
   },
   openGraph: {
-    title: '【11・12・1月箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選',
-    description: '冬の箱根・芦ノ湖は空気が澄み渡り、純白の冠雪を抱く富士山と紺碧の湖水が奇跡的な美しさを織りなす極上の季節。',
+    title: '【冬の箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選',
+    description: '冬の箱根・芦ノ湖は空気が澄み渡り、純白の冠雪を抱く富士山と紺碧の湖水が奇跡的な美しさを織りなす極上の季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay/',
     type: 'article'
   }
@@ -165,14 +165,14 @@ export default function KanagawaHakoneWinterFeaturePage() {
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "【11・12・1月箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選",
+            "name": "【冬の箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選",
             "item": 'https://croud-travel.pages.dev/winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay/'
           }
         ]
       },
       {
         "@type": "Article",
-        "headline": "【11・12・1月箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選",
+        "headline": "【冬の箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選",
         "description": "冬の箱根・芦ノ湖は空気が澄み渡り、純白の冠雪を抱く富士山と紺碧の湖水が奇跡的な美しさを織りなす極上の季節。11月下旬の晩秋紅葉から1月の新春初詣まで、関東総鎮守・箱根神社での平和の鳥居参拝や三社参り、湯坂山を望む箱根湯本温泉街の湯めぐり、相模湾の寒魚や箱根山麓豚を味わう極上の冬籠もり。楽天APIから最新取得した信頼の名宿5選を徹底特集します。",
         "author": {
           "@type": "Organization",
@@ -188,53 +188,7 @@ export default function KanagawaHakoneWinterFeaturePage() {
         },
         "datePublished": "2026-11-01",
         "dateModified": "2026-11-15"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬（11月〜1月）の箱根で富士山が最も綺麗に見える時間帯や絶景スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の箱根は空気が乾燥して澄み渡るため、年間で最も高い確率でくっきりと白い雪を被った富士山を望むことができます。特に朝7時から10時頃の午前中は大気の揺らぎや雲が少なく、芦ノ湖畔（元箱根港付近、恩賜箱根公園、小田急 山のホテル展望台）や大涌谷、駒ヶ岳山頂ロープウェー展望台からの富士山は圧巻の美しさです。芦ノ湖の遊覧船や箱根海賊船の甲板からも、湖面に映る逆さ富士の絶景に出会えるチャンスがあります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "箱根神社の新春初詣（1月）の混雑状況や参拝ルート・平和の鳥居での注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "箱根神社は奈良時代創建の関東総鎮守で、新春三が日は毎年数十万人の参拝客で賑わいます。特に元旦の未明から日中、2日・3日の午前中は参道や周辺道路（国道1号線・元箱根周辺）が混雑するため、早朝8時前または夕方16時以降の参拝が比較的スムーズです。芦ノ湖に佇む朱塗りの「平和の鳥居」は人気の撮影スポットで日中は行列ができるため、朝一番の訪問がおすすめです。時間があれば芦ノ湖畔を船で渡る「九頭龍神社本宮」や駒ヶ岳山頂の「箱根元宮」を合わせた三社参りも格別の開運祈願となります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の箱根湯本温泉の泉質や特徴、湯めぐりの楽しみ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "箱根十七湯の玄関口である箱根湯本温泉は、主に無色透明で肌触りが柔らかなアルカリ性単純温泉や塩化物泉です。刺激が少なく肌に優しいため、赤ちゃんから年配の方まで安心して入浴できます。塩化物泉の宿では塩分が肌を包み込んで放熱を防ぎ、冬の湯冷めをしっかり防止してくれます。湯本駅前には老舗の温泉まんじゅう店や蕎麦処、お土産店が連なる活気ある温泉街があり、駅周辺の足湯や日帰り温泉施設を巡る街歩きも冬の醍醐味です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の箱根旅行での交通手段・道路凍結状況・服装の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "箱根湯本エリアは標高約100m前後のため積雪は稀ですが、標高約720mの芦ノ湖や標高1000mを超える大涌谷・仙石原周辺では、12月下旬から1月にかけて路面凍結や降雪が発生します。マイカー利用の場合は必ずスタッドレスタイヤを装着するかチェーンを携行してください。公共交通機関を利用する場合は、小田急ロマンスカー、箱根登山鉄道、箱根登山バス、箱根ロープウェイが網羅されており、箱根フリーパスを活用することで冬道運転の不安なくスムーズに移動できます。服装はダウンジャケット、手袋、マフラーが必須で、脱ぎ着しやすい重ね着が快適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の箱根で味わうべきおすすめの旬グルメや名物料理は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "箱根は近隣の小田原早川漁港や相模湾から届く鮮魚が豊富で、冬は脂が乗った寒ブリ、金目鯛、真鯛、アジが旬を迎えます。また、箱根山麓の清らかな湧水で育まれた名物「箱根豆腐」を使った豆乳鍋や湯豆腐、箱根山麓豚のしゃぶしゃぶやすき焼きは、冬の冷えた身体を芯から温めてくれます。芦ノ湖名物のワカサギも秋から冬にかけてが本番で、サクサクのフライや天ぷら、天草の香る蕎麦とともに味わうのが通の楽しみ方です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
 
@@ -253,6 +207,13 @@ export default function KanagawaHakoneWinterFeaturePage() {
             11月・12月・1月冬の特選旅｜神奈川・箱根湯本＆芦ノ湖
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！<br className="hidden sm:inline" /> 澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             首都圏から小田急ロマンスカーで約85分。冬の箱根は空気が澄み渡り、純白の冠雪を抱く富士山と紺碧の芦ノ湖が奇跡的な美しさを織りなす極上の季節です。湖畔に佇む関東総鎮守・箱根神社の新春開運初詣、芦ノ湖に浮かぶ朱塗りの平和の鳥居、湯坂山を望む箱根湯本温泉街の湯けむり。相模湾直送の冬魚介と箱根山麓の恵みを堪能し、歴史ある名湯で温まる至福の冬旅をお届けします。
           </p>
@@ -264,7 +225,7 @@ export default function KanagawaHakoneWinterFeaturePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay/"} />
+        <ShareButtons title={"【冬の箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -594,7 +555,17 @@ export default function KanagawaHakoneWinterFeaturePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay/"} />
+        <ShareButtons title={"【冬の箱根】冬の箱根湯本＆芦ノ湖・箱根神社新春初詣！澄み渡る白雪富士の絶景と名湯に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kanagawa-hakone-yumoto-ashinoko-shrine-fuji-stay" />
 </div>

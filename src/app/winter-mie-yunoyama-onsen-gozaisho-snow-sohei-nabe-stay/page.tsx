@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚＆伊勢湾望む絶景露天の宿5選',
-  description: '11月下旬から12月にかけて鈴鹿山脈の主峰・御在所岳（標高1,212m）は、山上公園に白銀の初雪が舞い降り。',
+  title: '【冬の三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚',
+  description: '11月下旬から12月にかけて鈴鹿山脈の主峰・御在所岳（標高1,212m）は、山上公園に白銀の初雪が舞い降り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '湯の山温泉 宿泊, 御在所ロープウェイ 樹氷 11月 12月, 寿亭, ホテル湯の本, 鹿の湯ホテル, 三峯園, 彩向陽, 僧兵鍋 湯の山, 菰野豚, 湯の山温泉 露天風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/"
   },
   openGraph: {
-    title: '【11・12月三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚＆伊勢湾望む絶景露天の宿5選',
-    description: '11月下旬から12月にかけて鈴鹿山脈の主峰・御在所岳（標高1,212m）は、山上公園に白銀の初雪が舞い降り。',
+    title: '【冬の三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚',
+    description: '11月下旬から12月にかけて鈴鹿山脈の主峰・御在所岳（標高1,212m）は、山上公園に白銀の初雪が舞い降り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function YunoyamaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/"
         },
-        "headline": "【11・12月三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚＆伊勢湾望む絶景露天の宿5選",
+        "headline": "【冬の三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚",
         "description": "11月下旬から12月にかけて鈴鹿山脈の主峰・御在所岳（標高1,212m）は、山上公園に白銀の初雪が舞い降り、条件が揃えば幻想的な「樹氷（スノーモンスター）」や青白く輝く「氷瀑」が出現します。麓の湯の山温泉は養老2年（718年）開湯、傷ついた鹿が癒やした「鹿の湯」伝説が残るアルカリ性単純温泉。三岳寺の僧兵たちにちなんだ滋養強壮満点の郷土鍋「名物僧兵鍋（猪肉・鶏肉・特製味噌仕立て）」、鈴鹿山麓の清流で育つ甘みたっぷりの「菰野豚（こものぶた）」、露天風呂から遠く伊勢湾や名古屋市街の夜景を見渡す絶景名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/12599/12599.jpg",
         "datePublished": "2026-10-25T05:00:00+09:00",
@@ -110,54 +110,7 @@ export default function YunoyamaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "御在所岳のロープウェイで樹氷や氷瀑が見られる時期と条件はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "御在所岳（標高1,212m）の山上公園では、例年11月下旬に初雪が降り、12月中旬から2月にかけて本格的な「樹氷」や高さ約10mの人工氷瀑（氷の造形美）が見られます。樹氷が発生しやすい条件は「気温が0℃以下」「強い西風が吹き抜ける」「過冷却水滴（霧や雲）が発生している」の3つが揃った早朝から午前中です。麓の湯の山温泉街が晴れていても山上は氷点下の白銀の世界となっていることが多いため、真冬の防寒対策をしてロープウェイに乗りましょう。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "湯の山温泉の歴史と「鹿の湯」伝説、泉質の特徴について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "湯の山温泉は奈良時代の養老2年（718年）、浄薫和尚が薬師如来のお告げによって発見したと伝わる開湯1300年の歴史を誇る古湯です。狩人の矢傷を受けた鹿が湯に浸かって傷を癒やして元気に山へと走り去った伝説から「鹿の湯」とも呼ばれます。泉質は主に「アルカリ性単純温泉」や「ラドン含有弱放射能泉」。ph8.5前後のアルカリ性のお湯は肌の角質を優しくクレンジングし、入浴後はすべすべ滑らかな肌触りになることから美肌の名湯として親しまれています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "湯の山名物「僧兵鍋（そうへいなべ）」の由来と味の特徴は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「僧兵鍋」は、平安末期から戦国時代にかけて湯の山温泉の三岳寺（さんがくじ）にいた僧兵たちが、厳しい山岳修行や合戦に備えてスタミナをつけるために食べた野性味あふれる鍋料理が起源です。猪肉や鹿肉などのジビエ、鶏肉、そして大根・人参・ごぼうなどの根菜類をふんだんに使い、地元特産の赤味噌や麹味噌に山椒をピリリと効かせた特製出汁でじっくり煮込みます。身体が芯から温まり、濃厚な旨味と爽やかな山椒の香りが食欲をそそる冬の郷土料理です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の湯の山温泉の気候と道路状況・スタッドレスタイヤは必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "湯の山温泉街（標高約350〜400m）は、11月中は比較的温暖ですが朝晩は5℃前後まで冷え込みます。12月中旬以降は寒波が到来すると温泉街でも積雪や路面凍結が発生することがあります。車で訪れる場合、11月下旬以降はスタッドレスタイヤの装着をおすすめします。新名神高速道路の菰野ICから温泉街までは約10分とアクセス良好ですが、坂道が続くため冬用タイヤ規制や凍結に注意してください。電車の場合は近鉄四日市駅から近鉄湯の山線で約25分、終点湯の山温泉駅から各宿の無料送迎バスを利用するのが確実です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "湯の山温泉とあわせて巡るおすすめの冬の観光スポットはありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "最大のハイライトは「御在所ロープウェイ」で、片道約15分の空中散歩から秋の奇岩絶景と初冬の白銀世界を一気に体感できます。また、辻口博啓パティシエのスイーツや奥田政行シェフのイタリアン、源泉掛け流し温泉が集結する「アクアイグニス」は車で約10分と近く、冬のカフェ巡りやパンの買い物に大人気です。さらに車で約35分の場所にある「なばなの里」の日本最大級ウィンターイルミネーションと組み合わせた宿泊プランも冬の王道ルートです。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function YunoyamaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月三重・湯の山温泉】<br className="hidden sm:inline" />
             御在所岳の初雪樹氷と開湯1300年名湯・名物僧兵鍋＆伊勢湾望む宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             鈴鹿山脈の主峰・御在所岳の白銀樹氷と氷瀑。傷ついた鹿を癒やした伝説の美肌アルカリ泉に浸かり、スタミナ満点の名物僧兵鍋と菰野豚を味わう贅沢な初冬のリゾートステイ。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚＆伊勢湾望む絶景露天の宿5選"} url={"https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/"} />
+        <ShareButtons title={"【冬の三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚"} url={"https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -604,7 +564,17 @@ export default function YunoyamaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚＆伊勢湾望む絶景露天の宿5選"} url={"https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/"} />
+        <ShareButtons title={"【冬の三重・湯の山温泉の御在所岳初雪樹氷と開湯1300年美肌湯】名物僧兵鍋・菰野豚"} url={"https://croud-travel.pages.dev/winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-mie-yunoyama-onsen-gozaisho-snow-sohei-nabe-stay" />
 </div>

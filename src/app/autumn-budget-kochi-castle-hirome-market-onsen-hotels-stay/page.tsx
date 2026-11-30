@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/",
   },
 
-  title: "秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」",
+  title: "秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円",
   description: '追手門と天守が一枚の写真に収まる名城・高知城の秋紅葉と、日曜市・ひろめ市場の戻りカツオ藁焼きタタキ！大浴場やサウナ完備で1泊3,000円〜6,000円台で泊まれる高知市内の格安ホテル5選。サウスブリーズホテル、ホテル高砂などを徹底比較！',
   keywords: '高知 格安 ホテル, 高知 大浴場 サウナ ホテル, 高知城 紅葉, ひろめ市場 カツオのタタキ, サウスブリーズホテル高知海月, ホテル高砂 高知',
   openGraph: {
-    title: "秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」",
+    title: "秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円",
     description: '高知城の紅葉とひろめ市場の戻りカツオ！大浴場付き1泊3,000円〜6,000円台のコスパ最強高知ホテル5選。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/',
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 export default function KochiBudgetAutumnPage() {
   return (
     <article className="min-h-screen bg-stone-50 text-stone-800 pb-20 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」\",\"description\":\"追手門と天守が一枚の写真に収まる名城・高知城の秋紅葉と、日曜市・ひろめ市場の戻りカツオ藁焼きタタキ！大浴場やサウナ完備で1泊3,000円〜6,000円台で泊まれる高知市内の格安ホテル5選。サウスブリーズホテル、ホテル高砂などを徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」\",\"numberOfItems\":10,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"高知旅行のおすすめアクティビティ\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ホテル高砂＜高知県＞\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"サウスブリーズホテル　高知海月\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"ホテルベストプライス高知\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"亀の井ホテル　高知\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"スーパーホテル高知\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"桂浜（坂本龍馬像）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"高知城\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"四万十川（沈下橋）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":10,\"name\":\"柏島（かしわじま）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」\",\"description\":\"追手門と天守が一枚の写真に収まる名城・高知城の秋紅葉と、日曜市・ひろめ市場の戻りカツオ藁焼きタタキ！大浴場やサウナ完備で1泊3,000円〜6,000円台で泊まれる高知市内の格安ホテル5選。サウスブリーズホテル、ホテル高砂などを徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」\",\"numberOfItems\":10,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"高知旅行のおすすめアクティビティ\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ホテル高砂＜高知県＞\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"サウスブリーズホテル　高知海月\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"ホテルベストプライス高知\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"亀の井ホテル　高知\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"スーパーホテル高知\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"桂浜（坂本龍馬像）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"高知城\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"四万十川（沈下橋）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":10,\"name\":\"柏島（かしわじま）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/\"}]}" }} />
       <div className="relative h-[480px] w-full overflow-hidden bg-stone-900">
         <Image
           src="https://img.travel.rakuten.co.jp/share/HOTEL/16087/16087.jpg"
@@ -42,6 +42,13 @@ export default function KochiBudgetAutumnPage() {
             <span className="px-3 py-1 bg-stone-800 text-amber-300 text-xs font-medium rounded-full border border-amber-400/30">1泊目安: 3,000円台〜6,000円台</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-4 drop-shadow-md">「秋の高知×格安」高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-200 text-sm md:text-base max-w-3xl">
             現存十二天守の一つ・高知城を包む鮮やかな紅葉と、秋に脂が乗り切った「戻りカツオ」。ひろめ市場で塩タタキと土佐の地酒を豪快に味わい、大浴場で手足を伸ばして寛げる高知の格安宿をご紹介します。
           </p>
@@ -65,7 +72,7 @@ export default function KochiBudgetAutumnPage() {
           </p>
         </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/"} />
+        <ShareButtons title={"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円"} url={"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/"} />
       </div>
 
         
@@ -319,9 +326,9 @@ export default function KochiBudgetAutumnPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -502,10 +509,20 @@ export default function KochiBudgetAutumnPage() {
             </div>
           </div></section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」！大浴場付き1泊3,000円〜6,000円台のコスパ最強ホテル5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/"} />
+        <ShareButtons title={"秋の高知×格安：高知城の紅葉とひろめ市場のカツオ藁焼き！大浴場付き1泊3,000円〜6,000円"} url={"https://croud-travel.pages.dev/autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-kochi-castle-hirome-market-onsen-hotels-stay" />
         </div>
 
       </article>

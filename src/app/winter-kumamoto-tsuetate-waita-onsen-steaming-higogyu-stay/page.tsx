@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯・名物地獄蒸しと極上肥後あか牛を堪能する名宿5選',
+  title: '【冬の熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯',
   description: '11月中旬から阿蘇・小国郷の山峡に冷涼な冬の気配が満ち、杖立川の川面から幾筋もの真っ白な湯けむりがダイナミックに立ち上る熊本県・杖立温泉（つ。',
   keywords: '杖立温泉 宿泊, わいた温泉郷 旅館, つえたて温泉ひぜんや, 純和風旅館 泉屋, 葉隠館, 旅館よろづや, 旅館 山翠, むし湯, 地獄蒸し, 肥後あか牛, 杖立プリン, 11月 12月 熊本温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kumamoto-tsuetate-waita-onsen-steaming-higogyu-stay/"
   },
   openGraph: {
-    title: '【11・12月熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯・名物地獄蒸しと極上肥後あか牛を堪能する名宿5選',
+    title: '【冬の熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯',
     description: '11月中旬から阿蘇・小国郷の山峡に冷涼な冬の気配が満ち、杖立川の川面から幾筋もの真っ白な湯けむりがダイナミックに立ち上る熊本県・杖立温泉（つ。',
     url: 'https://croud-travel.pages.dev/winter-kumamoto-tsuetate-waita-onsen-steaming-higogyu-stay/',
     siteName: '旅宿クラウド',
@@ -53,7 +53,7 @@ export default function KumamotoTsuetateWaitaPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯・名物地獄蒸しと極上肥後あか牛を堪能する名宿5選",
+        "headline": "【冬の熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯",
         "description": "11月中旬から阿蘇・小国郷の山峡に冷涼な冬の気配が満ち、杖立川の川面から幾筋もの真っ白な湯けむりがダイナミックに立ち上る熊本県・杖立温泉（つえたておんせん）とわいた温泉郷。平安時代、弘法大師空海が旅の疲れを癒やしたと伝えられ、開湯1800年を超える古湯は、高温の塩化物泉の蒸気を活かした日本最古級の天然サウナ「むし湯」や、街の随所に設けられた共同の「蒸し場（地獄蒸し）」など、独特の湯治文化が今なお息づく特別な温泉郷です。初冬の冷え込んだ空気の中で高温の源泉に浸かり、むし湯でたっぷり汗を流した後は、熊本が誇る赤身肉の最高峰「肥後あか牛」のすき焼きや陶板ステーキ、本場熊本直送の極上霜降り馬刺し、地獄蒸し野菜や名物の杖立プリンなど、滋味豊かな阿蘇の冬の味覚を心ゆくまで堪能できます。初冬の阿蘇小国で心も身体も温まる厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-25T18:00:00+09:00",
         "dateModified": "2026-10-25T18:00:00+09:00",
@@ -144,53 +144,7 @@ export default function KumamotoTsuetateWaitaPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の杖立温泉・わいた温泉郷（阿蘇小国）の積雪や路面凍結、車でのアクセス注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "熊本県北東部の阿蘇郡小国町に位置する杖立温泉は谷あいにあり、平地より冷え込みが厳しくなります。11月下旬頃に初雪が降ることがあり、12月に入ると朝晩の路面凍結（アイスバーン）が発生しやすくなります。大分自動車道日田ICから国道212号線を経由するルートは比較的道幅が広く走りやすいですが、標高の高いわいた温泉郷や黒川温泉方面へ抜ける道路は急坂やカーブが多く積雪・凍結の危険が高まります。11月下旬以降に車で訪れる場合は必ずスタッドレスタイヤを装着し、日没前の明るい時間帯の移動を心がけてください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "杖立温泉の名物「むし湯」と「地獄蒸し（蒸し場）」の体験方法や注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「むし湯」は約98℃の高温源泉から立ち上る蒸気を小部屋（石室）に引き込んだ日本最古級の天然サウナです。浴衣や専用着を着用して入り、床に敷かれた杉の葉やむしろの上で約10〜15分横たわると、全身から驚くほどの汗が噴き出します。脱水症状を防ぐため、入浴前後に十分な水分補給を行ってください。また、温泉街の各所に設けられた共同の「蒸し場」では、地元の商店で購入した生卵やサツマイモ、野菜をザルに入れて蒸し器にセットするだけで、約15〜20分で温泉ミネラルたっぷりの美味しい地獄蒸しが完成します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "阿蘇・小国郷で味わえる冬の名物グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "阿蘇の大自然が育んだ赤身肉の最高峰「肥後あか牛（くまもとあか牛）」のステーキやすき焼きは絶対に外せません。赤身の濃厚な旨味とほどよいサシが絶品です。また、本場熊本ならではの新鮮な「馬刺し（特選霜降り・タテガミ）」や、清流で育ったヤマメの塩焼き、濃厚な小国ジャージー牛乳を使ったチーズやソフトクリーム、そして各旅館やカフェが腕を競い合うご当地スイーツ「杖立プリン」も大人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "公共交通機関（JR・バス）を利用したアクセスルートは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR久大本線「日田駅」横の日田バスターミナルから、杖立温泉行きの路線バス（日田バス）が運行されており、約45分で杖立温泉に到着します。また、福岡（博多・福岡空港）や熊本（阿蘇くまもと空港）からも黒川温泉・湯布院方面行きの高速バスが運行されており、接続が良好です。冬道の運転を控えたい方でも、公共交通機関を利用して安全にアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬（11・12月）の杖立温泉周辺のおすすめ観光スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "温泉街の路地（背戸屋・せどや）を散策しながらの共同蒸し場巡りや足湯体験が定番です。車で約20〜25分足を伸ばせば、巨大なカーテンのように水が流れ落ちる名名所「鍋ヶ滝」や、阿蘇五岳を一望する「大観峰」の初冬の絶景パノラマ、さらには近隣の「黒川温泉」の冬の風物詩「湯あかり（竹灯籠ライトアップ）」も日帰りで見学することができます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -204,7 +158,7 @@ export default function KumamotoTsuetateWaitaPage() {
   },
   {
     "q": "阿蘇・小国郷で味わえる冬の名物グルメは何ですか？",
-    "a": "阿蘇の大自然が育んだ赤身肉の最高峰「肥後あか牛（くまもとあか牛）」のステーキやすき焼きは絶対に外せません。赤身の濃厚な旨味とほどよいサシが絶品です。また、本場熊本ならではの新鮮な「馬刺し（特選霜降り・タテガミ）」や、清流で育ったヤマメの塩焼き、濃厚な小国ジャージー牛乳を使ったチーズやソフトクリーム、そして各旅館やカフェが腕を競い合うご当地スイーツ「杖立プリン」も大人気です。"
+    "a": "阿蘇の大自然が育んだ赤身肉の最高峰「肥後あか牛（くまもとあか牛）」のステーキやすき焼きはぜひ外せません。赤身の濃厚な旨味とほどよいサシが絶品です。また、本場熊本ならではの新鮮な「馬刺し（特選霜降り・タテガミ）」や、清流で育ったヤマメの塩焼き、濃厚な小国ジャージー牛乳を使ったチーズやソフトクリーム、そして各旅館やカフェが腕を競い合うご当地スイーツ「杖立プリン」も大人気です。"
   },
   {
     "q": "公共交通機関（JR・バス）を利用したアクセスルートは？",
@@ -339,6 +293,13 @@ export default function KumamotoTsuetateWaitaPage() {
             11月・12月 九州の冬温泉特集 ｜ 熊本・阿蘇小国（杖立温泉＆わいた温泉郷）
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬に立ち上る湯けむりと元祖「むし湯」<br /> 名物地獄蒸しと極上肥後あか牛を堪能する名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             開湯1800年の歴史を誇る天然サウナ「むし湯」と共同蒸し場文化。県境にまたがる名門から涌蓋山の絶景隠れ宿まで厳選5選。
           </p>
@@ -350,7 +311,7 @@ export default function KumamotoTsuetateWaitaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯・名物地獄蒸しと極上肥後あか牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-tsuetate-waita-onsen-steaming-higogyu-stay/"} />
+        <ShareButtons title={"【冬の熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯"} url={"https://croud-travel.pages.dev/winter-kumamoto-tsuetate-waita-onsen-steaming-higogyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -652,7 +613,17 @@ export default function KumamotoTsuetateWaitaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯・名物地獄蒸しと極上肥後あか牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-tsuetate-waita-onsen-steaming-higogyu-stay/"} />
+        <ShareButtons title={"【冬の熊本・杖立温泉＆わいた温泉郷】初冬に立ち上る湯けむりと元祖むし湯"} url={"https://croud-travel.pages.dev/winter-kumamoto-tsuetate-waita-onsen-steaming-higogyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kumamoto-tsuetate-waita-onsen-steaming-higogyu-stay" />
 </div>

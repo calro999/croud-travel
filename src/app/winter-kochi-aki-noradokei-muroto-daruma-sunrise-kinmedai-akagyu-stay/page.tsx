@@ -135,38 +135,7 @@ export default function Page() {
           "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1807%2F1807.html"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://croud-travel.pages.dev/winter-kochi-aki-noradokei-muroto-daruma-sunrise-kinmedai-akagyu-stay#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "室戸岬の「だるま朝日」が見られる条件とベストな時間帯は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "11月中旬から1月下旬のよく晴れた冷え込んだ早朝（7:00前後）に現れます。海水温と大気の温度差が大きいこと、水平線上に雲がないことが条件です。出現率はシーズン中でも限られるため、見られたら幸運を呼ぶと言われています。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "野良時計の建物内は見学できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "野良時計は個人の私有地・住宅であるため、建物内部の見学はできません。外観の時計櫓や美しい庭先を道路から鑑賞する形となります。周辺ののどかな田園風景や水路とともに風情をお楽しみください。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「土佐あかうし」の特徴とおすすめの食べ方は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "土佐あかうし（褐毛和種高知系）は、高知県内でのみ飼育される希少な和牛です。黒毛和牛に比べて赤身の割合が多く、噛むほどにアミノ酸の濃厚な旨味が溢れ出します。ステーキやタタキ、ローストビーフで赤身本来の美味しさを味わうのが最適です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -204,6 +173,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold leading-tight tracking-tight text-white drop-shadow-sm">「土佐の小京都・安芸武家屋敷と室戸岬冬のだるま朝日」2026-2027年冬の高知・安芸＆室戸！脂の乗った室戸キンメダイと土佐あかうし名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-cyan-100/90 leading-relaxed max-w-3xl pt-2">
               歴史薫る土佐の安芸「野良時計」と土居廓中武家屋敷、そして冬の室戸岬で出逢う奇跡の絶景「だるま朝日」！太平洋の雄大な黒潮が育む冬の極上「室戸キンメダイ煮付け」や幻の赤身肉「土佐あかうし」。黒潮の潮騒と太平洋一望露天風呂に癒やされる冬の東高知厳選名宿5選。

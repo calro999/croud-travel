@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選',
+  title: '【冬の長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選',
   description: '11月上旬から開幕する世界最大級1300万球の祭典「光の街のクリスマス」！高さ12mの巨大ツリー群、日本初の運河アイススケート、夜空を彩るクリスマス花火を堪能。直営クラシックホテルや源泉温泉付きリゾートで過ごす特別な冬休み。',
   keywords: 'ハウステンボス クリスマス, 光の街のクリスマス, ハウステンボス イルミネーション, ハウステンボス ホテル, ホテルヨーロッパ, ホテルアムステルダム, 長崎 冬旅行 11月 12月',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay/",
   },
   openGraph: {
-    title: '【11・12月長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選',
+    title: '【冬の長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選',
     description: '11月上旬から開幕する世界最大級1300万球の祭典「光の街のクリスマス」！高さ12mの巨大ツリー群、日本初の運河アイススケート、夜空を彩るクリスマス花火を堪能。直営クラシックホテルや源泉温泉付きリゾートで過ごす特別な冬休み。',
     url: 'https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/9057/9057.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選",
+        alt: "【冬の長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function HuistenboschChristmasPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay#article",
-        "headline": "【11・12月長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選",
+        "headline": "【冬の長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選",
         "description": "11月上旬から開幕する世界最大級1300万球の祭典「光の街のクリスマス」！高さ12mの巨大ツリー群、日本初の運河アイススケート、夜空を彩るクリスマス花火を堪能。直営クラシックホテルや源泉温泉付きリゾートで過ごす特別な冬休み。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/9057/9057.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -72,40 +72,7 @@ export default function HuistenboschChristmasPage() {
       {
         "@type": "FAQPage",
         "@id": "https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "ハウステンボスのクリスマスイルミネーションの点灯時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日没時間に合わせて毎日点灯します。11月〜12月は17:00〜17:30頃にアムステルダム広場やアートガーデンが一斉に点灯し、閉園時間（通常21:00〜22:00）まで壮大な光の海が広がります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "直営ホテル（オフィシャルホテル）に宿泊するメリットは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "パーク開園前の静寂な街並みを散策できるアーリーエントリー特典や、手荷物をウェルカムゲートからホテルまで無料で配送してくれるサービス、専用クルーザーでの移動（ホテルヨーロッパ等）、夜遅くまで遊んでもすぐ部屋に戻れる圧倒的な利便性があります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月のハウステンボスの寒さ対策は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大村湾に面しているため海風が吹き抜け、夜間は体感温度がぐっと下がります。特に運河クルーズやアイススケート、花火観賞時には厚手のダウンコート、手袋、マフラー、貼るカイロなどの万全な防寒対策をおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "クリスマス花火の観賞スポットや日時は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "12月中旬〜下旬の特定日（週末やクリスマス前後）に開催されます。ハーバータウンやアートガーデン、場内ホテルの客室から大迫力の花火を観賞できます。特別観覧席付きプランの事前予約がスムーズです。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "Q. クリスマスイルミネーションの点灯時間は何時から何時までですか？", "acceptedAnswer": {"@type": "Answer", "text": "日没時間に合わせて毎日点灯します。11月〜12月は17:00〜17:30頃にアムステルダム広場やアートガーデンが一斉に点灯し、閉園時間（通常21:00〜22:00）まで壮大な光の海が広がります。"}}, {"@type": "Question", "name": "Q. 直営ホテル（オフィシャルホテル）に宿泊するメリットは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "パーク開園前の静寂な街並みを散策できるアーリーエントリー特典や、手荷物をウェルカムゲートからホテルまで無料で配送してくれるサービス、専用クルーザーでの移動（ホテルヨーロッパ等）、夜遅くまで遊んでもすぐ部屋に戻れる圧倒的な利便性があります。"}}, {"@type": "Question", "name": "Q. 11月・12月のハウステンボスの気候とおすすめの服装は？", "acceptedAnswer": {"@type": "Answer", "text": "大村湾に面しているため海風が吹き抜け、夜間は体感温度がぐっと下がります。特に運河クルーズやアイススケート、花火観賞時には厚手のダウンコート、手袋、マフラー、貼るカイロなどの万全な防寒対策をおすすめします。"}}, {"@type": "Question", "name": "Q. クリスマス花火の日程やおすすめの観賞場所は？", "acceptedAnswer": {"@type": "Answer", "text": "12月中旬〜下旬の特定日（週末やクリスマス前後）に開催されます。ハーバータウンやアートガーデン、場内ホテルの客室から大迫力の花火を観賞できます。特別観覧席付きプランの事前予約がスムーズです。"}}]
       },
       {
         "@type": "ItemList",
@@ -269,6 +236,13 @@ export default function HuistenboschChristmasPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月長崎ハウステンボス】<br className="hidden sm:inline" />
             日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             中世ヨーロッパのレンガ造りの街並みが、1300万球のまばゆい光で満たされる奇跡の季節。運河アイススケートやクリスマス花火に胸躍らせ、直営オフィシャルホテルの気品と温もりに包まれる至福の冬旅へ。
           </p>
@@ -279,7 +253,7 @@ export default function HuistenboschChristmasPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay/"} />
+        <ShareButtons title={"【冬の長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -330,7 +304,7 @@ export default function HuistenboschChristmasPage() {
         <section className="space-y-6">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Winter Magic</span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-stone-900">冬のハウステンボスで絶対に体験したい3大ハイライト</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-stone-900">冬のハウステンボスでぜひ体験したい3大ハイライト</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-3">
@@ -716,7 +690,7 @@ export default function HuistenboschChristmasPage() {
               福岡 クリスマスアドベント特集 →
             </Link>
             <Link 
-              href="/winter-kumamoto-kurokawa-yuakari-illumination-stay/" 
+              href="/winter-kumamoto-kurokawa-onsen-yuakari-stay/" 
               className="p-3 rounded-xl bg-stone-50 hover:bg-indigo-50 hover:text-indigo-600 transition font-medium border border-stone-100"
             >
               熊本 黒川温泉湯あかり特集 →
@@ -754,7 +728,17 @@ export default function HuistenboschChristmasPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay/"} />
+        <ShareButtons title={"【冬の長崎ハウステンボス】日本一1300万球「光の街のクリスマス」とヨーロッパ風リゾート宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-huistenbosch-christmas-lights-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagasaki-huistenbosch-christmas-lights-stay" />
 </div>

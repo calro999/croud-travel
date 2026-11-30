@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: '大地が育んだ日本屈指の名水湧出地（熊本・南阿蘇白川水源、長野・安曇野わさび田湧水、静岡・富士山柿田川湧水群）。清冽な名水で仕込んだ地酒や信州蕎麦、名水豆腐に舌鼓を打ち、源泉名湯で癒やされる旅。楽天ふるさと納税完全活用。',
   keywords: ["美肌温泉宿×ふるさと納税", "2026年最新", "白川水源", "安曇野", "柿田川", "温泉宿", "宿泊予約"],
   alternates: {
-    canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-submerged-karst-springs-stay/",
+    canonical: "https://croud-travel.pages.dev/furusato-tax-famous-spring-waters-healing-stay/",
   },
   openGraph: {
     title: '日本名水百選の湧水地と名水仕込み美食・美肌温泉宿×ふるさと納税厳選ガイド白川水源・安曇野・柿田川',
@@ -110,6 +110,13 @@ export default function FurusatoUpgradedPage() {
             <span>日本名水百選・清冽リトリート特集</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">日本名水百選の湧水地と名水仕込み美食・美肌温泉宿×ふるさと納税厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             幾重もの地層をくぐり抜け、気の遠くなるような歳月を経て湧き出づる「日本名水百選」の奇跡の水。毎分60トンの清冽な水が砂を巻き上げて噴き出す「白川水源」、北アルプスの雪解け水が広大なわさび田を潤す「安曇野」、富士山の伏流水が青く輝く東洋一の湧水「柿田川」。名水が育む採れたての旬菜、銘酒、そして名水仕込みの美肌温泉。楽天ふるさと納税の宿泊割引クーポンを駆使して、心身を清らかに潤す名水巡礼の旅へ出かけましょう。
           </p>
@@ -460,40 +467,7 @@ export default function FurusatoUpgradedPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "白川水源や柿田川など名水湧水地の温泉宿で、名水仕込みの地酒付きプランにも使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、夕食時に名水仕込みの純米大吟醸利き酒セットや限定地酒が付く宿泊プランであれば、宿泊代金総額に対してクーポンが適用されます。名水で育まれた川魚や豆腐料理とともに極上の晩酌を楽しめます。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. すでに予約している宿泊にもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。"}}, {"@type": "Question", "name": "Q. ワンストップ特例申請の提出期限はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。"}}, {"@type": "Question", "name": "Q. 宿泊クーポンの有効期限はどのくらいありますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。"}}, {"@type": "Question", "name": "Q. 白川水源や柿田川など名水湧水地の温泉宿で、名水仕込みの地酒付きプランにも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、夕食時に名水仕込みの純米大吟醸利き酒セットや限定地酒が付く宿泊プランであれば、宿泊代金総額に対してクーポンが適用されます。名水で育まれた川魚や豆腐料理とともに極上の晩酌を楽しめます。"}}]
           })
         }}
       />
@@ -523,6 +497,16 @@ export default function FurusatoUpgradedPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-famous-spring-waters-healing-stay" />
 </div>
   );

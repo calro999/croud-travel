@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験・冬の酸性美肌泉を愉しむ名宿5選',
+  title: '【冬の群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験',
   description: '11月から12月にかけて、毎分3万2300リットル以上という日本一の自然湧出量を誇る東の横綱「草津温泉（くさつおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '草津温泉 宿泊, ホテル櫻井, 望雲, 奈良屋, ホテル一井, 綿の湯, 上州牛 すき焼き, 湯畑 ライトアップ, 雪見露天, 湯もみ, 11月 12月 草津温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay/"
   },
   openGraph: {
-    title: '【11・12月群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験・冬の酸性美肌泉を愉しむ名宿5選',
+    title: '【冬の群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験',
     description: '11月から12月にかけて、毎分3万2300リットル以上という日本一の自然湧出量を誇る東の横綱「草津温泉（くさつおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay/',
     siteName: '旅宿クラウド',
@@ -111,7 +111,7 @@ export default function WinterGunmaKusatsuOnsenPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F39705%2F39705.html",
               story: "創業三百余年、湯畑の目の前という草津温泉で最も象徴的な特等席に位置する老舗ホテル「草津温泉 ホテル一井（いちい）」。湯畑に面した客室からは、24時間絶え間なく湧き出るエメラルドグリーンの湯滝と立ち上る白い湯煙、そして夜間の幻想的なライトアップを窓越しに一望できます。宿の大浴場には貴重な「白旗源泉（白濁微硫黄泉）」が、庭園露天風呂には「万代鉱源泉（透明強酸性泉）」がそれぞれかけ流しで注がれ、草津を代表する二大源泉の贅沢な湯比べが楽しめます。冬の冷気に包まれた湯畑を眺めた後に浸かる熱々の名湯は格別の心地よさ。夕食はお部屋食または食事処での旬会席、あるいは種類豊富な和洋中ビュッフェ。上州牛のすき焼きや陶板焼き、群馬名物のお切込み鍋など、土地の豊かなぬくもりが詰まった料理が揃います。",
               roomTip: "湯畑側客室（本館・別館）。窓を開けると立ち上る湯けむりと湯滝の音、冬の夜空に浮かび上がる湯畑の絶景ライトアップを独占できる一番人気のお部屋。",
-              gourmetTip: "「湯畑眺望と味わう上州牛御膳」。上州牛すき焼き鍋、ギンヒカリ（最高級群馬産ニジマス）の薄造り、下仁田蒟蒻田楽、名物おっきりこみ小鍋、草津花豆甘露煮。",
+              gourmetTip: "「湯畑眺望と味わう上州牛御膳」。上州牛すき焼き鍋、ギンヒカリ（極上群馬産ニジマス）の薄造り、下仁田蒟蒻田楽、名物おっきりこみ小鍋、草津花豆甘露煮。",
               highlights: [
                 "湯畑の真正面に建つ草津の象徴＆湯畑を一望する客室と白旗・万代鉱の二大源泉",
                 "夜の湯畑ライトアップを部屋から独占鑑賞＆上州牛すき焼きと群馬の郷土料理",
@@ -174,7 +174,7 @@ export default function WinterGunmaKusatsuOnsenPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験・冬の酸性美肌泉を愉しむ名宿5選",
+        'headline': "【冬の群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験",
         'description': "11月から12月にかけて、毎分3万2300リットル以上という日本一の自然湧出量を誇る東の横綱「草津温泉（くさつおんせん）」は、標高約1200メートルの高原に初雪が舞い降り、温泉街の中心「湯畑（ゆばたけ）」から立ち上る豪快な湯けむりと冬のライトアップが織りなす最も幻想的な季節を迎えます。pH2前後の日本屈指の強酸性泉は、強力な殺菌力と新陳代謝促進効果を持ち、冷えた冬の身体を芯の芯まで熱く温めてくれます。西の河原公園の広大な雪見大露天風呂や熱乃湯の伝統「湯もみと踊り」。夕食には群馬の豊かな大自然が育んだ最高峰の黒毛和牛「上州牛（じょうしゅうぎゅう）」のすき焼きやしゃぶしゃぶ、冬に甘みを極める下仁田葱、名物舞茸料理。名実ともに日本を代表する名湯草津で、至福の冬籠りを叶える厳選名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay/',
@@ -253,6 +253,13 @@ export default function WinterGunmaKusatsuOnsenPage() {
             <span className="block text-emerald-300 text-lg sm:text-2xl mt-3 font-normal">
               名物上州牛すき焼き＆湯もみ体験・冬の酸性美肌泉を愉しむ名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、毎分3万2300リットル以上という日本一の自然湧出量を誇る東の横綱「草津温泉（くさつおんせん）」は、標高約1200メートルの高原に初雪が舞い降り、温泉街の中心「湯畑（ゆばたけ）」から立ち上る豪快な湯けむりと冬のライトアップが織りなす最も幻想的な季節を迎えます。pH2前後の日本屈指の強酸性泉は、強力な殺菌力と新陳代謝促進効果を持ち、冷えた冬の身体を芯の芯まで熱く温めてくれます。西の河原公園の広大な雪見大露天風呂や熱乃湯の伝統「湯もみと踊り」。夕食には群馬の豊かな大自然が育んだ最高峰の黒毛和牛「上州牛（じょうしゅうぎゅう）」のすき焼きやしゃぶしゃぶ、冬に甘みを極める下仁田葱、名物舞茸料理。名実ともに日本を代表する名湯草津で、至福の冬籠りを叶える厳選名宿5選を徹底解説します。
@@ -265,7 +272,7 @@ export default function WinterGunmaKusatsuOnsenPage() {
             </div>
             <div className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-lg backdrop-blur-xs">
               <Utensils className="w-4 h-4 text-emerald-300" />
-              <span>旬の味覚: 最高級上州牛すき焼き・下仁田葱・六合村舞茸・生芋こんにゃく・おっきりこみ</span>
+              <span>旬の味覚: 極上上州牛すき焼き・下仁田葱・六合村舞茸・生芋こんにゃく・おっきりこみ</span>
             </div>
             <div className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-lg backdrop-blur-xs">
               <Sparkles className="w-4 h-4 text-emerald-300" />
@@ -275,7 +282,7 @@ export default function WinterGunmaKusatsuOnsenPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験・冬の酸性美肌泉を愉しむ名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -589,7 +596,17 @@ export default function WinterGunmaKusatsuOnsenPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験・冬の酸性美肌泉を愉しむ名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬・草津温泉の湯畑雪景色と日本一の名湯】名物上州牛すき焼き＆湯もみ体験"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-kusatsu-onsen-yubatake-yukimi-joshugyu-stay" />
 </div>

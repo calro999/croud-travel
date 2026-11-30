@@ -4,15 +4,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】寸又峡・夢の吊橋のエメラルド湖面冬景色と名湯＆美女づくりの湯！秘境寸又峡温泉×ふるさと納税厳選ガイド静岡',
+  title: '寸又峡・夢の吊橋のエメラルド湖面冬景色と名湯＆美女づくりの湯！秘境寸又峡温泉×ふるさと納税',
   description: '11月上旬〜下旬にエメラルドグリーンのチンダル湖と冬の温泉情緒が奇跡のコントラストを描く「静岡・寸又峡 夢の吊橋」。南アルプスの山懐に抱かれた秘湯「寸又峡温泉 湯屋飛龍の宿」「光山荘」「土筆旅館」で肌がとろけるような重曹泉「美女づくりの湯」と南アルプス鹿肉ジビエ・川魚料理を堪能。',
   keywords: ["寸又峡", "夢の吊橋のエメラルド湖面冬の温泉情緒", "2026年末・冬休み対応", "静岡", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-sumatakyo-yumenotsuribashi-autumn-stay/"
   },
   openGraph: {
-    title: '【12/31締切】寸又峡・夢の吊橋のエメラルド湖面冬景色と名湯＆美女づくりの湯！秘境寸又峡温泉×ふるさと納税厳選ガイド静岡',
-    description: '11月上旬〜下旬にエメラルドグリーンのチンダル湖と冬の温泉情緒が奇跡のコントラストを描く「静岡・寸又峡 夢の吊橋」。南アルプスの山懐に抱かれた秘湯「寸又峡温泉 湯屋飛龍の宿」「光山荘」「土筆旅館」で肌がとろけるような重曹泉「美女づくりの湯」と南アルプス鹿肉ジビエ・川魚料理を堪能。ふるさと納税（控除上限内なら自己負担実質2,000円で最大30%寄付額の最大30%分のクーポン）。',
+    title: '寸又峡・夢の吊橋のエメラルド湖面冬景色と名湯＆美女づくりの湯！秘境寸又峡温泉×ふるさと納税',
+    description: '11月上旬〜下旬にエメラルドグリーンのチンダル湖と冬の温泉情緒が奇跡のコントラストを描く「静岡・寸又峡 夢の吊橋」。南アルプスの山懐に抱かれた秘湯「寸又峡温泉 湯屋飛龍の宿」「光山荘」「土筆旅館」で肌がとろけるような重曹泉「美女づくりの湯」と南アルプス鹿肉ジビエ・川魚料理を堪能。ふるさと納税（控除上…',
     url: 'https://croud-travel.pages.dev/furusato-tax-sumatakyo-yumenotsuribashi-autumn-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -95,7 +95,7 @@ export default function FeatureArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「寸又峡温泉 湯屋飛龍の宿」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「寸又峡温泉 湯屋飛龍の宿」へは、東海道線金谷駅より大井川鉄道で千頭駅下車 寸又峡温泉行きバスにて約60分 / 静岡ICより362号線経由約2時間。最寄りの千頭駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「寸又峡温泉 湯屋飛龍の宿」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「寸又峡温泉 湯屋飛龍の宿」は『PH9.1美女づくりの湯 寸又峡の秘境に佇む温泉旅館。「とろっぬる」露天風呂と山菜・川魚料』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「寸又峡温泉 湯屋飛龍の宿」と「寸又峡温泉 光山荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「寸又峡温泉 湯屋飛龍の宿」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「寸又峡温泉 湯屋飛龍の宿」へは、東海道線金谷駅より大井川鉄道で千頭駅下車 寸又峡温泉行きバスにて約60分 / 静岡ICより362号線経由約2時間。最寄りの千頭駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「寸又峡温泉 湯屋飛龍の宿」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「寸又峡温泉 湯屋飛龍の宿」は『【PH9.1美女づくりの湯】寸又峡の秘境に佇む温泉旅館。「とろっぬる」露天風呂と山菜・川魚料理を堪能。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「寸又峡温泉 湯屋飛龍の宿」と「寸又峡温泉 光山荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -103,7 +103,7 @@ export default function FeatureArticlePage() {
       <nav className="max-w-6xl mx-auto px-4 py-4 text-xs md:text-sm text-stone-600 flex items-center gap-2 flex-wrap">
         <Link href="/" className="hover:underline text-stone-500">トップ</Link>
         <span>&gt;</span>
-        <Link href="/autumn-leaves/" className="hover:underline text-stone-500">秋・冬の温泉情緒特集</Link>
+        <Link href="/winter-travel-special/" className="hover:underline text-stone-500">秋・冬の温泉情緒特集</Link>
         <span>&gt;</span>
         <span className="text-stone-800 font-medium">静岡・川根本町 / 寸又峡夢の吊橋冬の温泉情緒＆美女づくりの湯・南アルプス秘境</span>
       </nav>
@@ -116,7 +116,14 @@ export default function FeatureArticlePage() {
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】寸又峡・夢の吊橋のエメラルド湖面冬景色と名湯＆美女づくりの湯！秘境寸又峡温泉×ふるさと納税厳選ガイド静岡</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">寸又峡・夢の吊橋のエメラルド湖面冬景色と名湯＆美女づくりの湯！秘境寸又峡温泉×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-lg text-stone-200 max-w-3xl mx-auto leading-relaxed">
             エメラルドグリーンの湖面に架かる夢の吊橋冬の温泉情緒と、とろとろの肌触りを誇る美女づくりの湯。ふるさと納税の宿泊クーポンを活用すれば控除上限内なら実質自己負担2,000円（最大30%寄付額の最大30%分のクーポン）で憧れの上質宿へ滞在できます。
           </p>
@@ -355,7 +362,7 @@ export default function FeatureArticlePage() {
           </section>
         
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -594,6 +601,16 @@ export default function FeatureArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"寸又峡・夢の吊橋のエメラルド湖面冬の温泉情緒＆美女づくりの湯！秘境寸又峡温泉×ふるさと納税厳選ガイド静岡"} url={"https://croud-travel.pages.dev/furusato-tax-sumatakyo-yumenotsuribashi-autumn-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-sumatakyo-yumenotsuribashi-autumn-stay" />
 </div>

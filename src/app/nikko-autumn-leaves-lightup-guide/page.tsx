@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/nikko-autumn-leaves-lightup-guide/" },
-  title: "日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿",
+  title: "日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ",
   description:
     "2026年秋の日光紅葉狩り完全攻略！いろは坂・明智平・竜頭の滝・湯ノ湖の見頃時期（10月上旬〜11月上旬）、早朝6時通過で大渋滞を回避する裏ワザ、中禅寺湖畔の乳白色硫黄泉旅館まとめ。",
   keywords: ["日光", "いろは坂", "紅葉2026見頃完全マップ", "大渋滞回避の時間帯", "中禅寺湖ライトアップ", "奥日光硫黄泉の宿", "温泉宿"],
   openGraph: {
-    title: "日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿",
+    title: "日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ",
     description: "2026年秋の日光紅葉狩り完全攻略！いろは坂・明智平・竜頭の滝・湯ノ湖の見頃時期（10月上旬〜11月上旬）、早朝6時通過で大渋滞を回避する裏ワザ、中禅寺湖畔の乳白色硫黄泉旅館まとめ。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿",
+    title: "日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ",
     description: "2026年秋の日光紅葉狩り完全攻略！いろは坂・明智平・竜頭の滝・湯ノ湖の見頃時期（10月上旬〜11月上旬）、早朝6時通過で大渋滞を回避する裏ワザ、中禅寺湖畔の乳白色硫黄泉旅館まとめ。",
   }
 };
@@ -176,6 +176,13 @@ export default function NikkoAutumnLeavesGuidePage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight sm:leading-snug mb-6 text-white drop-shadow">「日光・いろは坂 紅葉2026見頃完全マップ」<br className="hidden sm:inline" /> <span className="text-amber-400">大渋滞回避の時間帯</span>・中禅寺湖ライトアップ＆奥日光硫黄泉の宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-lg text-amber-100/90 leading-relaxed max-w-3xl mb-8">
             カエデやモミジ、カラマツが標高1,500mの湯ノ湖から世界遺産・日光東照宮まで約1ヶ月半かけて山を駆け下りる日本屈指の錦秋スペクタクル。
@@ -204,14 +211,14 @@ export default function NikkoAutumnLeavesGuidePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿"} url={"https://croud-travel.pages.dev/nikko-autumn-leaves-lightup-guide/"} />
+        <ShareButtons title={"日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ"} url={"https://croud-travel.pages.dev/nikko-autumn-leaves-lightup-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿エリアでは、「湯西川温泉　ホテル湯西川（伊東園ホテルズ）」（楽天評価★4.03・クチコミ969件、所在地：栃木県日光市湯西川597）をはじめとする宿を拠点にし、最寄り駅（湯西川温泉）やアクセス条件（湯西川温泉駅よりバスにて約20分（ホテル湯西川前下車））に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「リッチモンドホテル宇都宮駅前」は1名あたり¥4,000〜）や駐車場条件（有り　７０台　無料）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         
         {/* キャンペーンバナー */}
@@ -392,10 +399,10 @@ export default function NikkoAutumnLeavesGuidePage() {
                         No Image
                       </div>
                     )}
-                    {hotel.reviewAverage && (
+                    ,{hotel.reviewAverage && (
                       <div className="absolute top-3 right-3 bg-amber-500 text-stone-950 font-black text-xs px-2 py-1 rounded-md shadow flex items-center gap-1">
                         ★ {hotel.reviewAverage.toFixed(1)}
-                        {hotel.reviewCount && (
+                        ,{hotel.reviewCount && (
                           <span className="text-[10px] font-normal text-stone-800">
                             ({hotel.reviewCount}件)
                           </span>
@@ -418,7 +425,7 @@ export default function NikkoAutumnLeavesGuidePage() {
                           <span>{hotel.nearestStation}駅</span>
                         </p>
                       )}
-                      {hotel.access && (
+                      ,{hotel.access && (
                         <p className="">
                           <span>🚗 </span>{hotel.access}
                         </p>
@@ -514,7 +521,7 @@ export default function NikkoAutumnLeavesGuidePage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -539,7 +546,7 @@ export default function NikkoAutumnLeavesGuidePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「愛犬専用温泉付き客室＆露天風呂宿」伊豆・那須・箱根・関西 厳選ガイド</span>
             </a>
-            <a href="/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-dog-friendly-luxury-onsen-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">愛犬とずっと一緒！天然芝ドッグラン＆愛犬同伴温泉リゾート名宿×ふるさと納税厳選ガイド伊豆高原・那須高原・びわ湖長浜</span>
             </a>
@@ -547,7 +554,7 @@ export default function NikkoAutumnLeavesGuidePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">家族の最高の思い出を！星野リゾート「リゾナーレ」×ふるさと納税極上旅ガイド八ヶ岳・熱海・那須で洗練された非日常ステイ</span>
             </a>
-            <a href="/furusato-tax-kinugawa-onsen-valley-luxury-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/theme-baby-family-welcome-onsen-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">鬼怒川温泉をふるさと納税でお得に旅する！空中庭園露天風呂＆渓谷美の特等席！名門老舗リゾート特集｜あさや・鬼怒川金谷ホテル・七重八重</span>
             </a>
@@ -586,7 +593,17 @@ export default function NikkoAutumnLeavesGuidePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ＆奥日光硫黄泉の宿"} url={"https://croud-travel.pages.dev/nikko-autumn-leaves-lightup-guide/"} />
+        <ShareButtons title={"日光・いろは坂 紅葉2026見頃完全マップ：大渋滞回避の時間帯・中禅寺湖ライトアップ"} url={"https://croud-travel.pages.dev/nikko-autumn-leaves-lightup-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="nikko-autumn-leaves-lightup-guide" />
 </div>

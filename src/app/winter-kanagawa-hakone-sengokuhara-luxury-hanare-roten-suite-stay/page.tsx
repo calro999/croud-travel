@@ -11,11 +11,11 @@ import {
 
 export const metadata: Metadata = {
   title: "【全室露天風呂付き極上離れと白濁硫黄泉】2026-2027年11-12月初冬の箱根・仙石原",
-  description: '初冬の静寂に包まれる箱根・仙石原！黄金色に輝くすすき草原のフィナーレと、大涌谷から引湯する濃厚な乳白色の硫黄泉。全室に専用露天風呂を備えた大人の極上離れやスイートルームで、人目を気にせず名湯を独り占め。きめ細やかなサシの相州牛や駿河湾・相模湾の冬の味覚を散りばめた本格懐石料理に舌鼓を打つ、憧れの記念日ラグジュアリーステイ厳選5選。',
+  description: '初冬の静寂に包まれる箱根・仙石原！黄金色に輝くすすき草原のフィナーレと、大涌谷から引湯する濃厚な乳白色の硫黄泉。全室に専用露天風呂を備えた大人の極上離れやスイートルームで、人目を気にせず名湯を独り占め。きめ細やかなサシの相州牛や駿河湾・相模湾の冬の味覚を散りばめた本格懐石料理に舌鼓を打つ、憧れの記念日ラグジュ…',
   keywords: '神奈川県, 仙石原, 高級旅館, 客室露天風呂, 記念日旅行, 11月旅行, 12月旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
     title: "【全室露天風呂付き極上離れと白濁硫黄泉】2026-2027年11-12月初冬の箱根・仙石原",
-    description: '初冬の静寂に包まれる箱根・仙石原！黄金色に輝くすすき草原のフィナーレと、大涌谷から引湯する濃厚な乳白色の硫黄泉。全室に専用露天風呂を備えた大人の極上離れやスイートルームで、人目を気にせず名湯を独り占め。きめ細やかなサシの相州牛や駿河湾・相模湾の冬の味覚を散りばめた本格懐石料理に舌鼓を打つ、憧れの記念日ラグジュアリーステイ厳選5選。',
+    description: '初冬の静寂に包まれる箱根・仙石原！黄金色に輝くすすき草原のフィナーレと、大涌谷から引湯する濃厚な乳白色の硫黄泉。全室に専用露天風呂を備えた大人の極上離れやスイートルームで、人目を気にせず名湯を独り占め。きめ細やかなサシの相州牛や駿河湾・相模湾の冬の味覚を散りばめた本格懐石料理に舌鼓を打つ、憧れの記念日ラグジュ…',
     url: 'https://croud-travel.pages.dev/winter-kanagawa-hakone-sengokuhara-luxury-hanare-roten-suite-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -60,32 +60,7 @@ export default function LuxuryWinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "仙石原の温泉はすべて白濁した硫黄泉なのですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "仙石原エリアには、大涌谷から造成・引湯される乳白色の酸性硫酸塩泉と、自家源泉から湧出する無色透明で肌触りの柔らかな弱アルカリ性単純温泉の2つの系統があります。宿によって引湯している源泉が異なるため、にごり湯を希望される場合は大涌谷引湯のプランや大浴場を備えた宿（金乃竹やきたの風茶寮など）を選ぶのがおすすめです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "客室露天風呂の温泉も源泉掛け流しですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "今回厳選したハイクラス宿の多くは、客室露天風呂にも贅沢に天然温泉を引湯・掛け流し（または温度管理のための適温循環）しています。24時間いつでも好きな温度で入浴できるよう配慮されており、湯守の徹底した温度管理のもとで極上の湯浴みが楽しめます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "11月〜12月の箱根・仙石原へのドライブでスタッドレスタイヤは必要ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "11月中旬まではノーマルタイヤでも走行可能な日が多いですが、11月下旬以降や12月に入ると乙女峠や芦ノ湖周辺で突然の降雪や早朝の路面凍結が発生することがあります。お車で訪れる場合は、11月下旬以降はスタッドレスタイヤの装着、またはチェーンの携行を強く推奨します。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "仙石原の温泉はすべて白濁した硫黄泉なのですか？", "acceptedAnswer": {"@type": "Answer", "text": "仙石原エリアには、大涌谷から造成・引湯される乳白色の酸性硫酸塩泉と、自家源泉から湧出する無色透明で肌触りの柔らかな弱アルカリ性単純温泉の2つの系統があります。宿によって引湯している源泉が異なるため、にごり湯を希望される場合は大涌谷引湯のプランや大浴場を備えた宿（金乃竹やきたの風茶寮など）を選ぶのがおすすめです。"}}, {"@type": "Question", "name": "客室露天風呂の温泉も源泉掛け流しですか？", "acceptedAnswer": {"@type": "Answer", "text": "今回厳選したハイクラス宿の多くは、客室露天風呂にも贅沢に天然温泉を引湯・掛け流し（または温度管理のための適温循環）しています。24時間いつでも好きな温度で入浴できるよう配慮されており、湯守の徹底した温度管理のもとで極上の湯浴みが楽しめます。"}}, {"@type": "Question", "name": "11月〜12月の箱根・仙石原へのドライブでスタッドレスタイヤは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "11月中旬まではノーマルタイヤでも走行可能な日が多いですが、11月下旬以降や12月に入ると乙女峠や芦ノ湖周辺で突然の降雪や早朝の路面凍結が発生することがあります。お車で訪れる場合は、11月下旬以降はスタッドレスタイヤの装着、またはチェーンの携行を強く推奨します。"}}]
             }
           ])
         }}
@@ -111,6 +86,13 @@ export default function LuxuryWinterFeaturePage() {
             <span>2026-2027年 憧れの高級宿・ラグジュアリー特選</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【全室露天風呂付き極上離れと白濁硫黄泉】2026-2027年11-12月初冬の箱根・仙石原！大人の隠れ家高級宿で味わう極上相州牛＆冬懐石・大涌谷にごり湯スイート名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             初冬の静寂に包まれる箱根・仙石原！黄金色に輝くすすき草原のフィナーレと、大涌谷から引湯する濃厚な乳白色の硫黄泉。全室に専用露天風呂を備えた大人の極上離れやスイートルームで、人目を気にせず名湯を独り占め。きめ細やかなサシの相州牛や駿河湾・相模湾の冬の味覚を散りばめた本格懐石料理に舌鼓を打つ、憧れの記念日ラグジュアリーステイ厳選5選。
           </p>
@@ -379,7 +361,7 @@ export default function LuxuryWinterFeaturePage() {
               厳選第4位
             </span>
             <span className="text-xs md:text-sm font-medium text-amber-200">
-              三井財閥の別荘跡地に広がる三千坪の森！全室スイートの最高級リゾート
+              三井財閥の別荘跡地に広がる三千坪の森！全室スイートの極上リゾート
             </span>
             <div className="flex items-center gap-1.5 text-xs bg-slate-800/80 px-2.5 py-1 rounded-md border border-slate-700">
               <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
@@ -574,6 +556,15 @@ export default function LuxuryWinterFeaturePage() {
         <ShareButtons title={"【全室露天風呂付き極上離れと白濁硫黄泉】2026-2027年11-12月初冬の箱根・仙石原"} url={"https://croud-travel.pages.dev/winter-kanagawa-hakone-sengokuhara-luxury-hanare-roten-suite-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

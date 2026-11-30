@@ -58,6 +58,13 @@ export default function Page() {
             日本三大美林・森林セラピー特集
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6 leading-tight">日本三大美林＆天然木アロマ温泉宿×ふるさと納税ガイド ｜ 日本全国・旅宿クラウド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-normal">
             清々しい木の香りに包まれる極上の森林浴ステイ！青森「青森ヒバ」日本一の耐久性と芳香・むつグランドホテル斗南温泉、秋田「秋田スギ」樹齢二百年の巨木と大館曲げわっぱ・大館ぽかぽか温泉ホテル、長野「木曽ヒノキ」伊勢神宮御用達の銘木と木曽路宿場町・きそふくしま温泉おん宿蔦屋。日本三大美林の清冽な癒やしと銘木風呂を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。
           </p>
@@ -82,7 +89,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「むつグランドホテル 斗南温泉」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「むつグランドホテル 斗南温泉」へは、JR大湊線下北駅から車で８分。最寄りの下北駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「むつグランドホテル 斗南温泉」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「むつグランドホテル 斗南温泉」は『Ｗｉ-Ｆｉ利用可 むつ市の東部に位置し、下北を一望できるホテルです。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「むつグランドホテル 斗南温泉」と「大館ぽかぽか温泉ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「むつグランドホテル 斗南温泉」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「むつグランドホテル 斗南温泉」へは、JR大湊線下北駅から車で８分。最寄りの下北駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「むつグランドホテル 斗南温泉」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「むつグランドホテル 斗南温泉」は『Ｗｉ-Ｆｉ利用可 むつ市の東部に位置し、下北を一望できるホテルです。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「むつグランドホテル 斗南温泉」と「大館ぽかぽか温泉ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Lead */}
         <section className="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 backdrop-blur shadow-2xl">
@@ -686,6 +693,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大美林＆天然木アロマ温泉宿×ふるさと納税ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-forests-wood-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-beautiful-forests-wood-stay" />
 </div>

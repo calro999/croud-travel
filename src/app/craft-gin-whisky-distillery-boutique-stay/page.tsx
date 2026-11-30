@@ -7,14 +7,14 @@ import ShareButtons from '@/app/components/ShareButtons';
 
 export const metadata: Metadata = {
   title: '本格BAR＆銘酒ウイスキー・クラフトジン！大人の夜を愉しむオーセンティックホテル5選',
-  description: '2026年最新！希少なジャパニーズウイスキーやクラフトジンのテイスティングができる本格バー併設の温泉ホテル5選。大人の贅沢な夜を満喫。',
+  description: '2026年最新！希少なジャパニーズウイスキーやクラフトジンのテイスティングができる本格バー併設の温泉ホテル5選。大人の贅沢な夜を満喫。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: ["2026年", "本格BAR", "銘酒ウイスキー", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/craft-gin-whisky-distillery-boutique-stay/",
   },
   openGraph: {
     title: '本格BAR＆銘酒ウイスキー・クラフトジン！大人の夜を愉しむオーセンティックホテル5選',
-    description: '2026年最新！希少なジャパニーズウイスキーやクラフトジンのテイスティングができる本格バー併設の温泉ホテル5選。大人の贅沢な夜を満喫。',
+    description: '2026年最新！希少なジャパニーズウイスキーやクラフトジンのテイスティングができる本格バー併設の温泉ホテル5選。大人の贅沢な夜を満喫。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/craft-gin-whisky-distillery-boutique-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -48,24 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "ウイスキーBAR＆銘酒テイスティング宿の旅行でおすすめの予約時期やタイミングは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "人気の日程（連休や週末）は1〜2ヶ月前には満室になることが多いため、早期予約（早割プラン）の利用がおすすめです。また楽天トラベルの「5と0のつく日」キャンペーンを活用すると最大20%オフのクーポンが併用でき、最もお得に予約できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ウイスキーBAR＆銘酒テイスティング宿の宿選びで失敗しないためのポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "宿泊者レビューのお風呂・お食事・接客評価が4.3以上の宿を選ぶと満足度が非常に高くなります。またアクセス手段（送迎バスの有無など）やプランに含まれる特典を事前に確認しておくと安心です。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「下呂温泉 ホテルくさかべアルメリア」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「下呂温泉 ホテルくさかべアルメリア」へは、ＪＲ高山線 下呂駅より車で３分（無料送迎バス有り）/東海環状道富加関ＩＣより７０分又は中央道中津川ＩＣより６０分。最寄りの下呂駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「下呂温泉 ホテルくさかべアルメリア」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「下呂温泉 ホテルくさかべアルメリア」は『下呂市街を一望出来る展望露天風呂！和洋中50種を超えるバイキングや飛騨牛を使用したフルコース会席！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「下呂温泉 ホテルくさかべアルメリア」と「山代温泉 雄山閣」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
   const hotels: any[] = [
@@ -90,7 +73,7 @@ export default function Page() {
     "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F38879%2F38879.html%26f_flg%3DPLAN",
     "hotelMinCharge": 9300,
     "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38879/38879.jpg",
-    "userReview": "接客もサービスも最高、カニと海鮮に大満足!綺麗で接客も過去イチな宿!無料の卓球、おでん、アイスなどのサービスが充実し、夕食のカニ、海鮮食べ放題も絶品でした!家族4人で快適に滞在できました。絶対にま。",
+    "userReview": "接客もサービスも最高、カニと海鮮に大満足!綺麗で接客も過去イチな宿!無料の卓球、おでん、アイスなどのサービスが充実し、夕食のカニ、海鮮食べ放題も絶品でした!家族4人で快適に滞在できました。ぜひま。",
     "reviewAverage": 3.77,
     "reviewCount": 712,
     "address": "石川県加賀市山代温泉東山町16番地の1",
@@ -173,6 +156,13 @@ export default function Page() {
             <span>銘酒ウイスキー×本格BARホテル</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight font-journal-serif leading-tight">「本格BAR＆銘酒ウイスキー・クラフトジン（大人の夜を愉しむオーセンティックホテル5選）」本格BAR＆銘酒ウイスキー・クラフトジン！大人の夜を愉しむオーセンティックホテル5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base leading-relaxed">
             暖炉の火が静かに揺れる重厚なメインバーで、バーテンダーが注ぐ至極のシングルモルトやクラフトカクテル。温泉で心地よく温まったあとに、グラスを傾けながら語らう極上のひととき。お酒を愛する大人のためのハイエンドなオーセンティックステイ。
           </p>
@@ -354,7 +344,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12・1月北海道】知床ウトロ＆網走の冬絶景とオホーツク海鮮・極上知床牛＆冬タラバ・毛ガニ・高級魚めんめ湯煮を堪能する名宿5選</span>
             </a>
-            <a href="/autumn-budget-hokkaido-asahikawa-sounkyo-momiji-ramen-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-hokkaido-asahikawa-station-sounkyo-ramen-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">旭川：日本一早い大雪山紅葉拠点＆旭川ラーメン！2,000円台〜格安ホテル5選</span>
             </a>
@@ -589,6 +579,16 @@ export default function Page() {
         </div>
       </main>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本格BAR＆銘酒ウイスキー・クラフトジンの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="craft-gin-whisky-distillery-boutique-stay" />
 </div>
   );

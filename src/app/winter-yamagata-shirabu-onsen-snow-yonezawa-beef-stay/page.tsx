@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝・最高峰A5米沢牛すき焼きを堪能する名宿5選',
-  description: '11月中旬から深い雪に包まれる山形県米沢市の秘境・西吾妻山山麓に位置する白布温泉（しらぶおんせん）と新高湯温泉。',
+  title: '【冬の山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝',
+  description: '11月中旬から深い雪に包まれる山形県米沢市の秘境・西吾妻山山麓に位置する白布温泉（しらぶおんせん）と新高湯温泉。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '白布温泉 宿泊, 新高湯温泉 旅館, 白布温泉 東屋, 白布温泉 中屋別館 不動閣, 湯滝の宿 西屋, 吾妻屋旅館, 小野川温泉 吾妻荘, 米沢牛 すき焼き, 打たせ湯, 湯滝, 11月 12月 山形温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-shirabu-onsen-snow-yonezawa-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝・最高峰A5米沢牛すき焼きを堪能する名宿5選',
-    description: '11月中旬から深い雪に包まれる山形県米沢市の秘境・西吾妻山山麓に位置する白布温泉（しらぶおんせん）と新高湯温泉。',
+    title: '【冬の山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝',
+    description: '11月中旬から深い雪に包まれる山形県米沢市の秘境・西吾妻山山麓に位置する白布温泉（しらぶおんせん）と新高湯温泉。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-shirabu-onsen-snow-yonezawa-beef-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -53,7 +53,7 @@ export default function YamagataShirabuYonezawaPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝・最高峰A5米沢牛すき焼きを堪能する名宿5選",
+        "headline": "【冬の山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝",
         "description": "11月中旬から深い雪に包まれる山形県米沢市の秘境・西吾妻山山麓に位置する白布温泉（しらぶおんせん）と新高湯温泉。標高900〜1126mの高地に湧く名湯は、白馬の傷を癒やした伝説に由来し、開湯700年の歴史を誇る米沢八湯屈指の古湯です。頭上から豪快に滝のように注がれる名物「湯滝（打たせ湯）」や、茅葺き屋根の重厚な湯宿、大樽川渓谷を見下ろす雪見露天風呂など、東北の厳しい冬ならではの情趣に満ちています。夕食には、日本三大和牛の頂点に君臨する「米沢牛」のA5ランク特選すき焼きや陶板ステーキ、山形名物の温かい芋煮汁、伝統野菜や地酒「東光」など、寒風で冷えた身体を芯から解きほぐす至極の郷土美食が並びます。初冬の白銀の山峡で本物の秘湯と美食に浸る厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-25T18:00:00+09:00",
         "dateModified": "2026-10-25T18:00:00+09:00",
@@ -144,53 +144,7 @@ export default function YamagataShirabuYonezawaPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の白布温泉・新高湯温泉の積雪状況と道路の通行規制（西吾妻スカイバレー）は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "白布温泉（標高約900m）および新高湯温泉（標高1126m）は東北屈指の豪雪地帯に位置し、例年11月上旬〜中旬に初雪が降り、11月下旬以降は本格的な積雪路面となります。なお、白布温泉から福島県の裏磐梯へ抜ける観光道路「西吾妻スカイバレー」は、例年11月上旬から翌年4月下旬まで冬季全面通行止めとなります。米沢市街地から白布温泉までの県道2号線は定期的に除雪が行われますが、坂道やカーブが多いため、11月上旬以降は全車必ず高性能スタッドレスタイヤ（できれば4WD車）を装着してください。新高湯温泉は冬期、宿の送迎車（雪上対応車）による送迎となる場合があるため、予約時に必ず確認しましょう。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "白布温泉の名物「湯滝（打たせ湯）」の特徴と入浴時の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "白布温泉の象徴である湯滝は、高い位置に設置された樋から滝のように大量の源泉が勢いよく湯船に落下する構造です。落差による水圧と高い湯温（約55〜60℃の源泉を自然冷却）により、肩や腰のコリを強力にほぐすマッサージ効果があります。入浴時は急に頭からかぶらず、まずは手足のかけ湯で温度に慣れた後、肩や背中に少しずつ当てるようにしてください。勢いが強いため、長時間の直撃は避け、5〜10分程度を目安に利用するのがコツです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "米沢牛を最高に美味しく味わうための宿の料理プランの選び方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日本三大和牛の一つである「米沢牛」は、寒暖差の大きい置賜盆地で長期肥育されるため、融点の低い上質な脂ときめ細やかなサシが特長です。王道は甘辛い秘伝割下で肉の旨味を凝縮させる「すき焼き」、肉本来の芳醇な香りとジューシーさを堪能できる「陶板ステーキ」、さっぱりと上質な脂の甘みを楽しめる「しゃぶしゃぶ」です。各宿では「すき焼きプラン」「ステーキ食べ比べプラン」などが用意されているため、好みの調理法に合わせてプランを選択してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "米沢駅からの路線バスや送迎サービスの運行状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR山形新幹線「米沢駅」西口から、山交バス「白布温泉行き」が1日数本運行されており、約45〜50分で白布温泉街（東屋前、湯元白布温泉など）に直通します。新幹線を利用すれば東京駅から米沢駅まで約2時間10分のため、首都圏からも非常にアクセスしやすい秘湯です。新高湯温泉吾妻屋旅館へ宿泊する場合は、白布温泉バス停から宿の専用送迎車（事前予約制）に乗り換えて山道を登ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の白布温泉周辺で楽しめる見どころや立ち寄りスポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "米沢市街地には上杉謙信公を祀る名刹「上杉神社」や「上杉家廟所」があり、初冬の静寂の中で歴史散策が楽しめます。また、米沢藩主・上杉鷹山公ゆかりの伝統織物「米沢織」の体験施設や、創業数百年の老舗酒蔵「東光の酒蔵（小嶋総本店）」の酒蔵見学も冬の人気コースです。さらに、12月に入ると天元台高原スキー場がオープンし、本州屈指のパウダースノーと樹氷原をロープウェイで楽しむことができます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -267,7 +221,7 @@ export default function YamagataShirabuYonezawaPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F78083%2F78083.html",
               story: "白布温泉において唯一、江戸時代の面影を伝える茅葺き屋根の母屋を有する奇跡の湯宿「白布温泉 湯滝の宿 西屋」。重厚な茅葺き屋根と太い梁が支える木造建築は、国の登録有形文化財にも匹敵する風情を誇り、訪れる旅人を一瞬にして江戸時代の街道へとタイムスリップさせます。自慢の「本風呂」は、石造りの浴槽に天井近くから3本の太い樋を通って豪快に注がれる源泉100%の湯滝。打たせ湯の心地よい刺激と、湯気に霞む木造湯屋の陰影が深い旅情を醸し出します。初冬の茅葺き屋根に雪が静かに降り積もる情景は、まさに日本の原風景。夕食は囲炉裏端の情緒を感じさせる個室食事処で供される米沢牛の炭火すき焼き会席。最高品質の米沢牛を特製の南部鉄鍋で焼き絡め、山形伝統の冷汁や自家製味噌漬けとともに味わうひとときは、冬の山形旅の最高のクライマックスとなります。",
               roomTip: "茅葺き母屋の歴史を感じる純和風客室。太い柱と畳の香りに包まれ、窓外のしんしんと降る雪を眺めながら静謐な湯治時間を楽しめます。",
-              gourmetTip: "「最高級米沢牛すき焼き＆西屋伝承会席」。脂の甘み際立つ米沢牛リブロースすき焼き、山形郷土料理「冷汁」、雪室熟成野菜の小鉢。",
+              gourmetTip: "「極上米沢牛すき焼き＆西屋伝承会席」。脂の甘み際立つ米沢牛リブロースすき焼き、山形郷土料理「冷汁」、雪室熟成野菜の小鉢。",
               highlights: [
                 "唯一現存する江戸の茅葺き屋根母屋＆3本の湯滝が注ぐ歴史的木造本風呂",
                 "源泉100%完全自噴掛け流し＆南部鉄鍋で甘辛く煮絡める米沢牛すき焼き",
@@ -339,6 +293,13 @@ export default function YamagataShirabuYonezawaPage() {
             11月・12月 山形の冬温泉特集 ｜ 白布温泉＆新高湯温泉（米沢）
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">西吾妻山の豪雪秘湯と開湯700年名物「湯滝」<br /> 最高峰A5米沢牛すき焼きを堪能する名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             毎分1500Lの豪快な打たせ湯と茅葺き屋根の歴史宿、雲上の絶景露天。米沢藩主上杉家ゆかりの奥座敷で味わう至高の肉会席。
           </p>
@@ -350,7 +311,7 @@ export default function YamagataShirabuYonezawaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝・最高峰A5米沢牛すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-shirabu-onsen-snow-yonezawa-beef-stay/"} />
+        <ShareButtons title={"【冬の山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝"} url={"https://croud-travel.pages.dev/winter-yamagata-shirabu-onsen-snow-yonezawa-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -641,7 +602,7 @@ export default function YamagataShirabuYonezawaPage() {
             </Link>
 
             <Link 
-              href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="group p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition duration-200 space-y-2"
             >
               <span className="text-[10px] font-bold text-amber-300 bg-amber-400/20 px-2 py-0.5 rounded-full inline-block">山形・蔵王温泉</span>
@@ -652,7 +613,17 @@ export default function YamagataShirabuYonezawaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝・最高峰A5米沢牛すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-shirabu-onsen-snow-yonezawa-beef-stay/"} />
+        <ShareButtons title={"【冬の山形・白布温泉＆新高湯温泉】西吾妻山の豪雪秘湯と開湯700年の名物湯滝"} url={"https://croud-travel.pages.dev/winter-yamagata-shirabu-onsen-snow-yonezawa-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-shirabu-onsen-snow-yonezawa-beef-stay" />
 </div>

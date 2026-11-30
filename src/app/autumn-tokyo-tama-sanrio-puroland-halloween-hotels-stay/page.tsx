@@ -133,6 +133,13 @@ export default function FeaturePage() {
             秋の屋内型テーマパーク・ハロウィン特集
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">「2026年秋！サンリオピューロランド・ハロウィン」<br className="hidden sm:inline" />屋内型テーマパークと多摩・立川・府中人気ホテル5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             雨の日でも秋の肌寒い日でも快適！全館屋内型のサンリオピューロランドで楽しむキュートでちょっぴりダークなハロウィンイベント。京王線・多摩モノレール沿線のアクセス抜群なホテルを厳選紹介。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "サンリオピューロランドのハロウィンイベントの魅力や開催期間は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "例年9月上旬から11月上旬にかけて開催されます。ハローキティやクロミ、シナモロールなど人気キャラクターたちがハロウィン限定コスチュームで登場するパレードやイルミネーションショー、秋限定の可愛い黒＆紫を基調としたフード・スイーツが楽しめます。全館屋内型のため天候に左右されないのが最大のメリットです。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ピューロランドへ遊びに行く際のおすすめ宿泊エリアはどこですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "多摩センター駅へ電車1本でアクセスできる「京王線沿線（府中駅周辺など）」や、「多摩都市モノレール沿線（立川駅周辺）」が非常に便利です。また、京王プラザホテル八王子には公式サンリオキャラクタールーム（ハローキティ・クロミ等）があり、ファンやお子様連れに絶大な人気を誇ります。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "来場前の注意点や入場予約（来場予約）は必要ですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "サンリオピューロランドへの入場にはパスポートチケットのほか、公式アプリやWEBでの「来場予約（入場整理券）」が事前に必要となる場合があります。土日祝日やハロウィン時期は予約枠が埋まりやすいため、ホテル予約と合わせてお早めの来場予約が推奨されます。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. サンリオピューロランドのハロウィンイベントの魅力や開催期間は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 例年9月上旬から11月上旬にかけて開催されます。ハローキティやクロミ、シナモロールなど人気キャラクターたちがハロウィン限定コスチュームで登場するパレードやイルミネーションショー、秋限定の可愛い黒＆紫を基調としたフード・スイーツが楽しめます。全館屋内型のため天候に左右されないのが最大のメリットです。"}}, {"@type": "Question", "name": "Q. ピューロランドへ遊びに行く際のおすすめ宿泊エリアはどこですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 多摩センター駅へ電車1本でアクセスできる「京王線沿線（府中駅周辺など）」や、「多摩都市モノレール沿線（立川駅周辺）」が非常に便利です。また、京王プラザホテル八王子には公式サンリオキャラクタールーム（ハローキティ・クロミ等）があり、ファンやお子様連れに絶大な人気を誇ります。"}}, {"@type": "Question", "name": "Q. 来場前の注意点や入場予約（来場予約）は必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. サンリオピューロランドへの入場にはパスポートチケットのほか、公式アプリやWEBでの「来場予約（入場整理券）」が事前に必要となる場合があります。土日祝日やハロウィン時期は予約枠が埋まりやすいため、ホテル予約と合わせてお早めの来場予約が推奨されます。"}}]
           }) }}
         />
         <script
@@ -382,7 +364,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"2026年秋！サンリオピューロランド・ハロウィン：屋内型テーマパークと多摩・立川・府中人気ホテル5選"} url={"https://croud-travel.pages.dev/autumn-tokyo-tama-sanrio-puroland-halloween-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 2026年秋の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

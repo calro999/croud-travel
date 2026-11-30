@@ -15,13 +15,13 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林！最高峰宮崎牛名宿5選",
+  title: "霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林",
   description: "標高1,200mの白銀世界が広がるえびの高原の樹氷と白鳥神社新春初詣！西郷どんが愛した名湯「白鳥温泉」の展望露天と天然蒸し風呂、日本一の栄冠に輝く最高峰「宮崎牛」極上すき焼きに心満たされる南国宮崎の冬名宿5選。",
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-miyazaki-ebino-plateau-shiratori-onsen-miyazakigyu-stay/",
   },
   openGraph: {
-    title: "霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林！最高峰宮崎牛名宿5選",
+    title: "霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林",
     description: "標高1,200mの白銀世界が広がるえびの高原の樹氷と白鳥神社新春初詣！西郷どんが愛した名湯「白鳥温泉」の展望露天と天然蒸し風呂、日本一の栄冠に輝く最高峰「宮崎牛」極上すき焼きに心満たされる南国宮崎の冬名宿5選。",
     url: "https://croud-travel.pages.dev/winter-miyazaki-ebino-plateau-shiratori-onsen-miyazakigyu-stay/",
     siteName: "日本全国・旅宿クラウド",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林！最高峰宮崎牛名宿5選",
+    title: "霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林",
     description: "標高1,200mの白銀世界が広がるえびの高原の樹氷と白鳥神社新春初詣！西郷どんが愛した名湯「白鳥温泉」の展望露天と天然蒸し風呂、日本一の栄冠に輝く最高峰「宮崎牛」極上すき焼きに心満たされる南国宮崎の冬名宿5選。",
     images: ["https://img.travel.rakuten.co.jp/share/HOTEL/142559/142559.jpg"],
   },
@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「霧島連山樹氷と西郷隆盛癒やしの白鳥温泉」2026-2027年冬の宮崎・えびの＆小林！最高峰宮崎牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>南国宮崎のイメージを覆す、標高約1,200mの白銀世界が広がる霧島連山の北部「えびの高原」。日本初の国立公園に指定されたこの大自然は、11月から1月の冬期を迎えると、名峰・韓国岳（からくにだけ）や白鳥山を取り囲む木々が真っ白な霧氷（樹氷）で覆われ、どこまでも澄み渡る群青の空との圧倒的なコントラストを現出します。日本最南端の屋外アイススケート場としても知られ、冬ならではのアクティビティと絶景を楽しむ人々を魅了。そして高原の山懐に湧くのが、明治の英傑・西郷隆盛が逗留して心身の傷を癒やしたと伝わる名湯「白鳥温泉（上湯・下湯）」。</p>
@@ -166,7 +173,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林！最高峰宮崎牛名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-ebino-plateau-shiratori-onsen-miyazakigyu-stay/"} />
+        <ShareButtons title={"霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林"} url={"https://croud-travel.pages.dev/winter-miyazaki-ebino-plateau-shiratori-onsen-miyazakigyu-stay/"} />
       </div>
 
         {/* なぜこの冬訪れるべきか */}
@@ -203,7 +210,7 @@ export default function FeaturePage() {
         </section>
 
         {/* 現地アクセス・服装ガイド */}
-        {/* 宿一覧セクション */}
+        ,{/* 宿一覧セクション */}
         <section className="max-w-4xl mx-auto px-4 space-y-8 mb-12">
           <div className="text-center space-y-2">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-900">えびの高原・生駒高原・小林 厳選の温泉＆名宿5選</h2>
@@ -242,7 +249,7 @@ export default function FeaturePage() {
                       <p>夕食には、厳しい基準をクリアした最高峰「宮崎牛」をメインに据えた贅沢な会席料理が並び、きめ細やかなサシが舌の上でとろけるような感動の味わいを提供。洗練されたおもてなしと上質な空間が、特別な冬の旅を鮮やかに彩ります。</p>
                     </div>
                     <ul className="text-xs sm:text-sm text-stone-700 space-y-2 pt-2 border-t border-stone-100">
-                      <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>全離れ・全客室に贅沢な自家源泉掛け流し露天風呂を完備</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>宮崎牛の最高級部位を堪能するすき焼きや溶岩焼きの極上会席</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>京町温泉のまろやかで肌に優しい弱アルカリ性美肌泉</span></li>
+                      <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>全離れ・全客室に贅沢な自家源泉掛け流し露天風呂を完備</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>宮崎牛の極上部位を堪能するすき焼きや溶岩焼きの極上会席</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>京町温泉のまろやかで肌に優しい弱アルカリ性美肌泉</span></li>
                     </ul>
                     
                   </div>
@@ -591,7 +598,7 @@ export default function FeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林！最高峰宮崎牛名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-ebino-plateau-shiratori-onsen-miyazakigyu-stay/"} />
+        <ShareButtons title={"霧島連山樹氷と西郷隆盛癒やしの白鳥温泉：2026-2027年冬の宮崎・えびの＆小林"} url={"https://croud-travel.pages.dev/winter-miyazaki-ebino-plateau-shiratori-onsen-miyazakigyu-stay/"} />
       </div>
       </main>
     </>

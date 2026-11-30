@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/iwate-hanamaki-solo-retreat-onsen-stay/" },
-  title: '岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿',
+  title: '岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席',
   description: '宮沢賢治生誕の地・花巻！数寄屋造りの贅ととろとろのアルカリ性単純温泉が評判の最高峰「佳松園」、バラ園隣接で渓流沿いの露天風呂が心地よい「ホテル花巻」、広大な大浴場と充実の館内施設を誇る「ホテル千秋閣」を楽天API最新データに基づき徹底比較。',
   keywords: '花巻温泉 一人旅 宿,花巻 ホテル 一人 温泉,佳松園 花巻,ホテル花巻,ホテル千秋閣,花巻 宮沢賢治 ひとり旅',
   openGraph: {
-    title: '岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿',
+    title: '岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席',
     description: '宮沢賢治生誕の地・花巻！数寄屋造りの贅ととろとろのアルカリ性単純温泉が評判の最高峰「佳松園」、バラ園隣接で渓流沿いの露天風呂が心地よい「ホテル花巻」、広大な大浴場と充実の館内施設を誇る「ホテル千秋閣」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/iwate-hanamaki-solo-retreat-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿',
+    headline: '岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席',
     description: '宮沢賢治生誕の地・花巻！数寄屋造りの贅ととろとろのアルカリ性単純温泉が評判の最高峰「佳松園」、バラ園隣接で渓流沿いの露天風呂が心地よい「ホテル花巻」、広大な大浴場と充実の館内施設を誇る「ホテル千秋閣」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             岩手・花巻温泉ひとり旅＆宮沢賢治イーハトーブおこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり」台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -88,12 +95,12 @@ export default function ArticlePage() {
               岩手県中部に位置し、東北屈指の規模を誇る名湯・花巻温泉郷。美しく整備された赤松林の中に佇む温泉街には、pH9.0を誇る肌ざわり滑らかな美肌の湯がこんこんと湧き、連絡通路でつながる3館の多彩な大浴場を巡る湯めぐりも楽しめます。
             </p>
             <p>
-              皇室やVIPも逗留する最高級の純和風旅館から、一人旅でも気兼ねなくバイキングと温泉を満喫できるリゾートホテルまで、宿泊施設データより直接取得した最新データをもとに厳選紹介します。
+              皇室やVIPも逗留する極上の純和風旅館から、一人旅でも気兼ねなくバイキングと温泉を満喫できるリゾートホテルまで、宿泊施設データより直接取得した最新データをもとに厳選紹介します。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿"} url={"https://croud-travel.pages.dev/iwate-hanamaki-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席"} url={"https://croud-travel.pages.dev/iwate-hanamaki-solo-retreat-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -360,7 +367,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -422,9 +429,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -546,7 +553,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席！イーハトーブの森でととのう厳選3宿"} url={"https://croud-travel.pages.dev/iwate-hanamaki-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"岩手花巻温泉ひとり旅・宮沢賢治イーハトーブおこもり：台川渓谷美・pH9.0美肌の湯・前沢牛会席"} url={"https://croud-travel.pages.dev/iwate-hanamaki-solo-retreat-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="iwate-hanamaki-solo-retreat-onsen-stay" />
 </div>

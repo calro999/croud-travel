@@ -68,46 +68,8 @@ export default function GeroWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-gifu-gero-onsen-fireworks-hida-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-gifu-gero-onsen-fireworks-hida-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "下呂温泉の「冬花火ミュージカル」の開催時期と鑑賞スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "下呂温泉花火ミュージカル冬公演は、例年12月の毎週土曜日（および年末特別公演）に開催されます。午後8時頃から約15分間、最新の音楽とレーザー光線に合わせて飛騨川の河川敷から色鮮やかな花火が打ち上げられます。下呂大橋周辺の川沿い歩道から間近に観覧できるほか、高台に位置する宿や飛騨川沿いの客室・展望露天風呂からも混雑を避けて優雅に楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "下呂温泉の泉質と美肌効果について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "下呂温泉の泉質はアルカリ性単純温泉（pH9.18〜9.3）で、無色透明でほのかな温泉香があります。古い角質を落として肌をなめらかに整えるクレンジング効果があり、「天然の石鹸水」「美肌の湯」として草津・有馬と並ぶ日本三名泉に数えられています。入浴後は肌が吸い付くようにしっとりとし、体の芯まで温まります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の下呂温泉で味わうべき名物料理は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の飛騨路を代表する味覚は、なんといっても全国屈指のブランド和牛「飛騨牛」です。朴葉（ほおば）の上に甘辛い特製味噌と飛騨牛、ネギやキノコを乗せて焼く「朴葉味噌焼き」やすき焼き、ステーキが王道。さらに清流で育った岩魚や鮎の塩焼き、飛騨の郷土料理「鶏ちゃん（けいちゃん）」、寒造りの地酒「天領」も絶品です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名古屋や関西からの冬のアクセスと雪の影響は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "名古屋駅からJR特急「ひだ」を利用すれば直通約1時間40分で下呂駅に到着します。車の場合、11月下旬〜12月は下呂市街地の平地では頻繁な積雪は少ないものの、峠道や早朝・夜間の路面凍結があるためスタッドレスタイヤの装着が推奨されます。降雪予報が出ている場合は電車利用が確実で安心です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-gifu-gero-onsen-fireworks-hida-beef-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function GeroWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月下呂温泉の冬花火ミュージカル】<br className="hidden sm:inline" />
             日本三名泉の美肌湯ととろける飛騨牛会席宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             凛とした冬空に音楽とともに舞い上がる色鮮やかな大輪の華。日本三名泉の誉れ高きpH9のとろとろ美肌湯に身を委ね、香ばしい朴葉味噌とA5飛騨牛の旨味に酔いしれる至福の冬宵へ。
           </p>
@@ -804,6 +773,16 @@ export default function GeroWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月下呂温泉の冬花火ミュージカル】日本三名泉の美肌湯ととろける飛騨牛会席宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-gero-onsen-fireworks-hida-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gifu-gero-onsen-fireworks-hida-beef-stay" />
 </div>

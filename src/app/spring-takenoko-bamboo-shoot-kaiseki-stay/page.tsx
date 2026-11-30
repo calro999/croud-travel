@@ -7,11 +7,11 @@ import { Star, MapPin, Sparkles, CheckCircle2, ChevronRight, Award, ExternalLink
 
 export const metadata: Metadata = {
   title: '春の味覚・朝採り筍！掘りたてタケノコ会席＆幻想的な竹林露天の風情宿5選',
-  description: '2026年最新！春限定の朝掘り新鮮タケノコ会席！焼き筍・筍ご飯・若竹煮と、ライトアップされた竹林を望む幻想露天風呂が自慢の名湯宿5選。',
+  description: '2026年最新！春限定の朝掘り新鮮タケノコ会席！焼き筍・筍ご飯・若竹煮と、ライトアップされた竹林を望む幻想露天風呂が自慢の名湯宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: ["2026年", "春の味覚", "朝採り筍！掘りたてタケノコ会席", "幻想的な竹林露天の風情宿5選", "日本全国", "旅宿クラウド", "温泉宿"],
   openGraph: {
     title: '春の味覚・朝採り筍！掘りたてタケノコ会席＆幻想的な竹林露天の風情宿5選',
-    description: '2026年最新！春限定の朝掘り新鮮タケノコ会席！焼き筍・筍ご飯・若竹煮と、ライトアップされた竹林を望む幻想露天風呂が自慢の名湯宿5選。',
+    description: '2026年最新！春限定の朝掘り新鮮タケノコ会席！焼き筍・筍ご飯・若竹煮と、ライトアップされた竹林を望む幻想露天風呂が自慢の名湯宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/spring-takenoko-bamboo-shoot-kaiseki-stay/',
   },
@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 朝採り筍会席×幻想竹林露天
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「春の味覚・朝採り筍（掘りたてタケノコ会席＆幻想的な竹林露天の風情宿5選）」春の味覚・朝採り筍！掘りたてタケノコ会席＆幻想的な竹林露天の風情宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             えぐみがなく甘み際立つ、朝掘りたての新鮮な筍（タケノコ）。炭火で香ばしく焼き上げる焼き筍や、風味豊かな筍ご飯、若竹煮など春の恵みを尽くした会席料理。風に揺れる竹の葉音とライトアップされた竹林露天風呂で過ごす風流な春の夜。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「竹林庭瑞穂 旅籠きこり」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「竹林庭瑞穂 旅籠きこり」へは、ＪＲ中央線・石和温泉駅→タクシーにて５分（徒歩１０分）／中央自動車道・一宮御坂ＩＣ→Ｒ２０経由で５分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「竹林庭瑞穂 旅籠きこり」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「竹林庭瑞穂 旅籠きこり」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「竹林庭瑞穂 旅籠きこり」と「猪ノ田温泉 絹の湯 久惠屋旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「竹林庭瑞穂 旅籠きこり」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「竹林庭瑞穂 旅籠きこり」へは、ＪＲ中央線・石和温泉駅→タクシーにて５分（徒歩１０分）／中央自動車道・一宮御坂ＩＣ→Ｒ２０経由で５分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「竹林庭瑞穂 旅籠きこり」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「竹林庭瑞穂 旅籠きこり」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「竹林庭瑞穂 旅籠きこり」と「猪ノ田温泉 絹の湯 久惠屋旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -635,7 +642,7 @@ export default function FeatureDetailPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月会津東山温泉の初雪と武家文化】 雪化粧の湯川渓谷露天と会津地鶏・極上馬刺し会席の宿5選</span>
             </a>
-            <a href="/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/176762/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】 萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選</span>
             </a>
@@ -869,6 +876,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"春の味覚・朝採り筍！掘りたてタケノコ会席＆幻想的な竹林露天の風情宿5選"} url={"https://croud-travel.pages.dev/spring-takenoko-bamboo-shoot-kaiseki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 春の味覚・朝採り筍の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="spring-takenoko-bamboo-shoot-kaiseki-stay" />
 </div>

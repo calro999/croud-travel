@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】札幌の奥座敷・定山渓温泉の白銀渓谷雪見風呂と名湯！豊平峡＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道',
+  title: '札幌の奥座敷・定山渓温泉の白銀渓谷雪見風呂と名湯！豊平峡＆二見吊橋と名湯宿×ふるさと納税',
   description: '10月上旬〜10月下旬に見頃を迎える北海道屈指の冬の観光名所「定山渓温泉」と「豊平峡ダム」。二見吊橋から望む渓谷美と定山渓ネイチャールミナリエ、名宿「ぬくもりの宿 ふる川」「章月グランドホテル」「翠蝶館」で道産ブランド牛や秋鮭・いくらを堪能。楽天ふるさと納税で実質2,000円で泊まる極上の秋旅ガイド。',
   keywords: ["札幌の奥座敷", "二見吊橋と名湯宿×ふるさと納税", "2026年末・冬休み対応", "北海道", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】札幌の奥座敷・定山渓温泉の白銀渓谷雪見風呂と名湯！豊平峡＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道',
+    title: '札幌の奥座敷・定山渓温泉の白銀渓谷雪見風呂と名湯！豊平峡＆二見吊橋と名湯宿×ふるさと納税',
     description: '10月上旬〜10月下旬に見頃を迎える北海道屈指の冬の観光名所「定山渓温泉」と「豊平峡ダム」。二見吊橋から望む渓谷美と定山渓ネイチャールミナリエ、名宿「ぬくもりの宿 ふる川」「章月グランドホテル」「翠蝶館」で道産ブランド牛や秋鮭・いくらを堪能。楽天ふるさと納税で実質2,000円で泊まる極上の秋旅ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-jozankei-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -47,7 +47,7 @@ export default function FeatureArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「定山渓温泉 ぬくもりの宿 ふる川」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「定山渓温泉 ぬくもりの宿 ふる川」へは、じょうてつバス定山渓線定山渓湯の町下車すぐ。最寄りの真駒内駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「定山渓温泉 ぬくもりの宿 ふる川」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「定山渓温泉 ぬくもりの宿 ふる川」は『道内では珍しい民芸調の宿屋、館内には囲炉裏があり、田舎情緒たっぷり。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「定山渓温泉 ぬくもりの宿 ふる川」と「定山渓温泉 章月グランドホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「定山渓温泉 ぬくもりの宿 ふる川」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「定山渓温泉 ぬくもりの宿 ふる川」へは、じょうてつバス定山渓線定山渓湯の町下車すぐ。最寄りの真駒内駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「定山渓温泉 ぬくもりの宿 ふる川」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「定山渓温泉 ぬくもりの宿 ふる川」は『道内では珍しい民芸調の宿屋、館内には囲炉裏があり、田舎情緒たっぷり。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「定山渓温泉 ぬくもりの宿 ふる川」と「定山渓温泉 章月グランドホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -67,7 +67,14 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               北海道・定山渓温泉 錦秋冬の温泉情緒散策特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】札幌の奥座敷・定山渓温泉の白銀渓谷雪見風呂と名湯！豊平峡＆二見吊橋と名湯宿×ふるさと納税厳選ガイド北海道</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">札幌の奥座敷・定山渓温泉の白銀渓谷雪見風呂と名湯！豊平峡＆二見吊橋と名湯宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月上旬〜10月下旬に見頃を迎える北海道屈指の冬の観光名所「定山渓温泉」と「豊平峡ダム」。二見吊橋から望む渓谷美と定山渓ネイチャールミナリエ、名宿「ぬくもりの宿 ふる川」「章月グランドホテル」「翠蝶館」で道産ブランド牛や秋鮭・いくらを堪能。楽天ふるさと納税で実質2,000円で泊まる極上の秋旅ガイド。
             </p>
@@ -525,7 +532,7 @@ export default function FeatureArticlePage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -578,6 +585,16 @@ export default function FeatureArticlePage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-jozankei-autumn-leaves-stay" />
 </div>
         </section>

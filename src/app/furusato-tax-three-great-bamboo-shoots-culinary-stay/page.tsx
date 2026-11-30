@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税厳選ガイド京都乙訓・鹿児島さつま・福岡合馬',
+  title: '日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税',
   description: '春のわずか数週間だけ味わえる大地の極上スイーツ「日本三大筍の産地」（京都・向日長岡京乙訓の塚原白子筍、鹿児島・さつま町の早生筍、福岡・北九州小倉南の合馬筍）。粘土質の赤土が育む、えぐみがなく梨のように甘い朝掘り筍のフルコース。竹林の静寂と名湯温泉リゾート。',
   keywords: ["日本三大筍の里", "2026年最新", "京都乙訓", "鹿児島さつま", "福岡合馬", "温泉宿", "宿泊予約"],
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-bamboo-shoots-culinary-stay/' },
   openGraph: {
-    title: '日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税厳選ガイド京都乙訓・鹿児島さつま・福岡合馬',
-    description: '春のわずか数週間だけ味わえる大地の極上スイーツ「日本三大筍の産地」（京都・向日長岡京乙訓の塚原白子筍、鹿児島・さつま町の早生筍、福岡・北九州小倉南の合馬筍）。粘土質の赤土が育む、えぐみがなく梨のように甘い朝掘り筍のフルコース。竹林の静寂と名湯温泉リゾート。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ春の美食ステイ完全ガイド。',
+    title: '日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税',
+    description: '春のわずか数週間だけ味わえる大地の極上スイーツ「日本三大筍の産地」（京都・向日長岡京乙訓の塚原白子筍、鹿児島・さつま町の早生筍、福岡・北九州小倉南の合馬筍）。粘土質の赤土が育む、えぐみがなく梨のように甘い朝掘り筍のフルコース。竹林の静寂と名湯温泉リゾート。楽天ふるさと納税トラベルクーポンで実質2,0…',
     url: baseUrl + '/furusato-tax-three-great-bamboo-shoots-culinary-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoRound66ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」へは、最寄駅（ＪＲ桂川、阪急洛西口）から無料送迎バス有。最寄りの桂駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」は『ご宿泊者は24時間万葉の湯入り放題！.心ゆくまで温泉を満喫下さい。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」と「宮之城温泉 手塚ｒｙｏｋａｎ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」へは、最寄駅（ＪＲ桂川、阪急洛西口）から無料送迎バス有。最寄りの桂駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」は『ご宿泊者は24時間万葉の湯入り放題！.心ゆくまで温泉を満喫下さい。 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」と「宮之城温泉 手塚ｒｙｏｋａｎ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound66ArticlePage() {
             日本三大筍・春の白子筍美食と竹林リトリート特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             まだ太陽が昇りきらない早朝、朝霧が立ち込める静寂の竹林。わずかに土が盛り上がりひび割れた瞬間を見逃さず、専用の鍬で掘り起こされる採れたての筍。日光を浴びる前に収穫されたそれは、穂先まで白く透き通り「白子筍（しろこたけのこ）」と呼ばれ、料亭で珍重される春の最高峰の味覚です。その最高峰を誇るのが「日本三大筍の里」。ふかふかの赤土と京都の職人技が産み落とす最高峰・京都乙訓（おとくに）の塚原筍、温暖な気候を活かして全国で最も早く春を告げる鹿児島さつま町の早生筍、そして柔らかな肉質と上品な甘みで全国の一流料亭から指名買いされる福岡北九州・合馬（おうま）の筍。掘り立ての筍はアクがなく、刺身でいただけば果物の梨のようなみずみずしい甘みが口いっぱいに広がります。炭火焼き、天ぷら、筍ご飯、若竹煮と、筍尽くしの春の贅沢会席を堪能した後は、竹林のせせらぎを望む美肌温泉に身を委ねる極上の時間。楽天ふるさと納税トラベルクーポンを活用して、五感で春の息吹を味わうプレミアム美食旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoRound66ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税厳選ガイド京都乙訓・鹿児島さつま・福岡合馬"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-shoots-culinary-stay/"} />
+        <ShareButtons title={"日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-shoots-culinary-stay/"} />
       </div>
 
         {/* 3つの魅力・深掘り解説 */}
@@ -211,7 +218,7 @@ export default function FurusatoRound66ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -433,7 +440,7 @@ export default function FurusatoRound66ArticlePage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税厳選ガイド京都乙訓・鹿児島さつま・福岡合馬」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -519,7 +526,7 @@ export default function FurusatoRound66ArticlePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">東北シルバーウィーク グランピング：宮城・福島・秋田の雄大な自然＆紅葉先取りステイ</span>
             </a>
-            <a href="/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/176762/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選</span>
             </a>
@@ -562,7 +569,17 @@ export default function FurusatoRound66ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税厳選ガイド京都乙訓・鹿児島さつま・福岡合馬"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-shoots-culinary-stay/"} />
+        <ShareButtons title={"日本三大筍の里＆春の朝掘り白子筍と竹林朝霧リトリート宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-bamboo-shoots-culinary-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-bamboo-shoots-culinary-stay" />
 </div>

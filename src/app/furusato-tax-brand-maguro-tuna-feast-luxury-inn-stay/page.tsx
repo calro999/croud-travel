@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-brand-maguro-tuna-feast-luxury-inn-stay/' },
   openGraph: {
     title: '本場黒マグロ・生マグロ尽くし会席＆絶景温泉宿×ふるさと納税厳選ガイド大間・那智勝浦・三崎港',
-    description: '海のダイヤと称される極上マグロを本場の港町名宿で味わい尽くす！津軽海峡の一本釣り大間マグロと下風呂の白濁硫黄泉を誇る「下風呂観光ホテル 三浦屋」、日本一の生マグロ水揚げ港で専用船で渡る孤島の秘境露天風呂「碧き島の宿 熊野別邸 中の島」、三浦三崎港のまぐろ食べ放題と東京湾オーシャンビュー温泉「マホロバ・マインズ三浦」。大トロ、中トロ、赤身の握りから兜焼き、ねぎま鍋まで、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    description: '海のダイヤと称される極上マグロを本場の港町名宿で味わい尽くす！津軽海峡の一本釣り大間マグロと下風呂の白濁硫黄泉を誇る「下風呂観光ホテル 三浦屋」、日本一の生マグロ水揚げ港で専用船で渡る孤島の秘境露天風呂「碧き島の宿 熊野別邸 中の島」、三浦三崎港のまぐろ食べ放題と東京湾オーシャンビュー温泉「マホロバ…',
     url: baseUrl + '/furusato-tax-brand-maguro-tuna-feast-luxury-inn-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoBrandMaguroTunaStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「下風呂観光ホテル 三浦屋」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「下風呂観光ホテル 三浦屋」へは、はまなすベイライン大湊線JR下北駅から車で約32km、50分、バスで70分。最寄りの下北駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「下風呂観光ホテル 三浦屋」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「下風呂観光ホテル 三浦屋」は『津軽海峡を望む海辺の濁り湯の温泉宿／旬の魚介料理とご夕食時のお酒を含むフリードリンク制が大。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「下風呂観光ホテル 三浦屋」と「碧き島の宿 熊野別邸 中の島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「下風呂観光ホテル 三浦屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「下風呂観光ホテル 三浦屋」へは、はまなすベイライン大湊線JR下北駅から車で約32km、50分、バスで70分。最寄りの下北駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「下風呂観光ホテル 三浦屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「下風呂観光ホテル 三浦屋」は『津軽海峡を望む海辺の濁り湯の温泉宿／旬の魚介料理とご夕食時のお酒を含むフリードリンク制が大変好評です。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「下風呂観光ホテル 三浦屋」と「碧き島の宿 熊野別邸 中の島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoBrandMaguroTunaStayPage() {
             本場黒マグロ＆生マグロ食べ尽くし会席宿特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">本場黒マグロ・生マグロ尽くし会席＆絶景温泉宿×ふるさと納税厳選ガイド大間・那智勝浦・三崎港</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             寿司ネタの王様にして、日本人が最も愛する海の至宝「マグロ（鮪）」。荒波逆巻く津軽海峡で一本釣りされ、極上の脂乗りと引き締まった身質で世界最高峰の評価を受ける「大間まぐろ」。延縄漁船で生きたまま水揚げされ、一度も冷凍されることなく届けられるモチモチ食感と濃厚な旨味の和歌山県「那智勝浦の生マグロ」。そして遠洋マグロ漁の基地として全国から上質なマグロが集まる神奈川県「三崎港の三崎まぐろ」。極上マグロの本場に佇む温泉旅館では、大トロ・中トロ・赤身の美しいグラデーションのお造りから、香ばしく焼き上げたカマ焼きや希少部位の珍味、旨味出汁で味わうねぎま鍋まで、まさにマグロのすべてを食べ尽くす至福のフルコースが振る舞われます。津軽海峡を望む白濁硫黄泉の老舗「下風呂観光ホテル 三浦屋」、勝浦港から専用船で渡り海中露天風呂と生マグロ解体を堪能できる孤島のリゾート「碧き島の宿 熊野別邸 中の島」、そして三崎まぐろ尽くしビュッフェと広々客室が評判の「マホロバ・マインズ三浦」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使って実質自己負担2,000円で賢く予約し、本物のマグロの旨さに酔いしれる贅沢旅へ出かけましょう。
           </p>
@@ -217,7 +224,7 @@ export default function FurusatoBrandMaguroTunaStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -299,7 +306,7 @@ export default function FurusatoBrandMaguroTunaStayPage() {
                   </div>
                   <h3 className="text-xl md:text-2xl font-bold font-serif text-stone-900 mb-3 leading-snug">碧き島の宿　熊野別邸　中の島</h3>
                   <p className="text-stone-700 text-sm md:text-base leading-relaxed mb-4 font-normal">
-                    南紀勝浦港から専用送迎船でわずか数分、波静かな勝浦湾に浮かぶ周囲数キロの島全体がひとつのリゾートとなっている非日常の宿。日本有数の生マグロ水揚げ港・勝浦ならではの、獲れたて生マグロを中心とした贅沢会席が自慢で、冷凍では絶対に味わえない極上の食感と脂の甘みを満喫できます。最大のハイライトは、潮の満ち引きで表情を変える海中露天風呂「紀州潮聞之湯」。打ち寄せる波の音を間近に聴きながら源泉かけ流しの美肌湯に浸かる時間は、まさに夢のような至福のひとときです。
+                    南紀勝浦港から専用送迎船でわずか数分、波静かな勝浦湾に浮かぶ周囲数キロの島全体がひとつのリゾートとなっている非日常の宿。日本有数の生マグロ水揚げ港・勝浦ならではの、獲れたて生マグロを中心とした贅沢会席が自慢で、冷凍ではぜひ味わえない極上の食感と脂の甘みを満喫できます。最大のハイライトは、潮の満ち引きで表情を変える海中露天風呂「紀州潮聞之湯」。打ち寄せる波の音を間近に聴きながら源泉かけ流しの美肌湯に浸かる時間は、まさに夢のような至福のひとときです。
                   </p>
                   <p className="text-stone-500 text-xs italic bg-stone-50 p-3 rounded-xl border border-stone-100 mb-4 leading-relaxed">
                     「露天風呂露天風呂は 広々とした方が午後3時から当日女性が入れます。何度もゆったりと海を眺めながら 湯浴み着で安心にのびのび温泉三昧できます。食事もお刺身はもっちりしていて 後のお肉もお楽し…」
@@ -533,7 +540,7 @@ export default function FurusatoBrandMaguroTunaStayPage() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/autumn-budget-hokkaido-obihiro-tokachi-butadon-onsen-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-hokkaido-obihiro-station-tokachi-butadon-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">帯広：十勝平野の実りの秋と名物豚丼！植物性モール温泉・2,000円台〜ホテル5選</span>
             </a>
@@ -581,6 +588,16 @@ export default function FurusatoBrandMaguroTunaStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"本場黒マグロ・生マグロ尽くし会席＆絶景温泉宿×ふるさと納税厳選ガイド大間・那智勝浦・三崎港"} url={"https://croud-travel.pages.dev/furusato-tax-brand-maguro-tuna-feast-luxury-inn-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-brand-maguro-tuna-feast-luxury-inn-stay" />
 </div>

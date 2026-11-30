@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ・高森牛」と瀬戸内海展望名宿5選',
-  description: '新春の学業成就祈願と瀬戸内の極上冬フグを堪能する11〜1月の山口・周防（防府・周南・下松）旅行完全ガイド。',
+  title: '【冬の山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ',
+  description: '新春の学業成就祈願と瀬戸内の極上冬フグを堪能する11〜1月の山口・周防（防府・周南・下松）旅行完全ガイド。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '防府天満宮 初詣, 周南 とらふぐ 宿, 徳山 ふぐ延縄発祥, 笠戸ひらめ 国民宿舎大城, 高森牛 山口, 日本三大天神, 防府市 ホテル, 瀬戸内海 絶景 宿, 山口 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ・高森牛」と瀬戸内海展望名宿5選',
-    description: '新春の学業成就祈願と瀬戸内の極上冬フグを堪能する11〜1月の山口・周防（防府・周南・下松）旅行完全ガイド。',
+    title: '【冬の山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ',
+    description: '新春の学業成就祈願と瀬戸内の極上冬フグを堪能する11〜1月の山口・周防（防府・周南・下松）旅行完全ガイド。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay/',
     type: 'article',
     images: [
@@ -42,7 +42,7 @@ export default function YamaguchiHofuShunanWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ・高森牛」と瀬戸内海展望名宿5選",
+        "headline": "【冬の山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ",
         "description": "新春の学業成就祈願と瀬戸内の極上冬フグを堪能する11〜1月の山口・周防（防府・周南・下松）旅行完全ガイド。「日本最初の天満宮」として名高い防府天満宮の新春初詣や、ふぐ延縄漁発祥の地・周南徳山が誇る本場の「天然＆養殖とらふぐ会席」、下松・笠戸島名物「笠戸ひらめ」、幻の銘柄牛「高森牛」。瀬戸内海の多島美を一望する絶景宿など厳選名宿5選を詳しくご紹介します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1139/1139.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,53 +87,7 @@ export default function YamaguchiHofuShunanWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "「日本最初の天満宮」とされる防府天満宮の新春初詣の見どころとご利益は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "防府天満宮（ほうふてんまんぐう）は、学問の神様として親しまれる菅原道真公をお祀りする神社で、道真公が太宰府へ配流される道中に防府に立ち寄り「我が魂魄はこの地に留まる」と誓ったことから、薨去の翌年（延喜4年・904年）に創建された「日本で最初に創建された天満宮」です。京都の北野天満宮、福岡の太宰府天満宮とともに「日本三大天神」に数えられます。正月三が日には約30万人もの参拝客が訪れ、学業成就・合格祈願・厄除開運を祈願します。登録有形文化財の重厚な楼門や、高台の「春風楼」から見下ろす防府市街と瀬戸内海の眺望は必見です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "なぜ周南・徳山が「とらふぐ」の名所？ふぐ延縄漁発祥の地とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山口県のふぐといえば下関が全国的に有名ですが、実は高級とらふぐを傷つけずに釣り上げる「ふぐ延縄（はえなわ）漁」は、明治中期に周南市粭島（すくもじま）の高山兼吉氏によって考案された伝統漁法です。この延縄漁の開発によって日本中のとらふぐ漁が飛躍的に発展しました。周南・徳山は現在も良質なとらふぐの水揚げ拠点であり、下関の唐戸市場へ出荷される前の最上級とらふぐを、地元ならではのリーズナブルな価格で贅沢に味わえる「知る人ぞ知るふぐの本場」として美食家に愛されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "下松・笠戸島の名物「笠戸ひらめ」の特徴と冬に美味しい理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山口県下松市の笠戸島（かさどじま）周辺の清浄な海水と激しい潮流を活かして育てられるブランド魚「笠戸ひらめ」は、天然ヒラメにも劣らない極上の肉質と上品な甘みで全国に知られています。特に12月から1月の厳冬期は寒ビラメとして最も身が引き締まり、脂が乗って旨味が凝縮します。透き通るような白身の薄造りはコリコリとした歯ごたえと芳醇な甘みが特徴で、ヒラメの握り寿司や唐揚げ、粗炊きなど多彩な料理で楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の周防エリア（防府・周南・下松）の気候と道路状況・アクセスは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "防府・周南・下松などの瀬戸内海沿岸地域は、瀬戸内海特有の温暖で雨や雪の少ない穏やかな気候が特徴です。平野部や海岸沿いの道路で積雪することは極めて稀で、山陽自動車道や国道2号線も冬期を通して快適に走行できます。ただし、寒波が襲来した早朝や深夜には、山間部の高架橋などで局所的な路面凍結が発生する場合があります。念のため冷え込みの厳しい日は慎重な運転を心がけてください。山陽新幹線の徳山駅や新山口駅からのアクセスも良好です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "防府天満宮初詣と周南ふぐ・笠戸島を巡る冬の1泊2日おすすめモデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】新山口駅または広島方面から山陽道を利用して防府市へ → 防府市内で名物瓦そばまたは地魚のランチ → 日本最初の天満宮「防府天満宮」で新春合格・厄除け初詣＆春風楼散策 → 毛利博物館と旧毛利家本邸庭園見学 → 山陽道を経由して下松・笠戸島または周南徳山へ移動（車約30分） → 瀬戸内海を一望する絶景宿にチェックイン → 笠戸島温泉の展望露天風呂で夕日鑑賞 → 夕食に「本場とらふぐ会席＆笠戸ひらめ・高森牛」を満喫。【2日目】穏やかな瀬戸内海の朝景色を眺めながら朝食 → 笠戸島海上遊歩道を散策 → 周南市中心街へ移動し遠石八幡宮参拝 → 道の駅ソレーネ周南でお土産（とらふぐ刺身セット、地酒獺祭、柑橘類）を購入 → 帰路へ。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotelsList = [
@@ -286,13 +240,20 @@ export default function YamaguchiHofuShunanWinterPage() {
               <span>11月・12月・1月冬の山陽旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">山口・防府＆周南・下松<br className="hidden sm:inline" /> 日本最初の天神「防府天満宮」新春初詣と<br className="hidden sm:inline" /> 延縄発祥の地・周南徳山の「冬とらふぐ・笠戸ひらめ」名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-rose-100 leading-relaxed drop-shadow">
               菅原道真公ゆかりの日本最初の天満宮「防府天満宮」での新春合格・厄除け祈願。ふぐ延縄漁発祥の地・周南徳山で味わう本場の極上とらふぐ会席や笠戸ひらめ、幻の高森牛。穏やかな瀬戸内海の多島美を一望する絶景宿で過ごす冬の周防路の旅。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ・高森牛」と瀬戸内海展望名宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay/"} />
+        <ShareButtons title={"【冬の山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -613,7 +574,17 @@ export default function YamaguchiHofuShunanWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ・高森牛」と瀬戸内海展望名宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay/"} />
+        <ShareButtons title={"【冬の山口】防府天満宮初詣と周南・徳山の冬ふぐ紀行！延縄発祥の地で味わう「本場とらふぐ・笠戸ひらめ"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamaguchi-hofu-tenmangu-hatsumode-shunan-fugu-stay" />
 </div>

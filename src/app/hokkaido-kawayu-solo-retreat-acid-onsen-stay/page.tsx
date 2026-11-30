@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/hokkaido-kawayu-solo-retreat-acid-onsen-stay/" },
-  title: "道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理",
-  description: '活火山硫黄山の噴煙を水源とする日本有数の強酸性名湯・道東・川湯温泉！モダンでお洒落なゲストハウスステイが口コミ★4.5の「YUNOMY」、自家源泉100%完全掛け流しとモルジブ直送の料理が自慢の「HOTEL PARKWAY」、源泉岩風呂と広々とした温泉大浴場を誇る「川湯観光ホテル」を楽天API最新データに基づき徹底比較。',
+  title: "道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧",
+  description: '活火山硫黄山の噴煙を水源とする日本有数の強酸性名湯・道東・川湯温泉！モダンでお洒落なゲストハウスステイが口コミ★4.5の「YUNOMY」、自家源泉100%完全掛け流しとモルジブ直送の料理が自慢の「HOTEL PARKWAY」、源泉岩風呂と広々とした温泉大浴場を誇る「川湯観光ホテル」を楽天API最新データに基づ…',
   keywords: '川湯温泉 一人旅 宿,川湯温泉 ホテル 一人,YUNOMY 川湯,ホテルパークウェイ,川湯観光ホテル,道東 ひとり旅 おこもり',
   openGraph: {
-    title: "道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理",
-    description: '活火山硫黄山の噴煙を水源とする日本有数の強酸性名湯・道東・川湯温泉！モダンでお洒落なゲストハウスステイが口コミ★4.5の「YUNOMY」、自家源泉100%完全掛け流しとモルジブ直送の料理が自慢の「HOTEL PARKWAY」、源泉岩風呂と広々とした温泉大浴場を誇る「川湯観光ホテル」を楽天API最新データに基づき徹底比較。',
+    title: "道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧",
+    description: '活火山硫黄山の噴煙を水源とする日本有数の強酸性名湯・道東・川湯温泉！モダンでお洒落なゲストハウスステイが口コミ★4.5の「YUNOMY」、自家源泉100%完全掛け流しとモルジブ直送の料理が自慢の「HOTEL PARKWAY」、源泉岩風呂と広々とした温泉大浴場を誇る「川湯観光ホテル」を楽天API最新データに基づ…',
     url: 'https://croud-travel.pages.dev/hokkaido-kawayu-solo-retreat-acid-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -23,8 +23,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理！阿寒摩周の秘境厳選3宿',
-    description: '活火山硫黄山の噴煙を水源とする日本有数の強酸性名湯・道東・川湯温泉！モダンでお洒落なゲストハウスステイが口コミ★4.5の「YUNOMY」、自家源泉100%完全掛け流しとモルジブ直送の料理が自慢の「HOTEL PARKWAY」、源泉岩風呂と広々とした温泉大浴場を誇る「川湯観光ホテル」を楽天API最新データに基づき徹底比較。',
+    headline: '道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧！阿寒摩周の秘境厳選3宿',
+    description: '活火山硫黄山の噴煙を水源とする日本有数の強酸性名湯・道東・川湯温泉！モダンでお洒落なゲストハウスステイが口コミ★4.5の「YUNOMY」、自家源泉100%完全掛け流しとモルジブ直送の料理が自慢の「HOTEL PARKWAY」、源泉岩風呂と広々とした温泉大浴場を誇る「川湯観光ホテル」を楽天API最新データに基づ…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・出張調査班',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             北海道・川湯温泉ひとり旅＆阿寒摩周強酸性名湯おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり」釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理！阿寒摩周の秘境厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理"} url={"https://croud-travel.pages.dev/hokkaido-kawayu-solo-retreat-acid-onsen-stay/"} />
+        <ShareButtons title={"道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧"} url={"https://croud-travel.pages.dev/hokkaido-kawayu-solo-retreat-acid-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -362,7 +369,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -424,9 +431,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理！阿寒摩周の秘境厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧！阿寒摩周の秘境厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理！阿寒摩周の秘境厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧！阿寒摩周の秘境厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -548,7 +555,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧・エゾ鹿料理"} url={"https://croud-travel.pages.dev/hokkaido-kawayu-solo-retreat-acid-onsen-stay/"} />
+        <ShareButtons title={"道東・川湯温泉ひとり旅・硫黄山pH1.7強酸性泉おこもり：釘も溶かす日本屈指の酸性硫黄泉・摩周湖の霧"} url={"https://croud-travel.pages.dev/hokkaido-kawayu-solo-retreat-acid-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="hokkaido-kawayu-solo-retreat-acid-onsen-stay" />
 </div>

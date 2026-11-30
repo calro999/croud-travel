@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城・白石",
-  description: '11月〜12月に冬毛へと生え変わり最もモフモフで愛らしい姿を見せる世界的人気スポット「宮城蔵王キツネ村」！南蔵王の麓、開湯600年の歴史を誇る「奥羽の薬湯」鎌先温泉の風情ある木造旅館群で心身を癒やす旅。油を使わず胃腸に優しい伝統名物「白石温麺（うーめん）」と、きめ細やかなサシがとろける最高峰仙台牛を味わう初冬の厳選名宿5選。',
+  title: "【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城",
+  description: '11月〜12月に冬毛へと生え変わり最もモフモフで愛らしい姿を見せる世界的人気スポット「宮城蔵王キツネ村」！南蔵王の麓、開湯600年の歴史を誇る「奥羽の薬湯」鎌先温泉の風情ある木造旅館群で心身を癒やす旅。油を使わず胃腸に優しい伝統名物「白石温麺（うーめん）」と、きめ細やかなサシがとろける最高峰仙台牛を味わう初冬…',
   keywords: '宮城県, 宮城蔵王キツネ村, 温泉, 11月旅行, 12月旅行, 冬休み旅行, 初冬旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城・白石",
-    description: '11月〜12月に冬毛へと生え変わり最もモフモフで愛らしい姿を見せる世界的人気スポット「宮城蔵王キツネ村」！南蔵王の麓、開湯600年の歴史を誇る「奥羽の薬湯」鎌先温泉の風情ある木造旅館群で心身を癒やす旅。油を使わず胃腸に優しい伝統名物「白石温麺（うーめん）」と、きめ細やかなサシがとろける最高峰仙台牛を味わう初冬の厳選名宿5選。',
+    title: "【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城",
+    description: '11月〜12月に冬毛へと生え変わり最もモフモフで愛らしい姿を見せる世界的人気スポット「宮城蔵王キツネ村」！南蔵王の麓、開湯600年の歴史を誇る「奥羽の薬湯」鎌先温泉の風情ある木造旅館群で心身を癒やす旅。油を使わず胃腸に優しい伝統名物「白石温麺（うーめん）」と、きめ細やかなサシがとろける最高峰仙台牛を味わう初冬…',
     url: 'https://croud-travel.pages.dev/winter-miyagi-zao-fox-village-kamasaki-onsen-shiroishi-umen-sendaigyu-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function WinterFeaturePage() {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城・白石！名物白石温麺と極上仙台牛会席・木造湯治宿の雪見風呂名宿5選",
+                  "name": "【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城！名物白石温麺と極上仙台牛会席・木造湯治宿の雪見風呂名宿5選",
                   "item": "https://croud-travel.pages.dev/winter-miyagi-zao-fox-village-kamasaki-onsen-shiroishi-umen-sendaigyu-stay/"
                 }
               ]
@@ -60,32 +60,7 @@ export default function WinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "蔵王キツネ村でキツネを触ったり抱っこすることはできますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "放し飼いエリア内ではキツネに直接触れることは噛まれる危険があるため禁止されています。ただし、専用の「抱っこ体験」（実施期間やキツネの体調により時間が指定されます）に参加すれば、スタッフのサポートのもとで専用の上着を着用してモフモフのキツネを優しく抱っこして記念撮影が楽しめます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "白石温麺（うーめん）とは通常の素麺と何が違うのですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "一般的な素麺は麺を伸ばす際に表面に植物油を塗りますが、白石温麺は油を一切使わず小麦粉と塩水のみで練り上げて乾燥させます。そのため油が酸化せず、胃腸に極めて優しく消化が良いのが特徴です。長さも約9cmと短く、小さなお子様やお年寄りでも食べやすい白石の伝統健康食です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "11月・12月に車でキツネ村や鎌先温泉へ行く場合、冬用タイヤは必要ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "キツネ村は標高約600mの山間に位置するため、11月中旬以降は雪が降ったり早朝・日陰で路面が凍結することがあります。11月中旬以降にお車でアクセスする場合は、必ずスタッドレスタイヤの装着をお願いします。ノーマルタイヤでの冬期の山道走行は大変危険です。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "蔵王キツネ村でキツネを触ったり抱っこすることはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "放し飼いエリア内ではキツネに直接触れることは噛まれる危険があるため禁止されています。ただし、専用の「抱っこ体験」（実施期間やキツネの体調により時間が指定されます）に参加すれば、スタッフのサポートのもとで専用の上着を着用してモフモフのキツネを優しく抱っこして記念撮影が楽しめます。"}}, {"@type": "Question", "name": "白石温麺（うーめん）とは通常の素麺と何が違うのですか？", "acceptedAnswer": {"@type": "Answer", "text": "一般的な素麺は麺を伸ばす際に表面に植物油を塗りますが、白石温麺は油を一切使わず小麦粉と塩水のみで練り上げて乾燥させます。そのため油が酸化せず、胃腸に極めて優しく消化が良いのが特徴です。長さも約9cmと短く、小さなお子様やお年寄りでも食べやすい白石の伝統健康食です。"}}, {"@type": "Question", "name": "11月・12月に車でキツネ村や鎌先温泉へ行く場合、冬用タイヤは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "キツネ村は標高約600mの山間に位置するため、11月中旬以降は雪が降ったり早朝・日陰で路面が凍結することがあります。11月中旬以降にお車でアクセスする場合は、必ずスタッドレスタイヤの装着をお願いします。ノーマルタイヤでの冬期の山道走行は大変危険です。"}}]
             }
           ])
         }}
@@ -98,7 +73,7 @@ export default function WinterFeaturePage() {
           <ChevronRight className="w-3 h-3 text-slate-400" />
           <Link href="/features/" className="hover:text-slate-800 transition">特集一覧</Link>
           <ChevronRight className="w-3 h-3 text-slate-400" />
-          <span className="text-slate-800 font-medium truncate max-w-xs">【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城・白石！名物白石温麺と極上仙台牛会席・木造湯治宿の雪見風呂名宿5選</span>
+          <span className="text-slate-800 font-medium truncate max-w-xs">【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城！名物白石温麺と極上仙台牛会席・木造湯治宿の雪見風呂名宿5選</span>
         </div>
       </div>
 
@@ -110,14 +85,21 @@ export default function WinterFeaturePage() {
             <Sparkles className="w-3.5 h-3.5" />
             <span>2026-2027年 11月〜12月初冬の厳選狙い目特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城・白石！名物白石温麺と極上仙台牛会席・木造湯治宿の雪見風呂名宿5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城！名物白石温麺と極上仙台牛会席・木造湯治宿の雪見風呂名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             11月〜12月に冬毛へと生え変わり最もモフモフで愛らしい姿を見せる世界的人気スポット「宮城蔵王キツネ村」！南蔵王の麓、開湯600年の歴史を誇る「奥羽の薬湯」鎌先温泉の風情ある木造旅館群で心身を癒やす旅。油を使わず胃腸に優しい伝統名物「白石温麺（うーめん）」と、きめ細やかなサシがとろける最高峰仙台牛を味わう初冬の厳選名宿5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城・白石"} url={"https://croud-travel.pages.dev/winter-miyagi-zao-fox-village-kamasaki-onsen-shiroishi-umen-sendaigyu-stay/"} />
+        <ShareButtons title={"【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城"} url={"https://croud-travel.pages.dev/winter-miyagi-zao-fox-village-kamasaki-onsen-shiroishi-umen-sendaigyu-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -571,9 +553,18 @@ export default function WinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城・白石"} url={"https://croud-travel.pages.dev/winter-miyagi-zao-fox-village-kamasaki-onsen-shiroishi-umen-sendaigyu-stay/"} />
+        <ShareButtons title={"【冬毛モフモフの蔵王キツネ村と開湯600年鎌先温泉の薬湯】2026-2027年11-12月初冬の宮城"} url={"https://croud-travel.pages.dev/winter-miyagi-zao-fox-village-kamasaki-onsen-shiroishi-umen-sendaigyu-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

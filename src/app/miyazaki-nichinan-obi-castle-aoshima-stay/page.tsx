@@ -52,6 +52,13 @@ export default function Page() {
             <span>NICHINAN, OBI & AOSHIMA GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「宮崎・日南海岸＆飫肥城下町・青島」鬼の洗濯板・モアイ像＆飫肥武家屋敷宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             南国のフェニックス並木とコバルトブルーの太平洋がどこまでも続く「日南フェニックスロード」。海上の奇岩「鬼の洗濯板」に抱かれた神話の島「青島」。イースター島長老会から世界で唯一公式に復刻を認められた7体のモアイ像が海を見つめる「サンメッセ日南」。太平洋の荒波が打ち寄せる断崖の洞窟「鵜戸神宮」。そして飫肥杉と石垣が美しき武家屋敷の風情を残す九州の小京都「飫肥城下町」。南国の光と歴史ロマンあふれる宮崎・日南ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「青島天然温泉ルートイングランティアあおしま太陽閣」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「青島天然温泉ルートイングランティアあおしま太陽閣」へは、宮崎ICより車で１２分、宮崎空港より車で１３分、ＪＲ日南線こどもの国駅から徒歩約１３分。最寄りの子供の国駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「青島天然温泉ルートイングランティアあおしま太陽閣」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「青島天然温泉ルートイングランティアあおしま太陽閣」は『◇サンマリンスタジアム宮崎まで車で7分◇朝食は日向灘オーシャンビュー◇天然温泉◇露天風呂◇。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「青島天然温泉ルートイングランティアあおしま太陽閣」と「天然温泉”たまゆらの湯” 宮崎観光ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「青島天然温泉ルートイングランティアあおしま太陽閣」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「青島天然温泉ルートイングランティアあおしま太陽閣」へは、宮崎ICより車で１２分、宮崎空港より車で１３分、ＪＲ日南線こどもの国駅から徒歩約１３分。最寄りの子供の国駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「青島天然温泉ルートイングランティアあおしま太陽閣」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「青島天然温泉ルートイングランティアあおしま太陽閣」は『◇サンマリンスタジアム宮崎まで車で7分◇朝食は日向灘オーシャンビュー◇天然温泉◇露天風呂◇夕食◇。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「青島天然温泉ルートイングランティアあおしま太陽閣」と「天然温泉”たまゆらの湯” 宮崎観光ホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -786,6 +793,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"宮崎・日南＆青島：青島神社・サンメッセ日南モアイ＆飫肥城下町・地頭鶏宿 厳選ガイド"} url={"https://croud-travel.pages.dev/miyazaki-nichinan-obi-castle-aoshima-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="miyazaki-nichinan-obi-castle-aoshima-stay" />
 </div>

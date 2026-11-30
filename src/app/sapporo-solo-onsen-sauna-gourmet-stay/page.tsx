@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/sapporo-solo-onsen-sauna-gourmet-stay/" },
-  title: '札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り！大人のリフレッシュ宿 厳選3選',
-  description: '「北の大地で美味いものを食べ、静かに雪や緑を眺めながら温泉に浸かりたい」。一人旅や出張で訪れる大人の札幌ステイへ。大通公園近くで登別カルルス温泉を引く和の旅館「ONSEN RYOKAN 由縁 札幌」、北海道庁旧本庁舎（赤れんが）を望む優雅な「ソラリア西鉄ホテル札幌」、ススキノ至近でセルフロウリュサウナが自慢の「天然温泉 プレミアホテル-CABIN-札幌」を徹底特集。',
+  title: '札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り',
+  description: '「北の大地で美味いものを食べ、静かに雪や緑を眺めながら温泉に浸かりたい」。一人旅や出張で訪れる大人の札幌ステイへ。大通公園近くで登別カルルス温泉を引く和の旅館「ONSEN RYOKAN 由縁 札幌」、北海道庁旧本庁舎（赤れんが）を望む優雅な「ソラリア西鉄ホテル札幌」、ススキノ至近でセルフロウリュサウナが自慢の…',
   keywords: '札幌 一人旅 ホテル おすすめ,札幌 温泉 サウナ ホテル,由縁 札幌 宿泊,ソラリア西鉄ホテル札幌 大浴場,プレミアホテルキャビン札幌 サウナ',
   openGraph: {
-    title: '札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り！大人のリフレッシュ宿 厳選3選',
-    description: '「北の大地で美味いものを食べ、静かに雪や緑を眺めながら温泉に浸かりたい」。一人旅や出張で訪れる大人の札幌ステイへ。大通公園近くで登別カルルス温泉を引く和の旅館「ONSEN RYOKAN 由縁 札幌」、北海道庁旧本庁舎（赤れんが）を望む優雅な「ソラリア西鉄ホテル札幌」、ススキノ至近でセルフロウリュサウナが自慢の「天然温泉 プレミアホテル-CABIN-札幌」を徹底特集。',
+    title: '札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り',
+    description: '「北の大地で美味いものを食べ、静かに雪や緑を眺めながら温泉に浸かりたい」。一人旅や出張で訪れる大人の札幌ステイへ。大通公園近くで登別カルルス温泉を引く和の旅館「ONSEN RYOKAN 由縁 札幌」、北海道庁旧本庁舎（赤れんが）を望む優雅な「ソラリア西鉄ホテル札幌」、ススキノ至近でセルフロウリュサウナが自慢の…',
     url: 'https://croud-travel.pages.dev/sapporo-solo-onsen-sauna-gourmet-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -24,8 +24,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り！大人のリフレッシュ宿 厳選3選',
-    description: '「北の大地で美味いものを食べ、静かに雪や緑を眺めながら温泉に浸かりたい」。一人旅や出張で訪れる大人の札幌ステイへ。大通公園近くで登別カルルス温泉を引く和の旅館「ONSEN RYOKAN 由縁 札幌」、北海道庁旧本庁舎（赤れんが）を望む優雅な「ソラリア西鉄ホテル札幌」、ススキノ至近でセルフロウリュサウナが自慢の「天然温泉 プレミアホテル-CABIN-札幌」を徹底特集。',
+    headline: '札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り',
+    description: '「北の大地で美味いものを食べ、静かに雪や緑を眺めながら温泉に浸かりたい」。一人旅や出張で訪れる大人の札幌ステイへ。大通公園近くで登別カルルス温泉を引く和の旅館「ONSEN RYOKAN 由縁 札幌」、北海道庁旧本庁舎（赤れんが）を望む優雅な「ソラリア西鉄ホテル札幌」、ススキノ至近でセルフロウリュサウナが自慢の…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・ホテル調査班',
@@ -49,7 +49,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」へは、JR札幌駅・地下鉄さっぽろ駅から徒歩約13分／地下鉄大通駅から徒歩約8分。最寄りのさっぽろ駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」は『2020年8月開業 札幌都心で天然温泉が楽しめる、露天風呂付温泉ホテル旅館。大通駅から徒歩。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」へは、JR札幌駅・地下鉄さっぽろ駅から徒歩約13分／地下鉄大通駅から徒歩約8分。最寄りのさっぽろ駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」は『2020年8月開業 札幌都心で天然温泉が楽しめる、露天風呂付温泉ホテル旅館。大通駅から徒歩約8分。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＯＮＳＥＮ ＲＹＯＫＡＮ 由縁 札幌」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>札幌・登別温泉直送＆シメパフェ特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「札幌ひとり旅・ご褒美泊」登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り！大人のリフレッシュ宿 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           「北の大地で美味いものを食べ、静かに雪や緑を眺めながら温泉に浸かりたい」。一人旅や出張で訪れる大人の札幌ステイへ。大通公園近くで登別カルルス温泉を引く和の旅館「ONSEN RYOKAN 由縁 札幌」、北海道庁旧本庁舎（赤れんが）を望む優雅な「ソラリア西鉄ホテル札幌」、ススキノ至近でセルフロウリュサウナが自慢の「天然温泉 プレミアホテル-CABIN-札幌」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り！大人のリフレッシュ宿 厳選3選"} url={"https://croud-travel.pages.dev/sapporo-solo-onsen-sauna-gourmet-stay/"} />
+        <ShareButtons title={"札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り"} url={"https://croud-travel.pages.dev/sapporo-solo-onsen-sauna-gourmet-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -357,7 +364,7 @@ export default function ArticlePage() {
 
         {/* よくある質問 FAQ */}
 
-        {/* 関連リンク・ナビゲーション */}
+        ,{/* 関連リンク・ナビゲーション */}
         <div className="text-center pt-8 border-t border-stone-200">
           <Link
             href="/"
@@ -438,7 +445,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り！大人のリフレッシュ宿 厳選3選"} url={"https://croud-travel.pages.dev/sapporo-solo-onsen-sauna-gourmet-stay/"} />
+        <ShareButtons title={"札幌ひとり旅・ご褒美泊：登別カルルス温泉直送・本格ロウリュサウナ・シメパフェ巡り"} url={"https://croud-travel.pages.dev/sapporo-solo-onsen-sauna-gourmet-stay/"} />
       </div>
       </main>
   );

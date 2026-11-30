@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月みなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛＆旬きのこ会席の宿5選',
-  description: '11月下旬から12月にかけて谷川連峰が白銀の初冠雪を纏い、利根川源流の渓谷に初冬の静寂が広がる群馬「みなかみ温泉郷」。',
+  title: '【冬のみなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛',
+  description: '11月下旬から12月にかけて谷川連峰が白銀の初冠雪を纏い、利根川源流の渓谷に初冬の静寂が広がる群馬「みなかみ温泉郷」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: 'みなかみ温泉 宿泊, 水上温泉 11月 12月, 松乃井 大江戸温泉, 別邸 仙寿庵, 宝川温泉 汪泉閣, あらたし みなかみ, みなかみホテルジュラク, 谷川岳 雪見露天風呂, 上州牛 すき焼き, 利根川 渓谷 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay/",
   },
   openGraph: {
-    title: '【11・12月みなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛＆旬きのこ会席の宿5選',
-    description: '11月下旬から12月にかけて谷川連峰が白銀の初冠雪を纏い、利根川源流の渓谷に初冬の静寂が広がる群馬「みなかみ温泉郷」。',
+    title: '【冬のみなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛',
+    description: '11月下旬から12月にかけて谷川連峰が白銀の初冠雪を纏い、利根川源流の渓谷に初冬の静寂が広がる群馬「みなかみ温泉郷」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/9290/9290.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月みなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛＆旬きのこ会席の宿5選",
+        alt: "【冬のみなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛",
       }
     ],
   },
@@ -58,7 +58,7 @@ const faqList = [
     "a": "お車の場合、関越自動車道「練馬IC」から「水上IC」まで約1時間40分〜2時間と、首都圏からのアクセスが極めて良好です。電車の場合、JR上越新幹線「東京駅」から「上毛高原駅」まで最短約66分。上毛高原駅からは各方面への路線バスや各旅館の送迎バスが運行されています。また、在来線の上越線を利用すれば「水上駅」へ直行でき、水上温泉街の中心部へは徒歩や無料送迎でスムーズにアクセスできます。"
   },
   {
-    "q": "冬のみなかみ温泉郷で絶対に味わうべき地元グルメは何ですか？",
+    "q": "冬のみなかみ温泉郷でぜひ味わうべき地元グルメは何ですか？",
     "a": "冬のみなかみで外せないのが、上州の豊かな大自然と清らかな水で育まれたブランド黒毛和牛「上州牛」です。引き締まった赤身と甘みのある脂のバランスが絶妙で、すき焼きや陶板ステーキで極上の旨みを堪能できます。また、みなかみ町は全国有数の「舞茸（まいたけ）」の産地。肉厚で香りが極めて強い朝採れ舞茸の天ぷらや土鍋ご飯、きのこ鍋は一度食べたら忘れられない美味しさです。さらに利根川源流の清流イワナ・ヤマメの塩焼き、上州麦豚、地元酒蔵の搾りたて地酒など、冬の山里の美食が旅人を温かく迎えてくれます。"
   }
 ];
@@ -70,7 +70,7 @@ export default function MinakamiOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay#article",
-        "headline": "【11・12月みなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛＆旬きのこ会席の宿5選",
+        "headline": "【冬のみなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛",
         "description": "11月下旬から12月にかけて谷川連峰が白銀の初冠雪を纏い、利根川源流の渓谷に初冬の静寂が広がる群馬「みなかみ温泉郷」。ルレ・エ・シャトー加盟の世界最高峰旅館から天下一の広さを誇る宝川温泉の雪見大露天風呂、清流を望む全室露天風呂付きモダンホテルまで、極上ブランド肉「上州牛」やすき焼き、地元特産の肉厚舞茸きのこ会席を堪能する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/9290/9290.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function MinakamiOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "みなかみ温泉郷の11月・12月の気候や積雪状況はどうですか？車のタイヤ規制は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "みなかみ町は三国山脈（谷川連峰）を境に新潟県と接しているため、11月下旬から12月にかけて日本海側からの寒気の影響で本格的な降雪が始まります。11月の日中最高気温は10℃前後ですが、朝晩は0℃〜3℃近くまで冷え込みます。12月に入ると最高気温も5℃以下となり、水上温泉街や奥利根地域（宝川・湯の小屋方面）は一面の銀世界へと変わります。11月中旬以降にお車で訪れる場合は、必ずスタッドレスタイヤ（冬用タイヤ）の装着またはタイヤチェーンの携行が必須です。雪道の運転が不安な方は、上越新幹線（上毛高原駅）や上越線（水上駅）からの旅館送迎バスや路線バスの利用が安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "みなかみ温泉郷にはどんな温泉地が含まれますか？それぞれの特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "みなかみ温泉郷は「みなかみ18湯」とも呼ばれ、利根川沿いに広がる水上温泉をはじめ、谷川岳の麓に湧く静寂の谷川温泉、天下一の大露天風呂で有名な宝川温泉、白壁の湯治情緒が残る法師温泉、雄大な赤谷湖畔に広がる猿ヶ京温泉など、個性豊かな18の温泉地で構成されています。泉質は主にカルシウム・ナトリウム-硫酸塩・塩化物泉や単純温泉で、無色透明で肌に優しく、保湿・保温効果に優れており、初冬の冷えや筋肉の緊張をほぐす「温まりの湯」として親しまれています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "宝川温泉の『汪泉閣』の大露天風呂は混浴ですか？女性でも安心して入れますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "宝川温泉汪泉閣には、「摩訶の湯」「般若の湯」「子宝の湯」という3つの巨大な混浴露天風呂と、女性専用の「摩耶の湯」の計4つの大露天風呂があります。混浴露天風呂では、男女ともに専用の「湯浴み着（ゆあみぎ）」の着用が義務付けられており、透けにくい厚手の素材で作られているため、女性やカップル、ご家族連れでも安心して混浴大露天風呂の開放感を満喫できます。また、女性専用の露天風呂も約100畳もの広さがあり、プライベートに雪見風呂を楽しみたい女性にも大好評です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京方面からみなかみ温泉郷へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "お車の場合、関越自動車道「練馬IC」から「水上IC」まで約1時間40分〜2時間と、首都圏からのアクセスが極めて良好です。電車の場合、JR上越新幹線「東京駅」から「上毛高原駅」まで最短約66分。上毛高原駅からは各方面への路線バスや各旅館の送迎バスが運行されています。また、在来線の上越線を利用すれば「水上駅」へ直行でき、水上温泉街の中心部へは徒歩や無料送迎でスムーズにアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬のみなかみ温泉郷で絶対に味わうべき地元グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬のみなかみで外せないのが、上州の豊かな大自然と清らかな水で育まれたブランド黒毛和牛「上州牛」です。引き締まった赤身と甘みのある脂のバランスが絶妙で、すき焼きや陶板ステーキで極上の旨みを堪能できます。また、みなかみ町は全国有数の「舞茸（まいたけ）」の産地。肉厚で香りが極めて強い朝採れ舞茸の天ぷらや土鍋ご飯、きのこ鍋は一度食べたら忘れられない美味しさです。さらに利根川源流の清流イワナ・ヤマメの塩焼き、上州麦豚、地元酒蔵の搾りたて地酒など、冬の山里の美食が旅人を温かく迎えてくれます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay#hotels",
         "itemListElement": [
@@ -210,11 +164,11 @@ export default function MinakamiOnsenWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F28063%2F28063.html",
               story: "雄大な谷川岳の麓、清流・谷川のせせらぎが響く自然林の中に佇み、世界的権威あるホテル・レストラン会員組織「ルレ・エ・シャトー」に加盟する日本最高峰の近代和風旅館「谷川温泉 別邸 仙寿庵（せんじゅあん）」。全18室すべてに谷川岳を望む源泉掛け流しの専用露天風呂が完備され、曲面ガラスが美しい現代建築と伝統の数寄屋造りが見事に調和。初冬の凛とした空気の中、谷川連峰の初冠雪を眺めながら入るプライベート露天風呂はまさに一生ものの贅沢です。",
               roomTip: "谷川岳を真正面に望む客室露天風呂付き和洋室。テラスのデイベッドで冬の山風を感じながら、いつでも好きな時に贅沢な源泉浴を満喫。",
-              gourmetTip: "研ぎ澄まされた感性が光る極上山里懐石。最高級上州牛のフィレステーキや炭火焼き、利根川源流の清流イワナ、採れたての地元舞茸や旬の根菜を取り入れた芸術的な料理の数々。",
+              gourmetTip: "研ぎ澄まされた感性が光る極上山里懐石。極上上州牛のフィレステーキや炭火焼き、利根川源流の清流イワナ、採れたての地元舞茸や旬の根菜を取り入れた芸術的な料理の数々。",
               highlights: [
                 "世界基準ルレ・エ・シャトー加盟の最高峰旅館＆全室源泉掛け流し客室露天風呂",
                 "谷川岳の初冠雪パノラマを一望する曲面ガラス回廊と凛とした静謐の美空間",
-                "最高級上州牛フィレステーキと利根川イワナ・特選舞茸が彩る至高の山里懐石"
+                "極上上州牛フィレステーキと利根川イワナ・特選舞茸が彩る至高の山里懐石"
               ]
             },
             {
@@ -301,6 +255,13 @@ export default function MinakamiOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月みなかみ温泉郷の冬名湯と谷川岳雪見風呂】<br className="hidden sm:inline" />
             利根川渓谷露天と谷川岳初冠雪・極上上州牛＆旬きのこ会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初冬の静寂に包まれる谷川連峰の雄大な初冠雪。利根川源流の渓谷露天風呂や天下一の宝川大露天風呂に浸かり、冷えた体を芯から解き放ち、最高峰ブランド肉「上州牛」すき焼きと地元特産の肉厚舞茸きのこ会席を堪能する大人の冬旅。
           </p>
@@ -311,7 +272,7 @@ export default function MinakamiOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月みなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛＆旬きのこ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay/"} />
+        <ShareButtons title={"【冬のみなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛"} url={"https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -339,7 +300,7 @@ export default function MinakamiOnsenWinterPage() {
             11月下旬から12月にかけて、標高1,977mの谷川連峰は真っ白な雪化粧を纏い始め、温泉街の木々にも初雪が舞い降ります。利根川の清らかなせせらぎや滝の音を間近に聴きながら入る雪見露天風呂は、冬のみなかみならではの贅沢。弱アルカリ性の柔らかな硫酸塩泉・単純温泉は、冷えた体を芯からじんわりと温め、湯上がりの肌をしっとりと滑らかに整えてくれます。
           </p>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-            さらにみなかみは、食の魅力も圧巻。赤身と霜降りのバランスが絶妙な最高級ブランド黒毛和牛「上州牛」のすき焼きやステーキ、みなかみ特産の香り高く肉厚な「舞茸」をふんだんに使った土鍋ご飯や天ぷら、利根川清流のイワナなど、冬の山里の恵みが勢揃い。雪見風呂と滋味豊かな美食で、心洗われる贅沢な休日を約束してくれます。
+            さらにみなかみは、食の魅力も圧巻。赤身と霜降りのバランスが絶妙な極上ブランド黒毛和牛「上州牛」のすき焼きやステーキ、みなかみ特産の香り高く肉厚な「舞茸」をふんだんに使った土鍋ご飯や天ぷら、利根川清流のイワナなど、冬の山里の恵みが勢揃い。雪見風呂と滋味豊かな美食で、心洗われる贅沢な休日を約束してくれます。
           </p>
           
           <div className="bg-teal-50/70 rounded-2xl p-5 border border-teal-200/70 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
@@ -545,7 +506,7 @@ export default function MinakamiOnsenWinterPage() {
             </div>
             <div>
               <span className="text-xs font-bold text-teal-800 uppercase tracking-widest">Minakami Winter Feast</span>
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">4. みなかみの初冬グルメ：最高級上州牛・採れたて舞茸・清流イワナ</h2>
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">4. みなかみの初冬グルメ：極上上州牛・採れたて舞茸・清流イワナ</h2>
             </div>
           </div>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
@@ -707,7 +668,17 @@ export default function MinakamiOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月みなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛＆旬きのこ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay/"} />
+        <ShareButtons title={"【冬のみなかみ温泉郷の冬名湯と谷川岳雪見風呂】利根川渓谷露天と谷川岳初冠雪・極上上州牛"} url={"https://croud-travel.pages.dev/winter-gunma-minakami-onsen-tanigawa-yukimi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-minakami-onsen-tanigawa-yukimi-stay" />
 </div>

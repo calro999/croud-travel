@@ -72,6 +72,13 @@ export default function YufuinVsBeppuPage() {
             インスタ映え派 vs 温泉ガチ勢で推しが完全に割れる2つの温泉地
           </div>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight">「由布院 vs 別府 どっちに泊まる？」<br className="hidden md:block"/>温泉の泉質・宿のタイプ・観光スポット・費用を完全比較</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base font-medium text-emerald-50 max-w-2xl leading-relaxed">
             大分が誇る温泉二大巨頭、「由布院」と「別府」。距離は近いのに、実は雰囲気も楽しみ方も全く違うんです。<br />
             「どっちに泊まるべき？」と悩むあなたのために、泉質から宿のタイプ、グルメ、費用まで徹底比較しました。
@@ -228,12 +235,12 @@ export default function YufuinVsBeppuPage() {
                       目安：{hotel.hotelMinCharge.toLocaleString()}円〜 /人
                     </div>
                   )}
-                  {hotel.hotelSpecial && (
+                  ,{hotel.hotelSpecial && (
                     <p className="text-gray-600 text-sm mb-6 flex-grow">
                       {hotel.hotelSpecial}
                     </p>
                   )}
-                  {hotel.affiliateUrl && (
+                  ,{hotel.affiliateUrl && (
                     <a
                       href={hotel.affiliateUrl}
                       target="_blank"
@@ -251,7 +258,7 @@ export default function YufuinVsBeppuPage() {
       )}
     
       
-        {/* Enriched Rakuten Travel Hotel Specs */}
+        ,{/* Enriched Rakuten Travel Hotel Specs */}
         <section data-enriched-rakuten-wiki="true" className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200 space-y-8 my-10">
           <div className="space-y-2 border-b border-stone-200 pb-4">
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">

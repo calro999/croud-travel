@@ -58,6 +58,13 @@ export default function Page() {
             日本三大氷穴・洞窟アドベンチャー特集
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6 leading-tight">日本三大氷穴・洞窟探検宿×ふるさと納税ガイド ｜ 日本全国・旅宿クラウド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-normal">
             真夏でも氷の世界と数億年の石灰岩アート！山梨「富岳風穴・鳴沢氷穴」青木ヶ原樹海の天然クーラーとロイヤルホテル河口湖、沖縄「玉泉洞」東洋一の美しさを誇る三十万本の鍾乳石とおきなわ天然温泉ユインチホテル南城、鹿児島「昇竜洞」沖永良部島ケイビングの聖地とおきえらぶフローラルホテル。日本三大洞窟探検の感動を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。
           </p>
@@ -82,7 +89,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」へは、中央道河口湖ＩＣ－Ｒ１３９を河口湖方面へ約１０分。最寄りの河口湖駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」は『温泉好きも絶賛！湖畔の風吹き抜ける庭園風露天風呂など３種の 開運の湯 は滞在中何度でも入り。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」と「おきえらぶ フローラルホテル ＜沖永良部島＞」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」へは、中央道河口湖ＩＣ－Ｒ１３９を河口湖方面へ約１０分。最寄りの河口湖駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」は『温泉好きも絶賛！湖畔の風吹き抜ける庭園風露天風呂など３種の【開運の湯】は滞在中何度でも入り放題♪』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「露天風呂の宿 開運の湯 ロイヤルホテル河口湖」と「おきえらぶ フローラルホテル ＜沖永良部島＞」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Lead */}
         <section className="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 backdrop-blur shadow-2xl">
@@ -686,6 +693,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大氷穴・洞窟探検宿×ふるさと納税ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-caves-ice-adventure-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-caves-ice-adventure-stay" />
 </div>

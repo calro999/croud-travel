@@ -6,15 +6,15 @@ import { Metadata } from 'next';
 import { Star, MapPin, CheckCircle2, Sparkles, Calendar, Utensils, Compass, ExternalLink, Snowflake, Flame, Building, ThermometerSun } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛＆松葉ガニを堪能する名宿5選',
-  description: '11月から1月、山陰・島根の安来（やすぎ）は白銀の雪と静寂に包まれ、世界が称賛する日本美の最高峰が姿を現します。',
+  title: '【冬の島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛',
+  description: '11月から1月、山陰・島根の安来（やすぎ）は白銀の雪と静寂に包まれ、世界が称賛する日本美の最高峰が姿を現します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '足立美術館 冬 雪景色, 足立美術館 日本庭園 一位, さぎの湯温泉 旅館, しまね和牛 宿, 松葉ガニ 安来 境港, さぎの湯温泉 さぎの湯荘, 安来苑, 竹葉 足立美術館, 皆生シーサイドホテル, ホテルアクシス, 11月 12月 1月 島根旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛＆松葉ガニを堪能する名宿5選',
-    description: '11月から1月、山陰・島根の安来（やすぎ）は白銀の雪と静寂に包まれ、世界が称賛する日本美の最高峰が姿を現します。',
+    title: '【冬の島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛',
+    description: '11月から1月、山陰・島根の安来（やすぎ）は白銀の雪と静寂に包まれ、世界が称賛する日本美の最高峰が姿を現します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/17912/17912.jpg', width: 1200, height: 630, alt: '足立美術館雪景色とさぎの湯温泉名宿' }]
@@ -146,7 +146,7 @@ export default function ShimaneAdachiSaginoyuPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛＆松葉ガニを堪能する名宿5選",
+    name: "【冬の島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛",
     description: "11月から1月、山陰・島根の安来（やすぎ）は白銀の雪と静寂に包まれ、世界が称賛する日本美の最高峰が姿を現します。アメリカの日本庭園専門誌で20年以上連続日本一に君臨し、ミシュラン三ツ星を獲得した「足立美術館」。雪化粧をまとった枯山水庭や白砂青松庭は、額縁越しに眺めると息を呑む一幅の巨大な山水画へと昇華します。美術館のすぐ隣に湧く白鷺伝説の古湯「さぎの湯温泉」、冬の日本海がもたらす味覚の王者「松葉ガニ」、そして口の中でとろける霜降り「しまね和牛」。冬の静寂と至福の温泉美食に癒やされる厳選名宿5選をご紹介します。",
     url: 'https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/',
     breadcrumb: {
@@ -196,7 +196,7 @@ export default function ShimaneAdachiSaginoyuPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛＆松葉ガニを堪能する名宿5選",
+    "headline": "【冬の島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛",
     "description": "11月から1月、山陰・島根の安来（やすぎ）は白銀の雪と静寂に包まれ、世界が称賛する日本美の最高峰が姿を現します。アメリカの日本庭園専門誌で20年以上連続日本一に君臨し、ミシュラン三ツ星を獲得した「足立美術館」。雪化粧をまとった枯山水庭や白砂青松庭は、額縁越しに眺めると息を呑む一幅の巨大な山水画へと昇華します。美術館のすぐ隣に湧く白鷺伝説の古湯「さぎの湯温泉」、冬の日本海がもたらす味覚の王者「松葉ガニ」、そして口の中でとろける霜降り「しまね和牛」。冬の静寂と至福の温泉美食に癒やされる厳選名宿5選をご紹介します。",
     "url": "https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/",
     "publisher": {
@@ -210,7 +210,7 @@ export default function ShimaneAdachiSaginoyuPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛＆松葉ガニを堪能する名宿5選", "item": "https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛", "item": "https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/" }
     ]
   };
 
@@ -237,6 +237,13 @@ export default function ShimaneAdachiSaginoyuPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">白銀の山水画を額縁に望む日本庭園の最高峰<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-200 via-emerald-200 to-amber-200"> 足立美術館雪景色とさぎの湯温泉・しまね和牛と松葉ガニの名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             アメリカ庭園専門誌で20年以上連続日本一に輝く「足立美術館」。雪化粧に包まれた5万坪の枯山水庭は、創設者の言葉通り「生きた一幅の山水画」として息を呑む静謐を放ちます。美術館至近の白鷺伝説息づく「さぎの湯温泉」、冬の日本海が誇る「松葉ガニ」、そして極上の霜降り「しまね和牛」。山陰の冬の美と味覚に抱かれる厳選名宿をお届けします。
@@ -256,7 +263,7 @@ export default function ShimaneAdachiSaginoyuPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛＆松葉ガニを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/"} />
+        <ShareButtons title={"【冬の島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛"} url={"https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -342,7 +349,7 @@ export default function ShimaneAdachiSaginoyuPage() {
               <div className="relative">
                 <span className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-teal-500 border-4 border-stone-900" />
                 <span className="text-xs font-bold text-teal-400 tracking-wider uppercase">DAY 1 夕刻〜夜</span>
-                <h3 className="text-base sm:text-lg font-bold text-white mt-1">18:30 本場松葉ガニづくし＆最高級「しまね和牛ステーキ」会席ディナー</h3>
+                <h3 className="text-base sm:text-lg font-bold text-white mt-1">18:30 本場松葉ガニづくし＆極上「しまね和牛ステーキ」会席ディナー</h3>
                 <p className="text-stone-300 text-xs sm:text-sm mt-2 leading-relaxed">
                   隣接する境港から届いたばかりの冬の王者・松葉ガニの茹でガニや焼きガニ、カニすき鍋と、きめ細やかなサシがとろけるしまね和牛ステーキを贅沢に味わうディナー。島根の銘酒「月山」や「李白」とともに、雪の静寂に包まれる大人の夜を過ごします。
                 </p>
@@ -647,7 +654,17 @@ export default function ShimaneAdachiSaginoyuPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛＆松葉ガニを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/"} />
+        <ShareButtons title={"【冬の島根】米誌20年連続日本一・足立美術館「白銀の日本庭園」雪景色とさぎの湯温泉・極上しまね和牛"} url={"https://croud-travel.pages.dev/winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shimane-adachi-museum-snow-garden-saginoyu-wagyu-stay" />
 </div>

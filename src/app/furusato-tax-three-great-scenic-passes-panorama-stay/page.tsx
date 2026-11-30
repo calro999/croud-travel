@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大峠・高原ドライブ特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大峠＆雲海パノラマ・歴史街道の難所と高原温泉宿×ふるさと納税厳選ガイド碓氷峠・箱根峠・天城峠',
-    description: '山脈を越える風と絶景パノラマを体感する日本の名峠ドライブ！長野・群馬「碓氷峠」めがね橋の煉瓦アーチと旧軽井沢ホテル音羽ノ森、神奈川・静岡「箱根峠」東海道随一の天下の険・芦ノ湖富士山ビュー龍宮殿、静岡伊豆「天城峠」川端康成伊豆の踊子の天城隧道と伊豆長岡温泉ホテル天坊。四季折々の峠道ドライブと高原フレンチ、名湯露天風呂を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '山脈を越える風と絶景パノラマを体感する日本の名峠ドライブ！長野・群馬「碓氷峠」めがね橋の煉瓦アーチと旧軽井沢ホテル音羽ノ森、神奈川・静岡「箱根峠」東海道随一の天下の険・芦ノ湖富士山ビュー龍宮殿、静岡伊豆「天城峠」川端康成伊豆の踊子の天城隧道と伊豆長岡温泉ホテル天坊。四季折々の峠道ドライブと高原フレン…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-scenic-passes-panorama-stay/',
     siteName: 'トラベルポータル',
@@ -156,6 +156,13 @@ export default function Page() {
             日本三大峠・高原ドライブ特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大峠＆雲海パノラマ・歴史街道の絶景名宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             険しい山々を穿ち、国と国、文化と文化を繋いできた歴史ある峠道「日本三大峠・名峠」――アプト式鉄道の遺構・めがね橋や信越国境の雲海パノラマが美しい長野・群馬の「碓氷峠」、箱根八里で「天下の険」と歌われ富士山と芦ノ湖を眼下に望む東海道最大の難所・神奈川の「箱根峠」、そして深い原生林と浄蓮の滝、川端康成の名作『伊豆の踊子』の舞台として知られる伊豆半島の分水嶺・静岡の「天城峠」。四季の紅葉や深緑に彩られたワインディングロードを抜け、静かな高原リゾートや名湯で旅の疲れを癒やす贅沢なひとときを楽天ふるさと納税でお楽しみください。
           </p>
@@ -183,7 +190,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「旧軽井沢 ホテル音羽ノ森」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「旧軽井沢 ホテル音羽ノ森」へは、鉄道：軽井沢駅北口タクシー約3分、徒歩約１２分。最寄りの軽井沢駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「旧軽井沢 ホテル音羽ノ森」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「旧軽井沢 ホテル音羽ノ森」は『軽井沢駅・旧軽井沢銀座まで徒歩約13分。自然豊かな旧軽井沢の景観と伝統を兼ね備えた隠れ家ホ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「旧軽井沢 ホテル音羽ノ森」と「龍宮殿」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「旧軽井沢 ホテル音羽ノ森」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「旧軽井沢 ホテル音羽ノ森」へは、鉄道：軽井沢駅北口タクシー約3分、徒歩約１２分。最寄りの軽井沢駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「旧軽井沢 ホテル音羽ノ森」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「旧軽井沢 ホテル音羽ノ森」は『軽井沢駅・旧軽井沢銀座まで徒歩約13分。自然豊かな旧軽井沢の景観と伝統を兼ね備えた隠れ家ホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「旧軽井沢 ホテル音羽ノ森」と「龍宮殿」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リードセクション */}
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200/80 space-y-4">
@@ -413,7 +420,7 @@ export default function Page() {
                 千畳敷・立山・箱根駒ヶ岳。
               </p>
             </Link>
-            <Link href="/furusato-tax-three-great-gorges-scenery-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-gorges-canyon-onsen-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大名峡＆奇岩絶壁の峡谷リゾート×ふるさと納税完全ガイド
               </div>
@@ -562,7 +569,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -615,6 +622,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-scenic-passes-panorama-stay" />
 </div>
   );

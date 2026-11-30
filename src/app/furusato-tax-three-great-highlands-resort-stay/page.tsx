@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-highlands-resort-stay/" },
-  title: '日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税厳選ガイド志賀高原・軽井沢・白樺湖霧ヶ峰',
+  title: '日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税',
   description: '標高1000〜2000mを吹き抜ける涼風！長野山ノ内「志賀高原」ユネスコエコパークと志賀高原ホテル一望閣、長野「軽井沢高原」明治以来の憧れ避暑地とアパホテル軽井沢駅前軽井沢荘、長野茅野・諏訪「霧ヶ峰・白樺湖」ニッコウキスゲ咲くスカイラインと芹ヶ沢温泉白樺湖ビューホテル。',
   keywords: '日本三大高原・避暑マウンテン特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税厳選ガイド志賀高原・軽井沢・白樺湖霧ヶ峰',
-    description: '標高1000〜2000mを吹き抜ける涼風！長野山ノ内「志賀高原」ユネスコエコパークと志賀高原ホテル一望閣、長野「軽井沢高原」明治以来の憧れ避暑地とアパホテル軽井沢駅前軽井沢荘、長野茅野・諏訪「霧ヶ峰・白樺湖」ニッコウキスゲ咲くスカイラインと芹ヶ沢温泉白樺湖ビューホテル。日本三大高原（三大高原リゾート）の爽快ステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税',
+    description: '標高1000〜2000mを吹き抜ける涼風！長野山ノ内「志賀高原」ユネスコエコパークと志賀高原ホテル一望閣、長野「軽井沢高原」明治以来の憧れ避暑地とアパホテル軽井沢駅前軽井沢荘、長野茅野・諏訪「霧ヶ峰・白樺湖」ニッコウキスゲ咲くスカイラインと芹ヶ沢温泉白樺湖ビューホテル。日本三大高原（三大高原リゾート…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-highlands-resort-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大高原・避暑マウンテン特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大高原＆マウンテンリゾート宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             都会の喧騒を離れ、標高1000mから2000mを超える高地に広がる日本屈指の山岳オアシス「日本三大高原（三大高原リゾート）」――広大な原生林と湖沼群が点在しユネスコエコパークに指定され天然温泉も湧き出る長野山ノ内の「志賀高原」、明治時代に外国人避暑地として開かれて以来、洗練されたクラシックホテルや別荘文化が息づく長野の「軽井沢高原」、そしてビーナスライン沿いにニッコウキスゲの黄色い絨毯やレンゲツツジが咲き乱れ富士山やアルプスを望む「霧ヶ峰・白樺湖・美ヶ原高原」。高原の朝は鳥のさえずりで目覚め、夜は降るような満天の星空が広がります。白樺林に囲まれたリゾートホテルや高原温泉宿を拠点に、信州牛や高原野菜、信州蕎麦の美食を堪能する特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -177,14 +184,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税厳選ガイド志賀高原・軽井沢・白樺湖霧ヶ峰"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-highlands-resort-stay/"} />
+        <ShareButtons title={"日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-highlands-resort-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「志賀高原 ホテル一望閣」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「志賀高原 ホテル一望閣」へは、上信越道信州中野ＩＣより国道２９２号線にて４５分。最寄りの長野駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「志賀高原 ホテル一望閣」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「志賀高原 ホテル一望閣」は『2023年コンドミニアム新客室OPEN★乳緑色が珍しい100％天然かけ流し温泉が自慢★日本。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「志賀高原 ホテル一望閣」と「アパホテル〈軽井沢駅前〉軽井沢荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「志賀高原 ホテル一望閣」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「志賀高原 ホテル一望閣」へは、上信越道信州中野ＩＣより国道２９２号線にて４５分。最寄りの長野駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「志賀高原 ホテル一望閣」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「志賀高原 ホテル一望閣」は『2023年コンドミニアム新客室OPEN★乳緑色が珍しい100％天然かけ流し温泉が自慢★日本一のホタル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「志賀高原 ホテル一望閣」と「アパホテル〈軽井沢駅前〉軽井沢荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -380,7 +387,7 @@ export default function Page() {
           <h2 className="text-lg md:text-xl font-bold text-slate-900 border-l-4 border-emerald-500 pl-3">あわせて読みたい日本の美食・海峡・高原特集</h2>
           <div className="grid md:grid-cols-3 gap-4">
             
-            <Link href="/furusato-tax-three-great-beautiful-forests-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-beautiful-forests-wood-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大美林＆森林浴名湯宿×ふるさと納税完全ガイド
               </div>
@@ -541,11 +548,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税厳選ガイド志賀高原・軽井沢・白樺湖霧ヶ峰"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-highlands-resort-stay/"} />
+        <ShareButtons title={"日本三大高原＆爽快マウンテンリゾート・白樺と星空の露天風呂宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-highlands-resort-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -598,6 +605,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-highlands-resort-stay" />
 </div>
   );

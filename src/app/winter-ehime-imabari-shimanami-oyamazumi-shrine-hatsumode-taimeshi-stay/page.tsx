@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ・甘み極まる瀬戸内真鯛今治鯛めし＆鈍川温泉厳選名宿5選',
-  description: '瀬戸内海に浮かぶ神の島と多島美パノラマ！11〜1月のしまなみ海道は空気が澄み。',
+  title: '【冬の愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ',
+  description: '瀬戸内海に浮かぶ神の島と多島美パノラマ！11〜1月のしまなみ海道は空気が澄み。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '大山祇神社 初詣, 大山祇神社 樹齢2600年, しまなみ海道 冬, 来島海峡大橋, 今治鯛めし, 鈍川温泉, 今治国際ホテル, 大三島 初詣, 亀老山展望公園, 愛媛 冬 旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oyamazumi-shrine-hatsumode-taimeshi-stay/'
   },
   openGraph: {
-    title: '【11・12・1月愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ・甘み極まる瀬戸内真鯛今治鯛めし＆鈍川温泉厳選名宿5選',
-    description: '瀬戸内海に浮かぶ神の島と多島美パノラマ！11〜1月のしまなみ海道は空気が澄み。',
+    title: '【冬の愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ',
+    description: '瀬戸内海に浮かぶ神の島と多島美パノラマ！11〜1月のしまなみ海道は空気が澄み。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oyamazumi-shrine-hatsumode-taimeshi-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function EhimeImabariWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ・甘み極まる瀬戸内真鯛今治鯛めし＆鈍川温泉厳選名宿5選",
+    "headline": "【冬の愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ",
     "description": "瀬戸内海に浮かぶ神の島と多島美パノラマ！11〜1月のしまなみ海道は空気が澄み、来島海峡大橋の雄大な造形美と冬晴れのブルーの海が息を呑む絶景を描き出します。日本総鎮守の尊称を持つ大三島「大山祇神社」では、天然記念物・樹齢2600年の御神木楠が放つ神秘の気息に包まれる厳かな新春初詣。身が締まり脂が乗った冬の瀬戸内真鯛を土鍋でふっくら炊き上げる「今治鯛めし」や来島海峡の海鮮会席、伊予の三湯「鈍川温泉」美肌湯と今治の洗練名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1036/1036.jpg",
     "datePublished": "2026-10-25T06:00:00+09:00",
@@ -87,53 +87,7 @@ export default function EhimeImabariWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "大三島「大山祇神社」の新春初詣の御利益と樹齢2600年御神木の鑑賞ポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "大山祇神社（おおやまづみじんじゃ）は、全国に一万社余りある山祇神社・三島神社の総本社であり、「日本総鎮守」の尊称を持つ四国随一の古社です。大山積大神を御祭神とし、古くより武将たちが戦勝祈願に訪れた歴史から「勝運」「武運長久」、そして現代では航海安全・交通安全・厄除開運の御利益で崇敬を集めています。境内中央に鎮座する御神木「乎知命御手植（おちのみことおてうえ）の楠」は、国指定天然記念物で樹齢約2600年。幹周り11mを超える巨樹で、冬の澄んだ大気の中でその幹の周りを息を止めて時計回りに3周すると願いが叶うという信仰も伝わっています。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬（11・12・1月）のしまなみ海道ドライブ・サイクリングの気候と絶景ポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "冬の瀬戸内海は好天率が高く、空気が乾燥して澄み切るため、遠く本州の山並みや四国カルストまで見渡せる絶景シーズンです。大三島、伯方島、大島を巡る「しまなみ海道」では、大島南端の「亀老山（きろうさん）展望公園」が屈指の展望地。建築家・隈研吾氏設計の展望デッキから見渡す来島海峡大橋と沈む夕陽、そして冬の夕暮れ時の橋のライトアップは息を呑む絶景です。冬のサイクリングやドライブでは海風が冷たいため、ウィンドブレーカーや防風手袋などの防寒対策が必須となります。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "大山祇神社の「宝物館（紫陽殿・国宝館）」が『国宝の島』と呼ばれる理由は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "大山祇神社の宝物館には、源義経が奉納したと伝わる「赤糸威鎧（あかいとおどしよろい）」や源頼朝の「紫綾威鎧」をはじめ、全国の国宝・重要文化財に指定されている日本の武具・甲冑の約8割が保存・展示されています。平重盛や木曾義仲、弁慶ゆかりの武具など、歴史の教科書に登場する武将たちの息吹を間近に体感できる奇跡の空間です。初詣の参拝と合わせて見学することで、日本の武士道と歴史の深淵に触れることができます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "愛媛の二大「鯛めし」の違いと、冬の「今治鯛めし」の美味しさの秘密は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "愛媛県の鯛めしには、南予（宇和島）風と中予・東予（今治・松山）風の二種類があります。宇和島風は生の鯛の刺身を特製のタレと生卵に絡めて熱々ご飯に乗せるのに対し、今治風は新鮮な丸ごとの真鯛を昆布出汁とともに土鍋やお釜でふっくら炊き上げる伝統料理です。特に11月から1月にかけての冬の瀬戸内真鯛は、激流で知られる来島海峡の荒波を泳ぎ抜くことで身が引き締まり、越冬のために上質な脂をたっぷり蓄えています。炊き上がった瞬間に広がる鯛と昆布の上品な芳香、ご飯に染み渡る旨味は冬ならではの極上の味わいです。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "伊予の三湯「鈍川温泉」の泉質・効能と今治からのアクセスは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "鈍川温泉（にぶかわおんせん）は、道後温泉・本谷温泉と並び「伊予の三湯」に数えられる名湯です。今治市街から車で約20分、鈍川渓谷の清流沿いに湧出する温泉は、pH9.9という全国有数の高アルカリ性単純温泉。まるで化粧水の中に浸かっているかのようなトロリとしたぬるぬるの肌触りが特徴で、余分な皮脂や古い角質を落とし、湯上がりは驚くほどすべすべの美肌になると称賛されています。渓谷の冬景色を眺めながらの雪見露天風呂は格別の贅沢です。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -183,7 +137,7 @@ export default function EhimeImabariWinterFeaturePage() {
               access: "JR今治駅より徒歩1分／今治I.Cよりお車にて約10分",
               special: "★開業★／今治駅徒歩1分/・朝食ブッフェ・ウェルカムドリンク・バー飲み放題",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F182564%2F182564.html",
-              story: "JR今治駅直結の最高の機動性を誇る「ＪＲクレメントイン今治」。シンプルで洗練されたナチュラルモダンなデザインが心地よく、全室にシモンズ社製最高級ベッドを導入して極上の眠りを提供しています。ロビーには今治タオルのアメニティバーが用意され、地元ならではの肌触りを体感。早朝のしまなみ海道ドライブや大山祇神社への参拝出発にもストレスなく対応でき、駅前レンタカーとの組み合わせも完璧。ビジネスから観光まで高いクオリティを誇る駅前ホテルです。",
+              story: "JR今治駅直結の最高の機動性を誇る「ＪＲクレメントイン今治」。シンプルで洗練されたナチュラルモダンなデザインが心地よく、全室にシモンズ社製極上ベッドを導入して極上の眠りを提供しています。ロビーには今治タオルのアメニティバーが用意され、地元ならではの肌触りを体感。早朝のしまなみ海道ドライブや大山祇神社への参拝出発にもストレスなく対応でき、駅前レンタカーとの組み合わせも完璧。ビジネスから観光まで高いクオリティを誇る駅前ホテルです。",
               roomTip: "モデレートダブルまたはスーペリアツイン。木の温もりあふれる客室インテリアと清潔なセパレート水回りで快適性抜群。",
               gourmetTip: "1階レストランの和洋朝食ビュッフェ。地元愛媛県産の新鮮卵を使った卵かけご飯やじゃこ天、温かい味噌汁で元気な出発を。",
               highlights: [
@@ -265,11 +219,6 @@ export default function EhimeImabariWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-teal-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -291,6 +240,13 @@ export default function EhimeImabariWinterFeaturePage() {
               11月・12月・1月冬の瀬戸内しまなみ探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「愛媛・今治＆しまなみ海道」<br className="hidden sm:inline" /> 日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！<br /> 冬晴れしまなみ海道パノラマ・甘み極まる今治鯛めし＆鈍川温泉名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               澄み渡る冬の青空と群青の海が織りなす瀬戸内しまなみ海道の多島美。大三島に鎮座する「日本総鎮守」大山祇神社で迎える厳かな新春初詣と、悠久の生命力を放つ樹齢2600年の御神木楠。急流・来島海峡で身を引き締めた冬の真鯛をふっくら炊き上げる極上の今治鯛めしと名物鉄板焼き鳥。伊予の三湯に数えられるpH9.9の美肌湯「鈍川温泉」と今治の洗練名宿を巡る冬の極上旅へご案内します。
             </p>
@@ -308,7 +264,7 @@ export default function EhimeImabariWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ・甘み極まる瀬戸内真鯛今治鯛めし＆鈍川温泉厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oyamazumi-shrine-hatsumode-taimeshi-stay/"} />
+        <ShareButtons title={"【冬の愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oyamazumi-shrine-hatsumode-taimeshi-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -580,7 +536,7 @@ export default function EhimeImabariWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ・甘み極まる瀬戸内真鯛今治鯛めし＆鈍川温泉厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oyamazumi-shrine-hatsumode-taimeshi-stay/"} />
+        <ShareButtons title={"【冬の愛媛】日本総鎮守「大山祇神社」樹齢2600年神木新春初詣！冬晴れしまなみ海道パノラマ"} url={"https://croud-travel.pages.dev/winter-ehime-imabari-shimanami-oyamazumi-shrine-hatsumode-taimeshi-stay/"} />
       </div>
       </main>
       </article>

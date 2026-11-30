@@ -50,6 +50,13 @@ export default function AutumnBudgetHotelsPage() {
             <span>国指定特別名勝昇仙峡の奇岩紅葉＆熱々ほうとう・新酒ワイン</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">「甲府駅前」昇仙峡の錦秋＆名物ほうとう！<br className="hidden sm:inline" />3,000円台〜泊まれる格安・高コスパ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-amber-100/90 max-w-2xl mx-auto leading-relaxed">
             奇岩と清流が織りなす日本一の渓谷美「御嶽昇仙峡」。秋には覚円峰や仙娥滝を包み込むモミジやカエデの錦秋絵巻が広がります。鉄鍋でグツグツ煮込まれる山梨の郷土料理「甲州ほうとう」や解禁されたばかりの「甲州ヌーヴォー」に舌鼓！甲府駅周辺で3,000円台〜泊まれる優良ホテルを厳選。
           </p>
@@ -564,7 +571,17 @@ export default function AutumnBudgetHotelsPage() {
         <ShareButtons title={"甲府駅前：特別名勝昇仙峡の紅葉＆名物ほうとう・甲州ワイン！3,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-yamanashi-kofu-station-shosenkyo-houtou-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-yamanashi-kofu-station-shosenkyo-houtou-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-yamanashi-kofu-station-shosenkyo-houtou-hotels-stay" />
         </div>
 
       </main>

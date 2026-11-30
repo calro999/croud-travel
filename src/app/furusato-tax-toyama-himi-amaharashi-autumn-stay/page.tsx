@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイド',
+  title: '富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ',
   description: '10月・11月の富山・氷見＆雨晴海岸特集！海越しに3,000m級の立山連峰の初冠雪を望む「雨晴海岸」の世界的大絶景、富山湾を一望する氷見温泉郷の海辺露天風呂、11月解禁の冬の王者「ひみ寒ぶり」や新湊直送紅ズワイガニ・白エビをふるさと納税トラベルクーポンで満喫する富山湾の秋旅。',
   keywords: ["富山", "氷見寒ブリ", "紅ズワイガニ", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-toyama-himi-amaharashi-autumn-stay/",
   },
   openGraph: {
-    title: '富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイド',
+    title: '富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ',
     description: '10月・11月の富山・氷見＆雨晴海岸特集！海越しに3,000m級の立山連峰の初冠雪を望む「雨晴海岸」の世界的大絶景、富山湾を一望する氷見温泉郷の海辺露天風呂、11月解禁の冬の王者「ひみ寒ぶり」や新湊直送紅ズワイガニ・白エビをふるさと納税トラベルクーポンで満喫する富山湾の秋旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-toyama-himi-amaharashi-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -26,7 +26,7 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイド",
+    "headline": "富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ",
     "description": "10月・11月の富山・氷見＆雨晴海岸特集！海越しに3,000m級の立山連峰の初冠雪を望む「雨晴海岸」の世界的大絶景、富山湾を一望する氷見温泉郷の海辺露天風呂、11月解禁の冬の王者「ひみ寒ぶり」や新湊直送紅ズワイガニ・白エビをふるさと納税トラベルクーポンで満喫する富山湾の秋旅。",
     "author": {
       "@type": "Organization",
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "富山・氷見＆雨晴海岸・富山湾の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月下旬〜11月下旬（立山連峰初冠雪・氷見寒ブリ漁解禁・紅ズワイガニ）（雨晴海岸から望む冠雪立山連峰・富山湾の朝焼け・11月ひみ寒ぶり宣言）が見頃のピークとなります。山々や渓谷・海岸線の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、楽天ふるさと納税で対象自治体に寄付を行うと、即時〜翌営業日にはアカウントに楽天トラベルクーポンが付与され、そのまま楽天トラベルでの宿泊予約時に割引としてご利用いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "富山・氷見＆雨晴海岸・富山湾へのアクセスや秋旅の注意点はありますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差が大きくなるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は紅葉シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「氷見温泉郷 魚巡りの宿 永芳閣」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「氷見温泉郷 魚巡りの宿 永芳閣」へは、ＪＲ 氷見線 氷見駅から車で１０分（無料送迎あり）/ 車 北陸（東海北陸）自動車道⇒能越自動車道 氷見北ＩＣより５分。最寄りの氷見駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「氷見温泉郷 魚巡りの宿 永芳閣」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「氷見温泉郷 魚巡りの宿 永芳閣」は『北陸の富山を代表する、お魚処氷見の旅館。評判の魚料理と絶景の露天。海一望の客室。貸切風呂無料プランも。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「氷見温泉郷 魚巡りの宿 永芳閣」と「氷見温泉郷 くつろぎの宿 うみあかり」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
 
@@ -90,13 +65,20 @@ export default function Page() {
       />
 
       {/* ヘッダーナビゲーション */}
-      {/* ヒーローセクション */}
+      ,{/* ヒーローセクション */}
       <section className="relative bg-stone-900 text-white py-16 px-4 md:py-24">
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold leading-tight text-white">富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の富山・氷見＆雨晴海岸特集！海越しに3,000m級の立山連峰の初冠雪を望む「雨晴海岸」の世界的大絶景、富山湾を一望する氷見温泉郷の海辺露天風呂、11月解禁の冬の王者「ひみ寒ぶり」や新湊直送紅ズワイガニ・白エビをふるさと納税トラベルクーポンで満喫する富山湾の秋旅。
           </p>
@@ -115,7 +97,7 @@ export default function Page() {
       <main className="max-w-4xl mx-auto px-4 py-12 space-y-12 leading-relaxed">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイド | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-toyama-himi-amaharashi-autumn-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ | 旅宿クラウドふるさと納税","item":"https://croud-travel.pages.dev/furusato-tax-toyama-himi-amaharashi-autumn-stay/"}]}) }}
       />
         {/* イントロダクション */}
         <section className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-stone-200 space-y-4">
@@ -335,7 +317,7 @@ export default function Page() {
         {/* よくある質問（FAQ） */}
         
 
-        {/* 関連特集リンク */}
+        ,{/* 関連特集リンク */}
         <section className="bg-amber-50/50 p-6 rounded-xl border border-amber-200 space-y-4">
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
@@ -452,9 +434,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイド：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイド」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -504,7 +486,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ｜ふるさと納税で泊まれる名宿ガイドで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニで比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -583,6 +565,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"富山・氷見温泉郷と雨晴海岸！富山湾越しの立山連峰初冠雪＆氷見寒ブリ・紅ズワイガニ"} url={"https://croud-travel.pages.dev/furusato-tax-toyama-himi-amaharashi-autumn-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 富山・氷見温泉郷と雨晴海岸の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-toyama-himi-amaharashi-autumn-stay" />
 </div>

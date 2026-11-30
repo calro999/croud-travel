@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛・島原郷土会席の宿5選',
-  description: '11月下旬から12月にかけて雲仙普賢岳や仁田峠を純白に染める自然の芸術「霧氷（花ぼうろ）」と。',
+  title: '【冬の長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛',
+  description: '11月下旬から12月にかけて雲仙普賢岳や仁田峠を純白に染める自然の芸術「霧氷（花ぼうろ）」と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '長崎 雲仙温泉 宿泊, 雲仙温泉 11月 12月, 雲仙宮崎旅館, 旅亭 半水盧, ゆやど 雲仙新湯, 雲仙福田屋, 青雲荘, 雲仙地獄 湯煙, 普賢岳 霧氷 花ぼうろ, 雲仙あかね牛 ステーキ, 島原具雑煮',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛・島原郷土会席の宿5選',
-    description: '11月下旬から12月にかけて雲仙普賢岳や仁田峠を純白に染める自然の芸術「霧氷（花ぼうろ）」と。',
+    title: '【冬の長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛',
+    description: '11月下旬から12月にかけて雲仙普賢岳や仁田峠を純白に染める自然の芸術「霧氷（花ぼうろ）」と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/28126/28126.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛・島原郷土会席の宿5選",
+        alt: "【冬の長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛",
       }
     ],
   },
@@ -58,7 +58,7 @@ const faqList = [
     "a": "お車の場合、長崎自動車道「諫早IC」から国道57号または島原道路を経由して約60分です。福岡（博多）方面からは九州自動車道・長崎自動車道経由で約2時間半〜3時間です。公共交通機関の場合、JR西九州新幹線・長崎本線の「諫早駅」から島鉄バス（雲仙行き）に乗車し約80〜90分で温泉街に到着します。また長崎空港からは空港連絡バスで諫早駅へ出てバスに乗り継ぐか、乗合タクシー等を利用して約1時間40分でアクセス可能です。"
   },
   {
-    "q": "冬の島原半島・雲仙温泉で絶対に味わうべき地元郷土グルメは何ですか？",
+    "q": "冬の島原半島・雲仙温泉でぜひ味わうべき地元郷土グルメは何ですか？",
     "a": "冬の雲仙で外せないのが、豊かな名水と自然で育まれた幻のブランド黒毛和牛「雲仙あかね牛」です。赤身の旨みが強く脂が上品で、ステーキかすき焼きで至福の美味を堪能できます。また島原地方の伝統郷土料理「具雑煮（ぐぞうに）」は、寛永14年（1637年）の島原の乱で天草四郎率いる一揆軍が餅や山海の食材を鍋に入れて炊き込み兵糧にしたのが始まりとされる名物鍋。焼き穴子、鶏肉、餅、根菜の出汁が溶け合った熱々の汁は冬の冷えた体に染み渡ります。さらに橘湾直送の寒ヒラメやクエ、本場の小浜ちゃんぽんも絶品です。"
   }
 ];
@@ -70,7 +70,7 @@ export default function UnzenOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay#article",
-        "headline": "【11・12月長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛・島原郷土会席の宿5選",
+        "headline": "【冬の長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛",
         "description": "11月下旬から12月にかけて雲仙普賢岳や仁田峠を純白に染める自然の芸術「霧氷（花ぼうろ）」と、冬の冷気の中で白い湯煙を轟音とともに噴き上げる「雲仙地獄」。日本最初の国立公園に位置する歴史ある高原温泉街で、冷えた体を芯から解き放つ濃厚な乳白色の強酸性硫黄泉、幻の極上黒毛和牛「雲仙あかね牛」、島原伝統の具雑煮会席を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28126/28126.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function UnzenOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "雲仙温泉の11月・12月の気候や寒さはどのくらいですか？霧氷（花ぼうろ）はいつ見られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "雲仙温泉街は標高約700mの高原に位置するため、平地（諫早や長崎市街）よりも気温が4〜5℃低くなります。11月の日中は10℃〜13℃程度ですが朝晩は2℃〜5℃まで冷え込みます。12月に入ると最高気温でも5℃〜8℃、最低気温は氷点下となり、雪が舞うこともあります。防寒ダウンジャケット、手袋、マフラーが必須です。冬の風物詩である「霧氷（花ぼうろ）」は、雲仙普賢岳（標高1,359m）や妙見岳、仁田峠周辺で例年11月下旬〜12月に初観測されます。氷点下の過冷却の水滴が強風で木々に吹き付けられて白い氷の花を咲かせる現象で、雲仙ロープウェイから眺める白銀の山肌は息をのむ美しさです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "『雲仙地獄』の見どころと、冬ならではの魅力について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "雲仙地獄は、白い奇岩が広がる荒涼とした大地から最高120℃の熱湯と噴気が轟音とともに噴き出す雲仙温泉最大の観光名所です。「大叫喚地獄」「お糸地獄」「清七地獄」など約30の地獄があり、硫黄の噴気の中に整備された遊歩道を歩くことができます。特に気温が下がる11月・12月の初冬は、外気と温泉熱の温度差によって立ち上る白い湯煙の量が格段に増え、地獄全体が真っ白な蒸気に包まれる年間で最も迫力ある幻想的な光景に出会えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "雲仙温泉の泉質や効能、肌への影響について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "雲仙温泉の泉質は、主にpH2.0前後の強酸性・含硫黄-アルミニウム-硫酸塩泉（硫黄泉）です。湯船は乳白色に濁り、湯の花が豊富に舞っています。強い酸性と硫黄成分には強力な殺菌効果があり、湿疹やアトピーなどの皮膚病、切り傷、慢性皮膚炎に優れた効能を発揮します。また、血管を拡張して血行を促進するため、冬の冷え性や神経痛、疲労回復に抜群の効果があります。酸性が強いため、石鹸が泡立ちにくい特性がありますが、古い角質を落として肌をつるつるに整える「美肌・若返りの湯」として親しまれています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "長崎空港やJR長崎駅、福岡方面から雲仙温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "お車の場合、長崎自動車道「諫早IC」から国道57号または島原道路を経由して約60分です。福岡（博多）方面からは九州自動車道・長崎自動車道経由で約2時間半〜3時間です。公共交通機関の場合、JR西九州新幹線・長崎本線の「諫早駅」から島鉄バス（雲仙行き）に乗車し約80〜90分で温泉街に到着します。また長崎空港からは空港連絡バスで諫早駅へ出てバスに乗り継ぐか、乗合タクシー等を利用して約1時間40分でアクセス可能です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の島原半島・雲仙温泉で絶対に味わうべき地元郷土グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の雲仙で外せないのが、豊かな名水と自然で育まれた幻のブランド黒毛和牛「雲仙あかね牛」です。赤身の旨みが強く脂が上品で、ステーキかすき焼きで至福の美味を堪能できます。また島原地方の伝統郷土料理「具雑煮（ぐぞうに）」は、寛永14年（1637年）の島原の乱で天草四郎率いる一揆軍が餅や山海の食材を鍋に入れて炊き込み兵糧にしたのが始まりとされる名物鍋。焼き穴子、鶏肉、餅、根菜の出汁が溶け合った熱々の汁は冬の冷えた体に染み渡ります。さらに橘湾直送の寒ヒラメやクエ、本場の小浜ちゃんぽんも絶品です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay#hotels",
         "itemListElement": [
@@ -189,11 +143,11 @@ export default function UnzenOnsenWinterPage() {
               access: "ＪＲ諫早駅下車バス８０分、長崎自動車道諫早ICより島原道路へ乗換え長野ICより車で５０分",
               special: "【2022年12月新築リニューアル】雲の中のラグジュアリーリゾート",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F28126%2F28126.html",
-              story: "創業から百余年の歴史を紡ぎ、2022年12月に「雲の中のラグジュアリーリゾート」として全面新築リニューアルオープンを果たした雲仙屈指の最高級旅館「雲仙宮崎旅館」。雲仙地獄のすぐ隣に広がる敷地には日本庭園が美しく広がり、白濁した濃厚な硫黄泉を湛える大浴場や露天風呂、庭園テラスが備わります。洗練された現代建築と日本の伝統美が見事に融合し、初冬の静寂と立ち上る地獄の湯煙を眺めながら優雅な湯浴みを楽しめます。",
+              story: "創業から百余年の歴史を紡ぎ、2022年12月に「雲の中のラグジュアリーリゾート」として全面新築リニューアルオープンを果たした雲仙屈指の極上旅館「雲仙宮崎旅館」。雲仙地獄のすぐ隣に広がる敷地には日本庭園が美しく広がり、白濁した濃厚な硫黄泉を湛える大浴場や露天風呂、庭園テラスが備わります。洗練された現代建築と日本の伝統美が見事に融合し、初冬の静寂と立ち上る地獄の湯煙を眺めながら優雅な湯浴みを楽しめます。",
               roomTip: "日本庭園または雲仙地獄の湯煙を望むバルコニー付きラグジュアリー和洋室。床暖房完備の快適な空間で、大きなガラス窓から冬の雲仙の情景を堪能。",
               gourmetTip: "全国各地の名店で腕を磨いた総料理長が手がける新日本料理会席。長崎・島原半島の豊かなテロワールを表現し、極上雲仙あかね牛のフィレステーキ、橘湾の寒ビラメやクエ、島原旬野菜を取り入れた芸術的な一皿が続きます。",
               highlights: [
-                "2022年12月新築オープンの最高級リゾート＆雲仙地獄に隣接する日本庭園絶景露天",
+                "2022年12月新築オープンの極上リゾート＆雲仙地獄に隣接する日本庭園絶景露天",
                 "全室地獄または日本庭園ビュー＆床暖房完備のラグジュアリー和洋室",
                 "長崎・島原のテロワールを表現した極上雲仙あかね牛フィレと橘湾寒ビラメ会席"
               ]
@@ -301,6 +255,13 @@ export default function UnzenOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月長崎雲仙温泉の冬名湯と普賢岳霧氷】<br className="hidden sm:inline" />
             雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛・島原郷土会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初冬の冷気の中で轟音を響かせ白い湯煙を噴き上げる雲仙地獄。日本最初の国立公園に位置する歴史ある高原温泉街で、冷えた体を芯から解き放つ濃厚な乳白色の強酸性硫黄泉、仁田峠の純白の霧氷（花ぼうろ）と極上雲仙あかね牛を堪能する大人の冬旅。
           </p>
@@ -311,7 +272,7 @@ export default function UnzenOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛・島原郷土会席の宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay/"} />
+        <ShareButtons title={"【冬の長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛"} url={"https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -685,7 +646,7 @@ export default function UnzenOnsenWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-emerald-200 transition">嬉野温泉 日本三大美肌の湯ととろける温泉湯豆腐の宿</h3>
             </Link>
             <Link 
-              href="/winter-kumamoto-kurokawa-yuakari-illumination-stay/"
+              href="/winter-kumamoto-kurokawa-onsen-yuakari-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-emerald-300 font-semibold block mb-1">熊本・黒川温泉</span>
@@ -707,7 +668,17 @@ export default function UnzenOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛・島原郷土会席の宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay/"} />
+        <ShareButtons title={"【冬の長崎雲仙温泉の冬名湯と普賢岳霧氷】雲仙地獄の湯煙・乳白色の硫黄泉露天と極上雲仙あかね牛"} url={"https://croud-travel.pages.dev/winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagasaki-unzen-onsen-jigoku-mist-beef-stay" />
 </div>

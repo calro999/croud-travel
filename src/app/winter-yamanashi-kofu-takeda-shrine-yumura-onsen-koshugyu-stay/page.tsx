@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と熱々ほうとう・極上甲州牛の名宿5選',
-  description: '冬の山梨・甲府盆地は、白雪をまとった霊峰富士や南アルプス、八ヶ岳の壮大な連峰が青空に際立つ絶景の季節。',
+  title: '【冬の山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と',
+  description: '冬の山梨・甲府盆地は、白雪をまとった霊峰富士や南アルプス、八ヶ岳の壮大な連峰が青空に際立つ絶景の季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '甲府 ホテル, 武田神社 初詣, 湯村温泉, 常磐ホテル, 信玄の隠し湯, 甲州牛 すき焼き, 甲府 ほうとう, 甲府城 富士山, 11月 12月 1月 山梨 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamanashi-kofu-takeda-shrine-yumura-onsen-koshugyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と熱々ほうとう・極上甲州牛の名宿5選',
-    description: '冬の山梨・甲府盆地は、白雪をまとった霊峰富士や南アルプス、八ヶ岳の壮大な連峰が青空に際立つ絶景の季節。',
+    title: '【冬の山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と',
+    description: '冬の山梨・甲府盆地は、白雪をまとった霊峰富士や南アルプス、八ヶ岳の壮大な連峰が青空に際立つ絶景の季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamanashi-kofu-takeda-shrine-yumura-onsen-koshugyu-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/9045/9045.jpg', width: 1200, height: 630, alt: '武田神社新春初詣と湯村温泉雪見風呂' }]
@@ -232,8 +232,15 @@ export default function YamanashiKofuYumuraPage() {
             11月・12月・1月冬の特選旅｜山梨・甲府＆湯村温泉
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">武田神社新春初詣＆富士山・南アルプス雪景色！<br className="hidden sm:inline" /> 開湯1200年信玄の隠し湯「湯村温泉」と熱々ほうとう・甲州牛の名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100/90 leading-relaxed max-w-4xl mb-8">
-            冬の甲府盆地を包む凛とした冷気と、白銀に輝く富士山・南アルプス連峰の圧倒的なパノラマ。武田信玄公の館跡に建ち勝運を授かる「武田神社」での新春初詣、甲府城跡天守台からの雪景色。そして開湯1200年、信玄公が合戦の傷を癒やした「信玄の隠し湯・湯村温泉」の柔らかく温かい名湯。冬の底冷えに染み渡る熱々のかぼちゃほうとうと、最高級霜降り「甲州牛」のすき焼き。甲斐の歴史とぬくもりに浸る名宿を詳しく紹介します。
+            冬の甲府盆地を包む凛とした冷気と、白銀に輝く富士山・南アルプス連峰の圧倒的なパノラマ。武田信玄公の館跡に建ち勝運を授かる「武田神社」での新春初詣、甲府城跡天守台からの雪景色。そして開湯1200年、信玄公が合戦の傷を癒やした「信玄の隠し湯・湯村温泉」の柔らかく温かい名湯。冬の底冷えに染み渡る熱々のかぼちゃほうとうと、極上霜降り「甲州牛」のすき焼き。甲斐の歴史とぬくもりに浸る名宿を詳しく紹介します。
           </p>
           <div className="flex flex-wrap gap-4 text-xs sm:text-sm text-red-200">
             <span className="flex items-center gap-1.5"><MapPin className="w-4 h-4 text-red-400" /> 山梨県甲府市・湯村温泉・武田神社</span>
@@ -243,7 +250,7 @@ export default function YamanashiKofuYumuraPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と熱々ほうとう・極上甲州牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-kofu-takeda-shrine-yumura-onsen-koshugyu-stay/"} />
+        <ShareButtons title={"【冬の山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と"} url={"https://croud-travel.pages.dev/winter-yamanashi-kofu-takeda-shrine-yumura-onsen-koshugyu-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -270,7 +277,7 @@ export default function YamanashiKofuYumuraPage() {
               初詣の寒さで冷えた身体を優しく解きほぐしてくれるのが、甲府市北西部に位置する「湯村温泉（ゆむらおんせん）」です。平安時代の弘法大師空海による開湯伝説を持ち、戦国時代には武田信玄公が合戦で負った傷や疲労を癒やす陣中療養地「信玄の隠し湯」として利用した名湯。弱アルカリ性単純温泉の柔らかな湯は、肌への刺激が少なくじんわりと身体の芯まで温め、湯上がり後も温もりが長時間持続します。太宰治や井伏鱒二など昭和の文豪たちが執筆のために逗留したことでも知られ、どこか懐かしい湯治場の静けさが旅情を深めてくれます。
             </p>
             <p>
-              そして甲府の冬を語る上で欠かせないのが、身体を芯から温めるご当地グルメの筆頭「甲州ほうとう」です。自家製味噌をベースにした濃厚な出汁に、かぼちゃ、里芋、白菜、きのこなどの根菜をたっぷり入れ、平打ちの生麺をそのまま煮込む熱々の鍋料理。とろけたかぼちゃの自然な甘みがスープに溶け出し、冷えた身体に染み渡る美味しさは冬ならでは。さらに山梨県が誇る最高級黒毛和牛「甲州牛」の霜降りすき焼きやステーキ、B級グルメで一世を風靡した「甲府鳥もつ煮」など、甲斐の豊かな食の恵みが冬の贅沢な滞在を彩ります。
+              そして甲府の冬を語る上で欠かせないのが、身体を芯から温めるご当地グルメの筆頭「甲州ほうとう」です。自家製味噌をベースにした濃厚な出汁に、かぼちゃ、里芋、白菜、きのこなどの根菜をたっぷり入れ、平打ちの生麺をそのまま煮込む熱々の鍋料理。とろけたかぼちゃの自然な甘みがスープに溶け出し、冷えた身体に染み渡る美味しさは冬ならでは。さらに山梨県が誇る極上黒毛和牛「甲州牛」の霜降りすき焼きやステーキ、B級グルメで一世を風靡した「甲府鳥もつ煮」など、甲斐の豊かな食の恵みが冬の贅沢な滞在を彩ります。
             </p>
           </div>
 
@@ -302,7 +309,7 @@ export default function YamanashiKofuYumuraPage() {
               </div>
               <h3 className="font-bold text-slate-900 text-base">熱々ほうとう鍋＆極上甲州牛</h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                かぼちゃと旬根菜が溶け合う熱々ほうとうと、最高級霜降り黒毛和牛「甲州牛」のすき焼き・ステーキ会席。
+                かぼちゃと旬根菜が溶け合う熱々ほうとうと、極上霜降り黒毛和牛「甲州牛」のすき焼き・ステーキ会席。
               </p>
             </div>
           </div>
@@ -495,7 +502,7 @@ export default function YamanashiKofuYumuraPage() {
                 <li><strong className="text-slate-900">12:30 老舗店で名物ほうとうランチ</strong>：駅前の老舗ほうとう専門店で、甘いかぼちゃと旬根菜が溶け合う熱々ほうとうを味わう。</li>
                 <li><strong className="text-slate-900">14:00 武田神社へ新春参拝</strong>：バスで武田神社へ。信玄公館跡の神聖な空気の中、勝運・開運祈願とお守り・福みくじを拝受。</li>
                 <li><strong className="text-slate-900">16:00 湯村温泉へチェックイン</strong>：開湯1200年の信玄の隠し湯宿へ。弱アルカリ性の上質な温泉で冷えた身体をじっくり温める。</li>
-                <li><strong className="text-slate-900">18:30 甲州牛会席と甲州ワインディナー</strong>：最高級黒毛和牛「甲州牛」の霜降りすき焼きやステーキ、山梨産ワインを堪能。</li>
+                <li><strong className="text-slate-900">18:30 甲州牛会席と甲州ワインディナー</strong>：極上黒毛和牛「甲州牛」の霜降りすき焼きやステーキ、山梨産ワインを堪能。</li>
               </ol>
             </div>
 
@@ -603,7 +610,17 @@ export default function YamanashiKofuYumuraPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と熱々ほうとう・極上甲州牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-kofu-takeda-shrine-yumura-onsen-koshugyu-stay/"} />
+        <ShareButtons title={"【冬の山梨】武田神社新春初詣＆富士山・南アルプス雪景色！開湯1200年信玄の隠し湯「湯村温泉」と"} url={"https://croud-travel.pages.dev/winter-yamanashi-kofu-takeda-shrine-yumura-onsen-koshugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamanashi-kofu-takeda-shrine-yumura-onsen-koshugyu-stay" />
 </div>

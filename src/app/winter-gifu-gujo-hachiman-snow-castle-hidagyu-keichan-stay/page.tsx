@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名宿5選',
-  description: '冬の岐阜・奥美濃は、日本最古の木造再建城「郡上八幡城」が純白の雪をまとい、城下町の水路に清流がせせらぐ静謐な小京都の季節。',
+  title: '【冬の岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名',
+  description: '冬の岐阜・奥美濃は、日本最古の木造再建城「郡上八幡城」が純白の雪をまとい、城下町の水路に清流がせせらぐ静謐な小京都の季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '郡上八幡 ホテル, 郡上八幡城 雪景色, 宗祇水, 奥美濃 鶏ちゃん, 飛騨牛 すき焼き, うだつの上がる町並み 美濃, 郡上八幡積翠園, 11月 12月 1月 岐阜 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gifu-gujo-hachiman-snow-castle-hidagyu-keichan-stay/"
   },
   openGraph: {
-    title: '【11・12・1月岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名宿5選',
-    description: '冬の岐阜・奥美濃は、日本最古の木造再建城「郡上八幡城」が純白の雪をまとい、城下町の水路に清流がせせらぐ静謐な小京都の季節。',
+    title: '【冬の岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名',
+    description: '冬の岐阜・奥美濃は、日本最古の木造再建城「郡上八幡城」が純白の雪をまとい、城下町の水路に清流がせせらぐ静謐な小京都の季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gifu-gujo-hachiman-snow-castle-hidagyu-keichan-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/41124/41124.jpg', width: 1200, height: 630, alt: '雪化粧の郡上八幡城と宗祇水' }]
@@ -45,7 +45,7 @@ export default function GifuGujoHachimanPage() {
               gourmetTip: "「飛騨牛会席ディナー」。美しい霜降りのA5等級飛騨牛を贅沢に味わう陶板焼きと、名水で仕込んだ奥美濃の地酒の絶妙なペアリング。",
               highlights: [
                 "郡上八幡城登城口の麓・城下町散策に絶好のロケーション・露天風呂と奥美濃の山並み",
-                "最高級A5飛騨牛の陶板焼きやすき焼き＆奥美濃清流魚の手作り和会席ディナー",
+                "極上A5飛騨牛の陶板焼きやすき焼き＆奥美濃清流魚の手作り和会席ディナー",
                 "冬の冷え切った身体を包み込む柔らかな温浴・静寂に包まれた和洋室での休息"
               ]
             },
@@ -231,6 +231,13 @@ export default function GifuGujoHachimanPage() {
             11月・12月・1月冬の特選旅｜岐阜・郡上八幡＆美濃
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">奥美濃の小京都・郡上八幡城雪景色＆宗祇水！<br className="hidden sm:inline" /> 名物鶏ちゃんと極上飛騨牛すき焼きの名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             清流長良川の源流域に抱かれた奥美濃の小京都・郡上八幡。冬の冷え込みとともに日本最古の木造再建城「郡上八幡城」は純白の雪をまとい、息をのむ白銀の「積翠城」へと変貌します。名水百選第1号の宗祇水、水路が巡る格子戸の町並み、美濃市「うだつの上がる町並み」の気品。そして香ばしい味噌ダレが染み渡る熱々の奥美濃名物「鶏ちゃん」と、岐阜が世界に誇る極上「飛騨牛」のすき焼き。静寂と温もりに包まれる冬の厳選宿をご案内します。
           </p>
@@ -242,7 +249,7 @@ export default function GifuGujoHachimanPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-gujo-hachiman-snow-castle-hidagyu-keichan-stay/"} />
+        <ShareButtons title={"【冬の岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名"} url={"https://croud-travel.pages.dev/winter-gifu-gujo-hachiman-snow-castle-hidagyu-keichan-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -601,7 +608,17 @@ export default function GifuGujoHachimanPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-gujo-hachiman-snow-castle-hidagyu-keichan-stay/"} />
+        <ShareButtons title={"【冬の岐阜】奥美濃の小京都・郡上八幡城雪景色＆宗祇水！名物鶏ちゃんと極上飛騨牛すき焼きを味わう名"} url={"https://croud-travel.pages.dev/winter-gifu-gujo-hachiman-snow-castle-hidagyu-keichan-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gifu-gujo-hachiman-snow-castle-hidagyu-keichan-stay" />
 </div>

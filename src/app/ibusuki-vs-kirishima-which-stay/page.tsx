@@ -53,42 +53,10 @@ export default function IbusukiVsKirishimaPage() {
     }
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "指宿と霧島、温泉旅行なら結局どっちがおすすめ？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "「唯一無二のデトックス体験や南国オーシャンビューを楽しみたいなら指宿」、「白濁した濃厚な硫黄泉や森林浴、神秘的な歴史・パワースポットを重視するなら霧島」がおすすめです。日程に余裕があれば、鹿児島空港を拠点に霧島で1泊、南下して指宿で1泊の2泊3日ハシゴ旅が最高の鹿児島満喫コースです。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "鹿児島空港からのアクセスはどちらが便利ですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "鹿児島空港からは「霧島温泉」が圧倒的に近いです。空港から車や直行バスで約30〜40分で到着します。一方、「指宿温泉」は空港から車や高速バスで約1時間40分〜2時間程度かかります。初日に飛行機で遅く到着する場合は霧島、鹿児島市内観光（桜島・天文館）と組み合わせるなら指宿がスムーズです。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "指宿の砂むし温泉と霧島の泥湯温泉の違いは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "指宿の「砂むし温泉」は、海岸から湧き出る温泉熱で温められた砂を体全体にかける温熱療法で、通常の入浴の約3〜4倍のデトックス効果と血流改善が期待されます。霧島の「泥湯」は、温泉成分を含んだ天然の微細な泥を肌に塗りパックする美容体験で、古い角質を落としてツルツルの美肌へと導く効果があります。"
-        }
-      }
-    ]
-  };
-
+  
   return (
     <article className="min-h-screen bg-stone-50 text-stone-900 antialiased font-sans selection:bg-amber-100 selection:text-amber-900 pb-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
       {/* Hero Header */}
       <header className="relative w-full bg-stone-900 text-white py-16 md:py-24 px-4 sm:px-6 lg:px-8 border-b border-stone-800">
         <div className="max-w-5xl mx-auto space-y-6">
@@ -98,6 +66,13 @@ export default function IbusukiVsKirishimaPage() {
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-amber-50">指宿 vs 霧島 どっちに泊まる？<br className="hidden sm:inline" />
             泉質・砂むし・絶景・観光スタイルで選ぶ鹿児島の極上温泉旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base sm:text-lg leading-relaxed max-w-3xl">
             南国の潮風と海岸線に湧く天然砂むし温泉の「指宿（いぶすき）」か、原生林の山懐に白濁の硫黄泉が自噴する天孫降臨の地「霧島（きりしま）」か。鹿児島を代表する二大温泉地それぞれの圧倒的な魅力と、あなたに最適な宿選びを紐解きます。
           </p>
@@ -541,7 +516,17 @@ export default function IbusukiVsKirishimaPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"指宿 vs 霧島 どっちに泊まる？泉質・砂むし・絶景・観光スタイルで選ぶ鹿児島の二大温泉地比較ガイド"} url={"https://croud-travel.pages.dev/ibusuki-vs-kirishima-which-stay/"} />
       </div>
-          <HubRelatedPosts currentSlug="ibusuki-vs-kirishima-which-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="ibusuki-vs-kirishima-which-stay" />
         </section>
 
       </main>

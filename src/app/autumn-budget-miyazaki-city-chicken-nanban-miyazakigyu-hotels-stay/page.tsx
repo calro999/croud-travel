@@ -50,6 +50,13 @@ export default function AutumnBudgetFeaturePage() {
             <span>本場発祥チキン南蛮＆極上宮崎牛・地鶏炭火焼</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">「宮崎市街」本場チキン南蛮＆宮崎牛へ！<br className="hidden sm:inline" />2,000円台〜泊まれる中心部格安・高コスパ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-teal-100/90 max-w-2xl mx-auto leading-relaxed">
             南国の心地よい秋風が吹き抜ける宮崎のメインストリート・橘通り！名店「おぐら」で味わう本場発祥のチキン南蛮に、ジューシーな宮崎牛ステーキ、香ばしい地鶏の炭火焼きと本格芋焼酎。ドライブや観光のハブとなる宮崎市中心部で、1泊2,000円台〜3,000円台から泊まれる厳選宿をご紹介。
           </p>
@@ -567,7 +574,17 @@ export default function AutumnBudgetFeaturePage() {
         <ShareButtons title={"宮崎市街：本場チキン南蛮＆極上宮崎牛！2,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-miyazaki-city-chicken-nanban-miyazakigyu-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-miyazaki-city-chicken-nanban-miyazakigyu-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 宮崎市街：本場チキン南蛮＆極上宮崎牛の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-miyazaki-city-chicken-nanban-miyazakigyu-hotels-stay" />
         </div>
 
       </main>

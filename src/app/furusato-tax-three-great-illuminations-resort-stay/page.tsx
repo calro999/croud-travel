@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '日本三大イルミネーション直結リゾートホテル×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ光のステイ',
+  title: '日本三大イルミネーション直結リゾートホテル×ふるさと納税',
   description: '日本屈指の光の祭典！栃木「あしかがフラワーパーク」光の花の庭、長崎「ハウステンボス」世界最大1,300万球のイルミネーション直営リゾート、北海道「さっぽろホワイトイルミネーション」大通公園ビューホテル。冬の夜空を彩る幻想的な光の世界を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
   keywords: ["2026年最新", "あしかが", "ハウステンボス", "さっぽろ光のステイ", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-resort-stay/"
   },
   openGraph: {
-    title: '日本三大イルミネーション直結リゾートホテル×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ光のステイ',
+    title: '日本三大イルミネーション直結リゾートホテル×ふるさと納税',
     description: '日本屈指の光の祭典！栃木「あしかがフラワーパーク」光の花の庭、長崎「ハウステンボス」世界最大1,300万球のイルミネーション直営リゾート、北海道「さっぽろホワイトイルミネーション」大通公園ビューホテル。冬の夜空を彩る幻想的な光の世界を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-resort-stay/',
     type: 'article',
@@ -56,6 +56,13 @@ export default function FurusatoFeaturePage() {
             <span>日本三大イルミネーション・光のリゾート特集</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">日本三大イルミネーション直結リゾートホテル×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             夜の闇を鮮やかに染め上げる幾千万もの光の粒。夜景鑑賞士が選ぶ「日本三大イルミネーション」――栃木のあしかがフラワーパーク、長崎のハウステンボス、北海道のさっぽろホワイトイルミネーション。藤棚を再現した奇跡の光のトンネル、中世ヨーロッパの街並み全体が光り輝く王国、そして白雪とオブジェが織りなす北国のファンタジー。会場直結や無料送迎付きの快適ホテルを楽天ふるさと納税で予約すれば、冷えた身体を天然温泉で温めながら最高峰の光の芸術を心ゆくまで堪能できます。
           </p>
@@ -78,7 +85,7 @@ export default function FurusatoFeaturePage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大イルミネーション直結リゾートホテル×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ光のステイ"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-resort-stay/"} />
+        <ShareButtons title={"日本三大イルミネーション直結リゾートホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-resort-stay/"} />
       </div>
 
       {/* メリット3選 */}
@@ -631,46 +638,11 @@ export default function FurusatoFeaturePage() {
       </section>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大イルミネーション直結リゾートホテル×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ光のステイ"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-resort-stay/"} />
+        <ShareButtons title={"日本三大イルミネーション直結リゾートホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-resort-stay/"} />
       </div>
       
       {/* ❓ よくある質問 FAQ（構造化データ＆表示部） */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              }
-            ]
-          })
-        }}
-      />
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -727,6 +699,16 @@ export default function FurusatoFeaturePage() {
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
       
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-illuminations-resort-stay" />
 </div>
   );

@@ -114,6 +114,13 @@ export default function WinterFeaturePage() {
               <span>冬の厳選旅行特集（11月・12月・1月）</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug">「極寒の奇跡ジュエリーアイスとモール温泉」2026-2027年冬の十勝川温泉＆極上サウナ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm md:text-base text-cyan-100/90 max-w-2xl mx-auto leading-relaxed">
               太平洋の大津海岸に打ち上げられる透明な氷の結晶「ジュエリーアイス」！世界でも希少な琥珀色の美肌湯「十勝川モール温泉」と本格フィンランド式サウナ、十勝牛やラクレットチーズを堪能する極上冬宿5選。
             </p>

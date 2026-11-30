@@ -68,46 +68,8 @@ export default function IkahoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-gunma-ikaho-stone-steps-joshu-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-gunma-ikaho-stone-steps-joshu-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "伊香保温泉の11月・12月の気候と服装、雪の心配はありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "伊香保温泉は標高約700m前後の榛名山中腹に位置するため、平野部（前橋や高崎）よりも気温が約4〜5度低くなります。11月の平均気温は約8〜10度、朝晩は5度を下回ります。12月に入ると最高気温が10度未満、朝晩は氷点下に達することもあります。防寒性の高い厚手のコートやダウンジャケット、手袋やマフラーが必須です。降雪は11月は稀ですが、12月中旬以降は雪が降ることがあるため、お車の場合は必ずスタッドレスタイヤを装着してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "伊香保温泉の「黄金の湯」と「白銀の湯」の違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "伊香保温泉には2つの異なる源泉があります。「黄金の湯（こがねのゆ）」は開湯以来湧き続ける硫酸塩泉で、湧出時は無色透明ですが空気に触れると鉄分が酸化して茶褐色に変化します。刺激が少なく体を芯から温めて血行を促すため『子宝の湯』としても古くから愛されています。一方、「白銀の湯（しろがねのゆ）」は近年湧出が確認されたメタけい酸を豊富に含む単純温泉で、無色透明でさらりとした肌触りが特徴。肌の新陳代謝を整える美肌の湯として評判です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "石段街の365段を歩く際の所要時間や見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "石段街の最下段から最上段の伊香保神社までは、普通に歩いて約15〜20分程度です。途中には射的場、足湯（辰の湯）、温泉まんじゅう発祥の店、お土産処などが立ち並び、立ち寄りながら散策すると約1時間〜1時間半ほど楽しめます。11月・12月の夕暮れ時（16時半頃）からは提灯に明かりが灯り、ノスタルジックで温かい情緒あふれる風景が広がります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "伊香保温泉の名物グルメにはどのようなものがありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "群馬が誇る最高峰ブランド黒毛和牛「上州牛」のすき焼きやステーキ、日本三大うどんの一つに数えられるコシの強い「水沢うどん」、茶褐色の生地で漉し餡を包んだ「湯の花まんじゅう（温泉まんじゅう）」、群馬特産の刺身こんにゃくや下仁田葱、岩魚の塩焼きなどが代表的です。特に冬の時期は熱々のすき焼きや鍋料理が各旅館で大人気です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-gunma-ikaho-stone-steps-joshu-beef-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function IkahoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月伊香保温泉の初冬散策】<br className="hidden sm:inline" />
             365段の石段街と黄金の湯・上州牛会席を味わう名旅館5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             榛名山麓の澄み渡る初冬の青空に、湯けむりがまっすぐ立ち上る。夕暮れに赤く灯る石段街の提灯、鉄分香る茶褐色の名湯「黄金の湯」に浸かり、極上の上州牛すき焼きに舌鼓を打つ至福の週末旅へ。
           </p>
@@ -652,7 +621,7 @@ export default function IkahoWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-white p-4 rounded-2xl border border-stone-200/80 hover:border-amber-700 hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-extrabold text-amber-800 uppercase block mb-1">東北の初雪特集</span>
@@ -677,6 +646,16 @@ export default function IkahoWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月伊香保温泉の初冬散策】365段の石段街と黄金の湯・上州牛会席を味わう名旅館5選"} url={"https://croud-travel.pages.dev/winter-gunma-ikaho-stone-steps-joshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-ikaho-stone-steps-joshu-beef-stay" />
 </div>

@@ -23,15 +23,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ・鳥取温泉を味わい尽くす厳選宿5選',
-  description: '冬の日本海からの寒風が織りなす奇跡の絶景「雪の鳥取砂丘」と神秘の風紋。日本神話『因幡の白兎』ゆかりの「白兎神社」新春縁結び初詣。',
+  title: '【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ',
+  description: '冬の日本海からの寒風が織りなす奇跡の絶景「雪の鳥取砂丘」と神秘の風紋。日本神話『因幡の白兎』ゆかりの「白兎神社」新春縁結び初詣。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '鳥取砂丘, 雪砂丘, 風紋, 白兎神社, 初詣, 松葉ガニ, 鳥取温泉, 観水庭こぜにや, ホテルモナーク鳥取, ホテルニューオータニ鳥取, 冬の山陰旅行, 因幡の白兎',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-tottori-sand-dunes-snow-matsubagani-hakuto-shrine-stay/',
   },
   openGraph: {
-    title: '【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ・鳥取温泉を味わい尽くす厳選宿5選',
-    description: '冬の日本海からの寒風が織りなす奇跡の絶景「雪の鳥取砂丘」と神秘の風紋。日本神話『因幡の白兎』ゆかりの「白兎神社」新春縁結び初詣。',
+    title: '【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ',
+    description: '冬の日本海からの寒風が織りなす奇跡の絶景「雪の鳥取砂丘」と神秘の風紋。日本神話『因幡の白兎』ゆかりの「白兎神社」新春縁結び初詣。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tottori-sand-dunes-snow-matsubagani-hakuto-shrine-stay/',
     siteName: 'トラベルマップ - 日本の観光名所＆ホテル厳選ガイド',
     locale: 'ja_JP',
@@ -148,11 +148,6 @@ export default function TottoriSandDunesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       {/* パンくずリスト */}
       <nav className="bg-white border-b border-slate-200">
         <div className="max-w-6xl mx-auto px-4 py-3 text-xs sm:text-sm text-slate-600 flex items-center gap-1.5 flex-wrap">
@@ -174,6 +169,13 @@ export default function TottoriSandDunesPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight sm:leading-tight mb-6">「冬の鳥取砂丘＆白兎神社初詣」<br className="hidden sm:inline" /> 白銀の雪砂丘と神秘の風紋！因幡の白兎伝説の縁結び祈願と<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-200 to-rose-200"> 冬の味覚の王様「本場松葉ガニ・鳥取温泉」名宿5選 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto mb-8">
             日本海の荒波と寒風が創り出す冬の奇跡「白銀の雪砂丘」。どこまでも続く純白の世界に刻まれる神秘の風紋と、鉛色の海が織りなすドラマチックな絶景。古事記の神話『因幡の白兎』が息づく白兎神社での良縁結び・新春初詣。11月上旬に解禁されたばかりの本場「松葉ガニ」の贅沢なフルコース会席と、開湯120年の鳥取温泉で心ほどける極上の冬旅へ。
@@ -187,7 +189,7 @@ export default function TottoriSandDunesPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ・鳥取温泉を味わい尽くす厳選宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-sand-dunes-snow-matsubagani-hakuto-shrine-stay/"} />
+        <ShareButtons title={"【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ"} url={"https://croud-travel.pages.dev/winter-tottori-sand-dunes-snow-matsubagani-hakuto-shrine-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -702,7 +704,7 @@ export default function TottoriSandDunesPage() {
         {/* よくある質問（FAQ） */}
         
 
-        {/* 内部リンク・関連特集セクション */}
+        ,{/* 内部リンク・関連特集セクション */}
         <section className="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-md">
           <h2 className="text-lg sm:text-xl font-bold mb-4 flex items-center gap-2"><Heart className="w-5 h-5 text-rose-400" />
             あわせて読みたい！山陰・中国地方の冬カニ温泉旅おすすめ特集</h2>
@@ -743,9 +745,18 @@ export default function TottoriSandDunesPage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ・鳥取温泉を味わい尽くす厳選宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-sand-dunes-snow-matsubagani-hakuto-shrine-stay/"} />
+        <ShareButtons title={"【冬の鳥取砂丘＆白兎神社初詣】雪砂丘と神秘の風紋！因幡の白兎縁結び＆本場松葉ガニ"} url={"https://croud-travel.pages.dev/winter-tottori-sand-dunes-snow-matsubagani-hakuto-shrine-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

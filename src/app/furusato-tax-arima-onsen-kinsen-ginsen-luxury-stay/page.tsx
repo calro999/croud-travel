@@ -4,15 +4,15 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵衛向陽閣・御所坊・月光園鴻朧館',
+  title: '日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵',
   description: '日本三古湯・日本三名泉の頂点に君臨する有馬温泉！鉄分と塩分を豊富に含む赤褐色の「金泉」と無色透明の炭酸ラドン泉「銀泉」。「兵衛向陽閣」「陶泉 御所坊」「月光園 鴻朧館」を、兵庫県神戸市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイ…',
   keywords: ["日本最古の名湯！有馬温泉の金泉", "銀泉めぐり", "2026年最新", "兵衛向陽閣", "御所坊", "月光園鴻朧館", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/",
   },
   openGraph: {
-    title: '日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵衛向陽閣・御所坊・月光園鴻朧館',
-    description: '日本三古湯・日本三名泉の頂点に君臨する有馬温泉！鉄分と塩分を豊富に含む赤褐色の「金泉」と無色透明の炭酸ラドン泉「銀泉」。「兵衛向陽閣」「陶泉 御所坊」「月光園 鴻朧館」を、兵庫県神戸市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。創業七百年の格式、半混浴金泉掛け流し、極上神戸牛会席を満喫。',
+    title: '日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵',
+    description: '日本三古湯・日本三名泉の頂点に君臨する有馬温泉！鉄分と塩分を豊富に含む赤褐色の「金泉」と無色透明の炭酸ラドン泉「銀泉」。「兵衛向陽閣」「陶泉 御所坊」「月光園 鴻朧館」を、兵庫県神戸市の楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで予約する完全ガイド。創業七百年の…',
     url: 'https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -52,7 +52,7 @@ export default function FurusatoArimaOnsenKinsenGinsenStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"ハイシーズンや週末でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、年末年始やゴールデンウィーク、お盆や紅葉・雪見シーズンのハイシーズンでも除外日なくクーポンをご利用いただけます。"}}]
+            "mainEntity": [{"@type": "Question", "name": "すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}}, {"@type": "Question", "name": "トラベルクーポンの有効期限はどれくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}}, {"@type": "Question", "name": "ハイシーズンや週末でも利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、対象ホテルの空室があれば、年末年始やゴールデンウィーク、お盆や紅葉・雪見シーズンのハイシーズンでも除外日なくクーポンをご利用いただけます。"}}]
           })
         }}
       />
@@ -71,7 +71,14 @@ export default function FurusatoArimaOnsenKinsenGinsenStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           日本三名泉・最古の湯！兵庫県有馬温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵衛向陽閣・御所坊・月光園鴻朧館</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center gap-4 text-xs md:text-sm text-gray-500">
           <time dateTime="">公開</time>
           <span>•</span>
@@ -81,14 +88,14 @@ export default function FurusatoArimaOnsenKinsenGinsenStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵衛向陽閣・御所坊・月光園鴻朧館"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/"} />
+        <ShareButtons title={"日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/"} />
       </div>
 
       {/* リード文ブロック */}
       <section className="bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/60 p-6 md:p-8 rounded-2xl border border-amber-200/80 mb-12 shadow-sm">
         <h2 className="text-xl md:text-2xl font-bold text-amber-950 mb-4 flex items-center gap-2">千数百年の歴史が育んだ黄金の湯と銀の湯。太閤秀吉も愛した天下の名湯・有馬温泉の至福の休日へ</h2>
         <p className="text-base md:text-lg text-gray-800 leading-relaxed mb-6">
-          六甲山の豊かな大自然の北麓に位置し、日本三古湯および日本三名泉の一つに数えられる「有馬温泉（ありまおんせん）」。神代の時代から湧き出で、飛鳥時代の天皇行幸や、戦国武将・太閤豊臣秀吉が度重なる戦の傷を癒やし愛した天下の名湯として知られます。有馬温泉の最大の魅力は、地球規模の地殻深部から湧出する神秘的な二大名湯「金泉（赤湯）」と「銀泉（白湯）」。空気に触れると酸化して濃い赤褐色に輝く含鉄強塩泉の金泉は、濃厚な塩分が肌に薄い皮膜を作り抜群の保温・保湿効果を発揮します。一方、炭酸泉とラジウム泉からなる透明な銀泉は、肌をすっきりと引き締め血行を促進。この二つの奇跡の湯を贅沢に満喫できるのが、有馬に軒を連ねる一流旅館です。さらに夕食の主役は、世界中の美食家を虜にする世界一の和牛ブランド「神戸ビーフ（神戸牛）」。とろけるような極上の霜降り肉を、名門宿秘伝のすき焼き、しゃぶしゃぶ、あるいは炭火ステーキで味わう歓びは至高の贅沢です。本特集では、創業七百年を誇り趣の異なる三つの大浴場で金泉を堪能できる「兵衛向陽閣」、創業八百年の格式を受け継ぎ谷崎潤一郎ら文豪に愛された金泉半混浴の名宿「陶泉 御所坊」、そして落葉山と清流・滝川の絶景を望み最高級神戸牛会席を誇るハイグレード宿「月光園 鴻朧館」の3大老舗を厳選。兵庫県神戸市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの有馬温泉ステイをお得に予約しましょう。
+          六甲山の豊かな大自然の北麓に位置し、日本三古湯および日本三名泉の一つに数えられる「有馬温泉（ありまおんせん）」。神代の時代から湧き出で、飛鳥時代の天皇行幸や、戦国武将・太閤豊臣秀吉が度重なる戦の傷を癒やし愛した天下の名湯として知られます。有馬温泉の最大の魅力は、地球規模の地殻深部から湧出する神秘的な二大名湯「金泉（赤湯）」と「銀泉（白湯）」。空気に触れると酸化して濃い赤褐色に輝く含鉄強塩泉の金泉は、濃厚な塩分が肌に薄い皮膜を作り抜群の保温・保湿効果を発揮します。一方、炭酸泉とラジウム泉からなる透明な銀泉は、肌をすっきりと引き締め血行を促進。この二つの奇跡の湯を贅沢に満喫できるのが、有馬に軒を連ねる一流旅館です。さらに夕食の主役は、世界中の美食家を虜にする世界一の和牛ブランド「神戸ビーフ（神戸牛）」。とろけるような極上の霜降り肉を、名門宿秘伝のすき焼き、しゃぶしゃぶ、あるいは炭火ステーキで味わう歓びは至高の贅沢です。本特集では、創業七百年を誇り趣の異なる三つの大浴場で金泉を堪能できる「兵衛向陽閣」、創業八百年の格式を受け継ぎ谷崎潤一郎ら文豪に愛された金泉半混浴の名宿「陶泉 御所坊」、そして落葉山と清流・滝川の絶景を望み極上神戸牛会席を誇るハイグレード宿「月光園 鴻朧館」の3大老舗を厳選。兵庫県神戸市への楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して、控除上限内であれば実質自己負担2,000円（寄付額の最大30%寄付額の最大30%分のクーポン）で憧れの有馬温泉ステイをお得に予約しましょう。
         </p>
         <div className="bg-white/90 rounded-xl p-4 md:p-5 border border-amber-300 shadow-sm">
           <h3 className="font-bold text-amber-900 text-sm md:text-base mb-2 flex items-center gap-1.5">なぜ「ふるさと納税×楽天トラベル」が選ばれているのか？</h3>
@@ -133,7 +140,7 @@ export default function FurusatoArimaOnsenKinsenGinsenStayPage() {
           </div>
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
             <span className="text-3xl font-black text-amber-600 block mb-2">02</span>
-            <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">世界に誇る最高級黒毛和牛「神戸牛」の極上会席！とろける霜降りの美食体験</h3>
+            <h3 className="font-bold text-gray-900 text-lg mb-3 leading-snug">世界に誇る極上黒毛和牛「神戸牛」の極上会席！とろける霜降りの美食体験</h3>
             <p className="text-sm text-gray-600 leading-relaxed">厳しい認定基準をクリアした本物の神戸ビーフを、ステーキやすき焼きで堪能。丹波・播磨の旬の食材と合わせた繊細な京風会席に舌鼓を打てます。</p>
           </div>
           <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
@@ -219,7 +226,7 @@ export default function FurusatoArimaOnsenKinsenGinsenStayPage() {
         <div className="bg-gradient-to-r from-amber-700 to-amber-900 text-white p-4 md:p-6">
           <span className="bg-amber-500 text-white text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider mb-2 inline-block">厳選名宿 第3選</span>
           <h2 className="text-xl md:text-3xl font-bold leading-tight mb-2">有馬温泉　月光園　鴻朧館</h2>
-          <p className="text-xs md:text-sm text-amber-100">兵庫県神戸市・落葉山と滝川の清流を一望する絶景ロケーション！金泉露天風呂と最高級A5ランク神戸牛会席を誇るハイグレード宿</p>
+          <p className="text-xs md:text-sm text-amber-100">兵庫県神戸市・落葉山と滝川の清流を一望する絶景ロケーション！金泉露天風呂と極上A5ランク神戸牛会席を誇るハイグレード宿</p>
         </div>
         <div className="p-6 md:p-8">
           <div className="flex flex-wrap gap-4 mb-6 text-sm text-gray-600 bg-gray-50 p-4 rounded-xl">
@@ -228,7 +235,7 @@ export default function FurusatoArimaOnsenKinsenGinsenStayPage() {
             <div><strong>楽天評価:</strong> <span className="text-amber-600 font-bold text-base">★ 4.55</span> (1679件)</div>
             <div><strong>参考価格:</strong> 1名あたり約15,180円〜</div>
           </div>
-          <p className="text-base text-gray-800 leading-relaxed mb-6">有馬温泉の奥座敷、自然豊かな落葉山と滝川のせせらぎに面した絶好のロケーションに建つハイグレード温泉旅館。全客室の大きな窓から四季折々の山峡の景色が広がり、春の新緑や秋の紅葉は息を呑む美しさです。大浴場と露天風呂には名湯「金泉」が湛えられ、滝川のせせらぎを聞きながら優雅な湯浴みが楽しめます。姉妹館「游月山荘」の温泉施設へも木造の風流な橋を渡って自由に湯巡り可能。夕食は全国でも名高い月光園自慢の京風懐石料理。厳選された最高級A5ランク神戸牛の石焼きステーキやすき焼きをメインに、料理人が一品一品手作りにこだわった繊細な料理をお部屋や個室食事処でゆったりと堪能できます。</p>
+          <p className="text-base text-gray-800 leading-relaxed mb-6">有馬温泉の奥座敷、自然豊かな落葉山と滝川のせせらぎに面した絶好のロケーションに建つハイグレード温泉旅館。全客室の大きな窓から四季折々の山峡の景色が広がり、春の新緑や秋の紅葉は息を呑む美しさです。大浴場と露天風呂には名湯「金泉」が湛えられ、滝川のせせらぎを聞きながら優雅な湯浴みが楽しめます。姉妹館「游月山荘」の温泉施設へも木造の風流な橋を渡って自由に湯巡り可能。夕食は全国でも名高い月光園自慢の京風懐石料理。厳選された極上A5ランク神戸牛の石焼きステーキやすき焼きをメインに、料理人が一品一品手作りにこだわった繊細な料理をお部屋や個室食事処でゆったりと堪能できます。</p>
           <div className="hotel-special-wrapper">
             <div className="bg-amber-50 border-l-4 border-amber-600 p-4 rounded-r-xl mb-6 text-sm text-amber-950">
               <strong className="block mb-1 font-bold">宿のこだわり・特徴:</strong>
@@ -346,14 +353,24 @@ export default function FurusatoArimaOnsenKinsenGinsenStayPage() {
           </Link>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵衛向陽閣・御所坊・月光園鴻朧館"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/"} />
+        <ShareButtons title={"日本最古の名湯！有馬温泉の金泉・銀泉めぐり＆最高峰神戸牛会席老舗旅館×ふるさと納税極上旅ガイド兵"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 日本最古の名湯の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay" />
 </div>
       </section>
     
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">

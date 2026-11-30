@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ＆淡路牛会席の宿5選',
+  title: '【冬の淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ',
   description: '鳴門海峡の激流が育む冬の最高峰ブランド「淡路島3年とらふぐ」。通常2年のところ3年もの歳月をかけてじっくり育て上げた極上の身の締まりと濃厚白子。紀淡海峡の水平線から昇る朝日を望む洲本温泉のインフィニティ露天風呂と、淡路牛・とらふぐフルコースを堪能する名宿5選。',
   keywords: '洲本温泉 宿泊 11月 12月, 淡路島3年とらふぐ 宿, ホテルニューアワジ, 淡路夢泉景, 夢海游 淡路島, 海月館 洲本, 淡路牛 冬 温泉, 紀淡海峡 露天風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay/",
   },
   openGraph: {
-    title: '【11・12月淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ＆淡路牛会席の宿5選',
+    title: '【冬の淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ',
     description: '鳴門海峡の激流が育む冬の最高峰ブランド「淡路島3年とらふぐ」。通常2年のところ3年もの歳月をかけてじっくり育て上げた極上の身の締まりと濃厚白子。紀淡海峡の水平線から昇る朝日を望む洲本温泉のインフィニティ露天風呂と、淡路牛・とらふぐフルコースを堪能する名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/7956/7956.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ＆淡路牛会席の宿5選",
+        alt: "【冬の淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ",
       }
     ],
   },
@@ -69,7 +69,7 @@ export default function AwajishimaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay#article",
-        "headline": "【11・12月淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ＆淡路牛会席の宿5選",
+        "headline": "【冬の淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ",
         "description": "鳴門海峡の激流が育む冬の最高峰ブランド「淡路島3年とらふぐ」。通常2年のところ3年もの歳月をかけてじっくり育て上げた極上の身の締まりと濃厚白子。紀淡海峡の水平線から昇る朝日を望む洲本温泉のインフィニティ露天風呂と、淡路牛・とらふぐフルコースを堪能する名宿5選。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/7956/7956.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -91,54 +91,8 @@ export default function AwajishimaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "『淡路島3年とらふぐ』とは何ですか？一般的なふぐとの違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "通常、流通している養殖トラフグは2年（重さ約800g〜1kg）で出荷されますが、淡路島の南端・鳴門海峡近くの福良湾では、日本一潮流が速い過酷な環境下でさらに1年長く、合計3年間（重さ1.2kg〜1.8kg以上）じっくりと育て上げます。潮流に逆らって泳ぎ続けることで無駄な脂肪が落ち、天然物にも匹敵する抜群の身の締まりと歯ごたえ、濃厚な旨味が凝縮します。また、3年育てることで白子（精巣）が格段に大きく濃厚に発達するのも最大の特徴です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "淡路島3年とらふぐの旬の時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "淡路島3年とらふぐの漁期・出荷シーズンは、水温が下がり身が最も引き締まる11月から翌年2月下旬（または3月上旬）までの冬季限定です。特に初冬の11月中旬から12月にかけては、脂の乗りと白子の発達がピークを迎え、洲本温泉の各ホテルや旅館で豪華なとらふぐフルコース（てっさ、てっちり、白子焼き、ひれ酒、ふぐ雑炊）が提供されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "関西（大阪・神戸）から洲本温泉へのアクセス方法は？高速バスの利便性は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "淡路島・洲本温泉は関西からのアクセスが抜群です。お車の場合は、明石海峡大橋を渡り神戸淡路鳴門自動車道・洲本ICより約10〜15分（神戸三宮から約60分、大阪梅田から約80〜90分）。公共交通機関の場合は、JR三ノ宮駅や新神戸駅、高速舞子駅から『洲本高速バスセンター』直行の高速バスが頻発しており、三ノ宮から約80分で到着します。洲本高速バスセンターからは各ホテルの無料送迎バスが運行されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "洲本温泉の泉質と特徴、入浴後の効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "洲本温泉は、平成5年に湧出した『洲本温泉（うるおいの湯）』を中心とする名湯です。泉質はアルカリ性単純温泉（低張性・アルカリ性・高温泉）。無色透明で無味無臭の柔らかなお湯は、肌への刺激が少なく角質を優しく軟化させてくれるため、入浴後は肌がツルツルになると評判です。神経痛、筋肉痛、冷え性、疲労回復に優れた効果があり、潮風を感じながら浸かる露天風呂はリラクゼーション効果抜群です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の11月・12月の淡路島の気候や見どころスポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "淡路島は瀬戸内海特有の温暖な気候に恵まれており、近畿地方の本土と比較しても冬場の冷え込みが穏やかで過ごしやすいのが魅力です（降雪や積雪はほとんどありません）。初冬の見どころとしては、紀淡海峡の水平線から昇る美しい日の出（冬は空気が澄んで特に鮮やか）、12月下旬から咲き始める『灘黒岩水仙郷』の水仙の便り、洲本城跡からの初冬パノラマ絶景などが挙げられます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay#hotels",
         "itemListElement": [
@@ -300,6 +254,13 @@ export default function AwajishimaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】<br className="hidden sm:inline" />
             紀淡海峡パノラマ露天と冬の絶品3年とらふぐ＆淡路牛会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             鳴門海峡の荒波に鍛え抜かれた冬の最高峰ブランド「淡路島3年とらふぐ」。通常2年のところ3年かけて育てられた極上の身の締まりと濃厚白子。水平線と一体になる洲本温泉の絶景インフィニティ露天風呂と、淡路牛ステーキに酔いしれる初冬の極上リゾート。
           </p>
@@ -310,7 +271,7 @@ export default function AwajishimaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ＆淡路牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay/"} />
+        <ShareButtons title={"【冬の淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ"} url={"https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -696,7 +657,17 @@ export default function AwajishimaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ＆淡路牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay/"} />
+        <ShareButtons title={"【冬の淡路島洲本温泉の初冬海景と淡路島3年とらふぐ】紀淡海峡パノラマ露天と冬の絶品3年とらふぐ"} url={"https://croud-travel.pages.dev/winter-hyogo-awajishima-sumoto-3year-torafugu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-awajishima-sumoto-3year-torafugu-stay" />
 </div>

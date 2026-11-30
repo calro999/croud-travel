@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/kanazawa-rainy-day-indoor-guide/" },
-  title: "金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験",
+  title: "金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ",
   description:
     "雨の日が多い金沢だからこそインドア施設が超充実！金沢21世紀美術館のスイミングプール、近江町市場の屋根付きアーケード海鮮丼、ひがし茶屋街のお座敷カフェ、雨情に浸る駅前温泉宿ガイド。",
   keywords: ["金沢", "雨の日の観光モデルコース", "ひがし茶屋街カフェ", "金箔貼り体験", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
-    title: "金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験",
+    title: "金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ",
     description: "雨の日が多い金沢だからこそインドア施設が超充実！金沢21世紀美術館のスイミングプール、近江町市場の屋根付きアーケード海鮮丼、ひがし茶屋街のお座敷カフェ、雨情に浸る駅前温泉宿ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験",
+    title: "金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ",
     description: "雨の日が多い金沢だからこそインドア施設が超充実！金沢21世紀美術館のスイミングプール、近江町市場の屋根付きアーケード海鮮丼、ひがし茶屋街のお座敷カフェ、雨情に浸る駅前温泉宿ガイド。",
   }
 };
@@ -155,7 +155,7 @@ export default function KanazawaRainyDayIndoorGuidePage() {
     <main className="min-h-screen bg-slate-900 text-slate-100 selection:bg-teal-500 selection:text-white pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験エリアでは、「変なホテル金沢　香林坊」（楽天評価★4.33・クチコミ799件、所在地：石川県金沢市香林坊1-2-32）をはじめとする宿を拠点にし、最寄り駅（金沢）やアクセス条件（ＪＲ金沢駅東口バスターミナル 8・9番乗り場よりバスで約10分、「香林坊」で下車。バスを降りて徒歩2分。）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ガーデンホテル金沢」は1名あたり¥3,000〜）や駐車場条件（敷地内に駐車場1台分をご用意しております。（先着順・事前予約制） １泊2,000円）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       {/* ヒーローセクション（Teal基調） */}
       <section className="relative overflow-hidden bg-gradient-to-b from-teal-950 via-slate-900 to-slate-900 py-16 sm:py-24 border-b border-teal-800/40">
@@ -166,6 +166,13 @@ export default function KanazawaRainyDayIndoorGuidePage() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight tracking-tight mb-6">「金沢 雨の日の観光モデルコース」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-300 via-emerald-200 to-cyan-300"> 21世紀美術館・近江町市場・金箔体験＆雨情に浸る温泉宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-3xl mb-8">
             年間降雨日数が多い金沢には、古くから「弁当忘れても傘忘れるな」という言葉があります。
@@ -194,7 +201,7 @@ export default function KanazawaRainyDayIndoorGuidePage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験"} url={"https://croud-travel.pages.dev/kanazawa-rainy-day-indoor-guide/"} />
+        <ShareButtons title={"金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ"} url={"https://croud-travel.pages.dev/kanazawa-rainy-day-indoor-guide/"} />
       </div>
 
       {/* 楽天トラベルクーポンプロモーション */}
@@ -404,7 +411,7 @@ export default function KanazawaRainyDayIndoorGuidePage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -472,7 +479,17 @@ export default function KanazawaRainyDayIndoorGuidePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ・金箔貼り体験"} url={"https://croud-travel.pages.dev/kanazawa-rainy-day-indoor-guide/"} />
+        <ShareButtons title={"金沢 雨の日の観光モデルコース：「弁当忘れても傘忘れるな」の街！21世紀美術館・ひがし茶屋街カフェ"} url={"https://croud-travel.pages.dev/kanazawa-rainy-day-indoor-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kanazawa-rainy-day-indoor-guide" />
 </div>

@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税厳選ガイド琵琶湖・洞爺湖・箱根芦ノ湖',
+  title: '静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税',
   description: '鏡のように輝く湖面と移りゆく空の色彩を部屋や露天風呂から一望！全室レイクビューバルコニーと天然温泉を誇る滋賀のシンボル「琵琶湖ホテル」、洞爺湖と水面が一体化するインフィニティ露天風呂が圧巻の「ザ・レイクスイート 湖の栖」、',
   keywords: ["2026年最新", "琵琶湖", "洞爺湖", "箱根芦ノ湖", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: { canonical: baseUrl + '/furusato-tax-lakeview-onsen-resort-hotel-stay/' },
   openGraph: {
-    title: '静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税厳選ガイド琵琶湖・洞爺湖・箱根芦ノ湖',
-    description: '鏡のように輝く湖面と移りゆく空の色彩を部屋や露天風呂から一望！全室レイクビューバルコニーと天然温泉を誇る滋賀のシンボル「琵琶湖ホテル」、洞爺湖と水面が一体化するインフィニティ露天風呂が圧巻の「ザ・レイクスイート 湖の栖」、芦ノ湖越しに富士山を望む国登録有形文化財の名門温泉宿「箱根 蛸川温泉 龍宮殿」。開放感あふれる湖畔の特等席ステイを、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税',
+    description: '鏡のように輝く湖面と移りゆく空の色彩を部屋や露天風呂から一望！全室レイクビューバルコニーと天然温泉を誇る滋賀のシンボル「琵琶湖ホテル」、洞爺湖と水面が一体化するインフィニティ露天風呂が圧巻の「ザ・レイクスイート 湖の栖」、芦ノ湖越しに富士山を望む国登録有形文化財の名門温泉宿「箱根 蛸川温泉 龍宮殿」…',
     url: baseUrl + '/furusato-tax-lakeview-onsen-resort-hotel-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoLakeviewOnsenResortStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「琵琶湖ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「琵琶湖ホテル」へは、JR大津駅より徒歩約15分／京阪びわ湖浜大津駅より徒歩約5分／名神大津ICより約10分／無料駐車場。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「琵琶湖ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「琵琶湖ホテル」は『全室レイクビュー 天然温泉・露天風呂も楽しめる湖畔のリゾートホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「琵琶湖ホテル」と「ザ・レイクスイート湖の栖」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「琵琶湖ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「琵琶湖ホテル」へは、JR大津駅より徒歩約15分／京阪びわ湖浜大津駅より徒歩約5分／名神大津ICより約10分／無料駐車場。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「琵琶湖ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「琵琶湖ホテル」は『全室レイクビュー 天然温泉・露天風呂も楽しめる湖畔のリゾートホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「琵琶湖ホテル」と「ザ・レイクスイート湖の栖」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoLakeviewOnsenResortStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             湖畔絶景レイクビュー＆インフィニティ露天風呂宿特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税厳選ガイド琵琶湖・洞爺湖・箱根芦ノ湖</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             海のような荒々しい波がなく、静かで穏やかな時間がどこまでも流れる「湖畔（レイクサイド）のリゾートホテル」。遮るもののない広大な水面と、対岸に連なる美しい稜線、そして朝から夕、夜へと刻一刻と表情を変えるグラデーションは、見る人の心を穏やかに解きほぐしてくれます。日本最大の湖・琵琶湖のほとりに建ち、全室バルコニー付き客室と天然温泉「るりの湯」から雄大な湖景を望む「琵琶湖ホテル」、支笏洞爺国立公園の美しいカルデラ湖・洞爺湖にせり出すように造られた最上階のインフィニティ露天風呂が息をのむ「ザ・レイクスイート 湖の栖」、そして芦ノ湖の静寂な湖水越しに霊峰・富士山を一望し、国の登録有形文化財の雅な数寄屋建築を誇る箱根「龍宮殿」。水辺の開放感と良質な天然温泉を心ゆくまで味わうレイクビューの名宿を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を活用して実質自己負担2,000円で賢く予約し、心洗われるリフレッシュ旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoLakeviewOnsenResortStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税厳選ガイド琵琶湖・洞爺湖・箱根芦ノ湖"} url={"https://croud-travel.pages.dev/furusato-tax-lakeview-onsen-resort-hotel-stay/"} />
+        <ShareButtons title={"静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-lakeview-onsen-resort-hotel-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoLakeviewOnsenResortStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -450,7 +457,7 @@ export default function FurusatoLakeviewOnsenResortStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税厳選ガイド琵琶湖・洞爺湖・箱根芦ノ湖」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -579,7 +586,17 @@ export default function FurusatoLakeviewOnsenResortStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税厳選ガイド琵琶湖・洞爺湖・箱根芦ノ湖"} url={"https://croud-travel.pages.dev/furusato-tax-lakeview-onsen-resort-hotel-stay/"} />
+        <ShareButtons title={"静かな湖面と雄大な自然を望む絶景レイクビュー温泉リゾート名門ホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-lakeview-onsen-resort-hotel-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-lakeview-onsen-resort-hotel-stay" />
 </div>

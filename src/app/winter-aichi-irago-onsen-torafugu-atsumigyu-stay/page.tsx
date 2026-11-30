@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛＆伊良湖岬の夕日パノラマを巡る名宿5選',
-  description: '11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の最高級美食「伊良湖天然とらふぐ」の最盛期を迎えます。',
+  title: '【冬の愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛',
+  description: '11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の極上美食「伊良湖天然とらふぐ」の最盛期を迎えます。',
   keywords: '伊良湖温泉 宿泊, 伊良湖 天然とらふぐ, 渥美牛 宿, 伊良湖岬 温泉宿, 伊良湖オーシャンリゾート, 角上楼 ふぐ, 11月 12月 愛知旅行, 渥美半島 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/"
   },
   openGraph: {
-    title: '【11・12月愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛＆伊良湖岬の夕日パノラマを巡る名宿5選',
-    description: '11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の最高級美食「伊良湖天然とらふぐ」の最盛期を迎えます。',
+    title: '【冬の愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛',
+    description: '11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の極上美食「伊良湖天然とらふぐ」の最盛期を迎えます。',
     url: 'https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "愛知の冬旅・名湯美食ガイド！伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛＆伊良湖岬の夕日パノラマを巡る名宿5選",
-    description: "11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の最高級美食「伊良湖天然とらふぐ」の最盛期を迎えます。遠州灘の荒波で育った天然とらふぐは、身の引き締まりと濃厚な旨味が格別。てっさ、てっちり、香ばしいひれ酒、そして渥美半島の大自然で育まれた霜降り「渥美牛」の陶板焼きが初冬の食卓を贅沢に彩ります。さらに近年開湯した注目の新源泉「伊良湖温泉」は、塩化物泉特有の優れた保温・保湿力を誇り「美肌と冷え性改善の温まり湯」として評判。冬の澄み渡る空の下、伊良湖岬灯台や恋路ヶ浜に沈む夕日と満天の星空を眺めながら優雅に寛げる厳選5宿を詳しくご案内します。",
+    description: "11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の極上美食「伊良湖天然とらふぐ」の最盛期を迎えます。遠州灘の荒波で育った天然とらふぐは、身の引き締まりと濃厚な旨味が格別。てっさ、てっちり、香ばしいひれ酒、そして渥美半島の大自然で育まれた霜降り「渥美牛」の陶板焼きが初冬の食卓を贅沢に彩ります。さらに近年開湯した注目の新源泉「伊良湖温泉」は、塩化物泉特有の優れた保温・保湿力を誇り「美肌と冷え性改善の温まり湯」として評判。冬の澄み渡る空の下、伊良湖岬灯台や恋路ヶ浜に沈む夕日と満天の星空を眺めながら優雅に寛げる厳選5宿を詳しくご案内します。",
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/4991/4991.jpg']
   }
 };
@@ -52,8 +52,8 @@ export default function AichiIragoOnsenWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛＆伊良湖岬の夕日パノラマを巡る名宿5選",
-        "description": "11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の最高級美食「伊良湖天然とらふぐ」の最盛期を迎えます。遠州灘の荒波で育った天然とらふぐは、身の引き締まりと濃厚な旨味が格別。てっさ、てっちり、香ばしいひれ酒、そして渥美半島の大自然で育まれた霜降り「渥美牛」の陶板焼きが初冬の食卓を贅沢に彩ります。さらに近年開湯した注目の新源泉「伊良湖温泉」は、塩化物泉特有の優れた保温・保湿力を誇り「美肌と冷え性改善の温まり湯」として評判。冬の澄み渡る空の下、伊良湖岬灯台や恋路ヶ浜に沈む夕日と満天の星空を眺めながら優雅に寛げる厳選5宿を詳しくご案内します。",
+        "headline": "【冬の愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛",
+        "description": "11月から12月、太平洋と三河湾の黒潮が交差する愛知県渥美半島の先端・伊良湖岬（田原市）は、冬の極上美食「伊良湖天然とらふぐ」の最盛期を迎えます。遠州灘の荒波で育った天然とらふぐは、身の引き締まりと濃厚な旨味が格別。てっさ、てっちり、香ばしいひれ酒、そして渥美半島の大自然で育まれた霜降り「渥美牛」の陶板焼きが初冬の食卓を贅沢に彩ります。さらに近年開湯した注目の新源泉「伊良湖温泉」は、塩化物泉特有の優れた保温・保湿力を誇り「美肌と冷え性改善の温まり湯」として評判。冬の澄み渡る空の下、伊良湖岬灯台や恋路ヶ浜に沈む夕日と満天の星空を眺めながら優雅に寛げる厳選5宿を詳しくご案内します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
         "inLanguage": "ja",
@@ -183,53 +183,7 @@ export default function AichiIragoOnsenWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "伊良湖の「天然とらふぐ」の旬や特徴、下関や知多との違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "愛知県の遠州灘・三河湾（伊良湖沖）は、実は日本有数の天然とらふぐの好漁場であり、全国のふぐの名産地や高級料亭へも多く出荷されています。伊良湖港や福江港に水揚げされる「伊良湖天然とらふぐ」は、11月から翌年2月頃が最も脂と旨味が乗る最盛期です。荒波で鍛えられた身は繊維が緻密で、噛めば噛むほど濃厚な甘みと弾力が広がります。中間マージンを挟まない産地ならではの鮮度と価格で、てっさ・てっちり・白子・唐揚げ・ひれ酒まで本物の天然とらふぐを食べ尽くせるのが最大の魅力です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "近年開湯した新源泉「伊良湖温泉」の泉質と美肌効果について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "伊良湖温泉は2022年に配湯が開始された比較的新しい源泉で、泉質は「ナトリウム・カルシウム-塩化物温泉（低張性弱アルカリ性低温泉）」です。塩化物泉特有の塩分が肌表面を優しくコーティングして体温の蒸発を防ぐため、湯上がりのポカポカ感が非常に長く持続し、「温まりの湯」「熱の湯」として親しまれています。さらに弱アルカリ性の性質が古い角質をやわらげ、カルシウム成分が肌をしっとりと引き締めるため、乾燥しやすい初冬の肌に潤いを与える「美肌の湯」として高く評価されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の渥美半島・伊良湖岬の気候や服装、道路状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "渥美半島は黒潮の影響を受けるため、愛知県内でも非常に温暖な気候です。11月・12月でも雪が積もることは極めて稀で、冬でもノーマルタイヤで快適にドライブを楽しむことができます。ただし、伊良湖岬や海岸沿いは冬特有の海風（からっ風）が強く吹く日があるため、体感温度は低くなります。岬めぐりや灯台散策、恋路ヶ浜を歩く際は、風を通さない防風性のあるダウンジャケットやウィンドブレーカー、手袋などの防寒着を用意しておくと安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "伊良湖岬周辺の見どころや冬ならではの絶景スポットはどこですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の伊良湖岬は空気が澄み渡り、夕景と星空が一年で最も美しい季節です。おすすめは日本の渚百選にも選ばれた「恋路ヶ浜」と白亜の「伊良湖岬灯台」。初冬の夕暮れ時には、太平洋の水平線に沈む黄金色の夕日と富士山や南アルプスの遠景が望める日もあります。また、近隣の「日出の石門（ひいのせきもん）」や、渥美半島の特産品が集まる道の駅「伊良湖クリスタルポルト」「めっくんハウス」での冬野菜・フルーツ・お土産探しも定番の楽しみ方です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名古屋や東京・静岡方面から伊良湖温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "車の場合、東名高速道路「豊川IC」または「音羽蒲郡IC」から国道259号線または国道42号線を経由して約70〜90分です。公共交通機関を利用する場合は、JR東海道新幹線・名鉄「豊橋駅」から豊鉄バス「伊良湖本線」に乗り換えて約90分で伊良湖岬に到着します。また、伊良湖港からは三重県鳥羽市を結ぶ「伊勢湾フェリー」が運航しており、わずか55分で鳥羽と結ばれているため、伊勢志摩と渥美半島を組み合わせたドライブ旅行ルートも大変人気です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function AichiIragoOnsenWinterPage() {
             11月・12月愛知初冬特集・伊良湖天然とらふぐ＆新源泉名湯探訪
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             遠州灘と三河湾の荒波が育む「伊良湖天然とらふぐ」の引き締まった歯応えと至高の旨味。
             新源泉「伊良湖温泉」の温まり美肌湯と、霜降り渥美牛、伊良湖岬の水平線に沈む冬夕日を巡る旅へ。
@@ -376,14 +337,14 @@ export default function AichiIragoOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛＆伊良湖岬の夕日パノラマを巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/"} />
+        <ShareButtons title={"【冬の愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛"} url={"https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【11・12月愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛＆伊良湖岬の夕日パノラマを巡る名宿5選","item":"https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【冬の愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛","item":"https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/"}]}) }}
       />
 
         {/* Introduction Section */}
@@ -685,7 +646,17 @@ export default function AichiIragoOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛＆伊良湖岬の夕日パノラマを巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/"} />
+        <ShareButtons title={"【冬の愛知】伊良湖天然とらふぐと新源泉「伊良湖温泉」美肌の湯・極上渥美牛"} url={"https://croud-travel.pages.dev/winter-aichi-irago-onsen-torafugu-atsumigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aichi-irago-onsen-torafugu-atsumigyu-stay" />
 </div>

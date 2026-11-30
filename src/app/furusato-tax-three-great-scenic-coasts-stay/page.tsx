@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-scenic-coasts-stay/" },
-  title: '日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税厳選ガイド東尋坊・浄土ヶ浜・白良浜',
+  title: '日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税',
   description: '日本列島の海岸美の極致を巡る旅！福井「東尋坊」柱状節理の断崖絶壁とあわら温泉まつや千千、岩手三陸「浄土ヶ浜」白き鋭鋒奇岩とエメラルドの海浄土ヶ浜パークホテル、和歌山南紀「白良浜」延長620mの白砂青松ビーチとホテル三楽荘。日本三大名勝海岸の絶景パノラマと海の幸を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
   keywords: '日本三大名勝海岸・海景特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税厳選ガイド東尋坊・浄土ヶ浜・白良浜',
+    title: '日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税',
     description: '日本列島の海岸美の極致を巡る旅！福井「東尋坊」柱状節理の断崖絶壁とあわら温泉まつや千千、岩手三陸「浄土ヶ浜」白き鋭鋒奇岩とエメラルドの海浄土ヶ浜パークホテル、和歌山南紀「白良浜」延長620mの白砂青松ビーチとホテル三楽荘。日本三大名勝海岸の絶景パノラマと海の幸を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-scenic-coasts-stay/',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大名勝海岸・海景特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大名勝海岸＆白砂青松オーシャンビュー宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             日本列島をめぐる荒波と潮流が創り上げた、息をのむ美しさを誇る「日本三大名勝海岸」――輝石安山岩の柱状節理が約1kmにわたりそびえ立ち国の名勝・天然記念物に指定されている福井越前の「東尋坊」、宮古湾の内海に白陶土の白い奇岩が林立し松の緑と透き通る海のコントラストが極楽浄土を思わせる岩手三陸の「浄土ヶ浜」、そして珪砂90%を含むさらさらの白い砂浜が弧を描きヤシの木とエメラルドグリーンの遠浅の海が南国情緒を醸す和歌山南紀の「白良浜」。海岸美の感動に浸った後は、越前ガニや三陸のアワビ・ウニ、紀州のクエや伊勢海老の美食ディナーを堪能する特別な旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -164,14 +171,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税厳選ガイド東尋坊・浄土ヶ浜・白良浜"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-scenic-coasts-stay/"} />
+        <ShareButtons title={"日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-scenic-coasts-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「北陸 あわら温泉 まつや千千」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「北陸 あわら温泉 まつや千千」へは、■車：金津ＩＣより15分 ■ＪＲ：芦原温泉駅より送迎有（約10分）14時～18時（事前要予約）。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「北陸 あわら温泉 まつや千千」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「北陸 あわら温泉 まつや千千」は『源泉大浴場・大露天風呂「千のこぼれ湯」北陸最大級スケール♪日本の宿の贅沢は、お風呂から始ま』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「北陸 あわら温泉 まつや千千」と「浄土ヶ浜パークホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「北陸 あわら温泉 まつや千千」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「北陸 あわら温泉 まつや千千」へは、■車：金津ＩＣより15分 ■ＪＲ：芦原温泉駅より送迎有（約10分）14時～18時（事前要予約）。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「北陸 あわら温泉 まつや千千」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「北陸 あわら温泉 まつや千千」は『源泉大浴場・大露天風呂「千のこぼれ湯」北陸最大級スケール♪日本の宿の贅沢は、お風呂から始まります。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「北陸 あわら温泉 まつや千千」と「浄土ヶ浜パークホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -528,11 +535,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税厳選ガイド東尋坊・浄土ヶ浜・白良浜"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-scenic-coasts-stay/"} />
+        <ShareButtons title={"日本三大名勝海岸＆奇岩断崖パノラマ・白砂青松の絶景オーシャンビュー宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-scenic-coasts-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -585,6 +592,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-scenic-coasts-stay" />
 </div>
   );

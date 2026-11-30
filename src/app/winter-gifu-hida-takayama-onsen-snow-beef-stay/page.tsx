@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き＆冬限定「しぼりたて新酒」酒蔵めぐりを堪能する名宿5選',
-  description: '11月から1月、小京都と称される岐阜県・飛騨高山は、江戸の面影を色濃く残す「古い町並み（さんまち通り）」や朱塗りの中橋。',
+  title: '【冬の飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き',
+  description: '11月から1月、小京都と称される岐阜県・飛騨高山は、江戸の面影を色濃く残す「古い町並み（さんまち通り）」や朱塗りの中橋。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '飛騨高山 雪景色 冬, 古い町並み 高山 冬, 飛騨牛 すき焼き 宿泊, 飛騨高山温泉 露天風呂, 本陣平野屋 花兆庵, 飛騨亭 花扇, 高山グリーンホテル, 宝生閣, 飛騨高山 酒蔵めぐり, 11月 12月 1月 飛騨高山旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gifu-hida-takayama-onsen-snow-beef-stay/"
   },
   openGraph: {
-    title: '【11・12・1月飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き＆冬限定「しぼりたて新酒」酒蔵めぐりを堪能する名宿5選',
-    description: '11月から1月、小京都と称される岐阜県・飛騨高山は、江戸の面影を色濃く残す「古い町並み（さんまち通り）」や朱塗りの中橋。',
+    title: '【冬の飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き',
+    description: '11月から1月、小京都と称される岐阜県・飛騨高山は、江戸の面影を色濃く残す「古い町並み（さんまち通り）」や朱塗りの中橋。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gifu-hida-takayama-onsen-snow-beef-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -125,7 +125,7 @@ export default function GifuHidaTakayamaWinterPage() {
         name: "冬（11月〜1月）の飛騨高山へのアクセスと車の運転注意点（スタッドレスタイヤ）は？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "冬の飛騨高山は氷点下まで冷え込み、路面凍結（アイスバーン）や圧雪路が日常的です。車で訪れる場合は「スタッドレスタイヤ（冬用タイヤ）」の装着が絶対に不可欠です。東海北陸自動車道（飛騨清見IC経由）や国道41号線は除雪体制が整っていますが、トンネルの出入り口や橋梁の上、日陰カーブでは急ブレーキ・急ハンドルを避け、スピードを落として慎重に運転してください。雪道の運転に不安がある方は、名古屋駅から直通のJR特急「ひだ」（所要約2時間20分）や、東京・大阪・名古屋からの高速バスを利用すれば、雪道の心配なく安全・快適に高山駅へ到着できます。"
+          text: "冬の飛騨高山は氷点下まで冷え込み、路面凍結（アイスバーン）や圧雪路が日常的です。車で訪れる場合は「スタッドレスタイヤ（冬用タイヤ）」の装着がぜひ不可欠です。東海北陸自動車道（飛騨清見IC経由）や国道41号線は除雪体制が整っていますが、トンネルの出入り口や橋梁の上、日陰カーブでは急ブレーキ・急ハンドルを避け、スピードを落として慎重に運転してください。雪道の運転に不安がある方は、名古屋駅から直通のJR特急「ひだ」（所要約2時間20分）や、東京・大阪・名古屋からの高速バスを利用すれば、雪道の心配なく安全・快適に高山駅へ到着できます。"
         }
       },
       {
@@ -150,12 +150,12 @@ export default function GifuHidaTakayamaWinterPage() {
               access: "高山駅より徒歩10分　駅まで無料送迎：随時　車：東海北陸　高山ＩＣ～10分・中央道　松本ＩＣ～120分",
               special: "【高山陣屋】【古い町並】に最も近い宿。上質なおもてなしでさりげなく満たされる極上の時間をゆっくりと…",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8327%2F8327.html",
-              story: "古い町並みや高山陣屋、赤い中橋まで徒歩1分という高山観光の最高の特等席に佇む最高級料亭旅館「本陣平野屋 花兆庵」。館内は数寄屋造りの気品と女性目線のきめ細やかなおもてなしに満ち、日常の喧騒を忘れさせる静謐な時間が流れます。温泉は肌触りの柔らかな飛騨高山温泉。姉妹館「別亭」の町並みを望む展望露天風呂や「りらっくす蔵」の湯巡りも楽しめます。夕食は飛騨の四季を映す至高の料亭懐石。極上A5等級の飛騨牛を炭火焼きやすき焼きで味わう贅沢は言うに及ばず、冬の旬魚や飛騨の寒干し大根など、一品一品に職人の魂が宿る美食を個室料亭で堪能できます。",
+              story: "古い町並みや高山陣屋、赤い中橋まで徒歩1分という高山観光の最高の特等席に佇む極上料亭旅館「本陣平野屋 花兆庵」。館内は数寄屋造りの気品と女性目線のきめ細やかなおもてなしに満ち、日常の喧騒を忘れさせる静謐な時間が流れます。温泉は肌触りの柔らかな飛騨高山温泉。姉妹館「別亭」の町並みを望む展望露天風呂や「りらっくす蔵」の湯巡りも楽しめます。夕食は飛騨の四季を映す至高の料亭懐石。極上A5等級の飛騨牛を炭火焼きやすき焼きで味わう贅沢は言うに及ばず、冬の旬魚や飛騨の寒干し大根など、一品一品に職人の魂が宿る美食を個室料亭で堪能できます。",
               roomTip: "本館スーペリア和洋室または貴賓室。高山の風情を感じる洗練された調度品に囲まれ、冬の静けさの中で最上級の寛ぎを享受できます。",
-              gourmetTip: "「最高級A5飛騨牛づくし懐石」。フィレステーキ、霜降りサーロインの握り寿司、特製すき焼きなど、飛騨牛の旨味を余すところなく味わえます。",
+              gourmetTip: "「極上A5飛騨牛づくし懐石」。フィレステーキ、霜降りサーロインの握り寿司、特製すき焼きなど、飛騨牛の旨味を余すところなく味わえます。",
               highlights: [
                 "古い町並み・高山陣屋・中橋へ徒歩1分の最高立地＆個室料亭で味わう至高の懐石",
-                "最高級A5等級飛騨牛の炭火焼き・握り寿司・すき焼き＆冬限定の老舗酒蔵新酒",
+                "極上A5等級飛騨牛の炭火焼き・握り寿司・すき焼き＆冬限定の老舗酒蔵新酒",
                 "女性専用スパりらっくす蔵など湯巡り充実＆ミシュラン掲載の洗練されたおもてなし"
               ]
             },
@@ -252,7 +252,7 @@ export default function GifuHidaTakayamaWinterPage() {
   },
   {
     "q": "冬（11月〜1月）の飛騨高山へのアクセスと車の運転注意点（スタッドレスタイヤ）は？",
-    "a": "冬の飛騨高山は氷点下まで冷え込み、路面凍結（アイスバーン）や圧雪路が日常的です。車で訪れる場合は「スタッドレスタイヤ（冬用タイヤ）」の装着が絶対に不可欠です。東海北陸自動車道（飛騨清見IC経由）や国道41号線は除雪体制が整っていますが、トンネルの出入り口や橋梁の上、日陰カーブでは急ブレーキ・急ハンドルを避け、スピードを落として慎重に運転してください。雪道の運転に不安がある方は、名古屋駅から直通のJR特急「ひだ」（所要約2時間20分）や、東京・大阪・名古屋からの高速バスを利用すれば、雪道の心配なく安全・快適に高山駅へ到着できます。"
+    "a": "冬の飛騨高山は氷点下まで冷え込み、路面凍結（アイスバーン）や圧雪路が日常的です。車で訪れる場合は「スタッドレスタイヤ（冬用タイヤ）」の装着がぜひ不可欠です。東海北陸自動車道（飛騨清見IC経由）や国道41号線は除雪体制が整っていますが、トンネルの出入り口や橋梁の上、日陰カーブでは急ブレーキ・急ハンドルを避け、スピードを落として慎重に運転してください。雪道の運転に不安がある方は、名古屋駅から直通のJR特急「ひだ」（所要約2時間20分）や、東京・大阪・名古屋からの高速バスを利用すれば、雪道の心配なく安全・快適に高山駅へ到着できます。"
   },
   {
     "q": "古い町並み散策時の服装や防寒具、靴のポイントを教えてください。",
@@ -284,6 +284,13 @@ export default function GifuHidaTakayamaWinterPage() {
             11月・12月・1月 飛騨小京都の白銀情緒＆冬の新酒・極上飛騨牛特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月飛騨高山」白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き＆冬限定「しぼりたて新酒」酒蔵めぐりを堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             出格子と用水路が連なる「古い町並み」や朱塗りの「中橋」に舞い散る純白の雪。軒先に青い杉玉が揺れる老舗酒蔵での「しぼりたて新酒」利き酒、とろける霜降りA5飛騨牛のすき焼きと朴葉味噌。雪見露天風呂に癒やされる飛騨高山の厳選名宿をご紹介します。
           </p>
@@ -295,7 +302,7 @@ export default function GifuHidaTakayamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き＆冬限定「しぼりたて新酒」酒蔵めぐりを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-hida-takayama-onsen-snow-beef-stay/"} />
+        <ShareButtons title={"【冬の飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gifu-hida-takayama-onsen-snow-beef-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -619,7 +626,17 @@ export default function GifuHidaTakayamaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き＆冬限定「しぼりたて新酒」酒蔵めぐりを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-gifu-hida-takayama-onsen-snow-beef-stay/"} />
+        <ShareButtons title={"【冬の飛騨高山】白銀の古い町並み雪景色と飛騨高山温泉・極上A5飛騨牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gifu-hida-takayama-onsen-snow-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gifu-hida-takayama-onsen-snow-beef-stay" />
 </div>

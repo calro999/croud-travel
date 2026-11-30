@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-tidal-flats-nature-stay/" },
-  title: '日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税厳選ガイド有明海・諫早湾・曽根干潟',
+  title: '日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税',
   description: '最大6mの干満差が描く地球の鼓動！佐賀太良「有明海干潟」竹崎カニと絶景露天風呂の太良嶽温泉ホテル蟹御殿、長崎諫早「諫早湾干潟」ムツゴロウの楽園と雲仙温泉名湯雲仙いわき旅館、福岡北九州「曽根干潟」カブトガニ息づく瀬戸内海最大の干潟とプレミアホテル門司港。',
   keywords: '日本三大干潟・湿地ネイチャー特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税厳選ガイド有明海・諫早湾・曽根干潟',
-    description: '最大6mの干満差が描く地球の鼓動！佐賀太良「有明海干潟」竹崎カニと絶景露天風呂の太良嶽温泉ホテル蟹御殿、長崎諫早「諫早湾干潟」ムツゴロウの楽園と雲仙温泉名湯雲仙いわき旅館、福岡北九州「曽根干潟」カブトガニ息づく瀬戸内海最大の干潟とプレミアホテル門司港。日本三大干潟（三大干潟湿地）の雄大な海景と海鮮グルメを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税',
+    description: '最大6mの干満差が描く地球の鼓動！佐賀太良「有明海干潟」竹崎カニと絶景露天風呂の太良嶽温泉ホテル蟹御殿、長崎諫早「諫早湾干潟」ムツゴロウの楽園と雲仙温泉名湯雲仙いわき旅館、福岡北九州「曽根干潟」カブトガニ息づく瀬戸内海最大の干潟とプレミアホテル門司港。日本三大干潟（三大干潟湿地）の雄大な海景と海鮮グ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-tidal-flats-nature-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大干潟・湿地ネイチャー特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大干潟＆海の満ち引き海鮮宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             月の引力によって海水が大きく満ち引きし、日本最大の干満差と多様な生き物を育む「日本三大干潟（三大干潟湿地）」――最大6メートルもの潮位差を誇り、ムツゴロウやワラスボなど固有の珍魚が棲息し夕日に照らされる広大な泥干潟が神秘的な佐賀・福岡にまたがる「有明海干潟」、有明海奥部に位置し渡り鳥の重要な中継地として広大な干潟風景が広がる長崎の「諫早湾干潟」、そして瀬戸内海最大級の約8.8平方キロメートルの泥干潟が広がり、生きた化石・カブトガニの貴重な産卵地として守られる福岡北九州の「曽根干潟」。潮の満ち引きによって刻一刻と表情を変える干潟の景色は、地球のダイナミズムをありのままに伝えてくれます。海を間近に望むオーシャンビュー温泉旅館や港町ホテルを拠点に、名物竹崎カニや関門海峡の海の幸を堪能する特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -177,14 +184,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税厳選ガイド有明海・諫早湾・曽根干潟"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tidal-flats-nature-stay/"} />
+        <ShareButtons title={"日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tidal-flats-nature-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「太良嶽温泉ホテル 蟹御殿」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「太良嶽温泉ホテル 蟹御殿」へは、武雄北方ＩＣ車で６０分（４９８号線を鹿島方面に２０７号線を諫早方面に）・長崎本線肥前大浦駅より無料送迎有 要予約。最寄りの肥前大浦駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「太良嶽温泉ホテル 蟹御殿」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「太良嶽温泉ホテル 蟹御殿」は『竹崎蟹、サウナ、有明海の絶景を楽しめる新客室。非日常な景色で心身を開放するプレミアムリゾー。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「太良嶽温泉ホテル 蟹御殿」と「雲仙温泉 名湯の宿 雲仙いわき旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「太良嶽温泉ホテル 蟹御殿」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「太良嶽温泉ホテル 蟹御殿」へは、武雄北方ＩＣ車で６０分（４９８号線を鹿島方面に２０７号線を諫早方面に）・長崎本線肥前大浦駅より無料送迎有 要予約。最寄りの肥前大浦駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「太良嶽温泉ホテル 蟹御殿」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「太良嶽温泉ホテル 蟹御殿」は『竹崎蟹、サウナ、有明海の絶景を楽しめる新客室。非日常な景色で心身を開放するプレミアムリゾートです。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「太良嶽温泉ホテル 蟹御殿」と「雲仙温泉 名湯の宿 雲仙いわき旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -541,11 +548,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税厳選ガイド有明海・諫早湾・曽根干潟"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tidal-flats-nature-stay/"} />
+        <ShareButtons title={"日本三大干潟＆野鳥と海の満ち引きパノラマ・絶景海鮮シーサイド宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tidal-flats-nature-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -598,6 +605,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-tidal-flats-nature-stay" />
 </div>
   );

@@ -145,7 +145,7 @@ export async function generateMetadata({
   const theme = data?.themes.find((t) => t.slug === slug);
   if (!theme) return { title: "特集が見つかりません" };
 
-  const pageTitle = `${theme.title}【${theme.monthLabel}最新・高評価順ランキング】`;
+  const pageTitle = `${theme.title}【${theme.monthLabel}最新】`;
   const rawDesc = `${theme.subTitle}。${theme.lead}`;
   const pageDesc = rawDesc.length > 145 ? rawDesc.slice(0, 142) + "..." : rawDesc;
 
@@ -216,6 +216,13 @@ export default async function MonthlyFeaturePage({
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-white leading-tight">
             {theme.title}
           </h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-base sm:text-lg text-emerald-200 font-medium max-w-2xl mx-auto">
             {theme.subTitle}
@@ -244,9 +251,9 @@ export default async function MonthlyFeaturePage({
       </section>
 
       {/* 地域別グループの集計 */}
-      {(() => null)()}
+      ,{(() => null)()}
 
-      {/* 目次・クイックナビ */}
+      ,{/* 目次・クイックナビ */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 -mt-6 relative z-10 space-y-3">
         <div className="bg-white rounded-2xl shadow-md border border-slate-200 p-4 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-sm text-slate-700">
@@ -451,7 +458,7 @@ export default async function MonthlyFeaturePage({
         </section>
 
         {/* ＝＝＝＝＝ 11位以下：注目宿コレクション ＝＝＝＝＝ */}
-        {others.length > 0 && (
+        ,{others.length > 0 && (
           <section id="other-collection" className="space-y-6 pt-6">
             <div className="border-b border-slate-300 pb-3 flex items-center justify-between">
               <div>
@@ -562,7 +569,7 @@ export default async function MonthlyFeaturePage({
         )}
 
         
-        {/* ＝＝＝＝＝ エリア別・地域ブロック（冬休み・旅行先で探す） ＝＝＝＝＝ */}
+        ,{/* ＝＝＝＝＝ エリア別・地域ブロック（冬休み・旅行先で探す） ＝＝＝＝＝ */}
         <section id="regional-directory" className="space-y-8 pt-8 border-t border-slate-200">
           <div className="border-b-2 border-emerald-500 pb-3">
             <h2 className="text-xl sm:text-2xl font-black text-slate-900">
@@ -672,7 +679,7 @@ export default async function MonthlyFeaturePage({
         </section>
 
         {/* ＝＝＝＝＝ 徹底比較ハイライト＆宿泊選びの基準 ＝＝＝＝＝ */}
-        {theme.comparisonHighlights && theme.comparisonHighlights.length > 0 && (
+        ,{theme.comparisonHighlights && theme.comparisonHighlights.length > 0 && (
           <section className="bg-gradient-to-br from-emerald-950/5 via-teal-900/5 to-slate-900/5 border border-emerald-950/10 rounded-3xl p-6 sm:p-8 space-y-4">
             <div className="flex items-center gap-2 text-emerald-800 text-xs font-black uppercase tracking-widest">
               <span>📊</span>
@@ -696,7 +703,7 @@ export default async function MonthlyFeaturePage({
         )}
 
         
-        {/* ＝＝＝＝＝ ふるさと納税 宿泊クーポン額面＆有効期限早見表 ＝＝＝＝＝ */}
+        ,{/* ＝＝＝＝＝ ふるさと納税 宿泊クーポン額面＆有効期限早見表 ＝＝＝＝＝ */}
         <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
           <div className="border-b border-slate-100 pb-3">
             <span className="text-[11px] font-black text-amber-800 bg-amber-50 px-3 py-1 rounded-full border border-amber-200 uppercase tracking-wider inline-block">
@@ -753,7 +760,7 @@ export default async function MonthlyFeaturePage({
         </section>
 
 {/* ＝＝＝＝＝ プロが教える専門ガイド ＝＝＝＝＝ */}
-        {theme.expertGuide && (
+        ,{theme.expertGuide && (
           <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
             <div className="border-b border-slate-100 pb-4 space-y-2">
               <span className="text-[11px] font-black text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 uppercase tracking-wider inline-block">
@@ -783,8 +790,8 @@ export default async function MonthlyFeaturePage({
           </section>
         )}
 
-        {/* ＝＝＝＝＝ よくある質問（FAQ） ＝＝＝＝＝ */}
-        {theme.faqs && theme.faqs.length > 0 && (
+        ,{/* ＝＝＝＝＝ よくある質問（FAQ） ＝＝＝＝＝ */}
+        ,{theme.faqs && theme.faqs.length > 0 && (
           <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 space-y-5 shadow-sm">
             <div className="space-y-1 border-b border-slate-100 pb-3">
               <span className="text-[10px] font-black tracking-widest text-emerald-700 uppercase">
@@ -810,7 +817,7 @@ export default async function MonthlyFeaturePage({
           </section>
         )}
 
-        {/* 他の今月の特集ナビゲーション */}
+        ,{/* 他の今月の特集ナビゲーション */}
         <section className="bg-slate-100 rounded-2xl p-6 border border-slate-200">
           <h3 className="font-bold text-base text-slate-900 mb-3">
             今月（{theme.monthLabel}）の他テーマ特集もチェック

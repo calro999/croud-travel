@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛＆高原温泉会席の宿5選',
+  title: '【冬の那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛',
   description: '舒明天皇の御代、白鹿の傷を癒やした伝説から千三百年。那須連山茶臼岳の山懐に湧く栃木県最古の名湯「那須温泉郷」。11月中旬の冠雪から12月の白銀パノラマへと移ろう初冬のロイヤルリゾート。名湯「鹿の湯」源泉を引く白濁露天と、最高峰ブランド「那須与一牛」を味わう名宿ガイド。',
   keywords: '那須温泉 宿泊 11月 12月, 那須温泉 鹿の湯 露天風呂, 那須与一牛 とちぎ和牛, 那須温泉 山楽, ホテルエピナール那須, 星野リゾート リゾナーレ那須, 休暇村 那須, 栃木 冬 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay/",
   },
   openGraph: {
-    title: '【11・12月那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛＆高原温泉会席の宿5選',
+    title: '【冬の那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛',
     description: '舒明天皇の御代、白鹿の傷を癒やした伝説から千三百年。那須連山茶臼岳の山懐に湧く栃木県最古の名湯「那須温泉郷」。11月中旬の冠雪から12月の白銀パノラマへと移ろう初冬のロイヤルリゾート。名湯「鹿の湯」源泉を引く白濁露天と、最高峰ブランド「那須与一牛」を味わう名宿ガイド。',
     url: 'https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/56935/56935.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛＆高原温泉会席の宿5選",
+        alt: "【冬の那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛",
       }
     ],
   },
@@ -50,7 +50,7 @@ const faqList = [
   },
   {
     "q": "那須の最高峰ブランド牛『那須与一牛』とはどんなお肉？",
-    "a": "那須与一牛（なすのよいちぎゅう）は、源平合戦の扇の的で名高い武将・那須与一にちなんで命名された那須地域指定牧場の最高級黒毛和牛です。肉質等級4等級以上のみが認定され、きめ細かなサシ（霜降り）と、とろけるような甘み、深い赤身のコクが特徴です。ステーキやすき焼きで火を通すと、芳醇な和牛の香りが立ち上り、噛むごとに上質な脂の旨味が広がります。"
+    "a": "那須与一牛（なすのよいちぎゅう）は、源平合戦の扇の的で名高い武将・那須与一にちなんで命名された那須地域指定牧場の極上黒毛和牛です。肉質等級4等級以上のみが認定され、きめ細かなサシ（霜降り）と、とろけるような甘み、深い赤身のコクが特徴です。ステーキやすき焼きで火を通すと、芳醇な和牛の香りが立ち上り、噛むごとに上質な脂の旨味が広がります。"
   },
   {
     "q": "東京方面からのアクセス方法は？新幹線と高速道路の所要時間は？",
@@ -65,7 +65,7 @@ export default function NasuWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay#article",
-        "headline": "【11・12月那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛＆高原温泉会席の宿5選",
+        "headline": "【冬の那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛",
         "description": "舒明天皇の御代、白鹿の傷を癒やした伝説から千三百年。那須連山茶臼岳の山懐に湧く栃木県最古の名湯「那須温泉郷」。11月中旬の冠雪から12月の白銀パノラマへと移ろう初冬のロイヤルリゾート。名湯「鹿の湯」源泉を引く白濁露天と、最高峰ブランド「那須与一牛」を味わう名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/56935/56935.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function NasuWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "那須温泉の11月・12月の気候や降雪状況は？ノーマルタイヤで行けますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "那須温泉郷は標高約600m〜1,200mに位置するため、平野部（宇都宮や東京）よりも気温が5℃〜10℃低くなります。11月中旬からは茶臼岳山頂が冠雪し、朝晩の冷え込みが厳しくなります。11月下旬から12月にかけては、標高の高い那須湯本や大丸温泉周辺では降雪・路面凍結が発生します。11月下旬以降にお車で訪れる場合は、【スタッドレスタイヤの装着が必須】です。ノーマルタイヤでの冬期山道走行は大変危険ですのでお控えください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "歴史ある元湯『鹿の湯（しかのゆ）』の特徴と入り方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "『鹿の湯』は舒明天皇2年（630年）開湯、約1380年の歴史を誇る栃木県最古の共同浴場です。木造の風情ある湯屋には、41度から48度まで温度別に区切られた6つの浴槽（女湯は5つ）が並びます。泉質は強い硫黄臭と乳白色のにごり湯が特徴の酸性含硫黄泉。入浴前には柄杓で頭から湯をかぶる『かぶり湯』を数十回行い、徐々に身体を慣らしてから短時間の入浴を繰り返すのが伝統の湯治作法です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "那須の最高峰ブランド牛『那須与一牛』とはどんなお肉？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "那須与一牛（なすのよいちぎゅう）は、源平合戦の扇の的で名高い武将・那須与一にちなんで命名された那須地域指定牧場の最高級黒毛和牛です。肉質等級4等級以上のみが認定され、きめ細かなサシ（霜降り）と、とろけるような甘み、深い赤身のコクが特徴です。ステーキやすき焼きで火を通すと、芳醇な和牛の香りが立ち上り、噛むごとに上質な脂の旨味が広がります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京方面からのアクセス方法は？新幹線と高速道路の所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東京駅からは東北新幹線「なすの」または「やまびこ」で「那須塩原駅」まで約70分と抜群の近さです。那須塩原駅西口からは主要旅館の無料送迎バスや路線バス（関東自動車・東野交通）で約30〜45分で温泉街に到着します。お車の場合は、東北自動車道・川口JCTより那須ICまで約100分、インターを降りて那須街道を直進して約15〜20分とドライブにも最適な好立地です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay#hotels",
         "itemListElement": [
@@ -288,6 +250,13 @@ export default function NasuWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月那須温泉郷の初冬高原美と名湯】<br className="hidden sm:inline" />
             茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛＆高原温泉会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             白鹿が傷を癒やした伝説から千三百年余。皇室の那須御用邸が置かれ、茶臼岳の壮大なパノラマを望む「那須温泉郷」。初冬の澄んだ空気の中に立ち上る硫黄の湯煙。名湯「鹿の湯」の乳白色露天風呂と、最高峰黒毛和牛「那須与一牛」＆高原会席に心満たされる極上の休日。
           </p>
@@ -298,7 +267,7 @@ export default function NasuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛＆高原温泉会席の宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay/"} />
+        <ShareButtons title={"【冬の那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛"} url={"https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -699,7 +668,17 @@ export default function NasuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛＆高原温泉会席の宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay/"} />
+        <ShareButtons title={"【冬の那須温泉郷の初冬高原美と名湯】茶臼岳雪化粧と開湯千三百年鹿の湯・最高峰那須与一牛"} url={"https://croud-travel.pages.dev/winter-tochigi-nasu-onsen-shikanoyu-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tochigi-nasu-onsen-shikanoyu-snow-stay" />
 </div>

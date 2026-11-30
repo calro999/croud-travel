@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫・西播磨",
-  description: '11月中旬に待望の漁解禁を迎える播磨灘の極上ブランド「室津牡蠣（むろつがき）」！加熱しても身が縮まず、濃厚な甘みと弾力を誇る焼き牡蠣・牡蠣鍋を本場で味わう至福の初冬旅。「播磨の小京都」龍野の風情ある武家屋敷・白壁の町並み散策と、干潟が茜色に染まる新舞子海岸のサンセット。瀬戸内海を一望するパノラマ露天風呂に癒やされる厳選名宿5選。',
+  title: "【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫",
+  description: '11月中旬に待望の漁解禁を迎える播磨灘の極上ブランド「室津牡蠣（むろつがき）」！加熱しても身が縮まず、濃厚な甘みと弾力を誇る焼き牡蠣・牡蠣鍋を本場で味わう至福の初冬旅。「播磨の小京都」龍野の風情ある武家屋敷・白壁の町並み散策と、干潟が茜色に染まる新舞子海岸のサンセット。瀬戸内海を一望するパノラマ露天風呂に癒や…',
   keywords: '兵庫県, 龍野, 温泉, 11月旅行, 12月旅行, 冬休み旅行, 初冬旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫・西播磨",
-    description: '11月中旬に待望の漁解禁を迎える播磨灘の極上ブランド「室津牡蠣（むろつがき）」！加熱しても身が縮まず、濃厚な甘みと弾力を誇る焼き牡蠣・牡蠣鍋を本場で味わう至福の初冬旅。「播磨の小京都」龍野の風情ある武家屋敷・白壁の町並み散策と、干潟が茜色に染まる新舞子海岸のサンセット。瀬戸内海を一望するパノラマ露天風呂に癒やされる厳選名宿5選。',
+    title: "【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫",
+    description: '11月中旬に待望の漁解禁を迎える播磨灘の極上ブランド「室津牡蠣（むろつがき）」！加熱しても身が縮まず、濃厚な甘みと弾力を誇る焼き牡蠣・牡蠣鍋を本場で味わう至福の初冬旅。「播磨の小京都」龍野の風情ある武家屋敷・白壁の町並み散策と、干潟が茜色に染まる新舞子海岸のサンセット。瀬戸内海を一望するパノラマ露天風呂に癒や…',
     url: 'https://croud-travel.pages.dev/winter-hyogo-tatsuno-murotsu-oyster-shinmaiko-sunset-aioi-onsen-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function WinterFeaturePage() {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫・西播磨！加熱しても縮まない極上室津かき尽くしと新舞子海岸の絶景夕日・播磨灘オーシャンビュー温泉名宿5選",
+                  "name": "【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫！加熱しても縮まない極上室津かき尽くしと新舞子海岸の絶景夕日・播磨灘オーシャンビュー温泉名宿5選",
                   "item": "https://croud-travel.pages.dev/winter-hyogo-tatsuno-murotsu-oyster-shinmaiko-sunset-aioi-onsen-stay/"
                 }
               ]
@@ -60,32 +60,7 @@ export default function WinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "室津の牡蠣はなぜ「加熱しても縮まない」のですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "室津湾は揖保川と千種川からミネラル豊富な栄養塩が絶え間なく供給され、プランクトンが日本屈指の豊富さを誇ります。この豊かな環境で育つため、一般的な産地では2〜3年かかるサイズにわずか1年（半年〜10ヶ月）の猛スピードで育ちます。細胞壁が若く水分をしっかり抱え込んでいるため、加熱しても縮まずプリプリの弾力が保たれるのです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "新舞子海岸の「干潟の夕日」はいつ見られますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "干潟の美しい砂紋と夕陽のコラボレーションは、「大潮前後の干潮時間」と「日没時間（16:30〜17:15頃）」が重なる日に現れます。冬場は空気が乾燥して澄み渡るため、水平線まで茜色から紫色のグラデーションが美しく広がり、全国の写真愛好家が訪れる絶景スポットとなります。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "龍野城下町でおすすめのグルメやお土産はありますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "播磨名物の「揖保乃糸（手延素麺）」の本場であり、冬には温かい「にゅうめん」が人気です。また淡口醤油発祥の地であるため「醤油スイーツ（醤油ソフトクリームやもなか）」、さらに伝統の和菓子「揖保川の鮎」や地酒「奥播磨」なども素晴らしいお土産になります。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "室津の牡蠣はなぜ「加熱しても縮まない」のですか？", "acceptedAnswer": {"@type": "Answer", "text": "室津湾は揖保川と千種川からミネラル豊富な栄養塩が絶え間なく供給され、プランクトンが日本屈指の豊富さを誇ります。この豊かな環境で育つため、一般的な産地では2〜3年かかるサイズにわずか1年（半年〜10ヶ月）の猛スピードで育ちます。細胞壁が若く水分をしっかり抱え込んでいるため、加熱しても縮まずプリプリの弾力が保たれるのです。"}}, {"@type": "Question", "name": "新舞子海岸の「干潟の夕日」はいつ見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "干潟の美しい砂紋と夕陽のコラボレーションは、「大潮前後の干潮時間」と「日没時間（16:30〜17:15頃）」が重なる日に現れます。冬場は空気が乾燥して澄み渡るため、水平線まで茜色から紫色のグラデーションが美しく広がり、全国の写真愛好家が訪れる絶景スポットとなります。"}}, {"@type": "Question", "name": "龍野城下町でおすすめのグルメやお土産はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "播磨名物の「揖保乃糸（手延素麺）」の本場であり、冬には温かい「にゅうめん」が人気です。また淡口醤油発祥の地であるため「醤油スイーツ（醤油ソフトクリームやもなか）」、さらに伝統の和菓子「揖保川の鮎」や地酒「奥播磨」なども素晴らしいお土産になります。"}}]
             }
           ])
         }}
@@ -98,7 +73,7 @@ export default function WinterFeaturePage() {
           <ChevronRight className="w-3 h-3 text-slate-400" />
           <Link href="/features/" className="hover:text-slate-800 transition">特集一覧</Link>
           <ChevronRight className="w-3 h-3 text-slate-400" />
-          <span className="text-slate-800 font-medium truncate max-w-xs">【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫・西播磨！加熱しても縮まない極上室津かき尽くしと新舞子海岸の絶景夕日・播磨灘オーシャンビュー温泉名宿5選</span>
+          <span className="text-slate-800 font-medium truncate max-w-xs">【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫！加熱しても縮まない極上室津かき尽くしと新舞子海岸の絶景夕日・播磨灘オーシャンビュー温泉名宿5選</span>
         </div>
       </div>
 
@@ -110,14 +85,21 @@ export default function WinterFeaturePage() {
             <Sparkles className="w-3.5 h-3.5" />
             <span>2026-2027年 11月〜12月初冬の厳選狙い目特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫・西播磨！加熱しても縮まない極上室津かき尽くしと新舞子海岸の絶景夕日・播磨灘オーシャンビュー温泉名宿5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫！加熱しても縮まない極上室津かき尽くしと新舞子海岸の絶景夕日・播磨灘オーシャンビュー温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             11月中旬に待望の漁解禁を迎える播磨灘の極上ブランド「室津牡蠣（むろつがき）」！加熱しても身が縮まず、濃厚な甘みと弾力を誇る焼き牡蠣・牡蠣鍋を本場で味わう至福の初冬旅。「播磨の小京都」龍野の風情ある武家屋敷・白壁の町並み散策と、干潟が茜色に染まる新舞子海岸のサンセット。瀬戸内海を一望するパノラマ露天風呂に癒やされる厳選名宿5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫・西播磨"} url={"https://croud-travel.pages.dev/winter-hyogo-tatsuno-murotsu-oyster-shinmaiko-sunset-aioi-onsen-stay/"} />
+        <ShareButtons title={"【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫"} url={"https://croud-travel.pages.dev/winter-hyogo-tatsuno-murotsu-oyster-shinmaiko-sunset-aioi-onsen-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -571,9 +553,18 @@ export default function WinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫・西播磨"} url={"https://croud-travel.pages.dev/winter-hyogo-tatsuno-murotsu-oyster-shinmaiko-sunset-aioi-onsen-stay/"} />
+        <ShareButtons title={"【播磨灘の初冬の味覚・室津牡蠣解禁と小京都たつの白壁散策】2026-2027年11-12月の兵庫"} url={"https://croud-travel.pages.dev/winter-hyogo-tatsuno-murotsu-oyster-shinmaiko-sunset-aioi-onsen-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

@@ -143,7 +143,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
 
   const cityFaqItems = [
     {
-      q: `${cityInfo.cityName}（${cityInfo.prefName}）で絶対に外せない定番観光スポットはどこですか？`,
+      q: `${cityInfo.cityName}（${cityInfo.prefName}）で見逃せない定番観光スポットはどこですか？`,
       a: `${cityInfo.cityName}を訪れるなら、「${cityInfo.highlights.join("」「")}」が代表的な必見スポットです。午前中に中心部の名所を巡り、周辺の散策やカフェ巡りと組み合わせる1泊2日プランが人気を集めています。`
     },
     {
@@ -158,19 +158,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
     }
   ];
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": cityFaqItems.map((item) => ({
-      "@type": "Question",
-      "name": item.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": item.a
-      }
-    }))
-  };
-
+  
   const siblingCities = getCitiesByPrefectures(pref).filter(c => c.citySlug !== city);
 
   return (
@@ -179,9 +167,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
       {jsonLdItemList && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />
       )}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
-      {/* パンくずナビ */}
+      ,{/* パンくずナビ */}
       <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center gap-2 flex-wrap">
         <Link href="/" className="hover:text-teal-800 transition">ホーム</Link>
         <span>/</span>
@@ -204,6 +190,13 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
         </div>
 
         <h1 className="text-2xl md:text-4xl font-black font-journal-serif leading-tight text-white">「{cityInfo.cityName}」おすすめ観光名所・名物料理（ご当地グルメ）・厳選宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-100 text-stone-600 border border-stone-200">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
         <p className="text-emerald-100/90 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
           {cityInfo.description}
@@ -249,9 +242,9 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
           <span className="text-[10px] font-extrabold text-amber-800 bg-amber-100 px-3 py-0.5 rounded-full uppercase tracking-widest inline-block">
             LOCAL GOURMET GUIDE
           </span>
-          <h2 className="text-xl md:text-2xl font-black font-journal-serif text-amber-950 flex items-center gap-2"><span>【{cityInfo.cityName}】絶対に食べたい！名物料理＆おすすめご当地グルメ</span></h2>
+          <h2 className="text-xl md:text-2xl font-black font-journal-serif text-amber-950 flex items-center gap-2"><span>【{cityInfo.cityName}】ぜひ食べたい！名物料理＆おすすめご当地グルメ</span></h2>
           <p className="text-xs text-amber-900/80 leading-relaxed font-medium">
-            {cityInfo.cityName}を訪れたら絶対にはずせないソウルフードから、伝統料理・特産品までを網羅。
+            {cityInfo.cityName}を訪れたらぜひはずせないソウルフードから、伝統料理・特産品までを網羅。
           </p>
         </div>
 
@@ -330,13 +323,13 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
                       {post.description}
                     </p>
                   )}
-                  {(post.hot_spring_info || post.parking_info) && (
+                  ,{(post.hot_spring_info || post.parking_info) && (
                     <div className="text-[10px] text-stone-600 bg-stone-50 p-2.5 rounded-xl space-y-1 border border-stone-200/60">
                       {post.hot_spring_info && <p>♨️ <strong>温泉・風呂:</strong> {post.hot_spring_info}</p>}
-                      {post.parking_info && <p>🚗 <strong>駐車場:</strong> {post.parking_info}</p>}
+                      ,{post.parking_info && <p>🚗 <strong>駐車場:</strong> {post.parking_info}</p>}
                     </div>
                   )}
-                  {post.editor_tip && (
+                  ,{post.editor_tip && (
                     <p className="text-[10px] text-teal-900 bg-teal-50/70 p-2 rounded-lg leading-relaxed">
                       💡 {post.editor_tip}
                     </p>
@@ -366,7 +359,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
         </div>
 
         {/* 宿泊スペック一覧比較表 */}
-        {displayedCityPosts.length > 0 && (
+        ,{displayedCityPosts.length > 0 && (
           <div className="pt-6 border-t border-emerald-950/10 space-y-4">
             <h3 className="text-base md:text-lg font-black font-journal-serif text-emerald-950">{cityInfo.cityName}・{cityInfo.prefName}エリア 厳選宿スペック＆料金比較表</h3>
             <div className="overflow-x-auto">
@@ -437,7 +430,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
       </section>
 
       {/* 🔍 次にユーザーが検索する疑問＆先回りガイド */}
-      {(() => {
+      ,{(() => {
         const citySpots = SPOTS_DATA.filter(s => s.prefSlug === pref && (s.citySlug === city || s.cityName === cityInfo.cityName));
         const topHotel = finalPosts[0];
         const recommendedHubs = getRecommendedFeatureHubs({
@@ -496,8 +489,8 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
         );
       })()}
 
-      {/* 🧭 隣接・同都道府県の他市町村サブハブ（網目構造リンク） */}
-      {siblingCities.length > 0 && (
+      ,{/* 🧭 隣接・同都道府県の他市町村サブハブ（網目構造リンク） */}
+      ,{siblingCities.length > 0 && (
         <section className="bg-teal-50/50 border border-teal-900/10 rounded-3xl p-6 md:p-8 space-y-4">
           <h3 className="text-sm font-extrabold text-teal-950 flex items-center gap-2"><span></span><span>{cityInfo.prefName}の他のおすすめ市町村エリアを探す</span></h3>
           <div className="flex flex-wrap gap-2">
@@ -514,7 +507,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
         </section>
       )}
 
-      {/* 親都道府県ハブへのバックリンク */}
+      ,{/* 親都道府県ハブへのバックリンク */}
       <ShareButtons
         url={`https://croud-travel.pages.dev/prefectures/${pref}/${city}/`}
         title={`「${cityInfo.cityName}」おすすめ観光名所・名物料理・厳選宿ガイド`}
@@ -528,6 +521,15 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
           <span>🗾</span>
           <span>{cityInfo.prefName}全体の観光ハブトップへ戻る</span>
         </Link>
+      </div>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 市町村が見つかりませんの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
     </div>
   );

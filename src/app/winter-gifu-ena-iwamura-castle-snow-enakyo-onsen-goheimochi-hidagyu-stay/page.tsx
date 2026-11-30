@@ -164,37 +164,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "岩村城跡の見学所要時間と歩きやすさはどうですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "岩村城下町の歴史資料館から本丸跡までは片道約800mの石畳の登城坂（急坂）が続き、往復所要時間は約60〜80分です。城郭の石垣群を間近に見学しながら登る価値は十分にありますが、冬は石畳が凍結することがあるため歩行には十分な注意が必要です。なお、山上の出丸広場近くまで車でアクセスできるルートもあります（冬期積雪時は注意）。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "岩村名物の「五平餅」の特徴と味わえる場所は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "岩村の五平餅は、一般的なわらじ型とは異なり、小さな団子状の丸い餅が串に刺さっているのが特徴です。タレには胡麻・胡桃・落花生をふんだんに使い、醤油と砂糖で練り上げた濃厚で香ばしい味わい。城下町の本町通りにある「みよし」や「あまから岩村店」などで焼き立てが楽しめます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "冬の恵那峡の観光クルーズ（遊覧船）は冬でも乗れますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "恵那峡遊覧船は冬期も毎日運航しています。客船は冷暖房完備で、窓越しに軍艦岩や獅子岩といった奇岩怪石の雪景色を温まりながら鑑賞できます。冬晴れの澄んだ青空とエメラルドグリーンの湖面、白い雪のコントラストは息を呑む美しさです。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -232,6 +202,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「日本三大山城・岩村城跡の霧氷美と女城主の里重伝建」2026-2027年冬の岐阜・恵那！恵那峡温泉の絶景露天と飛騨牛朴葉味噌・五平餅名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               霧氷と白雪に抱かれる日本三大山城「岩村城跡」と江戸情緒残る城下町重伝建地区！冬の奇岩パノラマ恵那峡温泉の絶景露天風呂。香ばしい郷土の五平餅や極上飛騨牛の朴葉味噌焼きに満たされる冬の東濃・恵那の厳選名宿5選。
@@ -255,7 +232,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>

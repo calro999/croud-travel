@@ -72,6 +72,13 @@ export default function KyushuTravelNightsPage() {
             KYUSHU TRIP PLANNING
           </div>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">九州旅行、ぶっちゃけ何泊必要？<br className="hidden md:block" /> 2泊3日 vs 3泊4日の費用とルート</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-emerald-100 font-medium leading-relaxed">
             「九州って広いけど、どこまで回れるの？」九州初心者が最初にぶつかる壁を完全解決。福岡を起点にして、2泊3日ならどこまで行ける？3泊4日なら九州縦断は可能？移動の交通費やご当地グルメの予算まで、徹底的に解説します。
           </p>
@@ -174,7 +181,7 @@ export default function KyushuTravelNightsPage() {
       </section>
 
       {/* Hotels */}
-      {hotels.length > 0 && (
+      ,{hotels.length > 0 && (
         <section className="pt-8 border-t border-stone-200">
           <div className="text-center mb-8">
             <span className="text-sm font-bold text-emerald-600 uppercase tracking-widest mb-2 block">Recommend</span>
@@ -201,7 +208,7 @@ export default function KyushuTravelNightsPage() {
                   ) : (
                     <div className="w-full h-full bg-stone-100 flex items-center justify-center text-xs text-stone-400">NO IMAGE</div>
                   )}
-                  {hotel.hotelMinCharge > 0 && (
+                  ,{hotel.hotelMinCharge > 0 && (
                     <div className="absolute top-2 left-2 bg-black/70 text-white text-[10px] font-bold px-2 py-1 rounded">
                       ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                     </div>
@@ -222,7 +229,7 @@ export default function KyushuTravelNightsPage() {
       )}
     
       
-        {/* Enriched Rakuten Travel Hotel Specs */}
+        ,{/* Enriched Rakuten Travel Hotel Specs */}
         <section data-enriched-rakuten-wiki="true" className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200 space-y-8 my-10">
           <div className="space-y-2 border-b border-stone-200 pb-4">
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
@@ -444,6 +451,16 @@ export default function KyushuTravelNightsPage() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"九州旅行 何泊必要？：2泊3日・3泊4日の費用＆福岡→熊本→別府→鹿児島モデルルートの予算内訳"} url={"https://croud-travel.pages.dev/kyushu-travel-budget-how-many-nights/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kyushu-travel-budget-how-many-nights" />
 </div>

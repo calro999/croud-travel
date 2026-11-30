@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/kirishima-solo-retreat-doroyu-onsen-stay/" },
-  title: '霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック！坂本龍馬ゆかりの地で魂を再生する名宿 厳選3選',
+  title: '霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック',
   description: '日本初の国立公園・天孫降臨神話が息づく南九州随一の名湯「鹿児島県霧島温泉郷」！「14源泉・1日1400万リットルの圧巻の大浴場硫黄谷庭園大風呂」を誇る「霧島ホテル」、全室客室露天風呂付き南欧風プレミアムリゾート「ラビスタ霧島ヒルズ」、森の露天風呂と天然泥パックが自慢の「旅行人山荘」を徹底特集。',
   keywords: '霧島温泉 一人旅 宿,霧島ホテル 宿泊,ラビスタ霧島ヒルズ 一人,旅行人山荘 露天風呂,霧島 湯治 ひとり旅',
   openGraph: {
-    title: '霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック！坂本龍馬ゆかりの地で魂を再生する名宿 厳選3選',
+    title: '霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック',
     description: '日本初の国立公園・天孫降臨神話が息づく南九州随一の名湯「鹿児島県霧島温泉郷」！「14源泉・1日1400万リットルの圧巻の大浴場硫黄谷庭園大風呂」を誇る「霧島ホテル」、全室客室露天風呂付き南欧風プレミアムリゾート「ラビスタ霧島ヒルズ」、森の露天風呂と天然泥パックが自慢の「旅行人山荘」を徹底特集。',
     url: 'https://croud-travel.pages.dev/kirishima-solo-retreat-doroyu-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック！坂本龍馬ゆかりの地で魂を再生する名宿 厳選3選',
+    headline: '霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック',
     description: '日本初の国立公園・天孫降臨神話が息づく南九州随一の名湯「鹿児島県霧島温泉郷」！「14源泉・1日1400万リットルの圧巻の大浴場硫黄谷庭園大風呂」を誇る「霧島ホテル」、全室客室露天風呂付き南欧風プレミアムリゾート「ラビスタ霧島ヒルズ」、森の露天風呂と天然泥パックが自慢の「旅行人山荘」を徹底特集。',
     author: {
       '@type': 'Organization',
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>霧島温泉・湯治泥湯＆絶景おこもり特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「霧島温泉ひとり旅・神話の湯治泊」14源泉の大浴場・桜島展望露天・天然泥パック！坂本龍馬ゆかりの地で魂を再生する名宿 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           日本初の国立公園・天孫降臨神話が息づく南九州随一の名湯「鹿児島県霧島温泉郷」！「14源泉・1日1400万リットルの圧巻の大浴場硫黄谷庭園大風呂」を誇る「霧島ホテル」、全室客室露天風呂付き南欧風プレミアムリゾート「ラビスタ霧島ヒルズ」、森の露天風呂と天然泥パックが自慢の「旅行人山荘」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック！坂本龍馬ゆかりの地で魂を再生する名宿 厳選3選"} url={"https://croud-travel.pages.dev/kirishima-solo-retreat-doroyu-onsen-stay/"} />
+        <ShareButtons title={"霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック"} url={"https://croud-travel.pages.dev/kirishima-solo-retreat-doroyu-onsen-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -154,7 +161,7 @@ export default function ArticlePage() {
 
               <div className="space-y-2 text-xs sm:text-sm text-stone-600 bg-amber-50/50 p-4 rounded-xl border border-amber-100/60">
                 <p className="font-semibold text-amber-900">📝 宿泊者の生の声・評判：</p>
-                <p className="leading-relaxed text-stone-700">楽天トラベル評価4.63点。「硫黄谷庭園大風呂の迫力と泉質の素晴らしさは日本一！温泉好きなら絶対に一度は行くべき」「一人で心ゆくまで温泉三昧できました」と絶賛。</p>
+                <p className="leading-relaxed text-stone-700">楽天トラベル評価4.63点。「硫黄谷庭園大風呂の迫力と泉質の素晴らしさは日本一！温泉好きならぜひ一度は行くべき」「一人で心ゆくまで温泉三昧できました」と絶賛。</p>
               </div>
 
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-stone-100">
@@ -424,7 +431,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -439,7 +446,7 @@ export default function ArticlePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">天然砂むし温泉＆海辺の名湯で極上デトックス！名門湯宿×ふるさと納税厳選ガイド指宿・別府</span>
             </a>
-            <a href="/kagoshima-ibusuki-sand-bath-kaimondake-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/kagoshima-ibusuki-sand-onsen-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「鹿児島・指宿＆開聞岳・知覧」天然砂むし温泉・薩摩富士開聞岳＆知覧武家屋敷宿 厳選ガイド</span>
             </a>
@@ -478,7 +485,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック！坂本龍馬ゆかりの地で魂を再生する名宿 厳選3選"} url={"https://croud-travel.pages.dev/kirishima-solo-retreat-doroyu-onsen-stay/"} />
+        <ShareButtons title={"霧島温泉ひとり旅・神話の湯治泊：14源泉の大浴場・桜島展望露天・天然泥パック"} url={"https://croud-travel.pages.dev/kirishima-solo-retreat-doroyu-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kirishima-solo-retreat-doroyu-onsen-stay" />
 </div>

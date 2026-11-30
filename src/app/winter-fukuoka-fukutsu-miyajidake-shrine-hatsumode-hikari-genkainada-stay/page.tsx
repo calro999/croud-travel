@@ -15,13 +15,13 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘！天然とらふぐと博多和牛名宿5選",
+  title: "光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘",
   description: "嵐のCMで話題となった「光の道」と日本一の大注連縄を誇る開運神社「宮地嶽神社」新春初詣！冬の澄み渡る玄界灘の夕景、冬に旬を迎える極上「天然とらふぐ」や活ヤリイカ、博多和牛の贅沢会席に舌鼓を打つ冬の厳選名宿5選。",
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukuoka-fukutsu-miyajidake-shrine-hatsumode-hikari-genkainada-stay/",
   },
   openGraph: {
-    title: "光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘！天然とらふぐと博多和牛名宿5選",
+    title: "光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘",
     description: "嵐のCMで話題となった「光の道」と日本一の大注連縄を誇る開運神社「宮地嶽神社」新春初詣！冬の澄み渡る玄界灘の夕景、冬に旬を迎える極上「天然とらふぐ」や活ヤリイカ、博多和牛の贅沢会席に舌鼓を打つ冬の厳選名宿5選。",
     url: "https://croud-travel.pages.dev/winter-fukuoka-fukutsu-miyajidake-shrine-hatsumode-hikari-genkainada-stay/",
     siteName: "日本全国・旅宿クラウド",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘！天然とらふぐと博多和牛名宿5選",
+    title: "光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘",
     description: "嵐のCMで話題となった「光の道」と日本一の大注連縄を誇る開運神社「宮地嶽神社」新春初詣！冬の澄み渡る玄界灘の夕景、冬に旬を迎える極上「天然とらふぐ」や活ヤリイカ、博多和牛の贅沢会席に舌鼓を打つ冬の厳選名宿5選。",
     images: ["https://img.travel.rakuten.co.jp/share/HOTEL/139901/139901.jpg"],
   },
@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣」2026-2027年冬の福岡・福津＆玄界灘！天然とらふぐと博多和牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>福岡市街と北九州市の中間に位置し、玄界灘の白波と豊かな松林が広がる福岡県福津市および宗像市。ここに鎮座する「宮地嶽神社」は、約1700年の歴史を誇り、息長足姫命（神功皇后）を祀る全国の宮地嶽神社の総本宮です。境内正面に掲げられた大注連縄は直径2.6m・長さ11m・重さ3tにおよび、名実ともに日本一の威容。</p>
@@ -166,7 +173,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘！天然とらふぐと博多和牛名宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-fukutsu-miyajidake-shrine-hatsumode-hikari-genkainada-stay/"} />
+        <ShareButtons title={"光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘"} url={"https://croud-travel.pages.dev/winter-fukuoka-fukutsu-miyajidake-shrine-hatsumode-hikari-genkainada-stay/"} />
       </div>
 
         {/* なぜこの冬訪れるべきか */}
@@ -708,7 +715,7 @@ export default function FeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘！天然とらふぐと博多和牛名宿5選"} url={"https://croud-travel.pages.dev/winter-fukuoka-fukutsu-miyajidake-shrine-hatsumode-hikari-genkainada-stay/"} />
+        <ShareButtons title={"光の道夕景と日本一の大注連縄・宮地嶽神社新春初詣：2026-2027年冬の福岡・福津＆玄界灘"} url={"https://croud-travel.pages.dev/winter-fukuoka-fukutsu-miyajidake-shrine-hatsumode-hikari-genkainada-stay/"} />
       </div>
       </main>
     </>

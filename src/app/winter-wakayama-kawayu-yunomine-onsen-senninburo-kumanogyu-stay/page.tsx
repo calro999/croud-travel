@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席＆名物温泉粥・熊野三山を巡る名宿5選',
-  description: '11月中旬から12月の初冬、世界遺産・熊野古道の聖地に抱かれた和歌山県田辺市本宮町は、霊峰熊野の山々が静けさに包まれ。',
+  title: '【冬の熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席',
+  description: '11月中旬から12月の初冬、世界遺産・熊野古道の聖地に抱かれた和歌山県田辺市本宮町は、霊峰熊野の山々が静けさに包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '川湯温泉 仙人風呂, 湯の峰温泉 つぼ湯 宿泊, 熊野本宮 温泉 旅館, 熊野牛 すき焼き, 温泉粥 湯の峰, 世界遺産 熊野古道 温泉, わたらせ温泉 露天風呂, 11月 12月 和歌山旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-wakayama-kawayu-yunomine-onsen-senninburo-kumanogyu-stay/"
   },
   openGraph: {
-    title: '【11・12月熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席＆名物温泉粥・熊野三山を巡る名宿5選',
-    description: '11月中旬から12月の初冬、世界遺産・熊野古道の聖地に抱かれた和歌山県田辺市本宮町は、霊峰熊野の山々が静けさに包まれ。',
+    title: '【冬の熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席',
+    description: '11月中旬から12月の初冬、世界遺産・熊野古道の聖地に抱かれた和歌山県田辺市本宮町は、霊峰熊野の山々が静けさに包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-wakayama-kawayu-yunomine-onsen-senninburo-kumanogyu-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -52,7 +52,7 @@ export default function WakayamaKawayuYunomineWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席＆名物温泉粥・熊野三山を巡る名宿5選",
+        "headline": "【冬の熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席",
         "description": "11月中旬から12月の初冬、世界遺産・熊野古道の聖地に抱かれた和歌山県田辺市本宮町は、霊峰熊野の山々が静けさに包まれ、清流大塔川から白い湯煙が立ちのぼる格別の季節を迎えます。毎年12月1日にオープンする冬の風物詩「仙人風呂」は、川底から湧き出る70℃以上の天然温泉を大塔川の清流で温度調整した、川そのものが広大な混浴大露天風呂。澄み渡る初冬の青空の下、また夜には満天の星を仰ぎながら水着や湯浴み着で浸かる開放感は日本屈指の体験です。さらに車で5分ほどの湯の峰温泉には、日本最古の湯として世界遺産に登録された「つぼ湯」が鎮座し、日に七度色が変わると伝わる神秘の白濁硫黄泉が旅人を魅了します。夕食には紀州の大自然が育んだ極上の霜降りブランド牛「熊野牛」のすき焼きや陶板ステーキ、朝食には源泉でじっくり炊き上げた滋味あふれる「名物温泉粥」。初冬の熊野本宮大社・大斎原参拝と合わせ、心洗われる神秘の温泉リトリートを約束する厳選5宿を徹底ガイドします。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function WakayamaKawayuYunomineWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "川湯温泉の「仙人風呂」はいつからオープンし、入浴時の服装や持ち物のルールは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "川湯温泉の冬の風物詩「仙人風呂」は、毎年12月1日から翌年2月末日まで開設されます（天候や河川増水により休止の場合あり）。利用時間は朝6時30分から夜22時までで、利用料金は無料です。混浴露天風呂のため、水着や湯浴み着（ゆあみぎ）、Tシャツ・短パンの着用が必須です。川底は砂利や小石が多いため、脱ぎ履きしやすいウォーターシューズやサンダルを持参すると歩きやすく安心です。夜間は足元が暗くなるため、小型の懐中電灯やスマホのライトがあると便利です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "世界遺産「湯の峰温泉 つぼ湯」の利用方法と待ち時間、七度変わる泉質の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「つぼ湯」は世界遺産に登録された世界唯一の入浴できる温泉です。事前予約はできず、湯の峰温泉公衆浴場の番台で受付を行い、受付順に番号札を受け取って利用します。1グループあたり30分交代制です。11月・12月の週末や連休は人気が高く、1〜2時間程度の待ち時間が発生することもあります。泉質は含硫黄-ナトリウム-炭酸水素塩・塩化物泉。日によって、また時間帯によって透明、青白、乳白、エメラルドグリーンなど七度色が変わると言われ、小栗判官が病を癒やしたとされる伝説の奇跡の湯です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の熊野本宮・川湯・湯の峰エリアの気候と道路状況、スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "紀伊半島の南部に位置するため、平野部は比較的温暖ですが、川湯・湯の峰エリアは山間部に位置するため11月中旬以降は朝晩の冷え込みが厳しくなり、最低気温が0℃〜5℃程度まで下がります。12月中旬以降、高野龍神スカイラインや十津川経由の山岳ルート（国道168号線・311号線の峠付近）を通る場合は積雪や路面凍結のおそれがあるため、スタッドレスタイヤ（冬用タイヤ）の装着またはチェーン携行が推奨されます。海岸線沿いの白浜・田辺方面から本宮へアクセスする国道311号線は比較的平坦で積雪は少ないですが、早朝や深夜の運転には十分注意してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "熊野本宮エリアの名物グルメ「熊野牛」や「温泉粥」の特徴とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「熊野牛」は、和歌山県特有の豊かな自然と清らかな伏流水で丹精込めて育てられた高級黒毛和牛です。肉質は非常にきめ細やかで、脂の融点が低いため口に含んだ瞬間に上品な甘みと芳醇な香りが広がります。すき焼きやしゃぶしゃぶ、ステーキで味わうのが醍醐味です。また、湯の峰温泉や川湯温泉のアルカリ性単純硫黄泉は飲泉可能で、この新鮮な源泉で白米をじっくり炊き上げた「温泉粥」は、ほんのりとした硫黄の香りとまろやかな塩気、とろりとした食感が特徴で、弱った胃腸を優しく整えてくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新大阪や名古屋方面からの公共交通機関・車でのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "電車の場合は、JR新大阪駅から特急「くろしお」でJR紀伊田辺駅まで約2時間10分。田辺駅前から龍神バス（本宮大社行き）に乗車し、約1時間20分〜1時間30分で川湯温泉または湯の峰温泉に到着します。また、名古屋方面からはJR特急「南紀」で新宮駅まで約3時間20分、新宮駅から熊野御坊南海バスで約60分です。車の場合は、阪和自動車道「上富田IC」から国道311号線を経由して約50分。熊野本宮大社を中心に、川湯温泉・湯の峰温泉・わたらせ温泉はいずれも車で5〜10分圏内に集まっており湯めぐりも容易です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function WakayamaKawayuYunomineWinterPage() {
             11月・12月初冬の熊野本宮・仙人風呂＆聖地温泉特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             川底から滾々と湧く大塔川仙人風呂の圧倒的開放感と、世界遺産つぼ湯が醸し出す1800年の神秘。
             芳醇な霜降り熊野牛の会席と、胃腸を優しく癒やす名物温泉粥に酔いしれる初冬の熊野本宮へ。
@@ -376,7 +337,7 @@ export default function WakayamaKawayuYunomineWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席＆名物温泉粥・熊野三山を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-kawayu-yunomine-onsen-senninburo-kumanogyu-stay/"} />
+        <ShareButtons title={"【冬の熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席"} url={"https://croud-travel.pages.dev/winter-wakayama-kawayu-yunomine-onsen-senninburo-kumanogyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -663,7 +624,17 @@ export default function WakayamaKawayuYunomineWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席＆名物温泉粥・熊野三山を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-wakayama-kawayu-yunomine-onsen-senninburo-kumanogyu-stay/"} />
+        <ShareButtons title={"【冬の熊野本宮】冬の風物詩・大塔川仙人風呂オープンと世界遺産つぼ湯・熊野牛会席"} url={"https://croud-travel.pages.dev/winter-wakayama-kawayu-yunomine-onsen-senninburo-kumanogyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-wakayama-kawayu-yunomine-onsen-senninburo-kumanogyu-stay" />
 </div>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情＆極上佐賀牛会席の宿5選',
-  description: '1300年の歴史を誇り、東京駅を設計した辰野金吾が手がけた国重要文化財「朱塗りの楼門」がシンボルの名湯「武雄温泉」。',
+  title: '【冬の武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情',
+  description: '1300年の歴史を誇り、東京駅を設計した辰野金吾が手がけた国重要文化財「朱塗りの楼門」がシンボルの名湯「武雄温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '武雄温泉 宿泊, 武雄温泉 11月 12月, 御船山楽園ホテル, 懐石宿 扇屋, ホテル春慶屋, 京都屋 武雄, 風の森 奥武雄, 辰野金吾 朱塗り楼門, 佐賀牛 ステーキ, 御船山楽園 紅葉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情＆極上佐賀牛会席の宿5選',
-    description: '1300年の歴史を誇り、東京駅を設計した辰野金吾が手がけた国重要文化財「朱塗りの楼門」がシンボルの名湯「武雄温泉」。',
+    title: '【冬の武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情',
+    description: '1300年の歴史を誇り、東京駅を設計した辰野金吾が手がけた国重要文化財「朱塗りの楼門」がシンボルの名湯「武雄温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/13417/13417.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情＆極上佐賀牛会席の宿5選",
+        alt: "【冬の武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function TakeoWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay#article",
-        "headline": "【11・12月武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情＆極上佐賀牛会席の宿5選",
+        "headline": "【冬の武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情",
         "description": "1300年の歴史を誇り、東京駅を設計した辰野金吾が手がけた国重要文化財「朱塗りの楼門」がシンボルの名湯「武雄温泉」。宮本武蔵やシーボルトも浸かった弱アルカリ性単純温泉のトロリとした美肌湯で癒やされ、11月の御船山楽園紅葉ライトアップから初冬の静寂、最高峰の肉質等級を誇る「佐賀牛」の鉄板焼き・すき焼き、とろける温泉湯豆腐を堪能。西九州新幹線でアクセスも快適な厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/13417/13417.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function TakeoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "武雄温泉のシンボル『朱塗りの楼門』と東京駅の不思議な関係とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "武雄温泉の入り口に立つ鮮やかな朱塗りの『楼門（ろうもん）』と『武雄温泉新館』は、大正4年（1915年）に完成した国の重要文化財です。設計者は東京駅丸の内駅舎を手掛けた近代建築の巨匠・辰野金吾（唐津出身）。実は東京駅の南北ドーム天井には十二支のうち『8つの干支』のレリーフしか彫られておらず、残りの4つが長年謎とされていました。しかし2013年、この武雄温泉楼門の2階天井に欠けていた残りの4干支（子・卯・午・酉）の彫刻が施されていることが判明。辰野金吾が東京駅と武雄温泉楼門で十二支を完成させたという壮大なロマンが話題となりました。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "武雄温泉の泉質と効能、美肌効果について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "武雄温泉の開湯は約1300年前、奈良時代の『肥前国風土記』にも記されている九州屈指の古湯です。泉質は弱アルカリ性単純温泉。無色透明で、肌に触れるとまるで高級化粧水のようにトロリとまとわりつく独特のぬめり感があります。アルカリ性の成分が肌の古い角質や汚れを穏やかに溶かし、豊富なメタケイ酸が潤いを補給するため、入浴後は肌が吸い付くようにしっとりすべすべになります。宮本武蔵やシーボルト、伊達政宗など歴史上の名だたる英傑たちもこの名湯に浸かった記録が残っています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の『御船山楽園（みふねやまらくえん）』の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "御船山楽園は、武雄鍋島藩の第28代領主・鍋島茂義公が3年の歳月をかけて造営した50万平米の広大な池泉回遊式庭園です。毎年11月上旬から12月上旬にかけて、園内の紅葉が一斉に色づき、日本最大級の夜間紅葉ライトアップ『たまゆらの夕べ』が開催されます。御船山のダイナミックな断崖を背景に、池の水面に映し出される逆さ紅葉の幻想的な美しさは圧巻です。12月中旬以降は澄み切った冬枯れの凛とした静寂と庭園の造形美を静かに鑑賞できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "西九州新幹線の開業で、武雄温泉へのアクセスはどう変わりましたか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "2022年秋の西九州新幹線（武雄温泉〜長崎間）開業に伴い、武雄温泉駅は新幹線の発着駅として大幅にリニューアルされました。博多駅からは特急リレーかもめ号で最速約50分、長崎駅からは西九州新幹線かもめ号で最速約28分と、九州の主要都市から極めてスムーズにアクセス可能です。駅前からは温泉街各所へタクシーで約5分、徒歩でも約15分と近く、冬の九州観光のハブ拠点として絶大な利便性を誇ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "『佐賀牛（さがぎゅう）』の特徴と、他県ブランド牛との違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "『佐賀牛』は、日本食肉格付協会の肉質等級基準において、全国トップクラスの極めて厳格な基準（肉質等級4以上・脂肪交雑BMS値7以上のみ）をクリアした最高峰の黒毛和牛だけに許された呼称です。この基準の厳しさは全国のブランド牛の中でも群を抜いています。柔らかい赤身の中に、細やかなサシがまるで美しい大理石のように均一に入り込み（艶さし）、口に含むと舌の上でとろけるような甘みと芳醇な香りが広がります。武雄温泉の宿では、鉄板ステーキやすき焼き、しゃぶしゃぶでその至高の味を堪能できます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function TakeoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月武雄温泉の冬名湯と最高峰佐賀牛】<br className="hidden sm:inline" />
             国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情＆極上佐賀牛会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             東京駅の辰野金吾が遺した朱塗りの楼門が迎える1300年の名湯「武雄温泉」。宮本武蔵も癒やされたトロリとした弱アルカリ性美肌泉、御船山の初冬の庭園美、全国最高峰の肉質等級を誇るA5佐賀牛と温泉湯豆腐を堪能する極上の冬旅。
           </p>
@@ -311,7 +272,7 @@ export default function TakeoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情＆極上佐賀牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay/"} />
+        <ShareButtons title={"【冬の武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情"} url={"https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -674,7 +635,7 @@ export default function TakeoWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-amber-200 transition">別府温泉郷 地獄蒸し料理と八湯巡りの冬名宿</h3>
             </Link>
             <Link 
-              href="/winter-yufuin-morning-mist-lake-kinrin-stay/"
+              href="/posts/198983/"
               className="bg-stone-900/90 hover:bg-stone-800 p-4 rounded-2xl transition border border-stone-800 block group"
             >
               <span className="text-xs text-amber-300 font-semibold block mb-1">大分・由布院</span>
@@ -689,7 +650,17 @@ export default function TakeoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情＆極上佐賀牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay/"} />
+        <ShareButtons title={"【冬の武雄温泉の冬名湯と最高峰佐賀牛】国重文・朱塗り楼門と1300年美肌古湯・御船山初冬風情"} url={"https://croud-travel.pages.dev/winter-saga-takeo-onsen-romon-saga-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-saga-takeo-onsen-romon-saga-beef-stay" />
 </div>

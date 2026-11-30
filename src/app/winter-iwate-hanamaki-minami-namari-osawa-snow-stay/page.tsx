@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極上前沢牛＆白金豚を堪能する名宿5選',
+  title: '【冬の岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極',
   description: '11月中旬から初冬の白銀世界へと移ろう岩手県花巻市の奥座敷・花巻南温泉郷。豊沢川の清流に沿って点在する鉛温泉や大沢温泉の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '花巻南温泉郷 宿泊, 鉛温泉 藤三旅館, 大沢温泉 山水閣, 結びの宿 愛隣館, ホテル志戸平, 山の神温泉 優香苑, 白猿の湯, 立ち湯, 前沢牛, 白金豚, 宮沢賢治 温泉, 11月 12月 岩手温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-hanamaki-minami-namari-osawa-snow-stay/"
   },
   openGraph: {
-    title: '【11・12月岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極上前沢牛＆白金豚を堪能する名宿5選',
+    title: '【冬の岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極',
     description: '11月中旬から初冬の白銀世界へと移ろう岩手県花巻市の奥座敷・花巻南温泉郷。豊沢川の清流に沿って点在する鉛温泉や大沢温泉の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-iwate-hanamaki-minami-namari-osawa-snow-stay/',
     siteName: '旅宿クラウド',
@@ -53,7 +53,7 @@ export default function IwateHanamakiMinamiPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極上前沢牛＆白金豚を堪能する名宿5選",
+        "headline": "【冬の岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極",
         "description": "11月中旬から初冬の白銀世界へと移ろう岩手県花巻市の奥座敷・花巻南温泉郷。豊沢川の清流に沿って点在する鉛温泉や大沢温泉は、宮沢賢治や高村光太郎ら文豪が愛した東北屈指の歴史ある湯治場です。足元から澄んだ源泉が滾々と自噴する日本一深い天然岩風呂「白猿の湯」をはじめ、川面と一体になる大沢の湯の雪見混浴露天、宮大工の技が息づく格調高い木造建築など、冬の寒さを忘れさせる風情あふれる名湯が揃います。夕餉には、岩手が誇る最高峰の銘柄牛「前沢牛」や「雫石牛」のすき焼き・ステーキ、きめ細やかな肉質と甘みが際立つ花巻名物「白金豚（プラチナポーク）」のしゃぶしゃぶ、南部ひっつみ鍋など、滋味あふれるみちのくの冬の味覚を心ゆくまで満喫できます。初冬の花巻南温泉郷で極上の癒やしを約束する厳選名宿5選を詳細に解説します。",
         "datePublished": "2026-10-25T18:00:00+09:00",
         "dateModified": "2026-10-25T18:00:00+09:00",
@@ -144,53 +144,7 @@ export default function IwateHanamakiMinamiPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の花巻南温泉郷の積雪状況や道路状況、車でのアクセス時の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "花巻南温泉郷（豊沢川沿い）では、例年11月中旬頃に初雪が舞い始め、12月に入ると山間部は本格的な積雪・凍結路面となります。東北自動車道花巻南ICから県道12号線（花巻大公園線）を通るアクセス道路は定期的に除雪車が入りますが、早朝や日没後はブラックアイスバーン（路面凍結）が発生しやすいため、11月中旬以降は全車スタッドレスタイヤの装着が必須です。特に鉛温泉など奥部の宿へ向かう際は速度を落とし、車間距離を十分にとって走行してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鉛温泉藤三旅館の「白猿の湯」の混浴のルールや女性専用時間帯は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "藤三旅館の象徴である自噴岩風呂「白猿の湯」は混浴ですが、女性専用時間帯が1日3回（8:00〜9:00、14:00〜15:00、20:00〜21:30）設けられています。女性の方もこの時間帯を利用すれば気兼ねなく水深1.25mの立ち湯を満喫できます。また、館内には女性専用の「桂の湯」や渓流沿いの露天風呂、貸切風呂なども完備されているため、混浴に抵抗がある方でも安心して名湯を楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "花巻南温泉郷で味わえる冬の名物グルメやブランド肉は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "全国最高峰の肉質を誇る「前沢牛」や地元花巻の「いわて花巻牛」のすき焼き・ステーキは必食の極上グルメです。また、花巻が全国に誇るブランド豚「白金豚（プラチナポーク）」は、筋繊維が細かく脂身に上品な甘みがあり、しゃぶしゃぶや陶板焼き、ローストポークで絶品の味わいを堪能できます。さらに、寒い冬に心まで温まる郷土料理「南部ひっつみ汁」や、三陸直送の寒平目・ホタテ、岩手県産の特A米「ひとめぼれ」「銀河のしずく」も旅の大きな楽しみです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新幹線や花巻空港からの公共交通アクセスや無料送迎バスはある？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR東北新幹線の「新花巻駅」西口およびJR東北本線の「花巻駅」西口から、花巻南温泉郷の各宿を結ぶ無料シャトルバス（花巻南温泉郷無料送迎バス）が毎日定時運行されています（新花巻駅発 15:10、16:10、17:10など）。また、いわて花巻空港からも新花巻駅や花巻駅へのアクセスバスが接続しています。冬道の運転に不安がある旅行者でも、新幹線や飛行機を利用して安全・快適に温泉郷までアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬（11・12月）の花巻エリアのおすすめ観光スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "花巻市内にある「宮沢賢治記念館」や「宮沢賢治童話村」では、賢治の描いた幻想的なイーハトーブの世界に触れることができ、冬の澄んだ空気の中で巡るのが特におすすめです。また、高村光太郎が晩年を過ごした「高村山荘」や「花巻新渡戸記念館」も見応えがあります。少し足を伸ばせば、雫石の「小岩井農場」の冬のイルミネーションや、盛岡市街地での名物わんこそば・盛岡冷麺・じゃじゃ麺などの麺巡りも楽しめます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -339,6 +293,13 @@ export default function IwateHanamakiMinamiPage() {
             11月・12月 岩手の冬温泉特集 ｜ 花巻南温泉郷（鉛温泉・大沢温泉）
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">白銀の豊沢渓谷と日本一深い自噴「白猿の湯」<br /> 宮沢賢治が愛した湯治宿＆極上前沢牛・白金豚名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             水深約1.25mの立ち湯で知られる「鉛温泉 藤三旅館」や、豊沢川雪見混浴露天の「大沢温泉」。文豪たちの逗留の記憶が息づく厳選名宿5選。
           </p>
@@ -350,7 +311,7 @@ export default function IwateHanamakiMinamiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極上前沢牛＆白金豚を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-minami-namari-osawa-snow-stay/"} />
+        <ShareButtons title={"【冬の岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-minami-namari-osawa-snow-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -652,7 +613,17 @@ export default function IwateHanamakiMinamiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極上前沢牛＆白金豚を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-minami-namari-osawa-snow-stay/"} />
+        <ShareButtons title={"【冬の岩手・花巻南温泉郷】白銀の豊沢渓谷と宮沢賢治ゆかりの木造湯治宿・自噴立ち湯「白猿の湯」と極"} url={"https://croud-travel.pages.dev/winter-iwate-hanamaki-minami-namari-osawa-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-hanamaki-minami-namari-osawa-snow-stay" />
 </div>

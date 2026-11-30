@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席＆北海道黒毛和牛を愉しむ湖畔名宿5選',
-  description: '11月から12月にかけて、道東・阿寒摩周国立公園の雄大な大自然に抱かれた阿寒湖温泉は、湖面が結氷を始める前の静謐な冬景色を迎え。',
+  title: '【冬の北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席',
+  description: '11月から12月にかけて、道東・阿寒摩周国立公園の雄大な大自然に抱かれた阿寒湖温泉は、湖面が結氷を始める前の静謐な冬景色を迎え。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '阿寒湖温泉 宿泊, あかん遊久の里 鶴雅, 鄙の座, ニュー阿寒ホテル, フロストフラワー 11月 12月, 阿寒湖 アイヌコタン, オホーツク毛蟹, 阿寒湖 ワカサギ, 道東海鮮',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席＆北海道黒毛和牛を愉しむ湖畔名宿5選',
-    description: '11月から12月にかけて、道東・阿寒摩周国立公園の雄大な大自然に抱かれた阿寒湖温泉は、湖面が結氷を始める前の静謐な冬景色を迎え。',
+    title: '【冬の北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席',
+    description: '11月から12月にかけて、道東・阿寒摩周国立公園の雄大な大自然に抱かれた阿寒湖温泉は、湖面が結氷を始める前の静謐な冬景色を迎え。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function HokkaidoAkankoWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay/"
         },
-        "headline": "【11・12月北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席＆北海道黒毛和牛を愉しむ湖畔名宿5選",
+        "headline": "【冬の北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席",
         "description": "11月から12月にかけて、道東・阿寒摩周国立公園の雄大な大自然に抱かれた阿寒湖温泉は、湖面が結氷を始める前の静謐な冬景色を迎え、氷点下15度以下の早朝には湖水が奇跡の結晶を作る「フロストフラワー（霜の花）」の幻想的な現象が観測される神秘の季節を迎えます。アイヌの伝統文化が息づく「阿寒湖アイヌコタン」の木彫り工芸や古式舞踊、湖畔を見下ろす展望雪見露天風呂、そしてオホーツク海から直送される冬の毛蟹やいくら、阿寒湖特産のワカサギ天ぷら、北海道産黒毛和牛の陶板ステーキを味わう厳選湖畔名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/40045/40045.jpg",
         "datePublished": "2026-10-25T13:00:00+09:00",
@@ -156,11 +156,11 @@ export default function HokkaidoAkankoWinterFeature() {
               access: "釧路空港より車で約６０分／女満別空港より車で約９０分。　※アクセスの詳細は公式サイトの「アクセスページ」をご覧ください。",
               special: "【全25室 温泉露天風呂付き客室】鄙とは故郷のこと。鄙の座は皆様のこころの故郷としてお迎えいたします",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F37362%2F37362.html",
-              story: "阿寒湖畔に佇む全25室すべてに客室専用の展望露天風呂を備えた、大人のための最高級スモールラグジュアリー旅館「阿寒湖温泉 あかん鶴雅別荘 鄙の座（ひなのざ）」。全館に静かな時が流れ、「故郷の温もり」をテーマにした洗練された空間は、中学生未満の宿泊を制限した大人のサンクチュアリです。客室の露天風呂からは、初冬の静まり返る阿寒湖の湖面と冠雪した山々を眺め、誰にも邪魔されない至福の湯浴みを満喫できます。さらに館内のドリンクやバーが無料で楽しめるオールインクルーシブスタイル。夕食は個室茶寮でいただく至高の茶懐石会席。料理長が厳選したオホーツク海の冬の幸、極上蝦夷鮑、北海道黒毛和牛が、芸術的な器とともに一品ずつ贅沢に運ばれます。",
+              story: "阿寒湖畔に佇む全25室すべてに客室専用の展望露天風呂を備えた、大人のための極上スモールラグジュアリー旅館「阿寒湖温泉 あかん鶴雅別荘 鄙の座（ひなのざ）」。全館に静かな時が流れ、「故郷の温もり」をテーマにした洗練された空間は、中学生未満の宿泊を制限した大人のサンクチュアリです。客室の露天風呂からは、初冬の静まり返る阿寒湖の湖面と冠雪した山々を眺め、誰にも邪魔されない至福の湯浴みを満喫できます。さらに館内のドリンクやバーが無料で楽しめるオールインクルーシブスタイル。夕食は個室茶寮でいただく至高の茶懐石会席。料理長が厳選したオホーツク海の冬の幸、極上蝦夷鮑、北海道黒毛和牛が、芸術的な器とともに一品ずつ贅沢に運ばれます。",
               roomTip: "湖側スイートルーム「霞の座」または「天の座」。客室の広々としたデッキに設えられた檜の露天風呂から、阿寒湖の夜空にきらめく満天の星と湖水を独占。",
               gourmetTip: "「鄙の座・冬の創作茶懐石」。オホーツク海直送の活毛蟹洗い、北海道黒毛和牛フィレ肉の炭火焼き、寒鮃と雲丹のお造り、道産米ゆめぴりかの土鍋ご飯。",
               highlights: [
-                "全25室客室露天風呂付き最高級スモールラグジュアリー＆無料ドリンクの贅沢",
+                "全25室客室露天風呂付き極上スモールラグジュアリー＆無料ドリンクの贅沢",
                 "活毛蟹洗いと北海道黒毛和牛フィレ炭火焼き＆大人の静寂を守る特別な隠れ宿",
                 "阿寒湖の夜空に瞬く満天の冬星を眺める極上露天風呂＆記念日旅行に最高峰の評価"
               ]
@@ -248,6 +248,13 @@ export default function HokkaidoAkankoWinterFeature() {
             11月・12月 阿寒湖初氷＆アイヌ文化特集｜北海道・阿寒湖温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬のフロストフラワーとアイヌ文化<br className="hidden sm:inline" /> 極上道東海鮮蟹会席＆北海道黒毛和牛を愉しむ湖畔名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             神秘の湖・阿寒湖に咲く奇跡の霜の花と、雄阿寒岳・雌阿寒岳の神々しい冬姿。アイヌの木彫りアートと温もりに包まれ、オホーツク海の毛蟹と湖畔雪見露天風呂に癒やされる冬の道東旅。
           </p>
@@ -259,7 +266,7 @@ export default function HokkaidoAkankoWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席＆北海道黒毛和牛を愉しむ湖畔名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay/"} />
+        <ShareButtons title={"【冬の北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席"} url={"https://croud-travel.pages.dev/winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -585,7 +592,17 @@ export default function HokkaidoAkankoWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席＆北海道黒毛和牛を愉しむ湖畔名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay/"} />
+        <ShareButtons title={"【冬の北海道・阿寒湖温泉の初冬フロストフラワーとアイヌ文化】極上道東海鮮蟹会席"} url={"https://croud-travel.pages.dev/winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-akanko-onsen-lakeview-frost-flower-hokkaido-beef-stay" />
 </div>

@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/",
   },
 
-  title: '秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」',
+  title: '秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026',
   description: '台ヶ岳の山麓に広がる箱根仙石原すすき草原の一面黄金色の波と、大涌谷源泉の乳白色にごり湯を満喫！センチュリオン箱根別邸、BLISSTIA箱根仙石原など、秋の箱根を極上の温泉と美食で満喫する厳選宿5選をご紹介。',
   keywords: '箱根 すすき 草原, 仙石原 ススキ 見頃, 箱根 にごり湯 宿, 強羅温泉 秋, センチュリオン箱根別邸, BLISSTIA箱根仙石原',
   openGraph: {
-    title: '秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」',
+    title: '秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026',
     description: '台ヶ岳の山麓に広がる箱根仙石原すすき草原の一面黄金色の波と、大涌谷源泉の乳白色にごり湯を満喫！',
     type: 'article',
     url: 'https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/',
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 export default function HakoneSengokuharaAutumnPage() {
   return (
     <article className="min-h-screen bg-stone-50 text-stone-800 pb-20 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」\",\"description\":\"台ヶ岳の山麓に広がる箱根仙石原すすき草原の一面黄金色の波と、大涌谷源泉の乳白色にごり湯を満喫！センチュリオン箱根別邸、BLISSTIA箱根仙石原など、秋の箱根を極上の温泉と美食で満喫する厳選宿5選をご紹介。\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」\",\"item\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」\",\"numberOfItems\":9,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ＢＬＩＳＳＴＩＡ箱根仙石原\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"全室露天風呂付客室　仙石原温泉　センチュリオン箱根別邸\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"箱根仙石原温泉　金時山荘\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"仙石原温泉　箱根ホテル花月園\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"フォートリート箱根仙石原\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"横浜みなとみらい21\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"鎌倉大仏（高徳院）\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"箱根 芦ノ湖・大涌谷\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"江の島\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026\",\"description\":\"台ヶ岳の山麓に広がる箱根仙石原すすき草原の一面黄金色の波と、大涌谷源泉の乳白色にごり湯を満喫！センチュリオン箱根別邸、BLISSTIA箱根仙石原など、秋の箱根を極上の温泉と美食で満喫する厳選宿5選をご紹介。\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026\",\"item\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026\",\"numberOfItems\":9,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ＢＬＩＳＳＴＩＡ箱根仙石原\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"全室露天風呂付客室　仙石原温泉　センチュリオン箱根別邸\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"箱根仙石原温泉　金時山荘\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"仙石原温泉　箱根ホテル花月園\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"フォートリート箱根仙石原\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"横浜みなとみらい21\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"鎌倉大仏（高徳院）\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"箱根 芦ノ湖・大涌谷\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"江の島\",\"url\":\"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/\"}]}" }} />
       <div className="relative h-[480px] w-full overflow-hidden bg-stone-900">
         <Image
           src="https://img.travel.rakuten.co.jp/share/HOTEL/188402/188402.jpg"
@@ -42,6 +42,13 @@ export default function HakoneSengokuharaAutumnPage() {
             <span className="px-3 py-1 bg-stone-800 text-amber-300 text-xs font-medium rounded-full border border-amber-400/30">見頃目安: 10月上旬〜11月上旬</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-4 drop-shadow-md">「秋の箱根」仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-200 text-sm md:text-base max-w-3xl">
             秋風にそよぐ一面のススキが夕陽を浴びて黄金色に輝く仙石原草原。大涌谷から引き湯された白濁の硫黄泉やスタイリッシュなリゾート空間で、秋の箱根の贅沢な休日を演出する厳選5宿をご紹介します。
           </p>
@@ -65,7 +72,7 @@ export default function HakoneSengokuharaAutumnPage() {
           </p>
         </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/"} />
+        <ShareButtons title={"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026"} url={"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/"} />
       </div>
 
         
@@ -319,9 +326,9 @@ export default function HakoneSengokuharaAutumnPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -502,10 +509,20 @@ export default function HakoneSengokuharaAutumnPage() {
             </div>
           </div></section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/"} />
+        <ShareButtons title={"秋の箱根：仙石原すすき草原の黄金絨毯と強羅温泉にごり湯！秋絶景を愛でるおすすめ名宿5選「2026"} url={"https://croud-travel.pages.dev/autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-kanagawa-hakone-sengokuhara-susuki-onsen-hotels-stay" />
         </div>
 
       </article>

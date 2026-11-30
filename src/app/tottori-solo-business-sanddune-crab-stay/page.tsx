@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tottori-solo-business-sanddune-crab-stay/" },
-  title: '鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ！山陰ビジネスを豊かにする厳選3宿',
+  title: '鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ',
   description: '山陰の東の要衝・鳥取市での出張やソロ旅に！全国でも珍しい県庁所在地中心街で自家源泉天然温泉を誇る「ホテルモナーク鳥取」、JR鳥取駅北口徒歩約1分の好立地な「鳥取ワシントンホテルプラザ」、人工温泉大浴場と機能的なモダン客室を備える「グリーンリッチホテル鳥取駅前」を楽天トラベルの最新データに基づき徹底比較。',
   keywords: '鳥取 出張 ホテル,鳥取 ホテル 一人旅,ホテルモナーク鳥取,鳥取ワシントンホテルプラザ,グリーンリッチホテル鳥取駅前,鳥取砂丘 松葉ガニ',
   openGraph: {
-    title: '鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ！山陰ビジネスを豊かにする厳選3宿',
+    title: '鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ',
     description: '山陰の東の要衝・鳥取市での出張やソロ旅に！全国でも珍しい県庁所在地中心街で自家源泉天然温泉を誇る「ホテルモナーク鳥取」、JR鳥取駅北口徒歩約1分の好立地な「鳥取ワシントンホテルプラザ」、人工温泉大浴場と機能的なモダン客室を備える「グリーンリッチホテル鳥取駅前」を楽天トラベルの最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/tottori-solo-business-sanddune-crab-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ！山陰ビジネスを豊かにする厳選3宿',
+    headline: '鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ',
     description: '山陰の東の要衝・鳥取市での出張やソロ旅に！全国でも珍しい県庁所在地中心街で自家源泉天然温泉を誇る「ホテルモナーク鳥取」、JR鳥取駅北口徒歩約1分の好立地な「鳥取ワシントンホテルプラザ」、人工温泉大浴場と機能的なモダン客室を備える「グリーンリッチホテル鳥取駅前」を楽天トラベルの最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -75,6 +75,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「鳥取出張・ひとり旅」自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ！山陰ビジネスを豊かにする厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.12 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -95,7 +102,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ！山陰ビジネスを豊かにする厳選3宿"} url={"https://croud-travel.pages.dev/tottori-solo-business-sanddune-crab-stay/"} />
+        <ShareButtons title={"鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ"} url={"https://croud-travel.pages.dev/tottori-solo-business-sanddune-crab-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -415,14 +422,14 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/super-panoramic-sand-dune-camel-trekking-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/super-panoramic-sand-dune-camel-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「らくだライド＆砂丘夕日」エキゾチックな砂丘体験と三朝・皆生温泉の海鮮美食宿5選</span>
             </a>
@@ -469,7 +476,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ！山陰ビジネスを豊かにする厳選3宿"} url={"https://croud-travel.pages.dev/tottori-solo-business-sanddune-crab-stay/"} />
+        <ShareButtons title={"鳥取出張・ひとり旅：自家源泉かけ流し鳥取温泉・鳥取砂丘パノラマ・冬の松葉ガニ"} url={"https://croud-travel.pages.dev/tottori-solo-business-sanddune-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="tottori-solo-business-sanddune-crab-stay" />
 </div>

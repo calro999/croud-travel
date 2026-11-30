@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税厳選ガイド熱海・河口湖・霧島',
+  title: '客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税',
   description: '好きな時に好きなだけセルフロウリュを満喫！相模湾の絶景を望む客室本格サウナ付きスイート「ＩＳＨＩＮＯＹＡ熱海」、富士山を仰ぐ完全独立型グランピングヴィラ「天空の温泉ヴィラ紬 河口湖」、美肌源泉かけ流しと専用バレルサウナで極上のととのいへ導く「こしかの温泉」。',
   keywords: ["客室専用プライベートサウナ", "天然水風呂", "2026年最新", "熱海", "河口湖", "霧島", "温泉宿"],
   alternates: { canonical: baseUrl + '/furusato-tax-private-room-sauna-totonoi-villa-stay/' },
   openGraph: {
-    title: '客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税厳選ガイド熱海・河口湖・霧島',
-    description: '好きな時に好きなだけセルフロウリュを満喫！相模湾の絶景を望む客室本格サウナ付きスイート「ＩＳＨＩＮＯＹＡ熱海」、富士山を仰ぐ完全独立型グランピングヴィラ「天空の温泉ヴィラ紬 河口湖」、美肌源泉かけ流しと専用バレルサウナで極上のととのいへ導く「こしかの温泉」。他人の目を気にせず水風呂と外気浴を独占できるプライベートサウナ宿に、楽天ふるさと納税トラベルクーポンで実質2,000円負担で泊まる完全ガイド。',
+    title: '客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税',
+    description: '好きな時に好きなだけセルフロウリュを満喫！相模湾の絶景を望む客室本格サウナ付きスイート「ＩＳＨＩＮＯＹＡ熱海」、富士山を仰ぐ完全独立型グランピングヴィラ「天空の温泉ヴィラ紬 河口湖」、美肌源泉かけ流しと専用バレルサウナで極上のととのいへ導く「こしかの温泉」。他人の目を気にせず水風呂と外気浴を独占でき…',
     url: baseUrl + '/furusato-tax-private-room-sauna-totonoi-villa-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoPrivateRoomSaunaTotonoiStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」へは、ＪＲ東海道線・熱海駅より車で約10分。最寄りの熱海駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」は『23年4月サウナ付客室オープン♪屋上テラスから海と海上花火大会が楽しめるホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」と「天空の温泉ヴィラ紬 河口湖」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」へは、ＪＲ東海道線・熱海駅より車で約10分。最寄りの熱海駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」は『23年4月サウナ付客室オープン♪屋上テラスから海と海上花火大会が楽しめるホテル。 荷物を解き、落ち着いた室内でまず一息つく。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＩＳＨＩＮＯＹＡ熱海／石のや熱海」と「天空の温泉ヴィラ紬 河口湖」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoPrivateRoomSaunaTotonoiStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             客室専用サウナ＆天然温泉ととのいヴィラ特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税厳選ガイド熱海・河口湖・霧島</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             空前のサウナブームが定着する中、今最もサウナーたちの憧れの的となっているのが「客室に本格サウナと水風呂、外気浴デッキが完備されたプライベートサウナ宿」です。大浴場のサウナでは叶わないアロマ水での思いのままのセルフロウリュ、好きな温度での水風呂ダイブ、そして水着のままテラスのリクライニングチェアに身を投げ出して深呼吸する時間――他人の視線や混雑のストレスから完全に解放され、自分たちだけのペースで「極上のととのい」を追求できます。相模湾を見下ろす高台に佇みプライベートサウナと温泉露天風呂を備えた「ＩＳＨＩＮＯＹＡ熱海」、正面に富士山を望む絶景テラスとフィンランド式サウナを誇る「天空の温泉ヴィラ紬 河口湖」、そして美肌の湯として名高い天然温泉とバレルサウナが融合した鹿児島・霧島の「こしかの温泉」。こうした最新サウナ付きスイートや一棟貸しヴィラは高価格帯ですが、楽天ふるさと納税のトラベルクーポン（寄付額の最大30％割引・有効期間3年）を使えば、実質自己負担2,000円で夢のサウナ合宿ステイが叶います。心と身体を芯から解き放つ、最高峰のプライベートととのい旅へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoPrivateRoomSaunaTotonoiStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税厳選ガイド熱海・河口湖・霧島"} url={"https://croud-travel.pages.dev/furusato-tax-private-room-sauna-totonoi-villa-stay/"} />
+        <ShareButtons title={"客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-private-room-sauna-totonoi-villa-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoPrivateRoomSaunaTotonoiStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -450,7 +457,7 @@ export default function FurusatoPrivateRoomSaunaTotonoiStayPage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税厳選ガイド熱海・河口湖・霧島」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -579,7 +586,17 @@ export default function FurusatoPrivateRoomSaunaTotonoiStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税厳選ガイド熱海・河口湖・霧島"} url={"https://croud-travel.pages.dev/furusato-tax-private-room-sauna-totonoi-villa-stay/"} />
+        <ShareButtons title={"客室専用プライベートサウナ＆天然水風呂・露天風呂付きヴィラ宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-private-room-sauna-totonoi-villa-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-private-room-sauna-totonoi-villa-stay" />
 </div>

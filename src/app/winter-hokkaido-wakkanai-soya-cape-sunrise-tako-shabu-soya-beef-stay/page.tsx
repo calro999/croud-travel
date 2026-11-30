@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」＆名物タコしゃぶ・稚内天然温泉名宿5選',
-  description: '北緯45度31分、日本最北端の地・稚内と宗谷岬で迎える11〜1月の冬紀行。白銀のオホーツク海から昇る日本最北端の元旦初日の出と。',
+  title: '【冬の北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」',
+  description: '北緯45度31分、日本最北端の地・稚内と宗谷岬で迎える11〜1月の冬紀行。白銀のオホーツク海から昇る日本最北端の元旦初日の出と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '宗谷岬 初日の出, 稚内 冬旅行, 稚内港北防波堤ドーム, タコしゃぶ 稚内, 宗谷黒牛, ドーミーイン稚内, サフィールホテル稚内, 稚内グランドホテル, 日本最北端の地の碑, 利尻富士 冬',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-hokkaido-wakkanai-soya-cape-sunrise-tako-shabu-soya-beef-stay/'
   },
   openGraph: {
-    title: '【11・12・1月北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」＆名物タコしゃぶ・稚内天然温泉名宿5選',
-    description: '北緯45度31分、日本最北端の地・稚内と宗谷岬で迎える11〜1月の冬紀行。白銀のオホーツク海から昇る日本最北端の元旦初日の出と。',
+    title: '【冬の北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」',
+    description: '北緯45度31分、日本最北端の地・稚内と宗谷岬で迎える11〜1月の冬紀行。白銀のオホーツク海から昇る日本最北端の元旦初日の出と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-wakkanai-soya-cape-sunrise-tako-shabu-soya-beef-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function HokkaidoWakkanaiWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」＆名物タコしゃぶ・稚内天然温泉名宿5選",
+    "headline": "【冬の北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」",
     "description": "北緯45度31分、日本最北端の地・稚内と宗谷岬で迎える11〜1月の冬紀行。白銀のオホーツク海から昇る日本最北端の元旦初日の出と、古代ローマ建築の風格を漂わせる北海道遺産「稚内港北防波堤ドーム」。冬の澄んだ大気の先に浮かぶ秀峰・利尻富士の雄姿。水揚げ日本一を誇るミズダコの極上「元祖タコしゃぶ」と、厳寒の宗谷丘陵で育まれる希少黒毛和牛「宗谷黒牛」の鉄板焼き。最果ての厳しい寒さを忘れさせる自家源泉の天然温泉と、心温まるホスピタリティが宿る厳選名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/67473/67473.jpg",
     "datePublished": "2026-10-18T00:00:00+09:00",
@@ -148,7 +148,7 @@ export default function HokkaidoWakkanaiWinterPage() {
               access: "ＪＲ　稚内駅より徒歩約2分",
               special: "最上階に天然温泉大浴場完備！JR稚内駅徒歩2分、利尻・礼文島へのフェリーターミナルにも好アクセス",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F67473%2F67473.html",
-              story: "JR稚内駅から徒歩約2分、日本最北端に位置する共立リゾートのビジネスホテル「天然温泉 天北の湯 ドーミーイン稚内」。最上階10階に設けられた天然温泉大浴場からは、冬の稚内港や雪に覆われた市街地、遠く宗谷湾を一望できます。茶褐色を帯びたナトリウム-塩化物・炭酸水素塩泉は保温効果が非常に高く、極寒の外気浴とサウナで格別の整い体験を約束。名物の無料夜鳴きそばや、朝食バイキングで味わえるイクラかけ放題・海鮮丼が旅人を歓喜させています。館内は清潔感に溢れ、極寒の北国を旅してきた身体を優しく包み込む最高級の設備が揃います。",
+              story: "JR稚内駅から徒歩約2分、日本最北端に位置する共立リゾートのビジネスホテル「天然温泉 天北の湯 ドーミーイン稚内」。最上階10階に設けられた天然温泉大浴場からは、冬の稚内港や雪に覆われた市街地、遠く宗谷湾を一望できます。茶褐色を帯びたナトリウム-塩化物・炭酸水素塩泉は保温効果が非常に高く、極寒の外気浴とサウナで格別の整い体験を約束。名物の無料夜鳴きそばや、朝食バイキングで味わえるイクラかけ放題・海鮮丼が旅人を歓喜させています。館内は清潔感に溢れ、極寒の北国を旅してきた身体を優しく包み込む極上の設備が揃います。",
               roomTip: "最上階展望フロアまたは和風コンパクトツイン。サータ社製高品質ベッドで最果ての旅路の疲労を熟睡で解きほぐす快適空間。加湿空気清浄機も完備。",
               gourmetTip: "朝食バイキング「豪快海鮮丼」。冬の濃厚なイクラや大粒ホタテ、甘エビをお好みの量で豪快に盛り付ける贅沢な朝のセルフ海鮮丼。",
               highlights: [
@@ -283,6 +283,13 @@ export default function HokkaidoWakkanaiWinterPage() {
             <span>北海道 道北・最果ての地 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">日本最北端「宗谷岬」冬の初日の出と氷門の詩情！<br className="hidden md:inline" /> 極上「宗谷黒牛」＆名物タコしゃぶ・稚内天然温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             北緯45度31分22秒、日本の頂に立つ地・稚内。11〜1月の冬期は、見渡す限りの雪原と凍てつくオホーツク海、そして激しい海鳴りが旅情を掻き立てる最果ての聖地です。白銀の岬から仰ぐ日本最北端の元旦初日の出、古代ローマ円柱が連なる北海道遺産「稚内港北防波堤ドーム」の荘厳な姿。水揚げ日本一を誇るミズダコの極上「タコしゃぶ」と、幻のブランド牛「宗谷黒牛」の美食。極寒の風に晒された身体を芯から溶かす自家源泉の天然温泉と、最北の厳選名宿へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function HokkaidoWakkanaiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」＆名物タコしゃぶ・稚内天然温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-wakkanai-soya-cape-sunrise-tako-shabu-soya-beef-stay/"} />
+        <ShareButtons title={"【冬の北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」"} url={"https://croud-travel.pages.dev/winter-hokkaido-wakkanai-soya-cape-sunrise-tako-shabu-soya-beef-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -630,7 +637,17 @@ export default function HokkaidoWakkanaiWinterPage() {
           </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」＆名物タコしゃぶ・稚内天然温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-wakkanai-soya-cape-sunrise-tako-shabu-soya-beef-stay/"} />
+        <ShareButtons title={"【冬の北海道】日本最北端「宗谷岬」冬の初日の出と氷門の詩情！極上「宗谷黒牛」"} url={"https://croud-travel.pages.dev/winter-hokkaido-wakkanai-soya-cape-sunrise-tako-shabu-soya-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-wakkanai-soya-cape-sunrise-tako-shabu-soya-beef-stay" />
 </div>

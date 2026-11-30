@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/uji-fushimi-solo-retreat-tea-sake-stay/" },
-  title: '宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり！京の奥座敷で心調律する厳選3宿',
+  title: '宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり',
   description: '京都駅からJR奈良線や近鉄で約15〜20分！宇治川のほとりに佇み全室リバービューの老舗料亭旅館「花やしき浮舟園」、伏見稲荷大社や伏見酒蔵巡りの拠点に最適な「アーバンホテル京都」、JR宇治駅徒歩約3分でビジネス・観光のフットワーク抜群な「宇治第一ホテル」を楽天トラベルの最新データに基づき徹底比較。',
   keywords: '宇治 一人旅 ホテル,伏見 ひとり旅 宿,花やしき浮舟園 宿泊,アーバンホテル京都,宇治第一ホテル,平等院鳳凰堂 宇治茶 伏見酒蔵',
   openGraph: {
-    title: '宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり！京の奥座敷で心調律する厳選3宿',
+    title: '宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり',
     description: '京都駅からJR奈良線や近鉄で約15〜20分！宇治川のほとりに佇み全室リバービューの老舗料亭旅館「花やしき浮舟園」、伏見稲荷大社や伏見酒蔵巡りの拠点に最適な「アーバンホテル京都」、JR宇治駅徒歩約3分でビジネス・観光のフットワーク抜群な「宇治第一ホテル」を楽天トラベルの最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/uji-fushimi-solo-retreat-tea-sake-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり！京の奥座敷で心調律する厳選3宿',
+    headline: '宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり',
     description: '京都駅からJR奈良線や近鉄で約15〜20分！宇治川のほとりに佇み全室リバービューの老舗料亭旅館「花やしき浮舟園」、伏見稲荷大社や伏見酒蔵巡りの拠点に最適な「アーバンホテル京都」、JR宇治駅徒歩約3分でビジネス・観光のフットワーク抜群な「宇治第一ホテル」を楽天トラベルの最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -75,6 +75,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「宇治・伏見ひとり旅・歴史おこもり」宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり！京の奥座敷で心調律する厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.12 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -95,7 +102,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり！京の奥座敷で心調律する厳選3宿"} url={"https://croud-travel.pages.dev/uji-fushimi-solo-retreat-tea-sake-stay/"} />
+        <ShareButtons title={"宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり"} url={"https://croud-travel.pages.dev/uji-fushimi-solo-retreat-tea-sake-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -331,7 +338,7 @@ export default function ArticlePage() {
             </div>
             <div className="space-y-2">
               <h3 className="font-bold text-stone-900 text-sm sm:text-base">宇治茶の老舗（辻利・中村藤吉）での濃茶パフェ体験</h3>
-              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">挽きたての最高級宇治抹茶を使った生茶ゼリイや抹茶パフェ。老舗茶舗のカフェで、川風を感じながらいただく本格的なお茶スイーツは格別です。</p>
+              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">挽きたての極上宇治抹茶を使った生茶ゼリイや抹茶パフェ。老舗茶舗のカフェで、川風を感じながらいただく本格的なお茶スイーツは格別です。</p>
             </div>
             <div className="space-y-2">
               <h3 className="font-bold text-stone-900 text-sm sm:text-base">伏見酒蔵通りの白壁土蔵と十石舟の風情</h3>
@@ -415,7 +422,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -469,7 +476,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり！京の奥座敷で心調律する厳選3宿"} url={"https://croud-travel.pages.dev/uji-fushimi-solo-retreat-tea-sake-stay/"} />
+        <ShareButtons title={"宇治・伏見ひとり旅・歴史おこもり：宇治川のせせらぎ・世界遺産平等院鳳凰堂・伏見酒蔵めぐり"} url={"https://croud-travel.pages.dev/uji-fushimi-solo-retreat-tea-sake-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="uji-fushimi-solo-retreat-tea-sake-stay" />
 </div>

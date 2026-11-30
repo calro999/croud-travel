@@ -5,14 +5,14 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート！名宿特集｜杉乃井ホテル・潮騒の宿晴海・山荘神和苑',
+  title: '別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート',
   description: '日本一の湧出量を誇る温泉パラダイス・大分県別府温泉郷を楽天ふるさと納税でお得に贅沢ステイ！五段の棚田露天風呂「棚湯」が話題のメガリゾート「杉乃井ホテル」、全室客室露天風呂付きオーシャンリゾート「潮騒の宿 晴海」、鉄輪の高台に佇む能舞台の格式名門「山荘 神和苑」を徹底比較。別府市トラベルクーポン活用術を網羅。',
   keywords: '別府温泉 ふるさと納税,杉乃井ホテル クーポン,潮騒の宿 晴海 ふるさと納税,山荘 神和苑 宿泊,別府市 ふるさと納税 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-beppu-onsen-suginoi-jigoku-stay/",
   },
   openGraph: {
-    title: '別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート！名宿特集｜杉乃井ホテル・潮騒の宿晴海・山荘神和苑',
+    title: '別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート',
     description: '日本一の湧出量を誇る温泉パラダイス・大分県別府温泉郷を楽天ふるさと納税でお得に贅沢ステイ！五段の棚田露天風呂「棚湯」が話題のメガリゾート「杉乃井ホテル」、全室客室露天風呂付きオーシャンリゾート「潮騒の宿 晴海」、鉄輪の高台に佇む能舞台の格式名門「山荘 神和苑」を徹底比較。別府市トラベルクーポン活用術を網羅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-beppu-onsen-suginoi-jigoku-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FurusatoArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート！名宿特集｜杉乃井ホテル・潮騒の宿晴海・山荘神和苑',
+    headline: '別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート',
     description: '日本一の湧出量を誇る温泉パラダイス・大分県別府温泉郷を楽天ふるさと納税でお得に贅沢ステイ！五段の棚田露天風呂「棚湯」が話題のメガリゾート「杉乃井ホテル」、全室客室露天風呂付きオーシャンリゾート「潮騒の宿 晴海」、鉄輪の高台に佇む能舞台の格式名門「山荘 神和苑」を徹底比較。別府市トラベルクーポン活用術を網羅。',
     author: {
       '@type': 'Organization',
@@ -50,7 +50,7 @@ export default function FurusatoArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「別府温泉 杉乃井ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「別府温泉 杉乃井ホテル」へは、大分自動車道別府ＩＣより観海寺方面へ車で５分。最寄りの別府（大分）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「別府温泉 杉乃井ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「別府温泉 杉乃井ホテル」は『別府の夜空に光る星のように、心ときめく時間を過ごす新棟「星館」』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「別府温泉 杉乃井ホテル」と「ＡＭＡＮＥ ＲＥＳＯＲＴ ＳＥＩＫＡＩ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「別府温泉 杉乃井ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「別府温泉 杉乃井ホテル」へは、大分自動車道別府ＩＣより観海寺方面へ車で５分。最寄りの別府（大分）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「別府温泉 杉乃井ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「別府温泉 杉乃井ホテル」は『別府の夜空に光る星のように、心ときめく時間を過ごす新棟「星館」』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「別府温泉 杉乃井ホテル」と「ＡＭＡＮＥ ＲＥＳＯＲＴ ＳＥＩＫＡＩ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,7 +76,14 @@ export default function FurusatoArticlePage() {
           <span>♨️</span>
           <span>大分県別府市 ふるさと納税・名湯宿特集</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート！名宿特集｜杉乃井ホテル・潮騒の宿晴海・山荘神和苑</h1>
+        <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
           日本一の湧出量を誇る温泉パラダイス・大分県別府温泉郷を楽天ふるさと納税でお得に贅沢ステイ！五段の棚田露天風呂「棚湯」が話題のメガリゾート「杉乃井ホテル」、全室客室露天風呂付きオーシャンリゾート「潮騒の宿 晴海」、鉄輪の高台に佇む能舞台の格式名門「山荘 神和苑」を徹底比較。別府市トラベルクーポン活用術を網羅。
         </p>
@@ -488,7 +495,7 @@ export default function FurusatoArticlePage() {
               </Link>
             </li>
             <li>
-              <Link href="/furusato-tax-jozankei-onsen-keikoku-retreat-stay/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
+              <Link href="/furusato-tax-jozankei-onsen-sapporo-retreat-stay/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
                 <span>▸</span> 定山渓温泉 豊平峡渓谷美＆源泉かけ流しリゾート特集
               </Link>
             </li>
@@ -624,6 +631,16 @@ export default function FurusatoArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"別府温泉をふるさと納税でお得に旅する！湧出量日本一・別府地獄めぐり＆メガリゾート！名宿特集"} url={"https://croud-travel.pages.dev/furusato-tax-beppu-onsen-suginoi-jigoku-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 別府温泉をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-beppu-onsen-suginoi-jigoku-stay" />
 </div>

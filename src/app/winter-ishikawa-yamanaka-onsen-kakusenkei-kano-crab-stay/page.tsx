@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹＆能登牛会席の宿5選',
-  description: '松尾芭蕉が「有馬・草津と並ぶ扶桑三名湯」と称賛した石川・加賀の名湯「山中温泉」。11月6日のズワイガニ漁解禁で歓喜に沸く北陸の冬。',
+  title: '【冬の加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹',
+  description: '松尾芭蕉が「有馬・草津と並ぶ扶桑三名湯」と称賛した石川・加賀の名湯「山中温泉」。11月6日のズワイガニ漁解禁で歓喜に沸く北陸の冬。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '山中温泉 宿泊, 加賀山中温泉 11月 12月, 吉祥やまなか, かがり吉祥亭, 花紫, 厨八十八, こおろぎ楼, 加能ガニ 青タグ, 香箱ガニ 山中温泉, 能登牛, 鶴仙渓 雪景色',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay/",
   },
   openGraph: {
-    title: '【11・12月加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹＆能登牛会席の宿5選',
-    description: '松尾芭蕉が「有馬・草津と並ぶ扶桑三名湯」と称賛した石川・加賀の名湯「山中温泉」。11月6日のズワイガニ漁解禁で歓喜に沸く北陸の冬。',
+    title: '【冬の加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹',
+    description: '松尾芭蕉が「有馬・草津と並ぶ扶桑三名湯」と称賛した石川・加賀の名湯「山中温泉」。11月6日のズワイガニ漁解禁で歓喜に沸く北陸の冬。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/67124/67124.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹＆能登牛会席の宿5選",
+        alt: "【冬の加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function YamanakaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay#article",
-        "headline": "【11・12月加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹＆能登牛会席の宿5選",
+        "headline": "【冬の加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹",
         "description": "松尾芭蕉が「有馬・草津と並ぶ扶桑三名湯」と称賛した石川・加賀の名湯「山中温泉」。11月6日のズワイガニ漁解禁で歓喜に沸く北陸の冬。石川県産水揚げの証である「青いタグ」付き極上加能ガニや、内子外子をたっぷり抱えた香箱ガニ（セイコガニ）、極上能登牛を山中漆器の器で堪能。名勝・鶴仙渓の初冬雪景色と露天風呂を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/67124/67124.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function YamanakaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "加賀山中温泉の『加能ガニ（かのうがに）』とは何ですか？青タグの意味は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "『加能ガニ』とは、石川県内の各漁港（橋立港、金沢港、輪島港など）で水揚げされたオスのズワイガニのブランドネームです。石川県で水揚げされた正真正銘の本物には、鮮やかな水色の『青いタグ』が脚に取り付けられます。厳しい品質・サイズ基準を満たした加能ガニは、ぎっしりと詰まった甘みのある身と、濃厚でコクのある蟹味噌が特徴。山中温泉の旅館では、橋立港や金沢港から直送された獲れたての青タグ加能ガニを刺身、炭火焼き、茹で、甲羅焼きなどで贅沢に提供してくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月限定の『香箱ガニ（こうばこがに）』とはどのようなカニですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "香箱ガニとは、北陸地方で獲れるメスのズワイガニの呼称です。資源保護のため漁期が非常に短く、例年11月6日の解禁から12月末までの約2ヶ月間しか味わえない冬の超希少グルメです。オスよりも小ぶりですが、お腹に抱えたプチプチとした食感の『外子（そとこ）』、甲羅の内側にある濃厚でクリーミーな『内子（うちこ）』、そして濃厚な蟹味噌がぎっしり詰まっており、カニ通が最も愛する味覚とされています。山中温泉の宿では、職人が身と内子・外子を丁寧に甲羅に美しく盛り付けた『面影（おもかげ）』として提供されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "松尾芭蕉と山中温泉にはどのような歴史的なつながりがありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "江戸時代の元禄2年（1689年）、俳聖・松尾芭蕉は弟子の曾良とともに『奥の細道』の旅の途中で山中温泉を訪れました。芭蕉はその名湯に深く感銘を受け、予定を大幅に延ばして8泊9日もの間滞在しました。その際、有馬温泉や草津温泉と並び称して『扶桑三名湯』と称賛し、『山中や 菊は手折らじ 湯の匂ひ（山中の湯の香りを浴びれば、延命長寿の菊を手折る必要もないほど効能が高い）。』という名句を残しました。温泉街には芭蕉の足跡を伝える『芭蕉の館』や記念碑が点在しています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鶴仙渓（かくせんけい）の初冬の見どころと散策の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鶴仙渓は山中温泉街に沿って流れる大聖寺川の渓谷で、北陸随一の渓谷美を誇ります。上流の総檜造り『こおろぎ橋』から、ワインレッドのS字橋『あやとり橋』、石造りのアーチが美しい『黒谷橋』まで約1.3kmの遊歩道が整備されています。11月中旬の晩秋の散り紅葉から、11月下旬〜12月にかけての初雪をまとった渓谷美はまさに水墨画の世界。初冬の遊歩道は落葉や雪、霜で滑りやすくなるため、スニーカーや滑りにくいブーツでの散策をおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "2024年の北陸新幹線延伸で、加賀山中温泉へのアクセスはどうなりましたか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "2024年春の北陸新幹線金沢〜敦賀間延伸開業により、最寄り駅の『加賀温泉駅（かがおんせんえき）』に新幹線が直接停車するようになりました。東京駅から直通新幹線『かがやき』『はくたか』で乗り換えなし約2時間40分で加賀温泉駅に到着します。関西・中京方面からも特急サンダーバードやしらさぎ号と敦賀新幹線乗り継ぎで約1時間50分〜2時間強とアクセスが大幅に向上しました。加賀温泉駅からは各旅館の無料送迎バスや路線バスで約20〜25分で温泉街に到着します。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function YamanakaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月加賀山中温泉の冬名湯と加能ガニ】<br className="hidden sm:inline" />
             鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹＆能登牛会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月6日のズワイガニ漁解禁で活気に沸く加賀の奥座敷「山中温泉」。松尾芭蕉が称えた渓流露天風呂で温まり、水色の青タグが誇らしい加能ガニと12月までの限定香箱ガニ、極上能登牛を山中漆器で味わう冬の極上旅。
           </p>
@@ -311,7 +272,7 @@ export default function YamanakaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹＆能登牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay/"} />
+        <ShareButtons title={"【冬の加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹"} url={"https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -689,7 +650,17 @@ export default function YamanakaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹＆能登牛会席の宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay/"} />
+        <ShareButtons title={"【冬の加賀山中温泉の冬名湯と加能ガニ】鶴仙渓雪景色・芭蕉ゆかりの美肌湯と青タグ加能蟹"} url={"https://croud-travel.pages.dev/winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ishikawa-yamanaka-onsen-kakusenkei-kano-crab-stay" />
 </div>

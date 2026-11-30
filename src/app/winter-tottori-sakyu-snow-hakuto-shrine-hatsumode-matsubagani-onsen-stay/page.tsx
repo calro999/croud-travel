@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣！冬旬「鳥取松葉がに」＆鳥取温泉名宿5選',
-  description: '山陰の冬が魅せる奇跡の絶景・鳥取砂丘と神話の里の11〜1月冬紀行。冬の寒波がもたらす白銀の雪砂丘と風が描く風紋のアート。',
+  title: '【冬の鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣',
+  description: '山陰の冬が魅せる奇跡の絶景・鳥取砂丘と神話の里の11〜1月冬紀行。冬の寒波がもたらす白銀の雪砂丘と風が描く風紋のアート。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '鳥取砂丘 雪景色, 白兎神社 初詣, 鳥取松葉がに, モサエビ, 鳥取温泉 宿泊, 観水庭こぜにや, ホテルモナーク鳥取, 白兎会館, 鳥取和牛, 山陰 冬旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-tottori-sakyu-snow-hakuto-shrine-hatsumode-matsubagani-onsen-stay/'
   },
   openGraph: {
-    title: '【11・12・1月鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣！冬旬「鳥取松葉がに」＆鳥取温泉名宿5選',
-    description: '山陰の冬が魅せる奇跡の絶景・鳥取砂丘と神話の里の11〜1月冬紀行。冬の寒波がもたらす白銀の雪砂丘と風が描く風紋のアート。',
+    title: '【冬の鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣',
+    description: '山陰の冬が魅せる奇跡の絶景・鳥取砂丘と神話の里の11〜1月冬紀行。冬の寒波がもたらす白銀の雪砂丘と風が描く風紋のアート。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tottori-sakyu-snow-hakuto-shrine-hatsumode-matsubagani-onsen-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function TottoriSakyuWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣！冬旬「鳥取松葉がに」＆鳥取温泉名宿5選",
+    "headline": "【冬の鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣",
     "description": "山陰の冬が魅せる奇跡の絶景・鳥取砂丘と神話の里の11〜1月冬紀行。冬の寒波がもたらす白銀の雪砂丘と風が描く風紋のアート、日本最古のラブストーリー「因幡の白兎」伝説が息づく白兎神社で迎える新春縁結び初詣。11月解禁の冬の味覚の絶対王者「鳥取松葉がに」の茹で蟹・焼き蟹・蟹刺し、地元でしか出回らない幻の「モサエビ」、肉質日本一に輝いた「鳥取和牛」。県庁所在地に湧き出る全国屈指の天然名湯「鳥取温泉」と厳選名宿5選を徹底紹介。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/14072/14072.jpg",
     "datePublished": "2026-10-25T18:00:00+09:00",
@@ -148,7 +148,7 @@ export default function TottoriSakyuWinterPage() {
               access: "鳥取駅より徒歩10分・無料送迎バス有 / 中国道佐用JCT経由鳥取ＩＣより車８分　鳥取砂丘へ車２０分　コンビニ徒歩2分",
               special: "鳥取市街地にありながら天然温泉かけ流しの湯を満喫できる閑静な佇まいの小宿。◆WIFI全室対応◆",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F14072%2F14072.html",
-              story: "鳥取駅から徒歩約10分、街の喧騒から隔絶された閑静な敷地に広大な池泉回遊式日本庭園を抱く老舗湯宿「鳥取温泉 観水庭こぜにや」。敷地内に2本の自家源泉を有し、加水・加温・循環一切なしの完全源泉掛け流し天然温泉を大浴場や露天風呂、無料の貸切風呂で満喫できます。冬の夕暮れ、湯煙の向こうに鯉が泳ぐ雪化粧の日本庭園を眺める時間は格別の風情。夕食には鳥取港から直送される最高級の「鳥取松葉がに」を丸ごと一杯使ったフルコースや、鳥取和牛のすき焼き・ステーキが並び、山陰屈指の贅沢なもてなしが旅人を迎えます。",
+              story: "鳥取駅から徒歩約10分、街の喧騒から隔絶された閑静な敷地に広大な池泉回遊式日本庭園を抱く老舗湯宿「鳥取温泉 観水庭こぜにや」。敷地内に2本の自家源泉を有し、加水・加温・循環一切なしの完全源泉掛け流し天然温泉を大浴場や露天風呂、無料の貸切風呂で満喫できます。冬の夕暮れ、湯煙の向こうに鯉が泳ぐ雪化粧の日本庭園を眺める時間は格別の風情。夕食には鳥取港から直送される極上の「鳥取松葉がに」を丸ごと一杯使ったフルコースや、鳥取和牛のすき焼き・ステーキが並び、山陰屈指の贅沢なもてなしが旅人を迎えます。",
               roomTip: "庭園側和室「白露亭」または和洋室。手入れの行き届いた日本庭園の冬景色を障子越しに眺めながら、静かに寛げる極上空間。",
               gourmetTip: "「活鳥取松葉がにフルコース会席」。刺身の花咲く甘み、炭火焼きの香ばしさ、濃厚な甲羅味噌焼きと茹で蟹の全てを堪能。",
               highlights: [
@@ -205,7 +205,7 @@ export default function TottoriSakyuWinterPage() {
               access: "JR/ＪＲ鳥取駅から徒歩３分。 車/鳥取ＩＣより車で７分。",
               special: "鳥取駅前に位置しており、ビジネス・観光の拠点として非常に便利。全客室ＷｉＦｉ利用可能です。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F5623%2F5623.html",
-              story: "JR鳥取駅北口正面に位置し、鳥取のランドマークとして国内外のVIPを迎えてきた格式高い名門ホテル「ホテルニューオータニ鳥取」。一流ホテルならではの洗練されたホスピタリティと上質な客室空間が、冬の山陰旅行に最高峰の安心感を提供します。館内レストランでは、ニューオータニ伝統の美食技術と鳥取県産の極上食材が融合。冬の鳥取港から届く新鮮な松葉ガニや、口の中でとろける最高級鳥取和牛「オレイン55」、地元契約農家の冬野菜を贅沢に使った料理を堪能できます。白兎神社や砂丘へのアクセスも抜群です。",
+              story: "JR鳥取駅北口正面に位置し、鳥取のランドマークとして国内外のVIPを迎えてきた格式高い名門ホテル「ホテルニューオータニ鳥取」。一流ホテルならではの洗練されたホスピタリティと上質な客室空間が、冬の山陰旅行に最高峰の安心感を提供します。館内レストランでは、ニューオータニ伝統の美食技術と鳥取県産の極上食材が融合。冬の鳥取港から届く新鮮な松葉ガニや、口の中でとろける極上鳥取和牛「オレイン55」、地元契約農家の冬野菜を贅沢に使った料理を堪能できます。白兎神社や砂丘へのアクセスも抜群です。",
               roomTip: "スーペリアツインまたはスイートルーム。高層階からは冬の鳥取市街地や久松山（鳥取城跡）の雪景色を遠望できます。",
               gourmetTip: "「鳥取和牛＆冬の日本海ディナー」。ニューオータニのシェフが焼き上げる極上鳥取和牛フィレ肉と、冬魚のポワレの饗宴。",
               highlights: [
@@ -283,6 +283,13 @@ export default function TottoriSakyuWinterPage() {
             <span>中国・鳥取 因幡路 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣<br className="hidden md:inline" /> 冬旬「鳥取松葉がに」・幻のモサエビ＆鳥取温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             日本海の荒波が運ぶ冬の寒波によって、黄金の砂山が一面純白の雪原へと変貌を遂げる鳥取砂丘。風が雪面に刻む神秘的な風紋と、荒れ狂う日本海の青と白のコントラストは、この季節にしか出逢えない奇跡の絶景です。神話「因幡の白兎」の舞台・白兎神社で迎える清々しい新春縁結び初詣、11月に解禁され冬に旨味の頂点を極める「鳥取松葉がに」と地元限定の幻の深海エビ「モサエビ」。冷えた身体を優しく包み込む県庁所在地の自家源泉「鳥取温泉」の温もりに浸る、山陰屈指の至福の冬旅へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function TottoriSakyuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣！冬旬「鳥取松葉がに」＆鳥取温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-sakyu-snow-hakuto-shrine-hatsumode-matsubagani-onsen-stay/"} />
+        <ShareButtons title={"【冬の鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣"} url={"https://croud-travel.pages.dev/winter-tottori-sakyu-snow-hakuto-shrine-hatsumode-matsubagani-onsen-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -631,7 +638,17 @@ export default function TottoriSakyuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣！冬旬「鳥取松葉がに」＆鳥取温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-sakyu-snow-hakuto-shrine-hatsumode-matsubagani-onsen-stay/"} />
+        <ShareButtons title={"【冬の鳥取】白銀に染まる「鳥取砂丘」雪景色と因幡の白兎「白兎神社」新春縁結び初詣"} url={"https://croud-travel.pages.dev/winter-tottori-sakyu-snow-hakuto-shrine-hatsumode-matsubagani-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tottori-sakyu-snow-hakuto-shrine-hatsumode-matsubagani-onsen-stay" />
 </div>

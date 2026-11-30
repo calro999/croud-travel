@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/disney-trip-packing-regrets-worst5-guide/" },
-  title: "ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談",
+  title: "ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差",
   description:
     "東京ディズニーリゾートでありがちな失敗を徹底回避！公式アプリ連動で昼にスマホバッテリーが尽きる悲劇、開園待ちの強風極寒・極暑、新エリアDPA争奪戦の罠、モバイルバッテリーとクッションシート必須リスト。",
   keywords: ["スマホ電池切れ", "開園待ち寒暖差", "靴擦れで地獄を見たリアル失敗談", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
-    title: "ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談",
+    title: "ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差",
     description: "東京ディズニーリゾートでありがちな失敗を徹底回避！公式アプリ連動で昼にスマホバッテリーが尽きる悲劇、開園待ちの強風極寒・極暑、新エリアDPA争奪戦の罠、モバイルバッテリーとクッションシート必須リスト。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談",
+    title: "ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差",
     description: "東京ディズニーリゾートでありがちな失敗を徹底回避！公式アプリ連動で昼にスマホバッテリーが尽きる悲劇、開園待ちの強風極寒・極暑、新エリアDPA争奪戦の罠、モバイルバッテリーとクッションシート必須リスト。",
   }
 };
@@ -170,7 +170,7 @@ export default function DisneyTripPackingRegretsWorst5Page() {
     <main className="min-h-screen bg-[#fff5f5] text-stone-800 antialiased pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談エリアでは、「東京ベイ潮見プリンスホテル」（楽天評価★4.53・クチコミ1005件、所在地：東京都江東区潮見2-8-16）をはじめとする宿を拠点にし、最寄り駅（潮見）やアクセス条件（JR京葉線潮見駅より徒歩約1分。舞浜駅より9分、東京駅より7分！東京ディズニーリゾート(R)や観光・ビジネスの拠点に♪）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「市川グランドホテル（ＢＢＨホテルグループ）」は1名あたり¥2,960〜）や駐車場条件（有り：100台　1泊につき￥ 2, 200（入庫後24時間ご利用いただけます））を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       {/* ヒーローヘッダー */}
       <header className="relative bg-gradient-to-b from-rose-950 via-rose-900 to-rose-800 text-white pt-16 pb-24 px-4 overflow-hidden">
@@ -180,6 +180,13 @@ export default function DisneyTripPackingRegretsWorst5Page() {
             <span>⚠️</span> Brutal Reality Guide • 東京ディズニーリゾート
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6">「ディズニー旅行で後悔したこと<span className="text-rose-400">ワースト5</span>」 <br /> スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-rose-100 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto font-medium">
             夢の国で待ち受ける「現実の厳しさ」。現代ディズニーはスマホと体調管理の準備不足が命取りになります。
             何万人もの先輩ゲストが涙を流したリアルな失敗と、後悔をゼロにするパッキング装備を完全網羅。
@@ -187,7 +194,7 @@ export default function DisneyTripPackingRegretsWorst5Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談"} url={"https://croud-travel.pages.dev/disney-trip-packing-regrets-worst5-guide/"} />
+        <ShareButtons title={"ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差"} url={"https://croud-travel.pages.dev/disney-trip-packing-regrets-worst5-guide/"} />
       </div>
 
       {/* 楽天トラベルクーポンプロモーション */}
@@ -401,7 +408,7 @@ export default function DisneyTripPackingRegretsWorst5Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -469,7 +476,17 @@ export default function DisneyTripPackingRegretsWorst5Page() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差・靴擦れで地獄を見たリアル失敗談"} url={"https://croud-travel.pages.dev/disney-trip-packing-regrets-worst5-guide/"} />
+        <ShareButtons title={"ディズニー旅行で後悔したことワースト5：スマホ電池切れ・開園待ち寒暖差"} url={"https://croud-travel.pages.dev/disney-trip-packing-regrets-worst5-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="disney-trip-packing-regrets-worst5-guide" />
 </div>

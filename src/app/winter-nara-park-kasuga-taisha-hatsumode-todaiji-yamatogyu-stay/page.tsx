@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選',
+  title: '【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選',
   description: '1300年の歴史が静かに息づく古都・奈良の冬。世界遺産・春日大社の朱塗りの社殿と無数の釣燈籠が白雪に映える新春開運初詣、東大寺大仏殿の厳かな佇まい。',
   keywords: '奈良 ホテル, 春日大社 初詣 ホテル, 東大寺 大仏殿, 奈良公園 鹿, 奈良ホテル, JWマリオット奈良, 紫翠ラグジュアリーコレクション奈良, 大和牛 すき焼き, 11月 12月 1月 奈良 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選',
+    title: '【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選',
     description: '1300年の歴史が静かに息づく古都・奈良の冬。世界遺産・春日大社の朱塗りの社殿と無数の釣燈籠が白雪に映える新春開運初詣、東大寺大仏殿の厳かな佇まい。',
     url: 'https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/1148/1148.jpg' , alt: "【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/1148/1148.jpg' , alt: "【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選"}]
   }
 };
 
@@ -52,9 +52,9 @@ export default function NaraParkKasugaWinterPage() {
               reviews: 133,
               price: "¥18,912〜",
               access: "近鉄奈良線　新大宮駅より徒歩にて約10分",
-              special: "最高級ラグジュアリーホテルが古都・奈良に日本初上陸。",
+              special: "極上ラグジュアリーホテルが古都・奈良に日本初上陸。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F178614%2F178614.html",
-              story: "奈良県初となる国際的最高級ラグジュアリーホテルとして誕生した「JWマリオット・ホテル奈良」。奈良の豊かな自然や伝統的な木造建築、神使である鹿のモチーフを現代アートと融合させた洗練の空間が広がります。全室にシモンズ社製特注ピロートップベッドと大理石の豪華バスルームを完備。館内には屋内温水プールや24時間フィットネス、極上のスパトリートメントを備え、冬の観光で冷えた体を最高峰の設備で癒やしてくれます。日本料理「校倉（あぜくら）」では、鉄板焼や寿司、会席料理で冬の大和牛や大和野菜を贅沢に味わえます。",
+              story: "奈良県初となる国際的極上ラグジュアリーホテルとして誕生した「JWマリオット・ホテル奈良」。奈良の豊かな自然や伝統的な木造建築、神使である鹿のモチーフを現代アートと融合させた洗練の空間が広がります。全室にシモンズ社製特注ピロートップベッドと大理石の豪華バスルームを完備。館内には屋内温水プールや24時間フィットネス、極上のスパトリートメントを備え、冬の観光で冷えた体を最高峰の設備で癒やしてくれます。日本料理「校倉（あぜくら）」では、鉄板焼や寿司、会席料理で冬の大和牛や大和野菜を贅沢に味わえます。",
               roomTip: "エグゼクティブスイート（92平米）。広々とした独立リビングとウォークインクローゼット、専用ラウンジアクセス付きの至福の滞在。",
               gourmetTip: "日本料理「校倉」の鉄板焼コース。目の前で焼き上げられる極上大和牛サーロインと、冬の三輪手延べそうめんや大和茶を使ったデザート。",
               highlights: [
@@ -111,11 +111,11 @@ export default function NaraParkKasugaWinterPage() {
               access: "ＪＲ　奈良駅　西口より徒歩１分",
               special: "★ＪＲ奈良駅徒歩１分♪ラグジュアリーかつ安心・安全なホテル★高層階眺望抜群！全館全室禁煙",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F161142%2F161142.html",
-              story: "JR奈良駅西口から徒歩わずか1分、駅前広場に面して建つスタイリッシュなモダンホテル「ピアッツァホテル奈良」。全室にシモンズ社製の最高級マットレスを導入し、上質な眠りと快適な滞在を追求しています。館内にはフィットネスルームやコインランドリー、開放的なカフェ＆バーを備え、長期滞在や一人旅にも最適。朝食レストラン「La Festa」では、奈良の食材をふんだんに使った和洋折衷ビュッフェが楽しめ、特に冬の冷え込んだ朝にいただく温かいにゅうめんや具だくさんの豚汁が旅人に喜ばれています。駅近で高コスパ、清潔感あふれる空間が魅力です。",
+              story: "JR奈良駅西口から徒歩わずか1分、駅前広場に面して建つスタイリッシュなモダンホテル「ピアッツァホテル奈良」。全室にシモンズ社製の極上マットレスを導入し、上質な眠りと快適な滞在を追求しています。館内にはフィットネスルームやコインランドリー、開放的なカフェ＆バーを備え、長期滞在や一人旅にも最適。朝食レストラン「La Festa」では、奈良の食材をふんだんに使った和洋折衷ビュッフェが楽しめ、特に冬の冷え込んだ朝にいただく温かいにゅうめんや具だくさんの豚汁が旅人に喜ばれています。駅近で高コスパ、清潔感あふれる空間が魅力です。",
               roomTip: "スーペリアダブル／ツイン。広めのワークデスクと明るい間照明、機能的なバスルームを備え、冬の古都ひとり旅やカップルステイに最適。",
               gourmetTip: "朝食レストラン「La Festa」。地元奈良産の新鮮野菜サラダや温かい三輪そうめん、炊き立てのご飯と出汁の利いた和惣菜が好評。",
               highlights: [
-                "JR奈良駅徒歩1分・シモンズ社製最高級ベッド・清潔で機能的なモダンホテル・高コスパ",
+                "JR奈良駅徒歩1分・シモンズ社製極上ベッド・清潔で機能的なモダンホテル・高コスパ",
                 "温かい三輪そうめんや地場野菜が並ぶ和洋朝食・一人旅からビジネス、カップルまで大好評",
                 "駅前広場に面した抜群の立地・加湿空気清浄機完備で冬の乾燥対策も万全な快適ステイ"
               ]
@@ -152,7 +152,7 @@ export default function NaraParkKasugaWinterPage() {
         "@type": "WebPage",
         "@id": "https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay#webpage",
         "url": "https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/",
-        "name": "【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選",
+        "name": "【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選",
         "description": "1300年の歴史が静かに息づく古都・奈良の冬。世界遺産・春日大社の朱塗りの社殿と無数の釣燈籠が白雪に映える新春開運初詣、東大寺大仏殿の厳かな佇まい、冬毛でもふもふと暖かそうな奈良公園の鹿たちとの出会い。澄み切った夕暮れには若草山が茜色から深い藍色へと染まり、滋味豊かな大和牛すき焼きや飛鳥鍋、三輪そうめんのにゅうめんが冷えた体を優しく温めます。楽天APIから最新取得した奈良公園・ならまち・奈良駅周辺の格調高き名宿5選を徹底特集します。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -214,7 +214,7 @@ export default function NaraParkKasugaWinterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選",
+    "headline": "【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選",
     "description": "1300年の歴史が静かに息づく古都・奈良の冬。世界遺産・春日大社の朱塗りの社殿と無数の釣燈籠が白雪に映える新春開運初詣、東大寺大仏殿の厳かな佇まい、冬毛でもふもふと暖かそうな奈良公園の鹿たちとの出会い。澄み切った夕暮れには若草山が茜色から深い藍色へと染まり、滋味豊かな大和牛すき焼きや飛鳥鍋、三輪そうめんのにゅうめんが冷えた体を優しく温めます。楽天APIから最新取得した奈良公園・ならまち・奈良駅周辺の格調高き名宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/",
     "publisher": {
@@ -228,7 +228,7 @@ export default function NaraParkKasugaWinterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選", "item": "https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選", "item": "https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/" }
     ]
   };
 
@@ -250,6 +250,13 @@ export default function NaraParkKasugaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">春日大社新春開運初詣＆東大寺大仏殿冬景色！<br className="hidden sm:inline" /> 大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="max-w-4xl text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed font-normal">
             1300年の祈りと歴史が息づく古都・奈良。世界遺産「春日大社」の朱塗り社殿と釣燈籠が雪に映える新春厄除け初詣、冬の凛とした澄明な空気に包まれる「東大寺大仏殿」、冬毛でもふもふと暖かそうな奈良公園の鹿たちとのふれあい。滋味豊かな大和牛すき焼きや飛鳥鍋、三輪そうめんのにゅうめんに舌鼓を打ち、歴史薫る名宿で心静かに過ごす冬の贅沢な旅へご案内します。
@@ -269,7 +276,7 @@ export default function NaraParkKasugaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/"} />
+        <ShareButtons title={"【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -613,7 +620,17 @@ export default function NaraParkKasugaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/"} />
+        <ShareButtons title={"【冬の奈良】春日大社新春開運初詣＆東大寺大仏殿冬景色！大和牛すき焼きと古都の静謐に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nara-park-kasuga-taisha-hatsumode-todaiji-yamatogyu-stay" />
 </div>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55・源泉かけ流し湖畔名宿5選',
-  description: '11月から12月にかけて鳥取県中央部に位置する東郷湖畔の「はわい温泉・東郷温泉」は、静かな湖面から立ち上る幻想的な朝霧と湯けむりに包まれ。',
+  title: '【冬の鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55',
+  description: '11月から12月にかけて鳥取県中央部に位置する東郷湖畔の「はわい温泉・東郷温泉」は、静かな湖面から立ち上る幻想的な朝霧と湯けむりに包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: 'はわい温泉 宿泊, 東郷温泉 宿, はわい温泉 カニ 11月 12月, 望湖楼, 千年亭 はわい温泉, 水明荘 東郷温泉, 湖屋 KOYA, ゆの宿 彩香, 鳥取 松葉ガニ 宿, 鳥取和牛オレイン55, 湖上露天風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/"
   },
   openGraph: {
-    title: '【11・12月鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55・源泉かけ流し湖畔名宿5選',
-    description: '11月から12月にかけて鳥取県中央部に位置する東郷湖畔の「はわい温泉・東郷温泉」は、静かな湖面から立ち上る幻想的な朝霧と湯けむりに包まれ。',
+    title: '【冬の鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55',
+    description: '11月から12月にかけて鳥取県中央部に位置する東郷湖畔の「はわい温泉・東郷温泉」は、静かな湖面から立ち上る幻想的な朝霧と湯けむりに包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function HawaiOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/"
         },
-        "headline": "【11・12月鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55・源泉かけ流し湖畔名宿5選",
+        "headline": "【冬の鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55",
         "description": "11月から12月にかけて鳥取県中央部に位置する東郷湖畔の「はわい温泉・東郷温泉」は、静かな湖面から立ち上る幻想的な朝霧と湯けむりに包まれ、11月6日のカニ漁解禁とともに一年で最も贅沢な冬の味覚シーズンを迎えます。全国的にも極めて珍しい東郷湖上に浮かぶように突き出た「湖上露天風呂」に浸かり、湖水と一体となる奇跡のインフィニティ湯浴みを満喫。境港や泊港から直送される新鮮なタグ付き鳥取松葉ガニのフルコース、脂の融点が低くとろける最高峰ブランド「鳥取和牛オレイン55」のステーキを味わう、初冬の湖畔厳選宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/14991/14991.jpg",
         "datePublished": "2026-10-25T06:00:00+09:00",
@@ -110,54 +110,7 @@ export default function HawaiOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "はわい温泉・東郷温泉の11月・12月の気候や気温、雪の心配はありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳥取県中部の東郷湖周辺は、日本海に近いため11月中旬以降は朝晩の冷え込みが厳しくなります。11月上旬から中旬は最高気温14〜18℃、最低気温7〜11℃前後で比較的温暖ですが、放射冷却により早朝には東郷湖の湖面から真っ白な朝霧（蒸気霧）が立ち上る幻想的な風景が見られます。11月下旬になると一気に気温が下がり、朝晩は3〜6℃前後になります。12月に入ると最高気温8〜10℃、最低気温1〜4℃前後となり、12月中旬以降は雪がちらつく日が増えます。海沿いの平野部のため大雪で交通が遮断されることは稀ですが、峠道や朝晩の橋梁部で路面凍結が発生するため、12月の車移動にはスタッドレスタイヤの装着をおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "はわい温泉と東郷温泉の泉質の特徴と「湖上露天風呂」の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はわい温泉と東郷温泉は、周囲約12kmの風光明媚な汽水湖「東郷湖」の底から湧き出る天然温泉です。泉質は「ナトリウム・カルシウム-塩化物・硫酸塩温泉（低張性中性高温泉）」。塩分が肌の表面をベールのように包み込んで保温効果を高め、硫酸塩が肌をしっとりと滑らかに整えます。最大の特徴は、東郷湖の水上に突き出すように建てられた「湖上露天風呂（望湖楼や千年亭など）」。桟橋を渡って湖の真ん中で湯に浸かると、湯船の縁と湖面が一体化し、朝焼けや夕暮れに染まる湖水を眺めながらまるで湖に浮かんでいるかのような非日常の浮遊感を体験できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鳥取の「松葉ガニ」の特徴と、解禁時期・食べ頃はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳥取県は「蟹取県（かにとりけん）」を名乗るほどカニの水揚げ量が日本トップクラスを誇ります。鳥取の松葉ガニは毎年11月6日に漁が解禁され、3月のシーズン終了まで新鮮なカニが市場に並びます。特に境港や鳥取港、泊港に水揚げされる松葉ガニは、厳しい選別基準をクリアしたものだけに産地証明のブランドタグが付けられます。11月から12月は身が最もみずみずしく、カニ刺しの濃厚な甘みや甲羅に詰まった上質なカニ味噌の旨味が最高潮に達します。また、メスのズワイガニ「親ガニ（セコガニ）」の内子・外子を使った味噌汁やカニ飯も、冬の鳥取ならではの絶品グルメです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「鳥取和牛オレイン55」とはどのような和牛ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳥取県は和牛のルーツとも言われる名牛「気高号（けたかごう）」の産地として知られています。その鳥取和牛の中でも、オリーブオイルの主成分でもある不飽和脂肪酸「オレイン酸」の含有率が55％以上という極めて厳しい基準をクリアした希少な牛肉が「鳥取和牛オレイン55」です。脂の融点が約16℃と非常に低いため、人の体温でふわりととろけ、脂っこさが全くなく芳醇な香りと上品な甘みが口いっぱいに広がります。冬のはわい温泉の宿では、松葉ガニとの贅沢な食べ比べ会席としてステーキやすき焼きで提供されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "関西・岡山・米子方面からのアクセス方法を教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "電車を利用する場合、京都・大阪・神戸からは特急「スーパーはくと」で乗り換えなし約2時間30分〜3時間でJR倉吉駅に到着します。岡山からは特急「スーパーいなば」で約2時間15分です。倉吉駅からは多くの旅館が無料送迎（事前予約制・車で約10分）を行っています。車の場合は、中国自動車道・鳥取自動車道を経由して山陰自動車道「はわいIC」まで直結しており、ICから温泉街までは車でわずか約5分と極めて快適にアクセスできます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function HawaiOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月鳥取・はわい温泉】<br className="hidden sm:inline" />
             東郷湖上露天風呂と11月解禁鳥取松葉ガニ・鳥取和牛オレイン55の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             周囲12kmの静寂の東郷湖に湧く奇跡の湖底温泉。湖上露天風呂から初冬の朝霧と水景を仰ぎ、11月解禁のブランド鳥取松葉ガニととろける鳥取和牛に酔いしれる贅沢な湖畔湯治。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55・源泉かけ流し湖畔名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55"} url={"https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -619,7 +579,17 @@ export default function HawaiOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55・源泉かけ流し湖畔名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の鳥取・はわい温泉の東郷湖上露天風呂と11月解禁鳥取松葉ガニ】鳥取和牛オレイン55"} url={"https://croud-travel.pages.dev/winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tottori-hawai-onsen-togo-lake-matsuba-crab-stay" />
 </div>

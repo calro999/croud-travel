@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-spring-waters-stay/" },
-  title: '日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税厳選ガイド黒部湧水群・白州尾白川・南阿蘇白川水源',
+  title: '日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税',
   description: '日本屈指の清らかな湧水と名水仕込みの絶品グルメ！富山黒部「黒部川扇状地湧水群」北アルプス雪解けの名水と大江戸温泉物語宇奈月グランドホテル、山梨北杜「白州尾白川名水」南アルプスの天然水・ウイスキーの聖地とグランドメルキュール八ヶ岳リゾート＆スパ、',
   keywords: '日本三大名水・湧水水源地特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税厳選ガイド黒部湧水群・白州尾白川・南阿蘇白川水源',
-    description: '日本屈指の清らかな湧水と名水仕込みの絶品グルメ！富山黒部「黒部川扇状地湧水群」北アルプス雪解けの名水と大江戸温泉物語宇奈月グランドホテル、山梨北杜「白州尾白川名水」南アルプスの天然水・ウイスキーの聖地とグランドメルキュール八ヶ岳リゾート＆スパ、熊本南阿蘇「白川水源」毎分60トン自噴する阿蘇の恵みとオーベルジュ森のアトリエ南阿蘇ルナ天文台。日本三大名水の地を巡る極上ステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税',
+    description: '日本屈指の清らかな湧水と名水仕込みの絶品グルメ！富山黒部「黒部川扇状地湧水群」北アルプス雪解けの名水と大江戸温泉物語宇奈月グランドホテル、山梨北杜「白州尾白川名水」南アルプスの天然水・ウイスキーの聖地とグランドメルキュール八ヶ岳リゾート＆スパ、熊本南阿蘇「白川水源」毎分60トン自噴する阿蘇の恵みとオ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-spring-waters-stay/',
     siteName: 'トラベルポータル',
@@ -160,6 +160,13 @@ export default function Page() {
             日本三大名水・湧水水源地特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大名水＆湧水水源地・清流酒蔵美食宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             日本各地の山々が雨や雪を受け止め、何層もの地層で磨き抜かれて湧き出す「日本三大名水（代表的水源地）」――北アルプスの雪解け水が地下をくぐり海岸近くで自噴する富山黒部の「黒部川扇状地湧水群」、甲斐駒ヶ岳の花崗岩層で濾過され世界的なウイスキーやミネラルウォーターを生む山梨白州の「尾白川名水」、そして阿蘇カルデラの裾野に毎分60トンもの常温の清泉がこんこんと湧き上がる熊本の「白川水源」。澄み切った水が育む地酒、手打ち蕎麦、清流魚、そして名水を贅沢に湛えた温泉風呂は、日常で疲れた五感を澄み渡らせてくれます。水源の森を散策し、富山湾の海の幸・甲州ワインビーフ・阿蘇あか牛を名水仕込みの美酒とともに味わう至高の旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -180,14 +187,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税厳選ガイド黒部湧水群・白州尾白川・南阿蘇白川水源"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-spring-waters-stay/"} />
+        <ShareButtons title={"日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-spring-waters-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「大江戸温泉物語 宇奈月グランドホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「大江戸温泉物語 宇奈月グランドホテル」へは、宇奈月温泉駅より徒歩 約５分。最寄りの宇奈月温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「大江戸温泉物語 宇奈月グランドホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「大江戸温泉物語 宇奈月グランドホテル」は『雄大な黒部峡谷の麓に佇む、抜群の透明度を誇る名湯が自慢の温泉ホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「大江戸温泉物語 宇奈月グランドホテル」と「グランドメルキュール八ヶ岳リゾート＆スパ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「大江戸温泉物語 宇奈月グランドホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「大江戸温泉物語 宇奈月グランドホテル」へは、宇奈月温泉駅より徒歩 約５分。最寄りの宇奈月温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「大江戸温泉物語 宇奈月グランドホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「大江戸温泉物語 宇奈月グランドホテル」は『雄大な黒部峡谷の麓に佇む、抜群の透明度を誇る名湯が自慢の温泉ホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「大江戸温泉物語 宇奈月グランドホテル」と「グランドメルキュール八ヶ岳リゾート＆スパ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -401,7 +408,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-gorges-scenery-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-gorges-canyon-onsen-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大渓谷美＆清流大自然絶景宿×ふるさと納税完全ガイド
               </div>
@@ -544,11 +551,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税厳選ガイド黒部湧水群・白州尾白川・南阿蘇白川水源"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-spring-waters-stay/"} />
+        <ShareButtons title={"日本三大名水・湧水水源地＆清流酒蔵グルメ・名水露天風呂宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-spring-waters-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -601,6 +608,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-spring-waters-stay" />
 </div>
   );

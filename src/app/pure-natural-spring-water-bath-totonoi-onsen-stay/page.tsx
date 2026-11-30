@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」へは、ＪＲ静岡駅から車で約６０分、新東名 新静岡Ｉ.Ｃ. から車で約４０分。最寄りの静岡駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」は『１日２組限定、至極の“ととのい”を味わうサウナ付きヴィラ、県内トップレベルの強アルカリ単純。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」と「静岡ホテル時之栖」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」へは、ＪＲ静岡駅から車で約６０分、新東名 新静岡Ｉ.Ｃ. から車で約４０分。最寄りの静岡駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」は『１日２組限定、至極の“ととのい”を味わうサウナ付きヴィラ、県内トップレベルの強アルカリ単純硫黄泉。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＵＭＥＧＡＳＨＩＭＡ ＤＲＩＶＥーＩＮ ＆ ＳＡＵＮＡ ＶＩＬＬＡ」と「静岡ホテル時之栖」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             天然水・名水水風呂特化
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-emerald-50">地下天然水・飲める名水掛け流し水風呂宿厳選ガイド「しきじ流・極上の羽衣」</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl">
             「サウナの良し悪しは水風呂で決まる」と言われるサウナの世界。富士山の雪解け水、阿蘇の大自然が磨いた伏流水、北アルプス山麓の清らかな湧水など、ミネラルを豊富に含んだ地下天然水を贅沢にオーバーフローさせる極上の水風呂。肌を刺すような冷たさがなく、まるでシルクの羽衣をまとったかのようにまろやかに体を包み込む、本物の名水ととのいをご堪能ください。
           </p>
@@ -88,7 +95,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: shizuoka_shikiji_style_spring_stay */}
+        ,{/* セクション: shizuoka_shikiji_style_spring_stay */}
         <section className="mb-16 bg-white rounded-2xl shadow-sm border border-emerald-900/10 p-6 md:p-8">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3 py-1 bg-emerald-100 text-emerald-900 rounded-full text-xs font-bold tracking-wider">
@@ -474,6 +481,16 @@ export default function Page() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"地下天然水・飲める名水掛け流し水風呂宿厳選ガイド「しきじ流・極上の羽衣」"} url={"https://croud-travel.pages.dev/pure-natural-spring-water-bath-totonoi-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="pure-natural-spring-water-bath-totonoi-onsen-stay" />
 </div>

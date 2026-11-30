@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/fukushima-bandaiatami-solo-retreat-clearskin-onsen-stay/" },
-  title: "会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川",
+  title: "会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふ",
   description: '美人の湯として名高い萩姫伝説の古湯・福島・磐梯熱海温泉！六つの貸切風呂と手作り創作料理が口コミ★4.5超の「湯のやど 楽山」、30種類の湯船で湯巡りを楽しめる大型名門「ホテル華の湯」、家庭的な温もりと源泉掛け流しの「紅葉館きらくや」を楽天API最新データに基づき徹底比較。',
   keywords: '磐梯熱海温泉 一人旅 宿,磐梯熱海 ホテル 一人 温泉,湯のやど楽山,ホテル華の湯,紅葉館きらくや,磐梯熱海 ひとり旅 おこもり',
   openGraph: {
-    title: "会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川",
+    title: "会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふ",
     description: '美人の湯として名高い萩姫伝説の古湯・福島・磐梯熱海温泉！六つの貸切風呂と手作り創作料理が口コミ★4.5超の「湯のやど 楽山」、30種類の湯船で湯巡りを楽しめる大型名門「ホテル華の湯」、家庭的な温もりと源泉掛け流しの「紅葉館きらくや」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/fukushima-bandaiatami-solo-retreat-clearskin-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川！郡山新幹線20分の隠れ里厳選3宿',
+    headline: '会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふ！郡山新幹線20分の隠れ里厳選3宿',
     description: '美人の湯として名高い萩姫伝説の古湯・福島・磐梯熱海温泉！六つの貸切風呂と手作り創作料理が口コミ★4.5超の「湯のやど 楽山」、30種類の湯船で湯巡りを楽しめる大型名門「ホテル華の湯」、家庭的な温もりと源泉掛け流しの「紅葉館きらくや」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             福島・磐梯熱海温泉ひとり旅＆萩姫美肌湯おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり」pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川！郡山新幹線20分の隠れ里厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川"} url={"https://croud-travel.pages.dev/fukushima-bandaiatami-solo-retreat-clearskin-onsen-stay/"} />
+        <ShareButtons title={"会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふ"} url={"https://croud-travel.pages.dev/fukushima-bandaiatami-solo-retreat-clearskin-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -362,7 +369,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -424,9 +431,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川！郡山新幹線20分の隠れ里厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふ！郡山新幹線20分の隠れ里厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川！郡山新幹線20分の隠れ里厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふ！郡山新幹線20分の隠れ里厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -548,7 +555,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふくしま・清流五百川"} url={"https://croud-travel.pages.dev/fukushima-bandaiatami-solo-retreat-clearskin-onsen-stay/"} />
+        <ShareButtons title={"会津郡山・磐梯熱海温泉ひとり旅・萩姫伝説の美肌湯おこもり：pH9超とろとろアルカリ泉・地酒王国ふ"} url={"https://croud-travel.pages.dev/fukushima-bandaiatami-solo-retreat-clearskin-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="fukushima-bandaiatami-solo-retreat-clearskin-onsen-stay" />
 </div>

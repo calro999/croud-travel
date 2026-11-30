@@ -4,14 +4,14 @@ import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
 import ShareButtons from "@/app/components/ShareButtons";
 
 export const metadata = {
-  title: "【主要温泉地・リゾート】ふるさと納税で泊まる愛犬同伴（ペット可）＆子連れファミリー向け厳選宿泊券まとめ",
+  title: "【主要温泉地・リゾート】ふるさと納税で泊まる愛犬同伴（ペット可）＆子連れファミリー向け厳選宿泊券",
   description: "愛犬と一緒に泊まれる客室露天風呂付き宿や、未就学児・三世代旅行に安心のファミリールーム完備宿！楽天ふるさと納税クーポンが使える実在の厳選名宿（那須・伊豆・軽井沢・箱根等）を徹底紹介。",
   keywords: ["ふるさと納税 ペット可 宿", "ふるさと納税 子連れ 温泉", "ふるさと納税 愛犬と泊まれる宿", "ファミリー 宿泊クーポン", "楽天ふるさと納税 旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-pet-friendly-and-family-kids-hotels-guide/",
   },
   openGraph: {
-    title: "【主要温泉地・リゾート】ふるさと納税で泊まる愛犬同伴（ペット可）＆子連れファミリー向け厳選宿泊券まとめ",
+    title: "【主要温泉地・リゾート】ふるさと納税で泊まる愛犬同伴（ペット可）＆子連れファミリー向け厳選宿泊券",
     description: "愛犬と一緒に泊まれる客室露天風呂付き宿や、未就学児・三世代旅行に安心のファミリールーム完備宿！楽天ふるさと納税クーポンが使える実在の厳選名宿を徹底紹介。",
     url: "https://croud-travel.pages.dev/furusato-tax-pet-friendly-and-family-kids-hotels-guide/",
     siteName: "旅行とホテル・ふるさと納税の総合ポータル",
@@ -68,6 +68,13 @@ export default function FurusatoTaxPetFamilyHotelsGuidePage() {
           <h1 className="text-2xl sm:text-4xl font-extrabold text-stone-950 font-journal-serif leading-tight">
             {metadata.title}
           </h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
             「愛犬と一緒に気兼ねなく温泉旅行に行きたい」「小さな子どもがいるから部屋食や貸切風呂、ファミリールーム完備の宿に泊まりたい」。
             旅行の条件が細かくなるほど宿泊料金は高くなりがちですが、<strong>楽天ふるさと納税の宿泊クーポンを活用すれば、ペット同伴専用ルームやファミリー特別室の総額から最大30%割引</strong>で宿泊できます。
@@ -322,6 +329,15 @@ export default function FurusatoTaxPetFamilyHotelsGuidePage() {
         affiliateUrl={AFFILIATE_FURUSATO_URL}
         hotelName="ペット可＆ファミリー 宿泊クーポン"
       />
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

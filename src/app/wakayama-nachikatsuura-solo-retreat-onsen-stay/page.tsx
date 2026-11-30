@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/wakayama-nachikatsuura-solo-retreat-onsen-stay/" },
-  title: "南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉",
-  description: '世界遺産「紀伊山地の霊場と参詣道」の玄関口・南紀勝浦温泉！熊野灘を一望する絶景露天風呂と旬の生まぐろバイキングが評判の「休暇村 南紀勝浦」、海沿いの静寂と豊かな自家源泉が心温まる「ホテルなぎさや」、専用客船で渡る孤島の天然露天風呂「紀州潮聞之湯」を誇る最高峰「碧き島の宿 熊野別邸 中の島」を楽天API最新データに基づき徹底比較。',
+  title: "南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一",
+  description: '世界遺産「紀伊山地の霊場と参詣道」の玄関口・南紀勝浦温泉！熊野灘を一望する絶景露天風呂と旬の生まぐろバイキングが評判の「休暇村 南紀勝浦」、海沿いの静寂と豊かな自家源泉が心温まる「ホテルなぎさや」、専用客船で渡る孤島の天然露天風呂「紀州潮聞之湯」を誇る最高峰「碧き島の宿 熊野別邸 中の島」を楽天API最新デー…',
   keywords: '南紀勝浦温泉 一人旅 宿,勝浦 ホテル 一人 温泉,休暇村南紀勝浦,ホテルなぎさや,熊野別邸 中の島,南紀勝浦 熊野古道 ひとり旅',
   openGraph: {
-    title: "南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉",
-    description: '世界遺産「紀伊山地の霊場と参詣道」の玄関口・南紀勝浦温泉！熊野灘を一望する絶景露天風呂と旬の生まぐろバイキングが評判の「休暇村 南紀勝浦」、海沿いの静寂と豊かな自家源泉が心温まる「ホテルなぎさや」、専用客船で渡る孤島の天然露天風呂「紀州潮聞之湯」を誇る最高峰「碧き島の宿 熊野別邸 中の島」を楽天API最新データに基づき徹底比較。',
+    title: "南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一",
+    description: '世界遺産「紀伊山地の霊場と参詣道」の玄関口・南紀勝浦温泉！熊野灘を一望する絶景露天風呂と旬の生まぐろバイキングが評判の「休暇村 南紀勝浦」、海沿いの静寂と豊かな自家源泉が心温まる「ホテルなぎさや」、専用客船で渡る孤島の天然露天風呂「紀州潮聞之湯」を誇る最高峰「碧き島の宿 熊野別邸 中の島」を楽天API最新デー…',
     url: 'https://croud-travel.pages.dev/wakayama-nachikatsuura-solo-retreat-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -23,8 +23,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉！那智の滝と海の秘境厳選3宿',
-    description: '世界遺産「紀伊山地の霊場と参詣道」の玄関口・南紀勝浦温泉！熊野灘を一望する絶景露天風呂と旬の生まぐろバイキングが評判の「休暇村 南紀勝浦」、海沿いの静寂と豊かな自家源泉が心温まる「ホテルなぎさや」、専用客船で渡る孤島の天然露天風呂「紀州潮聞之湯」を誇る最高峰「碧き島の宿 熊野別邸 中の島」を楽天API最新データに基づき徹底比較。',
+    headline: '南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一！那智の滝と海の秘境厳選3宿',
+    description: '世界遺産「紀伊山地の霊場と参詣道」の玄関口・南紀勝浦温泉！熊野灘を一望する絶景露天風呂と旬の生まぐろバイキングが評判の「休暇村 南紀勝浦」、海沿いの静寂と豊かな自家源泉が心温まる「ホテルなぎさや」、専用客船で渡る孤島の天然露天風呂「紀州潮聞之湯」を誇る最高峰「碧き島の宿 熊野別邸 中の島」を楽天API最新デー…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・出張調査班',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             和歌山・南紀勝浦温泉ひとり旅＆熊野古道おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり」太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉！那智の滝と海の秘境厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉"} url={"https://croud-travel.pages.dev/wakayama-nachikatsuura-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一"} url={"https://croud-travel.pages.dev/wakayama-nachikatsuura-solo-retreat-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -359,7 +366,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -421,9 +428,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉！那智の滝と海の秘境厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一！那智の滝と海の秘境厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉！那智の滝と海の秘境厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一！那智の滝と海の秘境厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -545,7 +552,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一・島まるごと天然温泉"} url={"https://croud-travel.pages.dev/wakayama-nachikatsuura-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"南紀勝浦温泉ひとり旅・世界遺産熊野古道おこもり：太平洋パノラマ露天・生まぐろ水揚げ日本一"} url={"https://croud-travel.pages.dev/wakayama-nachikatsuura-solo-retreat-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="wakayama-nachikatsuura-solo-retreat-onsen-stay" />
 </div>

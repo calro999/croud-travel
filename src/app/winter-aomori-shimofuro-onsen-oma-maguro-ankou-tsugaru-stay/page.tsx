@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を巡る名宿5選',
+  title: '【冬の青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を',
   description: '11月から12月にかけて、本州最北端・下北半島の津軽海峡沿いに位置する風間浦村の「下風呂温泉（しもふろおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '下風呂温泉 宿泊, 風間浦鮟鱇, 大間マグロ, ホテルニュー下風呂, 下風呂観光ホテル 三浦屋, まるほん旅館, 薬研温泉 薬研荘, むつグランドホテル, 白濁硫黄泉, 11月 12月 下北半島温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay/"
   },
   openGraph: {
-    title: '【11・12月青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を巡る名宿5選',
+    title: '【冬の青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を',
     description: '11月から12月にかけて、本州最北端・下北半島の津軽海峡沿いに位置する風間浦村の「下風呂温泉（しもふろおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay/',
     siteName: '旅宿クラウド',
@@ -142,7 +142,7 @@ export default function WinterAomoriShimofuroPage() {
   const faqList = [
   {
     "q": "11月・12月の下風呂温泉や下北半島の積雪状況、海風、寒さはどれくらいですか？",
-    "a": "本州最北端に位置する下北半島・下風呂温泉は、11月中旬頃に初雪が観測され、11月下旬から12月にかけて本格的な冬の気候へと突入します。海沿いのため豪雪地帯の内陸部ほど積雪が極端に深くなることは少ないですが、津軽海峡から吹き付ける強烈な寒風（海風）が吹き荒れ、体感温度は氷点下5℃〜10℃以下に感じられます。道路は強風による地吹雪やブラックアイスバーンが発生しやすいため、11月中旬以降は高性能スタッドレスタイヤ（4WD車推奨）が絶対に不可欠です。強風に耐えられる厚手の防風ダウンジャケット、耳当て付きのニット帽、手袋、滑り止めの効いたスノーブーツを準備してください。"
+    "a": "本州最北端に位置する下北半島・下風呂温泉は、11月中旬頃に初雪が観測され、11月下旬から12月にかけて本格的な冬の気候へと突入します。海沿いのため豪雪地帯の内陸部ほど積雪が極端に深くなることは少ないですが、津軽海峡から吹き付ける強烈な寒風（海風）が吹き荒れ、体感温度は氷点下5℃〜10℃以下に感じられます。道路は強風による地吹雪やブラックアイスバーンが発生しやすいため、11月中旬以降は高性能スタッドレスタイヤ（4WD車推奨）がぜひ不可欠です。強風に耐えられる厚手の防風ダウンジャケット、耳当て付きのニット帽、手袋、滑り止めの効いたスノーブーツを準備してください。"
   },
   {
     "q": "東京や青森市内からの下風呂温泉へのアクセス方法は？冬道運転のコツは？",
@@ -174,7 +174,7 @@ export default function WinterAomoriShimofuroPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を巡る名宿5選",
+        'headline': "【冬の青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を",
         'description': "11月から12月にかけて、本州最北端・下北半島の津軽海峡沿いに位置する風間浦村の「下風呂温泉（しもふろおんせん）」は、海峡を渡る寒風と初雪が舞う冬の旅情に包まれます。文豪・井上靖が名作『海峡』の執筆にあたり滞在したこの地は、室町時代から五百年以上の歴史を誇る秘湯。白濁した強い硫黄の香りを放つ「大湯」「新湯」など複数の源泉が湧き、対岸の北海道・恵山岬や海峡を照らすイカ釣り漁船の漁火を望む雪見風呂は圧巻です。さらに初冬の下風呂温泉を語る上で欠かせないのが、全国で唯一、生きたまま水揚げされる幻の極上魚「風間浦鮟鱇（かざまうらあんこう）」。鮮度抜群だからこそ味わえる透明なあんこうの刺身や濃厚な肝和え、熱々のあんこう鍋、そして近隣の大間港から届く「大間マグロ」。最果ての海峡温泉で心身を解き放つ至極の名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay/',
@@ -253,6 +253,13 @@ export default function WinterAomoriShimofuroPage() {
             <span className="block text-sky-300 text-lg sm:text-2xl mt-3 font-normal">
               本州最北の白濁硫黄泉・極重大間マグロと海峡の漁火を望む名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、本州最北端・下北半島の津軽海峡沿いに位置する風間浦村の「下風呂温泉（しもふろおんせん）」は、海峡を渡る寒風と初雪が舞う冬の旅情に包まれます。文豪・井上靖が名作『海峡』の執筆にあたり滞在したこの地は、室町時代から五百年以上の歴史を誇る秘湯。白濁した強い硫黄の香りを放つ「大湯」「新湯」など複数の源泉が湧き、対岸の北海道・恵山岬や海峡を照らすイカ釣り漁船の漁火を望む雪見風呂は圧巻です。さらに初冬の下風呂温泉を語る上で欠かせないのが、全国で唯一、生きたまま水揚げされる幻の極上魚「風間浦鮟鱇（かざまうらあんこう）」。鮮度抜群だからこそ味わえる透明なあんこうの刺身や濃厚な肝和え、熱々のあんこう鍋、そして近隣の大間港から届く「大間マグロ」。最果ての海峡温泉で心身を解き放つ至極の名宿5選を徹底解説します。
@@ -275,7 +282,7 @@ export default function WinterAomoriShimofuroPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay/"} />
+        <ShareButtons title={"【冬の青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を"} url={"https://croud-travel.pages.dev/winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -545,7 +552,17 @@ export default function WinterAomoriShimofuroPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay/"} />
+        <ShareButtons title={"【冬の青森・下北半島下風呂温泉】津軽海峡冬景色と名物風間浦あんこう・極重大間マグロと白濁硫黄泉を"} url={"https://croud-travel.pages.dev/winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aomori-shimofuro-onsen-oma-maguro-ankou-tsugaru-stay" />
 </div>

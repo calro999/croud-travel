@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉＆蒜山ジャージー牛・冬ジビエ会席の宿5選',
-  description: '11月から12月にかけて、岡山県北部の旭川上流に佇む名湯「湯原温泉（ゆばらおんせん）」は、美作三湯の筆頭として。',
+  title: '【冬の岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉',
+  description: '11月から12月にかけて、岡山県北部の旭川上流に佇む名湯「湯原温泉（ゆばらおんせん）」は、美作三湯の筆頭として。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '湯原温泉 宿泊, 岡山 温泉 11月 12月, 湯原温泉 八景, 我無らん, ゆばらの宿 米屋, 菊之湯, 輝乃湯, 湯原 砂湯, 蒜山ジャージー牛, 美作三湯 宿',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay/"
   },
   openGraph: {
-    title: '【11・12月岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉＆蒜山ジャージー牛・冬ジビエ会席の宿5選',
-    description: '11月から12月にかけて、岡山県北部の旭川上流に佇む名湯「湯原温泉（ゆばらおんせん）」は、美作三湯の筆頭として。',
+    title: '【冬の岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉',
+    description: '11月から12月にかけて、岡山県北部の旭川上流に佇む名湯「湯原温泉（ゆばらおんせん）」は、美作三湯の筆頭として。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function OkayamaYubaraWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay/"
         },
-        "headline": "【11・12月岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉＆蒜山ジャージー牛・冬ジビエ会席の宿5選",
+        "headline": "【冬の岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉",
         "description": "11月から12月にかけて、岡山県北部の旭川上流に佇む名湯「湯原温泉（ゆばらおんせん）」は、美作三湯の筆頭として、また全国露天風呂番付で「西の横綱」に輝く名物露天風呂「砂湯」を中心に、初冬の澄んだ渓谷美と情緒あふれる湯けむりに包まれます。川底から毎分6,000リットルもの湯が自噴するアルカリ性単純温泉は、pH9.3という全国屈指の高アルカリ度を誇り、肌に吸い付くようなとろみで古い角質を落とす奇跡の「美肌の湯」。初冬の澄み渡る寒気の中、旭川のせせらぎを聞きながら露天風呂に浸かり、夕食には近隣の蒜山高原が育む極上の「蒜山ジャージー牛」や冬の滋味「天然猪鍋（ぼたん鍋）」を味わう厳選名旅館・ホテル5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/177949/177949.jpg",
         "datePublished": "2026-10-25T09:00:00+09:00",
@@ -135,7 +135,7 @@ export default function OkayamaYubaraWinterFeature() {
               reviews: 182,
               price: "¥7,040〜",
               access: "岡山駅からお車で1時間20分、中国自動車道落合JCTから米子自動車道へ　【湯原温泉IC】下車、10分",
-              special: "リピーター様に愛される宿。料理の鉄人で活躍した料理長が腕を振るう！会席一品一品は【最高級の家庭料理】",
+              special: "リピーター様に愛される宿。料理の鉄人で活躍した料理長が腕を振るう！会席一品一品は【極上の家庭料理】",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F177949%2F177949.html",
               story: "清流・旭川の畔に佇み、温かなおもてなしと滋味あふれる里山料理で全国の温泉通から絶大な支持を集める極上の料理宿「八景（はっけい）」。名物露天風呂「砂湯」の対岸という絶好のロケーションに建ち、旭川の清流と初冬の渓谷美を間近に感じることができます。八景の代名詞は「山里の恵みを丁寧に紡いだ50品目のおもてなし会席」。近隣の契約農家から毎朝届く新鮮な冬野菜や蒜山高原の恵み、清流川魚を熟練の職人が一品一品心を込めて仕立てます。川のせせらぎを聞きながら浸かる展望風呂や貸切露天風呂では、pH9.3のやわらかな源泉が冬の肌をやさしく潤してくれます。",
               roomTip: "旭川のせせらぎを望むリバービュー客室または和モダン客室。大きな窓から旭川の渓流と初冬の山並みを眺め、鳥のさえずりに耳を澄ます静かな時間。",
@@ -248,6 +248,13 @@ export default function OkayamaYubaraWinterFeature() {
             11月・12月 冬の渓谷美＆美肌名湯特集｜岡山・湯原温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬渓谷美と美作三湯・名物「砂湯」<br className="hidden sm:inline" /> pH9.3アルカリ美肌自噴泉＆蒜山ジャージー牛会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             全国露天風呂番付西の横綱「砂湯」。旭川の清流が織りなす初冬の静寂と、肌に吸い付く高アルカリ天然温泉・蒜山ジャージー牛を味わう極上ステイ。
           </p>
@@ -259,7 +266,7 @@ export default function OkayamaYubaraWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉＆蒜山ジャージー牛・冬ジビエ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay/"} />
+        <ShareButtons title={"【冬の岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉"} url={"https://croud-travel.pages.dev/winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -574,7 +581,17 @@ export default function OkayamaYubaraWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉＆蒜山ジャージー牛・冬ジビエ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay/"} />
+        <ShareButtons title={"【冬の岡山・湯原温泉の初冬渓谷美と美作三湯・名物砂湯】pH9.3アルカリ美肌天然自噴泉"} url={"https://croud-travel.pages.dev/winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-okayama-yubara-onsen-sunayu-hiruzen-wagyu-stay" />
 </div>

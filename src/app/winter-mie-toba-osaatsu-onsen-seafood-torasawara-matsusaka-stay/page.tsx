@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら＆活伊勢海老・的矢牡蠣と極上松阪牛を味わう名宿5選',
-  description: '11月中旬から初冬の伊勢志摩は、鳥羽湾と黒潮が交わる相差（おうさつ）において海の幸が一年で最も豊潤に実る奇跡の季節です。',
+  title: '【冬の鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら',
+  description: '11月中旬から初冬の伊勢志摩は、鳥羽湾と黒潮が交わる相差（おうさつ）において海の幸が一年で最も豊潤に実る奇跡の季節です。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '相差温泉 宿泊, 鳥羽 旅館, 答志島 トロさわら, 的矢牡蠣 宿, 石神さん 神明神社, 伊勢海老 舟盛り, 松阪牛 温泉宿, 千鳥ヶ浜 露天風呂, 11月 12月 伊勢志摩旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-mie-toba-osaatsu-onsen-seafood-torasawara-matsusaka-stay/"
   },
   openGraph: {
-    title: '【11・12月鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら＆活伊勢海老・的矢牡蠣と極上松阪牛を味わう名宿5選',
-    description: '11月中旬から初冬の伊勢志摩は、鳥羽湾と黒潮が交わる相差（おうさつ）において海の幸が一年で最も豊潤に実る奇跡の季節です。',
+    title: '【冬の鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら',
+    description: '11月中旬から初冬の伊勢志摩は、鳥羽湾と黒潮が交わる相差（おうさつ）において海の幸が一年で最も豊潤に実る奇跡の季節です。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-mie-toba-osaatsu-onsen-seafood-torasawara-matsusaka-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -53,7 +53,7 @@ export default function MieTobaOsaatsuWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら＆活伊勢海老・的矢牡蠣と極上松阪牛を味わう名宿5選",
+        "headline": "【冬の鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら",
         "description": "11月中旬から初冬の伊勢志摩は、鳥羽湾と黒潮が交わる相差（おうさつ）において海の幸が一年で最も豊潤に実る奇跡の季節です。全国一の現役海女数を誇る相差の集落では、海女や漁師たちが水揚げしたピチピチの活魚が巨大な木舟を埋め尽くし、圧巻の大漁舟盛りが食卓を彩ります。特に11月から12月にかけて最盛期を迎える「答志島トロさわら」は、一本釣りで丁寧に釣り上げられ、脂肪分15%以上を蓄えた究極のブランド魚。中トロのようにとろける上品な甘みは、現地でしか出会えない初冬の口福です。さらに解禁されたばかりの濃厚な「的矢牡蠣」、甘みが際立つ「活伊勢海老」のお造りや鬼殻焼き、あわび踊り焼き、そして世界に誇る「松阪牛」の陶板ステーキまで、海と陸の美食が勢揃い。女性の願いを一つ叶えてくれると伝わる神明神社「石神さん」への朝参拝と、太平洋の水平線から昇る神々しい朝日を望む展望露天風呂を満喫する厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -144,59 +144,13 @@ export default function MieTobaOsaatsuWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の鳥羽・相差温泉でしか味わえない限定グルメ「答志島トロさわら」とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「答志島トロさわら」は、鳥羽湾に浮かぶ答志島周辺の豊かな漁場で一本釣りされ、船上で瞬時に血抜き・氷締めされた最高級ブランド鰆です。特に11月から12月にかけての初冬は、イワシなどの豊富な小魚を食べて脂が極限まで乗り、脂肪分が15%以上（個体によっては20%超）に達します。白身魚でありながらマグロの中トロにも匹敵する上品な脂の甘みととろける舌触りがあり、皮目をサッと炙った焼き霜造りや刺身、塩焼きは現地でしか味わえない冬の奇跡の美味と称されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "女性の願いを一つ叶えてくれるという「石神さん（神明神社）」の参拝方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "相差の神明神社の参道にある「石神さん（神明神社末社・石神社）」は、海女たちが古くから大漁と安全を祈願してきた守り神で、「女性の願いなら必ず一つは叶えてくれる」として全国から参拝者が訪れます。参拝手順は、授与所近くにある祈願用紙に「お願いごとを1つだけ」記入し、願い箱に入れて二礼二拍手一礼で祈願します。海女の魔除けの印「ドーマン・セーマン」が刺繍された人気のお守りも授与されています。相差の温泉街各宿から徒歩5〜10分圏内で、朝の散策を兼ねた参拝（所要約30分）が最も清々しくおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の鳥羽・相差エリアの気候とおすすめの服装は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鳥羽・相差エリアは温暖な太平洋岸気候に属し、雪が積もることは極めて稀です。11月の平均気温は約12〜16℃、12月は約7〜11℃と、北日本や日本海側に比べて穏やかです。ただし、海岸沿いや千鳥ヶ浜周辺は冬の季節風（海風）が強く吹き付けるため、体感温度は低くなります。朝晩の散策や日の出観賞、石神さんの参拝には、防風性のある風を通さないダウンジャケットやウインドブレーカー、ストールや手袋を用意すると快適に過ごせます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の鳥羽・相差温泉の周辺観光スポットでおすすめはどこですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日本屈指の飼育種類数を誇る「鳥羽水族館」や、真珠養殖の歴史を体感できる「ミキモト真珠島」、リアス海岸の絶景パノラマを望む「鳥羽展望台 食国蔵王（おすくにざおう）」、絶景ドライブウェイ「パールロード」が定番です。また、相差から車で約35〜40分で「伊勢神宮（内宮・おはらい町・おかげ横丁）」へアクセスできるため、初冬の澄み切った伊勢神宮早朝参拝と相差の海幸宿泊を組み合わせたルートが王道の人気コースです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名古屋・大阪・東京方面からのアクセス方法と送迎バスの有無は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "公共交通機関を利用する場合、近鉄特急で「鳥羽駅」まで（近鉄名古屋駅から約1時間40分、大阪難波駅から約2時間）。鳥羽駅からはかもめバス（相差方面行き）で約35〜40分、または多くの旅館が運行している事前予約制の無料送迎バス（所要約25〜30分）が便利です。車の場合は、伊勢自動車道から伊勢二見鳥羽ライン・第二伊勢道路を経由し、「鳥羽南・白木IC」から国道167号・県道47号で約15分。冬用タイヤの心配はほぼ不要で、快適なドライブアクセスが可能です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
   {
     "q": "11月・12月の鳥羽・相差温泉でしか味わえない限定グルメ「答志島トロさわら」とは？",
-    "a": "「答志島トロさわら」は、鳥羽湾に浮かぶ答志島周辺の豊かな漁場で一本釣りされ、船上で瞬時に血抜き・氷締めされた最高級ブランド鰆です。特に11月から12月にかけての初冬は、イワシなどの豊富な小魚を食べて脂が極限まで乗り、脂肪分が15%以上（個体によっては20%超）に達します。白身魚でありながらマグロの中トロにも匹敵する上品な脂の甘みととろける舌触りがあり、皮目をサッと炙った焼き霜造りや刺身、塩焼きは現地でしか味わえない冬の奇跡の美味と称されています。"
+    "a": "「答志島トロさわら」は、鳥羽湾に浮かぶ答志島周辺の豊かな漁場で一本釣りされ、船上で瞬時に血抜き・氷締めされた極上ブランド鰆です。特に11月から12月にかけての初冬は、イワシなどの豊富な小魚を食べて脂が極限まで乗り、脂肪分が15%以上（個体によっては20%超）に達します。白身魚でありながらマグロの中トロにも匹敵する上品な脂の甘みととろける舌触りがあり、皮目をサッと炙った焼き霜造りや刺身、塩焼きは現地でしか味わえない冬の奇跡の美味と称されています。"
   },
   {
     "q": "女性の願いを一つ叶えてくれるという「石神さん（神明神社）」の参拝方法と所要時間は？",
@@ -330,6 +284,13 @@ export default function MieTobaOsaatsuWinterPage() {
             11月・12月 三重・伊勢志摩の冬特集 ｜ 鳥羽・相差温泉＆答志島
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">現役海女の里相差で喰らう冬の豪快舟盛り<br /> 答志島トロさわら＆活伊勢海老と極上松阪牛名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             日本一の海女の町・相差。一本釣り答志島トロさわらが極上の脂を蓄え、解禁された的矢牡蠣と跳ねる伊勢海老、松阪牛が膳を埋め尽くす厳選名宿5選。
           </p>
@@ -341,7 +302,7 @@ export default function MieTobaOsaatsuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら＆活伊勢海老・的矢牡蠣と極上松阪牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-toba-osaatsu-onsen-seafood-torasawara-matsusaka-stay/"} />
+        <ShareButtons title={"【冬の鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら"} url={"https://croud-travel.pages.dev/winter-mie-toba-osaatsu-onsen-seafood-torasawara-matsusaka-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -625,7 +586,17 @@ export default function MieTobaOsaatsuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら＆活伊勢海老・的矢牡蠣と極上松阪牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-toba-osaatsu-onsen-seafood-torasawara-matsusaka-stay/"} />
+        <ShareButtons title={"【冬の鳥羽・相差温泉＆答志島】現役海女の里で喰らう冬の豪快舟盛り・旬の答志島トロさわら"} url={"https://croud-travel.pages.dev/winter-mie-toba-osaatsu-onsen-seafood-torasawara-matsusaka-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-mie-toba-osaatsu-onsen-seafood-torasawara-matsusaka-stay" />
 </div>

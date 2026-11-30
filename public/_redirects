@@ -807,3 +807,20 @@
 
 /autumn-leaves/ /campaigns/ 301
 /features/christmas-date-travel-japan/ /posts/christmas-date-travel-japan-hub-guide/ 301
+# K-2: Critical 404 Fallback Redirects (both with and without trailing slash)
+/features/christmas-date-travel-japan /posts/christmas-date-travel-japan-hub-guide/ 301
+/features/christmas-date-travel-japan/ /posts/christmas-date-travel-japan-hub-guide/ 301
+/posts/christmas-date-travel-japan /posts/christmas-date-travel-japan-hub-guide/ 301
+/posts/christmas-date-travel-japan/ /posts/christmas-date-travel-japan-hub-guide/ 301
+/posts/autumn-leaves /winter-travel-special/ 301
+/posts/autumn-leaves/ /winter-travel-special/ 301
+/autumn-leaves /winter-travel-special/ 301
+/autumn-leaves/ /winter-travel-special/ 301
+/furusato-tax-niseko-powder-snow-luxury-resort-stay /furusato-tax-niseko-luxury-resort-powder-snow-stay/ 301
+/furusato-tax-niseko-powder-snow-luxury-resort-stay/ /furusato-tax-niseko-luxury-resort-powder-snow-stay/ 301
+/winter-tokyo-dome-city-illumination-spa-laqua-hotels-guide /posts/winter-tokyo-dome-city-illumination-spa-laqua-hotels-guide/ 301
+/winter-tokyo-dome-city-illumination-spa-laqua-hotels-guide/ /posts/winter-tokyo-dome-city-illumination-spa-laqua-hotels-guide/ 301
+/winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide /posts/winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide/ 301
+/winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide/ /posts/winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide/ 301
+/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide /posts/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ 301
+/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ /posts/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ 301

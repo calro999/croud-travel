@@ -161,37 +161,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "住吉大社の初詣で反橋（太鼓橋）を渡る際の注意点は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "反橋は非常に傾斜が急で、中央部分には段差があります。初詣の混雑時には一方通行規制（渡り専用・下りは迂回ルート）が敷かれることがあります。雨や夜露で滑りやすくなるため、足元に十分注意し、手すりを持ちながらゆっくりと渡りましょう。車椅子や足元に不安がある方は、橋の脇にある平坦な参道ルートを通ってお参りできます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "住吉大社で人気の「五大力（ごだいりき）」の石のお守りとは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "境内の第一本宮南側にある「五所御前（ごしょごぜん）」の玉砂利の中から、「五」「大」「力」と墨書きされた3つの小石を探し出し、専用のお守り袋に入れて身につけると、体力・智力・財力・福力・寿力の5つの運を授かると伝えられる人気の開運祈願です。新春の願掛けとして多くの参拝客が真剣に小石を探す姿が見られます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "本場の「河内鴨」料理を味わうためのおすすめの予約方法は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "河内鴨は生産量が限られた希少なブランド鴨のため、堺市街や大阪市内の専門店・割烹での事前予約が必須です。特に12月〜1月の忘年会・新年会シーズンは鴨鍋コースの予約が埋まりやすいため、宿泊予約と合わせて早めのディナー予約をおすすめします。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 };
 
   return (
@@ -221,6 +191,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight leading-tight text-white">「国宝本殿と反橋・摂津国一宮 住吉大社新春初詣」2026-2027年冬の大阪・住吉＆堺！千利休の茶の湯と滋味河内鴨鍋名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-300 leading-relaxed max-w-3xl pt-2">
               200万人以上が訪れる全国住吉神社の総本社「住吉大社」新春初詣！太鼓橋（反橋）の冬の水鏡と国宝本殿の荘厳美、千利休ゆかりの堺の歴史と冬の極上ブランド肉「河内鴨鍋」・なにわ黒牛に心温まる大阪・堺の厳選名宿5選。
@@ -406,7 +383,7 @@ export default function Page() {
                 <div>
                   <h3 className="text-lg sm:text-xl font-bold text-stone-900 leading-snug">スイスホテル南海大阪</h3>
                   <p className="text-xs sm:text-sm text-cyan-800 font-medium mt-1">
-                    南海なんば駅直結の最高級ホテル・住吉大社へ南海本線で1本直通
+                    南海なんば駅直結の極上ホテル・住吉大社へ南海本線で1本直通
                   </p>
                 </div>
 

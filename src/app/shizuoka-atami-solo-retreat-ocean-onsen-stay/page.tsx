@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/shizuoka-atami-solo-retreat-ocean-onsen-stay/" },
-  title: '熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿',
+  title: '熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火',
   description: '東海道新幹線で東京から最速35分！全室コンドミニアム仕様＆無料展望貸切温泉が評判の「グランビュー熱海」、サンビーチ目の前で展望大浴場を誇る「ホテルサンミ倶楽部 別館」、相模湾を見下ろす高台フレンチオーベルジュ「フォンテーヌ・ブロー熱海」を徹底比較。',
   keywords: '熱海 一人旅 温泉,熱海 ホテル 一人 露天,グランビュー熱海,ホテルサンミ倶楽部別館,オーベルジュフォンテーヌブロー熱海,熱海 花火大会 おこもり',
   openGraph: {
-    title: '熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿',
+    title: '熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火',
     description: '東海道新幹線で東京から最速35分！全室コンドミニアム仕様＆無料展望貸切温泉が評判の「グランビュー熱海」、サンビーチ目の前で展望大浴場を誇る「ホテルサンミ倶楽部 別館」、相模湾を見下ろす高台フレンチオーベルジュ「フォンテーヌ・ブロー熱海」を徹底比較。',
     url: 'https://croud-travel.pages.dev/shizuoka-atami-solo-retreat-ocean-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿',
+    headline: '熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火',
     description: '東海道新幹線で東京から最速35分！全室コンドミニアム仕様＆無料展望貸切温泉が評判の「グランビュー熱海」、サンビーチ目の前で展望大浴場を誇る「ホテルサンミ倶楽部 別館」、相模湾を見下ろす高台フレンチオーベルジュ「フォンテーヌ・ブロー熱海」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             静岡・熱海温泉ひとり旅＆海一望おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「熱海温泉ひとり旅・海一望おこもり」相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿"} url={"https://croud-travel.pages.dev/shizuoka-atami-solo-retreat-ocean-onsen-stay/"} />
+        <ShareButtons title={"熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火"} url={"https://croud-travel.pages.dev/shizuoka-atami-solo-retreat-ocean-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -358,7 +365,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -420,9 +427,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -544,7 +551,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火！昭和レトロと絶景リゾート厳選3宿"} url={"https://croud-travel.pages.dev/shizuoka-atami-solo-retreat-ocean-onsen-stay/"} />
+        <ShareButtons title={"熱海温泉ひとり旅・海一望おこもり：相模湾オーシャンビュー・貸切源泉露天・熱海海上花火"} url={"https://croud-travel.pages.dev/shizuoka-atami-solo-retreat-ocean-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="shizuoka-atami-solo-retreat-ocean-onsen-stay" />
 </div>

@@ -68,46 +68,8 @@ export default function DogoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-ehime-dogo-onsen-taimeshi-heritage-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-ehime-dogo-onsen-taimeshi-heritage-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "道後温泉本館の保存修理工事完了後の営業状況は？予約は必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "道後温泉本館は令和6（2024）年7月11日より、約5年半に及んだ保存修理工事を終えて全館営業を再開しています。「霊の湯（たまのゆ）」や「神の湯（かみのゆ）」をはじめ、本館2階・3階の休憩室も利用可能です。入浴は当日の整理券配布または現地受付順となっており、11月・12月の週末や連休は混雑するため、朝一番（6時開館）や宿の夕食時、夜の遅い時間帯を狙うとスムーズに入浴できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬（11月・12月）の愛媛・道後温泉の気候と服装は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "愛媛・松山は瀬戸内海特有の温暖な気候に恵まれており、積雪は極めて稀です。11月の平均気温は約13℃、12月は約8℃前後です。東京や大阪と比べると比較的過ごしやすいですが、冬の瀬戸内からは冷たい北風が吹き抜けるため、温泉街の夜間散策や湯めぐりには風を防ぐコートやダウンジャケット、マフラーなどの防寒具を準備してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "道後温泉の「鯛めし」には2種類あると聞きましたが違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "愛媛の鯛めしには大きく分けて2つの郷土スタイルがあります。1つは東予・中予地方（松山など）に伝わる「松山鯛めし」で、昆布出汁と醤油ベースのタレで丸ごとの真鯛を米と一緒に土鍋で炊き込むふっくら香ばしいスタイル。もう1つは南予地方（宇和島など）発祥の「宇和島鯛めし」で、新鮮な真鯛の刺身を生卵、出汁醤油、胡麻、薬味と和えて熱々の白飯の上にのせて食べる海賊料理ルーツのスタイルです。道後温泉の高級旅館では両方のスタイルを食べ比べできるプランも人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "道後温泉へのアクセス方法は？松山空港やJR松山駅からの所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "空路の場合は松山空港から道後温泉直行のリムジンバスで約40分。鉄道の場合はJR松山駅から伊予鉄道の市内電車（路面電車）に乗り約25分で道後温泉駅に到着します。道後温泉駅から主要な旅館街や道後温泉本館、商店街「ハイカラ通り」はすべて徒歩数分〜10分圏内に集約されており、レンタカーなしでも非常に快適に観光が楽しめます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-ehime-dogo-onsen-taimeshi-heritage-stay#hotels",
         "itemListElement": [
@@ -220,7 +182,7 @@ export default function DogoWinterPage() {
               highlights: [
                 "全室源泉露天風呂付き＆松山城を一望するスカイラウンジの驚異の高評価4.94",
                 "大人のための完全プライベート空間＆記念日旅行に最適なデザイナーズ宿",
-                "愛媛の恵みを繊細に仕立てた現代和食会席＆最高級伊予牛ロースト"
+                "愛媛の恵みを繊細に仕立てた現代和食会席＆極上伊予牛ロースト"
               ]
             },
             {
@@ -269,6 +231,13 @@ export default function DogoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月道後温泉の冬情緒と瀬戸内美味】<br className="hidden sm:inline" />
             日本最古の名湯と極上真鯛鯛めし・伊予牛会席の名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             令和の全館営業再開で輝きを増した道後温泉本館。冬の澄んだ夜空に響く刻太鼓、3000年の美肌名湯に浸かり、最も脂が乗る瀬戸内真鯛の鯛めしと極上の伊予牛に舌鼓を打つ大人の贅沢旅へ。
           </p>
@@ -677,6 +646,16 @@ export default function DogoWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月道後温泉の冬情緒と瀬戸内美味】日本最古の名湯と極上真鯛鯛めし・伊予牛会席の名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-dogo-onsen-taimeshi-heritage-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ehime-dogo-onsen-taimeshi-heritage-stay" />
 </div>

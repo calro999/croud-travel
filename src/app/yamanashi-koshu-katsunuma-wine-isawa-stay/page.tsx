@@ -52,6 +52,13 @@ export default function Page() {
             <span>KOSHU WINE & ISAWA ONSEN GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「山梨・甲州勝沼＆笛吹・石和」勝沼ワイナリー巡り・桃源郷＆石和名湯美肌宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             盆地を囲むぶどう畑と南アルプス・富士山の山並み。明治初期から受け継がれる日本固有品種「甲州ワイン」の醸造所が30軒以上集まる聖地・勝沼。春には見渡す限りの桃の花が咲き誇る日本一の「桃源郷」笛吹。そして毎分何千リットルもの源泉が湧き出る名湯「石和温泉」。極上のマリアージュと美肌の湯に心洗われる、東京からわずか90分のリトリートステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「富士櫻温泉旅館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「富士櫻温泉旅館」へは、中央自動車道 一宮御坂ICより車で10分。最寄りの石和温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「富士櫻温泉旅館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「富士櫻温泉旅館」は『桜並木の川辺に佇む、癒しの温泉と贅沢な露天風呂を楽しむ至福のひととき。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「富士櫻温泉旅館」と「石和温泉 美と健康と癒しの宿 ホテル八田」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「富士櫻温泉旅館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「富士櫻温泉旅館」へは、中央自動車道 一宮御坂ICより車で10分。最寄りの石和温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「富士櫻温泉旅館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「富士櫻温泉旅館」は『桜並木の川辺に佇む、癒しの温泉と贅沢な露天風呂を楽しむ至福のひととき。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「富士櫻温泉旅館」と「石和温泉 美と健康と癒しの宿 ホテル八田」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -699,6 +706,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"山梨・勝沼＆石和温泉：ワイナリー巡り・桃源郷＆美肌湯宿 厳選ガイド"} url={"https://croud-travel.pages.dev/yamanashi-koshu-katsunuma-wine-isawa-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="yamanashi-koshu-katsunuma-wine-isawa-stay" />
 </div>

@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋＆常陸牛を堪能する冬の名宿5選',
+  title: '【冬の茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋',
   description: '11月から1月、茨城県北部の奥久慈大子町は凛冽な冷気に包まれ、日本三名瀑「袋田の滝」が純白の氷壁へと変貌を遂げる「氷瀑（ひょうばく）」のシー。',
   keywords: '袋田の滝 氷瀑, 袋田の滝 冬, 奥久慈軍鶏 鍋, 常陸牛 ステーキ, 袋田温泉 思い出浪漫館, 悠久の宿 滝美館, 大子温泉 やみぞ, 元祖しゃも弁当の宿 玉屋旅館, 四季の湯宿 梅屋山荘, 大子来人 ライトアップ, 常陸秋そば, 11月 12月 1月 茨城旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ibaraki-fukuroda-waterfall-ice-onsen-shamo-stay/"
   },
   openGraph: {
-    title: '【11・12・1月茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋＆常陸牛を堪能する冬の名宿5選',
+    title: '【冬の茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋',
     description: '11月から1月、茨城県北部の奥久慈大子町は凛冽な冷気に包まれ、日本三名瀑「袋田の滝」が純白の氷壁へと変貌を遂げる「氷瀑（ひょうばく）」のシー。',
     url: 'https://croud-travel.pages.dev/winter-ibaraki-fukuroda-waterfall-ice-onsen-shamo-stay/',
     siteName: '旅宿クラウド',
@@ -188,7 +188,7 @@ export default function IbarakiFukurodaIceWinterPage() {
               access: "常磐道那珂I.Cより約６０分　東北道矢板I.Cより約７０分　水郡線常陸大子駅より車で約５分　高速バスやみぞ前徒歩約１分",
               special: "袋田の滝まで車で約１５分。綺麗な客室と美味しい水が自慢の宿。温泉そして地元食材料理でおもてなし",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F142195%2F142195.html",
-              story: "清流久慈川の河畔に位置し、大子温泉の豊かな源泉を贅沢に引き込んだ公共の宿「大子温泉 やみぞ」。広々とした大浴場では、毎月替わりの果実湯（冬期はりんご湯など）が楽しめ、甘酸っぱい香りに包まれながら奥久慈の名湯を満喫できます。泉質はナトリウム・ナトリウム-硫酸塩・塩化物泉で、入浴後も体がぽかぽかと温まり冷え性に効果的。夕食には茨城県の最高級ブランド牛「常陸牛」のすき焼きや陶板焼き、奥久慈軍鶏の陶板焼きなど、地元の特産品をリーズナブルに味わえる宿泊プランが充実しています。清潔感あふれる近代的な設備と親しみやすいおもてなしで、家族旅行からシニア旅まで幅広い層に厚い支持を受けています。",
+              story: "清流久慈川の河畔に位置し、大子温泉の豊かな源泉を贅沢に引き込んだ公共の宿「大子温泉 やみぞ」。広々とした大浴場では、毎月替わりの果実湯（冬期はりんご湯など）が楽しめ、甘酸っぱい香りに包まれながら奥久慈の名湯を満喫できます。泉質はナトリウム・ナトリウム-硫酸塩・塩化物泉で、入浴後も体がぽかぽかと温まり冷え性に効果的。夕食には茨城県の極上ブランド牛「常陸牛」のすき焼きや陶板焼き、奥久慈軍鶏の陶板焼きなど、地元の特産品をリーズナブルに味わえる宿泊プランが充実しています。清潔感あふれる近代的な設備と親しみやすいおもてなしで、家族旅行からシニア旅まで幅広い層に厚い支持を受けています。",
               roomTip: "リバービュー和洋室。ゆったりとしたツインベッドと畳スペースを備え、冬の久慈川の流れを眺めながら快適に滞在できます。",
               gourmetTip: "「常陸牛陶板焼き会席」。美しいサシが入った常陸牛の赤身と脂のバランスが素晴らしく、特製タレとおろしポン酢でさっぱりといただけます。",
               highlights: [
@@ -284,6 +284,13 @@ export default function IbarakiFukurodaIceWinterPage() {
             11月・12月・1月 冬の茨城・日本三名瀑「袋田の滝」氷瀑＆極上奥久慈温泉特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月茨城」日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋＆常陸牛を堪能する冬の名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             四段の巨岩を流れ落ちる水流が、厳冬の冷気によって白銀の氷壁へと姿を変える奇蹟の絶景「氷瀑」。夜間には幻想的な光の祭典「大子来人〜ダイゴライト〜」が岩壁と観瀑トンネルを神秘的に照らします。散策の後は、とろりとした弱アルカリ性の美肌温泉に浸かり、芳醇な出汁が香る熱々の「奥久慈軍鶏鍋」と、とろける霜降り「常陸牛」の極上会席に舌鼓。都心から車で約2時間の山里で、五感が研ぎ澄まされる冬の旅をご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function IbarakiFukurodaIceWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋＆常陸牛を堪能する冬の名宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-fukuroda-waterfall-ice-onsen-shamo-stay/"} />
+        <ShareButtons title={"【冬の茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋"} url={"https://croud-travel.pages.dev/winter-ibaraki-fukuroda-waterfall-ice-onsen-shamo-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -675,7 +682,17 @@ export default function IbarakiFukurodaIceWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋＆常陸牛を堪能する冬の名宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-fukuroda-waterfall-ice-onsen-shamo-stay/"} />
+        <ShareButtons title={"【冬の茨城】日本三名瀑・袋田の滝の完全凍結「氷瀑」と奥久慈温泉郷・名物奥久慈軍鶏鍋"} url={"https://croud-travel.pages.dev/winter-ibaraki-fukuroda-waterfall-ice-onsen-shamo-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ibaraki-fukuroda-waterfall-ice-onsen-shamo-stay" />
 </div>

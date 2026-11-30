@@ -57,6 +57,13 @@ export default function WinterTravelSpecialPage() {
           </span>
         </div>
         <h1 className="text-2xl md:text-4xl font-black font-journal-serif leading-snug">全国の冬の絶景温泉＆冬の美食満喫特集</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-sky-100/95 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
           北陸・山陰の本場松葉ガニ・越前ガニ、下関の極上とらふぐ、しんしんと雪降る情緒ある雪見露天風呂、新年の福を招く有名神社・寺院の初詣旅、きらめく街の冬イルミネーションなど！
           目的や地方エリアで迷わずスムーズにお好みの個別特集記事へアクセスできます。

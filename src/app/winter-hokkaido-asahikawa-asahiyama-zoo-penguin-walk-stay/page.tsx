@@ -23,15 +23,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン＆天然温泉サウナを満喫する名宿5選',
-  description: '冬の北海道・旭川観光の完全攻略ガイド。積雪期限定の旭山動物園「ペンギンの散歩」の実施時間や見学のコツ。',
+  title: '【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン',
+  description: '冬の北海道・旭川観光の完全攻略ガイド。積雪期限定の旭山動物園「ペンギンの散歩」の実施時間や見学のコツ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '旭山動物園, ペンギンの散歩, 旭川観光, 美瑛 青い池 ライトアップ, 白ひげの滝, 旭川ラーメン, 旭川 ホテル 温泉, 冬 北海道 旅行, OMO7旭川, JRイン旭川',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-hokkaido-asahikawa-asahiyama-zoo-penguin-walk-stay/',
   },
   openGraph: {
-    title: '【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン＆天然温泉サウナを満喫する名宿5選',
-    description: '冬の北海道・旭川観光の完全攻略ガイド。積雪期限定の旭山動物園「ペンギンの散歩」の実施時間や見学のコツ。',
+    title: '【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン',
+    description: '冬の北海道・旭川観光の完全攻略ガイド。積雪期限定の旭山動物園「ペンギンの散歩」の実施時間や見学のコツ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-asahikawa-asahiyama-zoo-penguin-walk-stay/',
     siteName: 'トラベルマップ - 日本の観光名所＆ホテル厳選ガイド',
     locale: 'ja_JP',
@@ -120,7 +120,7 @@ export default function AsahikawaPenguinWinterPage() {
       a: '旭川駅前バスターミナル（6番のりば）から旭川電気軌道バス［旭山動物園線41・47番］が約30分間隔で運行しており、所要約40分で動物園正門に直着します。美瑛の青い池ライトアップへは、冬期運行される美瑛発着の「BIEI VIEW BUS（美遊バス・ライトアップコース）」の利用が最も安全です。真冬の旭川・美瑛エリアはブラックアイスバーンや地吹雪が頻発するため、雪道運転に不慣れな方のレンタカー利用は極めて危険です。公共交通機関や観光周遊バスの活用を強くおすすめします。'
     },
     {
-      q: '真冬の旭川観光で絶対に外せないご当地グルメは？',
+      q: '真冬の旭川観光で見逃せないご当地グルメは？',
       a: '氷点下の寒さの中で食べる熱々の「旭川醤油ラーメン」は外せません。豚骨と魚介（煮干し・鯵節）のダブルスープにラードの油膜が張られ、極寒でもスープが冷めないのが特徴です（「蜂屋」や「梅光軒」「あさひかわラーメン村」が有名）。また、新鮮な生ラムを七輪で香ばしく焼き上げる「成吉思汗（ジンギスカン）」や、塩ホルモン、若鶏の半身揚げ「新子焼き（しんこやき）」も旭川ならではの絶品ソウルフードです。'
     }
   ];
@@ -149,11 +149,6 @@ export default function AsahikawaPenguinWinterPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <div className="min-h-screen bg-slate-50 text-slate-800 antialiased">
         {/* パンくずリスト */}
         <nav className="max-w-6xl mx-auto px-4 sm:px-6 pt-4 pb-2 text-xs text-slate-500 flex items-center gap-1.5 overflow-x-auto">
@@ -174,6 +169,13 @@ export default function AsahikawaPenguinWinterPage() {
             </div>
             
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight sm:leading-snug mb-6">「旭川＆旭山動物園」冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン＆天然温泉サウナを満喫する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             
             <p className="text-base sm:text-lg text-slate-200 max-w-3xl leading-relaxed mb-8">
               白銀の雪原をヨチヨチと行進する愛らしいペンギンたちの姿。氷点下15度以下が創り出す美瑛「白金青い池」の幻想的なライティング。そして極寒に凍てついた身体を芯から蘇らせる、熱々の旭川醤油ラーメンと天然温泉サウナ。冬の道北だからこそ味わえる感動の体験と、厳選された拠点宿の滞在プランを徹底解説します。
@@ -196,7 +198,7 @@ export default function AsahikawaPenguinWinterPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン＆天然温泉サウナを満喫する名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-asahikawa-asahiyama-zoo-penguin-walk-stay/"} />
+        <ShareButtons title={"【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン"} url={"https://croud-travel.pages.dev/winter-hokkaido-asahikawa-asahiyama-zoo-penguin-walk-stay/"} />
       </div>
 
         {/* メインコンテンツ */}
@@ -831,7 +833,7 @@ export default function AsahikawaPenguinWinterPage() {
               </Link>
 
               <Link 
-                href="/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-onsen-stay/"
+                href="/winter-shizuoka-gotemba-tokinosumika-illumination-fuji-view-stay/"
                 className="bg-white/10 hover:bg-white/20 p-4 rounded-2xl border border-white/15 transition group flex flex-col justify-between"
               >
                 <div>
@@ -856,7 +858,7 @@ export default function AsahikawaPenguinWinterPage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン＆天然温泉サウナを満喫する名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-asahikawa-asahiyama-zoo-penguin-walk-stay/"} />
+        <ShareButtons title={"【旭川＆旭山動物園】冬のペンギンの散歩と美瑛青い池ライトアップ！旭川ラーメン"} url={"https://croud-travel.pages.dev/winter-hokkaido-asahikawa-asahiyama-zoo-penguin-walk-stay/"} />
       </div>
       </main>
       </div>

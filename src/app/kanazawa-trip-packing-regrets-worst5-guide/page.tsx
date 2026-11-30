@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/kanazawa-trip-packing-regrets-worst5-guide/" },
-  title: "金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋",
+  title: "金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物",
   description:
     "金沢観光のよくある落とし穴を全解説！21世紀美術館スイミングプールの事前予約逃し、主要名所・飲食店の月曜一斉定休日トラップ、近江町市場の早仕舞い、折りたたみ傘必須の気候対策と駅前温泉宿。",
   keywords: ["月曜定休トラップ", "知恵袋", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋",
+    title: "金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物",
     description: "金沢観光のよくある落とし穴を全解説！21世紀美術館スイミングプールの事前予約逃し、主要名所・飲食店の月曜一斉定休日トラップ、近江町市場の早仕舞い、折りたたみ傘必須の気候対策と駅前温泉宿。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋",
+    title: "金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物",
     description: "金沢観光のよくある落とし穴を全解説！21世紀美術館スイミングプールの事前予約逃し、主要名所・飲食店の月曜一斉定休日トラップ、近江町市場の早仕舞い、折りたたみ傘必須の気候対策と駅前温泉宿。",
   }
 };
@@ -168,7 +168,7 @@ export default function KanazawaTripPackingRegretsWorst5Page() {
     <main className="min-h-screen bg-[#fffdfa] text-stone-800 antialiased pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋エリアでは、「ホテルルートイン金沢駅前」（楽天評価★4.09・クチコミ1990件、所在地：石川県金沢市昭和町22-5）をはじめとする宿を拠点にし、最寄り駅（金沢）やアクセス条件（ＪＲ北陸本線・新幹線　金沢駅より徒歩５分／北陸自動車道　金沢西ＩＣより５．５ｋｍ）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ガーデンホテル金沢」は1名あたり¥3,000〜）や駐車場条件（有り　１６６台　１，０００円（税込み／泊）　先着順・高さ制限２．１M迄）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       {/* ヒーローヘッダー */}
       <header className="relative bg-gradient-to-b from-amber-950 via-stone-900 to-amber-900 text-white pt-16 pb-24 px-4 overflow-hidden">
@@ -178,6 +178,13 @@ export default function KanazawaTripPackingRegretsWorst5Page() {
             <span>🏮</span> Smart Travel Guide • 加賀百万石 金沢
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6">「金沢旅行で後悔したこと<span className="text-amber-400">ワースト5</span>」 <br /> 月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-amber-100 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto font-medium">
             風情あふれる城下町・金沢で観光客がハマりやすい『見落としがちな罠』。
             突然の通り雨、美術館の予約漏れ、月曜一斉定休日、市場の行列地獄を完全回避するための必勝ノウハウ。
@@ -185,7 +192,7 @@ export default function KanazawaTripPackingRegretsWorst5Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋"} url={"https://croud-travel.pages.dev/kanazawa-trip-packing-regrets-worst5-guide/"} />
+        <ShareButtons title={"金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物"} url={"https://croud-travel.pages.dev/kanazawa-trip-packing-regrets-worst5-guide/"} />
       </div>
 
       {/* 楽天トラベルクーポンプロモーション */}
@@ -406,7 +413,7 @@ export default function KanazawaTripPackingRegretsWorst5Page() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -474,7 +481,17 @@ export default function KanazawaTripPackingRegretsWorst5Page() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物＆知恵袋"} url={"https://croud-travel.pages.dev/kanazawa-trip-packing-regrets-worst5-guide/"} />
+        <ShareButtons title={"金沢旅行で後悔したことワースト5：月曜定休トラップ＆21美予約忘れ！海鮮丼行列を回避する持ち物"} url={"https://croud-travel.pages.dev/kanazawa-trip-packing-regrets-worst5-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kanazawa-trip-packing-regrets-worst5-guide" />
 </div>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老舗宿5選',
-  description: '日本三古湯・三名泉の筆頭として豊臣秀吉もこよなく愛した兵庫・有馬温泉。11月の瑞宝寺公園の紅葉の余韻から。',
+  title: '【冬の有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老',
+  description: '日本三古湯・三名泉の筆頭として豊臣秀吉もこよなく愛した兵庫・有馬温泉。11月の瑞宝寺公園の紅葉の余韻から。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '有馬温泉 宿泊 11月 12月, 有馬温泉 金泉 銀泉, 有馬温泉 神戸牛 旅館, 兵衛向陽閣 有馬グランドホテル, 有馬温泉 おすすめ 宿, 六甲山 夜景 有馬温泉, 有馬温泉 冬 モデルコース',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老舗宿5選',
-    description: '日本三古湯・三名泉の筆頭として豊臣秀吉もこよなく愛した兵庫・有馬温泉。11月の瑞宝寺公園の紅葉の余韻から。',
+    title: '【冬の有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老',
+    description: '日本三古湯・三名泉の筆頭として豊臣秀吉もこよなく愛した兵庫・有馬温泉。11月の瑞宝寺公園の紅葉の余韻から。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/8636/8636.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老舗宿5選",
+        alt: "【冬の有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function ArimaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay#article",
-        "headline": "【11・12月有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老舗宿5選",
+        "headline": "【冬の有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老",
         "description": "日本三古湯・三名泉の筆頭として豊臣秀吉もこよなく愛した兵庫・有馬温泉。11月の瑞宝寺公園の紅葉の余韻から、12月の六甲山から望む澄み切った1000万ドルの冬夜景。海水の約2倍の塩分と鉄分を含み冬でも湯冷め知らずの赤茶色の名湯「金泉」と、世界最高峰「神戸牛」の贅沢なすき焼き・ステーキ会席を堪能する極上冬宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8636/8636.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -68,46 +68,8 @@ export default function ArimaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "有馬温泉の「金泉」と「銀泉」の泉質や効能の違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "有馬温泉には世界的に珍しい2つの特異な源泉があります。『金泉（きんせん）』は含鉄ナトリウム塩化物強塩高温泉で、湧出時は無色透明ですが空気に触れて鉄分が酸化し濃い赤茶色に変化します。海水の1.5〜2倍という極めて高い塩分を含み、皮膚に付着した塩分が放熱を防ぐため、抜群の保温・保湿効果があり冬の冷え性に最適です。一方、『銀泉（ぎんせん）』は無色透明の炭酸水素塩泉および放射能泉（ラドン泉）で、毛細血管を拡張させて血流を促し、高血圧や関節痛の改善、美肌効果が期待できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "有馬温泉の11月・12月の気候と六甲山からの夜景の見え方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "有馬温泉は六甲山の北麓（標高約350〜400m）に位置するため、神戸市街地や大阪市内よりも気温が3〜5度低くなります。11月は朝晩の冷え込みが強く（5度前後）、12月に入ると朝晩は氷点下に近付きます。冬の六甲山頂（ロープウェーでアクセス可能）は空気が極限まで澄み渡るため、大阪湾から神戸港、紀伊半島まで見渡す『1000万ドルの冬夜景』が一年で最も鮮やかで美しく輝きます。厚手のダウンコートや手袋・マフラーを必ず着用してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "大阪や神戸・京都からのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大阪駅（梅田・阪急三番街）からは直行の高速バス（阪急バス・西日本JRバス）で乗り換えなし約55分。神戸三宮駅からは直行バスで約30分、または神戸市営地下鉄・神戸電鉄を乗り継いで約35分です。京都駅八条口からも直行高速バスで約75分と、関西主要都市からのアクセスは極めて快適です。お車の場合は阪神高速7号北神戸線『有馬口IC』から約5分です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "有馬温泉で味わうべき最高峰グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "何と言っても世界に名だたる兵庫の誇り『神戸牛（但馬牛）』です。きめ細やかなサシが入った最高ランクの神戸牛をすき焼き、しゃぶしゃぶ、陶板ステーキで味わう会席は格別です。また、ピリリとした清涼感が特徴の伝統の『有馬山椒』を使った料理や、炭酸泉の恵みから生まれたパリッと香ばしい『炭酸煎餅』、手作りの『有馬麦酒（地ビール）』もお土産・食べ歩きの定番です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function ArimaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月有馬温泉の金泉銀泉と六甲山夜景】<br className="hidden sm:inline" />
             日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老舗宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             神代より湧き出ずる日本最古の名湯。秀吉も傷と疲れを癒やした濃密な赤茶色の「金泉」は冬でも湯冷め知らず。澄み切った六甲山の1000万ドルの夜景と、霜降り美しき神戸牛の極上会席に酔いしれる週末の贅沢旅へ。
           </p>
@@ -279,7 +248,7 @@ export default function ArimaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老舗宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay/"} />
+        <ShareButtons title={"【冬の有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老"} url={"https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -662,7 +631,17 @@ export default function ArimaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老舗宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay/"} />
+        <ShareButtons title={"【冬の有馬温泉の金泉銀泉と六甲山夜景】日本最古の名湯で芯から温まる冬・最高峰神戸牛会席を味わう老"} url={"https://croud-travel.pages.dev/winter-hyogo-arima-onsen-kinsen-kobe-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-arima-onsen-kinsen-kobe-beef-stay" />
 </div>

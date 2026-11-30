@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣！冬限定「赤目四十八滝」氷瀑トレッキング・幻の最高峰「伊賀牛すき焼き」＆赤目温泉厳選名宿5選',
-  description: '忍者の里として世界に知られる三重県伊賀・名張。11〜1月は盆地特有の厳しい冷え込みがもたらす白銀の冬景色が広がります。',
+  title: '【冬の三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣',
+  description: '忍者の里として世界に知られる三重県伊賀・名張。11〜1月は盆地特有の厳しい冷え込みがもたらす白銀の冬景色が広がります。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '伊賀上野城 冬 雪景色, 上野天神宮 初詣, 赤目四十八滝 氷瀑, 伊賀牛 すき焼き, 赤目温泉 対泉閣, 山水園 赤目, 伊賀 忍者 冬 旅行, 三重 冬 観光',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-mie-iga-ueno-castle-akame-48waterfalls-hyobaku-igagyu-stay/'
   },
   openGraph: {
-    title: '【11・12・1月三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣！冬限定「赤目四十八滝」氷瀑トレッキング・幻の最高峰「伊賀牛すき焼き」＆赤目温泉厳選名宿5選',
-    description: '忍者の里として世界に知られる三重県伊賀・名張。11〜1月は盆地特有の厳しい冷え込みがもたらす白銀の冬景色が広がります。',
+    title: '【冬の三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣',
+    description: '忍者の里として世界に知られる三重県伊賀・名張。11〜1月は盆地特有の厳しい冷え込みがもたらす白銀の冬景色が広がります。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-mie-iga-ueno-castle-akame-48waterfalls-hyobaku-igagyu-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function MieIgaWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣！冬限定「赤目四十八滝」氷瀑トレッキング・幻の最高峰「伊賀牛すき焼き」＆赤目温泉厳選名宿5選",
+    "headline": "【冬の三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣",
     "description": "忍者の里として世界に知られる三重県伊賀・名張。11〜1月は盆地特有の厳しい冷え込みがもたらす白銀の冬景色が広がります。築城の名手・藤堂高虎が築いた高さ約30mの日本一の高石垣を誇る「伊賀上野城」の雪景色、学問の神・菅原道真公を祀る「上野天神宮」の新春初詣。名勝「赤目四十八滝」では冷気で凍りついた神秘の氷瀑が出現し、伊賀盆地の清らかな風土が育む幻の黒毛和牛「伊賀牛」のとろけるすき焼きを堪能。歴史情緒と極上の名湯「赤目温泉」を巡る冬の特選名宿5選。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/7155/7155.jpg",
     "datePublished": "2026-10-25T09:00:00+09:00",
@@ -87,53 +87,7 @@ export default function MieIgaWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "冬（11・12・1月）の赤目四十八滝で「氷瀑」が見られる時期や気象条件は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "赤目四十八滝で氷瀑が観測されるのは、主に厳冬期である1月中旬〜2月上旬にかけてです。強い寒波が流入し、朝の最低気温が氷点下4度〜5度以下まで下がる日が数日続くと、不動滝や千手滝、布曳滝などの岩肌に飛沫が凍りつき、巨大な氷柱や氷の彫刻のような神秘的な氷瀑が姿を現します。散策路は石段や岩場が多く、凍結して滑りやすいため、防寒着に加えスノーブーツや軽アイゼンの携行が推奨されます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "伊賀上野城の日本屈指の高石垣の特徴と、冬の雪景色を見るポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "伊賀上野城の高石垣は、築城の名手として名高い藤堂高虎公によって慶長16年（1611年）に築かれたもので、高さ約30mを誇り大阪城と並び日本一の高さを競います。美しい曲線を描く「扇の勾配」が見事で、黒澤明監督の映画『影武者』のロケ地にもなりました。冬（12〜1月）に雪が降ると、白い雪と黒々とした巨石のコントラストが際立ち、天守閣の白壁とともに水墨画のように重厚で幽玄な景観を描き出します。上野公園本丸広場から見下ろす堀の雪景色は必見です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "伊賀上野総鎮守「上野天神宮」の新春初詣の見どころとご利益は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "上野天神宮（菅原神社）は、学問の神様として崇められる菅原道真公を主祭神とし、古くから伊賀上野城下の総鎮守として篤い信仰を集めています。国の重要無形民俗文化財に指定されている「上野天神祭（ダンジリ行事）」で全国的に有名です。新春初詣では、学業成就・合格祈願をはじめ、厄除開運や商売繁盛を願う参拝者で賑わいます。拝殿には美しい彫刻が施されており、新年の厳かな祈りを捧げるのにふさわしい城下町の古社です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "三重の隠れた名牛「伊賀牛」とは？松阪牛との違いと冬の美味しい食べ方は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "伊賀牛は、伊賀盆地の清らかな水と朝晩の寒暖差が大きい気候風土の中で、丹精込めて育てられる黒毛和牛です。肉質はきめ細やかで柔らかく、融点の低い上質な脂と赤身本来の深い芳醇な旨味が特徴。生産頭数の約8割が伊賀地域内で消費されるため全国的な流通量が極めて少なく、「幻の牛肉」と称されています。冬は特製の割り下で煮込む「伊賀牛すき焼き」が最高峰の味わい。上質な脂が野菜に染み渡り、口の中でとろけるような至福の食感を堪能できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の伊賀・名張エリアへのアクセスと、盆地特有の積雪・道路事情は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "大阪や名古屋方面からは、名阪国道（無料の自動車専用道路）を利用して上野ICや伊賀一之宮ICから約1時間半〜2時間でアクセスできます。鉄道の場合は近鉄大阪線（名張駅・赤目口駅）やJR関西本線・伊賀鉄道が便利です。伊賀盆地は冬の朝晩の冷え込みが極めて厳しく、積雪は年に数回程度ですが、路面凍結（特に名阪国道の山添IC〜上野IC間や赤目渓谷への山道）が頻発します。12月〜2月の自動車利用時は必ずスタッドレスタイヤを装着してください。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function MieIgaWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-emerald-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -293,6 +242,13 @@ export default function MieIgaWinterFeaturePage() {
               11月・12月・1月冬の三重・伊賀名張探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「三重・伊賀上野＆赤目四十八滝」<br className="hidden sm:inline" /> 忍者の里「伊賀上野城」白銀の高石垣と上野天神宮新春初詣！<br /> 神秘の「赤目四十八滝」氷瀑と幻の極上伊賀牛すき焼き名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-stone-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               伊賀盆地の澄み切った冷気の中に浮かぶ白銀の城下町・伊賀上野。藤堂高虎公が築いた高さ約30mの日本屈指の高石垣と木造天守の雪景色。菅原道真公を祀る「上野天神宮」の新春初詣。修験道の聖地「赤目四十八滝」で冬の冷気が創り出すクリスタルの氷瀑トレッキング。流通量が少なく幻と称される「伊賀牛」のとろけるすき焼きに舌鼓を打ち、美肌の名湯「赤目温泉」で心身を解きほぐす冬の特選旅へご案内します。
             </p>
@@ -310,7 +266,7 @@ export default function MieIgaWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣！冬限定「赤目四十八滝」氷瀑トレッキング・幻の最高峰「伊賀牛すき焼き」＆赤目温泉厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-iga-ueno-castle-akame-48waterfalls-hyobaku-igagyu-stay/"} />
+        <ShareButtons title={"【冬の三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣"} url={"https://croud-travel.pages.dev/winter-mie-iga-ueno-castle-akame-48waterfalls-hyobaku-igagyu-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -597,7 +553,7 @@ export default function MieIgaWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣！冬限定「赤目四十八滝」氷瀑トレッキング・幻の最高峰「伊賀牛すき焼き」＆赤目温泉厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-iga-ueno-castle-akame-48waterfalls-hyobaku-igagyu-stay/"} />
+        <ShareButtons title={"【冬の三重】忍者の里「伊賀上野城」白銀の高石垣と芭蕉翁生家・菅原道真公祀る「上野天神宮」新春初詣"} url={"https://croud-travel.pages.dev/winter-mie-iga-ueno-castle-akame-48waterfalls-hyobaku-igagyu-stay/"} />
       </div>
       </main>
       </article>

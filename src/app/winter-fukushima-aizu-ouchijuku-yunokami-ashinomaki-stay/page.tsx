@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂・会津馬刺し名宿5選',
+  title: '【冬の福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂',
   description: '11月下旬から1月、会津盆地に雪が降り積もると、江戸時代の面影を今に留める国の重要伝統的建造物群保存地区「大内宿（おおうちじゅく）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '大内宿 冬 雪景色, 大内宿 一本ねぎそば, 湯野上温泉 茅葺き駅舎, 芦ノ牧温泉 雪見露天, 大川荘 芦ノ牧, 丸峰観光ホテル, 藤龍館 湯野上温泉, 会津馬刺し, 会津牛, 11月 12月 1月 福島旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukushima-aizu-ouchijuku-yunokami-ashinomaki-stay/"
   },
   openGraph: {
-    title: '【11・12・1月福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂・会津馬刺し名宿5選',
+    title: '【冬の福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂',
     description: '11月下旬から1月、会津盆地に雪が降り積もると、江戸時代の面影を今に留める国の重要伝統的建造物群保存地区「大内宿（おおうちじゅく）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-fukushima-aizu-ouchijuku-yunokami-ashinomaki-stay/',
     siteName: '旅宿クラウド',
@@ -285,6 +285,13 @@ export default function FukushimaAizuOuchijukuWinterPage() {
             11月・12月・1月 冬の会津・白銀の茅葺き大内宿＆阿賀川渓谷雪見露天風呂特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月福島」白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂・会津馬刺し名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             江戸時代の街道情緒を今に伝える国の重伝建「大内宿」。11月下旬から1月、厚い茅葺き屋根に純白の雪が降り積もると、宿場町は息を呑む白銀の日本昔話の世界へと変わります。太い一本の生ネギを箸にして豪快に手繰る名物「高遠そば（ねぎそば）」、茅葺き屋根の囲炉裏が温かい「湯野上温泉駅」。そして阿賀川の断崖絶壁に棚田状にせり出す芦ノ牧温泉のダイナミックな雪見露天風呂。極上の会津牛や新鮮な会津馬刺し、全国金賞の銘酒に酔いしれる冬の郷愁旅へ。
           </p>
@@ -296,7 +303,7 @@ export default function FukushimaAizuOuchijukuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂・会津馬刺し名宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-aizu-ouchijuku-yunokami-ashinomaki-stay/"} />
+        <ShareButtons title={"【冬の福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂"} url={"https://croud-travel.pages.dev/winter-fukushima-aizu-ouchijuku-yunokami-ashinomaki-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -617,7 +624,7 @@ export default function FukushimaAizuOuchijukuWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/" 
+              href="/posts/176762/" 
               className="p-4 rounded-2xl bg-white border border-stone-200 hover:border-orange-400 hover:shadow-xs transition-all group block"
             >
               <span className="text-orange-900 font-bold text-xs block mb-1">福島・磐梯熱海</span>
@@ -627,7 +634,7 @@ export default function FukushimaAizuOuchijukuWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/" 
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/" 
               className="p-4 rounded-2xl bg-white border border-stone-200 hover:border-orange-400 hover:shadow-xs transition-all group block"
             >
               <span className="text-orange-900 font-bold text-xs block mb-1">山形・銀山温泉</span>
@@ -667,7 +674,17 @@ export default function FukushimaAizuOuchijukuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂・会津馬刺し名宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-aizu-ouchijuku-yunokami-ashinomaki-stay/"} />
+        <ShareButtons title={"【冬の福島】白銀の茅葺き宿場町・大内宿の雪景色と名物「一本ねぎそば」＆阿賀川渓谷雪見露天風呂"} url={"https://croud-travel.pages.dev/winter-fukushima-aizu-ouchijuku-yunokami-ashinomaki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukushima-aizu-ouchijuku-yunokami-ashinomaki-stay" />
 </div>

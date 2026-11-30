@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」！冬の激流が育む「明石だこ・明石鯛」本場明石焼き＆加古川かつめし・播州牛厳選名宿5選',
-  description: '世界最大級の吊橋・明石海峡大橋を間近に仰ぐ兵庫県明石・加古川・播磨灘エリア。11〜1月は澄み渡る冬晴れの下。',
+  title: '【冬の兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」',
+  description: '世界最大級の吊橋・明石海峡大橋を間近に仰ぐ兵庫県明石・加古川・播磨灘エリア。11〜1月は澄み渡る冬晴れの下。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '柿本神社 初詣, 明石 魚の棚商店街, 本場 明石焼き 玉子焼, 明石海峡大橋 冬 ライトアップ, 加古川 かつめし, ホテルキャッスルプラザ 明石, シーサイドホテル舞子ビラ神戸, グリーンヒルホテル明石, 兵庫 冬 観光',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-hyogo-akashi-uonotana-kakimoto-shrine-hatsumode-akashiyaki-stay/'
   },
   openGraph: {
-    title: '【11・12・1月兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」！冬の激流が育む「明石だこ・明石鯛」本場明石焼き＆加古川かつめし・播州牛厳選名宿5選',
-    description: '世界最大級の吊橋・明石海峡大橋を間近に仰ぐ兵庫県明石・加古川・播磨灘エリア。11〜1月は澄み渡る冬晴れの下。',
+    title: '【冬の兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」',
+    description: '世界最大級の吊橋・明石海峡大橋を間近に仰ぐ兵庫県明石・加古川・播磨灘エリア。11〜1月は澄み渡る冬晴れの下。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-akashi-uonotana-kakimoto-shrine-hatsumode-akashiyaki-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function HyogoAkashiWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」！冬の激流が育む「明石だこ・明石鯛」本場明石焼き＆加古川かつめし・播州牛厳選名宿5選",
+    "headline": "【冬の兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」",
     "description": "世界最大級の吊橋・明石海峡大橋を間近に仰ぐ兵庫県明石・加古川・播磨灘エリア。11〜1月は澄み渡る冬晴れの下、歌聖・柿本人麻呂公を祀る人麿山「柿本神社」で迎える厳かな新春初詣。明石の台所「魚の棚商店街」では年末年始の活気が最高潮に達し、荒波が育む極上の「明石だこ」「明石鯛」や出汁で味わう熱々の本場「明石焼き（玉子焼）」を満喫。播州名物「加古川かつめし」や播州牛を味わい、海峡の夜景に抱かれる厳選名宿5選。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8914/8914.jpg",
     "datePublished": "2026-10-25T09:00:00+09:00",
@@ -87,53 +87,7 @@ export default function HyogoAkashiWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "人麿山「柿本神社」の由緒と、新春初詣で授かるご利益は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "柿本神社は、万葉集を代表する歌聖・柿本人麻呂公を主祭神として仁和3年（887年）に創建された古社です。人麻呂公が明石の浦を詠んだ名歌「天離る 鄙の長道ゆ 恋ひ来れば 明石の門より 大和島見ゆ」にちなみ、明石海峡を一望する小高い丘（人麿山）に鎮座しています。文学・学問の神様としてはもちろん、「人麻呂＝人生円満」「火止まる（火除け）」「安産祈願」のご利益で知られ、新春には多くの参拝者が開運や厄除け、合格祈願に訪れます。隣接する明石市立天文科学館の日本標準時子午線（東経135度）の塔も名所です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "明石の台所「魚の棚（うおのたな）商店街」の年末年始の営業とおすすめグルメは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "魚の棚商店街は約400年の歴史を持つアーケード商店街で、約350mの通りに約100軒の鮮魚店や加工品店がひしめき合います。12月末の歳末大売り出し期は、新年の祝い鯛（炭火焼き鯛）、明石だこ、塩かずのこ、棒鱈などを買い求める客で熱気にあふれます。観光客に人気なのは、熱々をその場で食べる「明石焼き（玉子焼）」、タコの天ぷら、できたての練り物（ちくわやひら天）の食べ歩きです。年始は店舗により初売り日が異なりますが、明石焼き店は正月三が日も営業している店舗が多くあります。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "本場「明石焼き（玉子焼）」と一般的なたこ焼きの違い、美味しい食べ方は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "地元で「玉子焼」と呼ばれる明石焼きは、たこ焼きのルーツとされる伝統食です。生地にたっぷりの鶏卵と小麦粉、そして「じん粉（小麦粉のデンプン）」を使用するため、焼き上がりは驚くほどふわふわでとろける食感に仕上がります。中には明石海峡の激流で育った歯ごたえ抜群の真蛸が入っています。最大の特徴は、ソースではなく「温かい鰹と昆布の一番出汁」に浸して食べること。出汁の旨味と卵の優しい甘みが口いっぱいに広がり、冬の冷えた身体に染み渡る極上の味わいです。卓上のソースを塗ってから出汁に浸す「神戸風」の食べ方も人気です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "播州名物「加古川かつめし」の定義と、冬に味わうべき魅力は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "加古川かつめしは、戦後間もない昭和20年代に加古川の喫茶店で考案されたご当地グルメです。平皿に盛った白ご飯の上に、揚げたてのビーフカツ（牛カツ）をのせ、各店秘伝の濃厚なデミグラスソース系タレをたっぷりとかけ、茹でキャベツを添えてお箸で食べるのが正式なスタイルです。冬は熱々のデミグラスソースとサクサクの牛カツのコクが身体を温めてくれます。加古川市内にはかつめしを提供する店舗が100軒以上あり、ソースの酸味や甘み、カツの厚さなど各店の個性を食べ比べるのが醍醐味です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の明石海峡大橋のライトアップ時間と、最も美しく見えるビューポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "明石海峡大橋は日没から23時（休日は24時）まで毎正時に虹色に輝くレインボーイルミネーションなど多彩な演出でライトアップされます。冬（11〜1月）は空気が乾燥して澄み渡るため、光の乱反射が少なく、ワイヤーの光の軌跡が最もクリアに浮かび上がります。おすすめの鑑賞スポットは、舞子公園（プロムナード）、シーサイドホテル舞子ビラの海側客室やテラス、そして明石市役所裏の大蔵海岸です。大蔵海岸からは対岸の淡路島の夜景と海峡を渡る大橋の全景をパノラマで一望できます。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function HyogoAkashiWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-blue-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -293,6 +242,13 @@ export default function HyogoAkashiWinterFeaturePage() {
               11月・12月・1月冬の播磨灘・明石海峡探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「兵庫・明石＆加古川」<br className="hidden sm:inline" /> 明石海峡大橋を望む人麿山「柿本神社」新春初詣と魚の棚商店街！<br /> 熱々の本場「明石焼き」・加古川かつめし＆播磨灘の厳選名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-stone-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               世界最大級の吊橋・明石海峡大橋が澄んだ冬空に輝く兵庫の港町・明石。歌聖・柿本人麻呂公を祀る人麿山「柿本神社」で迎える厳かな新春初詣。400年の歴史を持つ明石の台所「魚の棚商店街」に満ちる歳末・新春の活気。激流が生んだ歯ごたえ抜群の明石だこと、黄金出汁に浸して味わう熱々の本場「明石焼き（玉子焼）」。播州名物「加古川かつめし」に舌鼓を打ち、海峡の夜景に包まれる特選の冬旅をご案内します。
             </p>
@@ -310,7 +266,7 @@ export default function HyogoAkashiWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」！冬の激流が育む「明石だこ・明石鯛」本場明石焼き＆加古川かつめし・播州牛厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-akashi-uonotana-kakimoto-shrine-hatsumode-akashiyaki-stay/"} />
+        <ShareButtons title={"【冬の兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」"} url={"https://croud-travel.pages.dev/winter-hyogo-akashi-uonotana-kakimoto-shrine-hatsumode-akashiyaki-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -346,7 +302,7 @@ export default function HyogoAkashiWinterFeaturePage() {
                 明石駅から南へ歩いてわずか3分、江戸時代初期に宮本武蔵が町割りを行ったと伝えられる城下町の名残を留めるのが「魚の棚（うおのたな）商店街」です。地元では「うおんたな」の愛称で親しまれ、全長約350mのアーケードには鮮魚店、乾物店、練り物屋、明石焼き店など約100店舗がずらりと並びます。11月から1月にかけては、冬の味覚である明石鯛、寒平目、ナマコなどが店頭に並び、年末には新年の祝い鯛や塩数の子を求める大勢の買い物客で威勢の良い掛け声が響き渡ります。
               </p>
               <p>
-                この魚の棚で絶対に外せないのが、地元で「玉子焼」と呼ばれる本場の「明石焼き」です。たこ焼きの元祖とも言われるこの料理は、たっぷりの卵と出汁、そして小麦粉に「じん粉（浮き粉）」をブレンドした特製生地を銅鍋で丸くふんわりと焼き上げます。箸で持ち上げると崩れそうなほど柔らかい生地の中には、激しい潮流を泳ぎ抜いた大ぶりの明石だこが包まれています。
+                この魚の棚で見逃せないのが、地元で「玉子焼」と呼ばれる本場の「明石焼き」です。たこ焼きの元祖とも言われるこの料理は、たっぷりの卵と出汁、そして小麦粉に「じん粉（浮き粉）」をブレンドした特製生地を銅鍋で丸くふんわりと焼き上げます。箸で持ち上げると崩れそうなほど柔らかい生地の中には、激しい潮流を泳ぎ抜いた大ぶりの明石だこが包まれています。
               </p>
               <p>
                 赤い傾斜のついた板に載せられて供される明石焼きを、温かい鰹昆布の一番出汁に浸して口に運べば、とろけるような玉子の優しい風味と蛸の力強い弾力が広がり、身体の芯から温まります。三つ葉やネギを薬味に添え、何個でも食べ進められる上品な後味は、冬の明石散策における最高の味覚体験です。
@@ -597,7 +553,7 @@ export default function HyogoAkashiWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」！冬の激流が育む「明石だこ・明石鯛」本場明石焼き＆加古川かつめし・播州牛厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-akashi-uonotana-kakimoto-shrine-hatsumode-akashiyaki-stay/"} />
+        <ShareButtons title={"【冬の兵庫】明石海峡大橋を望む人麿山「柿本神社」新春初詣と歳末・新春活気溢れる「魚の棚商店街」"} url={"https://croud-travel.pages.dev/winter-hyogo-akashi-uonotana-kakimoto-shrine-hatsumode-akashiyaki-stay/"} />
       </div>
       </main>
       </article>

@@ -4,12 +4,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: "箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室！大人の隠れ家名旅館厳選ガイド",
-  description: '日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う最高級宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。',
+  title: "箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室",
+  description: '日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う極上宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。',
   keywords: '箱根強羅温泉 ふるさと納税,箱根 露天風呂付き客室 ふるさと納税,白檀 箱根 ふるさと納税,雪月花 強羅 クーポン,箱根町 ふるさと納税 宿泊',
   openGraph: {
-    title: "箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室！大人の隠れ家名旅館厳選ガイド",
-    description: '日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う最高級宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。',
+    title: "箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室",
+    description: '日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う極上宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-hakone-gora-onsen-art-luxury-stay/',
   },
@@ -24,7 +24,7 @@ export default function FurusatoTaxArticle() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【箱根強羅温泉×ふるさと納税】美肌のにごり湯＆全室露天風呂付き客室！大人の隠れ家名旅館完全ガイド｜箱根強羅白檀・季の湯雪月花・桐谷箱根荘",
-    "description": "日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う最高級宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。",
+    "description": "日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う極上宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。",
     "url": "https://croud-travel.pages.dev/furusato-tax-hakone-gora-onsen-art-luxury-stay/",
     "publisher": {
       "@type": "Organization",
@@ -45,7 +45,7 @@ export default function FurusatoTaxArticle() {
     <main className="min-h-screen bg-stone-50 text-stone-900 leading-relaxed font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「箱根強羅 白檀」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「箱根強羅 白檀」へは、箱根登山鉄道 小涌谷駅よりご送迎承ります（車で約5分：事前にご連絡ください） 箱根バス「緑の村入り口」下車 徒歩2分。最寄りの小涌谷駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「箱根強羅 白檀」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「箱根強羅 白檀」は『全室設置の源泉掛け流し露天と旬を彩る至極の懐石料理 雄大な箱根連山を眺めながら最上のひとと。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「箱根強羅 白檀」と「季の湯 雪月花」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「箱根強羅 白檀」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「箱根強羅 白檀」へは、箱根登山鉄道 小涌谷駅よりご送迎承ります（車で約5分：事前にご連絡ください） 箱根バス「緑の村入り口」下車 徒歩2分。最寄りの小涌谷駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「箱根強羅 白檀」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「箱根強羅 白檀」は『全室設置の源泉掛け流し露天と旬を彩る至極の懐石料理 雄大な箱根連山を眺めながら最上のひとときをどうぞ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「箱根強羅 白檀」と「季の湯 雪月花」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -57,9 +57,16 @@ export default function FurusatoTaxArticle() {
             <span>•</span>
             <span>自治体公認 宿泊割引</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室！大人の隠れ家名旅館厳選ガイド｜箱根強羅白檀・季の湯雪月花・桐谷箱根荘</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室｜箱根強羅白檀・季の湯雪月花・桐谷箱根荘</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base max-w-2xl mx-auto pt-2 leading-relaxed">
-            日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う最高級宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。
+            日本一の温泉リゾート・箱根の中でも屈指の高級別荘地「強羅温泉」を楽天ふるさと納税でお得に満喫！自然林に包まれ白檀の香りが漂う極上宿「白檀」、強羅駅前で全室檜露天風呂を備えた人気宿「季の湯 雪月花」、大涌谷引湯の源泉掛け流しにごり湯を誇る老舗「桐谷 箱根荘」を徹底比較。箱根町クーポン活用術を網羅。
           </p>
           <div className="pt-4 flex flex-wrap items-center justify-center gap-4 text-xs text-stone-400">
             <span>対象自治体: <strong className="text-amber-300">神奈川県箱根町</strong></span>
@@ -80,7 +87,7 @@ export default function FurusatoTaxArticle() {
         </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室！大人の隠れ家名旅館厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-hakone-gora-onsen-art-luxury-stay/"} />
+        <ShareButtons title={"箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室"} url={"https://croud-travel.pages.dev/furusato-tax-hakone-gora-onsen-art-luxury-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-12">
@@ -91,7 +98,7 @@ export default function FurusatoTaxArticle() {
             明治以降、政財界人や文人墨客の避暑地・別荘地として拓かれた箱根屈指のハイグレード温泉地・強羅温泉。大涌谷から引き湯された乳白色の濃厚な酸性硫酸塩泉や、自家源泉の滑らかな美肌湯など、多彩な泉質を誇ります。急勾配を登る箱根登山鉄道やケーブルカー、四季の草花が彩る強羅公園、彫刻の森美術館やポーラ美術館などの世界的な美術館が点在し、温泉と文化芸術が美しく調和するプレミアムな滞在が叶います。
           </p>
           <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
-            特に強羅エリアの宿は、プライベート感を極めた「客室温泉露天風呂付き」のハイクラス旅館が多く、喧騒を離れて静寂に浸りたい大人旅や記念日旅行の舞台として絶大な人気を誇ります。夕食には相模湾の新鮮魚介や足柄牛、厳選素材を繊細に仕上げた極上懐石料理。神奈川県箱根町へのふるさと納税を利用すれば、30%相当のトラベルクーポンにより通常1泊十数万円クラスの憧れの最高級旅館へ驚くほどお得に滞在できます。
+            特に強羅エリアの宿は、プライベート感を極めた「客室温泉露天風呂付き」のハイクラス旅館が多く、喧騒を離れて静寂に浸りたい大人旅や記念日旅行の舞台として絶大な人気を誇ります。夕食には相模湾の新鮮魚介や足柄牛、厳選素材を繊細に仕上げた極上懐石料理。神奈川県箱根町へのふるさと納税を利用すれば、30%相当のトラベルクーポンにより通常1泊十数万円クラスの憧れの極上旅館へ驚くほどお得に滞在できます。
           </p>
           <div className="bg-amber-50 rounded-2xl p-4 sm:p-5 border border-amber-200/80 text-amber-950 text-xs sm:text-sm space-y-2">
             <h3 className="font-bold text-amber-900 flex items-center gap-2">この記事でわかること</h3>
@@ -215,7 +222,7 @@ export default function FurusatoTaxArticle() {
             </div>
           
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -523,7 +530,7 @@ export default function FurusatoTaxArticle() {
               </Link>
             </li>
             <li>
-              <Link href="/furusato-tax-kurokawa-onsen-nyuto-tegata-stay/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
+              <Link href="/posts/kurokawa-famous-things-gourmet-hotels-guide/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
                 <span>▸</span> 黒川温泉 入湯手形露天めぐり＆あか牛美食ステイ特集
               </Link>
             </li>
@@ -621,7 +628,17 @@ export default function FurusatoTaxArticle() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室！大人の隠れ家名旅館厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-hakone-gora-onsen-art-luxury-stay/"} />
+        <ShareButtons title={"箱根強羅温泉をふるさと納税でお得に旅する！美肌のにごり湯＆全室露天風呂付き客室"} url={"https://croud-travel.pages.dev/furusato-tax-hakone-gora-onsen-art-luxury-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 箱根強羅温泉をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-hakone-gora-onsen-art-luxury-stay" />
 </div>

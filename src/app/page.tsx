@@ -29,7 +29,7 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 
 export const metadata: Metadata = {
   title: {
-    absolute: "日本全国・旅宿クラウド【2026-2027冬春最新】全国3,000軒超の温泉宿・雪見露天・紅葉＆花見ホテル比較",
+    absolute: "日本全国・旅宿クラウド【最新】3000軒超の温泉宿・雪見露天・紅葉",
   },
   description:
     "全国47都道府県・3,000軒超の厳選宿を徹底比較！冬の雪見露天・客室露天風呂・年末年始温泉から春の花見ホテルまで、リアルタイム空室状況＆楽天トラベル最安値プランを掲載。ひとり旅・カップル・家族旅行に役立つ失敗しない宿選びをサポート。",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${baseUrl}/` },
   openGraph: {
-    title: "日本全国・旅宿クラウド【2026-2027冬春最新】全国3,000軒超の温泉宿・雪見露天・紅葉＆花見ホテル比較",
+    title: "日本全国・旅宿クラウド【最新】3000軒超の温泉宿・雪見露天・紅葉",
     description: "全国47都道府県・3,000軒超の厳選宿を徹底比較！冬の雪見露天・客室露天風呂・年末年始温泉から春の花見ホテルまで、リアルタイム空室状況＆楽天トラベル最安値プランを掲載。",
     url: baseUrl,
     siteName: "旅宿クラウド",
@@ -132,6 +132,13 @@ export default function Home() {
             <span className="bg-gradient-to-r from-teal-100 via-amber-200 to-emerald-100 bg-clip-text text-transparent">
               極上の湯宿をめぐる旅
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-emerald-100/80 leading-relaxed text-xs md:text-sm max-w-lg font-medium">
             全国47都道府県の厳選温泉宿・人気ホテルを徹底比較。楽天トラベルの最新プラン・最安値・限定割引クーポンをリアルタイム確認して今すぐ宿泊予約できます。
           </p>
@@ -592,6 +599,15 @@ export default function Home() {
           </Link>
         </div>
       </section>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 日本全国・旅宿クラウドの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

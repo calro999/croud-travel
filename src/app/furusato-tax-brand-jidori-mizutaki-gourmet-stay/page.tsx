@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-brand-jidori-mizutaki-gourmet-stay/" },
-  title: 'ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅',
+  title: 'ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税',
   description: '日本三大美味鶏の比内地鶏きりたんぽ鍋、高知の土佐ジロー軍鶏鍋、鹿児島黒さつま鶏の炭火焼き！噛むほどに旨味が溢れる銘柄地鶏と極上温泉旅館を楽天ふるさと納税宿泊クーポンでお得に予約する肉食・郷土美食ガイド。',
   keywords: ["ブランド地鶏", "水炊き", "軍鶏料理の名湯宿×ふるさと納税", "2026年最新", "比内地鶏", "土佐ジロー", "黒さつま鶏の美食旅"],
   openGraph: {
-    title: 'ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅',
+    title: 'ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税',
     description: '日本三大美味鶏の比内地鶏きりたんぽ鍋、高知の土佐ジロー軍鶏鍋、鹿児島黒さつま鶏の炭火焼き！噛むほどに旨味が溢れる銘柄地鶏と極上温泉旅館を楽天ふるさと納税宿泊クーポンでお得に予約する肉食・郷土美食ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-brand-jidori-mizutaki-gourmet-stay/',
     siteName: '旅宿クラウド',
@@ -66,6 +66,13 @@ export default function FurusatoTaxPage() {
             ブランド地鶏・軍鶏水炊き特集
           </span>
           <h1 className="text-2xl md:text-5xl font-black text-white leading-tight tracking-tight mb-6">ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-lg text-slate-300 leading-relaxed font-medium">
             日本三大美味鶏の比内地鶏きりたんぽ鍋、高知の土佐ジロー軍鶏鍋、鹿児島黒さつま鶏の炭火焼き！噛むほどに旨味が溢れる銘柄地鶏と極上温泉旅館を楽天ふるさと納税宿泊クーポンでお得に予約する肉食・郷土美食ガイド。
           </p>
@@ -83,14 +90,14 @@ export default function FurusatoTaxPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅"} url={"https://croud-travel.pages.dev/furusato-tax-brand-jidori-mizutaki-gourmet-stay/"} />
+        <ShareButtons title={"ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-brand-jidori-mizutaki-gourmet-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「縄文のふる里 大湯温泉 ホテル鹿角」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「縄文のふる里 大湯温泉 ホテル鹿角」へは、■十和田湖より車で30分■ＪＲ花輪線十和田南駅から車で１２分■東北道十和田ＩＣから国道１０３号線を十和田湖方面へ１２分。最寄りの十和田南駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「縄文のふる里 大湯温泉 ホテル鹿角」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「縄文のふる里 大湯温泉 ホテル鹿角」は『開湯800年の名湯と四季折々の彩りが添えられた料理を楽しむ。箱根・富士屋ホテルや花巻温泉も。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「縄文のふる里 大湯温泉 ホテル鹿角」と「龍門亭 千葉旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「縄文のふる里 大湯温泉 ホテル鹿角」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「縄文のふる里 大湯温泉 ホテル鹿角」へは、■十和田湖より車で30分■ＪＲ花輪線十和田南駅から車で１２分■東北道十和田ＩＣから国道１０３号線を十和田湖方面へ１２分。最寄りの十和田南駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「縄文のふる里 大湯温泉 ホテル鹿角」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「縄文のふる里 大湯温泉 ホテル鹿角」は『開湯800年の名湯と四季折々の彩りが添えられた料理を楽しむ。箱根・富士屋ホテルや花巻温泉もグループ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「縄文のふる里 大湯温泉 ホテル鹿角」と「龍門亭 千葉旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リード文ブロック */}
         <section className="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 md:p-10 shadow-xl relative overflow-hidden">
@@ -599,9 +606,9 @@ export default function FurusatoTaxPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -660,7 +667,7 @@ export default function FurusatoTaxPage() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅で比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税で比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -722,7 +729,7 @@ export default function FurusatoTaxPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り　無料　屋外駐車場　予約不要　２５台　バイク屋根付き駐輪場も有り</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>癒しの湯宿　龍河温泉の滞在ポイント：</strong>「ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅エリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>癒しの湯宿　龍河温泉の滞在ポイント：</strong>「ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税エリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -754,7 +761,17 @@ export default function FurusatoTaxPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税厳選ガイド比内地鶏・土佐ジロー・黒さつま鶏の美食旅"} url={"https://croud-travel.pages.dev/furusato-tax-brand-jidori-mizutaki-gourmet-stay/"} />
+        <ShareButtons title={"ブランド地鶏・水炊き・軍鶏料理の名湯宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-brand-jidori-mizutaki-gourmet-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> ブランド地鶏・水炊き・軍鶏料理の名湯宿の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-brand-jidori-mizutaki-gourmet-stay" />
 </div>

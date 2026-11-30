@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-ports-stay/" },
-  title: '日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税厳選ガイド清水港・長崎港・神戸港',
+  title: '日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税',
   description: '海と都市が織りなす絶景美港！静岡「清水港」霊峰富士と駿河湾を望む風景美術館日本平ホテル、長崎「長崎港」世界新三大夜景のすり鉢状パノラマとホテルニュー長崎、兵庫「神戸港」開港150年のハイカラ文化と全室バルコニー神戸メリケンパークオリエンタルホテル。',
   keywords: '日本三大美港・ベイサイド夜景特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税厳選ガイド清水港・長崎港・神戸港',
-    description: '海と都市が織りなす絶景美港！静岡「清水港」霊峰富士と駿河湾を望む風景美術館日本平ホテル、長崎「長崎港」世界新三大夜景のすり鉢状パノラマとホテルニュー長崎、兵庫「神戸港」開港150年のハイカラ文化と全室バルコニー神戸メリケンパークオリエンタルホテル。日本三大美港の汽笛とライトアップに包まれる上質ステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税',
+    description: '海と都市が織りなす絶景美港！静岡「清水港」霊峰富士と駿河湾を望む風景美術館日本平ホテル、長崎「長崎港」世界新三大夜景のすり鉢状パノラマとホテルニュー長崎、兵庫「神戸港」開港150年のハイカラ文化と全室バルコニー神戸メリケンパークオリエンタルホテル。日本三大美港の汽笛とライトアップに包まれる上質ステイ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-ports-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大美港・ベイサイド夜景特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大美港＆夜景オーシャンビュー宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             天然の良港として古くから海外交易の表玄関を担い、自然美と都市景観が見事に融合した「日本三大美港」――駿河湾越しに仰ぎ見る世界文化遺産・富士山と三保松原の絶景を擁し日本一の深さを誇る静岡の「清水港」、すり鉢状の丘陵地に広がる家々の灯りが海面に映り込み「1000万ドルの夜景」と称される長崎の「長崎港」、そして六甲山を背にポートタワーや海洋博物館が美しくライトアップされる国際貿易港・兵庫の「神戸港」。昼は大型客船の優美な船影を眺め、夜は海風を感じながらテラスでワインを傾ける時間は、至高の贅沢です。港を一望するハイグレードホテルを拠点に、清水マグロ・長崎卓袱料理・神戸牛ディナーを堪能する特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -177,14 +184,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税厳選ガイド清水港・長崎港・神戸港"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-ports-stay/"} />
+        <ShareButtons title={"日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-ports-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「日本平ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「日本平ホテル」へは、ＪＲ静岡駅よりバス４０分・タクシー25分（駅からシャトルバス有り）／静岡・清水ＩＣより車で25分。最寄りの静岡駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「日本平ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「日本平ホテル」は『日本平が日本夜景遺産に認定★三保の松原を眼下に富士山を望む絶景を堪能。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「日本平ホテル」と「ホテルニュー長崎」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「日本平ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日本平ホテル」へは、ＪＲ静岡駅よりバス４０分・タクシー25分（駅からシャトルバス有り）／静岡・清水ＩＣより車で25分。最寄りの静岡駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「日本平ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日本平ホテル」は『日本平が日本夜景遺産に認定★三保の松原を眼下に富士山を望む絶景を堪能。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日本平ホテル」と「ホテルニュー長崎」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -540,9 +547,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税厳選ガイド清水港・長崎港・神戸港：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税厳選ガイド清水港・長崎港・神戸港」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -592,7 +599,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税厳選ガイド清水港・長崎港・神戸港」掲載宿の所在地・アクセス・特徴データ一覧</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">「日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税」掲載宿の所在地・アクセス・特徴データ一覧</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -669,7 +676,17 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税厳選ガイド清水港・長崎港・神戸港"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-ports-stay/"} />
+        <ShareButtons title={"日本三大美港＆世界遺産富士山と夜景パノラマ・ウォーターフロント宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-beautiful-ports-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-beautiful-ports-stay" />
 </div>

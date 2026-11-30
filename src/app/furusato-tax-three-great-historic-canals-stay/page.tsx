@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大運河・水郷風情特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大運河＆水郷レトロ・白壁の蔵屋敷と舟流し情趣の名宿×ふるさと納税厳選ガイド小樽・倉敷・近江八幡',
-    description: '水運と商人の繁栄が息づく美しい水辺景観！北海道「小樽運河」ガス燈揺れる石造倉庫群と運河の宿おたるふる川、岡山「倉敷川・倉敷美観地区」白壁と柳並木の舟流しとあぶと倉敷館、滋賀「近江八幡・八幡堀」近江商人発祥の水郷と休暇村近江八幡。日本三大運河のノスタルジックな風景と歴史ある名宿を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '水運と商人の繁栄が息づく美しい水辺景観！北海道「小樽運河」ガス燈揺れる石造倉庫群と運河の宿おたるふる川、岡山「倉敷川・倉敷美観地区」白壁と柳並木の舟流しとあぶと倉敷館、滋賀「近江八幡・八幡堀」近江商人発祥の水郷と休暇村近江八幡。日本三大運河のノスタルジックな風景と歴史ある名宿を楽天ふるさと納税宿泊ク…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-historic-canals-stay/',
     siteName: 'トラベルポータル',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大運河・水郷風情特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大運河＆水郷レトロ・舟流し情趣の名宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             海や湖と町を繋ぎ、物資の集散と商人の繁栄を支えてきた「日本三大運河・水郷」――日本海航路の北前船がもたらした富を象徴し夕暮れ時に63基のガス燈が石造倉庫を照らし出す北海道の「小樽運河」、天領の代官所が置かれ白壁土蔵の屋敷と柳並木が倉敷川の水面に映える舟流しが風雅な岡山の「倉敷美観地区・倉敷川」、そして豊臣秀次が築き八幡商人の屋敷群と四季折々の桜や新緑に包まれ時代劇の舞台としても名高い滋賀の「近江八幡・八幡堀」。情緒ある水辺の散策を楽しんだ後は、港町の獲れたて海鮮や瀬戸内海の旬魚、三大和牛・近江牛のすき焼きに舌鼓を打つ極上の旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -171,7 +178,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「運河の宿 おたる ふる川」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「運河の宿 おたる ふる川」へは、公共交通機関またはお車でのアクセスが可能です。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「運河の宿 おたる ふる川」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「運河の宿 おたる ふる川」は『天然温泉『小樽運河前の温泉宿』 明治時代の商家を再現。おもてなし溢れる空間で寛ぎの一日を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「運河の宿 おたる ふる川」と「あぶと倉敷館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「運河の宿 おたる ふる川」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「運河の宿 おたる ふる川」へは、公共交通機関またはお車でのアクセスが可能です。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「運河の宿 おたる ふる川」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「運河の宿 おたる ふる川」は『天然温泉『小樽運河前の温泉宿』 明治時代の商家を再現。おもてなし溢れる空間で寛ぎの一日を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「運河の宿 おたる ふる川」と「あぶと倉敷館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -657,6 +664,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大運河＆水郷レトロ・白壁の蔵屋敷と舟流し情趣の名宿×ふるさと納税厳選ガイド小樽・倉敷・近江八幡"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-historic-canals-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-historic-canals-stay" />
 </div>

@@ -72,40 +72,7 @@ export default function NozawaWinterPage() {
       {
         "@type": "FAQPage",
         "@id": "https://croud-travel.pages.dev/winter-nagano-nozawa-onsen-powder-snow-sotoyu-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "野沢温泉の外湯（共同浴場）めぐりの入浴方法とマナーは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "外湯は村の住民組織「湯仲間」が日々清掃・管理しています。観光客も無料で利用できますが、入口の賽銭箱に感謝の気持ちとして「寸志（100円〜数百円程度）」を納めるのがマナーです。源泉が非常に熱いため、湯もみ板でかき混ぜ、加水する場合は周囲の方に一声かけましょう。また石鹸やシャンプーは備え付けられていないため持参が必要です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "12月の野沢温泉スキー場のオープン時期と雪質は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "例年11月下旬〜12月上旬にやまびこゲレンデなど山頂エリアから順次オープンします。標高1,650mの毛無山山頂付近は完全天然雪100%の上質なドライパウダースノーが降り積もり、12月中旬以降はベースエリアまで滑走可能となる日が多くなります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬に車で向かう場合、スタッドレスタイヤやチェーンは必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "絶対に必須です。野沢温泉村は豪雪地帯に位置しており、12月に入ると路面凍結や圧雪路が日常的になります。必ず高性能なスタッドレスタイヤを装着し、念のためタイヤチェーンも携行してください。新幹線飯山駅から直通バス「野沢温泉ライナー（約25分）」の利用も大変便利でおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の風物詩「野沢菜の本漬け」とは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月下旬に村人総出で麻釜（おがま）などの温泉で野沢菜を洗い、大きな桶に漬け込む伝統行事です。12月になると各旅館や食堂で漬けたての瑞々しくシャキシャキとした「本漬け」が振る舞われ、地酒「水尾」との相性は格別です。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "Q. 野沢温泉の外湯（共同浴場）めぐりの入浴方法とマナーは？", "acceptedAnswer": {"@type": "Answer", "text": "外湯は村の住民組織「湯仲間」が日々清掃・管理しています。観光客も無料で利用できますが、入口の賽銭箱に感謝の気持ちとして「寸志（100円〜数百円程度）」を納めるのがマナーです。源泉が非常に熱いため、湯もみ板でかき混ぜ、加水する場合は周囲の方に一声かけましょう。また石鹸やシャンプーは備え付けられていないため持参が必要です。"}}, {"@type": "Question", "name": "Q. 12月の野沢温泉スキー場のオープン時期と雪質は？", "acceptedAnswer": {"@type": "Answer", "text": "例年11月下旬〜12月上旬にやまびこゲレンデなど山頂エリアから順次オープンします。標高1,650mの毛無山山頂付近は完全天然雪100%の上質なドライパウダースノーが降り積もり、12月中旬以降はベースエリアまで滑走可能となる日が多くなります。"}}, {"@type": "Question", "name": "Q. 冬に車で向かう場合、スタッドレスタイヤやチェーンは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "ぜひ必須です。野沢温泉村は豪雪地帯に位置しており、12月に入ると路面凍結や圧雪路が日常的になります。必ず高性能なスタッドレスタイヤを装着し、念のためタイヤチェーンも携行してください。新幹線飯山駅から直通バス「野沢温泉ライナー（約25分）」の利用も大変便利でおすすめです。"}}, {"@type": "Question", "name": "Q. 冬の風物詩「野沢菜の本漬け」とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "11月下旬に村人総出で麻釜（おがま）などの温泉で野沢菜を洗い、大きな桶に漬け込む伝統行事です。12月になると各旅館や食堂で漬けたての瑞々しくシャキシャキとした「本漬け」が振る舞われ、地酒「水尾」との相性は格別です。"}}]
       },
       {
         "@type": "ItemList",
@@ -269,6 +236,13 @@ export default function NozawaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【12月開幕！野沢温泉パウダースノー】<br className="hidden sm:inline" />
             天然雪100%ゲレンデと名物13外湯めぐり＆信州牛美食宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             標高1,650mから降り積もる極上のサラサラ粉雪。滑走を楽しんだ後は、江戸時代から受け継がれる13の外湯を浴衣と下駄で巡り、信州牛ステーキと名物野沢菜に舌鼓を打つ日本最高峰のスノー＆温泉リトリート。
           </p>
@@ -661,7 +635,7 @@ export default function NozawaWinterPage() {
                 <span className="text-teal-600 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs sm:text-sm text-stone-600 leading-relaxed">
-                絶対に必須です。野沢温泉村は豪雪地帯に位置しており、12月に入ると路面凍結や圧雪路が日常的になります。必ず高性能なスタッドレスタイヤを装着し、念のためタイヤチェーンも携行してください。新幹線飯山駅から直通バス「野沢温泉ライナー（約25分）」の利用も大変便利でおすすめです。
+                ぜひ必須です。野沢温泉村は豪雪地帯に位置しており、12月に入ると路面凍結や圧雪路が日常的になります。必ず高性能なスタッドレスタイヤを装着し、念のためタイヤチェーンも携行してください。新幹線飯山駅から直通バス「野沢温泉ライナー（約25分）」の利用も大変便利でおすすめです。
               </p>
             </details>
 
@@ -741,6 +715,16 @@ export default function NozawaWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【12月開幕！野沢温泉パウダースノー】天然雪100%ゲレンデと名物13外湯めぐり＆信州牛美食宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-nozawa-onsen-powder-snow-sotoyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-nozawa-onsen-powder-snow-sotoyu-stay" />
 </div>

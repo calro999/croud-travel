@@ -7,10 +7,10 @@ import seasonalData from '@/data/all_seasonal_rakuten_hotels.json';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-luxury-glamping-bbq-dome-stay/" },
-  title: '豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火！星空ドームテント厳選ガイド',
+  title: '豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火',
   description: '道具不要・ホテル並みの快適ベッド＆冷暖房完備！富士山麓・琵琶湖畔・淡路島のラグジュアリーグランピング施設を厳選。満天の星空、ご当地ブランド牛BBQ、薪割り焚き火体験をふるさと納税でお得に楽しむ方法。',
   openGraph: {
-    title: '豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火！星空ドームテント厳選ガイド',
+    title: '豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火',
     description: '道具不要・ホテル並みの快適ベッド＆冷暖房完備！富士山麓・琵琶湖畔・淡路島のラグジュアリーグランピング施設を厳選。満天の星空、ご当地ブランド牛BBQ、薪割り焚き火体験をふるさと納税でお得に楽しむ方法。',
     type: 'article',
   },
@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」へは、河口湖駅から車で約１４分。最寄りの河口湖駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」と「猫穴グランピング ＾」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」へは、河口湖駅から車で約１４分。最寄りの河口湖駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華 ＾」と「猫穴グランピング ＾」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -77,7 +77,14 @@ export default function Page() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             ふるさと納税×高級グランピング・星空ドーム
           </div>
-          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火！星空ドームテント厳選ガイド</h1>
+          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             「大自然の中でパチパチとはぜる焚き火を眺めたい」「満天の星空の下で本格炭火BBQを楽しみたい」。そう思いながらも、テントの設営や片付け、虫対策、冷え込みへの不安からキャンプに二の足を踏んでいた方に大人気なのが、冷暖房完備のラグジュアリー「ドームテントグランピング」です。ふかふかのシモンズ製ベッドに横たわり、天井の透明ドーム窓から星空を眺め、ウッドデッキでは地元ブランド牛や獲れたて野菜を豪快にグリル。プライベートサウナや客室温泉ジャグジーを備えたハイグレード施設も急増しています。こうした最新グランピングは1泊2食付きで1人3万〜6万円以上になることも多いですが、楽天ふるさと納税のトラベルクーポン（30％補助）を使えば実質自己負担2,000円で驚くほどお得に予約可能。富士山を間近に望む河口湖、夕日が湖面に映える琵琶湖、海風薫る淡路島など、憧れのアウトドアリゾートへご案内します。
           </p>
@@ -99,7 +106,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火！星空ドームテント厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-glamping-bbq-dome-stay/"} />
+        <ShareButtons title={"豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-glamping-bbq-dome-stay/"} />
       </div>
 
         {/* 制度解説・攻略ポイントセクション */}
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: kawaguchiko_glamping */}
+        ,{/* セクション: kawaguchiko_glamping */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -601,11 +608,11 @@ export default function Page() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火！星空ドームテント厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-glamping-bbq-dome-stay/"} />
+        <ShareButtons title={"豪華グランピングをふるさと納税でお得に旅する！手ぶら炭火BBQ＆薪割り焚き火"} url={"https://croud-travel.pages.dev/furusato-tax-luxury-glamping-bbq-dome-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-luxury-glamping-bbq-dome-stay" />
 </div>
         </section>

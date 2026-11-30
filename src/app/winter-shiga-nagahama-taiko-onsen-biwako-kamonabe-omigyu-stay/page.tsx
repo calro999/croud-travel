@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉＆極上近江牛すき焼きを堪能する湖北名宿5選',
-  description: '11月から12月にかけて、日本最大の湖・琵琶湖の東岸に位置する長浜は、シベリアから優美なコハクチョウや水鳥が飛来し。',
+  title: '【冬の滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉',
+  description: '11月から12月にかけて、日本最大の湖・琵琶湖の東岸に位置する長浜は、シベリアから優美なコハクチョウや水鳥が飛来し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '長浜太閤温泉 宿泊, 琵琶湖 温泉 11月 12月, 湖北 天然鴨鍋 かもすき, 近江牛 すき焼き, 浜湖月, 北ビワコホテルグラツィエ, 旅館紅鮎, レジーナリゾートびわ湖長浜, グランドメルキュール琵琶湖',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay/"
   },
   openGraph: {
-    title: '【11・12月滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉＆極上近江牛すき焼きを堪能する湖北名宿5選',
-    description: '11月から12月にかけて、日本最大の湖・琵琶湖の東岸に位置する長浜は、シベリアから優美なコハクチョウや水鳥が飛来し。',
+    title: '【冬の滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉',
+    description: '11月から12月にかけて、日本最大の湖・琵琶湖の東岸に位置する長浜は、シベリアから優美なコハクチョウや水鳥が飛来し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function ShigaNagahamaWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay/"
         },
-        "headline": "【11・12月滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉＆極上近江牛すき焼きを堪能する湖北名宿5選",
+        "headline": "【冬の滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉",
         "description": "11月から12月にかけて、日本最大の湖・琵琶湖の東岸に位置する長浜は、シベリアから優美なコハクチョウや水鳥が飛来し、湖面を黄金色に染め上げる夕暮れパノラマが美しい初冬の旅情に包まれます。戦国武将・豊臣秀吉公が長浜城築城の際に湧き出たと伝わる「長浜太閤温泉」は、有馬の金泉を彷彿とさせる茶褐色の含鉄炭酸泉で、身体の芯から温まる名湯。さらに11月15日の鴨猟解禁とともに始まる湖北の冬の伝統食「天然真鴨（マガモ）の鴨鍋（かもすき）」と、三大和牛「近江牛」の霜降りすき焼きを堪能する厳選名宿5選を詳しく解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/13910/13910.jpg",
         "datePublished": "2026-10-25T12:00:00+09:00",
@@ -196,7 +196,7 @@ export default function ShigaNagahamaWinterFeature() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F179000%2F179000.html",
               story: "豊臣秀吉公が築いた長浜城がそびえる豊公園（ほうこうえん）に隣接し、琵琶湖畔の豊かな自然に抱かれた上質なリゾート「レジーナリゾートびわ湖長浜」。愛犬同伴リゾートとしても全国屈指の評価を誇りながら、一般の旅人にも愛される洗練されたモダンラグジュアリーな空間が魅力です。館内大浴場には歴史ある「長浜太閤温泉」の自家源泉が引き湯されており、茶褐色の濃厚な含鉄泉が旅の疲れを心地よく癒やしてくれます。夕食はレイクビューダイニングで味わう本格近江牛会席。11月・12月には、とろけるような近江牛のしゃぶしゃぶやすき焼きをメインに、冬の琵琶湖で獲れるビワマスやモロコ、湖北の旬野菜を用いた滋味あふれる創作料理が華やかに並びます。",
               roomTip: "全室琵琶湖を一望するオーシャンビューならぬレイクビュー和モダン客室。初冬の湖畔の静けさに包まれ、広々としたテラスから夕陽を眺める贅沢。",
-              gourmetTip: "「冬の近江牛づくし特選会席」。最高級近江牛のしゃぶしゃぶ鍋、近江牛のローストビーフ、湖北の冬根菜の焚き合わせ、炊きたて近江米みずかがみ。",
+              gourmetTip: "「冬の近江牛づくし特選会席」。極上近江牛のしゃぶしゃぶ鍋、近江牛のローストビーフ、湖北の冬根菜の焚き合わせ、炊きたて近江米みずかがみ。",
               highlights: [
                 "長浜城豊公園隣接の上質な湖畔リゾート＆太閤温泉自家源泉と近江牛特選会席",
                 "洗練されたモダン和洋室＆琵琶湖の美しい夕景を眺めながら過ごす大人の寛ぎステイ",
@@ -248,6 +248,13 @@ export default function ShigaNagahamaWinterFeature() {
             11月・12月 秀吉ゆかり太閤温泉＆天然鴨鍋特集｜滋賀・長浜
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬琵琶湖夕景と名物天然鴨鍋<br className="hidden sm:inline" /> 秀吉ゆかりの含鉄泉＆極上近江牛すき焼きを堪能する湖北名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             茜色に染まる日本最大の湖・琵琶湖と飛来するコハクチョウ。豊臣秀吉公ゆかりの茶褐色の含鉄泉で温まり、11月15日猟解禁の本場天然真鴨と霜降り近江牛に舌鼓を打つ極上の湖国旅。
           </p>
@@ -259,7 +266,7 @@ export default function ShigaNagahamaWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉＆極上近江牛すき焼きを堪能する湖北名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉"} url={"https://croud-travel.pages.dev/winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -642,7 +649,17 @@ export default function ShigaNagahamaWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉＆極上近江牛すき焼きを堪能する湖北名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀・長浜太閤温泉の初冬琵琶湖夕景と名物天然鴨鍋】秀吉ゆかりの含鉄泉"} url={"https://croud-travel.pages.dev/winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shiga-nagahama-taiko-onsen-biwako-kamonabe-omigyu-stay" />
 </div>

@@ -246,6 +246,13 @@ export default function HakoneFreepassBreakEvenRoutePage() {
             関東・首都圏 交通パス収支シミュレーション 2026
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「箱根フリーパスは本当に元が取れる？」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300"> 徹底検証！通常運賃との差額シミュレーション </span> <br /> ＆1泊2日黄金ルート解説</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-emerald-100/90 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
             小田急電鉄が発行する定番きっぷ「箱根フリーパス」。新宿発2日間6,100円の元を取るにはどこまで乗ればいいのか？登山電車・ケーブルカー・ロープウェイ・海賊船・登山バスを通常料金で個別購入した場合（合計約8,200円）との差額を1円単位で徹底比較。迷わず得する王道周遊スケジュールと厳選温泉宿を網羅しました。
           </p>
@@ -288,7 +295,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルートエリアでは、「箱根湯本温泉　吉池旅館」（楽天評価★4.4・クチコミ525件、所在地：神奈川県足柄下郡箱根町湯本597）をはじめとする宿を拠点にし、最寄り駅（箱根湯本）やアクセス条件（箱根湯本駅から徒歩で７分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「箱根湯本温泉　箱根パークス吉野」は1名あたり¥7,130〜）や駐車場条件（有り　６５台　無料　予約不要　※屋根付駐車場あり）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルートでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* セクション1：通常運賃 vs 箱根フリーパス 徹底数字検証 */}
         <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-emerald-100">
@@ -490,7 +497,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
                       箱根の名湯の宿
                     </div>
                   )}
-                  {hotel.reviewAverage && (
+                  ,{hotel.reviewAverage && (
                     <div className="absolute bottom-2.5 left-2.5 bg-slate-900/85 backdrop-blur-xs text-white text-xs font-bold px-2.5 py-1 rounded-lg flex items-center gap-1">
                       <span className="text-amber-400">★</span>
                       <span>{hotel.reviewAverage.toFixed(1)}</span>
@@ -621,6 +628,16 @@ export default function HakoneFreepassBreakEvenRoutePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート"} url={"https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="hakone-freepass-break-even-model-route" />
 </div>

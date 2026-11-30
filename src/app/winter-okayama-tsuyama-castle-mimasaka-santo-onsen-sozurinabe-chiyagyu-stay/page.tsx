@@ -5,14 +5,14 @@ import Link from 'next/link';
 import { MapPin, Calendar, Star, ExternalLink, ChevronRight, Sparkles, Compass, ShieldCheck, Heart } from 'lucide-react';
 
 export const metadata = {
-  title: '雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津！名物そずり鍋と幻の千屋牛会席名宿5選',
+  title: '雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津',
   description: '西日本を代表する名湯「美作三湯（湯原・奥津・湯郷）」の雪見露天風呂！津山城鶴山公園の雄大な石垣美とレトロ城下町散策。骨周りの旨味が凝縮した冬の郷土鍋「津山そずり鍋」や日本最古の蔓牛「千屋牛」に満たされる冬の岡山・美作の厳選名宿5選。',
   keywords: ['津山・美作・湯原', '岡山県 温泉', '冬旅行', '初詣', '11月旅行', '12月旅行', '1月旅行', '宿泊予約', '楽天トラベル'],
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-okayama-tsuyama-castle-mimasaka-santo-onsen-sozurinabe-chiyagyu-stay/',
   },
   openGraph: {
-    title: '雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津！名物そずり鍋と幻の千屋牛会席名宿5選',
+    title: '雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津',
     description: '西日本を代表する名湯「美作三湯（湯原・奥津・湯郷）」の雪見露天風呂！津山城鶴山公園の雄大な石垣美とレトロ城下町散策。骨周りの旨味が凝縮した冬の郷土鍋「津山そずり鍋」や日本最古の蔓牛「千屋牛」に満たされる冬の岡山・美作の厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-okayama-tsuyama-castle-mimasaka-santo-onsen-sozurinabe-chiyagyu-stay/',
     siteName: '冬の日本厳選旅行ガイド',
@@ -29,7 +29,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津！名物そずり鍋と幻の千屋牛会席名宿5選',
+    title: '雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津',
     description: '西日本を代表する名湯「美作三湯（湯原・奥津・湯郷）」の雪見露天風呂！津山城鶴山公園の雄大な石垣美とレトロ城下町散策。骨周りの旨味が凝縮した冬の郷土鍋「津山そずり鍋」や日本最古の蔓牛「千屋牛」に満たされる冬の岡山・美作の厳選名宿5選。',
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/168420/168420.jpg'],
   },
@@ -165,37 +165,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "津山城の見学所要時間と冬の見どころは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "鶴山公園（津山城跡）の表鉄門から本丸、備中櫓、天守台までを巡る見学所要時間は約60〜90分です。冬期は木々の葉が落ちるため、巨石を精緻に積み上げた高石垣の稜線が最も美しく際立つ季節。特に雪が降った翌朝の澄み切った青空と純白の雪をかぶった石垣のコントラストは息を呑む絶景です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "湯原温泉の「砂湯」は冬でも入浴できますか？混浴のルールは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "名物「砂湯」は24時間無料で開放されており、冬の雪景色の中でも年中入浴可能です。全国露天風呂番付で「西の横綱」に選ばれた名湯で、旭川のダム下に自噴しています。男女混浴ですが、女性は専用の透けない湯浴み着（レンタル・販売あり）を着用して安心して利用できるルールが整備されています。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "津山名物の「そずり鍋」はどこで食べられますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "津山駅周辺の居酒屋、肉料理店、郷土料理店で冬期を中心に提供されています。「そずる」とは美作地方の方言で「削り取る」という意味。骨の周りの一番旨味が濃厚な肉を使うため、噛むほどに芳醇な肉汁とコクが出汁に染み出します。締めのうどんや雑炊まで絶品です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -233,6 +203,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「雪見の名泉・美作三湯と津山城下町の冬叙情」2026-2027年冬の岡山・津山＆湯原・奥津！名物そずり鍋と幻の千屋牛会席名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               西日本を代表する名湯「美作三湯（湯原・奥津・湯郷）」の雪見露天風呂！津山城鶴山公園の雄大な石垣美とレトロ城下町散策。骨周りの旨味が凝縮した冬の郷土鍋「津山そずり鍋」や日本最古の蔓牛「千屋牛」に満たされる冬の岡山・美作の厳選名宿5選。
@@ -240,7 +217,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津！名物そずり鍋と幻の千屋牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-tsuyama-castle-mimasaka-santo-onsen-sozurinabe-chiyagyu-stay/"} />
+        <ShareButtons title={"雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津"} url={"https://croud-travel.pages.dev/winter-okayama-tsuyama-castle-mimasaka-santo-onsen-sozurinabe-chiyagyu-stay/"} />
       </div>
 
         <main className="max-w-4xl mx-auto px-4 mt-10 space-y-12">
@@ -251,12 +228,12 @@ export default function Page() {
               <h2>冬の津山・美作・湯原探訪：静寂と温もりに包まれる旅の魅力</h2>
             </div>
             <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-              中国山地の雄大な峰々に抱かれた岡山県北部「美作（みまさか）地方」。冬の冷え込みとともに山々がうっすらと白銀に染まる頃、この地は湯煙と歴史ロマン、そして滋味あふれる郷土の温もりに包まれます。津山藩十万石の城下町として栄えた津山市の中心にそびえる「津山城（鶴山公園）」は、初代藩主・森忠政公が12年の歳月をかけて築き上げた日本三大平山城のひとつ。地上約45mに及ぶ幾重もの重厚な石垣群は圧巻の迫力を誇り、冬の雪化粧をまとった姿は息を呑むほどの気品と迫力を放ちます。復元された白壁の「備中櫓」からは、城東・城西の伝統的な町家が立ち並ぶ古い城下町が一望でき、散策の足取りを弾ませます。そして津山から車を走らせれば、古くから西日本屈指の名湯として愛されてきた「美作三湯（みまさかさんとう）＝湯原温泉・奥津温泉・湯郷温泉」が待っています。旭川の川底から滾々と湧き出る名物混浴露天風呂「砂湯」で雪見風呂を満喫できる湯原温泉、足踏み洗濯の風情と足元湧出の美肌湯「鍵湯」で知られる奥津温泉、白鷺が傷を癒やした伝説が残る美肌の湯郷温泉。さらに冬の美作を訪れたなら絶対に外せないのが、牛肉の骨周りの旨味を削ぎ落とした肉を旬野菜と甘辛く煮込む津山独自の伝統郷土鍋「そずり鍋」と、日本最古の蔓牛の血統を引く極上の「千屋牛（ちやぎゅう）」。温泉で芯から温まり、滋味深い肉料理と地酒に酔いしれる、大人の冬の隠れ家旅へとご案内します。
+              中国山地の雄大な峰々に抱かれた岡山県北部「美作（みまさか）地方」。冬の冷え込みとともに山々がうっすらと白銀に染まる頃、この地は湯煙と歴史ロマン、そして滋味あふれる郷土の温もりに包まれます。津山藩十万石の城下町として栄えた津山市の中心にそびえる「津山城（鶴山公園）」は、初代藩主・森忠政公が12年の歳月をかけて築き上げた日本三大平山城のひとつ。地上約45mに及ぶ幾重もの重厚な石垣群は圧巻の迫力を誇り、冬の雪化粧をまとった姿は息を呑むほどの気品と迫力を放ちます。復元された白壁の「備中櫓」からは、城東・城西の伝統的な町家が立ち並ぶ古い城下町が一望でき、散策の足取りを弾ませます。そして津山から車を走らせれば、古くから西日本屈指の名湯として愛されてきた「美作三湯（みまさかさんとう）＝湯原温泉・奥津温泉・湯郷温泉」が待っています。旭川の川底から滾々と湧き出る名物混浴露天風呂「砂湯」で雪見風呂を満喫できる湯原温泉、足踏み洗濯の風情と足元湧出の美肌湯「鍵湯」で知られる奥津温泉、白鷺が傷を癒やした伝説が残る美肌の湯郷温泉。さらに冬の美作を訪れたなら見逃せないのが、牛肉の骨周りの旨味を削ぎ落とした肉を旬野菜と甘辛く煮込む津山独自の伝統郷土鍋「そずり鍋」と、日本最古の蔓牛の血統を引く極上の「千屋牛（ちやぎゅう）」。温泉で芯から温まり、滋味深い肉料理と地酒に酔いしれる、大人の冬の隠れ家旅へとご案内します。
             </p>
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>
@@ -701,7 +678,7 @@ export default function Page() {
           </section>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津！名物そずり鍋と幻の千屋牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-tsuyama-castle-mimasaka-santo-onsen-sozurinabe-chiyagyu-stay/"} />
+        <ShareButtons title={"雪見の名泉・美作三湯と津山城下町の冬叙情：2026-2027年冬の岡山・津山＆湯原・奥津"} url={"https://croud-travel.pages.dev/winter-okayama-tsuyama-castle-mimasaka-santo-onsen-sozurinabe-chiyagyu-stay/"} />
       </div>
       </main>
       </article>

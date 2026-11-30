@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月岩手・八幡平温泉郷＆松川温泉】白銀の樹氷と乳白色雪見秘湯・極上前沢牛と南部鉄器すき焼きを堪能する名宿5選',
+  title: '【岩手】八幡平＆松川温泉！樹氷と雪見秘湯・前沢牛を堪能する名宿5選',
   description: '11月中旬から初冬の訪れとともに深い静寂と白銀の雪景色に包まれる岩手県・八幡平温泉郷と松川温泉。日本初の地熱発電所が稼働した自然のエネルギー。',
   keywords: '八幡平温泉 旅館, 松川温泉 宿泊, 松川荘, 峡雲荘, 八幡平ハイツ, 八幡平ライジングサンホテル, 新安比温泉 静流閣, 乳白色温泉, 雪見露天風呂, 前沢牛, 南部鉄器すき焼き, 11月 12月 岩手温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay/"
   },
   openGraph: {
-    title: '【11・12月岩手・八幡平温泉郷＆松川温泉】白銀の樹氷と乳白色雪見秘湯・極上前沢牛と南部鉄器すき焼きを堪能する名宿5選',
+    title: '【岩手】八幡平＆松川温泉！樹氷と雪見秘湯・前沢牛を堪能する名宿5選',
     description: '11月中旬から初冬の訪れとともに深い静寂と白銀の雪景色に包まれる岩手県・八幡平温泉郷と松川温泉。日本初の地熱発電所が稼働した自然のエネルギー。',
     url: 'https://croud-travel.pages.dev/winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay/',
     siteName: '旅宿クラウド',
@@ -215,6 +215,13 @@ export default function IwateHachimantaiPage() {
             <span>11・12月 冬の極上秘湯旅特集</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white leading-tight tracking-tight drop-shadow-md">八幡平温泉郷＆松川温泉<br className="hidden sm:inline" /> 白銀の樹氷と乳白色雪見秘湯・前沢牛すき焼き名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-stone-200 text-sm sm:text-base max-w-3xl leading-relaxed drop-shadow-xs">
             11月中旬から白銀の世界へ。青みがかった乳白色の自噴硫黄泉、渓流のせせらぎと粉雪が舞う絶景露天風呂、南部鉄器で香ばしく焼き上げる極上前沢牛すき焼きを心ゆくまで堪能する贅沢な初冬旅。
           </p>
@@ -236,7 +243,7 @@ export default function IwateHachimantaiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月岩手・八幡平温泉郷＆松川温泉】白銀の樹氷と乳白色雪見秘湯・極上前沢牛と南部鉄器すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay/"} />
+        <ShareButtons title={"【冬の岩手・八幡平温泉郷＆松川温泉】白銀の樹氷と乳白色雪見秘湯・極上前沢牛と南部鉄器すき焼きを堪"} url={"https://croud-travel.pages.dev/winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay/"} />
       </div>
 
       {/* Breadcrumbs */}
@@ -250,10 +257,6 @@ export default function IwateHachimantaiPage() {
 
       {/* Main Content Area */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 mt-6">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"11月・12月の八幡平温泉郷・松川温泉の積雪状況や路面凍結、車でのアクセス注意点は？","acceptedAnswer":{"@type":"Answer","text":"八幡平山麓および標高約800〜900mに位置する松川温泉では、例年11月上旬〜中旬に初雪が降り、11月下旬以降は本格的な積雪・凍結路面となります。11月から翌年4月にかけて八幡平アスピーテライン・樹海ラインの一部区間は冬季通行止めとなりますが、松川温泉や八幡平温泉郷の主要旅館までは除雪が行われています。車で訪れる場合は必ず高性能スタッドレスタイヤ（またはチェーン携行）を装着し、4WD車の利用を強く推奨します。雪道運転に不慣れな方は、JR盛岡駅からの路線バス（岩手県交通バス・八幡平方面行き）や各宿の送迎サービスの利用が安心です。"}},{"@type":"Question","name":"松川温泉の乳白色の湯の特徴や入浴時の注意点は？","acceptedAnswer":{"@type":"Answer","text":"松川温泉の泉質は単純硫黄泉（硫化水素型）で、湧出時は透明ですが空気に触れることで青みがかった乳白色へと変化します。湯の花が豊富に舞い、硫黄の香りとメタケイ酸によるしっとりとした肌触りが特徴です。酸性度がやや高いため、肌の弱い方は入浴後にシャワーで軽く洗い流すと安心です。また、銀製のアクセサリーは硫黄成分で黒く変色するため、必ず入浴前に外してください。雪見露天風呂では外気と湯温の差が大きいため、長湯による立ちくらみやヒートショックを防ぐため、十分なかけ湯を行ってから徐々に湯に浸かることが肝要です。"}},{"@type":"Question","name":"初冬の八幡平エリアで味わえる名物グルメは何ですか？","acceptedAnswer":{"@type":"Answer","text":"岩手を代表する最高峰のブランド牛「前沢牛」や「いわて雫石牛」のすき焼き・ステーキは必食です。南部鉄器の厚手の鍋で調理されることで肉の旨味がぎゅっと凝縮されます。また、きめ細やかな肉質と甘みが特徴の「八幡平ポーク」や「杜仲茶ポーク」のしゃぶしゃぶ、八幡平の清流で育ったイワナの塩焼き、山のキノコを使った郷土汁、新米の岩手県産米「いわてっこ」「銀河のしずく」など、冬の東北ならではの滋味深い料理が揃います。"}},{"@type":"Question","name":"八幡平の初冬（11月〜12月）の見どころや観光スポットは？","acceptedAnswer":{"@type":"Answer","text":"11月下旬以降、八幡平の高山地帯ではアオモリトドマツの樹氷（スノーモンスター）が形成され始め、白銀の絶景が広がります。また、日本初の商業用地熱発電所である「松川地熱発電所」の巨大な冷却塔から立ち上る真っ白な蒸気柱は冬ならではの迫力ある光景です。12月に入ると安比高原スキー場や八幡平リゾートがオープンし、世界中のスキーヤーを魅了する極上のパウダースノーを楽しめます。車で少し足を伸ばせば、雫石の小岩井農場の初冬イルミネーションも見応えがあります。"}},{"@type":"Question","name":"新幹線を利用した場合のアクセスルートと所要時間は？","acceptedAnswer":{"@type":"Answer","text":"東京方面からは東北新幹線「はやぶさ」でJR盛岡駅まで約2時間10分。盛岡駅西口または東口から岩手県交通の路線バス（八幡平マウンテンホテル行き、松川温泉行きなど）に乗車し、八幡平温泉郷まで約60分、松川温泉までは約1時間50分で到着します。宿泊施設によっては盛岡駅や最寄りのJR花輪線大更駅からの送迎バス（事前予約制）を運行している場合があるため、予約時に確認することをおすすめします。"}}]}) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【11・12月八幡平温泉郷】極上前沢牛と南部鉄器すき焼き！名宿5選","item":"https://croud-travel.pages.dev/winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay/"}]}) }}
@@ -596,7 +599,17 @@ export default function IwateHachimantaiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月岩手・八幡平温泉郷＆松川温泉】白銀の樹氷と乳白色雪見秘湯・極上前沢牛と南部鉄器すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay/"} />
+        <ShareButtons title={"【冬の岩手・八幡平温泉郷＆松川温泉】白銀の樹氷と乳白色雪見秘湯・極上前沢牛と南部鉄器すき焼きを堪"} url={"https://croud-travel.pages.dev/winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-hachimantai-matsukawa-onsen-snow-maesawagyu-stay" />
 </div>

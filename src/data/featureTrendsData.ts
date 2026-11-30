@@ -169,37 +169,37 @@ export const FEATURE_TREND_TOPICS: TrendTopicItem[] = [
     badge: '全国クリスマス'
   },
   {
-    slug: 'posts/christmas-date-hokkaido-tohoku-guide',
+    slug: 'posts/posts/christmas-date-hokkaido-tohoku-guide/',
     title: "【北海道・東北】クリスマスの温泉＆雪見デート旅行完全攻略2026！全7道県の厳選名宿と白銀イルミネーション・極上グルメ",
     desc: "2026年冬の北海道・東北エリア（全7道県）クリスマスデート旅行完全攻略ガイド！函館・札幌のイルミネーションや銀山温泉・乳頭温泉の雪見露天、大川荘や奥入瀬など楽天トラベル高評価の憧れ名宿7選を徹底解説。",
     badge: '北海道・東北編'
   },
   {
-    slug: 'posts/christmas-date-kanto-koshinetsu-guide',
+    slug: 'posts/posts/christmas-date-kanto-koshinetsu-guide/',
     title: "【関東・甲信越】クリスマスの夜景＆高原温泉デート旅行完全攻略2026！全10都県の厳選名宿と煌めく街・冬花火",
     desc: "2026年冬の関東・甲信越エリア（全10都県）クリスマスデート旅行完全攻略ガイド！東京・横浜の摩天楼夜景から箱根・軽井沢・草津・河口湖まで、楽天トラベル高評価の憧れ名宿10選を徹底解説。",
     badge: '関東・甲信越編'
   },
   {
-    slug: 'posts/christmas-date-chubu-hokuriku-guide',
+    slug: 'posts/posts/christmas-date-chubu-hokuriku-guide/',
     title: "【中部・東海・北陸】クリスマスの海見え＆冬花火デート旅行完全攻略2026！全7県の厳選名宿となばなの里・加賀カニ会席",
     desc: "2026年冬の中部・東海・北陸エリア（全7県）クリスマスデート旅行完全攻略ガイド！熱海冬花火、なばなの里、金沢茶屋や下呂温泉水明館、志摩観光ホテルなど楽天トラベル高評価の憧れ名宿7選を徹底解説。",
     badge: '中部・北陸編'
   },
   {
-    slug: 'posts/christmas-date-kinki-kansai-guide',
+    slug: 'posts/posts/christmas-date-kinki-kansai-guide/',
     title: "【近畿・関西】クリスマスの港夜景＆古都温泉デート旅行完全攻略2026！全6府県の厳選名宿と光のルネサンス・極上ディナー",
     desc: "2026年冬の近畿・関西エリア（全6府県）クリスマスデート旅行完全攻略ガイド！神戸港1000万ドルの夜景、コンラッド大阪、京都嵐山翠嵐、白浜ホテル川久など楽天トラベル高評価の憧れ名宿6選を徹底解説。",
     badge: '近畿・関西編'
   },
   {
-    slug: 'posts/christmas-date-chugoku-shikoku-guide',
+    slug: 'posts/posts/christmas-date-chugoku-shikoku-guide/',
     title: "【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！全9県の厳選名宿と美肌温泉・冬の味覚",
     desc: "2026年冬の中国・四国エリア（全9県）クリスマスデート旅行完全攻略ガイド！道後温泉ふなや、宮島錦水館、玉造温泉皆美、皆生游月、アオアヲナルトなど楽天トラベル高評価の憧れ名宿9選を徹底解説。",
     badge: '中国・四国編'
   },
   {
-    slug: 'posts/christmas-date-kyushu-okinawa-guide',
+    slug: 'posts/posts/christmas-date-kyushu-okinawa-guide/',
     title: "【九州・沖縄】クリスマスの光の街＆南国冬リゾートデート旅行完全攻略2026！全8県の厳選名宿と世界最大イルミ・美ら海",
     desc: "2026年冬の九州・沖縄エリア（全8県）クリスマスデート旅行完全攻略ガイド！ハウステンボスホテルヨーロッパ、都ホテル博多、ハレクラニ沖縄、黒川・由布院の名宿など楽天トラベル高評価の憧れ名宿8選を徹底解説。",
     badge: '九州・沖縄編'

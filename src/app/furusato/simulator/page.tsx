@@ -37,66 +37,10 @@ export default function SimulatorPage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "控除上限額を超えて寄付してしまった場合はどうなりますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "上限額を超えた寄付分は自己負担（純粋な寄付）となり、翌年の税金控除を受けられなくなります。本シミュレーターの目安や各ポータルサイトの詳細シミュレーターで上限額を事前にしっかり確認して寄付を行いましょう。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "ワンストップ特例制度の「5自治体」とは寄付回数のことですか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "寄付回数ではなく「自治体の数」です。同じ1つの自治体に年5回寄付しても自治体数は「1」とカウントされます。年間で寄付した自治体が5自治体以内であれば、確定申告不要のワンストップ特例制度を利用できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "楽天トラベルのふるさと納税クーポンはいつ届きますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は寄付翌日から最長3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "医療費控除や住宅ローン控除を併用する場合の上限額はどう変わりますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "住宅ローン控除や医療費控除、iDeCo等を利用している場合、住民税や所得税の課税額が変わるため、ふるさと納税の控除上限額が下がることがあります。特に住宅ローン控除で所得税から引ききれず住民税からも控除を受けている方は、上限額の試算にご注意ください。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "12月31日の何時までに寄付を完了すれば今年分の控除に間に合いますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "12月31日 23:59までにクレジットカード等の決済処理が完了した寄付が当年の対象です。銀行振込やコンビニ決済は入金確認に日数がかかるため、年末は即時決済可能なクレジットカードやキャッシュレス決済を選択してください。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "夫婦それぞれでふるさと納税をする場合、上限額はどうなりますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "共働きで夫婦ともに収入がある場合、それぞれが独立して控除上限枠を持ちます。名義ごとに個別の楽天アカウントから寄付を行う必要があります。合算して一括寄付することはできませんのでご注意ください。"
-        }
-      }
-    ]
-  };
-
+  
   return (
     <div className="space-y-12 max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
       {/* パンくずリスト */}
       <nav aria-label="Breadcrumb" className="text-xs text-emerald-950/60 flex items-center gap-2">
         <Link href="/" className="hover:text-emerald-900 transition underline underline-offset-2">ホーム</Link>
@@ -547,6 +491,15 @@ export default function SimulatorPage() {
           </ul>
         </div>
       </section>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

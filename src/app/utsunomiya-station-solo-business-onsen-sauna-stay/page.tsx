@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/utsunomiya-station-solo-business-onsen-sauna-stay/" },
-  title: '宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿',
+  title: '宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き',
   description: '東北新幹線で東京から約50分・LRT開業で注目の宇都宮！駅東口徒歩約3分で広々客室と高セキュリティの「ダイワロイネットホテル宇都宮」、繁華街オリオン通り至近で天然温泉大浴殿＆サウナを備える「ホテルアーバングレイス宇都宮」、LRT沿線で新感覚スパホテルの「たびのホテル宇都宮ゆいの杜」を徹底比較。',
   keywords: '宇都宮 出張 ホテル,宇都宮駅 サウナ ホテル,ダイワロイネットホテル宇都宮,ホテルアーバングレイス宇都宮,たびのホテル宇都宮ゆいの杜,宇都宮 餃子 一人旅',
   openGraph: {
-    title: '宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿',
+    title: '宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き',
     description: '東北新幹線で東京から約50分・LRT開業で注目の宇都宮！駅東口徒歩約3分で広々客室と高セキュリティの「ダイワロイネットホテル宇都宮」、繁華街オリオン通り至近で天然温泉大浴殿＆サウナを備える「ホテルアーバングレイス宇都宮」、LRT沿線で新感覚スパホテルの「たびのホテル宇都宮ゆいの杜」を徹底比較。',
     url: 'https://croud-travel.pages.dev/utsunomiya-station-solo-business-onsen-sauna-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿',
+    headline: '宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き',
     description: '東北新幹線で東京から約50分・LRT開業で注目の宇都宮！駅東口徒歩約3分で広々客室と高セキュリティの「ダイワロイネットホテル宇都宮」、繁華街オリオン通り至近で天然温泉大浴殿＆サウナを備える「ホテルアーバングレイス宇都宮」、LRT沿線で新感覚スパホテルの「たびのホテル宇都宮ゆいの杜」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -48,7 +48,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿エリアでは、「ダイワロイネットホテル宇都宮」（楽天評価★4.48・クチコミ2393件、所在地：栃木県宇都宮市東宿郷1-4-14）をはじめとする宿を拠点にし、最寄り駅（宇都宮）やアクセス条件（ＪＲ宇都宮駅から徒歩にて約3分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ホテルアーバングレイス宇都宮」は1名あたり¥4,050〜）や駐車場条件（1泊1台1,000円(税込)/先着順/23:00〜翌6:30入出庫不可/機械式立体駐車場(72台)）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩きでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -74,6 +74,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「宇都宮出張・天然温泉サウナ」新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.13 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -94,7 +101,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿"} url={"https://croud-travel.pages.dev/utsunomiya-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き"} url={"https://croud-travel.pages.dev/utsunomiya-station-solo-business-onsen-sauna-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -370,7 +377,7 @@ export default function ArticlePage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩きでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -391,9 +398,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -514,7 +521,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き！北関東ビジネスハブを制する厳選3宿"} url={"https://croud-travel.pages.dev/utsunomiya-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"宇都宮出張・天然温泉サウナ：新幹線東口・名湯大浴場・元祖宇都宮餃子食べ歩き"} url={"https://croud-travel.pages.dev/utsunomiya-station-solo-business-onsen-sauna-stay/"} />
       </div>
       </main>
   );

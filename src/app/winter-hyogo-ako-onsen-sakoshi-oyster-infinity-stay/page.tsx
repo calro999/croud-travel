@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒・瀬戸内インフィニティ絶景露天の宿5選',
+  title: '【冬の兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒',
   description: '11月下旬を迎えると、瀬戸内海・播磨灘に面した兵庫県「播州赤穂温泉」は、名水百選千種川の森のミネラルが注ぎ込む坂越湾で育つ名物「坂越牡蠣（さ。',
   keywords: '赤穂温泉 宿泊, 赤穂温泉 11月 12月, 銀波荘 赤穂, 潮彩きらら祥吉, 呑海楼, 赤穂パークホテル, 鹿久居荘, 坂越牡蠣 宿, 赤穂義士祭 宿泊, インフィニティ露天風呂 赤穂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/"
   },
   openGraph: {
-    title: '【11・12月兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒・瀬戸内インフィニティ絶景露天の宿5選',
+    title: '【冬の兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒',
     description: '11月下旬を迎えると、瀬戸内海・播磨灘に面した兵庫県「播州赤穂温泉」は、名水百選千種川の森のミネラルが注ぎ込む坂越湾で育つ名物「坂越牡蠣（さ。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,7 +68,7 @@ export default function AkoOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/"
         },
-        "headline": "【11・12月兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒・瀬戸内インフィニティ絶景露天の宿5選",
+        "headline": "【冬の兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒",
         "description": "11月下旬を迎えると、瀬戸内海・播磨灘に面した兵庫県「播州赤穂温泉」は、名水百選千種川の森のミネラルが注ぎ込む坂越湾で育つ名物「坂越牡蠣（さこしかき）」の本格解禁とともに一年で最も美食の熱気に沸き立ちます。大粒で火を通しても縮まず、甘く濃厚なミルキーさを誇る坂越牡蠣の焼き・蒸し・鍋・フライのフルコースを堪能。さらに12月14日は赤穂浪士討ち入りの「赤穂義士祭」が開催され、城下町全体が歴史絵巻の賑わいに包まれます。波打ち際すれすれのインフィニティ露天風呂で瀬戸内の夕日と海に溶け込む至福の湯浴みを満喫する厳選旅館5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/19403/19403.jpg",
         "datePublished": "2026-10-25T07:00:00+09:00",
@@ -110,54 +110,7 @@ export default function AkoOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "赤穂温泉の11月・12月の気候や気温、海の様子はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "瀬戸内海特有の温暖な気候に恵まれた兵庫県赤穂市は、冬でも晴天率が非常に高く、東北や日本海側のような豪雪に見舞われることはありません。11月上旬から中旬の最高気温は15〜18℃、最低気温は7〜10℃前後で、日中は日差しがあれば上着なしでも散策できる穏やかさです。11月下旬から12月に入ると最高気温が10〜13℃、朝晩は2〜5℃まで冷え込みますが、氷点下になる日は稀です。ただし赤穂御崎の海沿いは播磨灘からの潮風が吹き付けるため、体感温度は低くなります。風を通さないウールコートやライトダウン、ストールなどをご準備いただくと、岬の散策や露天風呂の湯浴みを快適にお楽しみいただけます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「坂越牡蠣（さこしかき）」はなぜ日本一美味しいと言われるのですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "坂越牡蠣が育つ坂越湾は、名水百選に選ばれる清流「千種川（ちくさがわ）」が豊かな森のミネラルと良質な植物プランクトンを豊富に運び込む特別な海域です。さらに湾口が生島（国の天然記念物）や岬に守られて波が極めて穏やかなため、牡蠣にストレスがかかりません。通常2〜3年かかる牡蠣の成長が、坂越ではわずか1年（一年牡蠣）で大粒かつ丸々と肥育されます。1年物は殻が薄くて身がぎっしり詰まっており、加熱しても身が縮まないのが最大の特徴。特有の磯臭さやえぐみが一切なく、清らかな甘みとクリーミーなコクが際立ち、一度食べると他の牡蠣が食べられなくなると全国の美食家に絶賛されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "12月14日に開催される「赤穂義士祭」とはどんなお祭りですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "元禄15年（1702年）12月14日、赤穂藩の筆頭家老・大石内蔵助をはじめとする赤穂四十七士が吉良上野介邸へ討ち入りを果たした史実を称え、毎年12月14日に赤穂市全域で開催される市内最大の歴史伝統祭です。最大の見どころは「義士行列」で、大石内蔵助役の著名な俳優を先頭に、陣羽織に身を包んだ四十七士が市街地や赤穂城跡を堂々と練り歩きます。また、大名行列や義士娘パレード、忠臣蔵名場面の寸劇などが繰り広げられ、全国から十万人規模の忠臣蔵ファンや観光客が訪れ、城下町全体が江戸時代へとタイムスリップしたような熱気に包まれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "京阪神や東京方面からのアクセス方法と周辺観光の回り方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鉄道アクセスが極めて良好です。JR山陽本線・東海道本線の新快速を利用すれば、JR大阪駅から播州赤穂駅まで乗り換えなし約1時間35分、三ノ宮駅から約1時間15分で到着します。東京方面からは東海道・山陽新幹線で姫路駅または相生駅まで行き、赤穂線に乗り換えて約25〜30分です。播州赤穂駅からは各旅館の送迎バスや路線バスで約10〜15分で赤穂御崎・温泉街に到着します。車の場合は山陽自動車道・赤穂ICより約10〜15分。赤穂城跡、大石神社、息継ぎ井戸、坂越の古い町並み（坂越浦）などをめぐるドライブや観光がスムーズに楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "赤穂温泉の泉質の特徴と「インフィニティ露天風呂」の夕日の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "赤穂温泉の泉質は「強塩・高張性弱アルカリ性カルシウム・ナトリウム-塩化物温泉」。地下深くから湧き出る源泉は塩分濃度が非常に高く、海水の成分に似たミネラルを豊富に含んでいます。この強塩泉は浸かるだけで皮膚表面に塩分の皮膜を作り、体内の熱を逃がさないため「熱の湯」と呼ばれ、冷え性や関節痛、美肌に優れた効果を発揮します。また、赤穂御崎は「日本の夕陽百選」に選定された絶景地。銀波荘をはじめとする海沿いのインフィニティ露天風呂に浸かると、夕方16時30分〜17時頃、海と空と浴槽が黄金色から茜色のグラデーションに染まり、奇跡のような夕景湯浴みが堪能できます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function AkoOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月兵庫・播州赤穂温泉】<br className="hidden sm:inline" />
             播磨灘夕景と11月解禁坂越牡蠣・インフィニティ絶景露天の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             11月下旬の解禁を迎えた名物「坂越牡蠣」のミルキーな甘みと、12月14日赤穂義士祭の歴史絵巻。瀬戸内海の波打ち際と一体化するインフィニティ露天風呂で夕日に抱かれる極上ステイ。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒・瀬戸内インフィニティ絶景露天の宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/"} />
+        <ShareButtons title={"【冬の兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒"} url={"https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -616,7 +576,17 @@ export default function AkoOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒・瀬戸内インフィニティ絶景露天の宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/"} />
+        <ShareButtons title={"【冬の兵庫・播州赤穂温泉の播磨灘夕景と11月解禁坂越牡蠣】赤穂義士祭の歴史情緒"} url={"https://croud-travel.pages.dev/winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-ako-onsen-sakoshi-oyster-infinity-stay" />
 </div>

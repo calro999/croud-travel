@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   keywords: '日本三大カルデラ・大自然ジオ特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大カルデラ＆地球の息吹・巨大火口原パノラマと名湯宿×ふるさと納税厳選ガイド阿蘇・箱根・屈斜路',
-    description: '大地の鼓動を肌で感じるジオパークの驚異！世界屈指の複式カルデラと外輪山の大パノラマ「阿蘇カルデラ」阿蘇内牧温泉阿蘇プラザホテル、富士山を望むカルデラ湖畔のリゾート「箱根カルデラ（芦ノ湖）」箱根はなをり、日本最大のカルデラ湖と屈斜路ブルー「屈斜路・摩周カルデラ」屈斜路プリンスホテル。日本三大カルデラの絶景温泉宿を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '大地の鼓動を肌で感じるジオパークの驚異！世界屈指の複式カルデラと外輪山の大パノラマ「阿蘇カルデラ」阿蘇内牧温泉阿蘇プラザホテル、富士山を望むカルデラ湖畔のリゾート「箱根カルデラ（芦ノ湖）」箱根はなをり、日本最大のカルデラ湖と屈斜路ブルー「屈斜路・摩周カルデラ」屈斜路プリンスホテル。日本三大カルデラの…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-calderas-geopark-stay/',
     siteName: 'トラベルポータル',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大カルデラ・大自然ジオ特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大カルデラ＆巨大火口原パノラマ名湯宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             数万年前の巨大噴火によって大地が陥没し、息をのむ雄大な凹地地形を形成した「日本三大カルデラ」――東西約18km・南北約25kmにおよびカルデラ内に町や鉄道が広がる世界最大級のスケールを誇る熊本の「阿蘇カルデラ」、中央火口丘や芦ノ湖・仙石原を擁し霊峰富士を仰ぎ見る日本屈指の温泉郷を形成した神奈川の「箱根カルデラ」、そして周囲約57kmに及ぶ日本最大のカルデラ湖であり冬には白鳥が飛来し砂湯が湧き出る北海道道東の「屈斜路カルデラ」。大地の鼓動が育んだ濃厚な天然温泉に身を浸し、あか牛・相模湾の海の幸・北海道の極上ジビエや海鮮を味わうダイナミックな休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -171,7 +178,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「阿蘇内牧温泉 阿蘇プラザホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「阿蘇内牧温泉 阿蘇プラザホテル」へは、ＪＲ阿蘇駅よりバスにて１０分。最寄りの阿蘇駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「阿蘇内牧温泉 阿蘇プラザホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「阿蘇内牧温泉 阿蘇プラザホテル」は『人気の展望露天風呂から阿蘇のパノラマビューを満喫！旬の会席を堪能♪。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「阿蘇内牧温泉 阿蘇プラザホテル」と「箱根・芦ノ湖 はなをり」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「阿蘇内牧温泉 阿蘇プラザホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「阿蘇内牧温泉 阿蘇プラザホテル」へは、ＪＲ阿蘇駅よりバスにて１０分。最寄りの阿蘇駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「阿蘇内牧温泉 阿蘇プラザホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「阿蘇内牧温泉 阿蘇プラザホテル」は『人気の展望露天風呂から阿蘇のパノラマビューを満喫！旬の会席を堪能♪ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「阿蘇内牧温泉 阿蘇プラザホテル」と「箱根・芦ノ湖 はなをり」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -657,6 +664,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大カルデラ＆地球の息吹・巨大火口原パノラマと名湯宿×ふるさと納税厳選ガイド阿蘇・箱根・屈斜路"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-calderas-geopark-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-calderas-geopark-stay" />
 </div>

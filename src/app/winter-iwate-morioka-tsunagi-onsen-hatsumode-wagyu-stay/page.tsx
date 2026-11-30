@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選',
-  description: '冬の盛岡は、冠雪した霊峰・岩手山（南部片富士）が澄み渡る青空に凛とそびえ立ち。',
+  title: '【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺',
+  description: '冬の盛岡は、冠雪した霊峰・岩手山（南部片富士）が澄み渡る青空に凛とそびえ立ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '盛岡 ホテル, 繋温泉 旅館, つなぎ温泉 宿泊, 盛岡八幡宮 初詣, 岩手山 絶景, 盛岡三大麺, ホテル紫苑, 愛真館, ドーミーイン盛岡, 11月 12月 1月 盛岡 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選',
-    description: '冬の盛岡は、冠雪した霊峰・岩手山（南部片富士）が澄み渡る青空に凛とそびえ立ち。',
+    title: '【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺',
+    description: '冬の盛岡は、冠雪した霊峰・岩手山（南部片富士）が澄み渡る青空に凛とそびえ立ち。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/10629/10629.jpg' , alt: "【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/10629/10629.jpg' , alt: "【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺"}]
   }
 };
 
@@ -77,7 +77,7 @@ export default function IwateMoriokaPage() {
               roomTip: "デラックスツインルーム。30平米を超えるゆったりとした間取りにシモンズ社製ベッドを配置し、冬の冷え切った体を快適な暖かさで迎える極上の安らぎ空間。",
               gourmetTip: "「日本料理対滝閣・前沢牛フィレ肉と三陸冬魚の会席ディナー」。極上肉の繊細な旨味と、旬の三陸産寒ヒラメのお造りが饗宴するホテル自慢の贅沢ディナー。",
               highlights: [
-                "JR盛岡駅直結の最高級シティホテル・洗練されたヨーロピアン空間・前沢牛本格ディナー",
+                "JR盛岡駅直結の極上シティホテル・洗練されたヨーロピアン空間・前沢牛本格ディナー",
                 "日本料理やフランス料理の名店を館内に併設・地元食材を活かした記念日ディナー",
                 "出張から記念日旅行まで対応・北東北随一の格式と上質なサービス"
               ]
@@ -150,7 +150,7 @@ export default function IwateMoriokaPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選",
+        "headline": "【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺",
         "description": "冬の盛岡は、冠雪した霊峰・岩手山（南部片富士）が澄み渡る青空に凛とそびえ立ち、白鳥が飛来する中津川や風情あるレトロな赤レンガ建築が雪景色に包まれる特別な季節。11月下旬の初雪から1月の盛岡八幡宮新春初詣や伝統の裸参りまで、冬の静寂と歴史の温もりが満ちています。湯量豊富な繋温泉（つなぎ温泉）の源泉掛け流し美肌湯に浸かり、名物の盛岡三大麺（熱々じゃじゃ麺・わんこそば・盛岡冷麺）や極上の雫石牛・前沢牛のすき焼き鍋を堪能する冬の温泉旅。楽天APIから最新取得した信頼の名宿5選を徹底特集します。",
         "url": 'https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/',
         "publisher": {
@@ -200,7 +200,7 @@ export default function IwateMoriokaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選",
+    "headline": "【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺",
     "description": "冬の盛岡は、冠雪した霊峰・岩手山（南部片富士）が澄み渡る青空に凛とそびえ立ち、白鳥が飛来する中津川や風情あるレトロな赤レンガ建築が雪景色に包まれる特別な季節。11月下旬の初雪から1月の盛岡八幡宮新春初詣や伝統の裸参りまで、冬の静寂と歴史の温もりが満ちています。湯量豊富な繋温泉（つなぎ温泉）の源泉掛け流し美肌湯に浸かり、名物の盛岡三大麺（熱々じゃじゃ麺・わんこそば・盛岡冷麺）や極上の雫石牛・前沢牛のすき焼き鍋を堪能する冬の温泉旅。楽天APIから最新取得した信頼の名宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/",
     "publisher": {
@@ -214,7 +214,7 @@ export default function IwateMoriokaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選", "item": "https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺", "item": "https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/" }
     ]
   };
 
@@ -235,6 +235,13 @@ export default function IwateMoriokaPage() {
             11月・12月・1月冬の特選旅｜岩手・盛岡＆繋温泉
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！<br className="hidden sm:inline" /> 繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             東北新幹線で東京から約2時間10分。冬の盛岡は、澄み切った北国の青空の下、純白の雪を戴く雄大な霊峰・岩手山（南部片富士）が凛然と輝く美しい季節です。盛岡八幡宮での新春初詣や厳寒の伝統行事「裸参り」、白鳥が遊ぶ中津川沿いの赤レンガレトロ建築散策、そして湯量豊かな繋温泉の雪見露天風呂。盛岡三大麺（熱々じゃじゃ麺・わんこそば・盛岡冷麺）や雫石牛を味わい尽くす冬籠もりの旅へご案内します。
           </p>
@@ -246,7 +253,7 @@ export default function IwateMoriokaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/"} />
+        <ShareButtons title={"【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺"} url={"https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -556,7 +563,17 @@ export default function IwateMoriokaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺・雫石牛に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/"} />
+        <ShareButtons title={"【冬の盛岡】冬の盛岡八幡宮新春開運初詣＆岩手山白銀パノラマ！繋温泉の美肌いで湯と盛岡三大麺"} url={"https://croud-travel.pages.dev/winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-morioka-tsunagi-onsen-hatsumode-wagyu-stay" />
 </div>

@@ -186,7 +186,7 @@ export default function KanazawaEarlyMorningBreakfastPage() {
     <main className="min-h-screen bg-slate-950 text-slate-100 selection:bg-amber-500 selection:text-slate-950 font-sans pb-24">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「朝7時から開いている海鮮丼・絶品おにぎり・純喫茶モーニング」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"金沢駅・近江町市場 早朝朝食おすすめ7選：朝7時から開いている海鮮丼・絶品おにぎり・純喫茶モーニングエリアでは、「ガーデンホテル金沢」（楽天評価★4.06・クチコミ2145件、所在地：石川県金沢市本町2-16-16）をはじめとする宿を拠点にし、最寄り駅（金沢）やアクセス条件（ＪＲ金沢駅東口ガラスドーム正面－駅舎より横断歩道を１つ渡るだけ 徒歩1分です。金沢が初めての方でも迷わずご来館頂けます。）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ガーデンホテル金沢」は1名あたり¥3,000〜）や駐車場条件（平地駐車場（7台）がホテル裏手にございます。1泊1,000円で先着順でございます。）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「朝7時から開いている海鮮丼・絶品おにぎり・純喫茶モーニング」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 金沢駅・近江町市場 早朝朝食おすすめ7選：朝7時から開いている海鮮丼・絶品おにぎり・純喫茶モーニングでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       {/* ヒーローセクション（アンバーゴールド調） */}
       <section className="relative overflow-hidden bg-gradient-to-b from-amber-950/60 via-slate-900 to-slate-950 pt-16 pb-20 border-b border-amber-500/20">
@@ -196,6 +196,13 @@ export default function KanazawaEarlyMorningBreakfastPage() {
             <span className="animate-pulse">🌅</span> 早朝6:30・7:00台から動ける北陸美食案内
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight leading-snug mb-5">「金沢駅・近江町市場 早朝朝食おすすめ7選」 <span className="block text-amber-400 mt-2 text-xl sm:text-3xl font-black"> 朝7時から開いている海鮮丼・絶品おにぎり・純喫茶モーニング </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
             夜行高速バスや北陸新幹線の始発で金沢駅に降り立った瞬間から旅は始まっています。
             日中は大行列の近江町市場海鮮丼を待ち時間ゼロで味わう裏ワザから、金沢駅直結の炊きたて米おにぎり、
@@ -389,7 +396,7 @@ export default function KanazawaEarlyMorningBreakfastPage() {
                           {hotel.address1 && (
                             <span className="text-slate-400">
                               ({hotel.address1}
-                              {hotel.address2 ? ` ${hotel.address2}` : ""})
+                              ,{hotel.address2 ? ` ${hotel.address2}` : ""})
                             </span>
                           )}
                         </div>
@@ -402,7 +409,7 @@ export default function KanazawaEarlyMorningBreakfastPage() {
                           </p>
                         )}
 
-                        {hotel.access && (
+                        ,{hotel.access && (
                           <p className="text-[11px] text-slate-400">
                             🚌 {hotel.access}
                           </p>

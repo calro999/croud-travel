@@ -7,11 +7,11 @@ import { Star, MapPin, Sparkles, CheckCircle2, ChevronRight, Award, ExternalLink
 
 export const metadata: Metadata = {
   title: 'せせらぎがBGM。清流の息吹を感じる渓流沿い専用露天風呂付き極上宿5選',
-  description: '2026年最新！目の前を流れる清流と新緑・紅葉の絶景！マイナスイオンあふれる渓流沿い客室露天風呂と川床料理で心洗われる隠れ家温泉旅館5選。',
+  description: '2026年最新！目の前を流れる清流と新緑・紅葉の絶景！マイナスイオンあふれる渓流沿い客室露天風呂と川床料理で心洗われる隠れ家温泉旅館5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: ["2026年", "日本全国", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
     title: 'せせらぎがBGM。清流の息吹を感じる渓流沿い専用露天風呂付き極上宿5選',
-    description: '2026年最新！目の前を流れる清流と新緑・紅葉の絶景！マイナスイオンあふれる渓流沿い客室露天風呂と川床料理で心洗われる隠れ家温泉旅館5選。',
+    description: '2026年最新！目の前を流れる清流と新緑・紅葉の絶景！マイナスイオンあふれる渓流沿い客室露天風呂と川床料理で心洗われる隠れ家温泉旅館5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/luxury-private-onsen-with-scenic-creek-view/',
   },
@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 渓流プライベート露天×清流マイナスイオン
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「せせらぎがBGM。清流の息吹を感じる渓流沿い専用露天風呂付き極上宿5選」せせらぎがBGM。清流の息吹を感じる渓流沿い専用露天風呂付き極上宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             耳を澄ませば響く心地よいせせらぎの音と、木々の間を吹き抜ける清らかな川風。客室専用の露天風呂から間近に清流を眺め、川床会席や地元名物料理に舌鼓を打つ、都会では味わえない極上のネイチャーリトリート。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」へは、車で関越自動車道・水上ＩＣから３０分・ＪＲで上越線 水上駅より 湯ノ小屋行きバスで藤原スキー場入口下車900M。最寄りの水上駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」は『１１種の貸切露天風呂や滝を望む高台の露天風呂など湯めぐりを満喫！高原ＢＢＱプランも大人気！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」と「中ノ沢温泉 庭園露天風呂の宿 朝日屋旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」へは、車で関越自動車道・水上ＩＣから３０分・ＪＲで上越線 水上駅より 湯ノ小屋行きバスで藤原スキー場入口下車900M。最寄りの水上駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」は『１１種の貸切露天風呂や滝を望む高台の露天風呂など湯めぐりを満喫！高原ＢＢＱプランも大人気！ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「１１種類の貸切露天風呂 水上高原／奥利根温泉 ホテルサンバード」と「中ノ沢温泉 庭園露天風呂の宿 朝日屋旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -870,6 +877,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"せせらぎがBGM。清流の息吹を感じる渓流沿い専用露天風呂付き極上宿5選"} url={"https://croud-travel.pages.dev/luxury-private-onsen-with-scenic-creek-view/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="luxury-private-onsen-with-scenic-creek-view" />
 </div>

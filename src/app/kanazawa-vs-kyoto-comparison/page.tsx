@@ -8,17 +8,17 @@ import path from "path";
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/kanazawa-vs-kyoto-comparison/" },
   title: "金沢 vs 京都 どっちが面白い？：食べ歩き・美術館・温泉・費用で古都対決",
-  description: "金沢と京都、古都2大巨頭を「食・美・湯・金」の4軸で徹底比較。海鮮丼 vs 京懐石、兼六園 vs 清水寺、旅行費用の差まで。",
+  description: "金沢と京都、古都2大巨頭を「食・美・湯・金」の4軸で徹底比較。海鮮丼 vs 京懐石、兼六園 vs 清水寺、旅行費用の差まで。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。",
   keywords: ["金沢", "vs", "京都", "どっちが面白い？", "食べ歩き", "美術館", "温泉"],
   openGraph: {
     title: "金沢 vs 京都 どっちが面白い？：食べ歩き・美術館・温泉・費用で古都対決",
-    description: "金沢と京都、古都2大巨頭を「食・美・湯・金」の4軸で徹底比較。海鮮丼 vs 京懐石、兼六園 vs 清水寺、旅行費用の差まで。",
+    description: "金沢と京都、古都2大巨頭を「食・美・湯・金」の4軸で徹底比較。海鮮丼 vs 京懐石、兼六園 vs 清水寺、旅行費用の差まで。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "金沢 vs 京都 どっちが面白い？：食べ歩き・美術館・温泉・費用で古都対決",
-    description: "金沢と京都、古都2大巨頭を「食・美・湯・金」の4軸で徹底比較。海鮮丼 vs 京懐石、兼六園 vs 清水寺、旅行費用の差まで。",
+    description: "金沢と京都、古都2大巨頭を「食・美・湯・金」の4軸で徹底比較。海鮮丼 vs 京懐石、兼六園 vs 清水寺、旅行費用の差まで。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。",
   }
 };
 
@@ -73,6 +73,13 @@ export default function KanazawaVsKyotoPage() {
       <div className="max-w-4xl mx-auto px-4 py-12 md:py-16">
         <header className="mb-16 text-center">
           <h1 className="font-journal-serif text-3xl md:text-5xl font-bold text-[#8b5a2b] leading-tight mb-4">「金沢 vs 京都 どっちが面白い？」<br/> 食べ歩き・美術館・温泉・費用で古都対決</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-600 max-w-2xl mx-auto leading-relaxed">
             日本の伝統と文化が息づく二大古都、「小京都」とも呼ばれる金沢と、本家・京都。
             どちらも魅力が溢れていますが、「今度の旅行、どっちに行こう？」と迷う方も多いはず。
@@ -216,10 +223,7 @@ export default function KanazawaVsKyotoPage() {
             </p>
           </div>
         </div>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"金沢と京都、初めての古都旅行ならどちらを選ぶべき？","acceptedAnswer":{"@type":"Answer","text":"圧倒的な寺社仏閣のスケールと千年の歴史を体感したいなら京都。一方、観光スポットが金沢駅周辺のコンパクトなエリアに集中しており、1泊2日で街歩き・現代アート・日本海の新鮮な海鮮丼をすべて制覇したいなら金沢が抜群に回りやすいです。"}},{"@type":"Question","name":"混雑を避けてゆったり観光したい場合は？","acceptedAnswer":{"@type":"Answer","text":"混雑回避なら金沢がおすすめ。京都は通年で国内外からの観光客が多く市バスも満員になりがちですが、金沢は兼六園や茶屋街も朝夕は非常に落ち着いており、ゆったりとした時間の流れを楽しめます。"}}]}) }}
-        />
+        
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       </section>

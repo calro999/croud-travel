@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き＆熱々名物ほうとう会席の宿5選',
+  title: '【冬の富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き',
   description: '11月から12月にかけて富士五湖・河口湖畔は、1年の中で最も空気が澄み渡り、雪化粧を纏った霊峰富士の絶景が美しく輝く年間最高のシーズンを迎えます。',
   keywords: '富士河口湖温泉 宿泊, 河口湖 11月 12月, 富士山 逆さ富士, 紅富士 露天風呂, 秀峰閣 湖月, ラビスタ富士河口湖, 湖南荘, 富士ビューホテル, 若草の宿 丸栄, 甲州牛 すき焼き, ほうとう, 山梨 温泉 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き＆熱々名物ほうとう会席の宿5選',
+    title: '【冬の富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き',
     description: '11月から12月にかけて富士五湖・河口湖畔は、1年の中で最も空気が澄み渡り、雪化粧を纏った霊峰富士の絶景が美しく輝く年間最高のシーズンを迎えます。',
     url: 'https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/43939/43939.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き＆熱々名物ほうとう会席の宿5選",
+        alt: "【冬の富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き",
       }
     ],
   },
@@ -55,7 +55,7 @@ const faqList = [
   },
   {
     "q": "冬の河口湖旅行で味わうべきおすすめご当地グルメは？",
-    "a": "冬の河口湖で絶対に味わいたいのが、山梨を代表する郷土料理「ほうとう」です。平打ちの太麺を、かぼちゃ、里芋、白菜、ごぼうなどの冬野菜とともに自家製味噌仕立ての出汁でじっくり煮込んだ熱々の鍋は、冷えた体を芯から温めてくれます。また、山梨県が誇るブランド黒毛和牛「甲州牛」のすき焼きやステーキ、富士山の清らかな湧水で育てられる肉厚な「甲斐サーモン」、地元のワイナリーで醸造された甲州ワインも格別の味わいです。"
+    "a": "冬の河口湖でぜひ味わいたいのが、山梨を代表する郷土料理「ほうとう」です。平打ちの太麺を、かぼちゃ、里芋、白菜、ごぼうなどの冬野菜とともに自家製味噌仕立ての出汁でじっくり煮込んだ熱々の鍋は、冷えた体を芯から温めてくれます。また、山梨県が誇るブランド黒毛和牛「甲州牛」のすき焼きやステーキ、富士山の清らかな湧水で育てられる肉厚な「甲斐サーモン」、地元のワイナリーで醸造された甲州ワインも格別の味わいです。"
   },
   {
     "q": "東京方面から河口湖温泉へのアクセス方法は？",
@@ -70,7 +70,7 @@ export default function KawaguchikoOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay#article",
-        "headline": "【11・12月富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き＆熱々名物ほうとう会席の宿5選",
+        "headline": "【冬の富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き",
         "description": "11月から12月にかけて富士五湖・河口湖畔は、1年の中で最も空気が澄み渡り、雪化粧を纏った霊峰富士の絶景が美しく輝く年間最高のシーズンを迎えます。早朝の朝日に赤く染まる「紅富士」や湖面に映る「逆さ富士」を望む展望客室露天風呂、硫酸塩泉のまろやかな温まり美肌湯、山梨が誇る最高峰ブランド黒毛和牛「甲州牛」のすき焼きや陶板ステーキ、熱々のかぼちゃ名物ほうとう会席を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/43939/43939.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function KawaguchikoOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "河口湖から富士山が最も綺麗に見える時期と時間帯はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "富士山が最もくっきりと美しく見える確率は、11月から12月にかけてが年間で最高となります。この時期は冬型の気圧配置により空気が乾燥し、大気中の水蒸気や塵が極めて少なくなるためです。特に狙い目なのは早朝（日の出直後から午前9時頃まで）です。風が穏やかな早朝は、河口湖の波が静まり返り、湖面に雪化粧した富士山がそのまま映り込む「逆さ富士」や、朝日を浴びて山肌がピンクから赤へと染まる「紅富士（あかふじ）」に出会える確率が最も高くなります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "富士河口湖温泉郷の泉質や特徴、効能について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "富士河口湖温泉郷には主に5つの源泉があり、泉質は「カルシウム・ナトリウム・硫酸塩・塩化物泉」が中心です。無色透明でさらりとした肌ざわりながら、硫酸塩泉の引き締め効果と塩化物泉の高い保湿・保温効果を併せ持っています。「傷の湯」「温まりの湯」として古くから知られ、入浴後も肌の潤いを逃さず、冷え性や神経痛、疲労回復、乾燥肌の改善に高い効果が期待できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の河口湖の寒さや路面凍結状況は？雪道対策は必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "河口湖は標高約830メートルに位置するため、東京都心よりも気温が約5℃〜8℃低くなります。11月は最高気温13℃前後、朝晩は2℃前後に低下します。12月に入ると最高気温でも7℃前後、夜間や早朝はマイナス3℃〜マイナス5℃以下まで冷え込みます。11月下旬以降は峠道や日陰を中心に路面凍結（ブラックアイスバーン）が発生するため、お車で訪れる場合は必ずスタッドレスタイヤを装着してください。服装は厚手のロングダウン、手袋、マフラー、耳当て、保温インナーが必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の河口湖旅行で味わうべきおすすめご当地グルメは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の河口湖で絶対に味わいたいのが、山梨を代表する郷土料理「ほうとう」です。平打ちの太麺を、かぼちゃ、里芋、白菜、ごぼうなどの冬野菜とともに自家製味噌仕立ての出汁でじっくり煮込んだ熱々の鍋は、冷えた体を芯から温めてくれます。また、山梨県が誇るブランド黒毛和牛「甲州牛」のすき焼きやステーキ、富士山の清らかな湧水で育てられる肉厚な「甲斐サーモン」、地元のワイナリーで醸造された甲州ワインも格別の味わいです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京方面から河口湖温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東京方面からは、新宿駅よりJR中央線特急「富士回遊（ふじかいゆう）」を利用すれば、乗り換えなし最速1時間53分で富士急行線・河口湖駅に直通します。また、バスタ新宿、東京駅、渋谷駅など都内主要バスターミナルから河口湖駅行きの直通高速バスが頻繁に運行されており（所要約1時間45分〜2時間）、渋滞がなければ非常に手軽で快適にアクセスできます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function KawaguchikoOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】<br className="hidden sm:inline" />
             湖畔展望露天・極上甲州牛すき焼き＆熱々名物ほうとう会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             標高830メートルの湖畔で仰ぐ、雪化粧を纏った霊峰富士の圧倒的な神々しさ。早朝の紅富士と静寂の逆さ富士を客室露天風呂から眺め、とろける甲州牛とあつあつの名物ほうとうに舌鼓を打つ至高の冬旅。
           </p>
@@ -311,7 +272,7 @@ export default function KawaguchikoOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き＆熱々名物ほうとう会席の宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay/"} />
+        <ShareButtons title={"【冬の富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き"} url={"https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -697,7 +658,17 @@ export default function KawaguchikoOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き＆熱々名物ほうとう会席の宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay/"} />
+        <ShareButtons title={"【冬の富士河口湖温泉郷の澄み渡る白銀富士と紅富士絶景】湖畔展望露天・極上甲州牛すき焼き"} url={"https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamanashi-kawaguchiko-onsen-fuji-view-koshu-beef-stay" />
 </div>

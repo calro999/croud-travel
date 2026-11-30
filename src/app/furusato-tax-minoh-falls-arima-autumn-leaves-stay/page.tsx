@@ -5,15 +5,15 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西',
-  description: '11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+  title: '日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税',
+  description: '11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。極上神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
   keywords: ["日本の滝百選", "箕面大滝の冬の温泉情緒美", "日本最古の名湯", "2026年末・冬休み対応", "関西", "旅宿クラウド", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西',
-    description: '11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
+    title: '日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税',
+    description: '11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。極上神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -27,7 +27,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "日本の滝百選・箕面大滝の冬の温泉情緒美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税完全ガイド【2026年末駆け込み・冬旅】関西 | 旅宿クラウド",
-    "description": "11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
+    "description": "11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。極上神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-minoh-falls-arima-autumn-leaves-stay/",
     "publisher": {
       "@type": "Organization",
@@ -48,7 +48,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「有馬温泉 欽山」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 欽山」へは、神戸電鉄「有馬温泉駅」より徒歩５分・山陽新幹線「新神戸駅」よりバスにて約30分・大阪（梅田）より高速バスにて約55分。最寄りの有馬温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「有馬温泉 欽山」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 欽山」は『幾千年、伝えゆきたい日本の風雅。風情薫る欽山で雅な休日をお過ごしください。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 欽山」と「神戸牛と有馬温泉 天然金泉・銀泉の宿 有馬御苑」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「有馬温泉 欽山」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 欽山」へは、神戸電鉄「有馬温泉駅」より徒歩５分・山陽新幹線「新神戸駅」よりバスにて約30分・大阪（梅田）より高速バスにて約55分。最寄りの有馬温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「有馬温泉 欽山」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 欽山」は『幾千年、伝えゆきたい日本の風雅。風情薫る欽山で雅な休日をお過ごしください。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 欽山」と「神戸牛と有馬温泉 天然金泉・銀泉の宿 有馬御苑」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -68,9 +68,16 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               箕面大滝冬の温泉情緒＆有馬温泉・金泉銀泉極上名門旅館特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税厳選ガイド関西</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">日本の滝百選・箕面大滝の冬景色と名湯美＆日本最古の名湯・有馬温泉金泉銀泉名宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
-              11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。最高級神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
+              11月中旬〜12月上旬に見頃を迎える関西屈指の冬の観光名所「箕面大滝（大阪）」と、日本三古湯・三名泉の最高峰「有馬温泉（神戸）」。鉄分と塩分濃厚な赤褐色の「金泉」と無色透明の「銀泉」を誇る「欽山」「有馬御苑」「兵衛向陽閣」。極上神戸牛会席を、楽天ふるさと納税トラベルクーポンで実質2,000円で楽しむ完全ガイド。
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs md:text-sm text-amber-200/90 font-medium">
               <span className="flex items-center gap-1.5">
@@ -95,7 +102,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
         <section className="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/80 shadow-sm">
           <h2 className="text-xl md:text-2xl font-bold font-serif text-stone-800 mb-4 border-l-4 border-amber-600 pl-4">落差三十三メートルの瀑布を彩る燃えるような冬の温泉情緒と、地球の恵み湧き出る濃厚な金泉。大人の極上関西秋旅へ</h2>
           <p className="text-stone-700 text-sm md:text-base leading-relaxed">
-            大阪都心から電車でわずか約30分、日本の滝百選にも選ばれている「箕面大滝（明治の森箕面国定公園）」。11月中旬から12月上旬にかけて、落差33mの大滝を取り囲むモミジが一斉に真紅に染まり、轟音とともに流れ落ちる清流と冬の温泉情緒のコントラストは圧巻の美しさを誇ります。箕面名物の「冬景色の天ぷら」を片手に冬の温泉情緒狩りを楽しんだ後は、六甲山を越えて日本最古の名湯「神戸・有馬温泉」へ。地底深くから湧き出る濃厚な含鉄ナトリウム塩化物強塩高温泉「金泉」は、冷え性や関節痛を和らげ身体の芯から温めてくれる世界屈指の泉質。さらにラドンや炭酸を含む「銀泉」との贅沢な入り比べが叶います。数寄屋造りの静寂とミシュラン掲載の京風創作懐石を誇る最高級料亭旅館「有馬温泉 欽山」、有馬の中心街に位置し金泉・銀泉の両方と神戸牛を堪能できる「有馬御苑」、そして創業七百年・三つの趣異なる大浴場「一の湯・二の湯・三の湯」を誇る老舗名門「兵衛向陽閣」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、贅沢至極の秋の有馬温泉ステイを満喫しましょう。
+            大阪都心から電車でわずか約30分、日本の滝百選にも選ばれている「箕面大滝（明治の森箕面国定公園）」。11月中旬から12月上旬にかけて、落差33mの大滝を取り囲むモミジが一斉に真紅に染まり、轟音とともに流れ落ちる清流と冬の温泉情緒のコントラストは圧巻の美しさを誇ります。箕面名物の「冬景色の天ぷら」を片手に冬の温泉情緒狩りを楽しんだ後は、六甲山を越えて日本最古の名湯「神戸・有馬温泉」へ。地底深くから湧き出る濃厚な含鉄ナトリウム塩化物強塩高温泉「金泉」は、冷え性や関節痛を和らげ身体の芯から温めてくれる世界屈指の泉質。さらにラドンや炭酸を含む「銀泉」との贅沢な入り比べが叶います。数寄屋造りの静寂とミシュラン掲載の京風創作懐石を誇る極上料亭旅館「有馬温泉 欽山」、有馬の中心街に位置し金泉・銀泉の両方と神戸牛を堪能できる「有馬御苑」、そして創業七百年・三つの趣異なる大浴場「一の湯・二の湯・三の湯」を誇る老舗名門「兵衛向陽閣」。楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期限3年）を使って実質自己負担2,000円で賢く予約し、贅沢至極の秋の有馬温泉ステイを満喫しましょう。
           </p>
         </section>
 
@@ -135,7 +142,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   03
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">世界に誇る「最高級神戸牛」のステーキ・しゃぶしゃぶ＆本格京風懐石料理</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">世界に誇る「極上神戸牛」のステーキ・しゃぶしゃぶ＆本格京風懐石料理</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
                 きめ細やかな霜降りと上品な甘みが口の中でとろける神戸牛。旬の松茸や丹波栗を取り入れた繊細な秋の懐石料理が特別な夜を彩ります。
@@ -559,7 +566,7 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -612,6 +619,16 @@ export default function FurusatoMinohFallsArimaAutumnLeavesStayPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-minoh-falls-arima-autumn-leaves-stay" />
 </div>
         </section>

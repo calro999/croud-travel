@@ -127,6 +127,13 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「大人数・10人以上OK グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-sky-200 to-violet-200"> 全棟貸切・サークル合宿・3世代家族 </span> <br /> 大型BBQスペース＆一棟貸しヴィラ厳選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-indigo-100/90 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
             サークル仲間や大学同期の同窓会、会社のチームビルディング、祖父母から孫まで揃う3世代ファミリー旅行。
             他のお客様に気兼ねなく笑い合える「全棟貸切」「大型一棟貸し古民家・ヴィラ」を徹底厳選。大人数用BBQグリルや巨大ファイヤーピット完備の極上宿をご紹介します。
@@ -272,7 +279,7 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
                       大人数対応グランピング＆貸切ヴィラ
                     </div>
                   )}
-                  {hotel.reviewAverage && (
+                  ,{hotel.reviewAverage && (
                     <div className="absolute bottom-3 left-3 bg-slate-900/85 backdrop-blur-xs text-white text-xs font-bold px-3 py-1.5 rounded-xl flex items-center gap-1.5 shadow">
                       <span className="text-amber-400 font-bold">★</span>
                       <span>{hotel.reviewAverage.toFixed(1)}</span>
@@ -613,6 +620,16 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行"} url={"https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="silver-week-glamping-large-group-charter-guide" />
 </div>

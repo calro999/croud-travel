@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分・日田温泉",
-  description: '水郷（すいきょう）と称される大分県日田市。11月〜12月の寒暖差が生み出す三隈川の幻想的な「川霧」と、江戸幕府直轄の天領として栄えた「豆田町」の白壁土蔵が連なる歴史情緒。パリッとした麺の食感がやみつきになる元祖「日田焼きそば」や老舗酒蔵の吟醸酒、とろける豊後牛（おおいた和牛）を堪能し、三隈川を一望する源泉掛け流し美肌温泉に浸る初冬の厳選名宿5選。',
+  title: "【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分",
+  description: '水郷（すいきょう）と称される大分県日田市。11月〜12月の寒暖差が生み出す三隈川の幻想的な「川霧」と、江戸幕府直轄の天領として栄えた「豆田町」の白壁土蔵が連なる歴史情緒。パリッとした麺の食感がやみつきになる元祖「日田焼きそば」や老舗酒蔵の吟醸酒、とろける豊後牛（おおいた和牛）を堪能し、三隈川を一望する源泉掛け…',
   keywords: '大分県, 豆田町, 温泉, 11月旅行, 12月旅行, 冬休み旅行, 初冬旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分・日田温泉",
-    description: '水郷（すいきょう）と称される大分県日田市。11月〜12月の寒暖差が生み出す三隈川の幻想的な「川霧」と、江戸幕府直轄の天領として栄えた「豆田町」の白壁土蔵が連なる歴史情緒。パリッとした麺の食感がやみつきになる元祖「日田焼きそば」や老舗酒蔵の吟醸酒、とろける豊後牛（おおいた和牛）を堪能し、三隈川を一望する源泉掛け流し美肌温泉に浸る初冬の厳選名宿5選。',
+    title: "【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分",
+    description: '水郷（すいきょう）と称される大分県日田市。11月〜12月の寒暖差が生み出す三隈川の幻想的な「川霧」と、江戸幕府直轄の天領として栄えた「豆田町」の白壁土蔵が連なる歴史情緒。パリッとした麺の食感がやみつきになる元祖「日田焼きそば」や老舗酒蔵の吟醸酒、とろける豊後牛（おおいた和牛）を堪能し、三隈川を一望する源泉掛け…',
     url: 'https://croud-travel.pages.dev/winter-oita-hita-onsen-mamedamachi-river-mist-hita-yakisoba-oita-wagyu-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function WinterFeaturePage() {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分・日田温泉！三隈川の川霧を望む屋形船情緒と名物日田焼きそば・おおいた和牛と美肌の名湯5選",
+                  "name": "【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分！三隈川の川霧を望む屋形船情緒と名物日田焼きそば・おおいた和牛と美肌の名湯5選",
                   "item": "https://croud-travel.pages.dev/winter-oita-hita-onsen-mamedamachi-river-mist-hita-yakisoba-oita-wagyu-stay/"
                 }
               ]
@@ -60,32 +60,7 @@ export default function WinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "三隈川の「川霧」はいつ、どこで見ることができますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "川霧は11月から12月の晴れた日の早朝（日の出直後から午前8時頃まで）に最もよく発生します。三隈川沿いの宿の露天風呂や客室からはもちろん、三隈川にかかる日ノ出橋や島内水辺公園周辺が絶好のビューポイントです。冷え込みが強く風が穏やかな朝ほど濃い霧が立ち込めます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "日田焼きそばの特徴とおすすめの食べ方は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "一般的な焼きそばと異なり、鉄板で麺の両面をじっくりと焼き、所々がパリパリ・ポリポリと香ばしく焦げ目がつくのが特徴です。そこに生モヤシと豚肉、ネギを加えて一気に炒め合わせます。卓上の紅生姜や胡椒、生卵をトッピングして味の変化を楽しむのが地元通の食べ方です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "冬でも日田温泉の「屋形船」は運航していますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "屋形船といえば夏の鵜飼いが有名ですが、冬期間（11月〜4月）も「冬の屋形船」として障子を閉め、船内にストーブやこたつを備えた暖かな空間で川面を進みながら会席料理を楽しむプランを通年運行している旅館があります（要事前予約）。静寂の冬の川下りは大変風流でおすすめです。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "三隈川の「川霧」はいつ、どこで見ることができますか？", "acceptedAnswer": {"@type": "Answer", "text": "川霧は11月から12月の晴れた日の早朝（日の出直後から午前8時頃まで）に最もよく発生します。三隈川沿いの宿の露天風呂や客室からはもちろん、三隈川にかかる日ノ出橋や島内水辺公園周辺が絶好のビューポイントです。冷え込みが強く風が穏やかな朝ほど濃い霧が立ち込めます。"}}, {"@type": "Question", "name": "日田焼きそばの特徴とおすすめの食べ方は？", "acceptedAnswer": {"@type": "Answer", "text": "一般的な焼きそばと異なり、鉄板で麺の両面をじっくりと焼き、所々がパリパリ・ポリポリと香ばしく焦げ目がつくのが特徴です。そこに生モヤシと豚肉、ネギを加えて一気に炒め合わせます。卓上の紅生姜や胡椒、生卵をトッピングして味の変化を楽しむのが地元通の食べ方です。"}}, {"@type": "Question", "name": "冬でも日田温泉の「屋形船」は運航していますか？", "acceptedAnswer": {"@type": "Answer", "text": "屋形船といえば夏の鵜飼いが有名ですが、冬期間（11月〜4月）も「冬の屋形船」として障子を閉め、船内にストーブやこたつを備えた暖かな空間で川面を進みながら会席料理を楽しむプランを通年運行している旅館があります（要事前予約）。静寂の冬の川下りは大変風流でおすすめです。"}}]
             }
           ])
         }}
@@ -98,7 +73,7 @@ export default function WinterFeaturePage() {
           <ChevronRight className="w-3 h-3 text-slate-400" />
           <Link href="/features/" className="hover:text-slate-800 transition">特集一覧</Link>
           <ChevronRight className="w-3 h-3 text-slate-400" />
-          <span className="text-slate-800 font-medium truncate max-w-xs">【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分・日田温泉！三隈川の川霧を望む屋形船情緒と名物日田焼きそば・おおいた和牛と美肌の名湯5選</span>
+          <span className="text-slate-800 font-medium truncate max-w-xs">【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分！三隈川の川霧を望む屋形船情緒と名物日田焼きそば・おおいた和牛と美肌の名湯5選</span>
         </div>
       </div>
 
@@ -110,14 +85,21 @@ export default function WinterFeaturePage() {
             <Sparkles className="w-3.5 h-3.5" />
             <span>2026-2027年 11月〜12月初冬の厳選狙い目特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分・日田温泉！三隈川の川霧を望む屋形船情緒と名物日田焼きそば・おおいた和牛と美肌の名湯5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分！三隈川の川霧を望む屋形船情緒と名物日田焼きそば・おおいた和牛と美肌の名湯5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             水郷（すいきょう）と称される大分県日田市。11月〜12月の寒暖差が生み出す三隈川の幻想的な「川霧」と、江戸幕府直轄の天領として栄えた「豆田町」の白壁土蔵が連なる歴史情緒。パリッとした麺の食感がやみつきになる元祖「日田焼きそば」や老舗酒蔵の吟醸酒、とろける豊後牛（おおいた和牛）を堪能し、三隈川を一望する源泉掛け流し美肌温泉に浸る初冬の厳選名宿5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分・日田温泉"} url={"https://croud-travel.pages.dev/winter-oita-hita-onsen-mamedamachi-river-mist-hita-yakisoba-oita-wagyu-stay/"} />
+        <ShareButtons title={"【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分"} url={"https://croud-travel.pages.dev/winter-oita-hita-onsen-mamedamachi-river-mist-hita-yakisoba-oita-wagyu-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -572,9 +554,18 @@ export default function WinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分・日田温泉"} url={"https://croud-travel.pages.dev/winter-oita-hita-onsen-mamedamachi-river-mist-hita-yakisoba-oita-wagyu-stay/"} />
+        <ShareButtons title={"【水郷日田の初冬川霧と天領小京都・豆田町の白壁通り散策】2026-2027年11-12月初冬の大分"} url={"https://croud-travel.pages.dev/winter-oita-hita-onsen-mamedamachi-river-mist-hita-yakisoba-oita-wagyu-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

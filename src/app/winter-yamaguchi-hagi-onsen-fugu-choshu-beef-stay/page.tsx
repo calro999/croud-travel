@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛＆日本海夕景露天の宿5選',
-  description: '11月から12月にかけて世界遺産の城下町・山口県萩市は、白壁の武家屋敷通りに初冬の柔らかな日差しが差し込み。',
+  title: '【冬の山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛',
+  description: '11月から12月にかけて世界遺産の城下町・山口県萩市は、白壁の武家屋敷通りに初冬の柔らかな日差しが差し込み。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '萩温泉 宿泊, 萩温泉郷 11月 12月, 北門屋敷 萩, 萩一輪, 萩小町, 常茂恵 萩, 萩本陣, 天然とらふぐ 萩 宿, 萩 甘鯛 温泉, 萩城下町 世界遺産 宿泊',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛＆日本海夕景露天の宿5選',
-    description: '11月から12月にかけて世界遺産の城下町・山口県萩市は、白壁の武家屋敷通りに初冬の柔らかな日差しが差し込み。',
+    title: '【冬の山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛',
+    description: '11月から12月にかけて世界遺産の城下町・山口県萩市は、白壁の武家屋敷通りに初冬の柔らかな日差しが差し込み。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function HagiOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/"
         },
-        "headline": "【11・12月山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛＆日本海夕景露天の宿5選",
+        "headline": "【冬の山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛",
         "description": "11月から12月にかけて世界遺産の城下町・山口県萩市は、白壁の武家屋敷通りに初冬の柔らかな日差しが差し込み、日本海の荒波が育む極上の冬の味覚シーズンへと突入します。下関と並ぶ本場山口の「天然とらふぐ（ふく料理）」が本格解禁を迎え、透き通るような薄造り（てっさ）、熱々のふぐちり鍋（てっちり）、香ばしいヒレ酒が膳を彩ります。さらに萩港特産の高級魚「萩の甘鯛（アマダイ）」の松笠揚げや、きめ細かな肉質の「長州藤光牛・長州黒かしわ」を堪能。開湯20余年ながら塩分を含み体の芯まで温める萩温泉の露天風呂から日本海と菊ヶ浜の夕景を望む厳選名旅館5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28353/28353.jpg",
         "datePublished": "2026-10-25T07:00:00+09:00",
@@ -110,54 +110,7 @@ export default function HagiOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "萩温泉郷の11月・12月の気候や気温、日本海側の風はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "本州最西端の日本海側に位置する山口県萩市は、11月に入ると秋晴れの穏やかな日から、日本海からの季節風が吹き始める初冬の気候へと移り変わります。11月上旬から中旬の最高気温は16〜19℃、最低気温は8〜11℃前後で、日中は白壁の城下町散策に最も適した過ごしやすい季節です。11月下旬から12月に入ると最高気温が11〜14℃、朝晩は3〜6℃まで下がり、日本海からの冷たい北西の風が強まる日が増えます。降雪や積雪は平野部では稀ですが、菊ヶ浜や笠山などの海岸沿いでは潮風で体感温度がぐっと下がります。防風性のあるコートやダウンジャケット、ストール、歩きやすいスニーカーをご準備ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "下関と並ぶ本場山口の「萩のとらふぐ（ふく）」の旬と特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山口県では古くから福を呼ぶ魚として「ふく」と親しまれています。日本海・響灘や北長門海岸に面した萩は、下関の南風泊市場へと出荷される天然とらふぐの有数の水揚げ地であり、地元萩の宿でも産地ならではの鮮度と価格で最高峰のふぐ料理が楽しめます。ふぐの旬は「秋の彼岸から春の彼岸まで」と言われますが、特に水温が下がる11月から12月は身がぎゅっと締まり、脂と旨味が最高潮に達します。熟練の板前が引く透明な「てっさ（薄造り）」のコリコリとした歯ごたえ、ゼラチン質たっぷりの「てっちり（ふぐちり鍋）」、香ばしく炙ったヒレを熱燗に浸す「ヒレ酒」は冬の山口旅の最高の贅沢です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "萩特産の高級魚「萩の甘鯛（金太郎・アマダイ）」とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "萩沖の日本海は対馬海流と深海冷水が交わる豊かな漁場であり、ここで延縄漁などで丁寧に釣り上げられる「アマダイ（赤アマダイ）」は、京都や東京の高級料亭で最高値で取引される全国屈指のブランド魚です。萩では昔から親しみを込めて「金太郎」とも呼ばれます。特に冬の甘鯛は上品な脂が乗り、皮目に熱い油をかけて鱗を逆立ててサクサクに揚げる「松笠揚げ」や、昆布締め、塩焼きで絶品の美味しさを誇ります。淡白でありながら奥深い甘みと旨味は、ふぐと並ぶ冬の萩の代表的な美食です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "萩城下町（世界遺産）の散策ルートと所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "平成27年（2015年）に「明治日本の産業革命遺産」として世界遺産に登録された萩の城下町は、江戸時代の町割りが今なおそのまま残る生きた博物館です。王道の散策ルートは、木戸孝允旧宅や青木周弼旧宅が並ぶ「江戸屋横町」、白壁となまこ壁が美しい「菊屋横町」からスタート。外敵の侵入を防ぐために道を直角に曲げた「鍵曲（かいまがり）」を歩き、吉田松陰が教えを説いた「松下村塾」と「松陰神社」を巡るルートが定番です。所要時間は徒歩で約2〜3時間、レンタサイクルを利用すれば約1時間30分〜2時間で主要スポットを効率よく巡ることができます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新山口駅や空港からのアクセス方法と冬道運転の状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山陽新幹線の「新山口駅」から直行の特急バス「はぎ号」（防長交通・中国JRバス）が運行しており、約60分〜70分で萩バスセンター・東萩駅に到着します。飛行機をご利用の場合は「山口宇部空港」から萩市内直行の乗合タクシー（事前予約制）で約70分です。自家用車やレンタカーの場合は中国自動車道・美祢東JCTから無料の小郡萩道路を経由して絵堂ICより約20分。全線高規格道路で整備されており、平野部が中心のため11月・12月でも大雪で通行止めになることは極めて稀ですが、冷え込んだ日の早朝や夜間は日陰の凍結に注意して慎重に運転してください。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -228,7 +181,7 @@ export default function HagiOnsenWinterFeature() {
               access: "「JR東萩駅」より車で約3分／世界遺産「松下村塾」より車で約7分／「美祢東JCT」経由「絵堂IC」より車で約20分",
               special: "＜大正14年創業＞文化と歴史の薫る「萩」の迎賓館で癒しのひと時をお過ごしください。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F29841%2F29841.html",
-              story: "大正14年（1925年）創業、萩の迎賓館として皇族や各界の要人をもてなしてきた名門老舗旅館「萩温泉郷 萩の宿・常茂恵（ともえ）」。楽天トラベルでも評価4.69という極めて高い評価を誇ります。美しい名石と老松が配された日本庭園を囲む純和風数奇屋造りの館内には、大正浪漫の気品と静謐が漂います。宿の真骨頂は、熟練の総料理長が腕を振るう本格日本料理。器には萩焼の名工による逸品が用いられ、天然とらふぐや長州黒毛和牛、萩甘鯛など最高級の山陰の食材が、目にも鮮やかな芸術的会席へと昇華されます。",
+              story: "大正14年（1925年）創業、萩の迎賓館として皇族や各界の要人をもてなしてきた名門老舗旅館「萩温泉郷 萩の宿・常茂恵（ともえ）」。楽天トラベルでも評価4.69という極めて高い評価を誇ります。美しい名石と老松が配された日本庭園を囲む純和風数奇屋造りの館内には、大正浪漫の気品と静謐が漂います。宿の真骨頂は、熟練の総料理長が腕を振るう本格日本料理。器には萩焼の名工による逸品が用いられ、天然とらふぐや長州黒毛和牛、萩甘鯛など極上の山陰の食材が、目にも鮮やかな芸術的会席へと昇華されます。",
               roomTip: "名園を望む落ち着いた数奇屋和室。磨き抜かれた床柱や障子越しに差し込む柔らかな光に癒やされ、本物の日本の美に浸る滞在。",
               gourmetTip: "「板長渾身・冬のふく懐石」。厳選された天然とらふぐの薄造り、ふぐ白子の茶碗蒸し、極上長州牛の陶板焼きなど、伝統の技が冴え渡る至高の逸品揃い。",
               highlights: [
@@ -283,13 +236,20 @@ export default function HagiOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月山口・萩温泉郷】<br className="hidden sm:inline" />
             維新城下町と11月解禁本場天然とらふぐ・日本海夕景露天の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             世界遺産の白壁武家屋敷に初冬の日差しが注ぐ維新のふるさと。本場山口の「天然とらふぐ」と高級魚「萩の甘鯛」、長州黒毛和牛を堪能し、菊ヶ浜夕景露天に癒やされる大人の歴史旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛＆日本海夕景露天の宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/"} />
+        <ShareButtons title={"【冬の山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -616,7 +576,17 @@ export default function HagiOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛＆日本海夕景露天の宿5選"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/"} />
+        <ShareButtons title={"【冬の山口・萩温泉郷の維新城下町と初冬解禁本場天然とらふぐ】萩甘鯛・長州黒毛和牛"} url={"https://croud-travel.pages.dev/winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamaguchi-hagi-onsen-fugu-choshu-beef-stay" />
 </div>

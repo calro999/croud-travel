@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選',
-  description: '南九州随一のパワースポットと天下の名湯に癒やされる11〜1月の冬旅ガイド。天孫降臨神話が息づく国宝「霧島神宮」の新春初詣と朱塗りの本殿。',
+  title: '【冬の鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選',
+  description: '南九州随一のパワースポットと天下の名湯に癒やされる11〜1月の冬旅ガイド。天孫降臨神話が息づく国宝「霧島神宮」の新春初詣と朱塗りの本殿。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '霧島神宮 初詣 国宝, 霧島温泉郷 旅館, 丸尾温泉 にごり湯, 霧島国際ホテル, 霧島ホテル 庭園大浴場, ラビスタ霧島ヒルズ, かごしま黒豚 しゃぶしゃぶ, 鹿児島 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagoshima-kirishima-jingu-hatsumode-onsen-kurobuta-stay/"
   },
   openGraph: {
-    title: '【11・12・1月鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選',
-    description: '南九州随一のパワースポットと天下の名湯に癒やされる11〜1月の冬旅ガイド。天孫降臨神話が息づく国宝「霧島神宮」の新春初詣と朱塗りの本殿。',
+    title: '【冬の鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選',
+    description: '南九州随一のパワースポットと天下の名湯に癒やされる11〜1月の冬旅ガイド。天孫降臨神話が息づく国宝「霧島神宮」の新春初詣と朱塗りの本殿。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kagoshima-kirishima-jingu-hatsumode-onsen-kurobuta-stay/',
     type: 'article',
     images: [
@@ -42,7 +42,7 @@ export default function KagoshimaKirishimaWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選",
+        "headline": "【冬の鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選",
         "description": "南九州随一のパワースポットと天下の名湯に癒やされる11〜1月の冬旅ガイド。天孫降臨神話が息づく国宝「霧島神宮」の新春初詣と朱塗りの本殿。標高600〜800mの山懐に湯けむりがもうもうと立ち上る「霧島温泉郷（丸尾温泉・硫黄谷温泉）」の乳白色の源泉掛け流し露天風呂。冬に甘みと旨味が最高潮に達する本場「かごしま黒豚」のしゃぶしゃぶや黒毛和牛、きびなご、本格芋焼酎。冬の霧島連山の雄大な景観を望む厳選名宿5選を詳しくご紹介します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/18243/18243.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function KagoshimaKirishimaWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "南九州最大のパワースポット・国宝「霧島神宮」の新春初詣の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "霧島神宮は、天孫降臨神話の主神であるニニギノミコト（瓊瓊杵尊）を祀る神社で、創建は6世紀と伝わります。幾度かの霧島山の噴火による焼失を経て、現在の本殿・幣殿・拝殿は薩摩藩主・島津吉貴によって正徳5年（1715年）に建立・寄進されたもので、その絢爛豪華な朱塗りの彫刻美から「西の日光」と称され、2022年に本殿などが国宝に指定されました。正月三が日には九州一円から約30万人の初詣客が訪れます。杉の巨木に囲まれた参道を進むと現れる鮮やかな朱色の社殿は、冬の澄んだ森の空気の中でひときわ神々しく輝き、国家安泰や商売繁盛、家内安全、縁結びの祈願に絶大なご利益があると信じられています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "霧島温泉郷（丸尾温泉・硫黄谷温泉）の特徴と冬の温泉情緒は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "霧島連山の南西側斜面に広がる霧島温泉郷は、丸尾温泉、硫黄谷温泉、新湯温泉、林田温泉など大小様々な温泉地が集まる一大温泉地帯です。特に丸尾温泉や硫黄谷温泉は、街のあちこちからシューシューと勢いよく白い噴気が噴き出し、冬の冷たい外気に触れて巨大な湯けむりの雲が立ち上るダイナミックな景観が広がります。泉質は主に単純硫黄泉や酸性硫黄泉で、湯船に注がれると乳白色や青白く濁るのが特徴です。硫黄成分による血行促進と冷え性改善効果、古い角質を落とす美肌効果が高く、冬の雪見風呂や湯煙を眺めながらの入浴は身体の芯まで温まります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「かごしま黒豚」はなぜ冬に美味しいのですか？おすすめの食べ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "かごしま黒豚は、約400年の歴史を持つバークシャー純血種で、サツマイモを飼料として与えて育てられます。筋繊維が細かいため歯切れが柔らかく、脂身の融点が高いためべたつかず、甘みと旨味が口いっぱいに広がります。特に冬は豚肉の脂がしっかりと乗り、甘みが最も引き立ちます。おすすめの食べ方は何といっても「黒豚しゃぶしゃぶ」。昆布や鰹の出汁に薄切りの黒豚をさっとくぐらせ、白ネギや春菊とともにポン酢やそば出汁でいただくと、肉の甘みと旨味が爆発します。冬の冷え込んだ夜に、鹿児島の本格芋焼酎のお湯割りと合わせるのが地元の王道の楽しみ方です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の霧島連山の気候と道路の積雪・凍結（スタッドレスタイヤ）の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鹿児島県は南国というイメージがありますが、霧島温泉郷は標高約600〜800mの高原に位置するため、冬（12〜1月）の気温は東京や大阪よりも低く、氷点下まで下がることが珍しくありません。霧島神宮や丸尾温泉周辺の主要道路（国道223号等）は通常ノーマルタイヤで通行可能な日が多いですが、強い冬型の気圧配置時や降雪時には、えびの高原へ抜ける道路や県道1号線などでチェーン規制・冬用タイヤ規制が敷かれます。えびの高原や大浪池、高千穂河原方面へ向かう予定がある場合は、スタッドレスタイヤ装着車の利用を強く推奨します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "霧島神宮初詣と霧島温泉郷を巡る冬の1泊2日おすすめモデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】鹿児島空港に到着（レンタカー借受） → 国道223号を走り霧島へ（車約35分） → 国宝「霧島神宮」で新春初詣＆大杉（ご神木）に参拝 → 門前町の茶屋で名物「湯之寿（かるかん）」やお茶で一服 → 豪快な「丸尾滝」の冬の湯けむり景観を見学 → 丸尾温泉または硫黄谷温泉（霧島国際ホテルや霧島ホテル等）にチェックイン → 白濁の硫黄泉露天風呂で冷えた身体を温める → 夕食に本場「かごしま黒豚しゃぶしゃぶ会席」と芋焼酎を堪能。【2日目】朝の清々しい温泉街を散策 → 高千穂河原またはえびの高原へドライブし霧島連山の雪景色を展望 → 霧島神話の里公園で桜島パノラマを鑑賞 → 鹿児島空港でお土産（黒豚加工品、さつま揚げ、かるかん）を購入して帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -286,13 +245,20 @@ export default function KagoshimaKirishimaWinterPage() {
               <span>11月・12月・1月冬の南九州・薩摩旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">鹿児島・霧島温泉郷＆霧島神宮<br className="hidden sm:inline" /> 国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！<br className="hidden sm:inline" /> 源泉掛け流し露天風呂＆極上かごしま黒豚名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-amber-100 leading-relaxed drop-shadow">
               天孫降臨の神話が息づく国宝・霧島神宮で迎える厳かな新年。標高の山懐に豪快な湯けむりが噴き上がる丸尾温泉・硫黄谷温泉の乳白色にごり湯に身を委ね、冬に甘みが極まる本場「かごしま黒豚しゃぶしゃぶ」と本格芋焼酎に酔いしれる冬の霧島紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-jingu-hatsumode-onsen-kurobuta-stay/"} />
+        <ShareButtons title={"【冬の鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-jingu-hatsumode-onsen-kurobuta-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -344,7 +310,7 @@ export default function KagoshimaKirishimaWinterPage() {
           {/* Section: Spots to visit */}
           <section className="bg-slate-100 rounded-3xl p-6 md:p-10 space-y-6">
             <h3 className="text-xl md:text-2xl font-bold text-slate-900 flex items-center gap-2"><Compass className="w-6 h-6 text-amber-600" />
-              <span>冬の霧島温泉郷＆霧島神宮で絶対に巡りたい名所</span></h3>
+              <span>冬の霧島温泉郷＆霧島神宮でぜひ巡りたい名所</span></h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 space-y-2">
                 <h4 className="font-bold text-slate-900 text-base text-red-900 flex items-center gap-1.5"><Building className="w-4 h-4 text-red-600" />
@@ -576,7 +542,17 @@ export default function KagoshimaKirishimaWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-jingu-hatsumode-onsen-kurobuta-stay/"} />
+        <ShareButtons title={"【冬の鹿児島】国宝「霧島神宮」新春初詣と湯けむり立ち上る丸尾温泉！源泉露天＆極上黒豚名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-jingu-hatsumode-onsen-kurobuta-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagoshima-kirishima-jingu-hatsumode-onsen-kurobuta-stay" />
 </div>

@@ -135,38 +135,7 @@ export default function Page() {
           "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F153484%2F153484.html"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://croud-travel.pages.dev/winter-nara-sakurai-oomiwa-shrine-hatsumode-miwa-somen-yamatogyu-stay#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "大神神社の新春初詣の混雑状況とおすすめの参拝時間帯は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "大晦日の深夜から元旦にかけて、および正月三が日の昼間（10:00〜15:30）は大鳥居周辺や国道169号線を含めて大変混雑します。比較的スムーズにお参りしたい場合は、早朝（朝7:30〜9:00頃）または夕方（16:00以降）の参拝がおすすめです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "三輪山の登拝（登山）は誰でもできますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "三輪山は現在も神体山であるため、一般的な観光登山やハイキングとは異なり、厳格な信仰心に基づく「登拝（とうはい）」となります。境内摂社の狭井神社で受け付けを行い、白木綿の襷（たすき）を掛けて登拝します。水分補給以外の飲食・喫煙・写真撮影・動植物の採取は一切禁止されています。受付時間や催事による登拝禁止日があるため事前確認が必要です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「三輪そうめん」と他のそうめんの違いは何ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "三輪は手延べそうめん発祥の地とされ、小麦粉と塩水を練り上げ、綿実油を使って手作業で極細に延ばしていきます。特に11月〜3月の厳寒期に作られるそうめんは「寒造り」と呼ばれ、時間をかけて熟成されるため、茹で伸びしにくく、熱い出汁に入れても弾力のある強いコシが持続するのが最大の特徴です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -204,6 +173,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold leading-tight tracking-tight text-white drop-shadow-sm">「日本最古の神域・三輪明神大神神社新春初詣と山の辺の道」2026-2027年冬の奈良・桜井！本場三輪にゅうめんと大和牛すき焼き名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-cyan-100/90 leading-relaxed max-w-3xl pt-2">
               日本最古の神社と称される大和国一之宮「大神神社（三輪明神）」新春開運初詣！三輪山をご神体とする神秘の森と冬の静けさに包まれる日本最古の道「山の辺の道」。伝統の手延べ「三輪にゅうめん」と極上霜降り大和牛に心温まる、古代史のロマンあふれる冬の奈良・桜井厳選名宿5選。

@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/",
   },
 
-  title: '秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」',
+  title: '秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ',
   description: '湧出量日本一を誇るおんせん県おおいた・別府温泉！鶴見岳ロープウェイの紅葉パノラマと湯けむり立ちのぼる地獄めぐり。源泉かけ流し温泉付きで1泊3,000円〜6,000円台で泊まれる格安名宿5選。ホテルニューツルタ、清海荘など徹底比較！',
   keywords: '別府温泉 格安 宿, 別府 温泉 素泊まり 安い, 別府 地獄めぐり, 鶴見岳 紅葉, ホテルニューツルタ, 天空湯房 清海荘',
   openGraph: {
-    title: '秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」',
+    title: '秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ',
     description: '湧出量日本一の別府温泉！源泉かけ流し温泉付き1泊3,000円台〜のコスパ最強おすすめ宿5選。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/',
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 export default function BeppuBudgetAutumnPage() {
   return (
     <article className="min-h-screen bg-stone-50 text-stone-800 pb-20 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」\",\"description\":\"湧出量日本一を誇るおんせん県おおいた・別府温泉！鶴見岳ロープウェイの紅葉パノラマと湯けむり立ちのぼる地獄めぐり。源泉かけ流し温泉付きで1泊3,000円〜6,000円台で泊まれる格安名宿5選。ホテルニューツルタ、清海荘など徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」\",\"numberOfItems\":9,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"別府温泉　天空湯房　清海荘\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"別府温泉　ホテルニューツルタ\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"別府温泉　別府ステーションホテル\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"別府観光ホテルエース\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"別府温泉　ホテル三泉閣\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"別府地獄めぐり\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"由布院（金鱗湖・辻馬車）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"九重“夢”大吊橋\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"宇佐神宮\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ\",\"description\":\"湧出量日本一を誇るおんせん県おおいた・別府温泉！鶴見岳ロープウェイの紅葉パノラマと湯けむり立ちのぼる地獄めぐり。源泉かけ流し温泉付きで1泊3,000円〜6,000円台で泊まれる格安名宿5選。ホテルニューツルタ、清海荘など徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ\",\"numberOfItems\":9,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"別府温泉　天空湯房　清海荘\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"別府温泉　ホテルニューツルタ\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"別府温泉　別府ステーションホテル\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"別府観光ホテルエース\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"別府温泉　ホテル三泉閣\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"別府地獄めぐり\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"由布院（金鱗湖・辻馬車）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"九重“夢”大吊橋\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":9,\"name\":\"宇佐神宮\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/\"}]}" }} />
       <div className="relative h-[480px] w-full overflow-hidden bg-stone-900">
         <Image
           src="https://img.travel.rakuten.co.jp/share/HOTEL/28628/28628.jpg"
@@ -42,6 +42,13 @@ export default function BeppuBudgetAutumnPage() {
             <span className="px-3 py-1 bg-stone-800 text-amber-300 text-xs font-medium rounded-full border border-amber-400/30">1泊目安: 3,000円台〜6,000円台</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-4 drop-shadow-md">「秋の別府温泉×格安」地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-200 text-sm md:text-base max-w-3xl">
             街のいたるところから湯けむりが立ちのぼる世界屈指の温泉天国・別府。標高1,375mの鶴見岳を彩る三段紅葉と、別府湾を一望する展望露天風呂を1泊3,000円台から楽しめる驚異のコスパ宿をご案内します。
           </p>
@@ -65,7 +72,7 @@ export default function BeppuBudgetAutumnPage() {
           </p>
         </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/"} />
+        <ShareButtons title={"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ"} url={"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/"} />
       </div>
 
         
@@ -319,9 +326,9 @@ export default function BeppuBudgetAutumnPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -502,10 +509,20 @@ export default function BeppuBudgetAutumnPage() {
             </div>
           </div></section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/"} />
+        <ShareButtons title={"秋の別府温泉×格安：地獄めぐりと鶴見岳紅葉！源泉かけ流し1泊3,000円台〜のコスパ最強おすすめ"} url={"https://croud-travel.pages.dev/autumn-budget-oita-beppu-onsen-hopping-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-oita-beppu-onsen-hopping-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-oita-beppu-onsen-hopping-hotels-stay" />
         </div>
 
       </article>

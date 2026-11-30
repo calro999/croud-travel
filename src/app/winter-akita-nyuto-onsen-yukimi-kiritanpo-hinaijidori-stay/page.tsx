@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を巡る名宿5選',
+  title: '【冬の秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を',
   description: '11月から12月にかけて、十和田八幡平国立公園の乳頭山麓に抱かれた秋田県仙北市の「乳頭温泉郷（にゅうとうおんせんきょう）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '乳頭温泉郷 宿泊, 乳頭温泉 宿, 休暇村 乳頭温泉郷, 田沢湖レイクリゾート, 大釜温泉, セルリアンリゾートAONI, 駒ヶ岳温泉, きりたんぽ鍋, 比内地鶏, 鶴の湯 送迎, 11月 12月 乳頭温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
   },
   openGraph: {
-    title: '【11・12月秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を巡る名宿5選',
+    title: '【冬の秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を',
     description: '11月から12月にかけて、十和田八幡平国立公園の乳頭山麓に抱かれた秋田県仙北市の「乳頭温泉郷（にゅうとうおんせんきょう）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/',
     siteName: '旅宿クラウド',
@@ -146,7 +146,7 @@ export default function WinterAkitaNyutoOnsenPage() {
   },
   {
     "q": "東京や仙台からのアクセス方法と冬道運転の注意点は？スタッドレスタイヤは必須ですか？",
-    "a": "東京駅や仙台駅からは秋田新幹線「こまち」を利用してJR田沢湖駅まで直通（東京から約2時間50分）。田沢湖駅前からは羽後交通の路線バス「乳頭線」が発着しており、約45〜50分で乳頭温泉郷の各宿へ直行できます。冬期の雪道運転に不安がある方は、新幹線と路線バスの利用が最も安全でおすすめです。車で訪れる場合は東北自動車道・盛岡ICより国道46号を経由して約60〜70分ですが、11月中旬以降は完全な圧雪・アイスバーン路面となるため、高性能スタッドレスタイヤ（4WD車推奨）の装着が絶対に不可欠です。"
+    "a": "東京駅や仙台駅からは秋田新幹線「こまち」を利用してJR田沢湖駅まで直通（東京から約2時間50分）。田沢湖駅前からは羽後交通の路線バス「乳頭線」が発着しており、約45〜50分で乳頭温泉郷の各宿へ直行できます。冬期の雪道運転に不安がある方は、新幹線と路線バスの利用が最も安全でおすすめです。車で訪れる場合は東北自動車道・盛岡ICより国道46号を経由して約60〜70分ですが、11月中旬以降は完全な圧雪・アイスバーン路面となるため、高性能スタッドレスタイヤ（4WD車推奨）の装着がぜひ不可欠です。"
   },
   {
     "q": "乳頭温泉郷の「湯めぐり帖」や七湯巡りは冬でも利用できますか？",
@@ -174,7 +174,7 @@ export default function WinterAkitaNyutoOnsenPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を巡る名宿5選",
+        'headline': "【冬の秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を",
         'description': "11月から12月にかけて、十和田八幡平国立公園の乳頭山麓に抱かれた秋田県仙北市の「乳頭温泉郷（にゅうとうおんせんきょう）」は、日本中の温泉ファンが息を呑む白銀の秘湯シーズンへと突入します。初雪がブナの原生林を静かに覆い、立ち上る白い湯けむりと乳白色・茶褐色の濁り湯が幻想的なコントラストを描きます。厳しい寒さの中で浸かる雪見露天風呂の開放感はまさに至福。夕食には収穫したての新米あきたこまちを手作業で香ばしく焼き上げた名物「きりたんぽ鍋」や、濃厚なコクと歯ごたえが自慢の「比内地鶏」、郷土の味「山の芋鍋」、初冬に旬を迎えるハタハタ。雪の静寂に包まれる秋田の奥座敷で、心も身体も芯から温まる極上の厳選名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/',
@@ -253,6 +253,13 @@ export default function WinterAkitaNyutoOnsenPage() {
             <span className="block text-cyan-300 text-lg sm:text-2xl mt-3 font-normal">
               名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を巡る名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、十和田八幡平国立公園の乳頭山麓に抱かれた秋田県仙北市の「乳頭温泉郷（にゅうとうおんせんきょう）」は、日本中の温泉ファンが息を呑む白銀の秘湯シーズンへと突入します。初雪がブナの原生林を静かに覆い、立ち上る白い湯けむりと乳白色・茶褐色の濁り湯が幻想的なコントラストを描きます。厳しい寒さの中で浸かる雪見露天風呂の開放感はまさに至福。夕食には収穫したての新米あきたこまちを手作業で香ばしく焼き上げた名物「きりたんぽ鍋」や、濃厚なコクと歯ごたえが自慢の「比内地鶏」、郷土の味「山の芋鍋」、初冬に旬を迎えるハタハタ。雪の静寂に包まれる秋田の奥座敷で、心も身体も芯から温まる極上の厳選名宿5選を徹底解説します。
@@ -275,7 +282,7 @@ export default function WinterAkitaNyutoOnsenPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"} />
+        <ShareButtons title={"【冬の秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を"} url={"https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -556,7 +563,7 @@ export default function WinterAkitaNyutoOnsenPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="group p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition duration-200 space-y-2"
             >
               <span className="text-[10px] font-bold text-cyan-300 bg-cyan-400/20 px-2 py-0.5 rounded-full inline-block">山形・銀山温泉</span>
@@ -589,7 +596,7 @@ export default function WinterAkitaNyutoOnsenPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"} />
+        <ShareButtons title={"【冬の秋田・乳頭温泉郷の初冬雪見秘湯】名物きりたんぽ鍋＆比内地鶏・ブナ原生林に湧く七湯の濁り湯を"} url={"https://croud-travel.pages.dev/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay" />
 </div>

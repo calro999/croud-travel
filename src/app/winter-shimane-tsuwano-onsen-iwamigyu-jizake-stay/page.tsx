@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを堪能する名宿5選',
+  title: '【冬の山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを',
   description: '11月から12月の初冬、石州瓦の赤茶色の屋根と白い漆喰壁が美しいコントラストを描く島根県津和野町の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '津和野 宿泊, 津和野温泉, 石見牛 宿, 津和野 冬の旅, ゆとりろ津和野, 若槻 津和野, マスコスホテル, 荒磯館, 11月 12月 島根観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shimane-tsuwano-onsen-iwamigyu-jizake-stay/"
   },
   openGraph: {
-    title: '【11・12月山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを堪能する名宿5選',
+    title: '【冬の山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを',
     description: '11月から12月の初冬、石州瓦の赤茶色の屋根と白い漆喰壁が美しいコントラストを描く島根県津和野町の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-shimane-tsuwano-onsen-iwamigyu-jizake-stay/',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function ShimaneTsuwanoOnsenWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを堪能する名宿5選",
+        "headline": "【冬の山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを",
         "description": "11月から12月の初冬、石州瓦の赤茶色の屋根と白い漆喰壁が美しいコントラストを描く島根県津和野町は、山陰の小京都と呼ばれるにふさわしい静寂と深い歴史情趣に包まれます。殿町通りの掘割をゆったりと泳ぐ色鮮やかな錦鯉、津和野城跡から見下ろす早朝の幻想的な「朝霧雲海」、千本鳥居が山肌を朱色に染め上げる太鼓谷稲成神社など、初冬の津和野はどこを切り取っても風情ある絵画のよう。名水百選に恵まれた津和野では、11月下旬から冬の新酒仕込みと蔵開きが始まり、搾りたての芳醇な地酒の香りが町を包みます。美食の主役は、年間わずかしか出荷されない幻のブランド黒毛和牛「石見牛（いわみぎゅう）」のステーキや陶板焼き、そしてご飯の下に旬の野菜を隠した伝統郷土料理「うずめ飯」。津和野唯一の天然温泉や益田の日本海を望む荒磯温泉など、大人の初冬旅情を満喫する厳選5宿をご案内します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function ShimaneTsuwanoOnsenWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "津和野が「山陰の小京都」と呼ばれる理由と、11月・12月の冬ならではの見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "津和野は鎌倉時代からの城下町の面影を色濃く残し、石州瓦の赤茶色の屋根、白壁土塀の武家屋敷、そして通り沿いの掘割を色鮮やかな錦鯉が泳ぐ風情ある景観から「山陰の小京都」と称えられています。11月から12月にかけては、晩秋の紅葉が散り敷き、初冬の澄んだ空気とともに街全体が静けさに包まれます。特に早朝、津和野城跡（リフト利用または登山道）から見下ろすと、津和野盆地一面を白い霧が覆う「朝霧雲海」が発生しやすく、まるで天空に浮かぶ城のような絶景に出会えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の津和野で楽しめる「新酒蔵開き」や地酒の魅力について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "津和野は青野山の伏流水である清らかな名水と、寒冷な盆地気候に恵まれ、江戸時代から酒造りが非常に盛んな銘酒の町です。古橋酒造（初陣）や華泉酒造など、町内に歴史ある造り酒屋が点在しています。毎年11月下旬から12月にかけて冬の新酒仕込みが本格化し、軒先に新しい緑の「杉玉（酒林）」が掲げられます。搾りたての新酒はフレッシュな発泡感と米本来の華やかな香りが際立ち、冬の宿の夕食や町歩きの試飲で最高の味わいを楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "津和野の郷土料理「うずめ飯」やブランド牛「石見牛」とはどんなグルメ？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「うずめ飯」は日本五大名飯の一つに数えられる津和野の伝統郷土料理です。ご飯の下に煮含めた椎茸、人参、里芋、豆腐などの具材を「うずめ（隠し）」、その上から温かい特製出汁をかけてワサビを添えていただきます。江戸時代の倹約令から贅沢を隠すために生まれたとも言われ、素朴ながら滋味深く体が温まる冬の朝夕にぴったりの味です。また「石見牛」は島根県西部で年間わずか数百頭しか生産されない希少な黒毛和牛で、融点の低い上質な脂と濃厚な赤身の旨味が特徴です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の津和野の気候と積雪状況、道路凍結の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "津和野は山間に囲まれた盆地のため、初冬の11月中旬以降は朝晩の冷え込みが厳しくなり、最低気温が0℃近くまで下がる日が増えます。12月に入ると初雪が降ることがあり、津和野城跡や山道、日陰の道路では路面凍結が発生します。車やレンタカーで訪れる際は、11月下旬以降はスタッドレスタイヤ（冬用タイヤ）の装着をおすすめします。観光中は、石畳や坂道を歩きやすい滑り止めの効いた靴と、しっかりとした防寒コート・マフラーをご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "広島・萩・新山口方面から津和野へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "新幹線を利用する場合、JR新山口駅からJR山口線の「特急スーパーおき」で津和野駅まで約1時間。または新山口駅から路線バス（防長交通）で約1時間40分です。萩方面からはJR山陰本線・山口線を乗り継いで約1時間30分、車なら国道9号線を経由して約1時間。広島方面からは中国自動車道「六日市IC」を下り、国道187号・県道を経由して約50分です。SLやまぐち号が運行するシーズンには観光列車でのレトロな旅も楽しめます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function ShimaneTsuwanoOnsenWinterPage() {
             11月・12月山陰初冬特集・山陰の小京都津和野＆新酒と石見牛探訪
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             赤瓦と白壁土塀の殿町通りに揺れる錦鯉と、津和野城跡から見下ろす早朝の朝霧雲海。
             11月下旬からの新酒蔵開きと搾りたて地酒、幻の石見牛ステーキ＆津和野温泉の静謐な湯治へ。
@@ -376,7 +337,7 @@ export default function ShimaneTsuwanoOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-onsen-iwamigyu-jizake-stay/"} />
+        <ShareButtons title={"【冬の山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-onsen-iwamigyu-jizake-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -689,7 +650,17 @@ export default function ShimaneTsuwanoOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-onsen-iwamigyu-jizake-stay/"} />
+        <ShareButtons title={"【冬の山陰】山陰の小京都・津和野の冬情緒と冬の新酒蔵開き・幻の石見牛＆津和野温泉の静謐な湯浴みを"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-onsen-iwamigyu-jizake-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shimane-tsuwano-onsen-iwamigyu-jizake-stay" />
 </div>

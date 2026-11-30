@@ -440,7 +440,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
       {/* 構造化データ JSON-LD */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       {!post.is_special_feature && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdLodging) }} />}
-      {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
+      ,{jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
 
@@ -481,6 +481,13 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
             )}
           </div>
           <h1 className="text-2xl md:text-4xl font-black font-journal-serif leading-snug text-emerald-950">{pageTitle}</h1>
+          <div className="my-2 flex items-center gap-2">
+            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-100 text-stone-600 border border-stone-200">
+              <span>PR</span>
+              <span>※本記事にはプロモーション（広告）が含まれています。</span>
+            </span>
+            <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: 2026年11月30日</span>
+          </div>
           <div className="flex flex-wrap gap-1.5">
             {post.categories?.map((cat) => (
               <span key={cat} className="bg-teal-50 text-teal-800 border border-teal-800/10 text-[9px] font-bold px-3 py-1 rounded-full">
@@ -547,7 +554,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
         <SpecialCouponBanner />
 
         {/* 目次 ＆ 読了目安時間 */}
-        {(() => {
+        ,{(() => {
           const safePrefForToc = post.prefecture || "";
           const cleanPrefForToc = safePrefForToc.replace(/(県|府|東京都)$/, "");
           const articleBody = post.review || post.content || "";
@@ -592,8 +599,8 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
           );
         })()}
 
-        {/* 宿情報サマリー（GEO対応セマンティックHTML <table>）からギャラリーまでは通常記事のみ表示 */}
-        {!post.is_special_feature && (
+        ,{/* 宿情報サマリー（GEO対応セマンティックHTML <table>）からギャラリーまでは通常記事のみ表示 */}
+        ,{!post.is_special_feature && (
           <>
             <div id="section-summary" className="scroll-mt-24 rounded-2xl overflow-hidden border border-teal-900/15 bg-white shadow-sm">
               <div className="bg-gradient-to-r from-teal-900 to-emerald-900 px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
@@ -623,11 +630,11 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">楽天トラベル評価</th>
                         <td className="py-3 px-4 font-black text-amber-600">
                           ⭐ {post.rating}
-                          {post.review_count ? <span className="text-emerald-950/70 font-bold ml-1.5">（口コミ {Number(post.review_count).toLocaleString()}件）</span> : null}
+                          ,{post.review_count ? <span className="text-emerald-950/70 font-bold ml-1.5">（口コミ {Number(post.review_count).toLocaleString()}件）</span> : null}
                         </td>
                       </tr>
                     )}
-                    {post.price && (
+                    ,{post.price && (
                       <tr>
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">参考最安料金</th>
                         <td className="py-3 px-4 font-black text-amber-700">
@@ -636,43 +643,43 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
                         </td>
                       </tr>
                     )}
-                    {post.hot_spring_info && (
+                    ,{post.hot_spring_info && (
                       <tr className="bg-emerald-50/20">
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">温泉・大浴場</th>
                         <td className="py-3 px-4 font-medium text-emerald-950">{post.hot_spring_info}</td>
                       </tr>
                     )}
-                    {post.meal_availability && (
+                    ,{post.meal_availability && (
                       <tr>
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">食事プラン（朝・夕）</th>
                         <td className="py-3 px-4 font-medium text-emerald-950">{post.meal_availability}</td>
                       </tr>
                     )}
-                    {post.parking_info && (
+                    ,{post.parking_info && (
                       <tr className="bg-emerald-50/20">
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">駐車場情報</th>
                         <td className="py-3 px-4 font-medium text-emerald-950">{post.parking_info}</td>
                       </tr>
                     )}
-                    {post.family_friendly && (
+                    ,{post.family_friendly && (
                       <tr>
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">子連れ・ファミリー</th>
                         <td className="py-3 px-4 font-medium text-emerald-950">{post.family_friendly}</td>
                       </tr>
                     )}
-                    {post.recommended_for && post.recommended_for.length > 0 && (
+                    ,{post.recommended_for && post.recommended_for.length > 0 && (
                       <tr className="bg-emerald-50/20">
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">おすすめの旅行層</th>
                         <td className="py-3 px-4 font-bold text-teal-900">{post.recommended_for.join(" ・ ")}</td>
                       </tr>
                     )}
-                    {post.nearby_tourist_spots && post.nearby_tourist_spots.length > 0 && (
+                    ,{post.nearby_tourist_spots && post.nearby_tourist_spots.length > 0 && (
                       <tr>
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">周辺の観光スポット</th>
                         <td className="py-3 px-4 font-medium text-emerald-950">{post.nearby_tourist_spots.join(" ／ ")}</td>
                       </tr>
                     )}
-                    {post.nearby_gourmet && post.nearby_gourmet.length > 0 && (
+                    ,{post.nearby_gourmet && post.nearby_gourmet.length > 0 && (
                       <tr className="bg-emerald-50/20">
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">周辺の名物グルメ</th>
                         <td className="py-3 px-4 font-medium text-emerald-950">{post.nearby_gourmet.join(" ／ ")}</td>
@@ -684,7 +691,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
             </div>
 
             {/* 宿の近くにある周辺の観光名所ガイド */}
-            {(() => {
+            ,{(() => {
               const safePref = post.prefecture || "";
               const cleanPref = safePref.replace(/(県|府|東京都)$/, "");
               const matchedSpots = SPOTS_DATA.filter(s => {
@@ -719,8 +726,8 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
               );
             })()}
 
-            {/* 宿のギャラリー画像 */}
-            {post.other_images && post.other_images.length > 0 && (
+            ,{/* 宿のギャラリー画像 */}
+            ,{post.other_images && post.other_images.length > 0 && (
               <div id="section-gallery" className="scroll-mt-24 space-y-4 pt-8 border-t border-emerald-950/5">
                 <h3 className="text-xs font-extrabold text-teal-900/60 uppercase tracking-widest">▼ 施設ギャラリー（客室・お風呂・館内）</h3>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
@@ -746,8 +753,8 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
           </>
         )}
 
-        {/* 個別宿記事向け：各宿固有の設備・特徴・チェックポイント（定型テンプレート完全排除） */}
-        {!post.is_special_feature && (
+        ,{/* 個別宿記事向け：各宿固有の設備・特徴・チェックポイント（定型テンプレート完全排除） */}
+        ,{!post.is_special_feature && (
           <HotelBlogReviewSection
             hotelName={post.hotel_name}
             prefecture={post.prefecture}
@@ -767,7 +774,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
           />
         )}
 
-        {/* 旅ライターによる極上ルポ */}
+        ,{/* 旅ライターによる極上ルポ */}
         <div id="section-report" className="scroll-mt-24 prose prose-emerald max-w-none text-emerald-950/80 space-y-6 leading-relaxed text-sm md:text-base font-medium pt-8 border-t border-emerald-950/5">
           <div
             className="review-content-html"
@@ -798,7 +805,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
         </div>
 
         {/* AI-SEO (GEO) ＆ ユーザー満足度向上の FAQ (よくある質問) - 全記事表示で構造化データと完全一致 */}
-        {!((post.review || post.content || "").includes('id="faq"') || (post.review || post.content || "").includes("id='faq'")) && (
+        ,{!((post.review || post.content || "").includes('id="faq"') || (post.review || post.content || "").includes("id='faq'")) && (
           <div id="faq" className="scroll-mt-24" />
         )}
         <div id="section-faq" className="scroll-mt-24 pt-10 border-t border-emerald-950/10 space-y-6">
@@ -817,7 +824,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
         </div>
 
         {/* 🔍 次にユーザーが検索する疑問＆先回りガイド（内部リンク網） */}
-        {(() => {
+        ,{(() => {
           const bodyStr = post.review || post.content || "";
           const matchedSpot = SPOTS_DATA.find(s => {
             const textToSearch = `${post.title || ""} ${post.hotel_name || ""} ${post.area || ""} ${bodyStr}`.toLowerCase();
@@ -893,7 +900,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
           );
         })()}
 
-        {/* 記事末尾のSNSシェアボタン */}
+        ,{/* 記事末尾のSNSシェアボタン */}
         <div className="pt-6 border-t border-emerald-950/10">
           <ShareButtons
             title={pageTitle}

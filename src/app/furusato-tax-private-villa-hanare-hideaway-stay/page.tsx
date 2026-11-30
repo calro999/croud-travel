@@ -7,10 +7,10 @@ import seasonalData from '@/data/all_seasonal_rakuten_hotels.json';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-private-villa-hanare-hideaway-stay/" },
-  title: '全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳選ガイド',
+  title: '全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳',
   description: 'エグゼクティブやお忍び旅行に選ばれる「全室離れ」のおこもり宿。大分・由布院、静岡・修善寺、神奈川・湯河原の源泉かけ流し客室露天風呂付き宿を厳選。誰にも邪魔されない至高のプライベート時間をふるさと納税で。',
   openGraph: {
-    title: '全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳選ガイド',
+    title: '全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳',
     description: 'エグゼクティブやお忍び旅行に選ばれる「全室離れ」のおこもり宿。大分・由布院、静岡・修善寺、神奈川・湯河原の源泉かけ流し客室露天風呂付き宿を厳選。誰にも邪魔されない至高のプライベート時間をふるさと納税で。',
     type: 'article',
   },
@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「由布院 旅館ゆふもみじ」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「由布院 旅館ゆふもみじ」へは、由布院駅より車で約4分、送迎あり（要事前予約）。最寄りの由布院駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「由布院 旅館ゆふもみじ」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「由布院 旅館ゆふもみじ」は『全室風呂付きの落ち着いた温泉旅館』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「由布院 旅館ゆふもみじ」と「由布院温泉 旅館 古都の花心」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「由布院 旅館ゆふもみじ」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「由布院 旅館ゆふもみじ」へは、由布院駅より車で約4分、送迎あり（要事前予約）。最寄りの由布院駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「由布院 旅館ゆふもみじ」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「由布院 旅館ゆふもみじ」は『全室風呂付きの落ち着いた温泉旅館』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「由布院 旅館ゆふもみじ」と「由布院温泉 旅館 古都の花心」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -77,7 +77,14 @@ export default function Page() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             ふるさと納税×全室離れ・おこもり温泉宿
           </div>
-          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳選ガイド</h1>
+          <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             誰にも邪魔されず、プライベートな時間を最優先したい大人の休日。ロビーでの混雑や大浴場での他人の視線から完全に解放され、専用の門をくぐった一戸建ての「離れ客室」でチェックインからチェックアウトまでを完結させる――そんな究極のプライベートステイが今、感度の高い旅行者から絶大な支持を集めています。由布岳の裾野に点在するプライベートガーデン付きヴィラ、伊豆修善寺の竹林に隠れる築100年の数寄屋離れ、そして万葉集にも詠まれた湯河原の渓流沿い料亭旅館。客室専用の源泉かけ流し露天風呂に好きな時に浸かり、夕食は専任仲居が運ぶ部屋食やお食事専用個室で一品出しの懐石をいただく贅沢。こうした全室離れの宿は1泊1人5万〜15万円クラスが中心ですが、楽天ふるさと納税のトラベルクーポン（30％補助）を使えば実質自己負担2,000円で無理なくアップグレード可能。大切な人とおこもりを満喫する最高峰のプライベート温泉旅へご案内します。
           </p>
@@ -99,7 +106,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-private-villa-hanare-hideaway-stay/"} />
+        <ShareButtons title={"全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳"} url={"https://croud-travel.pages.dev/furusato-tax-private-villa-hanare-hideaway-stay/"} />
       </div>
 
         {/* 制度解説・攻略ポイントセクション */}
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: yufuin_hanare_onsen */}
+        ,{/* セクション: yufuin_hanare_onsen */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -601,11 +608,11 @@ export default function Page() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-private-villa-hanare-hideaway-stay/"} />
+        <ShareButtons title={"全室離れの隠れ家をふるさと納税でお得に旅する！誰にも会わずに過ごす極上のおこもり客室露天風呂宿厳"} url={"https://croud-travel.pages.dev/furusato-tax-private-villa-hanare-hideaway-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-private-villa-hanare-hideaway-stay" />
 </div>
         </section>

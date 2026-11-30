@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選',
+  title: '【冬の伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選',
   description: '冬至前後に伊勢神宮・宇治橋大鳥居の中央から昇る神々しい朝日！1年間の感謝を捧げる年越し・お礼参りと、11月から旬を迎える「的矢かき」「活伊勢海老」「松阪牛」、鳥羽湾を望む絶景名湯露天風呂に癒やされる冬の伊勢志摩ステイ。',
   keywords: '伊勢神宮 冬至 日の出, 宇治橋 朝日, 的矢かき 旅館, 伊勢海老 温泉, 鳥羽温泉 旅館, お礼参り 伊勢志摩, 11月 12月 冬旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay/",
   },
   openGraph: {
-    title: '【11・12月伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選',
+    title: '【冬の伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選',
     description: '冬至前後に伊勢神宮・宇治橋大鳥居の中央から昇る神々しい朝日！1年間の感謝を捧げる年越し・お礼参りと、11月から旬を迎える「的矢かき」「活伊勢海老」「松阪牛」、鳥羽湾を望む絶景名湯露天風呂に癒やされる冬の伊勢志摩ステイ。',
     url: 'https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/8647/8647.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選",
+        alt: "【冬の伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選",
       }
     ],
   },
@@ -46,7 +46,7 @@ export default function IseshimaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay#article",
-        "headline": "【11・12月伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選",
+        "headline": "【冬の伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選",
         "description": "冬至前後に伊勢神宮・宇治橋大鳥居の中央から昇る神々しい朝日！1年間の感謝を捧げる年越し・お礼参りと、11月から旬を迎える「的矢かき」「活伊勢海老」「松阪牛」、鳥羽湾を望む絶景名湯露天風呂に癒やされる冬の伊勢志摩ステイ。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8647/8647.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -72,40 +72,7 @@ export default function IseshimaWinterPage() {
       {
         "@type": "FAQPage",
         "@id": "https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "宇治橋の大鳥居から昇る日の出が見られる時期と時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月下旬から1月下旬にかけて、特に冬至（例年12月22日頃）の前後約1ヶ月間がベストシーズンです。午前7時30分頃、五十鈴川にかかる宇治橋大鳥居のちょうど真ん中から神々しい朝日が昇り、鳥居が黄金色に輝く奇跡の瞬間を目撃できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬のお伊勢参り（おかげ参り・年越し参拝）の参拝順序は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "古くからの習わし通り、まず衣食住の神様を祀る「外宮（豊受大神宮）」を参拝し、その後に日本の総氏神である天照大御神を祀る「内宮（皇大神宮）」へ参拝するのが正式な順序です。年末に訪れる際は1年間の無事を感謝する「お礼参り」として祈りを捧げるのが風情です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「的矢かき（まとやかき）」の特徴と旬の時期は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "志摩市的矢湾で紫外線殺菌浄化技術を用いて育てられるブランド牡蠣で、11月から3月頃が最も身が肥えて甘みが増す旬です。えぐみが少なく非常にまろやかで、生牡蠣はもちろん、炭火焼き、カキフライ、カキ鍋など様々な調理法で美味しく召し上がれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の混雑状況とおすすめの参拝時間帯は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日中の10:00〜14:00頃はおはらい町・おかげ横丁を中心に大変賑わいます。人混みを避けて厳かな空気を味わうには、早朝参拝（午前6:00〜7:30頃）が最もおすすめです。澄み切った朝の静寂の神域は息をのむ美しさです。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "Q. 宇治橋の大鳥居から昇る日の出が見られる時期と時間は？", "acceptedAnswer": {"@type": "Answer", "text": "11月下旬から1月下旬にかけて、特に冬至（例年12月22日頃）の前後約1ヶ月間がベストシーズンです。午前7時30分頃、五十鈴川にかかる宇治橋大鳥居のちょうど真ん中から神々しい朝日が昇り、鳥居が黄金色に輝く奇跡の瞬間を目撃できます。"}}, {"@type": "Question", "name": "Q. 冬のお伊勢参り（おかげ参り・年越し参拝）の参拝順序は？", "acceptedAnswer": {"@type": "Answer", "text": "古くからの習わし通り、まず衣食住の神様を祀る「外宮（豊受大神宮）」を参拝し、その後に日本の総氏神である天照大御神を祀る「内宮（皇大神宮）」へ参拝するのが正式な順序です。年末に訪れる際は1年間の無事を感謝する「お礼参り」として祈りを捧げるのが風情です。"}}, {"@type": "Question", "name": "Q. 「的矢かき（まとやかき）」の特徴と旬の時期は？", "acceptedAnswer": {"@type": "Answer", "text": "志摩市的矢湾で紫外線殺菌浄化技術を用いて育てられるブランド牡蠣で、11月から3月頃が最も身が肥えて甘みが増す旬です。えぐみが少なく非常にまろやかで、生牡蠣はもちろん、炭火焼き、カキフライ、カキ鍋など様々な調理法で美味しく召し上がれます。"}}, {"@type": "Question", "name": "Q. 11月・12月の混雑状況とおすすめの参拝時間帯は？", "acceptedAnswer": {"@type": "Answer", "text": "日中の10:00〜14:00頃はおはらい町・おかげ横丁を中心に大変賑わいます。人混みを避けて厳かな空気を味わうには、早朝参拝（午前6:00〜7:30頃）が最もおすすめです。澄み切った朝の静寂の神域は息をのむ美しさです。"}}]
       },
       {
         "@type": "ItemList",
@@ -157,7 +124,7 @@ export default function IseshimaWinterPage() {
               access: "伊勢自動車道→伊勢二見鳥羽ライン→直進約２５分/近鉄鳥羽駅1番出口より無料送迎バス約20分（要予約）15時16時17時",
               special: "【口コミ4.8】伊勢志摩の旬の味覚、2種の源泉と趣の異なる湯めぐりで、”心あたたまる”海辺の温泉旅館",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8647%2F8647.html",
-              story: "波静かな生浦湾（おおのうらわん）の畔に佇み、楽天トラベルアワードや高いクチコミ評価を誇る鳥羽屈指の高級和風旅館。最大の魅力は、敷地内に湧出する2つの自家源泉「珠光の湯」と「新珠光の湯」です。pH9.0を超える高アルカリ性のトロトロとした美肌湯は、湯上がりの肌が驚くほど滑らかになると評判。広大な庭園露天風呂や檜の内湯、さらには露天風呂付き客室で、穏やかな入江を眺めながら極上の湯浴みが叶います。夕食は11月から最盛期を迎える「的矢かき」の創作料理や、ぷりっぷりの活伊勢海老、最高級松阪牛ステーキが並ぶ豪快会席。おもてなしの心が行き届いた至高のひとときを過ごせます。",
+              story: "波静かな生浦湾（おおのうらわん）の畔に佇み、楽天トラベルアワードや高いクチコミ評価を誇る鳥羽屈指の高級和風旅館。最大の魅力は、敷地内に湧出する2つの自家源泉「珠光の湯」と「新珠光の湯」です。pH9.0を超える高アルカリ性のトロトロとした美肌湯は、湯上がりの肌が驚くほど滑らかになると評判。広大な庭園露天風呂や檜の内湯、さらには露天風呂付き客室で、穏やかな入江を眺めながら極上の湯浴みが叶います。夕食は11月から最盛期を迎える「的矢かき」の創作料理や、ぷりっぷりの活伊勢海老、極上松阪牛ステーキが並ぶ豪快会席。おもてなしの心が行き届いた至高のひとときを過ごせます。",
               roomTip: "海側に面した和洋室や露天風呂付き客室からは、穏やかな生浦湾の牡蠣筏が浮かぶ情緒あふれる風景を一望でき、朝夕の静寂に癒やされます。",
               gourmetTip: "料理長自慢の「的矢かき会席」では、生牡蠣・焼き牡蠣はもちろん、香ばしいカキの朴葉味噌焼きや牡蠣御飯など、カキ好きにはたまらないフルコースを堪能できます。",
               highlights: [
@@ -269,6 +236,13 @@ export default function IseshimaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月伊勢神宮の冬至・年越し参拝】<br className="hidden sm:inline" />
             宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             1年で最も昼が短い冬至の前後、大鳥居の中央から黄金色の光が差し込む神秘の光景。1年間の感謝を捧げるお礼参りと、旬を迎えた的矢かき・伊勢海老に舌鼓を打ち、鳥羽の絶景名湯に心洗われる旅へ。
           </p>
@@ -279,7 +253,7 @@ export default function IseshimaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選"} url={"https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay/"} />
+        <ShareButtons title={"【冬の伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選"} url={"https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -750,7 +724,17 @@ export default function IseshimaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選"} url={"https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay/"} />
+        <ShareButtons title={"【冬の伊勢神宮の冬至・年越し参拝】宇治橋の朝日絶景と伊勢志摩の冬の至宝・的矢かき＆伊勢海老宿5選"} url={"https://croud-travel.pages.dev/winter-iseshima-ujibashi-sunrise-matoya-oyster-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iseshima-ujibashi-sunrise-matoya-oyster-stay" />
 </div>

@@ -52,6 +52,13 @@ export default function Page() {
             <span>AZUMINO & WASABI ART GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「長野・安曇野＆大王わさび農場・穂高」常念岳絶景・蓼川水車小屋＆安曇野アート宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             残雪の北アルプス・常念岳を背景に、清らかな雪解け湧水がせせらぐ田園の理想郷「安曇野」。黒澤明監督の映画の舞台となった「大王わさび農場」の蓼川水車小屋。底まで透き通った名水の上を滑るクリアボート。白樺と赤松の森に湧き出る美肌の名湯「穂高温泉郷」。そして個性豊かな美術館が点在する「安曇野アートライン」。清澄な風とアート、豊かな大地の恵みに包まれる信州安曇野ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「安曇野高原リゾート」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「安曇野高原リゾート」へは、長野自動車道 安曇野ＩＣから穂高方面に約30分。最寄りの穂高駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「安曇野高原リゾート」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「安曇野高原リゾート」は『北アルプスを望む癒しの温泉大浴場が自慢■ご夕食は信州安曇野ご当地グルメを楽しむ飲み放題付ビ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「安曇野高原リゾート」と「温泉ホテル安曇野アートキャビン」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「安曇野高原リゾート」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「安曇野高原リゾート」へは、長野自動車道 安曇野ＩＣから穂高方面に約30分。最寄りの穂高駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「安曇野高原リゾート」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「安曇野高原リゾート」は『北アルプスを望む癒しの温泉大浴場が自慢■ご夕食は信州安曇野ご当地グルメを楽しむ飲み放題付ビュッフェ！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「安曇野高原リゾート」と「温泉ホテル安曇野アートキャビン」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -787,6 +794,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"長野・安曇野＆穂高温泉：大王わさび農場・蓼川カヤック＆アートライン宿 厳選ガイド"} url={"https://croud-travel.pages.dev/nagano-azumino-wasabi-hotaka-art-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="nagano-azumino-wasabi-hotaka-art-stay" />
 </div>

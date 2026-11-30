@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/yamagata-zao-solo-retreat-onsen-stay/" },
-  title: '蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿',
+  title: '蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き',
   description: '日本屈指の強酸性硫黄泉・蔵王！豊かな白樺林に囲まれ野趣あふれる露天風呂が自慢の「森のホテル ヴァルトベルク」、手軽に源泉かけ流し温泉を満喫できるモダンな「BED\'n ONSEN HAMMOND」、山形牛料理と天然温泉が自慢の「ル・ベール蔵王」を楽天API最新データに基づき徹底比較。',
   keywords: '蔵王温泉 一人旅 宿,蔵王 ホテル 一人 温泉,森のホテル ヴァルトベルク,HAMMOND 蔵王,ル・ベール蔵王,蔵王 樹氷 温泉 ひとり旅',
   openGraph: {
-    title: '蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿',
+    title: '蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き',
     description: '日本屈指の強酸性硫黄泉・蔵王！豊かな白樺林に囲まれ野趣あふれる露天風呂が自慢の「森のホテル ヴァルトベルク」、手軽に源泉かけ流し温泉を満喫できるモダンな「BED\'n ONSEN HAMMOND」、山形牛料理と天然温泉が自慢の「ル・ベール蔵王」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/yamagata-zao-solo-retreat-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿',
+    headline: '蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き',
     description: '日本屈指の強酸性硫黄泉・蔵王！豊かな白樺林に囲まれ野趣あふれる露天風呂が自慢の「森のホテル ヴァルトベルク」、手軽に源泉かけ流し温泉を満喫できるモダンな「BED\'n ONSEN HAMMOND」、山形牛料理と天然温泉が自慢の「ル・ベール蔵王」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -63,10 +63,7 @@ export default function ArticlePage() {
       </nav>
 
       <main className="max-w-4xl mx-auto px-4 py-8 sm:py-12">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"一人旅で森の静けさと露天風呂を贅沢に楽しめる宿は？","acceptedAnswer":{"@type":"Answer","text":"「蔵王温泉 堺屋森のホテルヴァルトベルク」は静寂の森に囲まれ、丸太造りの露天風呂や豊かな自然を満喫できる一人旅に大人気の宿です。"}},{"@type":"Question","name":"気軽に一人で連泊・テレワークもできる源泉宿は？","acceptedAnswer":{"@type":"Answer","text":"「蔵王温泉 BED&apos;n ONSEN HAMMOND」はカジュアルかつ快適な滞在を提供し、自慢の白濁天然温泉を心ゆくまで堪能できます。"}}]}) }}
-      />
+      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【蔵王温泉ひとり旅・強酸性美肌の湯おこもり】大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿","item":"https://croud-travel.pages.dev/yamagata-zao-solo-retreat-onsen-stay/"}]}) }}
@@ -77,6 +74,13 @@ export default function ArticlePage() {
             山形・蔵王温泉ひとり旅＆強酸性名湯おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「蔵王温泉ひとり旅・強酸性美肌の湯おこもり」大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +97,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿"} url={"https://croud-travel.pages.dev/yamagata-zao-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き"} url={"https://croud-travel.pages.dev/yamagata-zao-solo-retreat-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -358,7 +362,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -420,9 +424,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -606,7 +610,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き！白濁硫黄泉に包まれる高原ソロリトリート厳選3宿"} url={"https://croud-travel.pages.dev/yamagata-zao-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"蔵王温泉ひとり旅・強酸性美肌の湯おこもり：大露天風呂・樹氷パノラマ・山形牛すき焼き"} url={"https://croud-travel.pages.dev/yamagata-zao-solo-retreat-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="yamagata-zao-solo-retreat-onsen-stay" />
 </div>

@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「長湯温泉 紅葉館＜大分県＞」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「長湯温泉 紅葉館＜大分県＞」へは、ＪＲ豊肥本線 豊後竹田駅より車で２０分。最寄りの豊後竹田駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「長湯温泉 紅葉館＜大分県＞」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「長湯温泉 紅葉館＜大分県＞」は『長湯名物カニ湯は目の前！温泉情緒あふれる老舗で心落ち着く静かな時間を♪自慢のチャンコ鍋はボ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「長湯温泉 紅葉館＜大分県＞」と「長湯温泉 大丸旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「長湯温泉 紅葉館＜大分県＞」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「長湯温泉 紅葉館＜大分県＞」へは、ＪＲ豊肥本線 豊後竹田駅より車で２０分。最寄りの豊後竹田駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「長湯温泉 紅葉館＜大分県＞」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「長湯温泉 紅葉館＜大分県＞」は『長湯名物カニ湯は目の前！温泉情緒あふれる老舗で心落ち着く静かな時間を♪自慢のチャンコ鍋はボリューム◎。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「長湯温泉 紅葉館＜大分県＞」と「長湯温泉 大丸旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             ふるさと納税×奇跡の美肌泉・薬湯治
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">奇跡の名湯をふるさと納税でお得に旅する！強炭酸泉・天然泥湯・日本三大美肌の湯で巡る極上湯治リトリート</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             日本全国に数千ある温泉地の中でも、「入った瞬間に違いがわかる」圧倒的な個性を放つ奇跡の泉質があります。全身がびっしりと銀色の気泡に包まれ血行が劇的に促進される大分・長湯温泉の「天然強炭酸泉」。地底から湧き出る濃厚なミネラルクレイを肌に塗ってパックする鹿児島・霧島温泉郷の「天然泥湯」。まるで高級美容液に浸かっているかのようなぬめりと潤いをもたらす佐賀・嬉野温泉の「日本三大美肌の湯」。こうした本物の名湯宿は、日頃の疲労回復やデトックス、美容を求めるトラベラーにとってまさに地上のオアシスです。楽天ふるさと納税のトラベルクーポンを使えば、泉質にこだわり抜いた本格湯治宿や源泉かけ流し旅館に実質30％オフで宿泊可能。身体の芯から生まれ変わる至高の温泉リトリートへ出かけませんか。
           </p>
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: nagayu_carbonated_spring */}
+        ,{/* セクション: nagayu_carbonated_spring */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -605,7 +612,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 奇跡の名湯をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-bihada-medicinal-springs-retreat-stay" />
 </div>
         </section>

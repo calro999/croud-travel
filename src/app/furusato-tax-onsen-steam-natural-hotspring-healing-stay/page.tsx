@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-onsen-steam-natural-hotspring-healing-stay/' },
   openGraph: {
     title: '湯煙たなびく温泉街・名物地獄蒸し＆天然砂むし極上湯治宿×ふるさと納税厳選ガイド別府鉄輪・指宿・雲仙',
-    description: '地球の鼓動を全身で感じる圧巻の温泉エネルギー！至る所から白い湯煙が噴き出す大分・別府鉄輪温泉の伝統湯治宿「旅館 さくら屋」、波打ち際の地熱で全身を包み込む鹿児島・指宿温泉の名門「指宿白水館」、もうもうと立ち上る雲仙地獄とおしどりの池の静寂に抱かれる長崎「雲仙温泉 東園」。温泉の噴気で蒸し上げる滋養満点の「地獄蒸し料理」や天然デトックス浴を、楽天ふるさと納税トラベルクーポンで実質2,000円で体験する完全ガイド。',
+    description: '地球の鼓動を全身で感じる圧巻の温泉エネルギー！至る所から白い湯煙が噴き出す大分・別府鉄輪温泉の伝統湯治宿「旅館 さくら屋」、波打ち際の地熱で全身を包み込む鹿児島・指宿温泉の名門「指宿白水館」、もうもうと立ち上る雲仙地獄とおしどりの池の静寂に抱かれる長崎「雲仙温泉 東園」。温泉の噴気で蒸し上げる滋養満…',
     url: baseUrl + '/furusato-tax-onsen-steam-natural-hotspring-healing-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoOnsenSteamHealingStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」へは、「みゆき坂」から「いでゆ坂」へ下り、湯けむり通りへ入る。最寄りの別府（大分）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」は『湯けむりにつつまれる鉄輪。旅館ならではの、女将厳選の大分の食材でおもてなし。Wifi完備。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」と「鹿児島 砂むし温泉 指宿白水館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」へは、「みゆき坂」から「いでゆ坂」へ下り、湯けむり通りへ入る。最寄りの別府（大分）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」は『湯けむりにつつまれる鉄輪。旅館ならではの、女将厳選の大分の食材でおもてなし。Wifi完備。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「別府鉄輪温泉 やすらぎのある宿 旅館 さくら屋」と「鹿児島 砂むし温泉 指宿白水館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoOnsenSteamHealingStayPage() {
             湯煙立ち上る温泉街・地獄蒸し＆天然砂むし湯治特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">湯煙たなびく温泉街・名物地獄蒸し＆天然砂むし極上湯治宿×ふるさと納税厳選ガイド別府鉄輪・指宿・雲仙</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             アスファルトの隙間や湯屋の屋根からモクモクと立ち上る白い湯煙、鼻腔をくすぐるほのかな硫黄の香り、そして大地の底から湧き上がるゴボゴボという地球の息吹――日本が誇る活火山地帯の温泉地には、太古の昔から人々を惹きつけてやまない圧倒的な生命力があります。日本一の湧出量を誇る別府の中でも特に湯煙文化が色濃く残る鉄輪（かんなわ）温泉の「旅館 さくら屋」。錦江湾の波音を聴きながら、温かい天然の温泉砂に埋もれて全身の毒素を汗とともに流し出す指宿温泉の最高峰「指宿白水館」。そしてキリシタン哀史の舞台としても知られる雲仙地獄の白煙と静かな池の景観美を併せ持つ長崎・雲仙温泉の「東園」。天然の温泉蒸気で肉や野菜をジューシーに蒸し上げるヘルシーな「地獄蒸し」を味わい、豊富なミネラルを含む源泉に身を委ねる時間は、日頃のストレスや疲労を根底から解きほぐしてくれます。楽天ふるさと納税のトラベルクーポンを活用すれば、自治体を応援しながら実質自己負担2,000円でこの極上湯治ステイが実現。大地の温もりを全身で浴びる本物の温泉旅へご案内します。
           </p>
@@ -216,7 +223,7 @@ export default function FurusatoOnsenSteamHealingStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -540,7 +547,7 @@ export default function FurusatoOnsenSteamHealingStayPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三大美林の木漏れ日と森林セラピー・ウッドヴィラ宿×ふるさと納税厳選ガイド青森ヒバ・秋田杉・木曽檜</span>
             </a>
-            <a href="/winter-aomori-hachinohe-kabushima-ginsaba-senbeijiru-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12・1月青森】八戸前沖銀鯖と本場せんべい汁・八食センター七輪村買い出し＆蕪島神社初詣・太平洋一望の八戸名宿5選</span>
             </a>
@@ -580,6 +587,16 @@ export default function FurusatoOnsenSteamHealingStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"湯煙たなびく温泉街・名物地獄蒸し＆天然砂むし極上湯治宿×ふるさと納税厳選ガイド別府鉄輪・指宿・雲仙"} url={"https://croud-travel.pages.dev/furusato-tax-onsen-steam-natural-hotspring-healing-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-onsen-steam-natural-hotspring-healing-stay" />
 </div>

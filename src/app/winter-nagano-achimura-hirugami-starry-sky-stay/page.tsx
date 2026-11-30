@@ -68,46 +68,8 @@ export default function HirugamiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagano-achimura-hirugami-starry-sky-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-nagano-achimura-hirugami-starry-sky-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "なぜ11月・12月の冬期が阿智村の星空観賞に最も適しているのですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬は夏に比べて大気中の水蒸気や塵が極めて少なく、空気が乾燥して澄み切っているため、光の透過率が年間で最高になります。さらに冬の夜空にはオリオン座をはじめとする1等星が多く輝き、肉眼でも満天の星空や天の川がくっきりと見渡せます。標高1400mの富士見台高原ヘブンスそのはらで開催される「ウインターナイトツアー」は息をのむ美しさです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "昼神温泉の「美肌の湯」にはどのような特徴・泉質効果がありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "昼神温泉の泉質は単純硫黄温泉（アルカリ性低張性温泉）で、pH値が9.7という国内有数の強アルカリ性を誇ります。古い角質を落とし肌の新陳代謝を促す石鹸のようなクレンジング作用と、ナトリウムイオンによる保湿効果を兼ね備えており、入浴後は美容液を塗ったかのようにスベスベ・ツルツルの素肌へと整えてくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "星空ナイトツアー参加時の必須の服装や持ち物・防寒具は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山頂のヘブンスそのはらは標高約1400mに位置し、11月〜12月の夜間は気温が氷点下（マイナス5℃以下）に達します。スキーウェアや厚手のダウンコート、フリース、ヒートテックの重ね着に加え、ニット帽、厚手の手袋、ネックウォーマー、防寒ブーツ、貼るカイロが必須です。また、芝生や雪の上に寝転がって観賞するための防水レジャーシートやブランケットがあると重宝します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "星空ツアーのチケット予約や宿からのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬期のウインターナイトツアーは事前日時指定予約制が基本です。昼神温泉の多くの宿泊施設では「ツアーチケット確約＋会場までの無料送迎バス付き宿泊プラン」を用意しているため、個人で手配するよりも宿の提携パックを利用するのが最も確実で移動も楽です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-nagano-achimura-hirugami-starry-sky-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function HirugamiWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月阿智村の日本一の星空ナイトツアー】<br className="hidden sm:inline" />
             昼神温泉の極上美肌湯と南信州冬の味覚宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             環境省が認定した「日本一星が輝いて見える場所」。空気が最も澄み切る初冬、標高1400mの山頂に広がる満天の星の海へ。冷えた体をpH9.7のとろとろ美肌温泉で解きほぐし、囲炉裏の炭火料理と信州牛に舌鼓を打つ極上の冬旅。
           </p>
@@ -804,6 +773,16 @@ export default function HirugamiWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月阿智村の日本一の星空ナイトツアー】昼神温泉の極上美肌湯と南信州冬の味覚宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-achimura-hirugami-starry-sky-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-achimura-hirugami-starry-sky-stay" />
 </div>

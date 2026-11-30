@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯・富良野和牛の名宿5選',
-  description: '11月から1月、北海道・美瑛と富良野は一面が純白のパウダースノーに覆われ、静寂と奇跡の光が交差する白銀のワンダーランドへと姿を変えます。',
+  title: '【冬の北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯',
+  description: '11月から1月、北海道・美瑛と富良野は一面が純白のパウダースノーに覆われ、静寂と奇跡の光が交差する白銀のワンダーランドへと姿を変えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '美瑛 ホテル, 富良野 ホテル, 白金青い池 ライトアップ, 白ひげの滝, 十勝岳温泉, カミホロ荘, ラビスタ富良野ヒルズ, 新富良野プリンスホテル, 11月 12月 1月 北海道 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯・富良野和牛の名宿5選',
-    description: '11月から1月、北海道・美瑛と富良野は一面が純白のパウダースノーに覆われ、静寂と奇跡の光が交差する白銀のワンダーランドへと姿を変えます。',
+    title: '【冬の北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯',
+    description: '11月から1月、北海道・美瑛と富良野は一面が純白のパウダースノーに覆われ、静寂と奇跡の光が交差する白銀のワンダーランドへと姿を変えます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -146,7 +146,7 @@ export default function HokkaidoBieiFuranoWinterPage() {
   },
   {
     "q": "冬の美瑛・富良野を巡る際の交通手段とレンタカー運転の注意点は？",
-    "a": "冬の美瑛・富良野は路面が完全な圧雪・アイスバーン（凍結路面）となります。雪道運転に不慣れな場合は、美瑛駅発着の冬期周遊バス（「美瑛冬のライトアップコース」等）や観光タクシーの利用を強く推奨します。レンタカーを利用する場合は、4WDスタッドレスタイヤ装着車が必須であり、急ブレーキ・急ハンドルを絶対に避け、日没後は除雪されていない脇道に入らないよう十分ご注意ください。"
+    "a": "冬の美瑛・富良野は路面が完全な圧雪・アイスバーン（凍結路面）となります。雪道運転に不慣れな場合は、美瑛駅発着の冬期周遊バス（「美瑛冬のライトアップコース」等）や観光タクシーの利用を強く推奨します。レンタカーを利用する場合は、4WDスタッドレスタイヤ装着車が必須であり、急ブレーキ・急ハンドルをぜひ避け、日没後は除雪されていない脇道に入らないよう十分ご注意ください。"
   },
   {
     "q": "冬の美瑛・富良野の気候と必要な防寒着・装備は？",
@@ -168,7 +168,7 @@ export default function HokkaidoBieiFuranoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay/"
         },
-        "headline": "【11・12・1月北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯・富良野和牛の名宿5選",
+        "headline": "【冬の北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯",
         "description": "11月から1月、北海道・美瑛と富良野は一面が純白のパウダースノーに覆われ、静寂と奇跡の光が交差する白銀のワンダーランドへと姿を変えます。凍結した水面と立ち枯れたカラマツが幻想的に浮かび上がる冬期限定「白金青い池ライトアップ」、コバルトブルーの渓流が氷瀑と霧氷をまとう「白ひげの滝」、そして白銀のパッチワークの丘。大雪山十勝岳連峰の標高1,200mに湧く雪見にごり湯と、とろける富良野和牛や濃厚チーズフォンデュに心温まる至福の冬旅。楽天APIから最新取得した実力宿5選を徹底特集します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function HokkaidoBieiFuranoWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">美瑛＆富良野！<br className="hidden sm:inline" /> 白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯・富良野和牛の名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             凍結した水面と立ち枯れたカラマツが青い光に浮かぶ冬期限定「白金青い池ライトアップ」、コバルトブルーの渓流に氷瀑と霧氷が煌めく「白ひげの滝」、そして白銀に染まるパッチワークの丘。標高1,200mの十勝岳連峰に湧く絶景雪見にごり湯と、とろける富良野和牛・濃厚チーズフォンデュに癒やされる至福の北海道冬旅をお届けします。
@@ -260,7 +267,7 @@ export default function HokkaidoBieiFuranoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯・富良野和牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay/"} />
+        <ShareButtons title={"【冬の北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯"} url={"https://croud-travel.pages.dev/winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -606,7 +613,17 @@ export default function HokkaidoBieiFuranoWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯・富良野和牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay/"} />
+        <ShareButtons title={"【冬の北海道】美瑛＆富良野！白金青い池・白ひげの滝ライトアップと十勝岳雪見にごり湯"} url={"https://croud-travel.pages.dev/winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-biei-furano-bluepond-lightup-tokachidake-onsen-stay" />
 </div>

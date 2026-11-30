@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔・極上面上州牛すき焼きを堪能する名宿5選',
-  description: '11月中旬から初雪の知らせが届く群馬・新潟県境の三国峠。谷川連峰の裾野、ブナの原生林に抱かれた法師川のほとりに湧く法師温泉と。',
+  title: '【冬の群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔',
+  description: '11月中旬から初雪の知らせが届く群馬・新潟県境の三国峠。谷川連峰の裾野、ブナの原生林に抱かれた法師川のほとりに湧く法師温泉と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '法師温泉 宿泊, 猿ヶ京温泉 旅館, 法師温泉 長寿館, 法師乃湯, ル・ヴァンベール 湖郷, 猿ヶ京ホテル, 仁田屋旅館, 三国峠 温泉, 足元湧出, 上州牛 すき焼き, 豆富懐石, 11月 12月 群馬温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-houshi-sarugakyo-onsen-snow-joshu-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔・極上面上州牛すき焼きを堪能する名宿5選',
-    description: '11月中旬から初雪の知らせが届く群馬・新潟県境の三国峠。谷川連峰の裾野、ブナの原生林に抱かれた法師川のほとりに湧く法師温泉と。',
+    title: '【冬の群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔',
+    description: '11月中旬から初雪の知らせが届く群馬・新潟県境の三国峠。谷川連峰の裾野、ブナの原生林に抱かれた法師川のほとりに湧く法師温泉と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gunma-houshi-sarugakyo-onsen-snow-joshu-beef-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -53,7 +53,7 @@ export default function GunmaHoushiSarugakyoPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔・極上面上州牛すき焼きを堪能する名宿5選",
+        "headline": "【冬の群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔",
         "description": "11月中旬から初雪の知らせが届く群馬・新潟県境の三国峠。谷川連峰の裾野、ブナの原生林に抱かれた法師川のほとりに湧く法師温泉と、静謐な赤谷湖を取り囲む猿ヶ京温泉は、冬の気配とともに澄み切った静けさに包まれます。明治時代に建築された国登録有形文化財の湯屋「法師乃湯」では、敷き詰められた玉石の隙間から自然湧出する純度100%の硫酸塩泉が身体を芯から温め、川端康成や与謝野晶子ら文豪が愛した古き良き日本の湯治情情を今に伝えます。湖畔の猿ヶ京温泉では、赤谷湖の初冬の湖面を望む雪見露天風呂とともに、上州の大地が育んだ極上霜降り「上州牛」のすき焼きや陶板ステーキ、上州麦豚のしゃぶしゃぶ、湧水で作る手作り豆富懐石など、寒さを忘れさせる滋味あふれる郷土会席が旅人を迎えます。初冬の静寂と白銀の絶景を愉しむ厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-25T18:00:00+09:00",
         "dateModified": "2026-10-25T18:00:00+09:00",
@@ -144,53 +144,7 @@ export default function GunmaHoushiSarugakyoPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の法師温泉・猿ヶ京温泉（三国峠）の積雪状況とスタッドレスタイヤの必要性は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "群馬と新潟の県境に位置する三国峠周辺および標高約800mの法師温泉では、例年11月中旬から下旬にかけて初雪が観測され、12月に入ると完全な冬道（積雪・凍結路面）となります。赤谷湖畔の猿ヶ京温泉街（標高約500m）でも朝晩の路面凍結が日常的になるため、11月中旬以降に車で訪れる場合は必ず全車スタッドレスタイヤの装着が必要です。特に国道17号線の三国峠越えや法師温泉への進入道路は急勾配・日陰の凍結箇所が多いため、4WD車の利用やチェーンの携行を強くおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "法師温泉長寿館の象徴「法師乃湯」の混浴の利用方法や女性専用時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「法師乃湯」は基本的に混浴ですが、女性専用時間が毎日20:00〜22:00に設けられており、女性の方も安心して名湯を満喫できます。また、館内には女性専用の「長寿の湯」や、時間交代制で利用できる総檜造りの「玉城の湯」（露天風呂併設）も完備されています。法師乃湯はバスタオル巻きや湯浴み着の着用が禁止されている純粋な伝統湯治風呂ですので、混浴時間帯の利用が不安な女性は女性専用時間帯や玉城の湯・長寿の湯をご活用ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の猿ヶ京温泉・法師温泉で味わえるご当地名物グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "群馬県が誇るブランド黒毛和牛「上州牛」のすき焼きや陶板ステーキ、きめ細やかで上品な甘みを持つ「上州麦豚」のしゃぶしゃぶは冬の定番です。また、猿ヶ京ホテル名物の国産大豆と名水で作る「豆富懐石（出来立てすくい豆腐、湯豆富、豆乳鍋）」や、地元利根沼田産の舞茸・椎茸、手作り生芋蒟蒻、清流岩魚の塩焼き、さらには利根川水系の雪解け水で育まれたブランド米「雪ほたか」や「水月夜」の炊き立てご飯が格別の美味しさです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の周辺観光スポットや初冬の見どころはありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "赤谷湖畔の遊歩道では11月上旬から中旬にかけて晩秋の名残の紅葉が楽しめ、12月には雪化粧した湖面と山々の水墨画のような絶景が広がります。また、旧三国街道の宿場町の面影を残す「たくみの里」では、伝統工芸体験（そば打ち、和紙作り、陶芸）や冬の里山散策が人気です。さらに、猿ヶ京温泉から車で約20〜30分の「ノルン水上スキー場」や「ホワイトバレースキー場」など水上エリアのスキー場が12月中旬以降にオープンし、スキー・スノーボードと温泉をセットで楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京方面からの電車・バスでのアクセスルートと所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR東京駅から上越新幹線で「上毛高原駅」まで約65〜75分。上毛高原駅から関越交通路線バス（猿ヶ京行き）に乗車し、猿ヶ京温泉までは約35分で到着します。法師温泉長寿館へ向かう場合は、終点の猿ヶ京バス停で「みなかみ町営バス（法師温泉行き）」に乗り換えて約15分です。新幹線と路線バスの接続も良く、冬道の雪道運転に自信がない方でも安全・快適にアクセスできます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -339,6 +293,13 @@ export default function GunmaHoushiSarugakyoPage() {
             11月・12月 群馬の冬温泉特集 ｜ 三国峠・法師温泉＆猿ヶ京温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">白銀の三国峠と足元湧出「法師乃湯」<br /> 赤谷湖畔で味わう極上面上州牛すき焼き名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             川端康成や与謝野晶子が心奪われた明治建築の秘湯「法師温泉」と、静寂の湖畔に湯けむりが舞う「猿ヶ京温泉」。初雪舞う三国峠の厳選名宿5選。
           </p>
@@ -350,7 +311,7 @@ export default function GunmaHoushiSarugakyoPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔・極上面上州牛すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-houshi-sarugakyo-onsen-snow-joshu-beef-stay/"} />
+        <ShareButtons title={"【冬の群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔"} url={"https://croud-travel.pages.dev/winter-gunma-houshi-sarugakyo-onsen-snow-joshu-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -652,7 +613,17 @@ export default function GunmaHoushiSarugakyoPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔・極上面上州牛すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-houshi-sarugakyo-onsen-snow-joshu-beef-stay/"} />
+        <ShareButtons title={"【冬の群馬・法師温泉＆猿ヶ京温泉】三国峠の秘湯雪景色・足元湧出「法師乃湯」と赤谷湖畔"} url={"https://croud-travel.pages.dev/winter-gunma-houshi-sarugakyo-onsen-snow-joshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-houshi-sarugakyo-onsen-snow-joshu-beef-stay" />
 </div>

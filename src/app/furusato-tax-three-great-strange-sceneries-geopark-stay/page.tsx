@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   keywords: '日本三大奇景・ジオパーク特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大奇景＆奇岩怪石ジオパーク・絶景パノラマ温泉宿×ふるさと納税厳選ガイド妙義山・寒霞渓・耶馬渓',
-    description: '数百万年の風雨が刻んだ地球の彫刻美！群馬「妙義山」切り立つ荒々しい岩峰群と妙義温泉妙義グリーンホテル＆テラス、香川小豆島「寒霞渓」瀬戸内海を望む表十二景・裏八景とベイリゾートホテル小豆島、大分「耶馬渓」頼山陽が賞賛した奇岩絶壁と天ヶ瀬温泉成天閣。日本三大奇景の大自然ジオアートと名湯を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '数百万年の風雨が刻んだ地球の彫刻美！群馬「妙義山」切り立つ荒々しい岩峰群と妙義温泉妙義グリーンホテル＆テラス、香川小豆島「寒霞渓」瀬戸内海を望む表十二景・裏八景とベイリゾートホテル小豆島、大分「耶馬渓」頼山陽が賞賛した奇岩絶壁と天ヶ瀬温泉成天閣。日本三大奇景の大自然ジオアートと名湯を楽天ふるさと納税…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-strange-sceneries-geopark-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大奇景・ジオパーク特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大奇景＆奇岩パノラマ温泉宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             火山活動と数百万年におよぶ浸食作用が奇跡の岩峰地形を生み出した「日本三大奇景」――白雲山や金洞山など鋸歯状の岩稜がそそり立ち、日本屈指の岩峰美と修験の歴史を刻む群馬の「妙義山」、瀬戸内海国立公園の中心に位置し、天涯を突く奇岩怪石と四季折々の紅葉・新緑がロープウェイから一望できる小豆島の「寒霞渓」、そして江戸時代の文人・頼山陽がその絶景に感嘆して名付け、青の洞門や競秀峰など数里にわたって奇岩が連なる大分の「耶馬渓」。人間業では成し得ない大自然の圧倒的スケールは、見る者の冒険心と美的好奇心を揺さぶります。岩峰や渓谷を一望する絶景温泉宿を拠点に、上州牛・瀬戸内鮮魚・豊後牛などのご当地美食を心ゆくまで味わう特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -184,7 +191,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「妙義温泉 妙義グリーンホテル＆テラス」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「妙義温泉 妙義グリーンホテル＆テラス」へは、JR松井田駅よりタクシー12分／磯部駅よりタクシー17分／松井田妙義IC（上信越自動車道）より１２分。最寄りの松井田駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「妙義温泉 妙義グリーンホテル＆テラス」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「妙義温泉 妙義グリーンホテル＆テラス」は『オールインクルーシブ 日本三大奇景「妙義山」を望む、緑豊かなホテルとグランピング』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「妙義温泉 妙義グリーンホテル＆テラス」と「ベイリゾートホテル小豆島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「妙義温泉 妙義グリーンホテル＆テラス」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「妙義温泉 妙義グリーンホテル＆テラス」へは、JR松井田駅よりタクシー12分／磯部駅よりタクシー17分／松井田妙義IC（上信越自動車道）より１２分。最寄りの松井田駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「妙義温泉 妙義グリーンホテル＆テラス」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「妙義温泉 妙義グリーンホテル＆テラス」は『オールインクルーシブ 日本三大奇景「妙義山」を望む、緑豊かなホテルとグランピング』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「妙義温泉 妙義グリーンホテル＆テラス」と「ベイリゾートホテル小豆島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -389,7 +396,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-limestone-caves-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-limestone-caves-mystery-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大鍾乳洞＆地底神秘美・名湯宿×ふるさと納税完全ガイド
               </div>
@@ -398,7 +405,7 @@ export default function Page() {
               </p>
             </Link>
             
-            <Link href="/furusato-tax-three-great-gorges-canyon-scenery-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-gorges-canyon-onsen-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大峡谷＆断崖絶壁・エメラルド渓谷宿×ふるさと納税完全ガイド
               </div>
@@ -545,7 +552,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -598,6 +605,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-strange-sceneries-geopark-stay" />
 </div>
   );

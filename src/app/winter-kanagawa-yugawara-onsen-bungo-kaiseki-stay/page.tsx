@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老＆地魚会席の宿5選',
+  title: '【冬の湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老',
   description: '万葉集に唯一詠まれた関東最古の名湯・神奈川県湯河原温泉。11月下旬から12月上旬にかけて奥湯河原やもみじの郷を彩る関東で最も遅い錦秋の紅葉。',
   keywords: '湯河原温泉 宿泊 11月 12月, 湯河原温泉 紅葉 もみじの郷, 奥湯河原 旅館 おすすめ, 上野屋 山翠楼 湯河原, 湯河原 伊勢海老 金目鯛, 文豪 湯河原温泉 夏目漱石, 湯河原温泉 冬 モデルコース',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay/",
   },
   openGraph: {
-    title: '【11・12月湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老＆地魚会席の宿5選',
+    title: '【冬の湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老',
     description: '万葉集に唯一詠まれた関東最古の名湯・神奈川県湯河原温泉。11月下旬から12月上旬にかけて奥湯河原やもみじの郷を彩る関東で最も遅い錦秋の紅葉。',
     url: 'https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/31980/31980.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老＆地魚会席の宿5選",
+        alt: "【冬の湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function YugawaraWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay#article",
-        "headline": "【11・12月湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老＆地魚会席の宿5選",
+        "headline": "【冬の湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老",
         "description": "万葉集に唯一詠まれた関東最古の名湯・神奈川県湯河原温泉。11月下旬から12月上旬にかけて奥湯河原やもみじの郷を彩る関東で最も遅い錦秋の紅葉。夏目漱石や芥川龍之介ら文豪が愛した静寂の数寄屋宿、肌を柔らかく包む弱アルカリ性源泉、そして相模湾の冬の味覚・伊勢海老や寒金目鯛の贅沢会席を堪能する極上冬旅ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/31980/31980.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function YugawaraWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "湯河原温泉・奥湯河原の紅葉の見頃はいつ頃ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "湯河原温泉は相模湾に面した温暖な気候のため、関東地方で最も遅く紅葉の見頃を迎える名所です。例年11月中旬頃から色づき始め、11月下旬から12月上旬にかけてピークを迎えます。奥湯河原の『もみじの郷（池峰池周辺）』や万葉公園の渓流沿いには数百本のもみじが真っ赤に燃え上がり、12月に入っても美しい紅葉狩りが楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京からのアクセス方法と所要時間はどのくらいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東京駅からはJR特急『踊り子』号で湯河原駅まで乗り換えなし約75分です。東海道新幹線の場合は東京駅から熱海駅または小田原駅で東海道本線に乗り換えて約60〜70分で到着します。お車の場合は東名高速道路・厚木ICから小田原厚木道路、西湘バイパス・真鶴道路を経由して都心から約90分〜120分と、首都圏からのアクセスは極めて快適で雪の心配もほとんどありません。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "湯河原温泉の泉質と効能の特徴は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "湯河原温泉の泉質は主に『弱アルカリ性単純温泉』および『ナトリウム・カルシウム-塩化物・硫酸塩泉。』です。『万葉集』の東歌にも詠まれた関東最古の温泉であり、無色透明で肌あたりが非常に柔らかいのが特徴です。塩分が汗の蒸発を防ぐため湯冷めしにくく、冷え性や神経痛、疲労回復に優れた効果を発揮します。肌の角質をやさしく落としてしっとり保湿する『美肌の湯』『薬師の湯』としても名高い名泉です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の湯河原で味わうべき海の幸と特産グルメは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "目の前の相模湾（真鶴港・小田原港）で水揚げされる冬の魚介が主役です。特に身が引き締まり甘みが凝縮する『伊勢海老』や、脂が乗った『寒金目鯛（姿煮やしゃぶしゃぶ）』、朝獲れの地魚のお造りは絶品です。また、柑橘王国でもある湯河原の初冬に旬を迎える甘酸っぱい『湯河原みかん（大津みかん・青島温州）』や、地元大豆を使った自家製湯葉・豆腐料理も外せない名物です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay#hotels",
         "itemListElement": [
@@ -288,6 +250,13 @@ export default function YugawaraWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月湯河原温泉の名湯と奥湯河原晩秋紅葉】<br className="hidden sm:inline" />
             文豪が愛した万葉の隠れ家・相模湾の伊勢海老＆地魚会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             万葉集に唯一詠まれ、漱石・芥川・藤村ら文豪が執筆に籠もった関東最古の名湯。11月下旬から12月上旬にかけて奥湯河原を彩る遅咲きの真紅のもみじ。相模湾の冬の味覚・伊勢海老と寒金目鯛に舌鼓を打つ静寂の隠れ家へ。
           </p>
@@ -298,7 +267,7 @@ export default function YugawaraWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老＆地魚会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay/"} />
+        <ShareButtons title={"【冬の湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老"} url={"https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -714,7 +683,17 @@ export default function YugawaraWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老＆地魚会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay/"} />
+        <ShareButtons title={"【冬の湯河原温泉の名湯と奥湯河原晩秋紅葉】文豪が愛した万葉の隠れ家・相模湾の伊勢海老"} url={"https://croud-travel.pages.dev/winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kanagawa-yugawara-onsen-bungo-kaiseki-stay" />
 </div>

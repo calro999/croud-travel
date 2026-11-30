@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/yamagata-solo-business-yamagatagyu-ramen-stay/" },
-  title: '山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫する極上ホテル 厳選3選',
+  title: '山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫',
   description: '山形新幹線つばさ直結・ラーメンの聖地＆果樹王国「山形」！「JR山形駅東西自由通路直結のフラッグシップ」の「ホテルメトロポリタン山形」、駅西口徒歩2分で全室シモンズベッド完備の「リッチモンドホテル山形駅前」、七日町歓楽街近くの「山形グランドホテル」を徹底特集。',
   keywords: '山形 出張 ホテル おすすめ,山形 一人旅 ホテル,ホテルメトロポリタン山形 宿泊,リッチモンドホテル山形駅前 朝食,山形 ラーメン ホテル',
   openGraph: {
-    title: '山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫する極上ホテル 厳選3選',
+    title: '山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫',
     description: '山形新幹線つばさ直結・ラーメンの聖地＆果樹王国「山形」！「JR山形駅東西自由通路直結のフラッグシップ」の「ホテルメトロポリタン山形」、駅西口徒歩2分で全室シモンズベッド完備の「リッチモンドホテル山形駅前」、七日町歓楽街近くの「山形グランドホテル」を徹底特集。',
     url: 'https://croud-travel.pages.dev/yamagata-solo-business-yamagatagyu-ramen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫する極上ホテル 厳選3選',
+    headline: '山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫',
     description: '山形新幹線つばさ直結・ラーメンの聖地＆果樹王国「山形」！「JR山形駅東西自由通路直結のフラッグシップ」の「ホテルメトロポリタン山形」、駅西口徒歩2分で全室シモンズベッド完備の「リッチモンドホテル山形駅前」、七日町歓楽街近くの「山形グランドホテル」を徹底特集。',
     author: {
       '@type': 'Organization',
@@ -49,7 +49,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテルメトロポリタン山形」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテルメトロポリタン山形」へは、JR山形駅東口直結◆タクシー、バス、山形空港ライナー乗場から徒歩0分◆蔵王ICから車で15分。最寄りの山形駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテルメトロポリタン山形」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテルメトロポリタン山形」は『山形駅直結、エリアトップクラスの広い客室で寛ぎの時間を。駅ビル隣接でお食事＆お買物に便利。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテルメトロポリタン山形」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテルメトロポリタン山形」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルメトロポリタン山形」へは、JR山形駅東口直結◆タクシー、バス、山形空港ライナー乗場から徒歩0分◆蔵王ICから車で15分。最寄りの山形駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテルメトロポリタン山形」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルメトロポリタン山形」は『山形駅直結、エリアトップクラスの広い客室で寛ぎの時間を。駅ビル隣接でお食事＆お買物に便利。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルメトロポリタン山形」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>山形・出張＆山形牛・ご当地ラーメン特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「山形出張＆麺王国ひとり旅」山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫する極上ホテル 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           山形新幹線つばさ直結・ラーメンの聖地＆果樹王国「山形」！「JR山形駅東西自由通路直結のフラッグシップ」の「ホテルメトロポリタン山形」、駅西口徒歩2分で全室シモンズベッド完備の「リッチモンドホテル山形駅前」、七日町歓楽街近くの「山形グランドホテル」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫する極上ホテル 厳選3選"} url={"https://croud-travel.pages.dev/yamagata-solo-business-yamagatagyu-ramen-stay/"} />
+        <ShareButtons title={"山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫"} url={"https://croud-travel.pages.dev/yamagata-solo-business-yamagatagyu-ramen-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -92,7 +99,7 @@ export default function ArticlePage() {
             山形新幹線「つばさ」で東京から乗り換えなし約2時間45分。最上川が育む肥沃な山形盆地に位置し、サクランボやラ・フランスなどの果樹栽培と、ものづくり産業が共存する山形県山形市。出張の夜に誰もが驚かされるのが、総務省家計調査で毎年のようにラーメン消費額日本一を争う「ラーメン王国・山形」の熱気です。鳥中華、赤湯からみそ、酒田のワンタンメン、そして夏名物の氷が浮かぶ「冷やしラーメン」まで、街中いたるところに名店がしのぎを削っています。
           </p>
           <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
-            さらに最高級黒毛和牛「山形牛」「米沢牛」のステーキや芋煮、名酒「十四代」「出羽桜」など、大人のひとり呑みを最高に満たしてくれる美食が勢揃い。駅直結の快適ホテルを拠点に、仕事の合間や夜の時間を贅沢に味わう山形の厳選3宿をご紹介します。
+            さらに極上黒毛和牛「山形牛」「米沢牛」のステーキや芋煮、名酒「十四代」「出羽桜」など、大人のひとり呑みを最高に満たしてくれる美食が勢揃い。駅直結の快適ホテルを拠点に、仕事の合間や夜の時間を贅沢に味わう山形の厳選3宿をご紹介します。
           </p>
         </section>
 
@@ -196,7 +203,7 @@ export default function ArticlePage() {
             <div className="p-6 sm:p-8 space-y-6">
               <div>
                 <p className="text-amber-800 font-bold text-xs sm:text-sm tracking-wide mb-1">
-                  JR山形駅西口から徒歩約2分！シモンズ社製最高級ベッドと充実したビジネス環境
+                  JR山形駅西口から徒歩約2分！シモンズ社製極上ベッドと充実したビジネス環境
                 </p>
                 <h3 className="text-xl sm:text-2xl font-bold font-serif text-stone-900 leading-snug">リッチモンドホテル山形駅前 —— 洗練されたホスピタリティ。広々とした客室と山形名物を盛り込んだ朝食バイキング</h3>
               </div>
@@ -357,7 +364,7 @@ export default function ArticlePage() {
 
         {/* よくある質問 FAQ */}
 
-        {/* 関連リンク・ナビゲーション */}
+        ,{/* 関連リンク・ナビゲーション */}
         <div className="text-center pt-8 border-t border-stone-200">
           <Link
             href="/"
@@ -438,7 +445,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫する極上ホテル 厳選3選"} url={"https://croud-travel.pages.dev/yamagata-solo-business-yamagatagyu-ramen-stay/"} />
+        <ShareButtons title={"山形出張＆麺王国ひとり旅：山形駅直結・シモンズベッド・絶品山形牛！ラーメン消費量日本一の街を満喫"} url={"https://croud-travel.pages.dev/yamagata-solo-business-yamagatagyu-ramen-stay/"} />
       </div>
       </main>
   );

@@ -88,6 +88,13 @@ export default function KoyasanPassPage() {
             <span>聖地巡礼・完全割引シミュレーション</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">「高野山・世界遺産きっぷ完全攻略」<br className="hidden sm:inline" /> 南海電鉄＋山内バス乗り放題でいくら浮く？<span className="text-indigo-300">宿坊ステイ＆金剛峯寺拝観</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="mt-5 text-base sm:text-lg text-indigo-100/90 leading-relaxed">
             開創1200年を超える天空の聖地・高野山。大阪（なんば・新今宮）からの南海電車往復乗車券、極楽橋〜高野山駅のケーブルカー、現地「南海りんかんバス」の乗り放題、そして金剛峯寺・根本大塔などの拝観料2割引クーポンがセットになった「高野山・世界遺産きっぷ」。
             通常運賃との綿密な比較と、宿坊で精進料理・朝のお勤めを体験する1泊2日の黄金モデルコースを徹底解説します。
@@ -107,7 +114,7 @@ export default function KoyasanPassPage() {
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「南海電鉄＋高野山内バス乗り放題でいくら浮く？宿坊ステイ＆金剛峯寺」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"高野山・世界遺産きっぷ完全攻略：南海電鉄＋高野山内バス乗り放題でいくら浮く？宿坊ステイ＆金剛峯寺エリアでは、「高野山温泉　福智院」（楽天評価★4・クチコミ336件、所在地：和歌山県伊都郡高野町高野山657）をはじめとする宿を拠点にし、最寄り駅（極楽橋）やアクセス条件（金剛峯寺前バス停から徒歩5分(2024年8月26日から変更)）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ホテル　ルートイン橋本」は1名あたり¥7,250〜）や駐車場条件（20台（無料））を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「南海電鉄＋高野山内バス乗り放題でいくら浮く？宿坊ステイ＆金剛峯寺」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 高野山・世界遺産きっぷ完全攻略：南海電鉄＋高野山内バス乗り放題でいくら浮く？宿坊ステイ＆金剛峯寺では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
 
         {/* Section 1: 高野山・世界遺産きっぷの概要と仕組み */}
@@ -364,7 +371,7 @@ export default function KoyasanPassPage() {
                           最寄：{hotel.nearestStation}駅
                         </div>
                       )}
-                      {hotel.reviewAverage && (
+                      ,{hotel.reviewAverage && (
                         <div className="absolute top-3 right-3 bg-white/95 text-amber-600 text-xs font-bold px-2 py-1 rounded-md shadow-sm">
                           ★ {hotel.reviewAverage} ({hotel.reviewCount || 0}件)
                         </div>

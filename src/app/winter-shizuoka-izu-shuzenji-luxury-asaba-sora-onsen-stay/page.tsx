@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: `【修善寺温泉・名門高級宿5選】竹林の小径と数寄屋露天離れ＆伊豆の旬を味わう冬旅`,
-  description: `弘法大師開湯の歴史を紡ぐ伊豆最古の温泉地・修善寺。晩秋の紅葉から初冬・厳冬の澄み渡る竹林の小径、桂川のせせらぎに包まれる静寂のひととき。竹林に佇む本格料亭旅館「柳生の庄」や、広大な日本庭園と展望露天風呂を誇る「宙 SORA 渡月荘金龍」など名宿が集結。滋味あふれる天城軍鶏や極上の伊豆伊勢海老、駿河湾の金目鯛を味わう大人の贅沢ステイ厳選5選。`,
+  description: `伊豆最古の温泉地・修善寺。晩秋の紅葉から初冬・厳冬の澄み渡る竹林の小径と桂川のせせらぎ。本格料亭旅館「柳生の庄」や日本庭園と展望露天風呂を誇る「宙 SORA 渡月荘金龍」など、滋味あふれる天城軍鶏や極上伊勢海老を味わう大人の贅沢ステイ厳選5選。`,
   openGraph: {
     title: `【修善寺温泉・名門高級宿5選】竹林の小径と数寄屋露天離れ＆伊豆の旬を味わう冬旅`,
-    description: `弘法大師開湯の歴史を紡ぐ伊豆最古の温泉地・修善寺。晩秋の紅葉から初冬・厳冬の澄み渡る竹林の小径、桂川のせせらぎに包まれる静寂のひととき。竹林に佇む本格料亭旅館「柳生の庄」や、広大な日本庭園と展望露天風呂を誇る「宙 SORA 渡月荘金龍」など名宿が集結。滋味あふれる天城軍鶏や極上の伊豆伊勢海老、駿河湾の金目鯛を味わう大人の贅沢ステイ厳選5選。`,
+    description: `伊豆最古の温泉地・修善寺。晩秋の紅葉から初冬・厳冬の澄み渡る竹林の小径と桂川のせせらぎ。本格料亭旅館「柳生の庄」や日本庭園と展望露天風呂を誇る「宙 SORA 渡月荘金龍」など、滋味あふれる天城軍鶏や極上伊勢海老を味わう大人の贅沢ステイ厳選5選。`,
     url: `https://croud-travel.pages.dev/winter-shizuoka-izu-shuzenji-luxury-asaba-sora-onsen-stay/`,
     siteName: 'トラベルNAVI',
     locale: 'ja_JP',
@@ -107,6 +107,13 @@ export default function Page() {
               2026-2027年冬 厳選特集
             </div>
             <h1 className="text-2xl md:text-4xl font-black tracking-tight leading-tight md:leading-snug">【修善寺温泉・名門高級宿5選】竹林の小径と数寄屋露天離れ＆伊豆の旬を味わう冬旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto text-left md:text-center pt-2">
               伊豆半島最古の温泉地として千二百余年の歴史を紡ぐ修善寺温泉。桂川のせせらぎが響く温泉街は、晩秋の紅葉から初冬・厳冬期にかけて澄み切った静寂に包まれ、青々とした竹林の小径や朱塗りの渡月橋が格調高い美を放ちます。文豪や芸術家に愛された登録文化財の建築美、本格京風数寄屋造りの離れ、そして天城軍鶏や駿河湾の金目鯛、伊豆伊勢海老を味わう大人の贅沢な冬旅をご案内します。
             </p>
@@ -210,7 +217,7 @@ export default function Page() {
           <section className="space-y-8">
             <div className="border-b border-slate-200 pb-4">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-3"><span className="text-amber-600">◆</span>
-                <span>厳選の最高級宿5選</span></h2>
+                <span>厳選の極上宿5選</span></h2>
               <p className="text-slate-500 text-xs md:text-sm mt-1">
                 ※宿泊料金・クチコミ評価は楽天トラベル公式生データ連携
               </p>
@@ -220,7 +227,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第1位
+                厳選極上宿 第1位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">修善寺温泉　柳生の庄</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -284,7 +291,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第2位
+                厳選極上宿 第2位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">修善寺温泉　宙ＳＯＲＡ　渡月荘金龍</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -348,7 +355,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第3位
+                厳選極上宿 第3位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">修善寺温泉　国の登録文化財の宿　新井旅館（winter-shizuoka-izu-shuzen）</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -412,7 +419,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第4位
+                厳選極上宿 第4位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">湯回廊　菊屋（共立リゾート）</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -476,7 +483,7 @@ export default function Page() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第5位
+                厳選極上宿 第5位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">修善寺温泉　瑞の里　〇久（まるきゅう）旅館</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -595,7 +602,7 @@ export default function Page() {
               <span>楽天ふるさと納税で賢く泊まる！高級宿クーポン活用法</span>
             </div>
             <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-              憧れの最高級宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
+              憧れの極上宿への宿泊には、**楽天ふるさと納税のトラベルクーポン**の活用が非常にお得です。
               静岡県伊豆市への楽天ふるさと納税を活用すれば、柳生の庄や宙 SORA、新井旅館など修善寺温泉の憧れの高級旅館で使える宿泊クーポンが最大30%還元されます。年末の寄附枠を活かして、天城軍鶏や伊勢海老を味わう大人のご褒美旅行をお得に実現できます。
               寄附金額の最大30%相当が宿泊割引クーポンとして即時付与され、有効期間も3年間と長いため、年末の寄附枠を活かして記念日やご褒美旅行の宿泊費を大幅に抑えることができます。
             </p>

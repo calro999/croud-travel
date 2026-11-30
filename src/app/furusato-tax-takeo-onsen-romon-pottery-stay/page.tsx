@@ -5,14 +5,14 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯！焼き物の里宿特集｜京都屋・春慶屋・なかます旅館',
+  title: '武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯',
   description: '千三百年余の歴史を誇る佐賀の名湯・武雄温泉を楽天ふるさと納税でお得に贅沢旅！大正ロマンのアンティーク宿「京都屋」、展望露天風呂と佐賀牛の「ホテル春慶屋」、楼門徒歩1分の老舗「なかます旅館」を徹底比較。有田焼・波佐見焼巡りや武雄市トラベルクーポン活用術を網羅。',
   keywords: '武雄温泉 ふるさと納税,武雄温泉 旅館 ふるさと納税,武雄温泉 京都屋 クーポン,春慶屋 武雄 宿泊,武雄市 ふるさと納税 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-takeo-onsen-romon-pottery-stay/",
   },
   openGraph: {
-    title: '武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯！焼き物の里宿特集｜京都屋・春慶屋・なかます旅館',
+    title: '武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯',
     description: '千三百年余の歴史を誇る佐賀の名湯・武雄温泉を楽天ふるさと納税でお得に贅沢旅！大正ロマンのアンティーク宿「京都屋」、展望露天風呂と佐賀牛の「ホテル春慶屋」、楼門徒歩1分の老舗「なかます旅館」を徹底比較。有田焼・波佐見焼巡りや武雄市トラベルクーポン活用術を網羅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-takeo-onsen-romon-pottery-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -25,7 +25,7 @@ export default function FurusatoArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯！焼き物の里宿特集｜京都屋・春慶屋・なかます旅館',
+    headline: '武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯',
     description: '千三百年余の歴史を誇る佐賀の名湯・武雄温泉を楽天ふるさと納税でお得に贅沢旅！大正ロマンのアンティーク宿「京都屋」、展望露天風呂と佐賀牛の「ホテル春慶屋」、楼門徒歩1分の老舗「なかます旅館」を徹底比較。有田焼・波佐見焼巡りや武雄市トラベルクーポン活用術を網羅。',
     author: {
       '@type': 'Organization',
@@ -50,7 +50,7 @@ export default function FurusatoArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「武雄温泉 大正浪漫の宿 京都屋」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「武雄温泉 大正浪漫の宿 京都屋」へは、JR佐世保線武雄温泉駅下車徒歩8分。最寄りの武雄温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「武雄温泉 大正浪漫の宿 京都屋」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「武雄温泉 大正浪漫の宿 京都屋」は『古き良き大正時代を思わせる宿。無料モーニングサービスあり。25年6月男女大浴場にドライサウ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「武雄温泉 大正浪漫の宿 京都屋」と「武雄温泉 ホテル春慶屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「武雄温泉 大正浪漫の宿 京都屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「武雄温泉 大正浪漫の宿 京都屋」へは、JR佐世保線武雄温泉駅下車徒歩8分。最寄りの武雄温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「武雄温泉 大正浪漫の宿 京都屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「武雄温泉 大正浪漫の宿 京都屋」は『古き良き大正時代を思わせる宿。無料モーニングサービスあり。25年6月男女大浴場にドライサウナ新設。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「武雄温泉 大正浪漫の宿 京都屋」と「武雄温泉 ホテル春慶屋」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,7 +76,14 @@ export default function FurusatoArticlePage() {
           <span>♨️</span>
           <span>佐賀県武雄市 ふるさと納税・名湯宿特集</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯！焼き物の里宿特集｜京都屋・春慶屋・なかます旅館</h1>
+        <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
           千三百年余の歴史を誇る佐賀の名湯・武雄温泉を楽天ふるさと納税でお得に贅沢旅！大正ロマンのアンティーク宿「京都屋」、展望露天風呂と佐賀牛の「ホテル春慶屋」、楼門徒歩1分の老舗「なかます旅館」を徹底比較。有田焼・波佐見焼巡りや武雄市トラベルクーポン活用術を網羅。
         </p>
@@ -93,7 +100,7 @@ export default function FurusatoArticlePage() {
             佐賀県武雄市、西九州新幹線の開通でアクセスが飛躍的に向上した武雄（たけお）温泉。開湯は千三百年以上前の神話の時代と伝わり、宮本武蔵やシーボルト、伊達政宗など歴史上の偉人たちが湯治に訪れた記録が残されています。武雄温泉のシンボルである朱塗りの「武雄温泉楼門」は、東京駅の設計で知られる唐津出身の建築家・辰野金吾が手がけた国の重要文化財。釘を一本も使わずに建てられた竜宮城のような楼門をくぐると、歴史ある大衆浴場「元湯」や「武雄温泉新館」が立ち並び、タイムスリップしたような情緒が漂います。
           </p>
           <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
-            武雄温泉のお湯は、透明で肌触りが非常に滑らかな弱アルカリ性単純温泉。抜群の保湿力と疲労回復効果から「美人の湯」として古くから親しまれています。周辺には有田焼・伊万里焼・波佐見焼といった日本を代表する陶磁器の産地が広がり、夕食には美しい陶器に盛り付けられた最高級ブランド牛「佐賀牛」のステーキやすき焼き、名物「温泉湯豆腐」を堪能できます。佐賀県武雄市へのふるさと納税を利用すれば、30%相当の楽天トラベルクーポンにより風情ある名宿へお得に宿泊でき、九州の豊かな文化と温泉を満喫する最高の旅が叶います。
+            武雄温泉のお湯は、透明で肌触りが非常に滑らかな弱アルカリ性単純温泉。抜群の保湿力と疲労回復効果から「美人の湯」として古くから親しまれています。周辺には有田焼・伊万里焼・波佐見焼といった日本を代表する陶磁器の産地が広がり、夕食には美しい陶器に盛り付けられた極上ブランド牛「佐賀牛」のステーキやすき焼き、名物「温泉湯豆腐」を堪能できます。佐賀県武雄市へのふるさと納税を利用すれば、30%相当の楽天トラベルクーポンにより風情ある名宿へお得に宿泊でき、九州の豊かな文化と温泉を満喫する最高の旅が叶います。
           </p>
         </section>
 
@@ -579,7 +586,7 @@ export default function FurusatoArticlePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「日本五大ブランド和牛の宿」松阪牛・神戸牛・米沢牛・近江牛・佐賀牛極上会席 厳選ガイド</span>
             </a>
-            <a href="/saga-karatsu-yobuko-squid-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/saga-karatsu-yobuko-genkai-squid-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「佐賀・唐津＆呼子」唐津城・虹の松原＆呼子活イカ姿造り・佐賀牛宿 厳選ガイド</span>
             </a>
@@ -615,6 +622,16 @@ export default function FurusatoArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"武雄温泉をふるさと納税でお得に旅する！国重文・武雄温泉楼門＆美肌とろとろ湯！焼き物の里宿特集"} url={"https://croud-travel.pages.dev/furusato-tax-takeo-onsen-romon-pottery-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 武雄温泉をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-takeo-onsen-romon-pottery-stay" />
 </div>

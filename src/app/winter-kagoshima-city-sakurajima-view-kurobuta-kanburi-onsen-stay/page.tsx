@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選',
-  description: '冬の南九州・鹿児島は澄み切った青空が広がり、錦江湾に浮かぶ雄大な桜島が年間で最も美しくクリアに望める絶景シーズン。',
+  title: '【冬の鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選',
+  description: '冬の南九州・鹿児島は澄み切った青空が広がり、錦江湾に浮かぶ雄大な桜島が年間で最も美しくクリアに望める絶景シーズン。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '鹿児島 ホテル, 桜島 絶景 ホテル, 照国神社 初詣, 城山ホテル鹿児島, ソラリア西鉄ホテル鹿児島, シェラトン鹿児島, 鹿児島 黒豚しゃぶしゃぶ, 錦江湾 寒ブリ, 11月 12月 1月 鹿児島 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選',
-    description: '冬の南九州・鹿児島は澄み切った青空が広がり、錦江湾に浮かぶ雄大な桜島が年間で最も美しくクリアに望める絶景シーズン。',
+    title: '【冬の鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選',
+    description: '冬の南九州・鹿児島は澄み切った青空が広がり、錦江湾に浮かぶ雄大な桜島が年間で最も美しくクリアに望める絶景シーズン。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay/',
     type: 'article'
   }
@@ -165,14 +165,14 @@ export default function KagoshimaCityWinterFeaturePage() {
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "【11・12・1月鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選",
+            "name": "【冬の鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選",
             "item": 'https://croud-travel.pages.dev/winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay/'
           }
         ]
       },
       {
         "@type": "Article",
-        "headline": "【11・12・1月鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選",
+        "headline": "【冬の鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選",
         "description": "冬の南九州・鹿児島は澄み切った青空が広がり、錦江湾に浮かぶ雄大な桜島が年間で最も美しくクリアに望める絶景シーズン。島津家別邸・仙巌園の冬景色、薩摩藩祖・島津斉彬公を祀る照国神社での新春開運初詣、鹿児島黒豚しゃぶしゃぶや錦江湾の寒ブリ、揚げたてさつま揚げと本場芋焼酎。城山の高台やベイエリアから桜島を見晴らす展望天然温泉に寛ぐ厳選名宿5選を徹底特集します。",
         "author": {
           "@type": "Organization",
@@ -188,53 +188,7 @@ export default function KagoshimaCityWinterFeaturePage() {
         },
         "datePublished": "2026-11-01",
         "dateModified": "2026-11-15"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬（11月〜1月）の鹿児島市で桜島が最も美しく見える時間帯や絶景スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の鹿児島は湿度が低く、澄んだ青空（冬晴れ）の日が多いため、一年で最もくっきりと鮮明に桜島を眺めることができます。特に午前中（日の出直後から午前10時頃）は順光となり、火山の山肌の溝や噴煙の白さが鮮やかに際立ちます。代表的な絶景スポットは「城山展望台（標高108m）」、島津家別邸「仙巌園（錦江湾を池、桜島を築山に見立てた借景庭園）」、そして海沿いの「みなと大通り公園」「与次郎ヶ浜海岸」です。冬の朝焼けに染まる紅富士ならぬ「紅桜島」は、冬に訪れた人だけが見られる奇跡の絶景です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鹿児島総鎮守・照国神社の新春初詣（1月）の由緒と混雑状況・参拝のポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "照国神社（てるくにじんじゃ）は、幕末の名君として知られる薩摩藩第28代当主・島津斉彬（しまづなりあきら）公を祀る神社で、鹿児島県内最多となる例年30万人以上の初詣客で賑わいます。開運厄除け、事業繁栄、学業成就、家内安全に大きな御神徳があるとされ、新春三が日は白大島紬の着物姿の参拝者も多く見られます。元旦の日中から2日・3日の昼前後は参道が混み合うため、早朝8時前、または夕方16時以降の参拝が比較的スムーズです。城山山麓の緑に囲まれ、天文館からも徒歩約10分とアクセスも良好です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の鹿児島で味わうべき三大味覚「かごしま黒豚」「錦江湾寒ブリ」「黒さつま鶏」の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の鹿児島の味覚の筆頭は「かごしま黒豚」です。サツマイモを飼料に育つ黒豚は、脂身（白身）に上品な甘みと旨みがあり、融点が高いためべたつかずさっぱりしています。特製の出汁やそばつゆに潜らせていただく「黒豚しゃぶしゃぶ」は冬の至福の逸品。また、錦江湾の急流で育つ冬の「寒ブリ（鰤王など）」は脂が最高潮に乗り、とろけるような刺身やブリしゃぶが絶品です。さらに、旨みと弾力が際立つ鹿児島の地鶏「黒さつま鶏」の炭火焼きやタタキ、揚げたての「さつま揚げ」、名産の本格芋焼酎のお湯割りと合わせるのが冬の黄金の組み合わせです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の鹿児島市の気候・気温と服装の選び方は？雪は降る？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南国鹿児島のイメージがありますが、11月の平均気温は約15℃、12月は約10℃、1月は約8℃（朝晩は3〜4℃前後まで低下）となり、冬らしい寒さを迎えます。雪が積もることは稀ですが、強い冬型の気圧配置になると小雪が舞う日もあります。特に海沿いや高台の城山では冷たい潮風が吹き抜けるため、東京や大阪と同等の防寒対策（ダウンジャケットやコート、マフラー、手袋）が必要です。屋内や路面電車内は暖房が効いているため、脱ぎ着しやすいレイヤード（重ね着）がおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "桜島フェリーでの桜島上陸観光や、冬の桜島周遊の楽しみ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鹿児島本港と桜島港を結ぶ「桜島フェリー」は24時間運航しており、片道わずか約15分でアクセスできます。フェリー名物の「やぶ金」のうどんを甲板で潮風に吹かれながら食べるのは定番の楽しみ方。冬の桜島に上陸したら、周囲約36kmの島内を周遊する「サクラジマアイランドビュー（循環バス）」やレンタカーを利用して、標高373mの「湯之平展望所」へ。間近に迫る荒々しい北岳の山肌と眼下に広がる鹿児島市街地のパノラマは圧巻です。また、全長約100mの「桜島溶岩なぎさ公園足湯」で錦江湾を眺めながら温まるのも冬の最高の過ごし方です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
 
@@ -253,6 +207,13 @@ export default function KagoshimaCityWinterFeaturePage() {
             11月・12月・1月冬の特選旅｜鹿児島・桜島絶景＆照国神社
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">冬の桜島絶景＆照国神社新春初詣！<br className="hidden sm:inline" /> 本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             南国鹿児島の冬は澄み切った青空が広がり、錦江湾に浮かぶ雄大な桜島が年間で最も鮮明に姿を現す最高の季節。名勝・仙巌園の庭園美、島津斉彬公を祀る照国神社での新春開運初詣、鹿児島が世界に誇る「かごしま黒豚」の極上しゃぶしゃぶと脂の乗った錦江湾の寒ブリ、揚げたてさつま揚げと本場芋焼酎のお湯割り。城山の高台やベイエリアから桜島を見晴らす絶景温泉に浸かり、心温まる至福の冬旅をお届けします。
           </p>
@@ -264,7 +225,7 @@ export default function KagoshimaCityWinterFeaturePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay/"} />
+        <ShareButtons title={"【冬の鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -591,7 +552,17 @@ export default function KagoshimaCityWinterFeaturePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay/"} />
+        <ShareButtons title={"【冬の鹿児島市】冬の桜島絶景＆照国神社新春初詣！本場黒豚しゃぶしゃぶと錦江湾寒ブリ・展望温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagoshima-city-sakurajima-view-kurobuta-kanburi-onsen-stay" />
 </div>

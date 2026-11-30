@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/premium-business-trip-sauna-onsen-stay/" },
-  title: 'ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアムビジネスホテル 厳選3選',
-  description: '「出張先のホテルはただ寝るだけではもったいない」「翌日の商談やプレゼンに向けて最高のコンディションを整えたい」。そんなビジネスパーソンへ。地上36階の天空露天風呂を誇る「三井ガーデンホテル豊洲プレミア」、銀座のど真ん中で天然温泉と黒湯サウナを満喫する「ドーミーインPREMIUM銀座」、奥湯河原直送の美肌湯が注ぐ「スーパーホテルPremier銀座」を徹底特集。',
+  title: 'ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアム',
+  description: '「出張先のホテルはただ寝るだけではもったいない」「翌日の商談やプレゼンに向けて最高のコンディションを整えたい」。そんなビジネスパーソンへ。地上36階の天空露天風呂を誇る「三井ガーデンホテル豊洲プレミア」、銀座のど真ん中で天然温泉と黒湯サウナを満喫する「ドーミーインPREMIUM銀座」、奥湯河原直送の美肌湯が注…',
   keywords: '出張 ホテル サウナ 東京,天然温泉 ビジネスホテル 東京,ドーミーインPREMIUM銀座 宿泊,三井ガーデンホテル豊洲プレミア 大浴場,快適出張 ホテル おすすめ',
   openGraph: {
-    title: 'ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアムビジネスホテル 厳選3選',
-    description: '「出張先のホテルはただ寝るだけではもったいない」「翌日の商談やプレゼンに向けて最高のコンディションを整えたい」。そんなビジネスパーソンへ。地上36階の天空露天風呂を誇る「三井ガーデンホテル豊洲プレミア」、銀座のど真ん中で天然温泉と黒湯サウナを満喫する「ドーミーインPREMIUM銀座」、奥湯河原直送の美肌湯が注ぐ「スーパーホテルPremier銀座」を徹底特集。',
+    title: 'ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアム',
+    description: '「出張先のホテルはただ寝るだけではもったいない」「翌日の商談やプレゼンに向けて最高のコンディションを整えたい」。そんなビジネスパーソンへ。地上36階の天空露天風呂を誇る「三井ガーデンホテル豊洲プレミア」、銀座のど真ん中で天然温泉と黒湯サウナを満喫する「ドーミーインPREMIUM銀座」、奥湯河原直送の美肌湯が注…',
     url: 'https://croud-travel.pages.dev/premium-business-trip-sauna-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -24,8 +24,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアムビジネスホテル 厳選3選',
-    description: '「出張先のホテルはただ寝るだけではもったいない」「翌日の商談やプレゼンに向けて最高のコンディションを整えたい」。そんなビジネスパーソンへ。地上36階の天空露天風呂を誇る「三井ガーデンホテル豊洲プレミア」、銀座のど真ん中で天然温泉と黒湯サウナを満喫する「ドーミーインPREMIUM銀座」、奥湯河原直送の美肌湯が注ぐ「スーパーホテルPremier銀座」を徹底特集。',
+    headline: 'ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアム',
+    description: '「出張先のホテルはただ寝るだけではもったいない」「翌日の商談やプレゼンに向けて最高のコンディションを整えたい」。そんなビジネスパーソンへ。地上36階の天空露天風呂を誇る「三井ガーデンホテル豊洲プレミア」、銀座のど真ん中で天然温泉と黒湯サウナを満喫する「ドーミーインPREMIUM銀座」、奥湯河原直送の美肌湯が注…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・ホテル調査班',
@@ -49,7 +49,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「三井ガーデンホテル豊洲プレミア」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「三井ガーデンホテル豊洲プレミア」へは、東京メトロ有楽町線 豊洲駅(2番出口) 直結。最寄りの豊洲駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「三井ガーデンホテル豊洲プレミア」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「三井ガーデンホテル豊洲プレミア」は『海と空を望む天空のホテルから、東京湾をクルーズするように楽しみ尽くす旅が始まります。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「三井ガーデンホテル豊洲プレミア」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「三井ガーデンホテル豊洲プレミア」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「三井ガーデンホテル豊洲プレミア」へは、東京メトロ有楽町線 豊洲駅(2番出口) 直結。最寄りの豊洲駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「三井ガーデンホテル豊洲プレミア」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「三井ガーデンホテル豊洲プレミア」は『海と空を望む天空のホテルから、東京湾をクルーズするように楽しみ尽くす旅が始まります。 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「三井ガーデンホテル豊洲プレミア」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>快適出張・プレミアムビジホ特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「ワンランク上の出張泊」天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアムビジネスホテル 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           「出張先のホテルはただ寝るだけではもったいない」「翌日の商談やプレゼンに向けて最高のコンディションを整えたい」。そんなビジネスパーソンへ。地上36階の天空露天風呂を誇る「三井ガーデンホテル豊洲プレミア」、銀座のど真ん中で天然温泉と黒湯サウナを満喫する「ドーミーインPREMIUM銀座」、奥湯河原直送の美肌湯が注ぐ「スーパーホテルPremier銀座」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアムビジネスホテル 厳選3選"} url={"https://croud-travel.pages.dev/premium-business-trip-sauna-onsen-stay/"} />
+        <ShareButtons title={"ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアム"} url={"https://croud-travel.pages.dev/premium-business-trip-sauna-onsen-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -92,7 +99,7 @@ export default function ArticlePage() {
             新幹線や飛行機での長距離移動、終日の商談や現場立ち会い。出張は想像以上に体力と気力を消耗します。ビジネスホテルに戻った時、狭いユニットバスでシャワーを浴びるだけでは、肩こりや脚のむくみ、頭の疲れはなかなか抜けません。「出張先だからこそ、大きなお風呂に手足を伸ばして浸かりたい」「サウナと水風呂でしっかり整って熟睡したい」。そんな現代のビジネスパーソンから絶大な支持を集めているのが「プレミアムビジネスホテル」です。
           </p>
           <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
-            地下深くから湧き出す天然温泉の大浴場、本格的な高温ドライサウナや水風呂、夜鳴きそばなどの無料サービス、さらには上質な寝具と充実したデスク環境。機能性とウェルネスを高次元で両立させたホテルを選べば、出張の夜が最高のリフレッシュタイムへと昇華します。今回は東京出張で絶対に選んで後悔しない、温泉・サウナ自慢の厳選3宿をご紹介します。
+            地下深くから湧き出す天然温泉の大浴場、本格的な高温ドライサウナや水風呂、夜鳴きそばなどの無料サービス、さらには上質な寝具と充実したデスク環境。機能性とウェルネスを高次元で両立させたホテルを選べば、出張の夜が最高のリフレッシュタイムへと昇華します。今回は東京出張でぜひ選んで後悔しない、温泉・サウナ自慢の厳選3宿をご紹介します。
           </p>
         </section>
 
@@ -357,7 +364,7 @@ export default function ArticlePage() {
 
         {/* よくある質問 FAQ */}
 
-        {/* 関連リンク・ナビゲーション */}
+        ,{/* 関連リンク・ナビゲーション */}
         <div className="text-center pt-8 border-t border-stone-200">
           <Link
             href="/"
@@ -438,7 +445,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアムビジネスホテル 厳選3選"} url={"https://croud-travel.pages.dev/premium-business-trip-sauna-onsen-stay/"} />
+        <ShareButtons title={"ワンランク上の出張泊：天然温泉・本格サウナ・絶景ビュー完備！仕事の疲れを極限まで癒やすプレミアム"} url={"https://croud-travel.pages.dev/premium-business-trip-sauna-onsen-stay/"} />
       </div>
       </main>
   );

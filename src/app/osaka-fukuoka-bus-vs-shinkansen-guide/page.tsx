@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/osaka-fukuoka-bus-vs-shinkansen-guide/" },
-  title: "大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース",
+  title: "大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台",
   description: "大阪から博多・福岡へ安く行く方法！山陽新幹線（約15,600円）と夜行高速バス（約3,000円〜）の料金・所要時間を徹底比較。往復2万円以上浮く夜行バスで中洲屋台はしご酒・太宰府天満宮・本場もつ鍋を満喫する1泊2日モデルコース。",
   keywords: ["大阪から福岡", "博多", "安く行く方法", "新幹線", "vs", "夜行バス徹底比較！中洲屋台", "もつ鍋1泊2日モデルコース"],
   openGraph: {
-    title: "大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース",
+    title: "大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台",
     description: "大阪から博多・福岡へ安く行く方法！山陽新幹線（約15,600円）と夜行高速バス（約3,000円〜）の料金・所要時間を徹底比較。往復2万円以上浮く夜行バスで中洲屋台はしご酒・太宰府天満宮・本場もつ鍋を満喫する1泊2日モデルコース。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース",
+    title: "大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台",
     description: "大阪から博多・福岡へ安く行く方法！山陽新幹線（約15,600円）と夜行高速バス（約3,000円〜）の料金・所要時間を徹底比較。往復2万円以上浮く夜行バスで中洲屋台はしご酒・太宰府天満宮・本場もつ鍋を満喫する1泊2日モデルコース。",
   }
 };
@@ -169,13 +169,20 @@ export default function HighwayBusArticlePage() {
             </span>
           </div>
           <h1 className="text-2xl md:text-4xl font-black font-journal-serif tracking-tight leading-tight text-white">「大阪から福岡・博多 安く行く方法」新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-cyan-100/90 leading-relaxed font-medium">
             山陽新幹線なら新大阪〜博多最速2時間28分・片道約15,600円（往復約31,200円）。夜行高速バスなら片道約3,000円〜！往復で2万円以上浮くため、中洲や天神の屋台はしご酒、名店もつ鍋、博多明太子のお土産を思い切り堪能できます。
           </p>
         </div>
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース"} url={"https://croud-travel.pages.dev/osaka-fukuoka-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台"} url={"https://croud-travel.pages.dev/osaka-fukuoka-bus-vs-shinkansen-guide/"} />
       </div>
 
       {/* 📊 交通手段・料金・所要時間の徹底比較テーブル */}
@@ -206,7 +213,7 @@ export default function HighwayBusArticlePage() {
                 <tr key={idx} className={idx === 0 ? "bg-amber-50/50 hover:bg-amber-50" : "hover:bg-slate-50/60"}>
                   <td className="py-4 px-4 font-black text-slate-900 whitespace-nowrap">
                     {idx === 0 && <span className="mr-1 text-amber-600 font-black">★最安</span>}
-                    {row.mode}
+                    ,{row.mode}
                   </td>
                   <td className="py-4 px-4 font-bold text-amber-700 whitespace-nowrap">
                     <div>{row.price}</div>
@@ -320,7 +327,7 @@ export default function HighwayBusArticlePage() {
                         {hotel.hotelName}
                       </div>
                     )}
-                    {hotel.hotelMinCharge > 0 && (
+                    ,{hotel.hotelMinCharge > 0 && (
                       <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                         ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                       </span>
@@ -359,9 +366,9 @@ export default function HighwayBusArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -568,7 +575,17 @@ export default function HighwayBusArticlePage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台・もつ鍋1泊2日モデルコース"} url={"https://croud-travel.pages.dev/osaka-fukuoka-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"大阪から福岡・博多 安く行く方法：新幹線 vs 夜行バス徹底比較！中洲屋台"} url={"https://croud-travel.pages.dev/osaka-fukuoka-bus-vs-shinkansen-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="osaka-fukuoka-bus-vs-shinkansen-guide" />
 </div>

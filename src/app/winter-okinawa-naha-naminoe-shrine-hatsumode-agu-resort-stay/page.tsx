@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選',
-  description: '本土が厳しい寒さに震える11月・12月・1月、平均気温18℃前後の温暖な陽光が注ぐ沖縄・那覇エリアは極上の「避冬（ひとう）リゾート」。',
+  title: '【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ',
+  description: '本土が厳しい寒さに震える11月・12月・1月、平均気温18℃前後の温暖な陽光が注ぐ沖縄・那覇エリアは極上の「避冬（ひとう）リゾート」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '那覇 ホテル, 波上宮 初詣, 首里城 見せる復興, 瀬長島ホテル, ロワジールホテル那覇, ハイアットリージェンシー那覇, 国際通り あぐー豚, 11月 12月 1月 沖縄 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/"
   },
   openGraph: {
-    title: '【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選',
-    description: '本土が厳しい寒さに震える11月・12月・1月、平均気温18℃前後の温暖な陽光が注ぐ沖縄・那覇エリアは極上の「避冬（ひとう）リゾート」。',
+    title: '【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ',
+    description: '本土が厳しい寒さに震える11月・12月・1月、平均気温18℃前後の温暖な陽光が注ぐ沖縄・那覇エリアは極上の「避冬（ひとう）リゾート」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/139989/139989.jpg' , alt: "【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/139989/139989.jpg' , alt: "【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ"}]
   }
 };
 
@@ -73,7 +73,7 @@ export default function OkinawaNahaWinterPage() {
               access: "那覇空港から車で約20分、ゆいレール「牧志駅」から徒歩8分 、国際通りまで徒歩3分",
               special: "国際通り徒歩圏内、洗練された空間と心地よいおもてなしで上質な滞在を",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F148000%2F148000.html",
-              story: "国際通りから徒歩わずか3分、伝統工芸が息づく「壺屋やちむん通り」に隣接する最高級ラグジュアリーホテル「ハイアット リージェンシー 那覇 沖縄」。館内は琉球の伝統工芸とモダンな洗練が見事に調和し、静謐で上質な大人の隠れ家空間が広がります。最上階18階の「the bar」からは那覇の美しい夜景を一望でき、地元泡盛やカクテルを片手に優雅な冬の宵を堪能。朝食は開放的な吹き抜けダイニング「sakurazaka」で、厳選された旬の沖縄食材と洋食の贅沢なビュッフェを楽しめます。",
+              story: "国際通りから徒歩わずか3分、伝統工芸が息づく「壺屋やちむん通り」に隣接する極上ラグジュアリーホテル「ハイアット リージェンシー 那覇 沖縄」。館内は琉球の伝統工芸とモダンな洗練が見事に調和し、静謐で上質な大人の隠れ家空間が広がります。最上階18階の「the bar」からは那覇の美しい夜景を一望でき、地元泡盛やカクテルを片手に優雅な冬の宵を堪能。朝食は開放的な吹き抜けダイニング「sakurazaka」で、厳選された旬の沖縄食材と洋食の贅沢なビュッフェを楽しめます。",
               roomTip: "クラブツイン。最上階の専用クラブラウンジアクセス付き。ティータイムやカクテルタイムに上質なフィンガーフードと銘酒を優雅に満喫。",
               gourmetTip: "「sakurazaka朝食ビュッフェ」。目の前で仕上げるオムレツや、あぐー豚のソーセージ、焼きたてブレッド、沖縄そばが揃うホテル屈指の美食朝食。",
               highlights: [
@@ -152,7 +152,7 @@ export default function OkinawaNahaWinterPage() {
         "@type": "WebPage",
         "@id": "https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay#webpage",
         "url": "https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/",
-        "name": "【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選",
+        "name": "【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ",
         "description": "本土が厳しい寒さに震える11月・12月・1月、平均気温18℃前後の温暖な陽光が注ぐ沖縄・那覇エリアは極上の「避冬（ひとう）リゾート」。琉球八社の最高位・波上宮（なみのうえぐう）の新春開運初詣、2026年正殿復元に向けて活気あふれる首里城「見せる復興」の見学、活気あふれる国際通りや壺屋やちむん通り散策を満喫。甘みたっぷりの純血あぐー豚しゃぶしゃぶや沖縄そばに舌鼓を打ち、地下から湧く琉球天然温泉やハイセンスなホテルで寛ぐ大人の冬旅。楽天APIから最新取得した那覇の信頼の名宿5選を徹底特集します。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -214,7 +214,7 @@ export default function OkinawaNahaWinterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選",
+    "headline": "【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ",
     "description": "本土が厳しい寒さに震える11月・12月・1月、平均気温18℃前後の温暖な陽光が注ぐ沖縄・那覇エリアは極上の「避冬（ひとう）リゾート」。琉球八社の最高位・波上宮（なみのうえぐう）の新春開運初詣、2026年正殿復元に向けて活気あふれる首里城「見せる復興」の見学、活気あふれる国際通りや壺屋やちむん通り散策を満喫。甘みたっぷりの純血あぐー豚しゃぶしゃぶや沖縄そばに舌鼓を打ち、地下から湧く琉球天然温泉やハイセンスなホテルで寛ぐ大人の冬旅。楽天APIから最新取得した那覇の信頼の名宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/",
     "publisher": {
@@ -228,7 +228,7 @@ export default function OkinawaNahaWinterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選", "item": "https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ", "item": "https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/" }
     ]
   };
 
@@ -250,6 +250,13 @@ export default function OkinawaNahaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">新春波上宮初詣＆首里城復興見学！<br className="hidden sm:inline" /> 国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="max-w-4xl text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed font-normal">
             平均気温18℃の温暖な冬の沖縄。隆起サンゴ礁の断崖に佇む琉球八社最高位・波上宮での新春初詣、2026年正殿復元を迎える首里城の躍動する木造工事見学。甘み濃厚な極上あぐー豚しゃぶしゃぶと島野菜、地下深くから湧く天然温泉に浸かる至高の冬籠もりへご案内します。
@@ -269,7 +276,7 @@ export default function OkinawaNahaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選"} url={"https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/"} />
+        <ShareButtons title={"【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ"} url={"https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -588,7 +595,17 @@ export default function OkinawaNahaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテル5選"} url={"https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/"} />
+        <ShareButtons title={"【冬の沖縄那覇】新春波上宮初詣＆首里城復興見学！国際通り・あぐー豚しゃぶしゃぶとあったか避冬ホテ"} url={"https://croud-travel.pages.dev/winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-okinawa-naha-naminoe-shrine-hatsumode-agu-resort-stay" />
 </div>

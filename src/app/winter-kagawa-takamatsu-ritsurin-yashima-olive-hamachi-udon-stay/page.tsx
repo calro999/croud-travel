@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐うどん・オリーブ牛の名宿5選',
-  description: '冬の香川・高松は、一歩一景の美を誇る国の特別名勝「栗林公園」が静寂と凛とした風情に包まれる特別な季節。',
+  title: '【冬の香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐',
+  description: '冬の香川・高松は、一歩一景の美を誇る国の特別名勝「栗林公園」が静寂と凛とした風情に包まれる特別な季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '高松 ホテル, 栗林公園 冬, オリーブハマチ, オリーブ牛 すき焼き, 屋島寺 初詣, JRホテルクレメント高松, HOTEL花樹海, しっぽくうどん, 11月 12月 1月 香川 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagawa-takamatsu-ritsurin-yashima-olive-hamachi-udon-stay/"
   },
   openGraph: {
-    title: '【11・12・1月香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐うどん・オリーブ牛の名宿5選',
-    description: '冬の香川・高松は、一歩一景の美を誇る国の特別名勝「栗林公園」が静寂と凛とした風情に包まれる特別な季節。',
+    title: '【冬の香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐',
+    description: '冬の香川・高松は、一歩一景の美を誇る国の特別名勝「栗林公園」が静寂と凛とした風情に包まれる特別な季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kagawa-takamatsu-ritsurin-yashima-olive-hamachi-udon-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/14862/14862.jpg', width: 1200, height: 630, alt: '特別名勝栗林公園の冬景色とオリーブハマチ・オリーブ牛会席' }]
@@ -131,7 +131,7 @@ export default function KagawaTakamatsuYashimaPage() {
   const faqList = [
   {
     "q": "香川の冬限定ブランド魚「オリーブハマチ」とは？旬の時期や特徴は？",
-    "a": "「オリーブハマチ」は、香川県特産のオリーブの葉の粉末を加えた特別な餌を与えて育てたプレミアムブランド魚です。オリーブの葉に含まれる抗酸化成分（オレウロペイン）の働きにより、身の酸化や変色が抑えられ、脂がのっているにもかかわらず特有の生臭さが全くなく、驚くほどさっぱりとした上品な甘みと適度な歯ごたえが生まれます。水揚げ・出荷期間は毎年9月中旬から【1月中旬まで】のわずか4ヶ月間限定！12月〜1月は寒さで身が最も引き締まり脂が最高の状態に達するため、冬に香川を訪れたら絶対に味わうべき幻の至宝です。"
+    "a": "「オリーブハマチ」は、香川県特産のオリーブの葉の粉末を加えた特別な餌を与えて育てたプレミアムブランド魚です。オリーブの葉に含まれる抗酸化成分（オレウロペイン）の働きにより、身の酸化や変色が抑えられ、脂がのっているにもかかわらず特有の生臭さが全くなく、驚くほどさっぱりとした上品な甘みと適度な歯ごたえが生まれます。水揚げ・出荷期間は毎年9月中旬から【1月中旬まで】のわずか4ヶ月間限定！12月〜1月は寒さで身が最も引き締まり脂が最高の状態に達するため、冬に香川を訪れたらぜひ味わうべき幻の至宝です。"
   },
   {
     "q": "国の特別名勝「栗林公園」の冬の見どころや雪景色、おすすめの散策時間は？",
@@ -176,7 +176,7 @@ export default function KagawaTakamatsuYashimaPage() {
             'name': "香川の冬限定ブランド魚「オリーブハマチ」とは？旬の時期や特徴は？",
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': "「オリーブハマチ」は、香川県特産のオリーブの葉の粉末を加えた特別な餌を与えて育てたプレミアムブランド魚です。オリーブの葉に含まれる抗酸化成分（オレウロペイン）の働きにより、身の酸化や変色が抑えられ、脂がのっているにもかかわらず特有の生臭さが全くなく、驚くほどさっぱりとした上品な甘みと適度な歯ごたえが生まれます。水揚げ・出荷期間は毎年9月中旬から【1月中旬まで】のわずか4ヶ月間限定！12月〜1月は寒さで身が最も引き締まり脂が最高の状態に達するため、冬に香川を訪れたら絶対に味わうべき幻の至宝です。"
+              'text': "「オリーブハマチ」は、香川県特産のオリーブの葉の粉末を加えた特別な餌を与えて育てたプレミアムブランド魚です。オリーブの葉に含まれる抗酸化成分（オレウロペイン）の働きにより、身の酸化や変色が抑えられ、脂がのっているにもかかわらず特有の生臭さが全くなく、驚くほどさっぱりとした上品な甘みと適度な歯ごたえが生まれます。水揚げ・出荷期間は毎年9月中旬から【1月中旬まで】のわずか4ヶ月間限定！12月〜1月は寒さで身が最も引き締まり脂が最高の状態に達するため、冬に香川を訪れたらぜひ味わうべき幻の至宝です。"
             }
           },
           {
@@ -232,6 +232,13 @@ export default function KagawaTakamatsuYashimaPage() {
             11月・12月・1月冬の特選旅｜香川・高松＆屋島・庵治
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！<br className="hidden sm:inline" /> 冬限定の奇跡魚「オリーブハマチ」と讃岐うどん・オリーブ牛の名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-teal-100/90 leading-relaxed max-w-4xl mb-8">
             一歩一景の美意識が息づく国の特別名勝「栗林公園」が静けさに包まれる冬。南湖に映る松の翠と雪吊りの風情、歴代藩主が愛した掬月亭での一服。源平合戦の舞台・屋島山頂からの瀬戸内海初日の出と四国霊場・屋島寺での新春開運参拝。そして1月中旬までの冬限定でしか味わえない奇跡の極上魚「オリーブハマチ」、心まで温まる具だくさんの讃岐しっぽくうどん、最高峰の「オリーブ牛」すき焼き。瀬戸内の穏やかな陽光と美食に癒やされる厳選宿をご案内します。
           </p>
@@ -243,7 +250,7 @@ export default function KagawaTakamatsuYashimaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐うどん・オリーブ牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-ritsurin-yashima-olive-hamachi-udon-stay/"} />
+        <ShareButtons title={"【冬の香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-ritsurin-yashima-olive-hamachi-udon-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -273,7 +280,7 @@ export default function KagawaTakamatsuYashimaPage() {
               そして何より、冬の高松を訪れる最大の食の動機となるのが、9月中旬から【1月中旬まで】のわずか4ヶ月間しか水揚げされない香川の奇跡のブランド魚「オリーブハマチ」です。香川県特産のオリーブ葉粉末を餌に混ぜて育てることで、身の酸化が劇的に抑えられ、ハマチ特有の脂っぽさや生臭さが全くない、さっぱりとして甘みのある極上の肉質に仕上がります。特に12月〜1月は寒さで身が極限まで引き締まる黄金期。薄造りやお刺身はもちろん、出汁にさっとくぐらせる「オリーブハマチしゃぶしゃぶ」は至福の逸品です。
             </p>
             <p>
-              さらに、大根や里芋などの冬根菜をたっぷり煮込んだ熱々の「讃岐しっぽくうどん」、オリーブ果実の搾り粕を食べて育つ最高級黒毛和牛「オリーブ牛」のすき焼きなど、香川の冬は心も身体も芯から温めてくれる滋味あふれる名物に満ちています。
+              さらに、大根や里芋などの冬根菜をたっぷり煮込んだ熱々の「讃岐しっぽくうどん」、オリーブ果実の搾り粕を食べて育つ極上黒毛和牛「オリーブ牛」のすき焼きなど、香川の冬は心も身体も芯から温めてくれる滋味あふれる名物に満ちています。
             </p>
           </div>
 
@@ -606,7 +613,17 @@ export default function KagawaTakamatsuYashimaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐うどん・オリーブ牛の名宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-ritsurin-yashima-olive-hamachi-udon-stay/"} />
+        <ShareButtons title={"【冬の香川】特別名勝「栗林公園」の冬景色＆屋島寺新春初詣！冬限定の奇跡魚「オリーブハマチ」と讃岐"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-ritsurin-yashima-olive-hamachi-udon-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagawa-takamatsu-ritsurin-yashima-olive-hamachi-udon-stay" />
 </div>

@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ニセコノーザンリゾート・アンヌプリ」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ニセコノーザンリゾート・アンヌプリ」へは、ＪＲ函館本線ニセコ駅よりタクシー、又はバスで約１０分。最寄りのニセコ駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ニセコノーザンリゾート・アンヌプリ」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ニセコノーザンリゾート・アンヌプリ」は『口コミ高評価★朝夕ビュッフェ★客室リニューアル＆サウナ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ニセコノーザンリゾート・アンヌプリ」と「ニセコ温泉郷 いこいの湯宿 いろは」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ニセコノーザンリゾート・アンヌプリ」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ニセコノーザンリゾート・アンヌプリ」へは、ＪＲ函館本線ニセコ駅よりタクシー、又はバスで約１０分。最寄りのニセコ駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ニセコノーザンリゾート・アンヌプリ」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ニセコノーザンリゾート・アンヌプリ」は『口コミ高評価★朝夕ビュッフェ★客室リニューアル＆サウナ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ニセコノーザンリゾート・アンヌプリ」と「ニセコ温泉郷 いこいの湯宿 いろは」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             ふるさと納税×スキー場直結・スノーリゾート
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">「ゲレンデ直結×白銀リゾート」スキー・スノボ＆雪見露天風呂をふるさと納税でお得に楽しむ旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             冬のアウトドアの花形であるスキー＆スノーボード旅行。近年はインバウンド人気や物価高の影響で、リフト1日券やゲレンデサイドホテルの宿泊料金が高騰傾向にあります。家族連れやグループで数泊すると15万〜30万円を超えることも珍しくありません。そこで冬のスキーヤー・スノーボーダーに強くおすすめしたいのが、楽天ふるさと納税のトラベルクーポンです。自治体への寄付で獲得した30％宿泊補助クーポンを使えば、ブーツを履いたまま部屋を出てリフトに直行できる「ゲレンデ直結ホテル」や、滑走後の冷えた身体を芯から温める「雪見露天風呂自慢の温泉宿」にお得にステイできます。パウダースノーの聖地・ニセコ、北アルプスの絶景が広がる白馬、首都圏から新幹線で最速70分の越後湯沢など、白銀の世界へご案内します。
           </p>
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: niseko_ski_resort */}
+        ,{/* セクション: niseko_ski_resort */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -562,7 +569,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">函館：五稜郭の星形秋紅葉と名物秋真イカ！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
-            <a href="/autumn-budget-hokkaido-otaru-canal-momiji-sushi-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-hokkaido-otaru-station-canal-sushi-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">小樽：運河のガス灯秋夜景＆旬の秋鮭・握り寿司！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
@@ -605,7 +612,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-ski-snowboard-slope-resort-stay" />
 </div>
         </section>

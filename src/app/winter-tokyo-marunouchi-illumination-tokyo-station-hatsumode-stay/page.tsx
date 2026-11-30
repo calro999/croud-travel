@@ -234,6 +234,13 @@ export default function MarunouchiTokyoWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">丸の内イルミネーション＆東京駅丸の内駅舎夜景！<br className="hidden sm:inline" /> 皇居新春散策と江戸前極上宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             澄み切った冬の大気の中、約1.2kmの丸の内仲通りをシャンパンゴールドの光が包み込む「丸の内イルミネーション」。温かな光に照らされる東京駅丸の内赤レンガ駅舎のライトアップ、そして皇居のお濠端に広がる静寂と白鳥の姿。日本橋福徳神社の新春初詣から老舗江戸前名店の味まで、大人の感性を満たす都心最高峰の冬ステイへご案内します。
@@ -547,7 +554,7 @@ export default function MarunouchiTokyoWinterPage() {
               <h3 className="text-base font-bold text-slate-900 flex items-center gap-2"><Compass className="w-5 h-5 text-amber-600" />
                 無料の展望デッキ！新丸ビル＆KITTEテラスの撮影攻略法</h3>
               <p className="leading-relaxed">
-                東京駅丸の内駅舎を俯瞰できる絶景スポットとして絶対に見逃せないのが、新丸ビル7階「丸の内ハウス」の屋外テラスと、KITTE（キッテ）6階の屋上庭園「KITTEガーデン」です。いずれも無料で入場可能で、KITTEからは駅舎の南ドームと線路を行き交う新幹線の大パノラマを、新丸ビルテラスからは行幸通りと駅舎正面の壮大なライトアップをゆったりと鑑賞できます。日没直後のトワイライトブルーの空と温かなオレンジ色の駅舎照明が重なり合う約30分間が最も美しいゴールデンアワーです。
+                東京駅丸の内駅舎を俯瞰できる絶景スポットとしてぜひ見逃せないのが、新丸ビル7階「丸の内ハウス」の屋外テラスと、KITTE（キッテ）6階の屋上庭園「KITTEガーデン」です。いずれも無料で入場可能で、KITTEからは駅舎の南ドームと線路を行き交う新幹線の大パノラマを、新丸ビルテラスからは行幸通りと駅舎正面の壮大なライトアップをゆったりと鑑賞できます。日没直後のトワイライトブルーの空と温かなオレンジ色の駅舎照明が重なり合う約30分間が最も美しいゴールデンアワーです。
               </p>
             </div>
           </div>
@@ -612,6 +619,16 @@ export default function MarunouchiTokyoWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12・1月東京】丸の内イルミネーション＆東京駅丸の内駅舎夜景！皇居新春散策と江戸前極上宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-marunouchi-illumination-tokyo-station-hatsumode-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokyo-marunouchi-illumination-tokyo-station-hatsumode-stay" />
 </div>

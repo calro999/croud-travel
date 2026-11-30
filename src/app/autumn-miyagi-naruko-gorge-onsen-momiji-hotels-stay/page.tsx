@@ -133,6 +133,13 @@ export default function FeaturePage() {
             10月下旬〜11月上旬！東北屈指の大峡谷紅葉特集
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月下旬〜11月上旬！宮城鳴子峡の紅葉】<br className="hidden sm:inline" />大深沢橋列車ビューと名湯鳴子温泉郷の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             深さ約100mの断崖絶壁が燃えるような赤と黄金色に染まる東北屈指の紅葉名所「鳴子峡」！トンネルから現れる陸羽東線の列車絶景と、多彩な泉質を誇る名湯・鳴子温泉郷の厳選宿。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "鳴子峡の紅葉の見頃時期と列車通過の撮影ポイントは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "鳴子峡の紅葉は例年10月下旬から11月上旬（10月25日前後〜11月5日前後）が見頃のピークです。「鳴子峡レストハウス」の展望台から望む「大深沢橋」と、その下を走るJR陸羽東線の列車がトンネルを出入りする瞬間が一番の名場面です。列車通過時刻表がレストハウスに掲示されているため、通過時刻の15〜20分前に展望台へ行くのがベストです。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "鳴子温泉郷の「多彩な泉質」とはどのようなものですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "日本に存在する全11種類の掲示用泉質のうち、鳴子温泉郷にはなんと9種類もの泉質が湧き出ています。乳白色の硫黄泉、重曹泉（炭酸水素塩泉）、食塩泉、芒硝泉など、宿や外湯ごとに全く異なるお湯を楽しめるため、湯巡りファンにはたまらない温泉天国です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "紅葉期の鳴子峡周辺の混雑とアクセス方法は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "紅葉ピーク時の国道47号線および鳴子峡駐車場は午前9時頃から激しい渋滞が発生します。JR鳴子温泉駅から運行される臨時路線バス（紅葉号）を利用するか、早朝8時台までに駐車場へ到着するスケジュールが強く推奨されます。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 鳴子峡の紅葉の見頃時期と列車通過の撮影ポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 鳴子峡の紅葉は例年10月下旬から11月上旬（10月25日前後〜11月5日前後）が見頃のピークです。「鳴子峡レストハウス」の展望台から望む「大深沢橋」と、その下を走るJR陸羽東線の列車がトンネルを出入りする瞬間が一番の名場面です。列車通過時刻表がレストハウスに掲示されているため、通過時刻の15〜20分前に展望台へ行くのがベストです。"}}, {"@type": "Question", "name": "Q. 鳴子温泉郷の「多彩な泉質」とはどのようなものですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 日本に存在する全11種類の掲示用泉質のうち、鳴子温泉郷にはなんと9種類もの泉質が湧き出ています。乳白色の硫黄泉、重曹泉（炭酸水素塩泉）、食塩泉、芒硝泉など、宿や外湯ごとに全く異なるお湯を楽しめるため、湯巡りファンにはたまらない温泉天国です。"}}, {"@type": "Question", "name": "Q. 紅葉期の鳴子峡周辺の混雑とアクセス方法は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 紅葉ピーク時の国道47号線および鳴子峡駐車場は午前9時頃から激しい渋滞が発生します。JR鳴子温泉駅から運行される臨時路線バス（紅葉号）を利用するか、早朝8時台までに駐車場へ到着するスケジュールが強く推奨されます。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月下旬〜11月上旬！宮城鳴子峡の紅葉】大深沢橋列車ビューと名湯鳴子温泉郷の宿5選"} url={"https://croud-travel.pages.dev/autumn-miyagi-naruko-gorge-onsen-momiji-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: `【黒川温泉・瀬の本高級離れ宿5選】阿蘇の自然美と客室露天＆幻のあか牛を味わう旅`,
-  description: `阿蘇外輪山の北麓、幽玄な渓谷に湯煙が立ちのぼる黒川温泉郷と瀬の本高原。渓流沿いの大自然に抱かれた「黒川温泉 山みず木別邸 深山山荘」や、野趣あふれる名湯と至高のホスピタリティを誇る「山あいの宿 山みず木」、茅葺きや古民家造りの大人の隠れ家リゾート。冬枯れの美しい自然景観と、とろける阿蘇あか牛や郷土会席を五感で味わう至高の贅沢ステイ厳選5選。`,
+  description: `幽玄な渓谷に湯煙が立ちのぼる黒川温泉郷と瀬の本高原。「黒川温泉 山みず木別邸 深山山荘」や野趣あふれる名湯の「山あいの宿 山みず木」など、冬枯れの美しい自然景観と極上の阿蘇あか牛会席を五感で味わう至高の贅沢ステイ厳選5選。`,
   openGraph: {
     title: `【黒川温泉・瀬の本高級離れ宿5選】阿蘇の自然美と客室露天＆幻のあか牛を味わう旅`,
-    description: `阿蘇外輪山の北麓、幽玄な渓谷に湯煙が立ちのぼる黒川温泉郷と瀬の本高原。渓流沿いの大自然に抱かれた「黒川温泉 山みず木別邸 深山山荘」や、野趣あふれる名湯と至高のホスピタリティを誇る「山あいの宿 山みず木」、茅葺きや古民家造りの大人の隠れ家リゾート。冬枯れの美しい自然景観と、とろける阿蘇あか牛や郷土会席を五感で味わう至高の贅沢ステイ厳選5選。`,
+    description: `幽玄な渓谷に湯煙が立ちのぼる黒川温泉郷と瀬の本高原。「黒川温泉 山みず木別邸 深山山荘」や野趣あふれる名湯の「山あいの宿 山みず木」など、冬枯れの美しい自然景観と極上の阿蘇あか牛会席を五感で味わう至高の贅沢ステイ厳選5選。`,
     url: `https://croud-travel.pages.dev/winter-kumamoto-kurokawa-luxury-takefue-hoshinoya-akaushi-stay/`,
     siteName: 'トラベルNAVI',
     locale: 'ja_JP',
@@ -94,16 +94,23 @@ export default function LuxuryStayPage() {
             <span>/</span>
             <Link href="/prefectures/kumamoto/" className="hover:text-amber-600 transition">熊本県</Link>
             <span>/</span>
-            <span className="text-slate-800 font-semibold truncate">黒川温泉・瀬の本・南小国 最高級宿特集</span>
+            <span className="text-slate-800 font-semibold truncate">黒川温泉・瀬の本・南小国 極上宿特集</span>
           </div>
         </div>
 
         <section className="relative bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950 text-white py-16 md:py-24 px-4 overflow-hidden">
           <div className="max-w-5xl mx-auto text-center relative z-10">
             <span className="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">
-              2026-2027年 11-12月 初冬特選 高CPA最高級宿コレクション
+              2026-2027年 11-12月 初冬特選 高CPA極上宿コレクション
             </span>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight leading-tight md:leading-snug mb-6 text-slate-50">【黒川温泉・瀬の本高級離れ宿5選】阿蘇の自然美と客室露天＆幻のあか牛を味わう旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm md:text-lg text-slate-300 max-w-4xl mx-auto leading-relaxed">
               阿蘇外輪山の北麓、幽玄な渓谷に湯煙が立ちのぼる黒川温泉郷と瀬の本高原。渓流沿いの大自然に抱かれた「黒川温泉 山みず木別邸 深山山荘」や、野趣あふれる名湯と至高のホスピタリティを誇る「山あいの宿 山みず木」、茅葺きや古民家造りの大人の隠れ家リゾート。冬枯れの美しい自然景観と、とろける阿蘇あか牛や郷土会席を五感で味わう至高の贅沢ステイ厳選5選。
             </p>
@@ -171,7 +178,7 @@ export default function LuxuryStayPage() {
               02
             </div>
             <h3 className="text-lg font-bold text-slate-900 mb-2">極上ブランド「阿蘇あか牛」の炭火焼きと熊本名産・極上霜降り馬刺しの滋味</h3>
-            <p className="text-sm text-slate-600 leading-relaxed">噛むほどに芳醇な赤身の旨味が広がる最高級あか牛ステーキと、とろける甘みの本場熊本馬刺し。冬の滋味あふれる山菜や根菜を丁寧に仕立てた郷土懐石に心奪われます。</p>
+            <p className="text-sm text-slate-600 leading-relaxed">噛むほどに芳醇な赤身の旨味が広がる極上あか牛ステーキと、とろける甘みの本場熊本馬刺し。冬の滋味あふれる山菜や根菜を丁寧に仕立てた郷土懐石に心奪われます。</p>
           </div>
 
           <div className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
@@ -212,7 +219,7 @@ export default function LuxuryStayPage() {
               <span className="text-amber-600 font-extrabold tracking-wider text-xs md:text-sm uppercase block mb-1">
                 Luxury Stays Selection
               </span>
-              <h2 className="text-2xl md:text-4xl font-extrabold text-slate-900">厳選の最高級名宿 5選</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold text-slate-900">厳選の極上名宿 5選</h2>
               <p className="text-slate-600 text-sm mt-2">
                 楽天トラベル最新API生データに基づく客室露天風呂・極上会席のプレミアム宿
               </p>
@@ -223,7 +230,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第1位
+                厳選極上宿 第1位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">黒川温泉　山みず木別邸　深山山荘</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -287,7 +294,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第2位
+                厳選極上宿 第2位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">黒川温泉　お宿のし湯</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -351,7 +358,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第3位
+                厳選極上宿 第3位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">黒川温泉　山あいの宿　山みず木</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -415,7 +422,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第4位
+                厳選極上宿 第4位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">黒川温泉　歴史の宿　御客屋</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -479,7 +486,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第5位
+                厳選極上宿 第5位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">黒川温泉　瀬の本高原ホテル</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -598,7 +605,7 @@ export default function LuxuryStayPage() {
             <span className="inline-block bg-white/20 backdrop-blur-sm text-white font-bold text-xs px-3 py-1 rounded-full">
               賢く泊まる節税旅
             </span>
-            <h2 className="text-2xl md:text-3xl font-black">楽天ふるさと納税で憧れの最高級宿に泊まる</h2>
+            <h2 className="text-2xl md:text-3xl font-black">楽天ふるさと納税で憧れの極上宿に泊まる</h2>
             <p className="text-white/90 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               寄附金額の最大30%相当が宿泊クーポンとして即時還元！3年間有効なので、初冬の記念日や憧れのラグジュアリーステイの予約に最適です。
             </p>
@@ -620,7 +627,7 @@ export default function LuxuryStayPage() {
               
           <li className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition flex items-center justify-between">
             <a href="/winter-mie-ago-bay-luxury-basara-shimanokaze-matsusaka-stay/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
-              三重・志摩英虞湾の最高級露天離れと伊勢海老・松阪牛名宿
+              三重・志摩英虞湾の極上露天離れと伊勢海老・松阪牛名宿
             </a>
             <span className="text-amber-500 text-sm font-bold ml-2">→</span>
           </li>

@@ -68,46 +68,8 @@ export default function OkunikkoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tochigi-okunikko-yumoto-snow-onsen-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-tochigi-okunikko-yumoto-snow-onsen-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "奥日光湯元温泉の11月・12月の雪の状況と道路の路面凍結は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "標高約1500mに位置する奥日光湯元温泉では、例年11月中旬頃に初雪が降り、12月に入ると完全な積雪・圧雪路面となります。いろは坂を越えた中禅寺湖畔から湯元温泉にかけては路面凍結（アイスバーン）が頻発するため、お車でお越しの場合は必ずスタッドレスタイヤの装着またはタイヤチェーンの携行が必須です。冬道運転に不慣れな方は、JR・東武日光駅から発着する東武路線バスのご利用を強くおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "日光湯元温泉のにごり湯（硫黄泉）の特徴と入浴効果は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日光湯元温泉は開湯1200年の歴史を持つ名湯で、泉質は含硫黄-カルシウム・ナトリウム-硫酸塩・炭酸水素塩温泉です。日本で第4位の硫黄含有量を誇り、湧出時は無色透明〜エメラルドグリーンですが、空気に触れて酸化することで白濁のミルキーなにごり湯になります。動脈硬化症、高血圧症、慢性皮膚病、冷え性や関節痛に優れた効能があり、天然の保湿成分メタケイ酸も豊富に含まれるため美肌効果も抜群です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "日光の「湯波（ゆば）」と京都の「湯葉」の違いは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "京都では「湯葉」と書き、豆乳の膜の端から1枚で引き上げるため薄く繊細な食感が特徴です。一方、日光では「湯波」と書き、豆乳の膜の中央に串を入れて2つ折りに巻き上げるように引き上げるため、厚みがあり中央に波のような層ができます。出汁をたっぷり含んだふっくらジューシーな食べ応えが日光湯波ならではの魅力です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月〜12月の奥日光の気温とおすすめの防寒着は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月の平均気温は約3℃〜5℃、12月には氷点下（日中でも0℃前後、朝晩はマイナス5℃〜10℃以下）まで冷え込みます。真冬用のロングダウンコート、防風性のあるインナー、厚手のフリース、ウール製マフラー、耳当て付きニット帽、手袋、靴底に滑り止めが付いた防寒スノーブーツをご用意ください。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-tochigi-okunikko-yumoto-snow-onsen-stay#hotels",
         "itemListElement": [
@@ -239,7 +201,7 @@ export default function OkunikkoWinterPage() {
               highlights: [
                 "全12室すべて源泉かけ流し客室露天風呂付き＆静寂の森の最高峰隠れ家",
                 "完全プライベートな雪見露天風呂と最高ランクとちぎ和牛フィレ肉会席",
-                "記念日やご夫婦のご褒美旅行に選ばれ続ける奥日光の最高級リゾート"
+                "記念日やご夫婦のご褒美旅行に選ばれ続ける奥日光の極上リゾート"
               ]
             }
   ];
@@ -269,6 +231,13 @@ export default function OkunikkoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月奥日光の白銀世界と濃厚にごり湯】<br className="hidden sm:inline" />
             日本屈指のエメラルド硫黄泉と日光湯波会席宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             標高約1500mの雲上に広がる純白の雪国。空気に触れるとエメラルドグリーンから乳白色へと変化する奇跡の硫黄泉露天風呂で温まり、名物日光湯波ととちぎ和牛に舌鼓を打つ極上の冬旅。
           </p>
@@ -552,7 +521,7 @@ export default function OkunikkoWinterPage() {
             </div>
             <div>
               <span className="text-xs font-bold text-teal-800 uppercase tracking-widest">Local Specialties</span>
-              <h2 className="text-xl sm:text-2xl font-bold text-stone-900">奥日光・湯元温泉で絶対に味わいたい冬の美食4選</h2>
+              <h2 className="text-xl sm:text-2xl font-bold text-stone-900">奥日光・湯元温泉でぜひ味わいたい冬の美食4選</h2>
             </div>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -600,7 +569,7 @@ export default function OkunikkoWinterPage() {
               <h3 className="font-bold text-stone-900 text-sm sm:text-base flex items-start gap-2"><span className="text-teal-700 font-extrabold">Q.</span>
                 11月・12月の奥日光湯元温泉へノーマルタイヤの車で行けますか？</h3>
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pl-6">
-                絶対に不可です。奥日光は標高1500mの高地であり、11月中旬以降はいろは坂の上部や戦場ヶ原、湯元温泉周辺で降雪や日陰のアイスバーン（凍結路面）が発生します。必ずスタッドレスタイヤを装着し、チェーンを携行してください。運転に少しでも不安がある場合は、日光駅からの東武路線バスのご利用を強くおすすめします。
+                ぜひ不可です。奥日光は標高1500mの高地であり、11月中旬以降はいろは坂の上部や戦場ヶ原、湯元温泉周辺で降雪や日陰のアイスバーン（凍結路面）が発生します。必ずスタッドレスタイヤを装着し、チェーンを携行してください。運転に少しでも不安がある場合は、日光駅からの東武路線バスのご利用を強くおすすめします。
               </p>
             </div>
 
@@ -691,6 +660,16 @@ export default function OkunikkoWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月奥日光の白銀世界と濃厚にごり湯】日本屈指のエメラルド硫黄泉と日光湯波会席宿5選"} url={"https://croud-travel.pages.dev/winter-tochigi-okunikko-yumoto-snow-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tochigi-okunikko-yumoto-snow-onsen-stay" />
 </div>

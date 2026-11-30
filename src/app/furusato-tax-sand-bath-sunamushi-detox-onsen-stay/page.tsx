@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-sand-bath-sunamushi-detox-onsen-stay/' },
   openGraph: {
     title: '天然砂むし温泉＆海辺の名湯で極上デトックス！名門湯宿×ふるさと納税厳選ガイド指宿・別府',
-    description: '世界でも稀少な天然の地熱を活用した「砂むし温泉」で心身の老廃物をすっきりデトックス！元禄風呂と錦江湾の壮大な海景、館内砂むし温泉を誇る指宿の最高峰「指宿白水館」、別府湾沿いの上人ヶ浜天然砂湯に近接し全室海側露天風呂を備えたモダンリゾート「AMANE RESORT SEIKAI（潮騒の宿 晴海）」、錦江湾パノラマと館内砂蒸し・ヤシの木茂る南国情緒が魅力の「指宿フェニックスホテル」。温かい天然砂に全身を包まれる至極のリラクゼーションを、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    description: '世界でも稀少な天然の地熱を活用した「砂むし温泉」で心身の老廃物をすっきりデトックス！元禄風呂と錦江湾の壮大な海景、館内砂むし温泉を誇る指宿の最高峰「指宿白水館」、別府湾沿いの上人ヶ浜天然砂湯に近接し全室海側露天風呂を備えたモダンリゾート「AMANE RESORT SEIKAI（潮騒の宿 晴海）」、錦…',
     url: baseUrl + '/furusato-tax-sand-bath-sunamushi-detox-onsen-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoSandBathSunamushiStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「鹿児島 砂むし温泉 指宿白水館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「鹿児島 砂むし温泉 指宿白水館」へは、ＪＲ指宿駅下車、タクシー７分、無料送迎バスあり。最寄りの指宿駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「鹿児島 砂むし温泉 指宿白水館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「鹿児島 砂むし温泉 指宿白水館」は『地元食材の郷土料理と指宿温泉美肌の湯、砂むし風呂と岩盤浴で贅沢にデトックス！指宿駅まで無料。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「鹿児島 砂むし温泉 指宿白水館」と「ＡＭＡＮＥ ＲＥＳＯＲＴ ＳＥＩＫＡＩ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「鹿児島 砂むし温泉 指宿白水館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鹿児島 砂むし温泉 指宿白水館」へは、ＪＲ指宿駅下車、タクシー７分、無料送迎バスあり。最寄りの指宿駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「鹿児島 砂むし温泉 指宿白水館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鹿児島 砂むし温泉 指宿白水館」は『地元食材の郷土料理と指宿温泉美肌の湯、砂むし風呂と岩盤浴で贅沢にデトックス！指宿駅まで無料送迎あり♪』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鹿児島 砂むし温泉 指宿白水館」と「ＡＭＡＮＥ ＲＥＳＯＲＴ ＳＥＩＫＡＩ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoSandBathSunamushiStayPage() {
             名物砂むし温泉＆極上デトックス湯治宿特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">天然砂むし温泉＆海辺の名湯で極上デトックス！名門湯宿×ふるさと納税厳選ガイド指宿・別府</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             地熱の恵みによって温められた天然の砂に首まで埋もれる「砂むし温泉（砂湯）」。世界でも類を見ないこの伝統的な入浴法は、通常の温泉入浴と比較して心拍出量を高め、全身の血流を約3倍〜4倍に促進させると言われています。約10分〜15分横たわっているだけで、温かい砂の適度な圧力と心地よい熱気により、身体の深部から驚くほどの汗が噴き出し、日頃のデスクワークや冷えで凝り固まった筋肉と老廃物が一気にリフレッシュされます。日本を代表する砂むし温泉の聖地・鹿児島県指宿温泉で、広大な日本庭園と元禄風呂、館内専用の砂むし温泉施設を擁する屈指の名門旅館「指宿白水館」、別府湾を望む上人ヶ浜の天然海浜砂湯至近に佇み、全客室に掛け流し露天風呂を備える極上リゾート「AMANE RESORT SEIKAI（潮騒の宿 晴海）」、そして錦江湾の高台から絶景を望み館内砂蒸し温泉とヤシの木揺れる南国リゾートを満喫できる「指宿フェニックスホテル」。旅の疲れを根本から解きほぐす砂むしデトックス温泉宿を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引・有効期間3年）を活用して実質自己負担2,000円で賢く予約し、極上の再生（リボーン）旅へ出かけましょう。
           </p>
@@ -217,7 +224,7 @@ export default function FurusatoSandBathSunamushiStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -533,7 +540,7 @@ export default function FurusatoSandBathSunamushiStayPage() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/furusato-tax-three-great-torii-sacred-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-three-great-torii-gates-sacred-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三大鳥居＆神聖なる巨木の門・古都の歴史宿×ふるさと納税厳選ガイド宮島・奈良・敦賀</span>
             </a>
@@ -581,6 +588,16 @@ export default function FurusatoSandBathSunamushiStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"天然砂むし温泉＆海辺の名湯で極上デトックス！名門湯宿×ふるさと納税厳選ガイド指宿・別府"} url={"https://croud-travel.pages.dev/furusato-tax-sand-bath-sunamushi-detox-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-sand-bath-sunamushi-detox-onsen-stay" />
 </div>

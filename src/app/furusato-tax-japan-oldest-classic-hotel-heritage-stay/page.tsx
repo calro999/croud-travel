@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイ',
+  title: 'クラシックホテル×ふるさと納税ガイド日光金谷・箱根富士屋・雲仙観光ホテル',
   description: '明治・大正の薫り漂う登録有形文化財！現存日本最古のリゾート「日光金谷ホテル」、アインシュタインやチャップリンも愛した「箱根宮ノ下富士屋ホテル」、日本初国立公園の洋館「雲仙観光ホテル」。歴史的建築美と伝統フレンチを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
   keywords: ["2026年最新", "日光金谷", "箱根富士屋", "雲仙観光ホテルの洋館ステイ", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-japan-oldest-classic-hotel-heritage-stay/"
   },
   openGraph: {
-    title: '日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイ',
+    title: 'クラシックホテル×ふるさと納税ガイド日光金谷・箱根富士屋・雲仙観光ホテル',
     description: '明治・大正の薫り漂う登録有形文化財！現存日本最古のリゾート「日光金谷ホテル」、アインシュタインやチャップリンも愛した「箱根宮ノ下富士屋ホテル」、日本初国立公園の洋館「雲仙観光ホテル」。歴史的建築美と伝統フレンチを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-japan-oldest-classic-hotel-heritage-stay/',
     type: 'article',
@@ -56,6 +56,13 @@ export default function FurusatoFeaturePage() {
             <span>名門クラシックホテル・登録有形文化財特集</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-amber-100 tracking-tight leading-tight sm:leading-snug mb-6">日本最古のクラシックリゾートホテル×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             木の温もりを感じる重厚な回転扉、職人技が光る精緻な彫刻、そして歴史を刻んだ飴色の階段。明治から昭和初期にかけて、日本の迎賓館として誕生したクラシックリゾートホテルには、現代のモダンホテルでは決して味わえない気品と温もりが息づいています。代々の料理長が守り続けてきた伝統の西洋料理、アンティーク家具に囲まれたバーラウンジ、そして上質な温泉。知的好奇心を刺激する上質なタイムトラベルを、楽天ふるさと納税のトラベルクーポンでお得に叶えましょう。
           </p>
@@ -78,7 +85,7 @@ export default function FurusatoFeaturePage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-japan-oldest-classic-hotel-heritage-stay/"} />
+        <ShareButtons title={"日本最古のクラシックリゾートホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-japan-oldest-classic-hotel-heritage-stay/"} />
       </div>
 
       {/* メリット3選 */}
@@ -462,9 +469,9 @@ export default function FurusatoFeaturePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本最古のクラシックリゾートホテル×ふるさと納税：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「日本最古のクラシックリゾートホテル×ふるさと納税」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -532,7 +539,7 @@ export default function FurusatoFeaturePage() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">日本最古のクラシックリゾートホテル×ふるさと納税で比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -616,7 +623,7 @@ export default function FurusatoFeaturePage() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り　１組１台　無料　予備もございます</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>ＳＴＡＧＩＯＮＥ箱根湯本の滞在ポイント：</strong>「日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>ＳＴＡＧＩＯＮＥ箱根湯本の滞在ポイント：</strong>「日本最古のクラシックリゾートホテル×ふるさと納税エリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -646,7 +653,7 @@ export default function FurusatoFeaturePage() {
           </div></section>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本最古のクラシックリゾートホテル×ふるさと納税厳選ガイド日光金谷・箱根富士屋・雲仙観光ホテルの洋館ステイ"} url={"https://croud-travel.pages.dev/furusato-tax-japan-oldest-classic-hotel-heritage-stay/"} />
+        <ShareButtons title={"日本最古のクラシックリゾートホテル×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-japan-oldest-classic-hotel-heritage-stay/"} />
       </div>
       
       {/* ❓ よくある質問 FAQ（構造化データ＆表示部） */}
@@ -656,40 +663,7 @@ export default function FurusatoFeaturePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "日光金谷ホテルや箱根富士屋ホテルなど登録有形文化財のクラシックホテルで、伝統のフレンチディナー付きプランにも使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、明治・大正から続く歴史的メインダイニングでの名物虹鱒ソテーやコンソメスープ、伝統のフランス料理フルコース付き宿泊プランに利用可能です。格式あるクラシックリゾートの美空間を堪能できます。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. すでに予約している宿泊にもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。"}}, {"@type": "Question", "name": "Q. ワンストップ特例申請の提出期限はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。"}}, {"@type": "Question", "name": "Q. 宿泊クーポンの有効期限はどのくらいありますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。"}}, {"@type": "Question", "name": "Q. 日光金谷ホテルや箱根富士屋ホテルなど登録有形文化財のクラシックホテルで、伝統のフレンチディナー付きプランにも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、明治・大正から続く歴史的メインダイニングでの名物虹鱒ソテーやコンソメスープ、伝統のフランス料理フルコース付き宿泊プランに利用可能です。格式あるクラシックリゾートの美空間を堪能できます。"}}]
           })
         }}
       />
@@ -719,6 +693,16 @@ export default function FurusatoFeaturePage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-japan-oldest-classic-hotel-heritage-stay" />
 </div>
   );

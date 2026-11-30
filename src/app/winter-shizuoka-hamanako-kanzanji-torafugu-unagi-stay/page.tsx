@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼・三ヶ日みかん風呂とレイクビュー名宿5選',
+  title: '【冬の静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼',
   description: '11月から1月、静岡県・浜名湖＆舘山寺（かんざんじ）温泉は、遠州灘の荒波が育む幻の「天然とらふぐ」と、冬眠前に脂が極限まで乗る名物「浜名湖うなぎ」。',
   keywords: '浜名湖 うなぎ 温泉宿, 遠州灘 天然とらふぐ 宿, 舘山寺温泉 ホテル, ウェルシーズン浜名湖, ホテル鞠水亭, 浜名湖レークサイドプラザ, THE SCENE hamanako, ホテルグリーンプラザ浜名湖, 11月 12月 1月 静岡旅行, 牡蠣カバ丼 三ヶ日みかん風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-hamanako-kanzanji-torafugu-unagi-stay/"
   },
   openGraph: {
-    title: '【11・12・1月静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼・三ヶ日みかん風呂とレイクビュー名宿5選',
+    title: '【冬の静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼',
     description: '11月から1月、静岡県・浜名湖＆舘山寺（かんざんじ）温泉は、遠州灘の荒波が育む幻の「天然とらふぐ」と、冬眠前に脂が極限まで乗る名物「浜名湖うなぎ」。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-hamanako-kanzanji-torafugu-unagi-stay/',
     siteName: '旅宿クラウド',
@@ -101,7 +101,7 @@ export default function ShizuokaHamanakoKanzanjiWinterPage() {
         name: "「遠州灘天然とらふぐ」とはどんなフグですか？いつが美味しい旬ですか？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "遠州灘（静岡県浜名湖沖〜愛知県境）は、日本でも屈指の天然トラフグの好漁場として知られています。舞阪（まいさか）漁港で水揚げされる「遠州灘天然とらふぐ」は、黒潮が流れ込む外海の荒波にもまれて育つため、筋肉が極限まで引き締まり、天然ものならではの力強い歯ごたえと芳醇な旨みを持ちます。旬は毎年10月解禁から翌年2月頃までで、特に水温が低下して脂が乗る11月〜1月が最高潮。舘山寺温泉や舞阪の老舗料亭・温泉宿では、薄造りのてっさ、ふっくらした唐揚げ、出汁が絶品のてっちり、香ばしいひれ酒など、下関にも引けを取らない最高級の天然とらふぐをリーズナブルに味わうことができます。"
+          text: "遠州灘（静岡県浜名湖沖〜愛知県境）は、日本でも屈指の天然トラフグの好漁場として知られています。舞阪（まいさか）漁港で水揚げされる「遠州灘天然とらふぐ」は、黒潮が流れ込む外海の荒波にもまれて育つため、筋肉が極限まで引き締まり、天然ものならではの力強い歯ごたえと芳醇な旨みを持ちます。旬は毎年10月解禁から翌年2月頃までで、特に水温が低下して脂が乗る11月〜1月が最高潮。舘山寺温泉や舞阪の老舗料亭・温泉宿では、薄造りのてっさ、ふっくらした唐揚げ、出汁が絶品のてっちり、香ばしいひれ酒など、下関にも引けを取らない極上の天然とらふぐをリーズナブルに味わうことができます。"
         }
       },
       {
@@ -240,7 +240,7 @@ export default function ShizuokaHamanakoKanzanjiWinterPage() {
   const faqListItems = [
   {
     "q": "「遠州灘天然とらふぐ」とはどんなフグですか？いつが美味しい旬ですか？",
-    "a": "遠州灘（静岡県浜名湖沖〜愛知県境）は、日本でも屈指の天然トラフグの好漁場として知られています。舞阪（まいさか）漁港で水揚げされる「遠州灘天然とらふぐ」は、黒潮が流れ込む外海の荒波にもまれて育つため、筋肉が極限まで引き締まり、天然ものならではの力強い歯ごたえと芳醇な旨みを持ちます。旬は毎年10月解禁から翌年2月頃までで、特に水温が低下して脂が乗る11月〜1月が最高潮。舘山寺温泉や舞阪の老舗料亭・温泉宿では、薄造りのてっさ、ふっくらした唐揚げ、出汁が絶品のてっちり、香ばしいひれ酒など、下関にも引けを取らない最高級の天然とらふぐをリーズナブルに味わうことができます。"
+    "a": "遠州灘（静岡県浜名湖沖〜愛知県境）は、日本でも屈指の天然トラフグの好漁場として知られています。舞阪（まいさか）漁港で水揚げされる「遠州灘天然とらふぐ」は、黒潮が流れ込む外海の荒波にもまれて育つため、筋肉が極限まで引き締まり、天然ものならではの力強い歯ごたえと芳醇な旨みを持ちます。旬は毎年10月解禁から翌年2月頃までで、特に水温が低下して脂が乗る11月〜1月が最高潮。舘山寺温泉や舞阪の老舗料亭・温泉宿では、薄造りのてっさ、ふっくらした唐揚げ、出汁が絶品のてっちり、香ばしいひれ酒など、下関にも引けを取らない極上の天然とらふぐをリーズナブルに味わうことができます。"
   },
   {
     "q": "冬の「浜名湖うなぎ」や「牡蠣カバ丼」が美味しいと言われる理由は？",
@@ -284,6 +284,13 @@ export default function ShizuokaHamanakoKanzanjiWinterPage() {
             11月・12月・1月 冬の遠州灘・天然とらふぐ＆浜名湖うなぎ美食特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月静岡」冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼・三ヶ日みかん風呂とレイクビュー名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             遠州灘の荒波が育む幻の「天然とらふぐ」と、冬眠前に脂が極限まで乗る本場「浜名湖うなぎ」、冬限定名物「牡蠣カバ丼」。甘い香りに癒やされる名物「三ヶ日みかん風呂」と、大草山から望む冠雪富士山の絶景パノラマ。東京・名古屋から抜群のアクセスを誇る浜名湖畔の極上温泉宿を厳選ガイドします。
           </p>
@@ -295,7 +302,7 @@ export default function ShizuokaHamanakoKanzanjiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼・三ヶ日みかん風呂とレイクビュー名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-hamanako-kanzanji-torafugu-unagi-stay/"} />
+        <ShareButtons title={"【冬の静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼"} url={"https://croud-travel.pages.dev/winter-shizuoka-hamanako-kanzanji-torafugu-unagi-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -531,7 +538,7 @@ export default function ShizuokaHamanakoKanzanjiWinterPage() {
               <h3 className="font-bold text-stone-900 text-sm flex items-center gap-2"><Sparkles className="w-4 h-4 text-amber-700" />
                 浜名湖産うなぎの白焼き・春華堂「うなぎパイ」</h3>
               <p>
-                「夜のお菓子」として全国に名を馳せる春華堂の「うなぎパイ」。フレッシュバターとうなぎエキス、ガーリックを絶妙に調合したサクサクパイは誰からも愛される銘菓。さらに、浜名湖養魚漁協や老舗鰻屋の真空パック入り「うなぎ白焼き」は、ワサビ醤油でいただくと冬の脂の甘みが際立つ最高級のギフトになります。
+                「夜のお菓子」として全国に名を馳せる春華堂の「うなぎパイ」。フレッシュバターとうなぎエキス、ガーリックを絶妙に調合したサクサクパイは誰からも愛される銘菓。さらに、浜名湖養魚漁協や老舗鰻屋の真空パック入り「うなぎ白焼き」は、ワサビ醤油でいただくと冬の脂の甘みが際立つ極上のギフトになります。
               </p>
             </div>
           </div>
@@ -619,7 +626,17 @@ export default function ShizuokaHamanakoKanzanjiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼・三ヶ日みかん風呂とレイクビュー名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-hamanako-kanzanji-torafugu-unagi-stay/"} />
+        <ShareButtons title={"【冬の静岡】冬限定「遠州灘天然とらふぐ」＆脂の乗る冬の浜名湖うなぎ・牡蠣カバ丼"} url={"https://croud-travel.pages.dev/winter-shizuoka-hamanako-kanzanji-torafugu-unagi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-hamanako-kanzanji-torafugu-unagi-stay" />
 </div>

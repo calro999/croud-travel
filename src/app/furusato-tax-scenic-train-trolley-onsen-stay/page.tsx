@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「黒部峡谷・宇奈月温泉 ホテル黒部」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「黒部峡谷・宇奈月温泉 ホテル黒部」へは、北陸新幹線黒部宇奈月温泉駅から富山地鉄乗り換え25分。最寄りの宇奈月温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「黒部峡谷・宇奈月温泉 ホテル黒部」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「黒部峡谷・宇奈月温泉 ホテル黒部」は『『宇奈月温泉随一の眺望』四季折々の地元食材と透明な美肌湯を堪能』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「黒部峡谷・宇奈月温泉 ホテル黒部」と「黒部・宇奈月温泉 やまのは」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「黒部峡谷・宇奈月温泉 ホテル黒部」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「黒部峡谷・宇奈月温泉 ホテル黒部」へは、北陸新幹線黒部宇奈月温泉駅から富山地鉄乗り換え25分。最寄りの宇奈月温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「黒部峡谷・宇奈月温泉 ホテル黒部」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「黒部峡谷・宇奈月温泉 ホテル黒部」は『『宇奈月温泉随一の眺望』四季折々の地元食材と透明な美肌湯を堪能』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「黒部峡谷・宇奈月温泉 ホテル黒部」と「黒部・宇奈月温泉 やまのは」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             ふるさと納税×絶景観光列車・ローカル線鉄道旅
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">絶景観光列車をふるさと納税でお得に旅する！トロッコ列車＆ローカル線途中下車で巡る名湯温泉旅館ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             新幹線や飛行機でのスピード移動とは異なり、あえて時間をかけて美しい日本の原風景を巡る「観光列車・ローカル鉄道の旅」。窓のないオープンデッキから渓谷の風を浴びる富山・黒部峡谷のトロッコ電車、渡良瀬川の清流と紅葉を縫うように走る群馬・わたらせ渓谷鐵道、そして世界一ロマンチックな鉄道と称される福島・只見線。のんびりとレールに揺られながら駅弁をつまみ、地元の酒蔵のワンカップを傾ける時間は、何物にも代えがたい大人の贅沢です。そして旅のハイライトは、沿線の途中下車駅や終着駅に湧く名湯温泉宿。楽天ふるさと納税のトラベルクーポンを活用すれば、鉄道旅の拠点となる老舗旅館や渓谷沿いの絶景露天風呂宿に実質30％割引でステイ可能。切符を握りしめて出かける、どこか懐かしく温かな鉄道温泉紀行へご案内します。
           </p>
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: unazuki_trolley_onsen */}
+        ,{/* セクション: unazuki_trolley_onsen */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -605,7 +612,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 絶景観光列車をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-scenic-train-trolley-onsen-stay" />
 </div>
         </section>

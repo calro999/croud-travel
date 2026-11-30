@@ -11,11 +11,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/winter-hiroshima-miyajima-winter-oyster-itsukushima-hatsumode-stay/",
   },
 
-  title: '冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉！世界遺産と絶景潮湯名宿5選',
+  title: '冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉',
   description: '冬に実入りがピークを迎える濃厚クリーミーな宮島牡蠣と世界遺産・厳島神社の新春初詣！海上に浮かぶ大鳥居の荘厳な眺望、宮島潮湯温泉や対岸宮浜温泉の絶景露天風呂を愉しむ厳選5宿。',
   keywords: ['広島県温泉', '厳島神社', '宮島・廿日市・宮浜温泉', '冬の旅行', '温泉宿5選', '楽天トラベル', 'ふるさと納税'],
   openGraph: {
-    title: '冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉！世界遺産と絶景潮湯名宿5選',
+    title: '冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉',
     description: '冬に実入りがピークを迎える濃厚クリーミーな宮島牡蠣と世界遺産・厳島神社の新春初詣！海上に浮かぶ大鳥居の荘厳な眺望、宮島潮湯温泉や対岸宮浜温泉の絶景露天風呂を愉しむ厳選5宿。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/winter-hiroshima-miyajima-winter-oyster-itsukushima-hatsumode-stay/',
@@ -114,13 +114,20 @@ export default function WinterFeaturePage() {
               <span>冬の厳選旅行特集（11月・12月・1月）</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug">「冬の宮島牡蠣三昧と厳島神社新春初詣」2026-2027年冬の宮島・宮浜温泉！世界遺産と絶景潮湯名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm md:text-base text-cyan-100/90 max-w-2xl mx-auto leading-relaxed">
               冬に実入りがピークを迎える濃厚クリーミーな宮島牡蠣と世界遺産・厳島神社の新春初詣！海上に浮かぶ大鳥居の荘厳な眺望、宮島潮湯温泉や対岸宮浜温泉の絶景露天風呂を愉しむ厳選5宿。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉！世界遺産と絶景潮湯名宿5選"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-winter-oyster-itsukushima-hatsumode-stay/"} />
+        <ShareButtons title={"冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-winter-oyster-itsukushima-hatsumode-stay/"} />
       </div>
 
         {/* 導入セクション */}
@@ -207,7 +214,7 @@ export default function WinterFeaturePage() {
                       <ul className="space-y-1.5 mb-4">
                         <li className="flex items-start text-xs sm:text-sm text-stone-700"><span className="w-1.5 h-1.5 rounded-full bg-cyan-600 mr-2 shrink-0 mt-1.5" /><span>厳島神社の大鳥居まで徒歩3分！島内に湧く唯一の天然温泉「宮島潮湯」を引く名門宿</span></li>
                         <li className="flex items-start text-xs sm:text-sm text-stone-700"><span className="w-1.5 h-1.5 rounded-full bg-cyan-600 mr-2 shrink-0 mt-1.5" /><span>2025年リニューアルの温泉付きスイートルームと海を見晴らすルーフトップテラス</span></li>
-                        <li className="flex items-start text-xs sm:text-sm text-stone-700"><span className="w-1.5 h-1.5 rounded-full bg-cyan-600 mr-2 shrink-0 mt-1.5" /><span>冬の味覚の王様・宮島産大粒牡蠣の炭火焼きと最高級広島牛の贅沢会席</span></li>
+                        <li className="flex items-start text-xs sm:text-sm text-stone-700"><span className="w-1.5 h-1.5 rounded-full bg-cyan-600 mr-2 shrink-0 mt-1.5" /><span>冬の味覚の王様・宮島産大粒牡蠣の炭火焼きと極上広島牛の贅沢会席</span></li>
                       </ul>
                     </div>
 
@@ -689,7 +696,7 @@ export default function WinterFeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉！世界遺産と絶景潮湯名宿5選"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-winter-oyster-itsukushima-hatsumode-stay/"} />
+        <ShareButtons title={"冬の宮島牡蠣三昧と厳島神社新春初詣：2026-2027年冬の宮島・宮浜温泉"} url={"https://croud-travel.pages.dev/winter-hiroshima-miyajima-winter-oyster-itsukushima-hatsumode-stay/"} />
       </div>
       </main>
     </>

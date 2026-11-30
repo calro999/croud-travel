@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー・冬イカ＆毛蟹会席の宿5選',
-  description: '11月から12月にかけて津軽海峡にイカ釣り漁船の幻想的な漁火（いさりび）が瞬く北海道三大温泉郷「湯の川温泉」。',
+  title: '【冬の函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー',
+  description: '11月から12月にかけて津軽海峡にイカ釣り漁船の幻想的な漁火（いさりび）が瞬く北海道三大温泉郷「湯の川温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '函館 湯の川温泉 宿泊, 湯の川温泉 11月 12月, 湯の川プリンスホテル渚亭, 望楼NOGUCHI函館, 割烹旅館 若松, 函館クリスマスファンタジー, 津軽海峡 漁火 露天風呂, 冬イカ 毛蟹 函館朝市',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay/",
   },
   openGraph: {
-    title: '【11・12月函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー・冬イカ＆毛蟹会席の宿5選',
-    description: '11月から12月にかけて津軽海峡にイカ釣り漁船の幻想的な漁火（いさりび）が瞬く北海道三大温泉郷「湯の川温泉」。',
+    title: '【冬の函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー',
+    description: '11月から12月にかけて津軽海峡にイカ釣り漁船の幻想的な漁火（いさりび）が瞬く北海道三大温泉郷「湯の川温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/5842/5842.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー・冬イカ＆毛蟹会席の宿5選",
+        alt: "【冬の函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function HakodateYunokawaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay#article",
-        "headline": "【11・12月函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー・冬イカ＆毛蟹会席の宿5選",
+        "headline": "【冬の函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー",
         "description": "11月から12月にかけて津軽海峡にイカ釣り漁船の幻想的な漁火（いさりび）が瞬く北海道三大温泉郷「湯の川温泉」。海と一体化するインフィニティ露天風呂、赤レンガ倉庫を彩る巨大ツリー「函館クリスマスファンタジー」、函館朝市直送の透き通る冬イカ刺しや濃厚な毛蟹、大沼牛を堪能。初冬の函館を満喫する極上名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5842/5842.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function HakodateYunokawaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "函館・湯の川温泉の11月・12月の気候や雪の状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月上旬から中旬の函館は秋の終わりから初冬への移り変わりで、最高気温は10℃前後、朝晩は0℃〜3℃近くまで冷え込みます。11月下旬になると初雪が降り始め、12月に入ると最高気温でも3℃前後、最低気温は氷点下となり、街全体が本格的な銀世界へと変わります。厚手のダウンコート、手袋、マフラー、滑り止め付きの防寒ブーツが必須です。冬の澄んだ冷気のおかげで温泉の湯煙と津軽海峡の夜景がひときわ美しく輝きます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "津軽海峡の『イカ釣り漁船の漁火（いさりび）』はいつ見られますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "函館の風物詩であるスルメイカ（真イカ）漁は例年6月から翌年1月頃まで行われており、特に11月から12月は冬の冷たく澄んだ空気の中に漁火が強く瞬く絶好の鑑賞シーズンです。日没後の17時〜22時頃、湯の川温泉の海沿い露天風呂や客室から、暗黒の津軽海峡に幾重にも並ぶ灯火を眺めることができます。漆黒の海と煌めく灯りのコントラストは、この時期の湯の川温泉ならではの息をのむ絶景です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "12月に開催される『はこだてクリスマスファンタジー』とは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "毎年12月1日から12月25日にかけて、函館の観光名所「金森赤レンガ倉庫」前の海上で開催される冬の函館最大のビッグイベントです。函館の姉妹都市であるカナダ・ハリファックス市から贈られる約20メートルの巨大なモミの木が海上特設ステージに設置され、16万個ものLEDイルミネーションで光り輝きます。毎日18時のツリー点灯時には冬花火が打ち上げられ、ファンタジックな冬の夜を演出します。湯の川温泉からは市電やタクシーで約20〜25分でアクセス可能です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "函館空港から湯の川温泉へのアクセスが非常に近いと聞きましたが本当ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はい、湯の川温泉は「日本一空港から近い温泉街」として知られており、函館空港から車やタクシーでわずか約5分（運賃約1,000円〜1,500円）という驚異的な近さです。空港連絡バスや路線バスでも10分前後で温泉街各所にアクセスできます。また、JR函館駅からも函館市電（路面電車）に乗って約30分で「湯の川温泉」電停に到着するため、飛行機・新幹線いずれのルートでも極めて快適にアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "湯の川温泉の泉質と歴史について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "湯の川温泉の歴史は古く、承応2年（1653年）、松前藩主の第9代高広公が重い病にかかった際、この湯で療養したところ全快したと伝えられています。また箱館戦争の際には榎本武揚ら旧幕府軍の傷病兵の療養所としても利用されました。泉質は主にナトリウム・カルシウム-塩化物泉で、無色透明でさらりとした肌触り。塩分が肌をベールのように包み込むため熱が逃げにくく、「温まりの湯」として初冬の北海道の冷えを芯から癒やしてくれます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function HakodateYunokawaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月函館湯の川温泉の冬名湯と漁火海鮮】<br className="hidden sm:inline" />
             津軽海峡インフィニティ露天と函館クリスマスファンタジー・冬イカ＆毛蟹会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             初冬の澄み渡る夜空の下、津軽海峡に無数に瞬くイカ釣り漁船の漁火。北海道屈指の歴史を誇る湯の川温泉の海景露天風呂に浸かり、12月の赤レンガ倉庫巨大クリスマスツリーと函館朝市直送の海の幸を堪能する大人の贅沢旅。
           </p>
@@ -311,7 +272,7 @@ export default function HakodateYunokawaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー・冬イカ＆毛蟹会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay/"} />
+        <ShareButtons title={"【冬の函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー"} url={"https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -438,7 +399,7 @@ export default function HakodateYunokawaWinterPage() {
             </div>
           </div>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-            12月1日から12月25日まで開催される「はこだてクリスマスファンタジー」は、冬の函館旅行で絶対に外せない風物詩です。姉妹都市カナダ・ハリファックス市から太平洋を渡って届けられる樹齢数十年の巨大なモミの木が、金森赤レンガ倉庫前の海上特設ステージにそびえ立ちます。約16万個のイルミネーションが点灯される瞬間、赤レンガの壁面が温かい光に包まれ、冬の夜空に祝祭の花火が打ち上がります。
+            12月1日から12月25日まで開催される「はこだてクリスマスファンタジー」は、冬の函館旅行で見逃せない風物詩です。姉妹都市カナダ・ハリファックス市から太平洋を渡って届けられる樹齢数十年の巨大なモミの木が、金森赤レンガ倉庫前の海上特設ステージにそびえ立ちます。約16万個のイルミネーションが点灯される瞬間、赤レンガの壁面が温かい光に包まれ、冬の夜空に祝祭の花火が打ち上がります。
           </p>
           <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
             会場周辺では函館市内の名店が腕を振るう名物「スープバー」が並び、体が温まるクラムチャウダーやカニスープを味わいながら散策を楽しめます。湯の川温泉から赤レンガ倉庫へは市電やタクシーで手軽に往復できるため、夕暮れにクリスマスイルミネーションを満喫し、冷えた体を湯の川の名湯で温め直すという最高の冬旅プランが完成します。
@@ -689,7 +650,17 @@ export default function HakodateYunokawaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー・冬イカ＆毛蟹会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay/"} />
+        <ShareButtons title={"【冬の函館湯の川温泉の冬名湯と漁火海鮮】津軽海峡インフィニティ露天と函館クリスマスファンタジー"} url={"https://croud-travel.pages.dev/winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-hakodate-yunokawa-onsen-isaribi-seafood-stay" />
 </div>

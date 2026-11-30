@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【12・1月青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣・奥入瀬渓流温泉雪見露天＆倉石牛名宿5選',
+  title: '【冬の青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣',
   description: '冬の青森・奥入瀬渓流と十和田湖は、息を呑むほどの静寂と大自然が創り出す神秘の氷結アート「巨大氷瀑（ひょうばく）」「氷柱」に包まれる白銀の聖地です。',
   keywords: '奥入瀬渓流 ホテル, 十和田湖 旅館, 奥入瀬渓流 氷瀑, 氷瀑ライトアップ, 十和田神社 初詣, 十和田バラ焼き, 星野リゾート 奥入瀬渓流ホテル, 十和田ホテル, 12月 1月 青森 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay/"
   },
   openGraph: {
-    title: '【12・1月青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣・奥入瀬渓流温泉雪見露天＆倉石牛名宿5選',
+    title: '【冬の青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣',
     description: '冬の青森・奥入瀬渓流と十和田湖は、息を呑むほどの静寂と大自然が創り出す神秘の氷結アート「巨大氷瀑（ひょうばく）」「氷柱」に包まれる白銀の聖地です。',
     url: 'https://croud-travel.pages.dev/winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay/',
     siteName: '地域の宿探訪',
@@ -150,7 +150,7 @@ export default function AomoriTowadaOiraseWinterPage() {
   },
   {
     "q": "冬の奥入瀬・十和田で味わうべき名物グルメは何ですか？",
-    "a": "B級グルメの祭典でも全国優勝を果たした「十和田バラ焼き」は外せません。牛バラ肉とたっぷりのスライス玉ねぎを甘辛い醤油ベースのタレで熱々の鉄板で炒めたもので、ご飯が止まらない美味しさです。また、十和田湖の清流で育つ「ヒメマス（刺身・塩焼き）」、最高級黒毛和牛「青森倉石牛」、八戸前沖の脂の乗った鯖や熱々の「せんべい汁」など、北東北ならではの温かい美食が揃っています。"
+    "a": "B級グルメの祭典でも全国優勝を果たした「十和田バラ焼き」は外せません。牛バラ肉とたっぷりのスライス玉ねぎを甘辛い醤油ベースのタレで熱々の鉄板で炒めたもので、ご飯が止まらない美味しさです。また、十和田湖の清流で育つ「ヒメマス（刺身・塩焼き）」、極上黒毛和牛「青森倉石牛」、八戸前沖の脂の乗った鯖や熱々の「せんべい汁」など、北東北ならではの温かい美食が揃っています。"
   },
   {
     "q": "冬期に奥入瀬・十和田湖へ行く際のアクセス方法と服装は？",
@@ -168,7 +168,7 @@ export default function AomoriTowadaOiraseWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay/"
         },
-        "headline": "【12・1月青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣・奥入瀬渓流温泉雪見露天＆倉石牛名宿5選",
+        "headline": "【冬の青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣",
         "description": "冬の青森・奥入瀬渓流と十和田湖は、息を呑むほどの静寂と大自然が創り出す神秘の氷結アート「巨大氷瀑（ひょうばく）」「氷柱」に包まれる白銀の聖地です。馬門岩や銚子大滝が青白く凍りつく圧倒的な造形美、夜の幻想的な氷瀑ライトアップツアー。決して凍らない神秘の不凍湖・十和田湖と十和田神社の荘厳な新春初詣、名物「十和田バラ焼き」や極上の青森倉石牛の美食。名湯・奥入瀬渓流温泉の雪見露天風呂に浸かり、冬の北東北の真髄を味わう厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function AomoriTowadaOiraseWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">十和田湖＆奥入瀬渓流！<br className="hidden sm:inline" /> 白銀の巨大氷瀑ツアーと十和田神社初詣・奥入瀬雪見露天＆倉石牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             大自然が凍りついて創り出す青白き氷の殿堂・奥入瀬渓流。馬門岩や銚子大滝にそびえ立つ大迫力の「巨大氷瀑」、夜の静寂を彩る幻想的な氷瀑ライトアップ。冬でも凍らない神秘の不凍湖・十和田湖と十和田神社の荘厳な新春初詣。名物「十和田バラ焼き」や極上の青森倉石牛に舌鼓を打ち、奥入瀬渓流温泉の雪見露天風呂に浸かる至高の冬の旅へご案内します。
@@ -260,7 +267,7 @@ export default function AomoriTowadaOiraseWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【12・1月青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣・奥入瀬渓流温泉雪見露天＆倉石牛名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay/"} />
+        <ShareButtons title={"【冬の青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣"} url={"https://croud-travel.pages.dev/winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -485,7 +492,7 @@ export default function AomoriTowadaOiraseWinterPage() {
 
             <div className="border border-slate-100 rounded-xl p-5 bg-gradient-to-br from-slate-50 to-sky-50/30 space-y-3">
               <h3 className="font-bold text-slate-900 text-base flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-sky-500" />
-                最高級銘柄「青森倉石牛」</h3>
+                極上銘柄「青森倉石牛」</h3>
               <p className="leading-relaxed text-xs sm:text-sm">
                 北国の澄んだ空気と清冽な水で育まれた黒毛和牛「青森倉石牛」。きめ細かく美しい霜降り肉は、脂の融点が低く、口に運ぶと上品な甘みとともにスッと溶けていきます。冬の贅沢なステーキや陶板焼きでその真価を味わえます。
               </p>
@@ -589,7 +596,7 @@ export default function AomoriTowadaOiraseWinterPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
             <Link 
-              href="/winter-aomori-hachinohe-kabushima-ginsaba-senbeijiru-stay/"
+              href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/"
               className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 transition-colors block"
             >
               <span className="text-xs text-sky-400 block mb-1">八戸・蕪島冬特集</span>
@@ -622,7 +629,17 @@ export default function AomoriTowadaOiraseWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【12・1月青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣・奥入瀬渓流温泉雪見露天＆倉石牛名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay/"} />
+        <ShareButtons title={"【冬の青森】十和田湖＆奥入瀬渓流！白銀の巨大氷瀑・氷柱ネイチャーツアーと十和田神社初詣"} url={"https://croud-travel.pages.dev/winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aomori-towada-lake-oirase-hyobaku-snow-onsen-stay" />
 </div>

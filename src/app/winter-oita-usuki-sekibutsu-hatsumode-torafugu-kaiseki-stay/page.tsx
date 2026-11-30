@@ -6,14 +6,14 @@ import Link from 'next/link';
 import { MapPin, Calendar, ExternalLink, HelpCircle, ChevronRight, ShieldCheck, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵！極上厚切りてっさと名湯宿5選',
+  title: '国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵',
   description: '平安・鎌倉の祈りが息づく国宝「臼杵磨崖仏（臼杵石仏）」での新春初詣と、全国の食通が絶賛する豊後水道の最高峰「臼杵とらふぐ」！本場ならではの厚切りてっさ、白子焼き、ひれ酒と名湯を味わう冬旅厳選5宿。',
   keywords: ['大分県冬旅行', '臼杵・豊後水道・津久見', '冬温泉', '2026', '2027', '雪景色', '冬の味覚', '楽天トラベル', 'ふるさと納税'],
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-oita-usuki-sekibutsu-hatsumode-torafugu-kaiseki-stay/',
   },
   openGraph: {
-    title: '国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵！極上厚切りてっさと名湯宿5選',
+    title: '国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵',
     description: '平安・鎌倉の祈りが息づく国宝「臼杵磨崖仏（臼杵石仏）」での新春初詣と、全国の食通が絶賛する豊後水道の最高峰「臼杵とらふぐ」！本場ならではの厚切りてっさ、白子焼き、ひれ酒と名湯を味わう冬旅厳選5宿。',
     url: 'https://croud-travel.pages.dev/winter-oita-usuki-sekibutsu-hatsumode-torafugu-kaiseki-stay/',
     siteName: '旅宿クラウド',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 export default function WinterFeaturePage() {
-  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "臼杵のふぐが他の地域のふぐと違う理由は何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "最大の特長は「鮮度」と「厚さ」です。一般的な下関などのふぐ刺しは、身を1〜2日寝かせてアミノ酸を引き出し薄く引きますが、臼杵では豊後水道で揚がった活きの良いとらふぐを当日さばき、身のコリコリとした強い弾力を楽しむために通常の2〜3倍の厚みで引きます。さらに、ポン酢に小ネギではなく「カボス」と特産のネギをたっぷりと巻いて食べるのも臼杵独特の贅沢な食文化です。"}}, {"@type": "Question", "name": "臼杵石仏の拝観所要時間と冬の見どころは？", "acceptedAnswer": {"@type": "Answer", "text": "国宝臼杵石仏は4つの群（ホキ石仏第1群・第2群、山王石仏、古園石仏）に分かれており、遊歩道を一周する拝観所要時間は約40分〜1時間です。冬の早朝は観光客も少なく、朝霧や薄雪の中に佇む大日如来像の荘厳な姿を静かに拝観できます。段差や石段があるため歩きやすいスニーカーでの拝観がおすすめです。"}}, {"@type": "Question", "name": "臼杵観光の際に宿泊は臼杵市内と大分・別府のどちらが良いですか？", "acceptedAnswer": {"@type": "Answer", "text": "夜に本格的な臼杵ふぐ会席とひれ酒を心ゆくまで堪能したい方は、臼杵市内の料亭旅館や駅前ホテルへの宿泊が断然おすすめです。翌日に大型温泉リゾートや地獄めぐりも楽しみたい場合は、臼杵から特急で30〜45分の大分市内や別府温泉に宿を取り、夕方に臼杵へ足を伸ばすプランも人気があります。"}}]};
+  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Q. 臼杵のふぐが他の地域のふぐと違う理由は何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "最大の特長は「鮮度」と「厚さ」です。一般的な下関などのふぐ刺しは、身を1〜2日寝かせてアミノ酸を引き出し薄く引きますが、臼杵では豊後水道で揚がった活きの良いとらふぐを当日さばき、身のコリコリとした強い弾力を楽しむために通常の2〜3倍の厚みで引きます。さらに、ポン酢に小ネギではなく「カボス」と特産のネギをたっぷりと巻いて食べるのも臼杵独特の贅沢な食文化です。"}}, {"@type": "Question", "name": "Q. 臼杵石仏の拝観所要時間と冬の見どころは？", "acceptedAnswer": {"@type": "Answer", "text": "国宝臼杵石仏は4つの群（ホキ石仏第1群・第2群、山王石仏、古園石仏）に分かれており、遊歩道を一周する拝観所要時間は約40分〜1時間です。冬の早朝は観光客も少なく、朝霧や薄雪の中に佇む大日如来像の荘厳な姿を静かに拝観できます。段差や石段があるため歩きやすいスニーカーでの拝観がおすすめです。"}}, {"@type": "Question", "name": "Q. 臼杵観光の際に宿泊は臼杵市内と大分・別府のどちらが良いですか？", "acceptedAnswer": {"@type": "Answer", "text": "夜に本格的な臼杵ふぐ会席とひれ酒を心ゆくまで堪能したい方は、臼杵市内の料亭旅館や駅前ホテルへの宿泊が断然おすすめです。翌日に大型温泉リゾートや地獄めぐりも楽しみたい場合は、臼杵から特急で30〜45分の大分市内や別府温泉に宿を取り、夕方に臼杵へ足を伸ばすプランも人気があります。"}}]};
   const breadcrumbJsonLd = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev"}, {"@type": "ListItem", "position": 2, "name": "大分県の観光・温泉宿", "item": "https://croud-travel.pages.dev/prefectures/oita"}, {"@type": "ListItem", "position": 3, "name": "【国宝臼杵石仏の新春初詣と本場臼杵ふぐ】2026-2027年冬の大分・臼杵！極上厚切りてっさと名湯宿5選", "item": "https://croud-travel.pages.dev/winter-oita-usuki-sekibutsu-hatsumode-torafugu-kaiseki-stay/"}]};
 
   return (
@@ -65,8 +65,15 @@ export default function WinterFeaturePage() {
               <span>2026-2027年 冬季限定・厳選名宿特集</span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-balance">「国宝臼杵石仏の新春初詣と本場臼杵ふぐ」2026-2027年冬の大分・臼杵！極上厚切りてっさと名湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-2xl mx-auto text-xs sm:text-sm text-stone-300 leading-relaxed text-pretty">
-              大分県南部、豊後水道に面した歴史ある城下町・臼杵（うすき）。冬の11月から1月、全国から熱烈な食通がこぞってこの町を目指す最大の理由、それが「本場・臼杵ふぐ」です。豊後水道の荒波と早い潮流に揉まれて育った最高級のとらふぐを、熟練の職人が当日締めて豪快に引く厚切りのてっさ（ふぐ刺し）は、通常のふぐ刺しとは別次元の弾力と甘みを誇り、「噛むほどに旨みが爆発する」と称賛されます。さらに町外れの深山には、平安時代後期から鎌倉時代の祈りが岩肌に刻まれた日本彫刻の至宝・国宝「臼杵磨崖仏（臼杵石仏）」が鎮座。雪をまとった古仏群への新春初詣で心を洗われ、白子焼きやひれ酒に酔いしれ、別府や六ヶ迫の名湯で身体を温める至高の冬旅をお届けします。
+              大分県南部、豊後水道に面した歴史ある城下町・臼杵（うすき）。冬の11月から1月、全国から熱烈な食通がこぞってこの町を目指す最大の理由、それが「本場・臼杵ふぐ」です。豊後水道の荒波と早い潮流に揉まれて育った極上のとらふぐを、熟練の職人が当日締めて豪快に引く厚切りのてっさ（ふぐ刺し）は、通常のふぐ刺しとは別次元の弾力と甘みを誇り、「噛むほどに旨みが爆発する」と称賛されます。さらに町外れの深山には、平安時代後期から鎌倉時代の祈りが岩肌に刻まれた日本彫刻の至宝・国宝「臼杵磨崖仏（臼杵石仏）」が鎮座。雪をまとった古仏群への新春初詣で心を洗われ、白子焼きやひれ酒に酔いしれ、別府や六ヶ迫の名湯で身体を温める至高の冬旅をお届けします。
             </p>
             <div className="pt-2 flex flex-wrap items-center justify-center gap-4 text-xs text-stone-400">
               <span className="flex items-center gap-1">
@@ -81,7 +88,7 @@ export default function WinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵！極上厚切りてっさと名湯宿5選"} url={"https://croud-travel.pages.dev/winter-oita-usuki-sekibutsu-hatsumode-torafugu-kaiseki-stay/"} />
+        <ShareButtons title={"国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵"} url={"https://croud-travel.pages.dev/winter-oita-usuki-sekibutsu-hatsumode-torafugu-kaiseki-stay/"} />
       </div>
 
         {/* 魅力・おすすめ理由 */}
@@ -178,7 +185,7 @@ export default function WinterFeaturePage() {
                   </p>
 
                   <ul className="mt-3 space-y-1 text-xs text-stone-600">
-                    <li className="flex items-start gap-1.5"><span className="text-cyan-600 font-bold">✓</span><span>臼杵の歴史とともに歩む明治創業の格式ある料亭旅館</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-600 font-bold">✓</span><span>豊後水道の最高級天然・養殖とらふぐを贅沢に使った本場ふぐフルコース</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-600 font-bold">✓</span><span>数寄屋造りの風情ある客室と丹精込めた坪庭を眺める至福のひととき</span></li>
+                    <li className="flex items-start gap-1.5"><span className="text-cyan-600 font-bold">✓</span><span>臼杵の歴史とともに歩む明治創業の格式ある料亭旅館</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-600 font-bold">✓</span><span>豊後水道の極上天然・養殖とらふぐを贅沢に使った本場ふぐフルコース</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-600 font-bold">✓</span><span>数寄屋造りの風情ある客室と丹精込めた坪庭を眺める至福のひととき</span></li>
                   </ul>
 
 
@@ -549,7 +556,7 @@ export default function WinterFeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵！極上厚切りてっさと名湯宿5選"} url={"https://croud-travel.pages.dev/winter-oita-usuki-sekibutsu-hatsumode-torafugu-kaiseki-stay/"} />
+        <ShareButtons title={"国宝臼杵石仏の新春初詣と本場臼杵ふぐ：2026-2027年冬の大分・臼杵"} url={"https://croud-travel.pages.dev/winter-oita-usuki-sekibutsu-hatsumode-torafugu-kaiseki-stay/"} />
       </div>
       </main>
     </>

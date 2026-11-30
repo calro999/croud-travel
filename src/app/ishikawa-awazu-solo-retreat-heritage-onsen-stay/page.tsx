@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/ishikawa-awazu-solo-retreat-heritage-onsen-stay/" },
-  title: "加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林",
+  title: "加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席",
   description: '養老2年（718年）泰澄大師が開湯した加賀温泉郷最古の名湯・粟津温泉！露天風呂付き客室と創業700年の贅を尽くした加賀料理が評判の「のとや」、世界屈指の歴史を誇る老舗旅館「法師」、アットホームな居心地と良心的な価格の「大くぼ旅館」を楽天API最新データに基づき徹底比較。',
   keywords: '粟津温泉 一人旅 宿,粟津 ホテル 一人 温泉,のとや 粟津,法師 粟津温泉,大くぼ旅館,加賀温泉郷 ひとり旅 おこもり',
   openGraph: {
-    title: "加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林",
+    title: "加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席",
     description: '養老2年（718年）泰澄大師が開湯した加賀温泉郷最古の名湯・粟津温泉！露天風呂付き客室と創業700年の贅を尽くした加賀料理が評判の「のとや」、世界屈指の歴史を誇る老舗旅館「法師」、アットホームな居心地と良心的な価格の「大くぼ旅館」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/ishikawa-awazu-solo-retreat-heritage-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林！北陸名湯厳選3宿',
+    headline: '加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席！北陸名湯厳選3宿',
     description: '養老2年（718年）泰澄大師が開湯した加賀温泉郷最古の名湯・粟津温泉！露天風呂付き客室と創業700年の贅を尽くした加賀料理が評判の「のとや」、世界屈指の歴史を誇る老舗旅館「法師」、アットホームな居心地と良心的な価格の「大くぼ旅館」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             石川・粟津温泉ひとり旅＆加賀最古名湯おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり」自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林！北陸名湯厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林"} url={"https://croud-travel.pages.dev/ishikawa-awazu-solo-retreat-heritage-onsen-stay/"} />
+        <ShareButtons title={"加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席"} url={"https://croud-travel.pages.dev/ishikawa-awazu-solo-retreat-heritage-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -360,7 +367,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -422,9 +429,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林！北陸名湯厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席！北陸名湯厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林！北陸名湯厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席！北陸名湯厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -608,7 +615,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席＆のどぐろ・那谷寺の美林"} url={"https://croud-travel.pages.dev/ishikawa-awazu-solo-retreat-heritage-onsen-stay/"} />
+        <ShareButtons title={"加賀温泉郷・粟津温泉ひとり旅・開湯1300年最古の湯おこもり：自家掘り純度100%源泉・加賀会席"} url={"https://croud-travel.pages.dev/ishikawa-awazu-solo-retreat-heritage-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="ishikawa-awazu-solo-retreat-heritage-onsen-stay" />
 </div>

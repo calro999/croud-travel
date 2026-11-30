@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目鯛姿煮＆伊豆美味会席の宿5選',
+  title: '【冬の熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目',
   description: '11月から12月にかけて澄み切った冬の夜空に大輪の花火が咲き誇る伝統の「熱海海上花火大会」と、都心から新幹線で最速35分の名湯「熱海温泉」。',
   keywords: '熱海温泉 宿泊, 熱海 11月 12月, 熱海後楽園ホテル, 古屋旅館, ホテルニューアカオ, 熱海パールスターホテル, 秀花園湯の花膳, 熱海海上花火大会 冬, インフィニティ露天風呂, 金目鯛姿煮, 熱海 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay/",
   },
   openGraph: {
-    title: '【11・12月熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目鯛姿煮＆伊豆美味会席の宿5選',
+    title: '【冬の熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目',
     description: '11月から12月にかけて澄み切った冬の夜空に大輪の花火が咲き誇る伝統の「熱海海上花火大会」と、都心から新幹線で最速35分の名湯「熱海温泉」。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/1656/1656.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目鯛姿煮＆伊豆美味会席の宿5選",
+        alt: "【冬の熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function AtamiOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay#article",
-        "headline": "【11・12月熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目鯛姿煮＆伊豆美味会席の宿5選",
+        "headline": "【冬の熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目",
         "description": "11月から12月にかけて澄み切った冬の夜空に大輪の花火が咲き誇る伝統の「熱海海上花火大会」と、都心から新幹線で最速35分の名湯「熱海温泉」。すり鉢状の熱海湾に響き渡る花火の轟音を客室や露天風呂から間近に体感できる贅沢なロケーション。相模湾を一望する絶景インフィニティ露天風呂、徳川家康公も愛した名湯、脂の乗った伊豆名物「金目鯛の姿煮」や新鮮な鮑・伊勢海老会席を満喫する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1656/1656.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function AtamiOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "熱海海上花火大会は11月・12月にも開催されますか？冬の花火の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はい、熱海海上花火大会は年間を通じて開催されており、例年11月・12月にも冬期花火大会が複数回開催されます。冬の花火は、夏場に比べて大気中の水蒸気が少なく空気が澄み渡っているため、煙が滞留せず、赤・青・緑・金などの光の発色が年間で最も鮮明に輝くのが最大の特徴です。さらに熱海湾は三方を山に囲まれた「すり鉢状」の天然のスタジアム地形をしているため、海上で打ち上げられる花火の轟音が山に跳ね返り、まるで巨大なコンサートホールのような重低音サラウンドの迫力を体感できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の熱海の気候は？東京と比べて暖かいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "熱海市は相模湾の黒潮の影響を受け、背後に山を背負っているため、冬でも非常に温暖な海洋性気候に恵まれています。東京や横浜と比べても平均気温が2℃〜3℃高く、雪が積もることは極めて稀です。11月の日中は16℃〜18℃前後とポカポカと過ごしやすく、12月でも日中は12℃〜14℃程度まで上がります。ただし、夜間の花火大会観覧や海沿いの露天風呂では海風によって体感温度が下がりますので、風を通さない厚手のコートやストール、マフラーをご準備ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "熱海温泉の泉質と歴史について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "熱海温泉は開湯から約1,500年の歴史を誇り、古くは徳川家康公が関ヶ原の戦いの直前に湯治に訪れ、その効能に感服して江戸城まで温泉を運ばせた「御汲湯（おくみゆ）」の伝統で知られます。主な泉質は「弱アルカリ性高温泉（ナトリウム・カルシウム-塩化物・硫酸塩温泉）」で、豊富な塩分が肌をベールのように包み込むため、入浴後も熱が逃げにくく、湯冷めしにくい抜群の保温効果があります。また肌あたりが柔らかく、美肌効果と疲労回復効果を兼ね備えています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "伊豆・熱海名物『金目鯛の姿煮』の美味しさの秘密は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "伊豆近海（相模湾・駿河湾・伊豆諸島沖）で獲れる「地金目鯛」は、深海で良質な餌を食べて育つため、初冬から真冬にかけて最も上質な脂をたっぷりと蓄えます。熱海の名旅館では、この金目鯛を一尾丸ごと、酒・醤油・味醂・生姜・ざらめなどを合わせた秘伝の濃厚な煮汁で強火で一気に煮上げます。ふっくらとした肉厚の白身に濃厚なタレが絡み合い、皮のゼラチン質の甘みと相まって、ご飯にも地酒にも最高に合う冬の極上料理となります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京から熱海温泉へのアクセス方法は？新幹線での所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "熱海温泉は首都圏からのアクセスが抜群に優れています。東京駅から東海道新幹線「ひかり」で約35分、「こだま」でも約45分でJR熱海駅に直通します。また、特急「踊り子」「サフィール踊り子」を利用すれば乗り換えなしでゆったりと車窓の海景色を楽しめます。お車の場合は、東名高速道路・小田原厚木道路から国道135号線を経由して約1時間30分〜2時間程度でアクセス可能です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay#hotels",
         "itemListElement": [
@@ -301,6 +255,13 @@ export default function AtamiOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月熱海温泉の冬花火と相模湾絶景露天】<br className="hidden sm:inline" />
             澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目鯛姿煮＆伊豆美味会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             都心から新幹線で最速35分。澄み切った初冬の夜空を焦がす熱海海上花火の轟音、相模湾の水平線と溶け合うインフィニティ露天風呂、脂が乗った名物「金目鯛の姿煮」と新鮮な鮑を堪能する極上ステイ。
           </p>
@@ -311,7 +272,7 @@ export default function AtamiOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目鯛姿煮＆伊豆美味会席の宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -750,7 +711,17 @@ export default function AtamiOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目鯛姿煮＆伊豆美味会席の宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay/"} />
+        <ShareButtons title={"【冬の熱海温泉の冬花火と相模湾絶景露天】澄み渡る夜空の初冬海上花火・インフィニティ温泉と極上金目"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-atami-onsen-winter-fireworks-kinmedai-stay" />
 </div>

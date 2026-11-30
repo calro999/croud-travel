@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣・冬の極上味覚「能勢の天然猪鍋（ぼたん鍋）」＆箕面温泉名宿5選',
+  title: '【冬の大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣',
   description: '冬の静寂に包まれる日本の滝百選「箕面大滝」と、境内一面に無数の勝ちダルマが並ぶ勝運の寺「勝尾寺」での新春初詣を巡る11〜1月の大阪・箕面＆北。',
   keywords: '勝尾寺 初詣, 箕面大滝 冬, 箕面温泉 ホテル, 能勢 ぼたん鍋 宿, 伏尾温泉 不死王閣, もみじの天ぷら 箕面, 勝ちダルマ 勝尾寺, 11月 12月 1月 大阪 旅行, 箕面観光ホテル',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay/"
   },
   openGraph: {
-    title: '【11・12・1月大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣・冬の極上味覚「能勢の天然猪鍋（ぼたん鍋）」＆箕面温泉名宿5選',
+    title: '【冬の大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣',
     description: '冬の静寂に包まれる日本の滝百選「箕面大滝」と、境内一面に無数の勝ちダルマが並ぶ勝運の寺「勝尾寺」での新春初詣を巡る11〜1月の大阪・箕面＆北。',
     url: 'https://croud-travel.pages.dev/winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function OsakaMinooWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣・冬の極上味覚「能勢の天然猪鍋（ぼたん鍋）」＆箕面温泉名宿5選",
+        "headline": "【冬の大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣",
         "description": "冬の静寂に包まれる日本の滝百選「箕面大滝」と、境内一面に無数の勝ちダルマが並ぶ勝運の寺「勝尾寺」での新春初詣を巡る11〜1月の大阪・箕面＆北摂・能勢特集。箕面大滝への滝道散策で味わう名物「もみじの天ぷら」や、厳冬期限定の能勢の極上「天然猪鍋（ぼたん鍋）」・池田牛。そして大阪平野の夜景を一望する天空露天風呂や「関西の奥座敷」箕面温泉・伏尾温泉の極上美肌湯に癒やされる厳選宿5選を徹底特集します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29844/29844.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,53 +87,7 @@ export default function OsakaMinooWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "勝運の寺「勝尾寺（かつおじ）」の初詣の見どころと「勝ちダルマ」の奉納作法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大阪府箕面市に鎮座する「勝尾寺（勝王寺）」は、平安時代に清和天皇の病気平癒を祈祷して「王に勝った寺」として勝王寺の号を賜り、後に「勝尾寺」と改めた千三百年余の歴史を誇る勝運祈願の根本道場です。境内には参拝者が願いを込めて奉納した無数の赤い「勝ちダルマ（勝運ダルマ）」が石垣や堂塔に所狭しと並び、圧倒的な景観を作り出しています。初詣では「自分自身の弱さに勝つ」勝運ダルマを授かり、目標を念じながらダルマの右目に墨を入れ、願いが成就した際に左目を入れて寺に奉納する風習があります。正月三が日には国内外から多くの参拝客が訪れ、新年の大願成就を祈願します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の「箕面大滝」と滝道散策の見どころ・名物「もみじの天ぷら」とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日本の滝百選に選定されている「箕面大滝（みのおのおおたき）」は、落差33メートルのダイナミックな名瀑です。冬期は紅葉の喧騒が去り、澄み切った冷気の中で水しぶきを上げる滝の白糸と岩肌が織りなす静寂な絶景を楽しめます。阪急箕面駅から大滝へと続く約2.7km（徒歩約40分）の滝道沿いには、1300年以上の歴史を持つ銘菓「もみじの天ぷら」の実演販売店が並びます。無農薬栽培された食用もみじの葉を1年間塩漬けにし、秘伝の甘い衣をつけて香ばしい菜種油で丁寧に揚げたもみじの天ぷらは、カリッとした香ばしい歯ごたえと上品な甘みが特徴で、冬の散策のお供に最適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "能勢名物「天然猪鍋（ぼたん鍋）」が冬に絶品とされる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大阪の奥座敷・能勢町は豊かな山林に囲まれ、どんぐりや栗など自然の木の実を豊富に食べて育つ天然の猪（イノシシ）の好猟場です。猪肉の旬は脂が最も乗る11月中旬の狩猟解禁から2月にかけての厳冬期。牡丹（ボタン）の花のように美しく皿に盛り付けられた猪肉は、豚肉や牛肉に比べて低カロリー・高タンパクで、コラーゲンやビタミンB群が豊富です。特製の赤味噌・白味噌をブレンドした秘伝出汁で煮込むと、煮込むほどに柔らかく甘みが増し、臭みは一切ありません。熱々の猪鍋は冬の寒さを芯から吹き飛ばしてくれる至高のご馳走です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "北大阪急行延伸（箕面萱野駅開業）による箕面・勝尾寺へのアクセス向上は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "2024年に北大阪急行線（Osaka Metro御堂筋線直通）が千里中央駅から「箕面船場阪大前駅」「箕面萱野（みのおかやの）駅」まで延伸開業したことにより、新大阪駅や梅田駅から箕面エリアへのアクセスが劇的に向上しました。新大阪駅から箕面萱野駅までは直通電車でわずか約19分。箕面萱野駅前からは勝尾寺や箕面大滝方面への直行路線バスが運行されており、公共交通機関を利用した冬の初詣や温泉観光がこれまで以上に快適かつスムーズに行えるようになっています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の箕面・能勢・池田を巡る1泊2日のおすすめ観光モデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】新大阪駅または大阪市内を出発 → 阪急宝塚線池田駅で下車し「カップヌードルミュージアム大阪池田」でオリジナルカップヌードル作り体験 → 池田城跡公園で冬の庭園を鑑賞 → 箕面市へ移動し箕面駅前から滝道を歩いて「箕面大滝」へ（名物もみじの天ぷらを食べ歩き） → 箕面観光ホテルまたは能勢温泉・伏尾温泉にチェックイン → 天空露天風呂で大阪夜景を眺めながら湯浴み、極上バイキングや天然ぼたん鍋を堪能。【2日目】宿を出発し勝運の寺「勝尾寺」へ初詣・勝ちダルマ祈願と境内散策 → 能勢町の里山カフェや道の駅能勢（くりの郷）で特産品のお土産購入 → 帰路へ。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotelsList = [
@@ -286,13 +240,20 @@ export default function OsakaMinooWinterPage() {
               <span>11月・12月・1月冬の関西・北摂旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">大阪・箕面＆能勢・池田<br className="hidden sm:inline" /> 日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣<br className="hidden sm:inline" /> 冬の極上味覚「能勢の天然猪鍋（ぼたん鍋）」＆箕面温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-rose-100 leading-relaxed drop-shadow">
               冬の静寂に水しぶきが輝く箕面大滝と、無数の勝ちダルマが並ぶ勝運祈願の聖地「勝尾寺」での新春初詣。名物もみじの天ぷらをつまみながら滝道を歩き、能勢の極上天然猪鍋や大阪平野の煌めく夜景を一望する美肌温泉で心身を温める冬の大阪旅をお届けします。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣・冬の極上味覚「能勢の天然猪鍋（ぼたん鍋）」＆箕面温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay/"} />
+        <ShareButtons title={"【冬の大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣"} url={"https://croud-travel.pages.dev/winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -352,7 +313,7 @@ export default function OsakaMinooWinterPage() {
             
             <div className="prose prose-slate max-w-none text-slate-700 leading-relaxed space-y-4">
               <p>
-                箕面の滝道を散策しながら絶対に味わいたいのが、箕面名物「もみじの天ぷら」です。その歴史は役行者が箕面山で修行していた約1300年前に始まるとされ、滝に映える紅葉の美しさに感銘を受けて灯明油で揚げて旅人に振る舞ったのが起源と伝わります。専用の自家農園で育てられた食用もみじ（一行寺楓）の葉を1年間塩漬けにし、丁寧に塩抜きした後に小麦粉・砂糖・白胡麻を合わせた秘伝の衣をつけて香ばしい菜種油で一枚ずつ揚げた逸品は、サクサクとした心地よい歯ごたえと上品な甘みがクセになります。
+                箕面の滝道を散策しながらぜひ味わいたいのが、箕面名物「もみじの天ぷら」です。その歴史は役行者が箕面山で修行していた約1300年前に始まるとされ、滝に映える紅葉の美しさに感銘を受けて灯明油で揚げて旅人に振る舞ったのが起源と伝わります。専用の自家農園で育てられた食用もみじ（一行寺楓）の葉を1年間塩漬けにし、丁寧に塩抜きした後に小麦粉・砂糖・白胡麻を合わせた秘伝の衣をつけて香ばしい菜種油で一枚ずつ揚げた逸品は、サクサクとした心地よい歯ごたえと上品な甘みがクセになります。
               </p>
               <p>
                 そして冬の北摂・能勢エリアで主役を張るのが、11月中旬の狩猟解禁とともに登場する「天然猪鍋（ぼたん鍋）」です。能勢の山々でドングリや栗など自然の恵みをたっぷり食べて育った天然猪肉は、豚肉や牛肉よりもヘルシーで上質な脂身の甘みが特徴。大皿に牡丹の花のように美しく盛り付けられた猪肉を、特製のコク深い秘伝味噌仕立ての出汁で地元産の冬根菜とともにじっくり煮込んで味わえば、身体の芯から温まる至高の幸福感が広がります。
@@ -592,7 +553,17 @@ export default function OsakaMinooWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣・冬の極上味覚「能勢の天然猪鍋（ぼたん鍋）」＆箕面温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay/"} />
+        <ShareButtons title={"【冬の大阪】箕面＆能勢・池田！日本の滝百選「箕面大滝」の冬情趣と勝運の寺「勝尾寺」初詣"} url={"https://croud-travel.pages.dev/winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-osaka-minoo-katsuo-ji-daruma-botannabe-stay" />
 </div>

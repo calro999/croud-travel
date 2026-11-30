@@ -72,6 +72,13 @@ export default function OkinawaTravelBudgetPage() {
             OKINAWA BUDGET SIMULATION
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white drop-shadow-md">「沖縄旅行の予算」<br /> 最安旅 vs リゾート贅沢旅の振れ幅がすごい！</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-cyan-50 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
             LCC＋レンタカーなしで極限まで安く抑えるか、海沿いのリゾートホテルで優雅に過ごすか。スタイルによって「0が1つ違う」ほど予算が変わる沖縄旅行。航空券・レンタカー・食費・ホテル代のリアルな金額を全て公開します。
           </p>
@@ -133,7 +140,7 @@ export default function OkinawaTravelBudgetPage() {
           <div className="bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-amber-200 rounded-3xl p-6 shadow-sm relative overflow-hidden">
             <div className="absolute top-0 right-0 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-bl-xl">1人 15万円〜</div>
             <h3 className="text-xl font-bold text-amber-900 mb-2 mt-4">贅沢プラン</h3>
-            <p className="text-sm text-amber-700/80 mb-4">最高級ホテルでおこもりステイ。</p>
+            <p className="text-sm text-amber-700/80 mb-4">極上ホテルでおこもりステイ。</p>
             <ul className="space-y-2 text-sm text-amber-900">
               <li className="flex justify-between border-b border-amber-100 pb-1">
                 <span>✈️ ファーストクラス</span> <span className="font-bold">要確認</span>
@@ -193,7 +200,7 @@ export default function OkinawaTravelBudgetPage() {
       </section>
 
       {/* Recommended Hotels from Rakuten */}
-      {hotels.length > 0 && (
+      ,{hotels.length > 0 && (
         <section className="pt-8">
           <h2 className="text-2xl font-black font-journal-serif text-sky-900 text-center mb-8">沖縄のおすすめホテル・リゾート</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -205,7 +212,7 @@ export default function OkinawaTravelBudgetPage() {
                   ) : (
                     <div className="w-full h-full bg-stone-100 flex items-center justify-center text-stone-400">NO IMAGE</div>
                   )}
-                  {hotel.hotelMinCharge > 0 && (
+                  ,{hotel.hotelMinCharge > 0 && (
                     <div className="absolute bottom-2 right-2 bg-sky-900 text-white text-xs font-bold px-2 py-1 rounded">
                       ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                     </div>
@@ -234,7 +241,7 @@ export default function OkinawaTravelBudgetPage() {
       )}
     
       
-        {/* Enriched Rakuten Travel Hotel Specs */}
+        ,{/* Enriched Rakuten Travel Hotel Specs */}
         <section data-enriched-rakuten-wiki="true" className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200 space-y-8 my-10">
           <div className="space-y-2 border-b border-stone-200 pb-4">
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
@@ -456,6 +463,16 @@ export default function OkinawaTravelBudgetPage() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"沖縄旅行 予算：2泊3日・3泊4日それぞれいくら？航空券・レンタカー・リゾートホテルのリアル費用"} url={"https://croud-travel.pages.dev/okinawa-travel-budget-plan/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="okinawa-travel-budget-plan" />
 </div>

@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉・極上近江牛名宿5選',
-  description: '11月下旬から1月、日本仏教の母山と仰がれる世界遺産「比叡山延暦寺」は、厳かな白銀の雪化粧に包まれます。',
+  title: '【冬の滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉',
+  description: '11月下旬から1月、日本仏教の母山と仰がれる世界遺産「比叡山延暦寺」は、厳かな白銀の雪化粧に包まれます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '比叡山延暦寺 冬 参拝, 根本中堂 不滅の法灯, おごと温泉 近江牛 宿, 琵琶湖 雪景色 温泉, びわこ緑水亭, 湯の宿木もれび, 暖灯館きくのや, 雄山荘, 琵琶湖グランドホテル, 11月 12月 1月 滋賀 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉・極上近江牛名宿5選',
-    description: '11月下旬から1月、日本仏教の母山と仰がれる世界遺産「比叡山延暦寺」は、厳かな白銀の雪化粧に包まれます。',
+    title: '【冬の滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉',
+    description: '11月下旬から1月、日本仏教の母山と仰がれる世界遺産「比叡山延暦寺」は、厳かな白銀の雪化粧に包まれます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/3165/3165.jpg', width: 1200, height: 630, alt: '比叡山延暦寺冬参拝とおごと温泉・近江牛名宿' }]
@@ -38,10 +38,10 @@ export default function ShigaHieizanOgotoPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F3165%2F3165.html",
               story: "琵琶湖西岸の湖畔に佇み、雄大なレイクビューと上質なおもてなしで高い支持を集める名宿「おごと温泉 びわこ緑水亭」。客室の多くに琵琶湖を一望する温泉露天風呂が備えられ、冬の朝霧や雪景色に煙る湖面を眺めながら極上のプライベート温泉を満喫できます。自家源泉から引くアルカリ性単純温泉は肌触りが柔らかく、湯上がりもぽかぽかが持続。夕食には日本最古のブランド和牛「近江牛」の極上会席や、冬の滋賀の恵みを凝縮した旬の懐石料理が並び、贅を尽くした冬の休息を約束してくれます。",
               roomTip: "びわの風・温泉露天風呂付き和洋室。ワイドな窓から冬の朝日に輝く琵琶湖を独占し、バルコニーの専用露天で贅沢な雪見湯浴み。",
-              gourmetTip: "「最高級認証近江牛会席」。きめ細やかな霜降り近江牛のサーロインステーキとすき焼き小鍋、琵琶湖の恵みを取り入れた華やかな膳。",
+              gourmetTip: "「極上認証近江牛会席」。きめ細やかな霜降り近江牛のサーロインステーキとすき焼き小鍋、琵琶湖の恵みを取り入れた華やかな膳。",
               highlights: [
                 "琵琶湖畔の絶景露天風呂付き客室・朝日輝く湖面を眺めながら極上プライベート湯浴み",
-                "最高級認証近江牛サーロインとすき焼き小鍋・滋賀の冬味覚を凝縮した贅沢会席",
+                "極上認証近江牛サーロインとすき焼き小鍋・滋賀の冬味覚を凝縮した贅沢会席",
                 "比叡山坂本ケーブルまで車約15分・京都東ICから車20分の抜群のアクセス"
               ]
             },
@@ -149,7 +149,7 @@ export default function ShigaHieizanOgotoPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉・極上近江牛名宿5選",
+    name: "【冬の滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉",
     description: "11月下旬から1月、日本仏教の母山と仰がれる世界遺産「比叡山延暦寺」は、厳かな白銀の雪化粧に包まれます。標高848メートルの霊峰に佇む総本堂・国宝「根本中堂」では、開山以来1200年間一度も消えることなく灯り続ける「不滅の法灯」が神聖な光を放ち、大改修中の今しか見られない特別な修学空間が旅人を迎えます。比叡山から日本一の長さを誇る坂本ケーブルで下れば、伝教大師最澄が開湯した名湯「おごと温泉」。雄大な冬の琵琶湖を望む雪見露天風呂と、日本三大和牛の筆頭「近江牛」のとろけるすき焼き・しゃぶしゃぶを心ゆくまで堪能する厳選名宿5選を徹底解説します。",
     url: 'https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/',
     breadcrumb: {
@@ -199,7 +199,7 @@ export default function ShigaHieizanOgotoPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉・極上近江牛名宿5選",
+    "headline": "【冬の滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉",
     "description": "11月下旬から1月、日本仏教の母山と仰がれる世界遺産「比叡山延暦寺」は、厳かな白銀の雪化粧に包まれます。標高848メートルの霊峰に佇む総本堂・国宝「根本中堂」では、開山以来1200年間一度も消えることなく灯り続ける「不滅の法灯」が神聖な光を放ち、大改修中の今しか見られない特別な修学空間が旅人を迎えます。比叡山から日本一の長さを誇る坂本ケーブルで下れば、伝教大師最澄が開湯した名湯「おごと温泉」。雄大な冬の琵琶湖を望む雪見露天風呂と、日本三大和牛の筆頭「近江牛」のとろけるすき焼き・しゃぶしゃぶを心ゆくまで堪能する厳選名宿5選を徹底解説します。",
     "url": "https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/",
     "publisher": {
@@ -213,7 +213,7 @@ export default function ShigaHieizanOgotoPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉・極上近江牛名宿5選", "item": "https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉", "item": "https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/" }
     ]
   };
 
@@ -240,6 +240,13 @@ export default function ShigaHieizanOgotoPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">白銀の霊峰に灯る不滅の法灯と湖畔の雪見名湯<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-300 to-yellow-200"> 世界遺産・比叡山延暦寺の静謐な冬参拝＆おごと温泉・極上近江牛の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             日本仏教の母山・比叡山延暦寺。標高848mの白銀の峰に佇む国宝「根本中堂」で、1200年間燃え続ける「不滅の法灯」に祈りを捧げる静謐な冬。山頂から見下ろす雪の琵琶湖の大パノラマ、最澄ゆかりの古湯「おごと温泉」の美肌露天風呂、そして日本三大和牛「近江牛」のとろける美味に癒やされる珠玉の滞在をご案内します。
@@ -259,7 +266,7 @@ export default function ShigaHieizanOgotoPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉・極上近江牛名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉"} url={"https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -635,7 +642,17 @@ export default function ShigaHieizanOgotoPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉・極上近江牛名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀】世界遺産・比叡山延暦寺の静謐な冬参拝＆根本中堂「不滅の法灯」と琵琶湖一望おごと温泉"} url={"https://croud-travel.pages.dev/winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shiga-hieizan-enryakuji-ogoto-onsen-omigyu-stay" />
 </div>

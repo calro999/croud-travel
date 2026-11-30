@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選',
-  description: '冬の三重北勢（鈴鹿・桑名・四日市）は、全国猿田彦神社総本宮・伊勢国一の宮「椿大神社」の清冽な神域で新春のみちびき開運を祈願し。',
+  title: '【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション',
+  description: '冬の三重北勢（鈴鹿・桑名・四日市）は、全国猿田彦神社総本宮・伊勢国一の宮「椿大神社」の清冽な神域で新春のみちびき開運を祈願し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '桑名 ホテル, 鈴鹿 ホテル, 椿大神社 初詣, なばなの里 イルミネーション, 桑名 蛤鍋, ホテル花水木, ガーデンホテルオリーブ, 都ホテル四日市, 11月 12月 1月 三重 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/"
   },
   openGraph: {
-    title: '【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選',
-    description: '冬の三重北勢（鈴鹿・桑名・四日市）は、全国猿田彦神社総本宮・伊勢国一の宮「椿大神社」の清冽な神域で新春のみちびき開運を祈願し。',
+    title: '【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション',
+    description: '冬の三重北勢（鈴鹿・桑名・四日市）は、全国猿田彦神社総本宮・伊勢国一の宮「椿大神社」の清冽な神域で新春のみちびき開運を祈願し。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/106022/106022.jpg' , alt: "【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/106022/106022.jpg' , alt: "【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション"}]
   }
 };
 
@@ -150,7 +150,7 @@ export default function MieSuzukaPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選",
+        "headline": "【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション",
         "description": "冬の三重北勢（鈴鹿・桑名・四日市）は、全国猿田彦神社総本宮・伊勢国一の宮「椿大神社」の清冽な神域で新春のみちびき開運を祈願し、国内最大級のスケールを誇る「なばなの里イルミネーション」の圧倒的な光の回廊に包まれる特別な季節。11月の点灯から1月の新春参拝まで、桑名伝統の熱々天然蛤鍋（はまぐり鍋）や四日市名物とんてき、極上黒毛和牛の贅沢な味わい。湯量豊富な長島温泉や鈴鹿の快適名宿で心身を温める冬の旅。楽天APIから最新取得した信頼の厳選宿5選を徹底特集します。",
         "url": 'https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/',
         "publisher": {
@@ -200,7 +200,7 @@ export default function MieSuzukaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選",
+    "headline": "【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション",
     "description": "冬の三重北勢（鈴鹿・桑名・四日市）は、全国猿田彦神社総本宮・伊勢国一の宮「椿大神社」の清冽な神域で新春のみちびき開運を祈願し、国内最大級のスケールを誇る「なばなの里イルミネーション」の圧倒的な光の回廊に包まれる特別な季節。11月の点灯から1月の新春参拝まで、桑名伝統の熱々天然蛤鍋（はまぐり鍋）や四日市名物とんてき、極上黒毛和牛の贅沢な味わい。湯量豊富な長島温泉や鈴鹿の快適名宿で心身を温める冬の旅。楽天APIから最新取得した信頼の厳選宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/",
     "publisher": {
@@ -214,7 +214,7 @@ export default function MieSuzukaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選", "item": "https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション", "item": "https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/" }
     ]
   };
 
@@ -235,6 +235,13 @@ export default function MieSuzukaPage() {
             11月・12月・1月冬の特選旅｜三重・鈴鹿＆桑名・四日市
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里！<br className="hidden sm:inline" /> 桑名冬蛤鍋と長島温泉に寛ぐ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             名古屋からわずか30〜45分。冬の三重北勢（鈴鹿・桑名・四日市）は、全国猿田彦神社総本宮・椿大神社で新春のみちびき開運を授かり、国内最大級のスケールを誇る「なばなの里イルミネーション」の光の奇跡に酔いしれる至福の季節です。木曽三川の恵みが育んだ桑名の伝統名物・熱々天然蛤鍋（はまぐり鍋）や四日市とんてき、長島温泉の豊富な自家源泉大露天風呂。心身を温める冬の極上旅へご案内します。
           </p>
@@ -246,7 +253,7 @@ export default function MieSuzukaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/"} />
+        <ShareButtons title={"【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション"} url={"https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -556,7 +563,17 @@ export default function MieSuzukaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション！桑名冬蛤鍋と名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/"} />
+        <ShareButtons title={"【冬の三重鈴鹿桑名】伊勢国一の宮・椿大神社新春みちびき初詣＆なばなの里イルミネーション"} url={"https://croud-travel.pages.dev/winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-mie-suzuka-tsubaki-shrine-nabana-kuwana-hamaguri-stay" />
 </div>

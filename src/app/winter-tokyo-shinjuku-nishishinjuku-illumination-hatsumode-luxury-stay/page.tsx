@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景・花園神社初詣を味わう名宿5選',
+  title: '【冬の東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景',
   description: '11月中旬から1月にかけて、新宿・西新宿エリアは世界最大のターミナルを包み込む光の祭典「新宿ミナミルミ」やサザンテラスの幻想的な冬イルミネーション。',
   keywords: '新宿 ホテル, 西新宿 ホテル, 新宿ミナミルミ, 都庁展望室 富士山, 花園神社 初詣, キンプトン新宿東京, 京王プラザホテル, ハイアットリージェンシー東京, ホテルグレイスリー新宿, 11月 12月 1月 東京 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay/"
   },
   openGraph: {
-    title: '【11・12・1月東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景・花園神社初詣を味わう名宿5選',
+    title: '【冬の東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景',
     description: '11月中旬から1月にかけて、新宿・西新宿エリアは世界最大のターミナルを包み込む光の祭典「新宿ミナミルミ」やサザンテラスの幻想的な冬イルミネーション。',
     url: 'https://croud-travel.pages.dev/winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay/',
     siteName: '地域の宿探訪',
@@ -168,7 +168,7 @@ export default function TokyoShinjukuWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay/"
         },
-        "headline": "【11・12・1月東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景・花園神社初詣を味わう名宿5選",
+        "headline": "【冬の東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景",
         "description": "11月中旬から1月にかけて、新宿・西新宿エリアは世界最大のターミナルを包み込む光の祭典「新宿ミナミルミ」やサザンテラスの幻想的な冬イルミネーション、地上202m都庁展望室から望む澄み切った夕暮れ富士山と360度の大パノラマ夜景に包まれます。新春には新宿総鎮守・花園神社での厳かな初詣、新宿御苑の冬木立散策、名店のすき焼きや江戸前鮨の美食。摩天楼の眺望と極上のホスピタリティを誇る西新宿・歌舞伎町の厳選ラグジュアリーホテル5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function TokyoShinjukuWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">新宿＆西新宿・新宿御苑！<br className="hidden sm:inline" /> 新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景・花園神社初詣を味わう名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             世界一の乗降客数を誇る大ターミナルを包み込む光の祭典「新宿ミナミルミ」、サザンテラスの温かな光の回廊、そして地上202m都庁展望室から冬の澄んだ大気越しに望む冠雪の夕暮れ富士山。11月の酉の市から新春初詣まで賑わう花園神社の活気と、老舗名店のすき焼き・江戸前鮨。西新宿の超高層ホテル群が誇る極上パノラマ夜景と贅沢な滞在をお届けします。
@@ -260,7 +267,7 @@ export default function TokyoShinjukuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景・花園神社初詣を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay/"} />
+        <ShareButtons title={"【冬の東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景"} url={"https://croud-travel.pages.dev/winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -615,7 +622,17 @@ export default function TokyoShinjukuWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景・花園神社初詣を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay/"} />
+        <ShareButtons title={"【冬の東京】新宿＆西新宿・新宿御苑！新宿ミナミルミ＆サザンテラス冬イルミと都庁展望室夜景"} url={"https://croud-travel.pages.dev/winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokyo-shinjuku-nishishinjuku-illumination-hatsumode-luxury-stay" />
 </div>

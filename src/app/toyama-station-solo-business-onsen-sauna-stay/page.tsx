@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/toyama-station-solo-business-onsen-sauna-stay/" },
-  title: '富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび！北陸屈指の産業拠点を制する厳選3宿',
+  title: '富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび',
   description: '北陸新幹線「かがやき」で東京から約2時間8分！全館畳敷きで檜風呂・高温サウナ・海鮮いくら朝食の「御宿 野乃富山」、大手町至近で天然温泉大浴場完備の「ドーミーイン富山」、射水ベイエリアで天然温泉大浴場を誇る「スーパーホテル富山・射水」を徹底比較。',
   keywords: '富山 出張 ホテル,富山駅 サウナ ホテル,御宿野乃富山,ドーミーイン富山,スーパーホテル富山射水,富山湾鮨 一人旅',
   openGraph: {
-    title: '富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび！北陸屈指の産業拠点を制する厳選3宿',
+    title: '富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび',
     description: '北陸新幹線「かがやき」で東京から約2時間8分！全館畳敷きで檜風呂・高温サウナ・海鮮いくら朝食の「御宿 野乃富山」、大手町至近で天然温泉大浴場完備の「ドーミーイン富山」、射水ベイエリアで天然温泉大浴場を誇る「スーパーホテル富山・射水」を徹底比較。',
     url: 'https://croud-travel.pages.dev/toyama-station-solo-business-onsen-sauna-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび！北陸屈指の産業拠点を制する厳選3宿',
+    headline: '富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび',
     description: '北陸新幹線「かがやき」で東京から約2時間8分！全館畳敷きで檜風呂・高温サウナ・海鮮いくら朝食の「御宿 野乃富山」、大手町至近で天然温泉大浴場完備の「ドーミーイン富山」、射水ベイエリアで天然温泉大浴場を誇る「スーパーホテル富山・射水」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -74,6 +74,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「富山駅前出張・天然温泉サウナ」立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび！北陸屈指の産業拠点を制する厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.13 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -94,7 +101,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび！北陸屈指の産業拠点を制する厳選3宿"} url={"https://croud-travel.pages.dev/toyama-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび"} url={"https://croud-travel.pages.dev/toyama-station-solo-business-onsen-sauna-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -388,7 +395,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -442,7 +449,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび！北陸屈指の産業拠点を制する厳選3宿"} url={"https://croud-travel.pages.dev/toyama-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"富山駅前出張・天然温泉サウナ：立山連峰ビュー・天然温泉剱の湯・富山湾鮨＆白えび"} url={"https://croud-travel.pages.dev/toyama-station-solo-business-onsen-sauna-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="toyama-station-solo-business-onsen-sauna-stay" />
 </div>

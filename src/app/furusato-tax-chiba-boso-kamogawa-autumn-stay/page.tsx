@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆冬の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド',
+  title: '千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆冬の鯛の浦！伊勢海老・金目鯛と里山棚田',
   description: '10月・11月の千葉・鴨川＆南房総特集！秋晴れの太平洋を一望する絶景オーシャンビュー客室と自家源泉「鴨川温泉 なぎさの湯」、房総秋解禁の活伊勢海老や名物金目鯛の姿煮、大山千枚田の里山秋風情と鴨川シーワールドをふるさと納税トラベルクーポンでお得に楽しむ房総リゾート滞在。',
   keywords: ["千葉", "南房総", "冬の鯛の浦！伊勢海老", "金目鯛と里山棚田", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-chiba-boso-kamogawa-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆冬の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド',
+    title: '千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆冬の鯛の浦！伊勢海老・金目鯛と里山棚田',
     description: '10月・11月の千葉・鴨川＆南房総特集！秋晴れの太平洋を一望する絶景オーシャンビュー客室と自家源泉「鴨川温泉 なぎさの湯」、房総秋解禁の活伊勢海老や名物金目鯛の姿煮、大山千枚田の里山秋風情と鴨川シーワールドをふるさと納税トラベルクーポンでお得に楽しむ房総リゾート滞在。',
     url: 'https://croud-travel.pages.dev/furusato-tax-chiba-boso-kamogawa-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "千葉・鴨川＆南房総の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月上旬〜11月下旬（伊勢海老旬・秋晴れの太平洋ドライブ・棚田の秋景色）（大山千枚田の秋夕景・房総伊勢海老まつり・太平洋サンライズ温泉）が見頃のピークとなります。山々や海岸・温泉街の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、楽天ふるさと納税で対象自治体に寄付を行うと、即時〜翌営業日にはアカウントに楽天トラベルクーポンが付与され、そのまま楽天トラベルでの宿泊予約時に割引としてご利用いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "千葉・鴨川＆南房総へのアクセスや冬旅の注意点はありますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "秋季は朝夕の寒暖差や海風・山風があるため、脱ぎ着しやすい上着や防寒着の準備が推奨されます。また人気スポット周辺は冬の温泉情緒シーズンに混雑が予想されるため、早朝観光や平日のご滞在がおすすめです。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「鴨川館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鴨川館」へは、ＪＲ外房線 安房鴨川駅よりお車にて約５分（送迎あり、要予約）。最寄りの安房鴨川駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「鴨川館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鴨川館」は『2024年大浴場リニューアル&amp;インドアテラス客室誕生！人気の鴨川シーワールドまで徒歩3分。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「鴨川館」と「鴨川シーワールドホテル」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
 
@@ -84,19 +59,23 @@ export default function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      
 
       {/* ヘッダーナビゲーション */}
-      {/* ヒーローセクション */}
+      ,{/* ヒーローセクション */}
       <section className="relative bg-stone-900 text-white py-16 px-4 md:py-24">
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆冬の鯛の浦！伊勢海老・金目鯛と里山棚田｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆冬の鯛の浦！伊勢海老・金目鯛と里山棚田</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-stone-300 max-w-2xl mx-auto leading-relaxed">
             10月・11月の千葉・鴨川＆南房総特集！秋晴れの太平洋を一望する絶景オーシャンビュー客室と自家源泉「鴨川温泉 なぎさの湯」、房総秋解禁の活伊勢海老や名物金目鯛の姿煮、大山千枚田の里山秋風情と鴨川シーワールドをふるさと納税トラベルクーポンでお得に楽しむ房総リゾート滞在。
           </p>
@@ -335,7 +314,7 @@ export default function Page() {
         {/* よくある質問（FAQ） */}
         
 
-        {/* 関連特集リンク */}
+        ,{/* 関連特集リンク */}
         <section className="bg-amber-50/50 p-6 rounded-xl border border-amber-200 space-y-4">
           <h2 className="text-lg font-bold text-stone-900">こちらもチェック！年末駆け込みふるさと納税特集</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm">
@@ -583,6 +562,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"千葉・南房総 鴨川の太平洋オーシャンビュー温泉＆冬の鯛の浦！伊勢海老・金目鯛と里山棚田"} url={"https://croud-travel.pages.dev/furusato-tax-chiba-boso-kamogawa-autumn-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-chiba-boso-kamogawa-autumn-stay" />
 </div>

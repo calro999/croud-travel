@@ -52,7 +52,7 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"花火大会や京都の紅葉・桜シーズンでも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、花火開催日や桜・紅葉のピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
+            "mainEntity": [{"@type": "Question", "name": "すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}}, {"@type": "Question", "name": "トラベルクーポンの有効期限はどれくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}}, {"@type": "Question", "name": "花火大会や京都の紅葉・桜シーズンでも利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、対象ホテルの空室があれば、花火開催日や桜・紅葉のピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
           })
         }}
       />
@@ -72,6 +72,13 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
           古都の最高峰！京都嵐山温泉名門宿特集
         </div>
         <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】冬の京都・温泉旅館と一棟貸切町家ステイ！京都市ふるさと納税宿泊クーポン</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center gap-4 text-xs md:text-sm text-gray-500">
           <time dateTime="">公開</time>
           <span>•</span>
@@ -181,7 +188,7 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
             <div><strong>楽天評価:</strong> <span className="text-amber-600 font-bold text-base">★ 4.69</span> (30件)</div>
             <div><strong>参考価格:</strong> 1名あたり約49,525円〜</div>
           </div>
-          <p className="text-base text-gray-800 leading-relaxed mb-6">マリオットの最高級ブランド「ラグジュアリーコレクション」として嵐山・保津川沿いに誕生した珠玉のリゾートホテル。かつて貴族が別荘を構えた風光明媚な敷地に佇み、全客室の多くに嵐山温泉を湛えた専用露天風呂またはプライベートバルコニーを完備。築100年を超える歴史的建造物を改装したカフェ「茶寮 八翠」では、保津川の絶景を眺めながらシャンパンのフリーフローが楽しめるイブニングレセプションを開催。伝統的な和の美意識とグローバルな最高級サービスが融合した、京都で最も贅沢な時間を約束する名門宿です。</p>
+          <p className="text-base text-gray-800 leading-relaxed mb-6">マリオットの極上ブランド「ラグジュアリーコレクション」として嵐山・保津川沿いに誕生した珠玉のリゾートホテル。かつて貴族が別荘を構えた風光明媚な敷地に佇み、全客室の多くに嵐山温泉を湛えた専用露天風呂またはプライベートバルコニーを完備。築100年を超える歴史的建造物を改装したカフェ「茶寮 八翠」では、保津川の絶景を眺めながらシャンパンのフリーフローが楽しめるイブニングレセプションを開催。伝統的な和の美意識とグローバルな極上サービスが融合した、京都で最も贅沢な時間を約束する名門宿です。</p>
           <div className="hotel-special-wrapper">
             <div className="bg-amber-50 border-l-4 border-amber-600 p-4 rounded-r-xl mb-6 text-sm text-amber-950">
               <strong className="block mb-1 font-bold">宿のこだわり・特徴:</strong>
@@ -337,12 +344,22 @@ export default function FurusatoKyotoOnsenRyokanStayPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"渡月橋と竹林の小径を巡る！京都・嵐山温泉の名門旅館＆客室露天×ふるさと納税極上旅ガイド渡月亭・翠嵐・花伝抄"} url={"https://croud-travel.pages.dev/furusato-tax-kyoto-onsen-ryokan-machiya-stay/"} />
       </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-kyoto-onsen-ryokan-machiya-stay" />
 </div>
       </section>
     
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
+      ,{/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">

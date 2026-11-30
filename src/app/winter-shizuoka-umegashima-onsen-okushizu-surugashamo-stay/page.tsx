@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河軍鶏鍋＆しずおか和牛・本わさび名宿5選',
-  description: '11月中旬から12月の初冬、静岡市街から清流安倍川を北へ約1時間半遡った南アルプス前衛峰の最深部。',
+  title: '【冬の梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河',
+  description: '11月中旬から12月の初冬、静岡市街から清流安倍川を北へ約1時間半遡った南アルプス前衛峰の最深部。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '梅ヶ島温泉 宿泊, オクシズ 温泉 旅館, 駿河軍鶏 鍋 宿, しずおか和牛 ステーキ, とろとろ硫黄泉 美肌湯, 徳川家康 隠し湯, 有東木 本わさび, 11月 12月 静岡旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-umegashima-onsen-okushizu-surugashamo-stay/"
   },
   openGraph: {
-    title: '【11・12月梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河軍鶏鍋＆しずおか和牛・本わさび名宿5選',
-    description: '11月中旬から12月の初冬、静岡市街から清流安倍川を北へ約1時間半遡った南アルプス前衛峰の最深部。',
+    title: '【冬の梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河',
+    description: '11月中旬から12月の初冬、静岡市街から清流安倍川を北へ約1時間半遡った南アルプス前衛峰の最深部。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-umegashima-onsen-okushizu-surugashamo-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -52,7 +52,7 @@ export default function ShizuokaUmegashimaWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河軍鶏鍋＆しずおか和牛・本わさび名宿5選",
+        "headline": "【冬の梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河",
         "description": "11月中旬から12月の初冬、静岡市街から清流安倍川を北へ約1時間半遡った南アルプス前衛峰の最深部、オクシズ（奥静岡）の秘境に位置する梅ヶ島温泉郷（うめがしまおんせんきょう）は、山々が静寂に包まれ、立ち昇る白い湯煙と濃厚な硫黄の香りが旅人を非日常へと誘う極上の秘湯シーズンを迎えます。開湯は約1700年前、武田信玄や徳川家康公も逗留したと伝わる「駿府の隠し湯」。最大の特徴は、pH9.6超の高アルカリ性と濃密な硫黄成分が融合した「超濃厚とろとろ硫黄泉」。まるで美容液にそのまま浸かっているかのようなトロトロの湯ざわりは全国の温泉ファンから絶賛され、冷え切った冬の肌を一瞬で絹のようになめらかに整えます。夕食の膳には、引き締まった肉質と深いコクを誇る幻のブランド地鶏「駿河軍鶏（シャモ）」の熱々鍋や炭火焼き、美しい霜降りの「しずおか和牛」、日本におけるわさび栽培発祥の地・有東木で育まれた清烈な「生本わさび」が並びます。初冬の奥静岡で心ほどける秘境リトリートを約束する厳選5宿をご紹介します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function ShizuokaUmegashimaWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "梅ヶ島温泉の泉質の特徴と「超濃厚とろとろ硫黄泉」と呼ばれる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "梅ヶ島温泉の主泉質は「単純硫黄温泉（低張性・アルカリ性高温泉）」です。泉温は約39〜41℃前後で、pH値は9.6を超える高いアルカリ度を誇ります。アルカリ性の石鹸のようなクレンジング作用と、硫黄成分による血行促進・角質軟化作用が絶妙に融合しており、湯船に手を入れた瞬間にトロリとした強いぬめり（とろみ）を感じます。全国の温泉ツウからも「まるで天然の美容液」「日本屈指の化粧水の湯」と称賛されており、冬の乾燥肌を滑らかにし、湯上がり後も肌にしっとりとした潤いヴェールが残ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の梅ヶ島温泉（オクシズ）の気候と道路状況、スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "梅ヶ島温泉は標高約800m〜1000mの南アルプス山麓に位置するため、静岡市内であっても11月下旬以降は朝晩の気温が0℃前後にまで冷え込みます。静岡市街から梅ヶ島温泉へ通じる県道29号線（梅ヶ島街道）は、平野部は雪が降らないものの、12月中旬以降の寒波到来時には温泉街周辺や日陰のカーブで路面凍結が発生する可能性があります。12月に車やレンタカーで訪れる際は、スタッドレスタイヤ（冬用タイヤ）の装着または滑り止めの携行が推奨されます。なお、梅ヶ島から山梨県側へ抜ける安倍峠林道は冬期通行止めとなります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "梅ヶ島温泉の名物グルメ「駿河軍鶏（シャモ）」や「有東木（うとうぎ）のわさび」の魅力とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「駿河軍鶏」は、静岡県内で専用の飼料と平飼いによる長期肥育で育てられた幻のブランド地鶏です。一般的なブロイラーとは全く異なり、引き締まった赤身の強い弾力と、噛みしめるほどに溢れ出す濃厚な肉汁とコクが特徴。初冬の軍鶏鍋や炭火焼きでいただくと格別の旨味を放ちます。また、梅ヶ島街道沿いの「有東木地区」は日本におけるわさび栽培発祥の地（約400年前の慶長年間）として知られ、徳川家康公に献上された歴史を持ちます。清冽な湧水で育った本わさびは、辛味の中に上品な甘みと爽やかな香りが広がり、肉料理や蕎麦の味を極限まで引き立てます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "徳川家康公と梅ヶ島温泉の歴史的な関わりとは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "梅ヶ島温泉は開湯から約1700年前、古墳時代に発見されたと伝えられる古代の名湯です。戦国時代には武田信玄が甲斐武田領の隠し湯・金山湯として利用し、その後駿府城に入城した徳川家康公も、鷹狩りや金山巡視の折に梅ヶ島の湯を訪れ、その効能の高さから「駿府の隠し湯」として寵愛しました。家康公の側室・お万の方も梅ヶ島の湯で療養した記録が残っており、江戸時代から湯治場として確固たる地位を築いてきました。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "静岡駅からの公共交通機関・車でのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "公共交通機関をご利用の場合、JR東海道新幹線・東海道本線「静岡駅」北口9番バス乗り場から、しずてつジャストラインバス「梅ヶ島温泉行き」に乗車し、乗り換えなし約1時間45分で終点梅ヶ島温泉に到着します。車の場合は、新東名高速道路「新静岡IC」から県道29号線（梅ヶ島街道）を安倍川沿いに北上して約50分（約40km）、または東名高速道路「静岡IC」から約1時間15分です。道中は安倍川の美しい渓谷美を眺めながら快適なドライブが楽しめます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function ShizuokaUmegashimaWinterPage() {
             11月・12月初冬の静岡オクシズ・梅ヶ島温泉＆駿府の隠し湯特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             南アルプス前衛峰の静寂と、開湯1700年を誇るpH9.6超濃厚とろとろ硫黄泉のぬくもり。
             弾力ある幻の駿河軍鶏鍋、しずおか和牛、有東木生わさびの清烈な辛味に酔いしれる初冬の奥静岡へ。
@@ -376,7 +337,7 @@ export default function ShizuokaUmegashimaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河軍鶏鍋＆しずおか和牛・本わさび名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-umegashima-onsen-okushizu-surugashamo-stay/"} />
+        <ShareButtons title={"【冬の梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河"} url={"https://croud-travel.pages.dev/winter-shizuoka-umegashima-onsen-okushizu-surugashamo-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -663,7 +624,17 @@ export default function ShizuokaUmegashimaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河軍鶏鍋＆しずおか和牛・本わさび名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-umegashima-onsen-okushizu-surugashamo-stay/"} />
+        <ShareButtons title={"【冬の梅ヶ島温泉】駿府の隠し湯・南アルプス前衛峰の静寂と開湯1700年超濃厚とろとろ硫黄泉・駿河"} url={"https://croud-travel.pages.dev/winter-shizuoka-umegashima-onsen-okushizu-surugashamo-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-umegashima-onsen-okushizu-surugashamo-stay" />
 </div>

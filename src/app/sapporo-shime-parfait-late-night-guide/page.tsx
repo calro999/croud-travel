@@ -197,7 +197,7 @@ export default function SapporoShimeParfaitLateNightGuidePage() {
     <main className="min-h-screen bg-slate-950 text-slate-100 selection:bg-teal-500 selection:text-slate-950 font-sans pb-24">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「深夜2時まで営業！飲んだ後のシメ文化完全攻略」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"札幌 すすきの夜パフェ＆深夜ラーメンおすすめ店：深夜2時まで営業！飲んだ後のシメ文化完全攻略エリアでは、「ベッセルホテルカンパーナすすきの｜サウナ付大浴場（札幌・すすきの）」（楽天評価★4.59・クチコミ738件、所在地：北海道札幌市中央区南五条西6-16-1）をはじめとする宿を拠点にし、最寄り駅（すすきの）やアクセス条件（すすきの駅より徒歩にて約４分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「サウナ付鉱泉浴大浴場付『ホテルグランワイズ熊谷駅前プレミア』」は1名あたり¥2,475〜）や駐車場条件（立体駐車場(先着順)／８０台１5００円（税込／泊）　平面駐車場(要予約)／２台１５００円(税込／泊)）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「深夜2時まで営業！飲んだ後のシメ文化完全攻略」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 札幌 すすきの夜パフェ＆深夜ラーメンおすすめ店：深夜2時まで営業！飲んだ後のシメ文化完全攻略では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       {/* ヒーローセクション（ナイトティール＆オーロラ調） */}
       <section className="relative overflow-hidden bg-gradient-to-b from-teal-950/70 via-slate-900 to-slate-950 pt-16 pb-20 border-b border-teal-500/20">
@@ -207,6 +207,13 @@ export default function SapporoShimeParfaitLateNightGuidePage() {
             <span className="animate-pulse">🍨</span> 北の歓楽街が育んだ唯一無二のナイトカルチャー
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight leading-snug mb-5">「札幌 すすきの夜パフェ＆深夜ラーメンおすすめ店」 <span className="block text-teal-400 mt-2 text-xl sm:text-3xl font-black"> 深夜2時まで営業！飲んだ後のシメ文化完全攻略 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
             「飲んだ後のシメはお酒ではなくパフェ」。札幌で定着したシメパフェ文化は、
             旬の北海道ミルクやフルーツ、カクテルジュレを組み合わせた極上のアートスイーツ体験です。
@@ -439,7 +446,7 @@ export default function SapporoShimeParfaitLateNightGuidePage() {
                           {hotel.address1 && (
                             <span className="text-slate-400">
                               ({hotel.address1}
-                              {hotel.address2 ? ` ${hotel.address2}` : ""})
+                              ,{hotel.address2 ? ` ${hotel.address2}` : ""})
                             </span>
                           )}
                         </div>
@@ -452,7 +459,7 @@ export default function SapporoShimeParfaitLateNightGuidePage() {
                           </p>
                         )}
 
-                        {hotel.access && (
+                        ,{hotel.access && (
                           <p className="text-[11px] text-slate-400">
                             🚶 {hotel.access}
                           </p>

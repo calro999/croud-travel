@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【12・1月群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空・上州牛すき焼きを堪能する名宿5選',
+  title: '【冬の群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空',
   description: '標高1,800mの上信越高原国立公園に位置する「星に一番近い温泉郷」万座温泉。日本一を誇る超高濃度硫黄泉の乳白色にごり湯の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '万座温泉 ホテル, 万座温泉 露天風呂, 万座プリンスホテル, 万座高原ホテル, 万座ホテルジュラク, 日進舘, 万座亭, 雪見温泉 にごり湯, 12月 1月 群馬 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay/"
   },
   openGraph: {
-    title: '【12・1月群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空・上州牛すき焼きを堪能する名宿5選',
+    title: '【冬の群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空',
     description: '標高1,800mの上信越高原国立公園に位置する「星に一番近い温泉郷」万座温泉。日本一を誇る超高濃度硫黄泉の乳白色にごり湯の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay/',
     siteName: '地域の宿探訪',
@@ -168,7 +168,7 @@ export default function GunmaManzaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay/"
         },
-        "headline": "【12・1月群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空・上州牛すき焼きを堪能する名宿5選",
+        "headline": "【冬の群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空",
         "description": "標高1,800mの上信越高原国立公園に位置する「星に一番近い温泉郷」万座温泉。日本一を誇る超高濃度硫黄泉の乳白色にごり湯は、氷点下10度を下回る厳冬の雪景色の中で体の芯から温まる至福の雪見露天風呂へと旅人を誘います。頭上には光害のない満天の冬の銀河、目の前には万座温泉スキー場の極上パウダースノー。冷えた体に染み渡る上州牛すき焼きや嬬恋名物料理。楽天APIから最新取得した万座温泉屈指の温泉名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function GunmaManzaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">万座温泉＆嬬恋！<br className="hidden sm:inline" /> 標高1800m極上白濁にごり湯雪見露天と満天の星空・上州牛すき焼きを堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             日本一の超高濃度硫黄泉を誇る乳白色のにごり湯と、氷点下10度の白銀世界。標高1,800mの上信越高原国立公園に湧く万座温泉は、「星に一番近い温泉郷」として知られる冬の聖地です。冷え切った体をじんわりと芯から温める雪見露天風呂、万座温泉スキー場のさらさらパウダースノー、頭上に降り注ぐ満天の冬銀河。とろける上州牛すき焼きと素朴な高原料理を味わう極上の冬旅をお届けします。
@@ -260,7 +267,7 @@ export default function GunmaManzaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【12・1月群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空・上州牛すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空"} url={"https://croud-travel.pages.dev/winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -618,7 +625,17 @@ export default function GunmaManzaWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【12・1月群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空・上州牛すき焼きを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay/"} />
+        <ShareButtons title={"【冬の群馬】万座温泉＆嬬恋！標高1800m極上白濁にごり湯雪見露天と満天の星空"} url={"https://croud-travel.pages.dev/winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-manza-onsen-snow-milky-sulfur-starry-joshugyu-stay" />
 </div>

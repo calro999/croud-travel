@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋＆太平洋パノラマ犬吠埼温泉宿5選',
-  description: '11月から1月、千葉県銚子・犬吠埼は、本州の平地で最も早く昇る神々しい初日の出と。',
+  title: '【冬の千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋',
+  description: '11月から1月、千葉県銚子・犬吠埼は、本州の平地で最も早く昇る神々しい初日の出と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '犬吠埼 初日の出, 銚子つりきんめ, 犬吠埼ホテル, 犬吠埼観光ホテル, 別邸 海と森, 銚子プラザホテル, 亀の井ホテル九十九里, 九十九里 焼きはまぐり, 犬吠埼温泉, 11月 12月 1月 千葉旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-chiba-choshi-inubosaki-sunrise-kinmedai-hamaguri-stay/"
   },
   openGraph: {
-    title: '【11・12・1月千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋＆太平洋パノラマ犬吠埼温泉宿5選',
-    description: '11月から1月、千葉県銚子・犬吠埼は、本州の平地で最も早く昇る神々しい初日の出と。',
+    title: '【冬の千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋',
+    description: '11月から1月、千葉県銚子・犬吠埼は、本州の平地で最も早く昇る神々しい初日の出と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-chiba-choshi-inubosaki-sunrise-kinmedai-hamaguri-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -109,7 +109,7 @@ export default function ChibaChoshiInubosakiWinterPage() {
         name: "ブランド魚「銚子つりきんめ（金目鯛）」とは？他の金目鯛と何が違うのですか？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "「銚子つりきんめ」は、銚子沖の親潮と黒潮がぶつかる水深約200〜800mの深海で、一本釣り（立縄漁）によって一尾一尾丁寧に釣り上げられる最高級のブランド金目鯛です。網で一網打尽にする漁と異なり、魚体に傷がつかずウロコや身が美しく保たれます。また銚子沖はプランクトンが極めて豊富なため、金目鯛の脂乗りが一般的なものより格段に高く、11月から1月の冬場はまさに脂の乗りのピークを迎えます。身はふっくらと柔らかく、甘辛い煮付けやしゃぶしゃぶ、炙り刺身で食べると上品な脂がジュワッと口いっぱいに広がります。"
+          text: "「銚子つりきんめ」は、銚子沖の親潮と黒潮がぶつかる水深約200〜800mの深海で、一本釣り（立縄漁）によって一尾一尾丁寧に釣り上げられる極上のブランド金目鯛です。網で一網打尽にする漁と異なり、魚体に傷がつかずウロコや身が美しく保たれます。また銚子沖はプランクトンが極めて豊富なため、金目鯛の脂乗りが一般的なものより格段に高く、11月から1月の冬場はまさに脂の乗りのピークを迎えます。身はふっくらと柔らかく、甘辛い煮付けやしゃぶしゃぶ、炙り刺身で食べると上品な脂がジュワッと口いっぱいに広がります。"
         }
       },
       {
@@ -244,7 +244,7 @@ export default function ChibaChoshiInubosakiWinterPage() {
   },
   {
     "q": "ブランド魚「銚子つりきんめ（金目鯛）」とは？他の金目鯛と何が違うのですか？",
-    "a": "「銚子つりきんめ」は、銚子沖の親潮と黒潮がぶつかる水深約200〜800mの深海で、一本釣り（立縄漁）によって一尾一尾丁寧に釣り上げられる最高級のブランド金目鯛です。網で一網打尽にする漁と異なり、魚体に傷がつかずウロコや身が美しく保たれます。また銚子沖はプランクトンが極めて豊富なため、金目鯛の脂乗りが一般的なものより格段に高く、11月から1月の冬場はまさに脂の乗りのピークを迎えます。身はふっくらと柔らかく、甘辛い煮付けやしゃぶしゃぶ、炙り刺身で食べると上品な脂がジュワッと口いっぱいに広がります。"
+    "a": "「銚子つりきんめ」は、銚子沖の親潮と黒潮がぶつかる水深約200〜800mの深海で、一本釣り（立縄漁）によって一尾一尾丁寧に釣り上げられる極上のブランド金目鯛です。網で一網打尽にする漁と異なり、魚体に傷がつかずウロコや身が美しく保たれます。また銚子沖はプランクトンが極めて豊富なため、金目鯛の脂乗りが一般的なものより格段に高く、11月から1月の冬場はまさに脂の乗りのピークを迎えます。身はふっくらと柔らかく、甘辛い煮付けやしゃぶしゃぶ、炙り刺身で食べると上品な脂がジュワッと口いっぱいに広がります。"
   },
   {
     "q": "九十九里名物の「焼きはまぐり」や冬の海鮮グルメの特徴は？",
@@ -284,6 +284,13 @@ export default function ChibaChoshiInubosakiWinterPage() {
             11月・12月・1月 冬の房総・本州一早い初日の出＆銚子つりきんめ特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月千葉」本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋＆太平洋パノラマ犬吠埼温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             本州の平地で最も早く太陽が昇る元旦の聖地「犬吠埼」。太平洋の水平線から昇る真紅の初日の出と、白亜の登録有形文化財・犬吠埼灯台。一本釣りで水揚げされる冬のブランド魚「銚子つりきんめ」のふっくら照り煮、九十九里の天然地蛤の網焼き。化石海水を含む犬吠埼温泉の絶景露天風呂で温まる冬旅をお届けします。
           </p>
@@ -295,7 +302,7 @@ export default function ChibaChoshiInubosakiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋＆太平洋パノラマ犬吠埼温泉宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-choshi-inubosaki-sunrise-kinmedai-hamaguri-stay/"} />
+        <ShareButtons title={"【冬の千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋"} url={"https://croud-travel.pages.dev/winter-chiba-choshi-inubosaki-sunrise-kinmedai-hamaguri-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -632,7 +639,7 @@ export default function ChibaChoshiInubosakiWinterPage() {
               <p className="font-bold text-stone-800">冬の熱海海上花火大会と金目鯛会席・相模湾を望む絶景温泉宿</p>
             </Link>
             <Link 
-              href="/winter-tokyo-marunouchi-illumination-luxury-stay/" 
+              href="/winter-tokyo-marunouchi-illumination-tokyo-station-hatsumode-stay/" 
               className="bg-white p-4 rounded-xl shadow-2xs hover:shadow-xs transition border border-stone-200/60 block space-y-1"
             >
               <span className="text-orange-700 font-bold block text-[10px]">東京・丸の内</span>
@@ -640,7 +647,17 @@ export default function ChibaChoshiInubosakiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋＆太平洋パノラマ犬吠埼温泉宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-choshi-inubosaki-sunrise-kinmedai-hamaguri-stay/"} />
+        <ShareButtons title={"【冬の千葉】本州一早い初日の出「犬吠埼」と冬の極上「銚子つりきんめ」・九十九里焼きはまぐり鍋"} url={"https://croud-travel.pages.dev/winter-chiba-choshi-inubosaki-sunrise-kinmedai-hamaguri-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-chiba-choshi-inubosaki-sunrise-kinmedai-hamaguri-stay" />
 </div>

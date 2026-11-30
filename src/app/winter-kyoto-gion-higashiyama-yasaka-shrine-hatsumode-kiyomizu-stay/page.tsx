@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選',
-  description: '冬の京都・東山は、観光の喧騒が落ち着き古都本来の静寂と雅な旅情が広がる特別な季節。大晦日の「をけら詣り」から新春の活気に包まれる八坂神社。',
+  title: '【冬の京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選',
+  description: '冬の京都・東山は、観光の喧騒が落ち着き古都本来の静寂と雅な旅情が広がる特別な季節。大晦日の「をけら詣り」から新春の活気に包まれる八坂神社。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '京都 祇園 ホテル, 清水寺 ホテル, 八坂神社 初詣, 東山 旅館, ウェスティン都ホテル京都, セレスティン京都祇園, ハイアットリージェンシー京都, 京都グランベルホテル, ノーガホテル清水京都, 11月 12月 1月 京都 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選',
-    description: '冬の京都・東山は、観光の喧騒が落ち着き古都本来の静寂と雅な旅情が広がる特別な季節。大晦日の「をけら詣り」から新春の活気に包まれる八坂神社。',
+    title: '【冬の京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選',
+    description: '冬の京都・東山は、観光の喧騒が落ち着き古都本来の静寂と雅な旅情が広がる特別な季節。大晦日の「をけら詣り」から新春の活気に包まれる八坂神社。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -145,7 +145,7 @@ export default function KyotoGionHigashiyamaWinterPage() {
     "a": "世界遺産・清水寺は、冬になると「清水の舞台（本堂）」を囲む錦雲渓（きんうんけい）の木々が葉を落とし、雪が降ると白銀の木々と舞台の懸造り（かけづくり）の木組みのコントラストが息を呑む絶景となります。舞台からは雪化粧した京都盆地と子安塔が一望できます。雪景色の清水寺を鑑賞するなら、午前6時の開門直後がベストです。まだ誰も踏み固めていない純白の雪と、朝日に照らされる朱塗りの仁王門や三重塔の美しさは冬の京都ならではの感動です。"
   },
   {
-    "q": "冬の京都東山で絶対に味わいたい名物グルメと老舗料理は？",
+    "q": "冬の京都東山でぜひ味わいたい名物グルメと老舗料理は？",
     "a": "冬の京都で必食なのが、南禅寺周辺や祇園で味わう「湯豆腐」です。利尻昆布の出汁で温められた滑らかな豆腐に特製醤油たれと薬味を添えていただく素朴かつ奥深い味は、冷えた体を芯から温めてくれます。また、お正月前後に味わえる「白味噌仕立ての京雑煮（丸餅と頭芋、金時人参入り）」や、京都の冬の伝統漬物「千枚漬け」「すぐき」、聖護院大根や海老芋を使った冬の京懐石・おばんざいも外せない逸品です。"
   },
   {
@@ -168,7 +168,7 @@ export default function KyotoGionHigashiyamaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay/"
         },
-        "headline": "【11・12・1月京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選",
+        "headline": "【冬の京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選",
         "description": "冬の京都・東山は、観光の喧騒が落ち着き古都本来の静寂と雅な旅情が広がる特別な季節。大晦日の「をけら詣り」から新春の活気に包まれる八坂神社、雪化粧をまとう清水寺の舞台、格子戸が連なる祇園白川の石畳。冷えた体を芯から温める老舗の熱々湯豆腐や白味噌雑煮、繊細な冬の京懐石まで。楽天APIから最新取得したホテル ザ セレスティン京都祇園、ウェスティン都ホテル京都など厳選雅宿5選を徹底特集します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function KyotoGionHigashiyamaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">八坂神社新春初詣＆雪の清水寺！<br className="hidden sm:inline" /> 冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             秋の紅葉が過ぎ去り、観光客の波が引いた11月下旬から1月にかけて、京都・東山は本来の静謐さと幽玄な美を取り戻します。大晦日の御神火を灯す八坂神社「をけら詣り」から新春の厳かな初詣、白銀の雪をまとう清水の舞台、格子戸が連なる祇園白川の石畳。冷えた体を芯から温める老舗の湯豆腐や白味噌雑煮とともに、古都の雅に心洗われる大人の冬旅へご案内します。
@@ -260,7 +267,7 @@ export default function KyotoGionHigashiyamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay/"} />
+        <ShareButtons title={"【冬の京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -614,7 +621,17 @@ export default function KyotoGionHigashiyamaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay/"} />
+        <ShareButtons title={"【冬の京都】八坂神社新春初詣＆雪の清水寺！冬の祇園白川の風情と老舗湯豆腐・京懐石の雅宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-gion-higashiyama-yasaka-shrine-hatsumode-kiyomizu-stay" />
 </div>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹＆しまね和牛の宿5選',
+  title: '【冬の玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹',
   description: '全国の八百万の神々が集う11月の出雲「神在月」。奈良時代の風土記に「神の湯」と記された日本最古の美肌温泉・玉造温泉で潤い、11月解禁の山陰松葉がに会席としまね和牛を堪能。玉湯川沿いの初冬風情と出雲大社参拝を叶える厳選名宿5選。',
   keywords: '玉造温泉 宿泊 11月 12月, 出雲大社 神在月 温泉宿, 玉造温泉 松葉がに, 佳翠苑 皆美, 白石家 玉造, 湯之助の宿 長楽園, ホテル玉泉, しまね和牛 美肌の湯',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay/",
   },
   openGraph: {
-    title: '【11・12月玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹＆しまね和牛の宿5選',
+    title: '【冬の玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹',
     description: '全国の八百万の神々が集う11月の出雲「神在月」。奈良時代の風土記に「神の湯」と記された日本最古の美肌温泉・玉造温泉で潤い、11月解禁の山陰松葉がに会席としまね和牛を堪能。玉湯川沿いの初冬風情と出雲大社参拝を叶える厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/7798/7798.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹＆しまね和牛の宿5選",
+        alt: "【冬の玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹",
       }
     ],
   },
@@ -69,7 +69,7 @@ export default function TamatsukuriWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay#article",
-        "headline": "【11・12月玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹＆しまね和牛の宿5選",
+        "headline": "【冬の玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹",
         "description": "全国の八百万の神々が集う11月の出雲「神在月」。奈良時代の風土記に「神の湯」と記された日本最古の美肌温泉・玉造温泉で潤い、11月解禁の山陰松葉がに会席としまね和牛を堪能。玉湯川沿いの初冬風情と出雲大社参拝を叶える厳選名宿5選。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/7798/7798.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -91,54 +91,8 @@ export default function TamatsukuriWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "出雲の『神在月（かみありづき）』とは何ですか？時期はいつ？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "旧暦の10月（現在の11月頃）、日本全国の八百万（やおよろず）の神々が出雲大社に集まり、人々の縁結びや来年の収穫などを話し合う神事が行われます。全国的には神様が出払うため『神無月（かんなづき）』と呼びますが、出雲地方だけは神様をお迎えするため『神在月（かみありづき）』と呼びます。出雲大社では『神迎祭（かみむかえさい）』や『神在祭（かみありさい）』が斎行され、全国から多くの参拝者が訪れる年間最重要のスピリチュアルな季節です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "玉造温泉が『日本最古の美肌温泉』と呼ばれる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "奈良時代初期に編纂された『出雲国風土記』（西暦733年）に、『一たび濯（あら）へば形容端正（かたちきらきら）しく、再び浴すれば万の病ことごとく除（い）ゆ。』と記されており、古代から肌を美しく整える温泉として全国に知られていました。現代の製薬会社や肌科学研究所による科学分析でも、天然の保湿成分である『メタケイ酸』が1リットルあたり約130mg以上（温泉基準値の2倍以上）含まれ、さらに肌の水分量を高める硫酸塩泉と塩化物泉が理想的なバランスで混ざり合っていることが実証されています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "山陰の『松葉がに』の解禁日と旬はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "島根県や鳥取県などの山陰沖で水揚げされるオスのズワイガニは『松葉がに（まつばがに）』と呼ばれ、毎年11月6日に漁が解禁されます。11月から翌年3月までが漁期ですが、特に11月中旬から12月にかけては、出雲大社の神在月参拝と松葉がにの初競り・初冬の味覚が重なり、年間で最も贅沢なグルメシーズンとなります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "出雲大社から玉造温泉へのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "お車の場合は、山陰自動車道（松江玉造IC〜斐川IC経由）または国道9号線を利用して約40〜45分です。公共交通機関をご利用の場合は、JR山陰本線で玉造温泉駅から出雲市駅まで特急で約25分（普通で約40分）、出雲市駅から一畑バスまたは一畑電車に乗り換えて出雲大社まで約25分、合計約1時間〜1時間15分程度でスムーズに移動できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "玉造温泉街の散策見どころや足湯スポットはありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "温泉街の中央を流れる玉湯川沿いには、誰でも無料で利用できる『川辺の足湯』が複数整備されています。また、境内の『願い石』に授与品の『叶い石』を重ねて祈願すると願いが叶うとされる『玉作湯神社（たまつくりゆじんじゃ）』や、良質な美肌源泉をそのままボトルに詰めて持ち帰れる『湯薬師広場（たらい湯）』など、徒歩で巡れる魅力的なパワースポットが凝縮しています。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay#hotels",
         "itemListElement": [
@@ -300,6 +254,13 @@ export default function TamatsukuriWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月玉造温泉の初冬美肌湯と松葉がに】<br className="hidden sm:inline" />
             出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹＆しまね和牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             全国の神々が集う11月の出雲「神在月」。千三百年前に風土記で「神の湯」と讃えられた日本最古の美肌温泉・玉造温泉。11月解禁の山陰松葉がにと極上しまね和牛に舌鼓を打ち、心身の美と良縁を祈る至高の初冬旅。
           </p>
@@ -310,7 +271,7 @@ export default function TamatsukuriWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹＆しまね和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹"} url={"https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -696,7 +657,17 @@ export default function TamatsukuriWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹＆しまね和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の玉造温泉の初冬美肌湯と松葉がに】出雲大社神在月参拝と日本最古の化粧水温泉・山陰松葉蟹"} url={"https://croud-travel.pages.dev/winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shimane-tamatsukuri-onsen-kamiarizuki-matsuba-crab-stay" />
 </div>

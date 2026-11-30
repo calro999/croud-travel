@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/matsuyama-city-solo-business-onsen-sauna-stay/" },
-  title: '松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿',
+  title: '松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ',
   description: '松山空港からリムジンバスで直通！全国サウナー注目の最新極上スパ＆カプセル「サウナ＆スパホテル 喜助の宿 松山駅前店」、大街道すぐで自家源泉天然温泉と名物いよよこ海鮮丼を誇る「ドーミーイン松山」、市街地中心で奥道後天然温泉が引かれた「松山ニューグランドホテル」を徹底比較。',
   keywords: '松山 出張 ホテル,松山 サウナ ホテル,喜助の宿 松山駅前店,ドーミーイン松山,松山ニューグランドホテル,松山 鯛めし 一人旅',
   openGraph: {
-    title: '松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿',
+    title: '松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ',
     description: '松山空港からリムジンバスで直通！全国サウナー注目の最新極上スパ＆カプセル「サウナ＆スパホテル 喜助の宿 松山駅前店」、大街道すぐで自家源泉天然温泉と名物いよよこ海鮮丼を誇る「ドーミーイン松山」、市街地中心で奥道後天然温泉が引かれた「松山ニューグランドホテル」を徹底比較。',
     url: 'https://croud-travel.pages.dev/matsuyama-city-solo-business-onsen-sauna-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿',
+    headline: '松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ',
     description: '松山空港からリムジンバスで直通！全国サウナー注目の最新極上スパ＆カプセル「サウナ＆スパホテル 喜助の宿 松山駅前店」、大街道すぐで自家源泉天然温泉と名物いよよこ海鮮丼を誇る「ドーミーイン松山」、市街地中心で奥道後天然温泉が引かれた「松山ニューグランドホテル」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -48,7 +48,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「サウナ＆スパホテル 喜助の宿 松山駅前店」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「サウナ＆スパホテル 喜助の宿 松山駅前店」へは、ＪＲ 松山駅より徒歩約３分。最寄りの松山（愛媛）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「サウナ＆スパホテル 喜助の宿 松山駅前店」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「サウナ＆スパホテル 喜助の宿 松山駅前店」は『サウナランキング2023で日本１位を受賞した5つのサウナと地下1,700ｍから湧き出た天然。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「サウナ＆スパホテル 喜助の宿 松山駅前店」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「サウナ＆スパホテル 喜助の宿 松山駅前店」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「サウナ＆スパホテル 喜助の宿 松山駅前店」へは、ＪＲ 松山駅より徒歩約３分。最寄りの松山（愛媛）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「サウナ＆スパホテル 喜助の宿 松山駅前店」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「サウナ＆スパホテル 喜助の宿 松山駅前店」は『サウナランキング2023で日本１位を受賞した5つのサウナと地下1,700ｍから湧き出た天然温泉。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「サウナ＆スパホテル 喜助の宿 松山駅前店」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -74,6 +74,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「松山出張・極上サウナ天然温泉」道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.13 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -94,7 +101,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿"} url={"https://croud-travel.pages.dev/matsuyama-city-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ"} url={"https://croud-travel.pages.dev/matsuyama-city-solo-business-onsen-sauna-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -430,9 +437,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -553,7 +560,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ！四国最大の都を極める厳選3宿"} url={"https://croud-travel.pages.dev/matsuyama-city-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"松山出張・極上サウナ天然温泉：道後温泉引き湯・サウナシュラン新名所・大街道グルメ"} url={"https://croud-travel.pages.dev/matsuyama-city-solo-business-onsen-sauna-stay/"} />
       </div>
       </main>
   );

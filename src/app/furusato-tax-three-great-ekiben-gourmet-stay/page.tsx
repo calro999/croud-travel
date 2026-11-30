@@ -6,12 +6,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-ekiben-gourmet-stay/" },
-  title: '日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税厳選ガイド峠の釜めし・いかめし・松阪牛弁当',
+  title: '日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税',
   description: '旅の情緒と地域の美味が詰まった日本三大駅弁の聖地巡り！群馬安中「峠の釜めし」益子焼の器に山の幸とおもてなし磯部温泉ホテル磯部ガーデン、北海道森町「元祖森名物いかめし」秘伝タレ炊き込みとラ・ジェント・ステイ函館駅前、三重松阪「松阪牛駅弁・モー太郎弁当」極上黒毛和牛の贅とホテルAU松阪。',
   keywords: '日本三大駅弁・鉄道美味特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税厳選ガイド峠の釜めし・いかめし・松阪牛弁当',
-    description: '旅の情緒と地域の美味が詰まった日本三大駅弁の聖地巡り！群馬安中「峠の釜めし」益子焼の器に山の幸とおもてなし磯部温泉ホテル磯部ガーデン、北海道森町「元祖森名物いかめし」秘伝タレ炊き込みとラ・ジェント・ステイ函館駅前、三重松阪「松阪牛駅弁・モー太郎弁当」極上黒毛和牛の贅とホテルAU松阪。日本三大駅弁の旅情と美食を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税',
+    description: '旅の情緒と地域の美味が詰まった日本三大駅弁の聖地巡り！群馬安中「峠の釜めし」益子焼の器に山の幸とおもてなし磯部温泉ホテル磯部ガーデン、北海道森町「元祖森名物いかめし」秘伝タレ炊き込みとラ・ジェント・ステイ函館駅前、三重松阪「松阪牛駅弁・モー太郎弁当」極上黒毛和牛の贅とホテルAU松阪。日本三大駅弁の旅…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-ekiben-gourmet-stay/',
     siteName: 'トラベルポータル',
@@ -144,6 +144,13 @@ export default function Page() {
             日本三大駅弁・鉄道美味特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大駅弁＆名物ご当地グルメ・鉄道旅情宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             鉄道の発展とともに駅頭で生まれ、旅人の腹と心を満たし続けてきた「日本三大駅弁」――信越本線横川駅で誕生し益子焼の土釜に鶏肉やうずらの卵・栗・杏子など色とりどりの山の幸を炊き込んだ群馬安中の「峠の釜めし（おぎのや）」、函館本線森駅で生まれ小ぶりな真イカにもち米とうるち米を詰めて甘辛い秘伝タレでじっくり炊き上げた北海道の「いかめし（阿部商店）」、そして紀勢本線松阪駅で鉄道旅の最高峰の贅沢として愛されメロディが鳴る牛型容器でも有名な三重の「松阪牛駅弁・モー太郎弁当（新竹商店）」。駅弁の深い歴史と元祖の味を堪能した後は、名湯温泉やブランド牛ディナーに舌鼓を打つ極上の旅情を楽天ふるさと納税でお楽しみください。
           </p>
@@ -164,14 +171,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税厳選ガイド峠の釜めし・いかめし・松阪牛弁当"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-ekiben-gourmet-stay/"} />
+        <ShareButtons title={"日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-ekiben-gourmet-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」へは、JR磯部駅から徒歩５分／上信越高速道 松井田・妙義IC～R18号で10分／北陸新幹線 安中棒名駅～タクシー25分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」は『只今割引クーポン配布中 富岡製糸場・軽井沢の近く舌切雀伝説のお宿。4つの大浴場、露天付客室。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」と「ラ・ジェント・ステイ函館駅前」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」へは、JR磯部駅から徒歩５分／上信越高速道 松井田・妙義IC～R18号で10分／北陸新幹線 安中棒名駅～タクシー25分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」は『【只今割引クーポン配布中】富岡製糸場・軽井沢の近く舌切雀伝説のお宿。4つの大浴場、露天付客室も充実。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「磯部温泉 舌切雀のお宿 ホテル磯部ガーデン」と「ラ・ジェント・ステイ函館駅前」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -528,11 +535,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税厳選ガイド峠の釜めし・いかめし・松阪牛弁当"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-ekiben-gourmet-stay/"} />
+        <ShareButtons title={"日本三大駅弁＆鉄道旅情・元祖の味と極上ブランド牛・名湯宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-ekiben-gourmet-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -585,6 +592,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-ekiben-gourmet-stay" />
 </div>
   );

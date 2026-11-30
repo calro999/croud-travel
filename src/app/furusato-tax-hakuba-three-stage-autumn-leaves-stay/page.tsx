@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】白馬八方尾根・北アルプス冠雪と山麓冬景色と名湯の「三段冬景色と名湯」＆日本屈指の強アルカリ美肌温泉ステイ｜ふるさと納税で泊まれる名宿ガイド',
+  title: '白馬八方尾根・北アルプス冠雪と山麓冬景色と名湯の「三段冬景色と名湯」＆日本屈指の強アルカリ美肌温',
   description: '10月〜11月限定の奇跡の絶景「白馬の三段冬の温泉情緒（北アルプスの初雪・山腹の冬の温泉情緒・山麓の深緑）」。pH11超の高アルカリ白馬八方温泉と信州サーモン・信州牛をふるさと納税で堪能する秋旅特集。',
   keywords: ["白馬八方尾根", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hakuba-three-stage-autumn-leaves-stay/",
   },
   openGraph: {
-    title: '【12/31締切】白馬八方尾根・北アルプス冠雪と山麓冬景色と名湯の「三段冬景色と名湯」＆日本屈指の強アルカリ美肌温泉ステイ｜ふるさと納税で泊まれる名宿ガイド',
+    title: '白馬八方尾根・北アルプス冠雪と山麓冬景色と名湯の「三段冬景色と名湯」＆日本屈指の強アルカリ美肌温',
     description: '10月〜11月限定の奇跡の絶景「白馬の三段冬の温泉情緒（北アルプスの初雪・山腹の冬の温泉情緒・山麓の深緑）」。pH11超の高アルカリ白馬八方温泉と信州サーモン・信州牛をふるさと納税で堪能する秋旅特集。',
     url: 'https://croud-travel.pages.dev/furusato-tax-hakuba-three-stage-autumn-leaves-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "白馬・八方尾根・栂池高原の冬の温泉と観光時期はいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月中旬〜11月上旬の初雪冠雪×山麓冬の温泉情緒のコントラストと極上美肌泉が見頃となります。標高差がある地域では高所から山麓へと約1ヶ月にわたり美しいグラデーションを楽しめます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ふるさと納税の楽天トラベルクーポンはどのように利用できますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "寄付完了後、最短翌日〜数日以内に楽天トラベルの会員アカウントに宿泊クーポンが付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊代金割引が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "10月〜11月の白馬・八方尾根・栂池高原旅行における服装や持ち物の注意点は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "秋の白馬・八方尾根・栂池高原は日中と朝晩の寒暖差が非常に大きくなります。日中は長袖シャツや軽いジャケットで快適ですが、早朝・夜間や散策時は厚手のフリース、ダウンジャケット、手袋などの防寒着を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "白馬・八方尾根・栂池高原の冬の温泉と観光時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年10月中旬〜11月上旬の初雪冠雪×山麓冬の温泉情緒のコントラストと極上美肌泉が見頃となります。標高の高い山頂付近から徐々に色づきが始まり、山麓の温泉街へと冬の温泉情緒前線が降りてくるため、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "秋の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の白馬・八方尾根・栂池高原は朝晩の冷え込みが厳しくなります。脱ぎ着しやすいフリースや厚手のジャケット、歩きやすいスニーカーやトレッキングシューズの着用をおすすめします。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】白馬八方尾根・北アルプス冠雪と山麓冬景色と名湯の「三段冬景色と名湯」＆日本屈指の強アルカリ美肌温泉ステイ｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">白馬八方尾根・北アルプス冠雪と山麓冬景色と名湯の「三段冬景色と名湯」＆日本屈指の強アルカリ美肌温</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             白銀の北アルプスと黄金の森が織りなす「三段冬の温泉情緒」。強アルカリ美肌湯と信州秋の味覚に癒やされる贅沢時間。
           </p>
@@ -456,14 +438,14 @@ export default function Page() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/nagano-azumino-wasabi-hotaka-art-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/nagano-azumino-wasabi-hotaka-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">長野・安曇野＆穂高温泉：大王わさび農場・蓼川カヤック＆アートライン宿 厳選ガイド</span>
             </a>
@@ -518,7 +500,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -571,6 +553,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-hakuba-three-stage-autumn-leaves-stay" />
 </div>
   );

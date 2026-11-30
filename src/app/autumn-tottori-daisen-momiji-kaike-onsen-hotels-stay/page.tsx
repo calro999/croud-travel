@@ -133,6 +133,13 @@ export default function FeaturePage() {
             秋の山陰絶景特集・伯耆富士大山と海辺の名湯
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月下旬〜11月上旬！鳥取大山の紅葉】<br className="hidden sm:inline" />鍵掛峠の絶景パノラマと皆生温泉オーシャンビュー宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             西日本最大級のブナ原生林が黄金色に染まる名峰「大山」！「鍵掛峠」から見上げる荒々しい南壁と紅葉のコントラストを堪能し、日本海を一望する塩化物泉・皆生温泉の極上宿へ。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "鳥取・大山（だいせん）の紅葉見頃時期やおすすめスポットは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "大山の紅葉は例年10月下旬から11月上旬にかけてピークを迎えます。最も有名な絶景スポットは「鍵掛峠（かぎかけとうげ）」で、険しい南壁の大岩壁を黄金色と橙色のブナ林が埋め尽くす光景は西日本屈指のスケールです。また、大山寺や大神山神社奥宮へと続く日本一長い自然石の石畳参道も紅葉トンネルとして大人気です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "皆生温泉（かいけおんせん）の特徴と大山からのアクセスは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "皆生温泉は日本海・美保湾の海中から湧き出た塩化物泉で、「塩の湯」として保湿・美肌効果に優れています。大山山麓から車で約30〜40分という近距離にあり、昼は大山で紅葉トレッキングやドライブを楽しみ、夕方は日本海の夕日を眺めながら温泉に入る贅沢な旅の黄金ルートが楽しめます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "秋の大山ドライブの注意点や混雑対策は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "大山環状道路（鍵掛峠周辺）は紅葉ピーク時の土日祝日、午前10時〜午後15時頃にかけて非常に混雑し駐車場待ちの渋滞が発生します。午前8時〜9時台の早朝ドライブを計画するか、平日を狙って訪れるのが快適に楽しむ秘訣です。山間部は冷え込むため防寒着もお忘れなく。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 鳥取・大山（だいせん）の紅葉見頃時期やおすすめスポットは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 大山の紅葉は例年10月下旬から11月上旬にかけてピークを迎えます。最も有名な絶景スポットは「鍵掛峠（かぎかけとうげ）」で、険しい南壁の大岩壁を黄金色と橙色のブナ林が埋め尽くす光景は西日本屈指のスケールです。また、大山寺や大神山神社奥宮へと続く日本一長い自然石の石畳参道も紅葉トンネルとして大人気です。"}}, {"@type": "Question", "name": "Q. 皆生温泉（かいけおんせん）の特徴と大山からのアクセスは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 皆生温泉は日本海・美保湾の海中から湧き出た塩化物泉で、「塩の湯」として保湿・美肌効果に優れています。大山山麓から車で約30〜40分という近距離にあり、昼は大山で紅葉トレッキングやドライブを楽しみ、夕方は日本海の夕日を眺めながら温泉に入る贅沢な旅の黄金ルートが楽しめます。"}}, {"@type": "Question", "name": "Q. 秋の大山ドライブの注意点や混雑対策は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 大山環状道路（鍵掛峠周辺）は紅葉ピーク時の土日祝日、午前10時〜午後15時頃にかけて非常に混雑し駐車場待ちの渋滞が発生します。午前8時〜9時台の早朝ドライブを計画するか、平日を狙って訪れるのが快適に楽しむ秘訣です。山間部は冷え込むため防寒着もお忘れなく。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月下旬〜11月上旬！鳥取大山の紅葉】鍵掛峠の絶景パノラマと皆生温泉オーシャンビュー宿5選"} url={"https://croud-travel.pages.dev/autumn-tottori-daisen-momiji-kaike-onsen-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

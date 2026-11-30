@@ -133,6 +133,13 @@ export default function FeaturePage() {
             名湯街歩き特集・外湯巡りと但馬牛
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">「秋の浴衣散歩と七つの外湯！城崎温泉」<br className="hidden sm:inline" />極上但馬牛と老舗・有形文化財の名旅館5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             大谿川沿いの柳並木と太鼓橋。カランコロンと下駄の音を響かせながら巡る「七つの外湯」。秋風が心地よい温泉街で、世界に誇る黒毛和牛の最高峰「但馬牛」に舌鼓を打つ至福の休日。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "城崎温泉「七つの外湯巡り」の入浴方法やパス（ゆめぱ）とは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "城崎温泉の旅館に宿泊すると、チェックインから翌日15:30まで七つの外湯（一の湯、御所の湯、鴻の湯、さとの湯、まんだら湯、柳湯、地蔵湯）に何度でも無料で入れるデジタル外湯券「ゆめぱ（外湯めぐりパス）」が発行されます。浴衣と下駄を履いて手ぶらで湯巡りを楽しめます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "秋（10月・11月）の城崎温泉でのおすすめグルメは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "神戸牛や松阪牛など日本全国のブランド牛の素牛（もとうし）である「但馬牛（たじまぎゅう）」のステーキやすき焼きが絶品です。また、9月から水揚げが解禁される「香住ガニ（紅ズワイガニ）」や、11月6日のズワイガニ（松葉ガニ）漁解禁以降は本場の活カニ料理も楽しめます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "浴衣での温泉街散策のポイントや注意点は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "秋の城崎温泉は川沿いの風が涼しく快適ですが、夜間は冷え込むため旅館で貸し出される羽織やストールを着用するのがおすすめです。外湯にはタオル類が備え付けられていないため、宿泊宿の部屋から外湯用タオルセットを持参しましょう。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 城崎温泉「七つの外湯巡り」の入浴方法やパス（ゆめぱ）とは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 城崎温泉の旅館に宿泊すると、チェックインから翌日15:30まで七つの外湯（一の湯、御所の湯、鴻の湯、さとの湯、まんだら湯、柳湯、地蔵湯）に何度でも無料で入れるデジタル外湯券「ゆめぱ（外湯めぐりパス）」が発行されます。浴衣と下駄を履いて手ぶらで湯巡りを楽しめます。"}}, {"@type": "Question", "name": "Q. 秋（10月・11月）の城崎温泉でのおすすめグルメは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 神戸牛や松阪牛など日本全国のブランド牛の素牛（もとうし）である「但馬牛（たじまぎゅう）」のステーキやすき焼きが絶品です。また、9月から水揚げが解禁される「香住ガニ（紅ズワイガニ）」や、11月6日のズワイガニ（松葉ガニ）漁解禁以降は本場の活カニ料理も楽しめます。"}}, {"@type": "Question", "name": "Q. 浴衣での温泉街散策のポイントや注意点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 秋の城崎温泉は川沿いの風が涼しく快適ですが、夜間は冷え込むため旅館で貸し出される羽織やストールを着用するのがおすすめです。外湯にはタオル類が備え付けられていないため、宿泊宿の部屋から外湯用タオルセットを持参しましょう。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"秋の浴衣散歩と七つの外湯！城崎温泉：極上但馬牛と老舗・有形文化財の名旅館5選"} url={"https://croud-travel.pages.dev/autumn-hyogo-kinosaki-onsen-sotoyu-tajimagyu-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 秋の浴衣散歩と七つの外湯の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

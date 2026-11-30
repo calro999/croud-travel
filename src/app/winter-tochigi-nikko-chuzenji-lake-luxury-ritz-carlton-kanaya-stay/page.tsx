@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木・日光中禅寺湖",
-  description: '標高約1200mの高地に位置し、霊峰・男体山と青く澄み渡る中禅寺湖を望む奥日光。マリオット最高峰「ザ・リッツ・カールトン日光」やクラシックホテルの名門「中禅寺金谷ホテル」など、世界基準のホスピタリティと日光湯元から引湯する乳白色の硫黄泉露天風呂。澄んだ大気のもとで味わう最高ランク「とちぎ和牛」のステーキや本格フレンチディナーを堪能する極上の贅沢リトリート厳選5選。',
+  title: "【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木",
+  description: '標高約1200mの高地に位置し、霊峰・男体山と青く澄み渡る中禅寺湖を望む奥日光。マリオット最高峰「ザ・リッツ・カールトン日光」やクラシックホテルの名門「中禅寺金谷ホテル」など、世界基準のホスピタリティと日光湯元から引湯する乳白色の硫黄泉露天風呂。澄んだ大気のもとで味わう最高ランク「とちぎ和牛」のステーキや本格…',
   keywords: '栃木県, 中禅寺湖, 高級旅館, 客室露天風呂, 記念日旅行, 11月旅行, 12月旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木・日光中禅寺湖",
-    description: '標高約1200mの高地に位置し、霊峰・男体山と青く澄み渡る中禅寺湖を望む奥日光。マリオット最高峰「ザ・リッツ・カールトン日光」やクラシックホテルの名門「中禅寺金谷ホテル」など、世界基準のホスピタリティと日光湯元から引湯する乳白色の硫黄泉露天風呂。澄んだ大気のもとで味わう最高ランク「とちぎ和牛」のステーキや本格フレンチディナーを堪能する極上の贅沢リトリート厳選5選。',
+    title: "【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木",
+    description: '標高約1200mの高地に位置し、霊峰・男体山と青く澄み渡る中禅寺湖を望む奥日光。マリオット最高峰「ザ・リッツ・カールトン日光」やクラシックホテルの名門「中禅寺金谷ホテル」など、世界基準のホスピタリティと日光湯元から引湯する乳白色の硫黄泉露天風呂。澄んだ大気のもとで味わう最高ランク「とちぎ和牛」のステーキや本格…',
     url: 'https://croud-travel.pages.dev/winter-tochigi-nikko-chuzenji-lake-luxury-ritz-carlton-kanaya-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function UltraLuxuryWinterFeaturePage() {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木・日光中禅寺湖！「ザ・リッツ・カールトン日光」＆「中禅寺金谷ホテル」・男体山の初雪と日光湯元白濁硫黄泉・極上とちぎ和牛名宿5選",
+                  "name": "【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木！「ザ・リッツ・カールトン日光」＆「中禅寺金谷ホテル」・男体山の初雪と日光湯元白濁硫黄泉・極上とちぎ和牛名宿5選",
                   "item": "https://croud-travel.pages.dev/winter-tochigi-nikko-chuzenji-lake-luxury-ritz-carlton-kanaya-stay/"
                 }
               ]
@@ -60,32 +60,7 @@ export default function UltraLuxuryWinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "ザ・リッツ・カールトン日光の温泉は天然温泉ですか？泉質は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい、ザ・リッツ・カールトン日光の温泉は、日光湯元温泉から直接引湯している本格的な天然温泉（含硫黄-カルシウム・ナトリウム-硫酸塩・炭酸水素塩温泉）です。空気に触れることで美しい乳白色に変化し、硫黄の香りと肌をなめらかに整える美肌成分を豊富に含んでいます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "11月〜12月の中禅寺湖周辺はいろは坂の渋滞がありますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "10月中旬〜11月上旬の紅葉最盛期はいろは坂で激しい渋滞が発生しますが、11月中旬以降になると紅葉ピークが去るため渋滞は完全に解消し、スムーズにアクセスできます。静かにラグジュアリーステイを楽しみたい方には11月中旬〜12月が最も狙い目です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "初冬の中禅寺湖へ車で行く場合、スタッドレスタイヤは必要ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "標高が高いため、11月中旬以降はいろは坂や中禅寺湖畔で降雪や早朝・夜間の路面凍結が発生することがあります。11月中旬以降にお車で訪れる場合は、安全のためスタッドレスタイヤの装着が必須です。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "ザ・リッツ・カールトン日光の温泉は天然温泉ですか？泉質は？", "acceptedAnswer": {"@type": "Answer", "text": "はい、ザ・リッツ・カールトン日光の温泉は、日光湯元温泉から直接引湯している本格的な天然温泉（含硫黄-カルシウム・ナトリウム-硫酸塩・炭酸水素塩温泉）です。空気に触れることで美しい乳白色に変化し、硫黄の香りと肌をなめらかに整える美肌成分を豊富に含んでいます。"}}, {"@type": "Question", "name": "11月〜12月の中禅寺湖周辺はいろは坂の渋滞がありますか？", "acceptedAnswer": {"@type": "Answer", "text": "10月中旬〜11月上旬の紅葉最盛期はいろは坂で激しい渋滞が発生しますが、11月中旬以降になると紅葉ピークが去るため渋滞は完全に解消し、スムーズにアクセスできます。静かにラグジュアリーステイを楽しみたい方には11月中旬〜12月が最も狙い目です。"}}, {"@type": "Question", "name": "初冬の中禅寺湖へ車で行く場合、スタッドレスタイヤは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "標高が高いため、11月中旬以降はいろは坂や中禅寺湖畔で降雪や早朝・夜間の路面凍結が発生することがあります。11月中旬以降にお車で訪れる場合は、安全のためスタッドレスタイヤの装着が必須です。"}}]
             }
           ])
         }}
@@ -98,7 +73,7 @@ export default function UltraLuxuryWinterFeaturePage() {
           <ChevronRight className="w-3 h-3 text-slate-400" />
           <Link href="/features/" className="hover:text-slate-800 transition">特集一覧</Link>
           <ChevronRight className="w-3 h-3 text-slate-400" />
-          <span className="text-slate-800 font-medium truncate max-w-xs">【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木・日光中禅寺湖！「ザ・リッツ・カールトン日光」＆「中禅寺金谷ホテル」・男体山の初雪と日光湯元白濁硫黄泉・極上とちぎ和牛名宿5選</span>
+          <span className="text-slate-800 font-medium truncate max-w-xs">【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木！「ザ・リッツ・カールトン日光」＆「中禅寺金谷ホテル」・男体山の初雪と日光湯元白濁硫黄泉・極上とちぎ和牛名宿5選</span>
         </div>
       </div>
 
@@ -110,14 +85,21 @@ export default function UltraLuxuryWinterFeaturePage() {
             <Sparkles className="w-3.5 h-3.5" />
             <span>2026-2027年 憧れの高級宿・ラグジュアリー特選</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木・日光中禅寺湖！「ザ・リッツ・カールトン日光」＆「中禅寺金谷ホテル」・男体山の初雪と日光湯元白濁硫黄泉・極上とちぎ和牛名宿5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木！「ザ・リッツ・カールトン日光」＆「中禅寺金谷ホテル」・男体山の初雪と日光湯元白濁硫黄泉・極上とちぎ和牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             標高約1200mの高地に位置し、霊峰・男体山と青く澄み渡る中禅寺湖を望む奥日光。マリオット最高峰「ザ・リッツ・カールトン日光」やクラシックホテルの名門「中禅寺金谷ホテル」など、世界基準のホスピタリティと日光湯元から引湯する乳白色の硫黄泉露天風呂。澄んだ大気のもとで味わう最高ランク「とちぎ和牛」のステーキや本格フレンチディナーを堪能する極上の贅沢リトリート厳選5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木・日光中禅寺湖"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-chuzenji-lake-luxury-ritz-carlton-kanaya-stay/"} />
+        <ShareButtons title={"【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-chuzenji-lake-luxury-ritz-carlton-kanaya-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -571,9 +553,18 @@ export default function UltraLuxuryWinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木・日光中禅寺湖"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-chuzenji-lake-luxury-ritz-carlton-kanaya-stay/"} />
+        <ShareButtons title={"【標高1200mの奥日光・中禅寺湖畔に佇む最高峰リゾート】2026-2027年11-12月初冬の栃木"} url={"https://croud-travel.pages.dev/winter-tochigi-nikko-chuzenji-lake-luxury-ritz-carlton-kanaya-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

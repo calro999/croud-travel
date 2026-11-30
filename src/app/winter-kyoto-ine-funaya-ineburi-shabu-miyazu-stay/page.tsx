@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉＆冬の天橋立雪景色名宿5選',
-  description: '11月から1月、京都府丹後半島・伊根町と宮津市は、日本海に浮かぶ約230軒の「伊根の舟屋群」が静かに雪をまとう水墨画のような絶景と。',
+  title: '【冬の京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉',
+  description: '11月から1月、京都府丹後半島・伊根町と宮津市は、日本海に浮かぶ約230軒の「伊根の舟屋群」が静かに雪をまとう水墨画のような絶景と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '伊根の舟屋 冬, 伊根ブリ, ブリしゃぶ, 天橋立 雪景色, 油屋別館和亭, 玄妙庵, 天橋立ホテル, 油屋本館, 茶六別館, 奥伊根温泉, 宮津温泉, 11月 12月 1月 京都旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉＆冬の天橋立雪景色名宿5選',
-    description: '11月から1月、京都府丹後半島・伊根町と宮津市は、日本海に浮かぶ約230軒の「伊根の舟屋群」が静かに雪をまとう水墨画のような絶景と。',
+    title: '【冬の京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉',
+    description: '11月から1月、京都府丹後半島・伊根町と宮津市は、日本海に浮かぶ約230軒の「伊根の舟屋群」が静かに雪をまとう水墨画のような絶景と。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -133,7 +133,7 @@ export default function KyotoIneFunayaMiyazuWinterPage() {
         name: "冬の丹後・伊根旅行でのアクセス、積雪状況、雪道対策は？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "京都北部・丹後半島は冬の日本海側気候（北陸型気候）に属し、12月中旬から1月下旬にかけて寒波が到来するとまとまった降雪や道路凍結が発生します。車で向かう場合は、京都縦貫自動車道や一般道を含め、スタッドレスタイヤの装着が絶対に必須です。公共交通機関を利用する場合は、京都駅や新大阪駅から特急「はしだて」「こうのとり」で天橋立駅まで約2時間〜2時間20分。天橋立駅からは丹海バス（路線バス）で約1時間で伊根の舟屋へアクセスできます。雪の日は電車とバスを利用すると運転の不安なく安心して冬景色を楽しめます。"
+          text: "京都北部・丹後半島は冬の日本海側気候（北陸型気候）に属し、12月中旬から1月下旬にかけて寒波が到来するとまとまった降雪や道路凍結が発生します。車で向かう場合は、京都縦貫自動車道や一般道を含め、スタッドレスタイヤの装着がぜひ必須です。公共交通機関を利用する場合は、京都駅や新大阪駅から特急「はしだて」「こうのとり」で天橋立駅まで約2時間〜2時間20分。天橋立駅からは丹海バス（路線バス）で約1時間で伊根の舟屋へアクセスできます。雪の日は電車とバスを利用すると運転の不安なく安心して冬景色を楽しめます。"
         }
       }
     ]
@@ -256,7 +256,7 @@ export default function KyotoIneFunayaMiyazuWinterPage() {
   },
   {
     "q": "冬の丹後・伊根旅行でのアクセス、積雪状況、雪道対策は？",
-    "a": "京都北部・丹後半島は冬の日本海側気候（北陸型気候）に属し、12月中旬から1月下旬にかけて寒波が到来するとまとまった降雪や道路凍結が発生します。車で向かう場合は、京都縦貫自動車道や一般道を含め、スタッドレスタイヤの装着が絶対に必須です。公共交通機関を利用する場合は、京都駅や新大阪駅から特急「はしだて」「こうのとり」で天橋立駅まで約2時間〜2時間20分。天橋立駅からは丹海バス（路線バス）で約1時間で伊根の舟屋へアクセスできます。雪の日は電車とバスを利用すると運転の不安なく安心して冬景色を楽しめます。"
+    "a": "京都北部・丹後半島は冬の日本海側気候（北陸型気候）に属し、12月中旬から1月下旬にかけて寒波が到来するとまとまった降雪や道路凍結が発生します。車で向かう場合は、京都縦貫自動車道や一般道を含め、スタッドレスタイヤの装着がぜひ必須です。公共交通機関を利用する場合は、京都駅や新大阪駅から特急「はしだて」「こうのとり」で天橋立駅まで約2時間〜2時間20分。天橋立駅からは丹海バス（路線バス）で約1時間で伊根の舟屋へアクセスできます。雪の日は電車とバスを利用すると運転の不安なく安心して冬景色を楽しめます。"
   }
 ];
 
@@ -284,6 +284,13 @@ export default function KyotoIneFunayaMiyazuWinterPage() {
             11月・12月・1月 冬の海の京都・伊根の舟屋雪景色＆寒ブリしゃぶ特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月京都」雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉＆冬の天橋立雪景色名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             日本海に浮かぶ約230軒の奇跡の集落「伊根の舟屋」。屋根に白雪が積もり、静かな水面に映り込む冬の水墨画の風情。日本海の荒波が育む日本三大寒ブリ「伊根ブリ」の極上霜降りを熱々出汁にくぐらせるブリしゃぶ鍋、白銀の「雪の飛龍観」天橋立。pH8.4とろとろ美肌の奥伊根温泉＆宮津温泉に浸かる至高の冬旅をお届けします。
           </p>
@@ -295,7 +302,7 @@ export default function KyotoIneFunayaMiyazuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉＆冬の天橋立雪景色名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/"} />
+        <ShareButtons title={"【冬の京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉"} url={"https://croud-travel.pages.dev/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -670,7 +677,17 @@ export default function KyotoIneFunayaMiyazuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉＆冬の天橋立雪景色名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/"} />
+        <ShareButtons title={"【冬の京都】雪化粧の伊根湾「伊根の舟屋」と日本三大寒ブリ「伊根ブリしゃぶしゃぶ」・海の京都宮津温泉"} url={"https://croud-travel.pages.dev/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay" />
 </div>

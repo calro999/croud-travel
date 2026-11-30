@@ -61,7 +61,7 @@ export default function MicroTouristHubPage() {
     "key": "nikko_yuba_tochigyu_gourmet",
     "title": "3. 伝統「日光湯波」＆とちぎ和牛（修験道から受け継がれる精進料理と極上霜降り）",
     "timing": "通年（滋味あふれる大豆の風味ととろける和牛）",
-    "desc": "日光の清らかな水で作られる伝統の「日光湯波（ゆば）」。二重に巻き上げたボリュームある湯波の煮物や刺身ゆば。栃木県が誇る最高級黒毛和牛「とちぎ和牛」の陶板焼き。岩魚や山菜など奥日光の豊かな恵み。",
+    "desc": "日光の清らかな水で作られる伝統の「日光湯波（ゆば）」。二重に巻き上げたボリュームある湯波の煮物や刺身ゆば。栃木県が誇る極上黒毛和牛「とちぎ和牛」の陶板焼き。岩魚や山菜など奥日光の豊かな恵み。",
     "spots": "日光湯波専門店、日光物産館、中禅寺湖畔レストラン",
     "access": "中禅寺湖・奥日光エリア。",
     "tip": "京都の「湯葉」が一枚仕立てで繊細なのに対し、日光の「湯波」は二つ折りに巻き上げるため肉厚でジューシーな食感が特徴です。"
@@ -101,6 +101,13 @@ export default function MicroTouristHubPage() {
             OKUNIKKO & YUMOTO ONSEN GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「栃木・奥日光＆湯元温泉」男体山・戦場ヶ原＆乳白色硫黄泉・日光湯波宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-amber-100/90 leading-relaxed">
             標高1,500m、雲の上に広がる静寂の奥座敷「日光湯元温泉」。エメラルドグリーンから乳白色へと色を変える濃厚な硫黄泉。戦場ヶ原の木道トレッキングと、男体山を映す湯ノ湖畔の宿で極上の癒やしを。
           </p>
@@ -182,7 +189,7 @@ export default function MicroTouristHubPage() {
                               {hotel.hotelName}
                             </div>
                           )}
-                          {hotel.hotelMinCharge > 0 && (
+                          ,{hotel.hotelMinCharge > 0 && (
                             <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                               ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                             </span>
@@ -460,6 +467,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"栃木・奥日光＆湯元温泉：男体山・戦場ヶ原＆乳白色硫黄泉・日光湯波宿 厳選ガイド"} url={"https://croud-travel.pages.dev/tochigi-okunikko-yumoto-nature-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="tochigi-okunikko-yumoto-nature-stay" />
 </div>

@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き＆初冬の赤目四十八滝を巡る名宿5選',
+  title: '【冬の初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き',
   description: '11月中旬から12月の初冬、伊勢平野から布引山地へと連なる三重県津市榊原町は、山裾の紅葉が静かに散り敷き、凛とした澄んだ空気が漂う季節を迎えます。',
   keywords: '榊原温泉 宿泊, 枕草子 七栗の湯, 榊原館 ぬる湯, 伊賀牛 すき焼き 宿, 赤目四十八滝 温泉, 赤目温泉 対泉閣, 11月 12月 三重温泉旅行, ぬる湯 温冷交互浴',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-mie-sakakibara-onsen-akame-igagyu-bihada-stay/"
   },
   openGraph: {
-    title: '【11・12月初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き＆初冬の赤目四十八滝を巡る名宿5選',
+    title: '【冬の初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き',
     description: '11月中旬から12月の初冬、伊勢平野から布引山地へと連なる三重県津市榊原町は、山裾の紅葉が静かに散り敷き、凛とした澄んだ空気が漂う季節を迎えます。',
     url: 'https://croud-travel.pages.dev/winter-mie-sakakibara-onsen-akame-igagyu-bihada-stay/',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function MieSakakibaraAkameWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き＆初冬の赤目四十八滝を巡る名宿5選",
+        "headline": "【冬の初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き",
         "description": "11月中旬から12月の初冬、伊勢平野から布引山地へと連なる三重県津市榊原町は、山裾の紅葉が静かに散り敷き、凛とした澄んだ空気が漂う季節を迎えます。平安の才女・清少納言が『枕草子』において「湯は七栗の湯、有馬の湯、玉造の湯」と日本三名泉の筆頭に讃えたのが、ここ榊原温泉（古名：七栗の湯）。かつて伊勢神宮に参拝する皇族や貴族が、身を清める「湯垢離（ゆごり）」の地として栄えた聖なる名湯です。源泉温度約31〜32℃の「生源泉ぬる湯」は、pH9.4〜9.6を誇る無色透明のアルカリ性単純温泉。浸かった瞬間に肌へ吸い付くようなトロトロの湯触りは、まさに天然の美容液そのものです。加温された湯船とぬる湯源泉を交互に浸かる「温冷交互浴」は、初冬の冷えや自律神経を優しく整え、体の芯から極上のリラックスへ誘います。さらに西へ車を走らせれば、国の名勝「赤目四十八滝」の初冬渓谷美と「赤目渓谷竹あかり」の幻想的なライトアップ。夕食には、市場にほとんど出回らない肉の芸術品「伊賀牛」のとろけるすき焼きや陶板焼きが舌鼓を打たせます。心身を極限まで清める初冬の美肌温泉リトリートを叶える厳選5宿をご紹介します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function MieSakakibaraAkameWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "清少納言が『枕草子』で讃えた「七栗の湯」とは榊原温泉のこと？その歴史と由来は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "はい、平安時代の随筆『枕草子』第117段に「湯は七栗の湯、有馬の湯、玉造の湯」と記されており、この「七栗（ななくり）の湯」が現在の三重県津市にある「榊原温泉」のことです。有馬温泉（兵庫）、玉造温泉（島根）と並ぶ「日本三名泉」の筆頭として平安貴族に愛されました。また、古来より伊勢神宮に参拝する前に榊原の温泉に入って身と心を清める「湯垢離（ゆごり）」の神聖な場所として重用されてきた歴史を持ちます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "榊原温泉の泉質の特徴と「ぬる湯・温冷交互浴」の正しい入浴法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "榊原温泉の泉質はアルカリ性単純温泉で、pH値は9.4〜9.6という極めて高いアルカリ度を誇ります。無色透明で、湯の中に手を入れた瞬間にトロリとした美容液をまとったような感触が広がります。源泉温度が約31℃〜32℃と体温よりやや低めの「ぬる湯」であることが最大の特徴。加温された約41℃の湯船に5〜10分浸かって体を十分に温めた後、31℃の生源泉風呂に3〜5分身を浸す「温冷交互浴」を2〜3回繰り返すことで、血管が拡張・収縮して血行が促進され、自律神経が整って深い睡眠と極上の美肌効果が得られます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "市場にほとんど出回らない「幻の伊賀牛」とはどんなお肉？味の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「伊賀牛（いがぎゅう）」は、伊賀盆地の寒暖差の激しい気候と清らかな伏流水で丹精込めて育てられた黒毛和牛です。肉質は非常に柔らかく、脂の融点が低いためくどさがなく、赤身本来の濃厚な旨味と上品な甘みが口いっぱいに広がります。その生産量の約8割が伊賀地域や三重県内で消費されるため、「幻の牛肉」とも称されます。すき焼き、陶板石焼き、しゃぶしゃぶで味わうと、肉の繊維がほろりと解ける至福の美味しさを実感できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の「赤目四十八滝」の散策コースや「竹あかり」ライトアップの開催情報は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "赤目四十八滝は、室生赤目青山国定公園に位置する往復約3〜4時間の清流渓谷遊歩道です。11月下旬の紅葉の余韻から12月の初冬にかけては、観光客が落ち着き、苔むした岩肌や澄んだエメラルドグリーンの滝壺、凛とした滝の音に包まれる静寂の散策が楽しめます。また、秋から冬にかけて夕暮れ時から夜間に開催される「赤目渓谷 幽玄の竹あかり」では、数百本に及ぶ手彫りの竹灯籠が渓谷沿いに灯され、竹林と滝が織りなす幻想的なライトアップ風景を鑑賞できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名古屋や大阪・京都方面から榊原温泉・赤目温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "近鉄特急を利用すると大変スムーズです。榊原温泉へは、近鉄名古屋駅から近鉄特急で「榊原温泉口駅」まで約1時間15分。大阪難波駅からも近鉄特急で約1時間15分、京都駅からは約1時間40分です。榊原温泉口駅からは各宿の無料送迎バスで約10〜15分。赤目四十八滝・赤目温泉へは、近鉄大阪線「赤目口駅」で下車し、三重交通バス「赤目滝」行きで約10分です。車の場合は、伊勢自動車道久居ICより国道165号線経由で約20分（榊原）、名阪国道上野ICより約30分（赤目）です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function MieSakakibaraAkameWinterPage() {
             11月・12月初冬三重特集・枕草子三名泉＆幻の伊賀牛探訪
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             清少納言が称えた日本三名泉「七栗の湯」が誇るpH9.4超のトロトロ美肌生源泉。
             31℃ぬる湯と加温湯の温冷交互浴で整い、幻の最高峰「伊賀牛」と赤目四十八滝の静寂を味わう初冬の旅へ。
@@ -376,7 +337,7 @@ export default function MieSakakibaraAkameWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き＆初冬の赤目四十八滝を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-sakakibara-onsen-akame-igagyu-bihada-stay/"} />
+        <ShareButtons title={"【冬の初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き"} url={"https://croud-travel.pages.dev/winter-mie-sakakibara-onsen-akame-igagyu-bihada-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -688,7 +649,17 @@ export default function MieSakakibaraAkameWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き＆初冬の赤目四十八滝を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-mie-sakakibara-onsen-akame-igagyu-bihada-stay/"} />
+        <ShareButtons title={"【冬の初冬】枕草子三名泉「七栗の湯」の極上美肌ぬる湯・最高峰伊賀牛すき焼き"} url={"https://croud-travel.pages.dev/winter-mie-sakakibara-onsen-akame-igagyu-bihada-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-mie-sakakibara-onsen-akame-igagyu-bihada-stay" />
 </div>

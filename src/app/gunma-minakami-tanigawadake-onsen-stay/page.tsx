@@ -64,7 +64,7 @@ export default function MicroTouristHubPage() {
     "badge": "日本屈指のアウトドアの聖地",
     "title": "3. 利根川源流ラフティング・キャニオニング＆上州牛ステーキ（大自然アクティビティ）",
     "timing": "春〜秋（4〜6月の雪解け激流ラフティング、夏のキャニオニング・SUP・カヌー）",
-    "desc": "日本一の流域面積を誇る利根川の源流部・みなかみは、日本のアウトドア・アドベンチャーツーリズム発祥の地。春の雪解けシーズンには世界クラスの激流を下るラフティング、夏は天然のウォータースライダーを滑り降りるキャニオニングや奥利根湖でのレイクカヌーが大人気。運動した後は、群馬の最高級ブランド「上州牛」や上州麦豚、旬の山菜料理を堪能できます。",
+    "desc": "日本一の流域面積を誇る利根川の源流部・みなかみは、日本のアウトドア・アドベンチャーツーリズム発祥の地。春の雪解けシーズンには世界クラスの激流を下るラフティング、夏は天然のウォータースライダーを滑り降りるキャニオニングや奥利根湖でのレイクカヌーが大人気。運動した後は、群馬の極上ブランド「上州牛」や上州麦豚、旬の山菜料理を堪能できます。",
     "spots": "利根川ラフティング・キャニオニングベース群、奥利根湖（ならまた湖・洞元湖）、月夜野びーどろパーク、道の駅みなかみ水紀行館",
     "access": "水上IC周辺、JR水上駅周辺各所。",
     "tip": "奥利根湖や洞元湖での早朝カヌー・SUP体験は、風がなく鏡のような湖面に山々が映り込み、息をのむ静寂と感動を味わえます。"
@@ -104,6 +104,13 @@ export default function MicroTouristHubPage() {
             MINAKAMI & TANIGAWA GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「群馬・水上温泉郷＆谷川岳」一ノ倉沢大岩壁・宝川温泉巨石大露天＆利根川宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-teal-100/90 leading-relaxed">
             標高1977m、日本百名山の一つにして急峻な岩壁が迫る「谷川岳」。ロープウェイで登る天神平からの雲上パノラマと、日本三大岩場「一ノ倉沢」の圧倒的な絶壁美。利根川の最上流部に点在する「みなかみ十八湯」の中でも、巨石を配した野趣あふれる大露天風呂で世界的に有名な「宝川温泉」。激流ラフティングから静寂の雪見露天まで、五感で自然を体感するみなかみステイへご案内します。
           </p>
@@ -186,7 +193,7 @@ export default function MicroTouristHubPage() {
                                 {hotel.hotelName}
                               </div>
                             )}
-                            {hotel.hotelMinCharge > 0 && (
+                            ,{hotel.hotelMinCharge > 0 && (
                               <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                                 ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                               </span>
@@ -246,6 +253,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"群馬・みなかみ＆谷川岳：一ノ倉沢・宝川温泉大露天＆利根川宿 厳選ガイド"} url={"https://croud-travel.pages.dev/gunma-minakami-tanigawadake-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="gunma-minakami-tanigawadake-onsen-stay" />
 </div>

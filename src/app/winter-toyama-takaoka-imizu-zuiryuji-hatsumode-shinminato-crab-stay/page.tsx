@@ -90,48 +90,7 @@ export default function ToyamaTakaokaImizuWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "加賀前田家ゆかりの国宝「高岡瑞龍寺（ずいりゅうじ）」の新春初詣の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "高岡瑞龍寺は、加賀藩二代当主・前田利長公の菩提を弔うため、三代当主・前田利常公が約20年の歳月をかけて建立した曹洞宗の名刹です。富山県唯一の国宝に指定されており、総門・山門・仏殿・法堂が一直線に並び、周囲を回廊が美しく取り囲む壮麗な「禅宗様伽藍配置」が完璧な形で現存しています。冬の瑞龍寺は、白雪をまとった回廊や屋根の反り、白砂と玉砂利が織りなすモノトーンの美しさが際立ちます。正月三が日には新春初詣客で賑わい、烏瑟沙摩明王（うすさまみょうおう：不浄を清める神）が祀られる法堂で開運厄除けや心身清浄を祈願するのが習わしです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "雨晴海岸（あまはらしかいがん）の冬の奇跡「気嵐（けあらし）」と立山連峰の絶景条件は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "雨晴海岸は、海越しに標高3,000m級の立山連峰を望むことができる世界でも極めて珍しい景勝地です。特に11月〜1月の真冬の晴天の早朝（日の出前後）、海水温に対して放射冷却で放射された冷たい大気（氷点下近く）が流れ込むことで、海面から水蒸気が湯気のように立ち上る「気嵐（けあらし）」が発生します。黄金色の朝日に照らされた気嵐が海面を覆い、その奥に白銀に輝く立山連峰と義経岩のシルエットが浮かび上がる光景は、息を呑むほどの神々しさです。気嵐の発生条件は「前夜が快晴」「放射冷却で氷点下前後に冷え込む」「風が弱い早朝」です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新湊漁港名物の「昼セリ」と「新湊紅ズワイガニ」の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "通常、全国の漁港での競りは未明から早朝に行われますが、新湊漁港では全国的にも極めて珍しい「昼セリ（13時〜）」が行われています。これは、富山湾特有の「あいがめ」と呼ばれる急峻な海底谷が港から至近にあるため、午前中に出漁した船が獲れたてピチピチのカニを午後すぐに水揚げできるためです。床一面に敷き詰められた真っ赤な紅ズワイガニが威勢よく競り落とされる光景は見学デッキから見学可能。セリ落とされたばかりの紅ズワイガニはすぐに大釜で茹で上げられ、隣接するカニ小屋や宿で熱々の甘い蟹肉と濃厚なカニミソを味わえます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の富山湾の味覚「寒ブリ」と「富山湾鮨」の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の富山湾は「天然の生け簀」と呼ばれ、11月下旬から1月にかけて産卵のために北海道から南下してくるブリが能登半島に沿って富山湾に迷い込みます。荒波を乗り越え脂が乗った「富山湾の寒ブリ（ひみ寒ぶり等）」は、身が引き締まりながらもとろけるような脂の甘みが絶品です。刺身はもちろん、出汁にさっとくぐらせる「ブリしゃぶ」や、大根に旨味が染み渡る「ブリ大根」は冬の至福。また、県内の加盟店で提供される「富山湾鮨」は、寒ブリ、紅ズワイガニ、白えびなど富山湾の朝獲れ極上地魚だけで握る特別なセットで、冬の富山を訪れたら必食の美食です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "高岡・射水・雨晴海岸を巡る1泊2日の冬の王道モデルコースを教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】北陸新幹線新高岡駅または高岡駅に到着 → 国宝「高岡瑞龍寺」で新春初詣＆美しい禅宗伽藍見学 → 高岡大仏参拝と金屋町の石畳通りで高岡銅器・錫クラフト散策 → 射水市へ移動し「日本のベニス」内川のノスタルジックな港町散歩 → 新湊漁港で迫力の「昼セリ」見学＆茹でたて紅ズワイガニのランチ → 雨晴温泉（磯はなび等）にチェックイン → 露天風呂から富山湾と立山連峰の夕景を望む → 夕食に「富山湾寒ブリ＆紅ズワイガニ会席」を満喫。【2日目】早朝、雨晴海岸で「気嵐」と白銀の立山連峰の奇跡の日の出絶景を鑑賞 → 朝風呂と朝食 → 道の駅雨晴でお土産購入 → 高岡駅でお土産（ます寿し、白えびせんべい）を購入して帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -286,6 +245,13 @@ export default function ToyamaTakaokaImizuWinterPage() {
               <span>11月・12月・1月冬の越中富山旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">富山・高岡＆射水・新湊・雨晴<br className="hidden sm:inline" /> 国宝「高岡瑞龍寺」新春初詣＆雨晴海岸の気嵐絶景！<br className="hidden sm:inline" /> 新湊紅ズワイガニ・富山湾寒ブリ＆高岡名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-blue-100 leading-relaxed drop-shadow">
               前田利長公の菩提を弔う壮麗な国宝・瑞龍寺の冬景色と新春祈願。富山湾の海面から湯気が立ち上る冬の奇跡「雨晴海岸の気嵐」と冠雪の立山連峰。新湊名物「昼セリ」直送の甘い紅ズワイガニと寒ブリを堪能する、北陸富山の冬の極上紀行。
             </p>
@@ -347,7 +313,7 @@ export default function ToyamaTakaokaImizuWinterPage() {
           {/* Section: Spots to visit */}
           <section className="bg-slate-100 rounded-3xl p-6 md:p-10 space-y-6">
             <h3 className="text-xl md:text-2xl font-bold text-slate-900 flex items-center gap-2"><Compass className="w-6 h-6 text-blue-600" />
-              <span>冬の高岡＆射水・新湊で絶対に巡りたい名所</span></h3>
+              <span>冬の高岡＆射水・新湊でぜひ巡りたい名所</span></h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 space-y-2">
                 <h4 className="font-bold text-slate-900 text-base text-blue-900 flex items-center gap-1.5"><Building className="w-4 h-4 text-blue-600" />
@@ -580,6 +546,16 @@ export default function ToyamaTakaokaImizuWinterPage() {
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12・1月富山】国宝「高岡瑞龍寺」初詣と雨晴海岸の気嵐絶景！新湊紅ズワイガニ＆高岡名宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-takaoka-imizu-zuiryuji-hatsumode-shinminato-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-toyama-takaoka-imizu-zuiryuji-hatsumode-shinminato-crab-stay" />
 </div>

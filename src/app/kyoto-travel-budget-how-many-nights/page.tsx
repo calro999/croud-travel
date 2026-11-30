@@ -63,6 +63,13 @@ export default function KyotoNightsGuide() {
     <div className="max-w-4xl mx-auto px-4 py-10 bg-stone-50">
       <div className="bg-white rounded-3xl p-8 shadow-sm border border-stone-200">
         <h1 className="font-journal-serif text-3xl font-bold text-teal-900 mb-4 text-center">「京都旅行 何泊がベスト？」1泊2日 vs 2泊3日<br/> 費用・満足度・モデルコース徹底比較</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         
         <p className="text-stone-600 text-center mb-10 max-w-2xl mx-auto leading-relaxed">
           「京都旅行、1泊で足りる？それとも2泊すべき？」<br />
@@ -210,10 +217,7 @@ export default function KyotoNightsGuide() {
             </p>
           </div>
         </div>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"京都旅行は1泊2日と2泊3日、どちらが満足度が高い？","acceptedAnswer":{"@type":"Answer","text":"初めての京都旅行なら2泊3日が圧倒的におすすめです。1泊2日だと東山と嵐山の2大エリアを駆け足で回るだけで終わってしまいますが、2泊あれば伏見稲荷の千本鳥居、金閣寺・銀閣寺、錦市場の食べ歩きや夜間ライトアップまでゆったり満喫できます。"}},{"@type":"Question","name":"京都観光で一番効率的な移動手段は何ですか？","acceptedAnswer":{"@type":"Answer","text":"地下鉄を主軸にして、駅から遠い寺社のみ市バスや徒歩を組み合わせるのが鉄則です。市バスだけに頼ると京都駅前や東山通りの慢性的な渋滞に巻き込まれ、1日1〜2ヶ所しか回れなくなるリスクがあります。"}}]}) }}
-        />
+        
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
       </section>
@@ -249,7 +253,7 @@ export default function KyotoNightsGuide() {
           <h3 className="font-bold text-xl mb-3">結論：季節も考慮しよう</h3>
           <p className="text-stone-300 text-sm leading-relaxed">
             桜や紅葉のハイシーズンは、バス待ちや移動だけで時間が削られます。<br/>
-            この時期に行くなら、<strong>絶対に2泊以上を推奨</strong>します。余裕を持った日程で、早朝の空いている時間を活用するのが満足度を上げる最大のコツです！
+            この時期に行くなら、<strong>ぜひ2泊以上を推奨</strong>します。余裕を持った日程で、早朝の空いている時間を活用するのが満足度を上げる最大のコツです！
           </p>
         </div>
       </div>
@@ -477,6 +481,16 @@ export default function KyotoNightsGuide() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較"} url={"https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kyoto-travel-budget-how-many-nights" />
 </div>

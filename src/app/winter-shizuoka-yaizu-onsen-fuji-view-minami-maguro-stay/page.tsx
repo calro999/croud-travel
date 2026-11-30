@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯＆極上鮪尽くしの宿5選',
-  description: '11月から12月にかけて駿河湾に面した水産都市・静岡県焼津市は、一年の中で最も大気が澄み渡り。',
+  title: '【冬の静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯',
+  description: '11月から12月にかけて駿河湾に面した水産都市・静岡県焼津市は、一年の中で最も大気が澄み渡り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '焼津温泉 宿泊, 焼津温泉 11月 12月, 焼津グランドホテル, ホテルアンビア松風閣, 月と鮪石上, 亀の井ホテル焼津, 焼津温泉やいづマリンパレス, 天然南マグロ 宿, 富士山 露天風呂 駿河湾, 焼津 避寒旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/"
   },
   openGraph: {
-    title: '【11・12月静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯＆極上鮪尽くしの宿5選',
-    description: '11月から12月にかけて駿河湾に面した水産都市・静岡県焼津市は、一年の中で最も大気が澄み渡り。',
+    title: '【冬の静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯',
+    description: '11月から12月にかけて駿河湾に面した水産都市・静岡県焼津市は、一年の中で最も大気が澄み渡り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function ShizuokaYaizuWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/"
         },
-        "headline": "【11・12月静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯＆極上鮪尽くしの宿5選",
+        "headline": "【冬の静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯",
         "description": "11月から12月にかけて駿河湾に面した水産都市・静岡県焼津市は、一年の中で最も大気が澄み渡り、紺碧の駿河湾越しに純白の雪を戴く雄大な富士山がくっきりと浮かび上がる絶景のピークを迎えます。日本屈指の遠洋漁業基地である焼津港には、南氷洋の荒波で育ち濃厚な甘みと上品な脂の乗りを誇る「天然南マグロ（ミナミマグロ・インドマグロ）」が極上の鮮度で水揚げされます。地下1500メートルの太古の地層から湧出する「焼津温泉」は、海水の約半分の高濃度塩分を含む弱アルカリ性カルシウム・ナトリウム-塩化物泉で、芯まで温まり湯冷めしない奇跡の美肌泉。駿河湾富士見露天と極上南マグロ会席を堪能する厳選宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/9036/9036.jpg",
         "datePublished": "2026-10-25T08:00:00+09:00",
@@ -110,54 +110,7 @@ export default function ShizuokaYaizuWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "焼津温泉の11月・12月の気候や気温、富士山が見える確率は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "静岡県焼津市は太平洋に面した温暖な気候で、冬でも降雪や凍結の心配はほぼ皆無です。11月の最高気温は16〜19℃、最低気温は8〜11℃で、日中は日差しが温かく心地よい散策が楽しめます。12月に入ると最高気温は12〜14℃、最低気温は3〜6℃まで下がりますが、晴天率が一年の中で最も高くなります。特に11月下旬から12月は大陸からの乾いた高気圧に覆われ、空気が澄み渡るため、駿河湾越しに雪化粧した美しい富士山を鑑賞できる確率が最も高くなります。早朝の日の出とともに茜色に染まる「赤富士」を狙うなら、11月・12月の早朝6時30分〜7時頃がベストタイミングです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "焼津名物「天然南マグロ（インドマグロ）」はなぜ本マグロより美味しいと言われるのですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「南マグロ（ミナミマグロ・インドマグロ）」は、水温が極めて低い南半球の暴風圏（南氷洋・オーストラリア南東沖）の激流で育つため、身の引き締まりと脂の乗りが圧倒的です。本マグロ（クロマグロ）に比べて酸味が少なく、身の赤色が非常に濃いルビー色をしており、脂に甘みと濃厚なコクがあるのが最大の特徴です。特に中トロから大トロにかけての脂はしつこさがなく、舌の上でフワッと上品にとろけます。焼津港は日本最大の南マグロ水揚げ基地であり、遠洋マグロ漁船がマイナス60度の超低温冷凍で運ぶため、水揚げ時と全く変わらない究極の鮮度で味わうことができます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "焼津温泉の泉質と「高張性カルシウム・ナトリウム-塩化物泉」の効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "焼津温泉は、地下1,500メートルの約1,900万年前の太古の地層から湧出する天然温泉です。泉質は「弱アルカリ性・高張性・カルシウム・ナトリウム-塩化物温泉」。温泉水1kg中に約10,000mgもの高濃度成分を含んでおり、これは一般的な温泉の約10倍の濃度で、海水の約半分の塩分濃度に相当します。「高張性」とは人間の浸透圧よりも高いため、温泉の有効ミネラル成分が身体にぐんぐん浸透しやすいことを意味します。塩分が肌の表面に膜を張るため「熱の湯」と呼ばれ、湯冷め知らずで冷え性、神経痛、筋肉痛、疲労回復に抜群の効果を発揮します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京や名古屋・静岡空港からのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "交通アクセスは極めて良好です。東海道新幹線を利用する場合、JR静岡駅から東海道本線の下り電車でわずか約12〜13分でJR焼津駅に到着します。東京駅から新幹線（ひかり・こだま）と在来線で約1時間15分〜1時間30分、名古屋駅からも約1時間15分〜1時間30分です。焼津駅からは主要ホテル（焼津グランドホテルやホテルアンビア松風閣など）の無料シャトルバスが運行されています。車の場合は東名高速道路・焼津ICまたは新東名高速道路・藤枝岡部ICから約10〜15分。富士山静岡空港からも車・バスで約40分と至便です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月に焼津で立ち寄りたいおすすめの観光・グルメスポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "まずは焼津の台所「焼津さかなセンター」へ。約60店舗がひしめく巨大な水産市場で、南マグロや金目鯛、干物、桜えび、黒はんぺんなどのお土産購入や食べ歩き、海鮮丼ランチを楽しめます。また、駿河湾の断崖絶壁が続く「大崩海岸（おおくづれかいがん）」は、富士山と伊豆半島、駿河湾を見渡す絶景のドライブコース。さらに、古代の日本武尊（ヤマトタケルノミコト）の伝説が残る「焼津神社」の初冬参拝や、深層水ミュージアム、ディスカバリーパーク焼津水夢館など、海と歴史を体感できる見どころが豊富です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function ShizuokaYaizuWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月静岡・焼津温泉】<br className="hidden sm:inline" />
             初冬駿河湾越し富士山絶景と天然南マグロ・深層水高張性美肌泉の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             一年で最も澄み渡る初冬の青空。紺碧の駿河湾越しに純白の富士山を仰ぐ奇跡の湯浴み。焼津港直送の極上天然南マグロと、太古の地層から湧出する高濃度温まり温泉の極上ステイ。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯＆極上鮪尽くしの宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/"} />
+        <ShareButtons title={"【冬の静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯"} url={"https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -619,7 +579,17 @@ export default function ShizuokaYaizuWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯＆極上鮪尽くしの宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/"} />
+        <ShareButtons title={"【冬の静岡・焼津温泉の初冬駿河湾越し富士山絶景と天然南マグロ】深層水高張性美肌温まりの湯"} url={"https://croud-travel.pages.dev/winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-yaizu-onsen-fuji-view-minami-maguro-stay" />
 </div>

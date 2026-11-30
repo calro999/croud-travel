@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> ルーフトッププール×アーバン天然温泉
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「都会の空に浮かぶオアシス（ルーフトップインフィニティプール＆天然温泉ホテル5選）」都会の空に浮かぶオアシス！ルーフトップインフィニティプール＆天然温泉ホテル5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             高層ビルの屋上から見渡す摩天楼の夜景と夕焼け。温水インフィニティプールで夜風を感じながらカクテルを片手に寛ぎ、館内の本格天然温泉やサウナでリフレッシュする、都会の喧騒を忘れるラグジュアリーステイ。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」へは、空港から車で約8分◆ホテルと那覇空港を結ぶシャトルバスも運行中◆崖の上の「縁結びパワースポット」波上宮まで 徒歩4分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」と「都ホテル博多」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」へは、空港から車で約8分◆ホテルと那覇空港を結ぶシャトルバスも運行中◆崖の上の「縁結びパワースポット」波上宮まで 徒歩4分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＨＯＴＥＬ ＳＡＮＳＵＩ ＮＡＨＡ 琉球温泉 波之上の湯」と「都ホテル博多」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -869,6 +876,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"都会の空に浮かぶオアシス！ルーフトップインフィニティプール＆天然温泉ホテル5選"} url={"https://croud-travel.pages.dev/organic-rooftop-infinity-pool-spa-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 都会の空に浮かぶオアシスの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="organic-rooftop-infinity-pool-spa-stay" />
 </div>

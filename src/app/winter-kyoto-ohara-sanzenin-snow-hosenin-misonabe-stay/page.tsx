@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝＆名物「地鶏味噌鍋」・大原温泉の隠れ家名宿5選',
+  title: '【冬の京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝',
   description: '11月下旬から1月、観光客で賑わう京都市内の喧騒を離れ、静寂と清冽な大気に包まれる洛北・大原の里。天台宗の古刹「三千院」での魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '大原三千院 冬 雪景色, 宝泉院 額縁庭園, 大原温泉 宿, 地鶏味噌鍋 京都, お宿 芹生, 大原の里, 民宿大原山荘, ザ・プリンス京都宝ヶ池, 貴船ふじや, 11月 12月 1月 京都 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/"
   },
   openGraph: {
-    title: '【11・12・1月京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝＆名物「地鶏味噌鍋」・大原温泉の隠れ家名宿5選',
+    title: '【冬の京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝',
     description: '11月下旬から1月、観光客で賑わう京都市内の喧騒を離れ、静寂と清冽な大気に包まれる洛北・大原の里。天台宗の古刹「三千院」での魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/',
     type: 'article',
@@ -149,7 +149,7 @@ export default function KyotoOharaSanzeninPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝＆名物「地鶏味噌鍋」・大原温泉の隠れ家名宿5選",
+    name: "【冬の京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝",
     description: "11月下旬から1月、観光客で賑わう京都市内の喧騒を離れ、静寂と清冽な大気に包まれる洛北・大原の里。天台宗の古刹「三千院」では、青苔の「有清園」にしんしんと白雪が降り積もり、愛らしい「わらべ地蔵」や国宝阿弥陀三尊像を祀る「往生極楽院」が息を呑む幽玄の美を湛えます。隣接する宝泉院では、柱と鴨居を額縁に見立てた「額縁雪景色庭園（盤桓園）」でお抹茶をいただきながら冬の山水画を鑑賞。冷え切った身体を温めるのは、100年の伝統味噌で煮込む大原名物「京地鶏味噌鍋」や「天然ぼたん鍋」、そして弱アルカリ性の美肌名湯「大原温泉」。大人の冬の京都を静かに満喫する厳選名宿5選を徹底紹介します。",
     url: 'https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/',
     breadcrumb: {
@@ -199,7 +199,7 @@ export default function KyotoOharaSanzeninPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝＆名物「地鶏味噌鍋」・大原温泉の隠れ家名宿5選",
+    "headline": "【冬の京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝",
     "description": "11月下旬から1月、観光客で賑わう京都市内の喧騒を離れ、静寂と清冽な大気に包まれる洛北・大原の里。天台宗の古刹「三千院」では、青苔の「有清園」にしんしんと白雪が降り積もり、愛らしい「わらべ地蔵」や国宝阿弥陀三尊像を祀る「往生極楽院」が息を呑む幽玄の美を湛えます。隣接する宝泉院では、柱と鴨居を額縁に見立てた「額縁雪景色庭園（盤桓園）」でお抹茶をいただきながら冬の山水画を鑑賞。冷え切った身体を温めるのは、100年の伝統味噌で煮込む大原名物「京地鶏味噌鍋」や「天然ぼたん鍋」、そして弱アルカリ性の美肌名湯「大原温泉」。大人の冬の京都を静かに満喫する厳選名宿5選を徹底紹介します。",
     "url": "https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/",
     "publisher": {
@@ -213,7 +213,7 @@ export default function KyotoOharaSanzeninPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝＆名物「地鶏味噌鍋」・大原温泉の隠れ家名宿5選", "item": "https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝", "item": "https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/" }
     ]
   };
 
@@ -240,6 +240,13 @@ export default function KyotoOharaSanzeninPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">白銀の苔庭に佇むわらべ地蔵と額縁庭園の冬美<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-200 via-teal-200 to-amber-200"> 静寂の洛北・大原三千院雪景色＆宝泉院冬参拝と名物地鶏味噌鍋・大原温泉の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             京都の冬の真髄が宿る洛北・大原の里。しんしんと白雪が積もる三千院の有清園、愛らしいわらべ地蔵、宝泉院の柱を額縁に見立てた一幅の山水画のような雪景色。冷え切った身体に染み渡る100年伝承の「京地鶏味噌鍋」、弱アルカリ性の美肌名湯「大原温泉」に浸かる大人の隠れ家ステイをご案内します。
@@ -259,7 +266,7 @@ export default function KyotoOharaSanzeninPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝＆名物「地鶏味噌鍋」・大原温泉の隠れ家名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/"} />
+        <ShareButtons title={"【冬の京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝"} url={"https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -635,7 +642,17 @@ export default function KyotoOharaSanzeninPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝＆名物「地鶏味噌鍋」・大原温泉の隠れ家名宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/"} />
+        <ShareButtons title={"【冬の京都】静寂の洛北・大原三千院の白銀雪景色と宝泉院「額縁庭園」冬参拝"} url={"https://croud-travel.pages.dev/winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-ohara-sanzenin-snow-hosenin-misonabe-stay" />
 </div>

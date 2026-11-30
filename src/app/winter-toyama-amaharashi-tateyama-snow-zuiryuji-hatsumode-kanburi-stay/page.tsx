@@ -165,37 +165,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "雨晴海岸から立山連峰が綺麗に見える時間帯や気象条件は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "海越しの立山連峰が最も鮮明に見えるのは、冬型の気圧配置が緩んだ「冬晴れの早朝から午前中」です。太陽が立山連峰の背後から昇るため、朝はドラマチックなシルエットと朝焼け、午前10時頃からは順光気味に純白の雪山が青空に美しく輝きます。気温が急激に下がる日の夜明けには「気あらし」も期待できます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「ひみ寒ぶり」の定義と最も美味しい時期は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "「ひみ寒ぶり」は、富山湾の定置網で捕獲され、氷見漁港で競りにかけられた6kg以上の脂ののった天然ブリに対して、氷見魚市場の判定委員会が宣言を出した期間のみ名乗ることができる最高級ブランドです。最も身が引き締まり脂がのる旬のピークは12月上旬から1月中旬です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "国宝瑞龍寺の見どころと初詣の所要時間は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "瑞龍寺は総門・山門・仏殿・法堂が一直線に並ぶ美しい伽藍配置が特徴です。特に総欅造りの山門や、鉛瓦が葺かれた仏殿、烏瑟沙摩明王（うすさまみょうおう）を祀る法堂など、随所に前田家の栄華と卓越した大工技術が見られます。境内見学と初詣の所要時間は約45〜60分です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -233,6 +203,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「富山湾越しの冠雪立山連峰・雨晴海岸と国宝瑞龍寺初詣」2026-2027年冬の富山・高岡＆氷見！寒ぶりの王様「ひみ寒ぶり」会席名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               冬晴れの富山湾越しに3,000m級の立山連峰が海に浮かぶ奇跡の絶景「雨晴海岸」！前田利長公の菩提寺・国宝「高岡瑞龍寺」新春開運初詣。11月〜1月に極上の脂がのる「ひみ寒ぶり」の刺身・しゃぶしゃぶ・ブリ大根と展望温泉を満喫する富山の厳選名宿5選。
@@ -256,7 +233,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>
@@ -656,7 +633,7 @@ export default function Page() {
               <span className="text-cyan-800 group-open:rotate-180 transition-transform">▼</span>
             </summary>
             <div className="px-4 pb-4 text-xs sm:text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3">
-              「ひみ寒ぶり」は、富山湾の定置網で捕獲され、氷見漁港で競りにかけられた6kg以上の脂ののった天然ブリに対して、氷見魚市場の判定委員会が宣言を出した期間のみ名乗ることができる最高級ブランドです。最も身が引き締まり脂がのる旬のピークは12月上旬から1月中旬です。
+              「ひみ寒ぶり」は、富山湾の定置網で捕獲され、氷見漁港で競りにかけられた6kg以上の脂ののった天然ブリに対して、氷見魚市場の判定委員会が宣言を出した期間のみ名乗ることができる極上ブランドです。最も身が引き締まり脂がのる旬のピークは12月上旬から1月中旬です。
             </div>
           </details>
 

@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12月初冬の熊本・黒川温…",
-  description: '阿蘇外輪山の奥深く、鬱蒼とした竹林と清らかな小川に包まれた南小国・黒川温泉郷の奥座敷。全国の温泉ファンが「一生に一度は泊まりたい」と憧れる日本最高峰のプライベート離れ「竹ふえ」や「月洸樹 黒川」。数百平米もの広さを誇る客室専用露天風呂や内湯に自家源泉が並々と掛け流され、冬の冷たい大気の中で竹林のライトアップを眺める至高の湯浴み。熊本が誇る幻の和牛「あか牛」の極上フィレ肉炭火焼きと季節の創作会席を味わう、究極の贅沢名宿5選。',
+  title: "【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12",
+  description: '阿蘇外輪山の奥深く、鬱蒼とした竹林と清らかな小川に包まれた南小国・黒川温泉郷の奥座敷。全国の温泉ファンが「一生に一度は泊まりたい」と憧れる日本最高峰のプライベート離れ「竹ふえ」や「月洸樹 黒川」。数百平米もの広さを誇る客室専用露天風呂や内湯に自家源泉が並々と掛け流され、冬の冷たい大気の中で竹林のライトアップを…',
   keywords: '熊本県, 黒川温泉, 高級旅館, 客室露天風呂, 記念日旅行, 11月旅行, 12月旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12月初冬の熊本・黒川温…",
-    description: '阿蘇外輪山の奥深く、鬱蒼とした竹林と清らかな小川に包まれた南小国・黒川温泉郷の奥座敷。全国の温泉ファンが「一生に一度は泊まりたい」と憧れる日本最高峰のプライベート離れ「竹ふえ」や「月洸樹 黒川」。数百平米もの広さを誇る客室専用露天風呂や内湯に自家源泉が並々と掛け流され、冬の冷たい大気の中で竹林のライトアップを眺める至高の湯浴み。熊本が誇る幻の和牛「あか牛」の極上フィレ肉炭火焼きと季節の創作会席を味わう、究極の贅沢名宿5選。',
+    title: "【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12",
+    description: '阿蘇外輪山の奥深く、鬱蒼とした竹林と清らかな小川に包まれた南小国・黒川温泉郷の奥座敷。全国の温泉ファンが「一生に一度は泊まりたい」と憧れる日本最高峰のプライベート離れ「竹ふえ」や「月洸樹 黒川」。数百平米もの広さを誇る客室専用露天風呂や内湯に自家源泉が並々と掛け流され、冬の冷たい大気の中で竹林のライトアップを…',
     url: 'https://croud-travel.pages.dev/winter-kumamoto-kurokawa-shirakawa-luxury-takefue-gekkouju-akagyu-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -60,32 +60,7 @@ export default function LuxuryWinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "黒川温泉の有名な「入湯手形」は宿泊者以外でも購入できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい、黒川温泉観光旅館協同組合（風の舎）や各旅館のフロントで1枚1,500円（税込）で購入できます。手形1枚につき、参加旅館の中からお好きな3箇所の露天風呂に入浴可能です。有効期限は半年間あるため、宿泊当日のチェックイン前やチェックアウト後の湯巡りにも大活躍します。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「あか牛」とはどのような牛肉ですか？黒毛和牛との違いは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "「あか牛（褐毛和種）」は熊本・阿蘇の大自然で放牧されて育つ和牛です。黒毛和牛に比べて無駄な脂肪分が少なく、赤身肉の中にアミノ酸と適度なサシが凝縮されているのが最大の特徴です。胃もたれせず、噛むほどに芳醇な赤身本来の濃厚な旨味が広がるヘルシーで贅沢な高級和牛です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "11月〜12月に阿蘇・黒川温泉へレンタカーで行く際の道路状況は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "11月中旬までは概ねノーマルタイヤで通行できますが、11月下旬以降や12月に入ると阿蘇山周辺やミルクロード、やまなみハイウェイなどの峠道で突然の降雪や凍結が発生します。冬季に訪れる場合は、スタッドレスタイヤ装着のレンタカーを予約することを強くおすすめします。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "黒川温泉の有名な「入湯手形」は宿泊者以外でも購入できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、黒川温泉観光旅館協同組合（風の舎）や各旅館のフロントで1枚1,500円（税込）で購入できます。手形1枚につき、参加旅館の中からお好きな3箇所の露天風呂に入浴可能です。有効期限は半年間あるため、宿泊当日のチェックイン前やチェックアウト後の湯巡りにも大活躍します。"}}, {"@type": "Question", "name": "「あか牛」とはどのような牛肉ですか？黒毛和牛との違いは？", "acceptedAnswer": {"@type": "Answer", "text": "「あか牛（褐毛和種）」は熊本・阿蘇の大自然で放牧されて育つ和牛です。黒毛和牛に比べて無駄な脂肪分が少なく、赤身肉の中にアミノ酸と適度なサシが凝縮されているのが最大の特徴です。胃もたれせず、噛むほどに芳醇な赤身本来の濃厚な旨味が広がるヘルシーで贅沢な高級和牛です。"}}, {"@type": "Question", "name": "11月〜12月に阿蘇・黒川温泉へレンタカーで行く際の道路状況は？", "acceptedAnswer": {"@type": "Answer", "text": "11月中旬までは概ねノーマルタイヤで通行できますが、11月下旬以降や12月に入ると阿蘇山周辺やミルクロード、やまなみハイウェイなどの峠道で突然の降雪や凍結が発生します。冬季に訪れる場合は、スタッドレスタイヤ装着のレンタカーを予約することを強くおすすめします。"}}]
             }
           ])
         }}
@@ -111,13 +86,20 @@ export default function LuxuryWinterFeaturePage() {
             <span>2026-2027年 憧れの高級宿・ラグジュアリー特選</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12月初冬の熊本・黒川温泉郷奥座敷！広大な客室専用露天風呂と幻のあか牛フィレ炭火焼き・大人の一生に一度は泊まりたい憧れ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             阿蘇外輪山の奥深く、鬱蒼とした竹林と清らかな小川に包まれた南小国・黒川温泉郷の奥座敷。全国の温泉ファンが「一生に一度は泊まりたい」と憧れる日本最高峰のプライベート離れ「竹ふえ」や「月洸樹 黒川」。数百平米もの広さを誇る客室専用露天風呂や内湯に自家源泉が並々と掛け流され、冬の冷たい大気の中で竹林のライトアップを眺める至高の湯浴み。熊本が誇る幻の和牛「あか牛」の極上フィレ肉炭火焼きと季節の創作会席を味わう、究極の贅沢名宿5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12月初冬の熊本・黒川温…"} url={"https://croud-travel.pages.dev/winter-kumamoto-kurokawa-shirakawa-luxury-takefue-gekkouju-akagyu-stay/"} />
+        <ShareButtons title={"【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12"} url={"https://croud-travel.pages.dev/winter-kumamoto-kurokawa-shirakawa-luxury-takefue-gekkouju-akagyu-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -572,9 +554,18 @@ export default function LuxuryWinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12月初冬の熊本・黒川温…"} url={"https://croud-travel.pages.dev/winter-kumamoto-kurokawa-shirakawa-luxury-takefue-gekkouju-akagyu-stay/"} />
+        <ShareButtons title={"【竹林の秘境・日本最高峰ラグジュアリー離れ「竹ふえ」と「月洸樹」】2026-2027年11-12"} url={"https://croud-travel.pages.dev/winter-kumamoto-kurokawa-shirakawa-luxury-takefue-gekkouju-akagyu-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

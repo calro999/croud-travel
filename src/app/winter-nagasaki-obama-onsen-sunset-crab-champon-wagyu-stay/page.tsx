@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ＆名物小浜ちゃんぽん・極上雲仙あかね牛を堪能する名宿5選',
-  description: '11月中旬から初冬の長崎・島原半島西岸に位置する小浜温泉（おばまおんせん）は、澄み切った冬空の下。',
+  title: '【冬の長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ',
+  description: '11月中旬から初冬の長崎・島原半島西岸に位置する小浜温泉（おばまおんせん）は、澄み切った冬空の下。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '小浜温泉 宿泊, 雲仙 温泉 旅館, 伊勢屋 小浜, オレンジ・ベイ, ほっとふっと105, 橘湾 夕日 露天風呂, 冬ワタリガニ, 小浜ちゃんぽん, 雲仙あかね牛, 11月 12月 長崎旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagasaki-obama-onsen-sunset-crab-champon-wagyu-stay/"
   },
   openGraph: {
-    title: '【11・12月長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ＆名物小浜ちゃんぽん・極上雲仙あかね牛を堪能する名宿5選',
-    description: '11月中旬から初冬の長崎・島原半島西岸に位置する小浜温泉（おばまおんせん）は、澄み切った冬空の下。',
+    title: '【冬の長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ',
+    description: '11月中旬から初冬の長崎・島原半島西岸に位置する小浜温泉（おばまおんせん）は、澄み切った冬空の下。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagasaki-obama-onsen-sunset-crab-champon-wagyu-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -53,7 +53,7 @@ export default function NagasakiObamaWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ＆名物小浜ちゃんぽん・極上雲仙あかね牛を堪能する名宿5選",
+        "headline": "【冬の長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ",
         "description": "11月中旬から初冬の長崎・島原半島西岸に位置する小浜温泉（おばまおんせん）は、澄み切った冬空の下、橘湾を鮮やかな茜色に染め上げる壮大な落日パノラマに包まれます。地下から湧き出す源泉の温度は驚異の105度、湧出量×温度で算出される総熱量は日本一を誇り、高濃度の食塩泉が冷え切った身体の芯まで熱を浸透させ、湯上がり後も驚くほどポカポカ感が持続します。海沿いに延びる日本一長い105mの足湯「ほっとふっと105」では、立ち上る白煙とともに夕陽が水平線に沈むドラマチックな瞬間を特等席で体感。そして初冬の食卓を彩るのは、橘湾の豊かな潮流で育ち、濃厚な内子と上品な甘みを蓄えた「冬ワタリガニ（ガザミ）」、殻付き牡蠣や地魚の海鮮蒸し料理、さらに豚骨と魚介の旨味が凝縮したご当地グルメ「小浜ちゃんぽん」、赤身の旨味が濃厚な希少ブランド「雲仙あかね牛」のステーキ会席。夕陽と圧倒的熱量に癒やされる初冬の厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -144,53 +144,7 @@ export default function NagasakiObamaWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "小浜温泉の源泉温度「105度・熱量日本一」とはどのような特徴ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小浜温泉は湧出する源泉の温度が最高105℃に達し、湧出量と温度を掛け合わせた「総熱量」において日本一を誇る高温泉です。泉質はナトリウム-塩化物泉（強塩泉）で、海水に近い高濃度の塩分を含んでいるため、入浴すると皮膚に塩の被膜が形成されて汗の蒸発を防ぎます。そのため「温まりの湯」「熱の湯」と呼ばれ、初冬の冷たい海風で冷え切った身体でも、湯上がり後何時間もポカポカとした保温効果が持続するのが最大の特徴です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "海辺の名物足湯「ほっとふっと105」の利用方法や夕陽の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「小浜温泉足湯 ほっとふっと105」は、源泉温度105度にちなんで全長105mという日本一の長さを誇る海辺の無料足湯施設です。橘湾の海岸線に沿って造られており、腰掛け足湯、歩行足湯、ペット足湯、蒸し釜などが完備されています。利用時間は10:00〜18:00（季節変動あり）。特に11月・12月は日没時刻（17:00〜17:30頃）に合わせて訪れると、橘湾の海面が茜色に輝き、水平線へと夕陽が沈む絶景を足湯に浸かりながら観賞できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の小浜温泉で味わうべき「橘湾冬ワタリガニ」と「小浜ちゃんぽん」の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "橘湾は潮流が速くプランクトンが豊富なため、極上のワタリガニ（ガザミ）が育ちます。特に水温が下がる11月から12月にかけての「冬ワタリガニ」は、身がギュッと引き締まり甘みが最高潮に達するほか、雌ガニには濃厚で旨味の詰まったオレンジ色の「内子（うちこ）」がぎっしりと蓄えられます。また、長崎ちゃんぽんのルーツの一つである「小浜ちゃんぽん」は、橘湾の魚介（エビやイカ）と豚骨ベースのスープに殻付きエビが入るのが特徴で、初冬の冷えた身体に染み渡る滋味深い一杯です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の島原半島・小浜温泉の気候と雲仙岳観光時の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "海岸沿いの小浜温泉は温暖な有明海・橘湾気候で、11月の平均気温は約13〜17℃、12月は約8〜12℃と比較的過ごしやすい気候です。ただし、車で約25〜30分登った山上の「雲仙温泉」や標高1300m超の「仁田峠」へ向かう場合は注意が必要です。山の上は海岸部より5〜8℃気温が低く、11月下旬以降は霧氷（むひょう）が観測されたり道路が凍結することがあります。雲仙普賢岳方面へドライブする場合は、防寒着をしっかり用意し、気象予報や積雪・凍結情報を事前に確認してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "福岡・長崎空港・熊本方面からのアクセスルートとおすすめ移動手段は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "長崎空港からはレンタカーで約60分、またはリムジンバスでJR諫早駅へ出て島鉄バス（小浜行き）で約50分。福岡・博多方面からは西九州新幹線または特急かもめで諫早駅へ向かい、路線バスに乗り継ぐのがスムーズです。また、熊本方面からは「有明フェリー（長洲港〜多比良港・約45分）」や「九商フェリー・熊本フェリー（熊本港〜島原港・約30〜60分）」を利用して島原半島へ渡る海上ショートカットルートも絶景でおすすめです。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqList = [
@@ -330,6 +284,13 @@ export default function NagasakiObamaWinterPage() {
             11月・12月 長崎の冬温泉特集 ｜ 島原半島・雲仙小浜温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">橘湾の茜色落日と熱量日本一105℃の源泉<br /> 初冬の橘湾冬ワタリガニ＆極上雲仙あかね牛名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
             日本一の放熱量を誇る高濃度強塩泉と、橘湾を黄金色に染め上げる日没の絶景。旬の冬ワタリガニと小浜ちゃんぽんに舌鼓を打つ厳選名宿5選。
           </p>
@@ -341,7 +302,7 @@ export default function NagasakiObamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ＆名物小浜ちゃんぽん・極上雲仙あかね牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-obama-onsen-sunset-crab-champon-wagyu-stay/"} />
+        <ShareButtons title={"【冬の長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ"} url={"https://croud-travel.pages.dev/winter-nagasaki-obama-onsen-sunset-crab-champon-wagyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -628,7 +589,17 @@ export default function NagasakiObamaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ＆名物小浜ちゃんぽん・極上雲仙あかね牛を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-obama-onsen-sunset-crab-champon-wagyu-stay/"} />
+        <ShareButtons title={"【冬の長崎・雲仙小浜温泉】橘湾の茜色落日と熱量日本一105℃の源泉・初冬の味覚橘湾冬ワタリガニ"} url={"https://croud-travel.pages.dev/winter-nagasaki-obama-onsen-sunset-crab-champon-wagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagasaki-obama-onsen-sunset-crab-champon-wagyu-stay" />
 </div>

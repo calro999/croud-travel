@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-hot-spring-cure-toji-stay/' },
   openGraph: {
     title: '日本三大湯治場＆名湯治リトリート・本格効能温泉と逗留宿×ふるさと納税厳選ガイド玉川・三朝・草津',
-    description: '古来より数多の人々の心身を癒やし続けてきた「日本三大湯治場」（秋田・玉川温泉の強酸性塩酸ラジウム泉、鳥取・三朝温泉の高濃度ラドン放射能泉、群馬・草津温泉の圧倒的湧出量と酸性硫黄泉）。現代人の疲れを根底から解きほぐす本格現代型湯治リトリート。楽天ふるさと納税トラベルクーポンで実質2,000円負担で叶える極上の逗留名宿ガイド。',
+    description: '古来より数多の人々の心身を癒やし続けてきた「日本三大湯治場」（秋田・玉川温泉の強酸性塩酸ラジウム泉、鳥取・三朝温泉の高濃度ラドン放射能泉、群馬・草津温泉の圧倒的湧出量と酸性硫黄泉）。現代人の疲れを根底から解きほぐす本格現代型湯治リトリート。楽天ふるさと納税トラベルクーポンで実質2,000円負担で叶え…',
     url: baseUrl + '/furusato-tax-three-great-hot-spring-cure-toji-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoRound62ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「日本の山岳温泉リゾート 新玉川温泉」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「日本の山岳温泉リゾート 新玉川温泉」へは、カーナビを設定の場合、電話00でお願いします。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「日本の山岳温泉リゾート 新玉川温泉」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「日本の山岳温泉リゾート 新玉川温泉」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「日本の山岳温泉リゾート 新玉川温泉」と「三朝温泉 依山楼 岩崎」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「日本の山岳温泉リゾート 新玉川温泉」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日本の山岳温泉リゾート 新玉川温泉」へは、カーナビを設定の場合、電話00でお願いします。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「日本の山岳温泉リゾート 新玉川温泉」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日本の山岳温泉リゾート 新玉川温泉」は上質な客室空間とおもてなしが旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「日本の山岳温泉リゾート 新玉川温泉」と「三朝温泉 依山楼 岩崎」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound62ArticlePage() {
             日本三大湯治場・現代型温泉逗留ステイ特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大湯治場＆名湯治リトリート・本格効能温泉と逗留名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             古来、人々は農閑期や心身の不調時に温泉地へと足を運び、一週間、十日と滞在して温泉の恵みを身体いっぱいに吸収する「湯治（とうじ）」を行ってきました。日本屈指の薬効を誇る「日本三大湯治場」——日本一の強酸性泉と天然ラジウム鉱石の岩盤浴で知られる秋田・玉川温泉、世界屈指の高濃度ラドンを含み細胞を活性化させる鳥取・三朝温泉、そして「恋の病以外すべてに効く」と謳われ圧倒的な湧出量を誇る群馬・草津温泉。現代の忙しない日常から離れ、滋味豊かな地産料理と本物の源泉に浸かる時間は、まさに最上のセルフケアです。楽天ふるさと納税の宿泊割引クーポンを活用すれば、有効期限3年のゆとりを活かして、連泊の本格湯治ステイも実質自己負担2,000円で驚くほど賢く実現できます。
           </p>
@@ -211,7 +218,7 @@ export default function FurusatoRound62ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -563,6 +570,16 @@ export default function FurusatoRound62ArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大湯治場＆名湯治リトリート・本格効能温泉と逗留宿×ふるさと納税厳選ガイド玉川・三朝・草津"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-hot-spring-cure-toji-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-hot-spring-cure-toji-stay" />
 </div>

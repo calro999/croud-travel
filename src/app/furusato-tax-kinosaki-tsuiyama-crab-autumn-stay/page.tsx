@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅',
   description: '10月・11月の兵庫・城崎温泉特集！大谿川沿いの柳並木と浴衣での七湯外湯めぐり、11月6日解禁の青タグ付き最高峰「津居山かに（松葉がに）」、幻の但馬牛ステーキをふるさと納税トラベルで味わい尽くす贅沢プラン。',
   keywords: ["旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kinosaki-tsuiyama-crab-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅',
     description: '10月・11月の兵庫・城崎温泉特集！大谿川沿いの柳並木と浴衣での七湯外湯めぐり、11月6日解禁の青タグ付き最高峰「津居山かに（松葉がに）」、幻の但馬牛ステーキをふるさと納税トラベルで味わい尽くす贅沢プラン。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kinosaki-tsuiyama-crab-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "豊岡・城崎温泉・津居山港の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月〜11月（11月6日松葉がに・津居山かに漁解禁、外湯めぐり、但馬牛、城崎ロープウェイ冬の温泉情緒）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、寄附完了後即時〜数日以内に楽天トラベルのアカウントに付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊補助が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の豊岡・城崎温泉・津居山港旅行における服装や持ち物のポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "10月〜11月の豊岡・城崎温泉・津居山港は昼夜の寒暖差が激しくなります。日中は長袖シャツで快適ですが、早朝や夕暮れの散策・露天風呂への移動時には防寒アウター（フリースやダウン等）を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイドエリアでは、「城崎温泉　しののめ荘」（楽天評価★3.83・クチコミ121件、所在地：兵庫県豊岡市城崎町湯島757番地）をはじめとする宿を拠点にし、最寄り駅（主要駅）やアクセス条件（車・公共交通機関）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 宿泊予約時は最安料金目安（例：「城崎温泉　しののめ荘」は1名あたり¥11,900〜）や駐車場条件（無料・有料駐車場あり）を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             カランコロンと響く下駄の音と、11月解禁の極上津居山がにがもたらす至福の夜
           </p>
@@ -214,7 +196,7 @@ export default function Page() {
               </div>
 
               <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
-                城崎温泉街の中心近く、大谿川の奥にひっそり佇む純和風の木造温泉宿。岩風呂の天然温泉と、冬の松葉がに（津居山がに）や最高級但馬牛を味わう本格会席が評判。
+                城崎温泉街の中心近く、大谿川の奥にひっそり佇む純和風の木造温泉宿。岩風呂の天然温泉と、冬の松葉がに（津居山がに）や極上但馬牛を味わう本格会席が評判。
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-stone-50 rounded-xl p-5 border border-stone-200/70 text-xs sm:text-sm">
@@ -390,7 +372,7 @@ export default function Page() {
         {/* FAQ */}
         
 
-        {/* FAQ Section */}
+        ,{/* FAQ Section */}
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -562,6 +544,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"城崎温泉の冬の七湯めぐりと11月解禁「津居山かに（松葉がに）」！柳並木と但馬牛を味わう極上温泉旅"} url={"https://croud-travel.pages.dev/furusato-tax-kinosaki-tsuiyama-crab-autumn-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-kinosaki-tsuiyama-crab-autumn-stay" />
 </div>

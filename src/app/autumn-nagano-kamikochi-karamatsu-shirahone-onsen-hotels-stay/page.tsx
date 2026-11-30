@@ -133,6 +133,13 @@ export default function FeaturePage() {
             10月下旬限定・神降地カラマツ黄葉特集
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月下旬！上高地黄金のカラマツ黄葉】<br className="hidden sm:inline" />大正池・河童橋と乳白色の白骨名湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             梓川のエメラルドグリーンと、黄金色に輝くカラマツ林。初冠雪の穂高連峰が織りなす「三段紅葉」の奇跡！11月の閉山直前に訪れたい上高地と、秘湯・白骨温泉の極上宿を厳選。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "上高地のカラマツ黄葉の見頃時期と閉山祭のスケジュールは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "上高地のカラマツ黄葉は例年10月下旬（10月20日前後〜11月上旬）が最盛期です。山頂の初冠雪（白）、山腹の広葉樹の紅葉（赤・橙）、梓川沿いのカラマツ黄葉（黄）が揃う「三段紅葉」が楽しめます。上高地は例年11月15日の閉山祭をもって冬期閉鎖に入るため、秋の旅は10月中旬〜11月上旬の予約が最もおすすめです。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "上高地へのマイカー規制と白骨温泉からのアクセス方法は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "上高地は通年マイカー規制が実施されています。長野県側からは「さわんどバスターミナル（さわんど駐車場）」に車を停め、シャトルバスまたはタクシー（約30分）に乗り換えて入山します。白骨温泉からはさわんどまで車で約15分と極めて近く、上高地前泊・後泊の温泉地として最適です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "秋の上高地の気温とハイキングに適した服装は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "10月下旬の上高地は標高約1,500mに位置し、朝晩は氷点下まで冷え込み霜柱が立ちます。日中でも10℃前後のため、防風性のあるアウター、フリースやインナーダウン、ニット帽や手袋、歩きやすいトレッキングシューズを必ず準備しましょう。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 上高地のカラマツ黄葉の見頃時期と閉山祭のスケジュールは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 上高地のカラマツ黄葉は例年10月下旬（10月20日前後〜11月上旬）が最盛期です。山頂の初冠雪（白）、山腹の広葉樹の紅葉（赤・橙）、梓川沿いのカラマツ黄葉（黄）が揃う「三段紅葉」が楽しめます。上高地は例年11月15日の閉山祭をもって冬期閉鎖に入るため、秋の旅は10月中旬〜11月上旬の予約が最もおすすめです。"}}, {"@type": "Question", "name": "Q. 上高地へのマイカー規制と白骨温泉からのアクセス方法は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 上高地は通年マイカー規制が実施されています。長野県側からは「さわんどバスターミナル（さわんど駐車場）」に車を停め、シャトルバスまたはタクシー（約30分）に乗り換えて入山します。白骨温泉からはさわんどまで車で約15分と極めて近く、上高地前泊・後泊の温泉地として最適です。"}}, {"@type": "Question", "name": "Q. 秋の上高地の気温とハイキングに適した服装は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 10月下旬の上高地は標高約1,500mに位置し、朝晩は氷点下まで冷え込み霜柱が立ちます。日中でも10℃前後のため、防風性のあるアウター、フリースやインナーダウン、ニット帽や手袋、歩きやすいトレッキングシューズを必ず準備しましょう。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月下旬！上高地黄金のカラマツ黄葉】大正池・河童橋と乳白色の白骨名湯宿5選"} url={"https://croud-travel.pages.dev/autumn-nagano-kamikochi-karamatsu-shirahone-onsen-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

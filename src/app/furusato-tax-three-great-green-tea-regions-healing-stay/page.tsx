@@ -5,15 +5,15 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税厳選ガイド静岡茶・宇治茶・狭山茶（朝宮茶）',
+  title: '日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税',
   description: '芳醇な香りと深緑の美景に癒やされるお茶ツーリズム！静岡「牧之原台地」日本一の大茶園と茶香炉アロマ・駿河湾美肌温泉、京都「宇治」千年の茶文化が息づく抹茶スイーツめぐりと宇治川料理旅館、滋賀「甲賀信楽・朝宮茶」日本最古千二百年の歴史を誇る幻の銘茶と信楽焼陶芸温泉宿。',
   keywords: 'ふるさと納税, 楽天トラベル, 旅行クーポン, 宿泊記, ホテル予約, 国内旅行, おすすめ宿, 温泉旅館',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-green-tea-regions-healing-stay/",
   },
   openGraph: {
-    title: '日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税厳選ガイド静岡茶・宇治茶・狭山茶（朝宮茶）',
-    description: '芳醇な香りと深緑の美景に癒やされるお茶ツーリズム！静岡「牧之原台地」日本一の大茶園と茶香炉アロマ・駿河湾美肌温泉、京都「宇治」千年の茶文化が息づく抹茶スイーツめぐりと宇治川料理旅館、滋賀「甲賀信楽・朝宮茶」日本最古千二百年の歴史を誇る幻の銘茶と信楽焼陶芸温泉宿。日本三大銘茶の郷を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税',
+    description: '芳醇な香りと深緑の美景に癒やされるお茶ツーリズム！静岡「牧之原台地」日本一の大茶園と茶香炉アロマ・駿河湾美肌温泉、京都「宇治」千年の茶文化が息づく抹茶スイーツめぐりと宇治川料理旅館、滋賀「甲賀信楽・朝宮茶」日本最古千二百年の歴史を誇る幻の銘茶と信楽焼陶芸温泉宿。日本三大銘茶の郷を楽天ふるさと納税宿泊…',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-green-tea-regions-healing-stay/',
     siteName: 'トラベル総合ナビ',
     locale: 'ja_JP',
@@ -58,6 +58,13 @@ export default function Page() {
             <span>日本三大銘茶・茶香炉癒やし特集</span>
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6 text-white drop-shadow-sm">日本三大銘茶の産地＆茶香炉ヒーリング宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-xl text-slate-200 leading-relaxed font-normal max-w-4xl">
             見渡す限りの緑の茶畑と立ちのぼる茶香炉の芳香。五感で癒やされるティーリトリートステイ
           </p>
@@ -69,14 +76,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税厳選ガイド静岡茶・宇治茶・狭山茶（朝宮茶）"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-green-tea-regions-healing-stay/"} />
+        <ShareButtons title={"日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-green-tea-regions-healing-stay/"} />
       </div>
 
       {/* Main Content Container */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテルルートイン島田駅前」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン島田駅前」へは、東海道本線『島田駅』より徒歩8分/『東名吉田IC』より車で15分/『富士山静岡空港』より車で約25分。最寄りの島田（静岡）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテルルートイン島田駅前」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン島田駅前」は『車でも電車でも飛行機でも！交通に便利なホテルです☆。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン島田駅前」と「宇治壱番宿にがうり」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテルルートイン島田駅前」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン島田駅前」へは、東海道本線『島田駅』より徒歩8分/『東名吉田IC』より車で15分/『富士山静岡空港』より車で約25分。最寄りの島田（静岡）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテルルートイン島田駅前」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン島田駅前」は『車でも電車でも飛行機でも！交通に便利なホテルです☆。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン島田駅前」と「宇治壱番宿にがうり」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Card */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
@@ -739,7 +746,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「噴き出す温泉蒸気で素材の旨味を凝縮（名物「地獄蒸し」料理が自慢の温泉宿5選）」噴き出す温泉蒸気で素材の旨味を凝縮！名物「地獄蒸し」料理が自慢の温泉宿5選</span>
             </a>
-            <a href="/hachinohe-solo-business-miroku-seafood-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「八戸出張＆横丁ひとり旅」みろく横丁徒歩すぐ・八食センター・日本一のイカ美食！東北新幹線直結の快適宿 厳選3選</span>
             </a>
@@ -782,11 +789,11 @@ export default function Page() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税厳選ガイド静岡茶・宇治茶・狭山茶（朝宮茶）"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-green-tea-regions-healing-stay/"} />
+        <ShareButtons title={"日本三大銘茶の産地＆大茶園パノラマ・茶香炉ヒーリング宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-green-tea-regions-healing-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -839,6 +846,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-green-tea-regions-healing-stay" />
 </div>
   );

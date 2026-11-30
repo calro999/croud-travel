@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野・松本奥座敷",
-  description: '国定公園の豊かな山峡、薄川の清流沿いに佇む長野・松本の奥座敷「扉温泉」。世界の一流ホテル・レストランのみが加盟を許される「ルレ・エ・シャトー」に名を連ねる名門「明神館」をはじめ、初冬の静寂と自然の調和を五感で味わう最高峰リゾート。渓流と一体化する名物「雪見立ち湯露天風呂」や、無農薬自家農園野菜と信州プレミアム牛を用いたモダンフレンチ・創作和食懐石。日常の喧騒から完全に解き放たれる極上リトリート名宿5選。',
+  title: "【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野",
+  description: '国定公園の豊かな山峡、薄川の清流沿いに佇む長野・松本の奥座敷「扉温泉」。世界の一流ホテル・レストランのみが加盟を許される「ルレ・エ・シャトー」に名を連ねる名門「明神館」をはじめ、初冬の静寂と自然の調和を五感で味わう最高峰リゾート。渓流と一体化する名物「雪見立ち湯露天風呂」や、無農薬自家農園野菜と信州プレミアム…',
   keywords: '長野県, 美ヶ原, 高級旅館, 客室露天風呂, 記念日旅行, 11月旅行, 12月旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野・松本奥座敷",
-    description: '国定公園の豊かな山峡、薄川の清流沿いに佇む長野・松本の奥座敷「扉温泉」。世界の一流ホテル・レストランのみが加盟を許される「ルレ・エ・シャトー」に名を連ねる名門「明神館」をはじめ、初冬の静寂と自然の調和を五感で味わう最高峰リゾート。渓流と一体化する名物「雪見立ち湯露天風呂」や、無農薬自家農園野菜と信州プレミアム牛を用いたモダンフレンチ・創作和食懐石。日常の喧騒から完全に解き放たれる極上リトリート名宿5選。',
+    title: "【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野",
+    description: '国定公園の豊かな山峡、薄川の清流沿いに佇む長野・松本の奥座敷「扉温泉」。世界の一流ホテル・レストランのみが加盟を許される「ルレ・エ・シャトー」に名を連ねる名門「明神館」をはじめ、初冬の静寂と自然の調和を五感で味わう最高峰リゾート。渓流と一体化する名物「雪見立ち湯露天風呂」や、無農薬自家農園野菜と信州プレミアム…',
     url: 'https://croud-travel.pages.dev/winter-nagano-tobira-onsen-myojinkan-relais-chateaux-shinshu-french-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function LuxuryWinterFeaturePage() {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野・松本奥座敷！渓流立ち湯雪見露天風呂と信州オーガニックフレンチ・自然に抱かれる最高峰ウェルネスリトリート名宿5選",
+                  "name": "【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野！渓流立ち湯雪見露天風呂と信州オーガニックフレンチ・自然に抱かれる最高峰ウェルネスリトリート名宿5選",
                   "item": "https://croud-travel.pages.dev/winter-nagano-tobira-onsen-myojinkan-relais-chateaux-shinshu-french-stay/"
                 }
               ]
@@ -60,32 +60,7 @@ export default function LuxuryWinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "扉温泉「明神館」の立ち湯露天風呂は混浴ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "立ち湯露天風呂『雪月花』は大浴場エリアに併設されており、時間帯による男女完全入れ替え制、または男女別に分かれておりますので、どなたでも安心してご利用いただけます。水着の着用は不要で、自然の息吹を肌でダイレクトに感じながらご入浴いただけます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "夕食の「ナチュレフレンチ」と「創作和食」はどのように選べますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "宿泊予約時にフレンチコースまたは和食コースを選択できます。連泊される場合は、1泊目をフレンチ、2泊目を和食と組み合わせて両方の味を楽しむスタイルが大変人気です。アレルギーや苦手な食材についても事前相談に応じて細やかに対応してくれます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "11月〜12月に車で扉温泉へ行く場合、冬用タイヤは必須ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "標高1000mを超える山峡に位置するため、11月中旬以降は平野部で雨でも現地では雪になることが珍しくありません。また渓谷沿いの道路は日陰が多く凍結しやすいため、11月中旬以降にお車でアクセスする場合はスタッドレスタイヤの装着が絶対に必須です。運転に不安のある方は松本駅からの無料送迎バスのご利用を強くおすすめします。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "扉温泉「明神館」の立ち湯露天風呂は混浴ですか？", "acceptedAnswer": {"@type": "Answer", "text": "立ち湯露天風呂『雪月花』は大浴場エリアに併設されており、時間帯による男女完全入れ替え制、または男女別に分かれておりますので、どなたでも安心してご利用いただけます。水着の着用は不要で、自然の息吹を肌でダイレクトに感じながらご入浴いただけます。"}}, {"@type": "Question", "name": "夕食の「ナチュレフレンチ」と「創作和食」はどのように選べますか？", "acceptedAnswer": {"@type": "Answer", "text": "宿泊予約時にフレンチコースまたは和食コースを選択できます。連泊される場合は、1泊目をフレンチ、2泊目を和食と組み合わせて両方の味を楽しむスタイルが大変人気です。アレルギーや苦手な食材についても事前相談に応じて細やかに対応してくれます。"}}, {"@type": "Question", "name": "11月〜12月に車で扉温泉へ行く場合、冬用タイヤは必須ですか？", "acceptedAnswer": {"@type": "Answer", "text": "標高1000mを超える山峡に位置するため、11月中旬以降は平野部で雨でも現地では雪になることが珍しくありません。また渓谷沿いの道路は日陰が多く凍結しやすいため、11月中旬以降にお車でアクセスする場合はスタッドレスタイヤの装着がぜひ必須です。運転に不安のある方は松本駅からの無料送迎バスのご利用を強くおすすめします。"}}]
             }
           ])
         }}
@@ -98,7 +73,7 @@ export default function LuxuryWinterFeaturePage() {
           <ChevronRight className="w-3 h-3 text-slate-400" />
           <Link href="/features/" className="hover:text-slate-800 transition">特集一覧</Link>
           <ChevronRight className="w-3 h-3 text-slate-400" />
-          <span className="text-slate-800 font-medium truncate max-w-xs">【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野・松本奥座敷！渓流立ち湯雪見露天風呂と信州オーガニックフレンチ・自然に抱かれる最高峰ウェルネスリトリート名宿5選</span>
+          <span className="text-slate-800 font-medium truncate max-w-xs">【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野！渓流立ち湯雪見露天風呂と信州オーガニックフレンチ・自然に抱かれる最高峰ウェルネスリトリート名宿5選</span>
         </div>
       </div>
 
@@ -110,14 +85,21 @@ export default function LuxuryWinterFeaturePage() {
             <Sparkles className="w-3.5 h-3.5" />
             <span>2026-2027年 憧れの高級宿・ラグジュアリー特選</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野・松本奥座敷！渓流立ち湯雪見露天風呂と信州オーガニックフレンチ・自然に抱かれる最高峰ウェルネスリトリート名宿5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野！渓流立ち湯雪見露天風呂と信州オーガニックフレンチ・自然に抱かれる最高峰ウェルネスリトリート名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             国定公園の豊かな山峡、薄川の清流沿いに佇む長野・松本の奥座敷「扉温泉」。世界の一流ホテル・レストランのみが加盟を許される「ルレ・エ・シャトー」に名を連ねる名門「明神館」をはじめ、初冬の静寂と自然の調和を五感で味わう最高峰リゾート。渓流と一体化する名物「雪見立ち湯露天風呂」や、無農薬自家農園野菜と信州プレミアム牛を用いたモダンフレンチ・創作和食懐石。日常の喧騒から完全に解き放たれる極上リトリート名宿5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野・松本奥座敷"} url={"https://croud-travel.pages.dev/winter-nagano-tobira-onsen-myojinkan-relais-chateaux-shinshu-french-stay/"} />
+        <ShareButtons title={"【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野"} url={"https://croud-travel.pages.dev/winter-nagano-tobira-onsen-myojinkan-relais-chateaux-shinshu-french-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -544,7 +526,7 @@ export default function LuxuryWinterFeaturePage() {
             <h4 className="text-sm md:text-base font-bold text-slate-900 flex items-start gap-2"><span className="text-rose-600 font-black shrink-0">Q.</span>
               <span>11月〜12月に車で扉温泉へ行く場合、冬用タイヤは必須ですか？</span></h4>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              標高1000mを超える山峡に位置するため、11月中旬以降は平野部で雨でも現地では雪になることが珍しくありません。また渓谷沿いの道路は日陰が多く凍結しやすいため、11月中旬以降にお車でアクセスする場合はスタッドレスタイヤの装着が絶対に必須です。運転に不安のある方は松本駅からの無料送迎バスのご利用を強くおすすめします。
+              標高1000mを超える山峡に位置するため、11月中旬以降は平野部で雨でも現地では雪になることが珍しくありません。また渓谷沿いの道路は日陰が多く凍結しやすいため、11月中旬以降にお車でアクセスする場合はスタッドレスタイヤの装着がぜひ必須です。運転に不安のある方は松本駅からの無料送迎バスのご利用を強くおすすめします。
             </p>
           </div>
           </div>
@@ -571,9 +553,18 @@ export default function LuxuryWinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野・松本奥座敷"} url={"https://croud-travel.pages.dev/winter-nagano-tobira-onsen-myojinkan-relais-chateaux-shinshu-french-stay/"} />
+        <ShareButtons title={"【世界基準ルレ・エ・シャトー加盟「明神館」と山峡の秘湯】2026-2027年11-12月初冬の長野"} url={"https://croud-travel.pages.dev/winter-nagano-tobira-onsen-myojinkan-relais-chateaux-shinshu-french-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」新春初詣！日本五大稲荷・冬の伝統熱々郷土料理「うずめ飯」＆幻の石見和牛厳選名宿5選',
-  description: '周囲を山々に囲まれた山陰の小京都・島根県津和野。11〜1月は雪化粧した武家屋敷の白壁となまこ壁。',
+  title: '【冬の島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」',
+  description: '周囲を山々に囲まれた山陰の小京都・島根県津和野。11〜1月は雪化粧した武家屋敷の白壁となまこ壁。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '太皷谷稲成神社 初詣 千本鳥居, 津和野 殿町通り 雪景色, うずめ飯 元祖 津和野, 石見和牛 冬, ゆとりろ津和野, 若槻 津和野, 島根 冬 旅行, 山陰の小京都 津和野 観光',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-shimane-tsuwano-taikodani-inari-hatsumode-uzumemeshi-iwamigyu-stay/'
   },
   openGraph: {
-    title: '【11・12・1月島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」新春初詣！日本五大稲荷・冬の伝統熱々郷土料理「うずめ飯」＆幻の石見和牛厳選名宿5選',
-    description: '周囲を山々に囲まれた山陰の小京都・島根県津和野。11〜1月は雪化粧した武家屋敷の白壁となまこ壁。',
+    title: '【冬の島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」',
+    description: '周囲を山々に囲まれた山陰の小京都・島根県津和野。11〜1月は雪化粧した武家屋敷の白壁となまこ壁。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-shimane-tsuwano-taikodani-inari-hatsumode-uzumemeshi-iwamigyu-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function ShimaneTsuwanoWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」新春初詣！日本五大稲荷・冬の伝統熱々郷土料理「うずめ飯」＆幻の石見和牛厳選名宿5選",
+    "headline": "【冬の島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」",
     "description": "周囲を山々に囲まれた山陰の小京都・島根県津和野。11〜1月は雪化粧した武家屋敷の白壁となまこ壁、堀割を泳ぐ色鮮やかな錦鯉が情緒あふれる冬景色を描き出します。日本五大稲荷の一つ「太皷谷稲成神社」では、約1000本の朱塗りの千本鳥居トンネルを登り新年の願望成就を祈る新春初詣。江戸時代から伝わる熱々の伝統郷土料理「うずめ飯」に舌鼓を打ち、幻の黒毛和牛「石見和牛」や銘酒「初陣」を堪能。歴史と静寂に包まれる名湯宿に寛ぐ冬の特選名宿5選。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/184494/184494.jpg",
     "datePublished": "2026-10-25T09:00:00+09:00",
@@ -87,53 +87,7 @@ export default function ShimaneTsuwanoWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "日本五大稲荷「太皷谷稲成神社」の由緒と、なぜ「稲荷」ではなく「稲成」と書く？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "太皷谷稲成神社（たいこだにいなりじんじゃ）は、江戸時代の安永2年（1773年）、津和野藩第7代藩主・亀井矩貞公が藩の安寧と領民の幸福を祈願し、京都の伏見稲荷大社から勧請して城山の太皷谷に創祀したのが始まりです。全国に約3万社ある稲荷神社の中で「稲荷」ではなく「稲成」の文字を用いる極めて珍しい神社で、これは「お願い事がよく成就する（願いが成る）」という意味が込められています。約1000本もの朱塗りの鳥居が連なる石段の参道は壮観で、新春には開運厄除け・商売繁盛・願望成就を願う参拝者で賑わいます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "津和野の冬の伝統郷土料理「うずめ飯」とは？その歴史と独特の食べ方は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "「うずめ飯（うずめめし）」は、日本五大名飯の一つにも数えられる津和野に古くから伝わる伝統郷土料理です。江戸時代、倹約令が出されていた時代に役人の目を盗んで具材を贅沢に楽しむため、あるいは山陰の厳しい冬に来客をもてなすため、ご飯の下に具材を「埋めた（うずめた）」ことが名前の由来とされています。丼の底に細かく刻んで煮込んだ椎茸、人参、里芋、豆腐などを敷き詰め、その上にご飯を盛り、刻み海苔と本わさびを乗せ、熱々の鰹出汁をかけていただきます。わさびを溶かしながらご飯をかき混ぜると、下から滋味豊かな具材が次々と現れ、身体の芯から温まる絶妙な一杯です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の津和野「殿町通り」となまこ壁・掘割の錦鯉の見どころは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "殿町通り（とのまちどおり）は、津和野藩の家老屋敷が建ち並んでいた歴史的な通りで、白壁となまこ壁、武家屋敷門が連なる山陰の小京都の象徴です。通りの脇を流れる掘割には、約2万匹もの色鮮やかな錦鯉が泳いでいます。冬（12〜1月）に雪が降ると、屋根や塀の上に積もった白い雪となまこ壁のコントラストが格別の風雅さを醸し出し、冷たい水の中を優雅に泳ぐ赤や白の錦鯉の姿が情緒豊かな絵画のような情景を創り出します。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "幻の黒毛和牛「石見和牛」の特徴と、冬におすすめの調理法は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "石見和牛（いわみぎゅう）は、島根県西部（石見地方）の豊かな自然環境の中で、厳格な基準のもと未経産の雌牛を中心に肥育される希少な黒毛和牛です。年間の出荷頭数が数百頭程度と非常に少なく、幻の和牛と称されています。肉質は赤身の味が非常に濃厚で、脂の融点が低いため、口の中の温度でさらりと溶けるのが特徴。冬は陶板焼きやステーキで香ばしく焼き上げるか、すき焼きにして旨味を凝縮させるのがおすすめ。津和野の老舗酒蔵の地酒「初陣」と合わせると至高の相性を誇ります。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬（11・12・1月）の津和野へのアクセスと、山陰の雪道・運転の注意点は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "鉄道を利用する場合、新幹線停車駅のJR小郡（新山口）駅からJR山口線の特急「スーパーおき」で津和野駅まで約1時間で快適に直結しています。車を利用する場合、中国自動車道（六日市ICまたは小郡IC）を経由して国道9号線を利用します。津和野は盆地かつ山間部に位置するため、12月中旬〜2月は日本海側気候の影響で積雪や路面凍結が発生します。特に峠越えの区間は積雪が多いため、冬期に車で訪れる際は必ずスタッドレスタイヤを装着し、チェーンを携行してください。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function ShimaneTsuwanoWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-red-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -293,6 +242,13 @@ export default function ShimaneTsuwanoWinterFeaturePage() {
               11月・12月・1月冬の山陰の小京都・津和野探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「島根・津和野＆太皷谷稲成神社」<br className="hidden sm:inline" /> 日本五大稲荷「太皷谷稲成神社」千本鳥居の新春初詣と雪の殿町通り！<br /> 熱々伝統「うずめ飯」＆幻の石見和牛を味わう厳選名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-stone-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               静謐な山あいに佇む山陰の小京都・津和野。白銀の雪化粧をまとう武家屋敷のなまこ壁と、清らかな掘割を泳ぐ優雅な錦鯉。約1000本もの朱塗りの鳥居トンネルが山肌を彩る日本五大稲荷「太皷谷稲成神社」で迎える新春初詣。江戸の知恵が息づく熱々の伝統郷土料理「うずめ飯」と、口の中でとろける幻の「石見和牛」。津和野温泉の柔らかな湯に浸かり、歴史の深奥に触れる冬の特選旅をご案内します。
             </p>
@@ -310,7 +266,7 @@ export default function ShimaneTsuwanoWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」新春初詣！日本五大稲荷・冬の伝統熱々郷土料理「うずめ飯」＆幻の石見和牛厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-taikodani-inari-hatsumode-uzumemeshi-iwamigyu-stay/"} />
+        <ShareButtons title={"【冬の島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-taikodani-inari-hatsumode-uzumemeshi-iwamigyu-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -597,7 +553,7 @@ export default function ShimaneTsuwanoWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」新春初詣！日本五大稲荷・冬の伝統熱々郷土料理「うずめ飯」＆幻の石見和牛厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-taikodani-inari-hatsumode-uzumemeshi-iwamigyu-stay/"} />
+        <ShareButtons title={"【冬の島根】山陰の小京都「津和野」雪化粧の殿町通りとなまこ壁・朱塗りの千本鳥居「太皷谷稲成神社」"} url={"https://croud-travel.pages.dev/winter-shimane-tsuwano-taikodani-inari-hatsumode-uzumemeshi-iwamigyu-stay/"} />
       </div>
       </main>
       </article>

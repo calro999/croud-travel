@@ -4,11 +4,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: "玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯＆山陰味覚会席ガイド",
+  title: "玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯",
   description: '『出雲国風土記』に「一度洗えば容姿端麗、再び浴びれば万病治癒」と記された日本最古の美肌温泉・玉造温泉を楽天ふるさと納税で満喫！出雲大社への良縁祈願とセットで訪れたい老舗旅館「佳翠苑 皆美」、日本一の混浴大露天風呂を誇る「長楽園」、花あふれる純和風宿「白石家」を徹底解説。',
   keywords: '玉造温泉 ふるさと納税,出雲大社 温泉 旅館,佳翠苑皆美 ふるさと納税,長楽園 玉造温泉 クーポン,松江市 ふるさと納税 宿泊',
   openGraph: {
-    title: "玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯＆山陰味覚会席ガイド",
+    title: "玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯",
     description: '『出雲国風土記』に「一度洗えば容姿端麗、再び浴びれば万病治癒」と記された日本最古の美肌温泉・玉造温泉を楽天ふるさと納税で満喫！出雲大社への良縁祈願とセットで訪れたい老舗旅館「佳翠苑 皆美」、日本一の混浴大露天風呂を誇る「長楽園」、花あふれる純和風宿「白石家」を徹底解説。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-tamatsukuri-onsen-izumo-beauty-stay/',
@@ -45,7 +45,7 @@ export default function FurusatoTaxArticle() {
     <main className="min-h-screen bg-stone-50 text-stone-900 leading-relaxed font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「玉造温泉 佳翠苑 皆美」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「玉造温泉 佳翠苑 皆美」へは、米子自動車道 国道9号線で約50分。最寄りの玉造温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「玉造温泉 佳翠苑 皆美」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「玉造温泉 佳翠苑 皆美」は『旬を生かした伝統料理と4つのお風呂を満喫できる宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「玉造温泉 佳翠苑 皆美」と「玉造温泉 湯之助の宿 長楽園」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「玉造温泉 佳翠苑 皆美」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「玉造温泉 佳翠苑 皆美」へは、米子自動車道 国道9号線で約50分。最寄りの玉造温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「玉造温泉 佳翠苑 皆美」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「玉造温泉 佳翠苑 皆美」は『旬を生かした伝統料理と4つのお風呂を満喫できる宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「玉造温泉 佳翠苑 皆美」と「玉造温泉 湯之助の宿 長楽園」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -57,7 +57,14 @@ export default function FurusatoTaxArticle() {
             <span>•</span>
             <span>自治体公認 宿泊割引</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯＆山陰味覚会席ガイド｜佳翠苑皆美・長楽園・白石家</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯｜佳翠苑皆美・長楽園・白石家</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base max-w-2xl mx-auto pt-2 leading-relaxed">
             『出雲国風土記』に「一度洗えば容姿端麗、再び浴びれば万病治癒」と記された日本最古の美肌温泉・玉造温泉を楽天ふるさと納税で満喫！出雲大社への良縁祈願とセットで訪れたい老舗旅館「佳翠苑 皆美」、日本一の混浴大露天風呂を誇る「長楽園」、花あふれる純和風宿「白石家」を徹底解説。
           </p>
@@ -71,7 +78,7 @@ export default function FurusatoTaxArticle() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯＆山陰味覚会席ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-tamatsukuri-onsen-izumo-beauty-stay/"} />
+        <ShareButtons title={"玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯"} url={"https://croud-travel.pages.dev/furusato-tax-tamatsukuri-onsen-izumo-beauty-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-12">
@@ -206,7 +213,7 @@ export default function FurusatoTaxArticle() {
             </div>
           
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -514,7 +521,7 @@ export default function FurusatoTaxArticle() {
               </Link>
             </li>
             <li>
-              <Link href="/furusato-tax-kinosaki-onsen-sotoyu-crab-stay/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
+              <Link href="/posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
                 <span>▸</span> 城崎温泉 外湯めぐり＆松葉ガニ・但馬牛ステイ特集
               </Link>
             </li>
@@ -644,7 +651,17 @@ export default function FurusatoTaxArticle() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯＆山陰味覚会席ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-tamatsukuri-onsen-izumo-beauty-stay/"} />
+        <ShareButtons title={"玉造温泉をふるさと納税でお得に旅する！出雲大社参拝と神の湯美肌ステイ！化粧水いらずの名湯"} url={"https://croud-travel.pages.dev/furusato-tax-tamatsukuri-onsen-izumo-beauty-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 玉造温泉をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-tamatsukuri-onsen-izumo-beauty-stay" />
 </div>

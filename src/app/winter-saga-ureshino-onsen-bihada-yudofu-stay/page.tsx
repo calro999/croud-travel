@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選',
+  title: '【冬の嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選',
   description: '斐乃上温泉、喜連川温泉と並び「日本三大美肌の湯」として名高い佐賀県・嬉野温泉。11月から12月にかけて恋しくなる冬の名物「とろける温泉湯豆腐」。',
   keywords: '嬉野温泉 宿泊 11月 12月, 嬉野温泉湯豆腐 旅館, 和多屋別荘 嬉野, 大正屋 嬉野温泉, 茶心の宿 和楽園, 椎葉山荘 嬉野, 日本三大美肌の湯 佐賀, 佐賀牛 嬉野温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-saga-ureshino-onsen-bihada-yudofu-stay/",
   },
   openGraph: {
-    title: '【11・12月嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選',
+    title: '【冬の嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選',
     description: '斐乃上温泉、喜連川温泉と並び「日本三大美肌の湯」として名高い佐賀県・嬉野温泉。11月から12月にかけて恋しくなる冬の名物「とろける温泉湯豆腐」。',
     url: 'https://croud-travel.pages.dev/winter-saga-ureshino-onsen-bihada-yudofu-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/40527/40527.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選",
+        alt: "【冬の嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function UreshinoWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-saga-ureshino-onsen-bihada-yudofu-stay#article",
-        "headline": "【11・12月嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選",
+        "headline": "【冬の嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選",
         "description": "斐乃上温泉、喜連川温泉と並び「日本三大美肌の湯」として名高い佐賀県・嬉野温泉。11月から12月にかけて恋しくなる冬の名物「とろける温泉湯豆腐」、嬉野茶の茶香炉が漂う風情豊かな温泉街、とろみのある重曹泉の露天風呂、そして最高峰A5ランク佐賀牛を心ゆくまで堪能する名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/40527/40527.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -262,6 +262,13 @@ export default function UreshinoWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月嬉野温泉の日本三大美肌湯と冬情緒】<br className="hidden sm:inline" />
             嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             神功皇后の伝説が息づく「日本三大美肌の湯」嬉野温泉。冬の寒さを優しく包むぬめりのある重曹泉。淡雪のようにとろける名物「嬉野温泉湯豆腐」と、香ばしい嬉野茶の茶香炉、そして最高峰A5ランク佐賀牛を味わう大人の九州冬旅。
           </p>
@@ -272,7 +279,7 @@ export default function UreshinoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選"} url={"https://croud-travel.pages.dev/winter-saga-ureshino-onsen-bihada-yudofu-stay/"} />
+        <ShareButtons title={"【冬の嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選"} url={"https://croud-travel.pages.dev/winter-saga-ureshino-onsen-bihada-yudofu-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -300,7 +307,7 @@ export default function UreshinoWinterPage() {
             嬉野温泉は、島根県斐乃上温泉、栃木県喜連川温泉とともに「日本三大美肌の湯」に選定されています。無色透明でとろみのあるナトリウム-炭酸水素塩・塩化物泉は、入浴した瞬間に肌がぬるりとして、角質や余分な皮脂を優しく洗い流してくれる天然の美容液のようなお湯。湯上がりには肌がつるつるになり、高い保湿効果で冬の乾燥から肌をしっかりと守ってくれます。
           </p>
           <p className="text-stone-700 leading-relaxed text-sm sm:text-base">
-            11月・12月の冬を迎えると、嬉野の温泉街は名産「嬉野茶」を焚く茶香炉の清々しい香りに包まれます。そして冬の食卓の主役が、嬉野の奇跡の郷土料理「温泉湯豆腐」。嬉野の温泉水で煮込むことで、豆腐の角が丸くなり、まるで淡雪のようにふわふわ・とろとろに溶け出します。白濁した豆乳スープをごまだれやポン酢でいただく熱々の湯豆腐は、身体の芯から温まる冬の極上のご馳走。さらに佐賀が世界に誇る最高級黒毛和牛「佐賀牛」の霜降りステーキとともに、五感を満たす至福の冬旅が約束されます。
+            11月・12月の冬を迎えると、嬉野の温泉街は名産「嬉野茶」を焚く茶香炉の清々しい香りに包まれます。そして冬の食卓の主役が、嬉野の奇跡の郷土料理「温泉湯豆腐」。嬉野の温泉水で煮込むことで、豆腐の角が丸くなり、まるで淡雪のようにふわふわ・とろとろに溶け出します。白濁した豆乳スープをごまだれやポン酢でいただく熱々の湯豆腐は、身体の芯から温まる冬の極上のご馳走。さらに佐賀が世界に誇る極上黒毛和牛「佐賀牛」の霜降りステーキとともに、五感を満たす至福の冬旅が約束されます。
           </p>
           
           <div className="bg-emerald-50/70 rounded-2xl p-5 border border-emerald-200/70 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
@@ -672,7 +679,17 @@ export default function UreshinoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選"} url={"https://croud-travel.pages.dev/winter-saga-ureshino-onsen-bihada-yudofu-stay/"} />
+        <ShareButtons title={"【冬の嬉野温泉の日本三大美肌湯と冬情緒】嬉野茶の香りと名物とろける温泉湯豆腐＆極上佐賀牛の宿5選"} url={"https://croud-travel.pages.dev/winter-saga-ureshino-onsen-bihada-yudofu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-saga-ureshino-onsen-bihada-yudofu-stay" />
 </div>

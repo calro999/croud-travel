@@ -52,6 +52,13 @@ export default function Page() {
             <span>URABANDAI & GOSHIKINUMA GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「福島・磐梯高原＆裏磐梯・五色沼」五色沼神秘の湖沼群・桧原湖カヌー＆高原リゾート宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             明治21年の磐梯山大噴火によって川が堰き止められ、奇跡的に誕生した神秘の高原地帯「裏磐梯」。水酸化鉄などの鉱物成分と光の反射により沼ごとにエメラルドグリーン、コバルトブルー、ターコイズと色彩を変える「五色沼湖沼群」。手漕ぎボートやカヌーで島々を巡る「桧原湖」。秋には黄金色のブナ原生林が全山を染め上げます。日常を離れ、清らかな水と森に包まれる高原リゾートステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「裏磐梯レイクリゾート 迎賓館 猫魔離宮」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「裏磐梯レイクリゾート 迎賓館 猫魔離宮」へは、ＪＲ猪苗代駅より車で約30分（無料送迎バス有）。最寄りの猪苗代駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「裏磐梯レイクリゾート 迎賓館 猫魔離宮」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「裏磐梯レイクリゾート 迎賓館 猫魔離宮」は『気取らない贅沢、心やわらぐ宮殿リゾートで非日常体験を。宿泊者専用温泉を完備。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「裏磐梯レイクリゾート 迎賓館 猫魔離宮」と「裏磐梯レイクリゾート 本館 五色の森」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「裏磐梯レイクリゾート 迎賓館 猫魔離宮」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「裏磐梯レイクリゾート 迎賓館 猫魔離宮」へは、ＪＲ猪苗代駅より車で約30分（無料送迎バス有）。最寄りの猪苗代駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「裏磐梯レイクリゾート 迎賓館 猫魔離宮」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「裏磐梯レイクリゾート 迎賓館 猫魔離宮」は『気取らない贅沢、心やわらぐ宮殿リゾートで非日常体験を。宿泊者専用温泉を完備。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「裏磐梯レイクリゾート 迎賓館 猫魔離宮」と「裏磐梯レイクリゾート 本館 五色の森」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -787,6 +794,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"福島・裏磐梯＆五色沼：神秘の湖沼群・桧原湖カヌー＆磐梯高原リゾート宿 厳選ガイド"} url={"https://croud-travel.pages.dev/fukushima-urabandai-goshikinuma-lake-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="fukushima-urabandai-goshikinuma-lake-stay" />
 </div>

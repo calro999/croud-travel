@@ -50,6 +50,13 @@ export default function AutumnBudgetHotelsPage() {
             <span>世界唯一ばんえい十勝＆名物炭火焼き十勝豚丼・天然モール温泉</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">「帯広駅前」ばんえい競馬＆名物十勝豚丼！<br className="hidden sm:inline" />3,000円台〜泊まれる格安・高コスパ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base text-amber-100/90 max-w-2xl mx-auto leading-relaxed">
             体重1トンを超える巨大な輓馬（ばんば）が鉄ソリを曳いて障害を越える世界唯一の「ばんえい十勝」。十勝平野の秋の豊かな収穫、炭火で香ばしく焼き上げた厚切り豚肉に秘伝の甘辛ダレが絡む「十勝豚丼」や六花亭の焼きたてパイ。琥珀色の美肌湯「天然モール温泉」が湧く帯広駅周辺で、3,000円台〜泊まれる優良ホテルを厳選。
           </p>
@@ -564,7 +571,17 @@ export default function AutumnBudgetHotelsPage() {
         <ShareButtons title={"帯広駅前：ばんえい十勝の迫力＆名物十勝豚丼・モール温泉！3,000円台〜泊まれる格安ホテル5選"} url={"https://croud-travel.pages.dev/autumn-budget-hokkaido-obihiro-station-tokachi-butadon-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-hokkaido-obihiro-station-tokachi-butadon-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-hokkaido-obihiro-station-tokachi-butadon-hotels-stay" />
         </div>
 
       </main>

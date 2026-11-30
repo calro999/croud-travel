@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/nagano-shibu-solo-retreat-onsen-stay/" },
-  title: '信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿',
+  title: '信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛',
   description: '開湯1300年・石畳の街並みが美しい信州渋温泉！自家源泉かけ流しの展望風呂と信州の味覚が評判の「大陽館 ヤマト屋」、大正レトロな佇まいと温かいもてなしが心地よい「渋白銀屋旅館」、風情ある純和風建築で源泉を満喫できる「安代館」を楽天API最新データに基づき徹底比較。',
   keywords: '渋温泉 一人旅 宿,渋温泉 ホテル 一人,大陽館 ヤマト屋,渋白銀屋旅館,安代館,渋温泉 九湯めぐり ひとり旅',
   openGraph: {
-    title: '信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿',
+    title: '信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛',
     description: '開湯1300年・石畳の街並みが美しい信州渋温泉！自家源泉かけ流しの展望風呂と信州の味覚が評判の「大陽館 ヤマト屋」、大正レトロな佇まいと温かいもてなしが心地よい「渋白銀屋旅館」、風情ある純和風建築で源泉を満喫できる「安代館」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/nagano-shibu-solo-retreat-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿',
+    headline: '信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛',
     description: '開湯1300年・石畳の街並みが美しい信州渋温泉！自家源泉かけ流しの展望風呂と信州の味覚が評判の「大陽館 ヤマト屋」、大正レトロな佇まいと温かいもてなしが心地よい「渋白銀屋旅館」、風情ある純和風建築で源泉を満喫できる「安代館」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             長野・信州渋温泉ひとり旅＆九湯めぐり石畳おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「信州渋温泉ひとり旅・九湯めぐり石畳おこもり」大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿"} url={"https://croud-travel.pages.dev/nagano-shibu-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛"} url={"https://croud-travel.pages.dev/nagano-shibu-solo-retreat-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -359,18 +366,18 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/furusato-tax-nagano-suwa-lake-kirigamine-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-nagano-suwa-kirigamine-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">長野・諏訪湖＆霧ヶ峰高原！上諏訪温泉の琥珀美肌湯と信州サーモン・信州牛</span>
             </a>
-            <a href="/nagano-azumino-wasabi-hotaka-art-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/nagano-azumino-wasabi-hotaka-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">長野・安曇野＆穂高温泉：大王わさび農場・蓼川カヤック＆アートライン宿 厳選ガイド</span>
             </a>
@@ -421,9 +428,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -607,7 +614,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛！スノーモンキー近隣のノスタルジック温泉街厳選3宿"} url={"https://croud-travel.pages.dev/nagano-shibu-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"信州渋温泉ひとり旅・九湯めぐり石畳おこもり：大正ロマン木造建築・厄除巡浴・信州牛"} url={"https://croud-travel.pages.dev/nagano-shibu-solo-retreat-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="nagano-shibu-solo-retreat-onsen-stay" />
 </div>

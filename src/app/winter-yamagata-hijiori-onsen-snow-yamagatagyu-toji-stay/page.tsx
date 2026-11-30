@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛・肘折幻想雪回廊を巡る名宿5選',
+  title: '【冬の山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛',
   description: '11月から1月、出羽三山の主峰・月山の麓に位置する山形県大蔵村「肘折温泉」は、静謐な雪景色と開湯1200年の重厚な湯治文化が旅人を迎えます。',
   keywords: '肘折温泉 宿泊, 肘折温泉 湯治, 山形牛 宿, 肘折温泉 納豆汁, 肘折幻想雪回廊, 丸屋旅館 肘折, 元河原湯 肘折, 11月 12月 1月 山形旅行, 豪雪温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/"
   },
   openGraph: {
-    title: '【11・12・1月山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛・肘折幻想雪回廊を巡る名宿5選',
+    title: '【冬の山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛',
     description: '11月から1月、出羽三山の主峰・月山の麓に位置する山形県大蔵村「肘折温泉」は、静謐な雪景色と開湯1200年の重厚な湯治文化が旅人を迎えます。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/',
     siteName: '旅宿クラウド',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "11・12・1月山形：豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛・肘折幻想雪回廊を巡る名宿5選",
-    description: "11月から1月、出羽三山の主峰・月山の麓に位置する山形県大蔵村「肘折温泉」は、静謐な雪景色と開湯1200年の重厚な湯治文化が旅人を迎えます。日本屈指の豪雪地帯として知られる肘折は、銅山川沿いに木造三層楼閣が立ち並び、冬になると数メートルもの雪に包まれてまるで水墨画のような幽玄の世界へ。黄金色に濁る自家源泉（ナトリウム-塩化物・炭酸水素塩温泉）は、体の芯まで熱を行き渡らせる「あたたまりの薬湯」として名高く、初冬から厳冬期の冷えた体を優しく包み込みます。夕食には山形の冬の滋味「名物納豆汁」や温かい郷土鍋、きめ細かな霜降りを誇る最高級「山形牛」の陶板焼きが並び、心まで温まるひとときを提供。1月下旬から巨大な雪壁を無数のロウソクが照らす「肘折幻想雪回廊」の絶景とともに、本物の湯治情緒に浸れる厳選5宿を徹底ガイドします。",
+    description: "11月から1月、出羽三山の主峰・月山の麓に位置する山形県大蔵村「肘折温泉」は、静謐な雪景色と開湯1200年の重厚な湯治文化が旅人を迎えます。日本屈指の豪雪地帯として知られる肘折は、銅山川沿いに木造三層楼閣が立ち並び、冬になると数メートルもの雪に包まれてまるで水墨画のような幽玄の世界へ。黄金色に濁る自家源泉（ナトリウム-塩化物・炭酸水素塩温泉）は、体の芯まで熱を行き渡らせる「あたたまりの薬湯」として名高く、初冬から厳冬期の冷えた体を優しく包み込みます。夕食には山形の冬の滋味「名物納豆汁」や温かい郷土鍋、きめ細かな霜降りを誇る極上「山形牛」の陶板焼きが並び、心まで温まるひとときを提供。1月下旬から巨大な雪壁を無数のロウソクが照らす「肘折幻想雪回廊」の絶景とともに、本物の湯治情緒に浸れる厳選5宿を徹底ガイドします。",
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/109376/109376.jpg']
   }
 };
@@ -50,8 +50,8 @@ export default function YamagataHijioriOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/"
         },
-        "headline": "【11・12・1月山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛・肘折幻想雪回廊を巡る名宿5選",
-        "description": "11月から1月、出羽三山の主峰・月山の麓に位置する山形県大蔵村「肘折温泉」は、静謐な雪景色と開湯1200年の重厚な湯治文化が旅人を迎えます。日本屈指の豪雪地帯として知られる肘折は、銅山川沿いに木造三層楼閣が立ち並び、冬になると数メートルもの雪に包まれてまるで水墨画のような幽玄の世界へ。黄金色に濁る自家源泉（ナトリウム-塩化物・炭酸水素塩温泉）は、体の芯まで熱を行き渡らせる「あたたまりの薬湯」として名高く、初冬から厳冬期の冷えた体を優しく包み込みます。夕食には山形の冬の滋味「名物納豆汁」や温かい郷土鍋、きめ細かな霜降りを誇る最高級「山形牛」の陶板焼きが並び、心まで温まるひとときを提供。1月下旬から巨大な雪壁を無数のロウソクが照らす「肘折幻想雪回廊」の絶景とともに、本物の湯治情緒に浸れる厳選5宿を徹底ガイドします。",
+        "headline": "【冬の山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛",
+        "description": "11月から1月、出羽三山の主峰・月山の麓に位置する山形県大蔵村「肘折温泉」は、静謐な雪景色と開湯1200年の重厚な湯治文化が旅人を迎えます。日本屈指の豪雪地帯として知られる肘折は、銅山川沿いに木造三層楼閣が立ち並び、冬になると数メートルもの雪に包まれてまるで水墨画のような幽玄の世界へ。黄金色に濁る自家源泉（ナトリウム-塩化物・炭酸水素塩温泉）は、体の芯まで熱を行き渡らせる「あたたまりの薬湯」として名高く、初冬から厳冬期の冷えた体を優しく包み込みます。夕食には山形の冬の滋味「名物納豆汁」や温かい郷土鍋、きめ細かな霜降りを誇る極上「山形牛」の陶板焼きが並び、心まで温まるひとときを提供。1月下旬から巨大な雪壁を無数のロウソクが照らす「肘折幻想雪回廊」の絶景とともに、本物の湯治情緒に浸れる厳選5宿を徹底ガイドします。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/109376/109376.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -94,13 +94,7 @@ export default function YamagataHijioriOnsenWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay#faq",
-        "mainEntity": [{"@type":"Question","name":"肘折温泉の冬の積雪量やアクセス道路の除雪状況はどうですか？車で行けますか？","acceptedAnswer":{"@type":"Answer","text":"肘折温泉が位置する山形県最上郡大蔵村は、アメダスの積雪記録で全国トップクラス（平年でも2〜3メートル、厳冬期は4メートル超）を記録する日本有数の特別豪雪地帯です。しかしながら、地元自治体や除雪隊の技術は日本屈指であり、幹線道路である国道458号・県道57号は夜間早朝から完璧に除雪が行われています。ただし路面凍結や圧雪、吹雪による視界不良が起こりやすいため、自家用車の場合は必ずスタッドレスタイヤ（4WD推奨）を装着し、雪道運転に不慣れな方はJR新庄駅からの路線バス（山交バス肘折線）を利用するのが最も安全で確実です。"}},{"@type":"Question","name":"肘折温泉の名物「納豆汁」とはどのような郷土料理ですか？","acceptedAnswer":{"@type":"Answer","text":"「納豆汁」は、山形県内陸部（特に最上・庄内地方）で古くから冬の寒さを乗り切るために受け継がれてきた伝統的な汁物です。すり鉢で粒がなくなるまで滑らかにすり潰した納豆を味噌汁の出汁に溶き入れ、具材には「芋がら（ずいきの乾燥品）」、山菜（ワラビやゼンマイ）、角切りにした豆腐、油揚げ、こんにゃくなどをふんだんに加えます。仕上げに刻んだ小ねぎを散らすのが定番。納豆のとろみによって汁が冷めにくく、濃厚な発酵の旨味と食物繊維・タンパク質が凝縮されており、雪国の冷えた体を芯から温めてくれます。"}},{"@type":"Question","name":"肘折温泉の泉質と効能、湯治場としての特徴を教えてください。","acceptedAnswer":{"@type":"Answer","text":"肘折温泉の泉質は主に「ナトリウム-塩化物・炭酸水素塩温泉」です。源泉温度は50℃〜85℃と高温で、湧出時は無色透明ですが空気に触れると微細な鉄分や炭酸成分によって黄金色や笹濁り色に変化します。塩化物泉の優れた保温・保湿効果（塩分パック作用）と、炭酸水素塩泉の美肌洗浄効果（古い角質を軟化させて流す効果）を併せ持ち、古くから骨折や創傷、冷え性、関節リウマチ、胃腸病に効く「万病を癒やす奇跡の薬湯」として湯治客に親しまれてきました。"}},{"@type":"Question","name":"冬の風物詩「肘折幻想雪回廊」とは何ですか？いつ開催されますか？","acceptedAnswer":{"@type":"Answer","text":"「肘折幻想雪回廊」は、豪雪地帯の雪の壁を逆手に取った肘折温泉の冬の看板イベントです。例年1月下旬から2月の土曜日夜を中心に開催されます。温泉街の道路両脇にそびえ立つ高さ3〜4メートルを超える巨大な雪の回廊（雪壁）に、地元の人々が無数の横穴（雪洞）を掘り、中にロウソクを灯します。暗闇の中にほのかに浮かび上がる雪壁のオレンジ色の灯火は息を呑むほど幻想的で、木造三層のレトロな街並みと相まって一生忘れられない幻想的な雪国情緒を体験できます。"}},{"@type":"Question","name":"肘折温泉の有名な「朝市」は冬（11月〜1月）も開かれていますか？","acceptedAnswer":{"@type":"Answer","text":"肘折温泉の名物である道路上に地元のおばあちゃんたちが採れたて野菜や保存食を並べる屋外の「路上朝市」は、例年4月下旬から11月中旬頃まで開催されます。11月下旬以降の積雪期は路上朝市はお休みとなりますが、各旅館の売店や温泉街の商店（旧郵便局や地元商店）、いでゆ館などで地元特産の漬物（青菜漬けやあつみかぶ）、乾燥山菜、栃餅、地酒などを年中購入することができます。また冬ならではの静かな朝の湯巡り散策は格別の風情があります。"}}]
-      }
-    ]
+      }]
   };
 
   const hotelList = [
@@ -116,10 +110,10 @@ export default function YamagataHijioriOnsenWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F109376%2F109376.html",
               story: "創業明治元年、肘折温泉街の中心に凛と佇む「丸屋旅館」。わずか7室のみに限定された客室は、全室に畳敷きの心地よい和モダン空間と上質な寝具が設えられ、大人の静寂な湯治ステイを叶えてくれます。館内には青森ヒバや石造りの風情ある貸切風呂・大浴場が揃い、開湯1200年の歴史を誇る黄金色の自家源泉が惜しみなく掛け流されています。鉄分と炭酸水素塩を豊富に含む濃厚な湯は、湯上がりの肌をしっとりと滑らかに整え、長時間ぽかぽかとした温もりを持続。夕食は山形牛のステーキやすき焼きをはじめ、冬の肘折ならではの納豆汁や山菜・きのこの煮物など、手作りの郷土懐石が部屋食または個室で供されます。",
               roomTip: "数寄屋造りの趣を残した和モダン客室。雪化粧した温泉街の街並みを窓辺から眺めながら、挽きたての珈琲とともに静かな読書時間を過ごせます。",
-              gourmetTip: "「山形牛フィレステーキ＆手作り納豆汁懐石」。地元大蔵村の味噌とすり潰した納豆の芳醇なコク、最高級山形牛の口どけが絶妙に調和します。",
+              gourmetTip: "「山形牛フィレステーキ＆手作り納豆汁懐石」。地元大蔵村の味噌とすり潰した納豆の芳醇なコク、極上山形牛の口どけが絶妙に調和します。",
               highlights: [
                 "全7室の上質な隠れ宿＆青森ヒバと石造りの貸切風呂に注ぐ開湯1200年の黄金名湯",
-                "最高級山形牛フィレステーキ＆大蔵村特産の味噌で仕立てる手作り納豆汁懐石",
+                "極上山形牛フィレステーキ＆大蔵村特産の味噌で仕立てる手作り納豆汁懐石",
                 "雪化粧した温泉街の木造建築ビュー＆大人が静かに寛ぐ極上の冬籠もりステイ"
               ]
             },
@@ -247,6 +241,13 @@ export default function YamagataHijioriOnsenWinterPage() {
             11月・12月・1月限定 雪国湯治特集
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">「山形・肘折温泉」豪雪の奇跡・開湯1200年の黄金湯治と名物納豆汁＆極上山形牛・肘折幻想雪回廊を巡る名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed pt-2">
             積雪数メートルを誇る出羽の秘境・大蔵村肘折温泉。木造三層の楼閣が連なるノスタルジックな温泉街で、黄金色に濁る自家源泉と山形の伝統滋味「納豆汁」、霜降り山形牛を味わう冬籠もりの旅へ。
           </p>
@@ -258,7 +259,7 @@ export default function YamagataHijioriOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛・肘折幻想雪回廊を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/"} />
+        <ShareButtons title={"【冬の山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -285,7 +286,7 @@ export default function YamagataHijioriOnsenWinterPage() {
               肘折の湯の真骨頂は、空気に触れると黄金色や笹濁りに変化する濃厚な「ナトリウム-塩化物・炭酸水素塩温泉」です。豊富に含まれる塩分が肌の表面をヴェールのように覆って体温の放散を防ぐため、真冬の氷点下の気温でも湯上がりはずっと手足の先までポカポカ。さらに重曹成分（炭酸水素塩）が肌の角質をやわらげ、清浄に整えてくれます。
             </p>
             <p>
-              そして食の主役は、雪国の冬の知恵が生んだ「名物納豆汁」。すり潰した納豆と大蔵村特産の味噌を合わせ、芋がらや山菜を煮込んだとろみのある汁物は、口に運ぶたびに豊かな発酵の旨味が広がり、胃袋を優しく満たします。さらに最高級の肉質を誇る「山形牛」の陶板焼きやすき焼きが加われば、これ以上ない冬の贅沢。本記事では、楽天トラベルの最新空室・評価データをもとに、11月・12月・1月の肘折を最高に楽しむ名宿5選を徹底ご紹介します。
+              そして食の主役は、雪国の冬の知恵が生んだ「名物納豆汁」。すり潰した納豆と大蔵村特産の味噌を合わせ、芋がらや山菜を煮込んだとろみのある汁物は、口に運ぶたびに豊かな発酵の旨味が広がり、胃袋を優しく満たします。さらに極上の肉質を誇る「山形牛」の陶板焼きやすき焼きが加われば、これ以上ない冬の贅沢。本記事では、楽天トラベルの最新空室・評価データをもとに、11月・12月・1月の肘折を最高に楽しむ名宿5選を徹底ご紹介します。
             </p>
           </div>
         </section>
@@ -457,7 +458,7 @@ export default function YamagataHijioriOnsenWinterPage() {
               <ShoppingBag className="w-4 h-4 text-amber-800" />
               肘折・大蔵村の冬名物＆おみやげ手帖
             </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mt-2">雪国肘折で絶対に味わいたい冬の銘品とおすすめスポット</h2>
+            <h2 className="text-xl sm:text-2xl font-bold text-stone-900 mt-2">雪国肘折でぜひ味わいたい冬の銘品とおすすめスポット</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-stone-600 leading-relaxed">
@@ -541,14 +542,14 @@ export default function YamagataHijioriOnsenWinterPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-xs">
             <Link 
-              href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/" 
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/" 
               className="bg-white p-4 rounded-xl shadow-2xs hover:shadow-xs transition border border-stone-200/60 block space-y-1"
             >
               <span className="text-amber-700 font-bold block text-[10px]">山形・蔵王温泉</span>
               <p className="font-bold text-stone-800">幻想の樹氷ライトアップと強酸性美肌硫黄泉・極上山形牛を味わう名宿</p>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/" 
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/" 
               className="bg-white p-4 rounded-xl shadow-2xs hover:shadow-xs transition border border-stone-200/60 block space-y-1"
             >
               <span className="text-amber-700 font-bold block text-[10px]">山形・銀山温泉</span>
@@ -563,7 +564,17 @@ export default function YamagataHijioriOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛・肘折幻想雪回廊を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/"} />
+        <ShareButtons title={"【冬の山形】豪雪の奇跡・開湯1200年肘折温泉の黄金湯治と名物納豆汁＆極上山形牛"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-hijiori-onsen-snow-yamagatagyu-toji-stay" />
 </div>

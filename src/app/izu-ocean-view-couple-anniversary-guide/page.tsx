@@ -153,6 +153,13 @@ export default function IzuOceanViewCoupleAnniversaryGuidePage() {
           </div>
 
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight text-white drop-shadow-sm font-journal-serif">「熱海・伊豆 カップル客室露天風呂宿おすすめ」<br /> <span className="bg-gradient-to-r from-cyan-200 via-teal-100 to-emerald-200 bg-clip-text text-transparent"> 相模湾一望オーシャンビュー＆記念日ディナーの隠れ家 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-cyan-100/90 leading-relaxed max-w-2xl font-medium">
             誰の目も気にせず、目の前に広がる相模湾の水平線と波音を二人だけで独占する贅沢。客室露天風呂から眺める朝焼け、金目鯛や伊豆牛を堪能するお祝いディナー、夜のムーンロードまで、大切なパートナーの誕生日や記念日を忘れられない特別な時間にする大人のための隠れ家宿をご案内します。
@@ -301,7 +308,7 @@ export default function IzuOceanViewCoupleAnniversaryGuidePage() {
                           {hotel.address1} {hotel.address2 ? hotel.address2.slice(0, 8) : ""}
                         </span>
                       ) : null}
-                      {hotel.nearestStation ? (
+                      ,{hotel.nearestStation ? (
                         <span className="bg-slate-100 text-slate-700 font-medium px-2.5 py-0.5 rounded-md">
                           最寄: {hotel.nearestStation}駅
                         </span>
@@ -316,7 +323,7 @@ export default function IzuOceanViewCoupleAnniversaryGuidePage() {
                       </p>
                     ) : null}
 
-                    {hotel.access ? (
+                    ,{hotel.access ? (
                       <div className="text-xs text-slate-500 flex items-start gap-1.5">
                         <span className="shrink-0 text-cyan-600 font-bold">アクセス:</span>
                         <span>{hotel.access}</span>
@@ -443,6 +450,16 @@ export default function IzuOceanViewCoupleAnniversaryGuidePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"熱海・伊豆 カップル客室露天風呂宿おすすめ：相模湾一望オーシャンビュー＆記念日ディナーの隠れ家"} url={"https://croud-travel.pages.dev/izu-ocean-view-couple-anniversary-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="izu-ocean-view-couple-anniversary-guide" />
 </div>

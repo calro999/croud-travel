@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび・富山湾鮨を堪能する名宿5選',
+  title: '【冬の富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび',
   description: '11月から1月、富山湾沿岸（高岡・雨晴・射水新湊・富山市街）は、世界でも稀少な海越しに冠雪した標高3000m級立山連峰が浮かび上がる奇跡の冬絶景と。',
   keywords: '雨晴海岸 立山連峰 冬, 新湊 昼セリ カニ, 氷見 寒ブリ, 富山湾鮨, 雨晴温泉 磯はなび, リバーリトリート雅樂倶, ホテルニューオータニ高岡, 御宿野乃富山, 第一イン新湊, 11月 12月 1月 富山旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-toyama-amaharashi-shinminato-tateyama-crab-stay/"
   },
   openGraph: {
-    title: '【11・12・1月富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび・富山湾鮨を堪能する名宿5選',
+    title: '【冬の富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび',
     description: '11月から1月、富山湾沿岸（高岡・雨晴・射水新湊・富山市街）は、世界でも稀少な海越しに冠雪した標高3000m級立山連峰が浮かび上がる奇跡の冬絶景と。',
     url: 'https://croud-travel.pages.dev/winter-toyama-amaharashi-shinminato-tateyama-crab-stay/',
     siteName: '旅宿クラウド',
@@ -114,7 +114,7 @@ export default function ToyamaAmaharashiShinminatoWinterPage() {
       },
       {
         '@type': 'Question',
-        name: "11月〜1月の富山で絶対に味わうべき旬の冬グルメは何ですか？",
+        name: "11月〜1月の富山でぜひ味わうべき旬の冬グルメは何ですか？",
         acceptedAnswer: {
           '@type': 'Answer',
           text: "冬の富山湾は「天然の生け簀」と称され、年間を通じて最も魚介の旨味が凝縮する黄金期です。筆頭は11月解禁の本ズワイガニと紅ズワイガニ。特に新湊の昼セリで揚がるものは鮮度が抜群で、甘みたっぷりの身と濃厚なカニ味噌が楽しめます。また11月下旬〜12月に旬を迎える「氷見の寒ブリ」は、脂の乗りが最高潮に達し、刺身はもちろん熱々の「ブリしゃぶ」で食すと極上の味わいです。さらに冬でも透き通るような甘みを持つ「白えび」、富山湾の旬ネタ10貫で構成されるブランド寿司「富山湾鮨」、そして黒醤油のコクが染みる富山ブラックラーメンも必食です。"
@@ -247,7 +247,7 @@ export default function ToyamaAmaharashiShinminatoWinterPage() {
     "a": "通常、全国の漁港でのセリは早朝に行われますが、新湊漁港では漁場が港から極めて近い（船で20分〜30分程度）ため、午前中に出港して獲れた魚介をその日の午後13時からセリにかける独特の「昼セリ」が開催されます。特に9月から翌年5月にかけて行われる紅ズワイガニの昼セリでは、床一面に敷き詰められた深紅のカニの絨毯とセリ人の威勢の良い掛け声が大迫力です。隣接する「新湊きっときと市場」の観光インフォメーション窓口から事前予約（有料ガイドツアー等）で見学デッキから見学できるほか、市場内では茹でたてのカニをその場で解体して味わうことができます。"
   },
   {
-    "q": "11月〜1月の富山で絶対に味わうべき旬の冬グルメは何ですか？",
+    "q": "11月〜1月の富山でぜひ味わうべき旬の冬グルメは何ですか？",
     "a": "冬の富山湾は「天然の生け簀」と称され、年間を通じて最も魚介の旨味が凝縮する黄金期です。筆頭は11月解禁の本ズワイガニと紅ズワイガニ。特に新湊の昼セリで揚がるものは鮮度が抜群で、甘みたっぷりの身と濃厚なカニ味噌が楽しめます。また11月下旬〜12月に旬を迎える「氷見の寒ブリ」は、脂の乗りが最高潮に達し、刺身はもちろん熱々の「ブリしゃぶ」で食すと極上の味わいです。さらに冬でも透き通るような甘みを持つ「白えび」、富山湾の旬ネタ10貫で構成されるブランド寿司「富山湾鮨」、そして黒醤油のコクが染みる富山ブラックラーメンも必食です。"
   },
   {
@@ -284,6 +284,13 @@ export default function ToyamaAmaharashiShinminatoWinterPage() {
             11月・12月・1月 冬の日本海・奇跡の富山湾絶景＆美食特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月富山」雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび・富山湾鮨を堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             空気が澄み渡る初冬から厳冬期、富山湾の青い海原の向こうに標高3,000m級の白銀に輝く立山連峰が海上に浮かび上がる世界屈指の絶景「雨晴海岸」。早朝の気嵐、新湊漁港名物の「昼セリ」で紅く染まる本ズワイガニ、脂の乗り切った寒ブリ、富山湾鮨など、冬の富山が誇る最高峰の贅沢を満喫できる極上宿を厳選しました。
           </p>
@@ -295,7 +302,7 @@ export default function ToyamaAmaharashiShinminatoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび・富山湾鮨を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-amaharashi-shinminato-tateyama-crab-stay/"} />
+        <ShareButtons title={"【冬の富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび"} url={"https://croud-travel.pages.dev/winter-toyama-amaharashi-shinminato-tateyama-crab-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -619,7 +626,17 @@ export default function ToyamaAmaharashiShinminatoWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび・富山湾鮨を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-amaharashi-shinminato-tateyama-crab-stay/"} />
+        <ShareButtons title={"【冬の富山】雨晴海岸から望む冠雪立山連峰の奇跡絶景＆新湊昼セリ極上本ズワイガニ・氷見寒ブリ・白えび"} url={"https://croud-travel.pages.dev/winter-toyama-amaharashi-shinminato-tateyama-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-toyama-amaharashi-shinminato-tateyama-crab-stay" />
 </div>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛・オホーツク冬海鮮会席の宿5選',
-  description: '11月から12月にかけて、北海道屋根・大雪山連峰の麓に位置する層雲峡温泉は、巨大な柱状節理の断崖絶壁が白銀に染まり。',
+  title: '【冬の北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛',
+  description: '11月から12月にかけて、北海道屋根・大雪山連峰の麓に位置する層雲峡温泉は、巨大な柱状節理の断崖絶壁が白銀に染まり。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '層雲峡温泉 宿泊, 北海道 温泉 11月 12月, ホテル大雪, 層雲峡 朝陽亭, 層雲閣, 朝陽リゾートホテル, 層雲峡マウントビューホテル, 大雪山 雪見露天, 上川十勝牛, オホーツク冬海鮮',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hokkaido-sounkyo-onsen-snow-gorge-stay/"
   },
   openGraph: {
-    title: '【11・12月北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛・オホーツク冬海鮮会席の宿5選',
-    description: '11月から12月にかけて、北海道屋根・大雪山連峰の麓に位置する層雲峡温泉は、巨大な柱状節理の断崖絶壁が白銀に染まり。',
+    title: '【冬の北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛',
+    description: '11月から12月にかけて、北海道屋根・大雪山連峰の麓に位置する層雲峡温泉は、巨大な柱状節理の断崖絶壁が白銀に染まり。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-sounkyo-onsen-snow-gorge-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function HokkaidoSounkyoWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-hokkaido-sounkyo-onsen-snow-gorge-stay/"
         },
-        "headline": "【11・12月北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛・オホーツク冬海鮮会席の宿5選",
+        "headline": "【冬の北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛",
         "description": "11月から12月にかけて、北海道屋根・大雪山連峰の麓に位置する層雲峡温泉は、巨大な柱状節理の断崖絶壁が白銀に染まり、水墨画のような渓谷美が広がる初冬の雪景色を迎えます。厳冬期の氷瀑まつり本番前のこの時期は、静寂に包まれた峡谷でゆったりと雪見露天を満喫できる絶好の隠れシーズン。冷えた身体を芯から温める単純硫黄泉の湯けむり、地元・上川町産ポークやジューシーな十勝牛、オホーツク海直送の冬の味覚を心ゆくまで堪能する厳選温泉ホテル・名旅館5選を徹底ガイドします。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/40960/40960.jpg",
         "datePublished": "2026-10-25T10:00:00+09:00",
@@ -248,6 +248,13 @@ export default function HokkaidoSounkyoWinterFeature() {
             11月・12月 冬の雪見露天＆北海グルメ特集｜北海道・層雲峡温泉
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬の峡谷美と大雪山雪見露天<br className="hidden sm:inline" /> 単純硫黄泉＆上川十勝牛・オホーツク海鮮の極上宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             白銀に染まる柱状節理の巨大峡谷。氷点下の凛とした寒気の中で立ち上る湯けむりと、芯まで温まる名湯硫黄泉。冬の北海道の醍醐味を凝縮した贅沢なひととき。
           </p>
@@ -259,7 +266,7 @@ export default function HokkaidoSounkyoWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛・オホーツク冬海鮮会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-sounkyo-onsen-snow-gorge-stay/"} />
+        <ShareButtons title={"【冬の北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛"} url={"https://croud-travel.pages.dev/winter-hokkaido-sounkyo-onsen-snow-gorge-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -601,14 +608,14 @@ export default function HokkaidoSounkyoWinterFeature() {
               <h3 className="text-sm font-bold group-hover:text-cyan-200 transition">陸奥湾の初冬夕景と肉厚ホタテ・津軽三味線ライブの宿</h3>
             </Link>
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-cyan-300 font-semibold block mb-1">秋田・乳頭温泉郷</span>
               <h3 className="text-sm font-bold group-hover:text-cyan-200 transition">秘湯白濁の湯とブナ原生林の雪景色・比内地鶏きりたんぽ鍋の宿</h3>
             </Link>
             <Link 
-              href="/winter-zao-snow-monster-ice-tree-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-cyan-300 font-semibold block mb-1">山形・蔵王温泉</span>
@@ -616,7 +623,17 @@ export default function HokkaidoSounkyoWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛・オホーツク冬海鮮会席の宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-sounkyo-onsen-snow-gorge-stay/"} />
+        <ShareButtons title={"【冬の北海道・層雲峡温泉の初冬峡谷美と大雪山雪見露天】名湯硫黄泉＆上川十勝牛"} url={"https://croud-travel.pages.dev/winter-hokkaido-sounkyo-onsen-snow-gorge-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-sounkyo-onsen-snow-gorge-stay" />
 </div>

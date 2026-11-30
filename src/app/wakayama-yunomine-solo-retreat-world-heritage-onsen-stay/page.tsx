@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/wakayama-yunomine-solo-retreat-world-heritage-onsen-stay/" },
-  title: "世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉",
+  title: "世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説",
   description: '世界遺産に登録された日本唯一の入浴できる温泉「つぼ湯」がある和歌山・湯の峰温泉！女将の温かいもてなしと温泉料理が口コミ★4.8超の「よしのや旅館」、創業江戸中期の数寄屋造りと自家源泉掛け流しを誇る「旅館あづまや」、素朴な居心地と湯治の風情が魅力の「民宿あづまや荘」を楽天API最新データに基づき徹底比較。',
   keywords: '湯の峰温泉 一人旅 宿,湯の峰 ホテル 一人 温泉,よしのや旅館 湯の峰,あづまや 湯の峰温泉,あづまや荘,つぼ湯 ひとり旅 おこもり',
   openGraph: {
-    title: "世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉",
+    title: "世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説",
     description: '世界遺産に登録された日本唯一の入浴できる温泉「つぼ湯」がある和歌山・湯の峰温泉！女将の温かいもてなしと温泉料理が口コミ★4.8超の「よしのや旅館」、創業江戸中期の数寄屋造りと自家源泉掛け流しを誇る「旅館あづまや」、素朴な居心地と湯治の風情が魅力の「民宿あづまや荘」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/wakayama-yunomine-solo-retreat-world-heritage-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉！熊野本宮大社参拝厳選3宿',
+    headline: '世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説！熊野本宮大社参拝厳選3宿',
     description: '世界遺産に登録された日本唯一の入浴できる温泉「つぼ湯」がある和歌山・湯の峰温泉！女将の温かいもてなしと温泉料理が口コミ★4.8超の「よしのや旅館」、創業江戸中期の数寄屋造りと自家源泉掛け流しを誇る「旅館あづまや」、素朴な居心地と湯治の風情が魅力の「民宿あづまや荘」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             和歌山・湯の峰温泉ひとり旅＆世界遺産つぼ湯おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり」日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉！熊野本宮大社参拝厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉"} url={"https://croud-travel.pages.dev/wakayama-yunomine-solo-retreat-world-heritage-onsen-stay/"} />
+        <ShareButtons title={"世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説"} url={"https://croud-travel.pages.dev/wakayama-yunomine-solo-retreat-world-heritage-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -363,7 +370,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -425,9 +432,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉！熊野本宮大社参拝厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説！熊野本宮大社参拝厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉！熊野本宮大社参拝厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説！熊野本宮大社参拝厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -549,7 +556,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説・七色に変わる奇跡の源泉"} url={"https://croud-travel.pages.dev/wakayama-yunomine-solo-retreat-world-heritage-onsen-stay/"} />
+        <ShareButtons title={"世界遺産・湯の峰温泉ひとり旅・開湯1800年つぼ湯おこもり：日本最古の共同浴場・小栗判官伝説"} url={"https://croud-travel.pages.dev/wakayama-yunomine-solo-retreat-world-heritage-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="wakayama-yunomine-solo-retreat-world-heritage-onsen-stay" />
 </div>

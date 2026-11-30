@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】名勝「長門峡」阿武川渓谷美とそぞろ歩きが楽しい長門湯本温泉・山口冬の味覚「とらふぐ」尽くし｜ふるさと納税で泊まれる名宿ガイド',
+  title: '名勝「長門峡」阿武川渓谷美とそぞろ歩きが楽しい長門湯本温泉・山口冬の味覚「とらふぐ」尽くし',
   description: '11月上旬〜11月下旬に見頃を迎える名勝・長門峡の巨岩と深紅のコントラスト。音信川沿いの温泉街リノベーションで話題の長門湯本温泉で、名湯「恩湯」と冬の旬を迎えるとらふぐ会席を堪能。',
   keywords: ["山口冬の味覚「とらふぐ」尽くし", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
-    canonical: "https://croud-travel.pages.dev/furusato-tax-nagato-yumoto-autumn-leaves-stay/",
+    canonical: "https://croud-travel.pages.dev/furusato-tax-chogankyo-nagato-autumn-leaves-stay/",
   },
   openGraph: {
-    title: '【12/31締切】名勝「長門峡」阿武川渓谷美とそぞろ歩きが楽しい長門湯本温泉・山口冬の味覚「とらふぐ」尽くし｜ふるさと納税で泊まれる名宿ガイド',
+    title: '名勝「長門峡」阿武川渓谷美とそぞろ歩きが楽しい長門湯本温泉・山口冬の味覚「とらふぐ」尽くし',
     description: '11月上旬〜11月下旬に見頃を迎える名勝・長門峡の巨岩と深紅のコントラスト。音信川沿いの温泉街リノベーションで話題の長門湯本温泉で、名湯「恩湯」と冬の旬を迎えるとらふぐ会席を堪能。',
     url: 'https://croud-travel.pages.dev/furusato-tax-chogankyo-nagato-autumn-leaves-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "長門・長門峡・萩の冬の温泉と観光時期はいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年11月の奇岩と清流を彩る冬の温泉情緒散策と風情あふれる川床温泉街ステイが見頃となります。標高差がある地域では高所から山麓へと約1ヶ月にわたり美しいグラデーションを楽しめます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "ふるさと納税の楽天トラベルクーポンはどのように利用できますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "寄付完了後、最短翌日〜数日以内に楽天トラベルの会員アカウントに宿泊クーポンが付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊代金割引が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "10月〜11月の長門・長門峡・萩旅行における服装や持ち物の注意点は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "冬の長門・長門峡・萩は日中と朝晩の寒暖差が非常に大きくなります。日中は長袖シャツや軽いジャケットで快適ですが、早朝・夜間や散策時は厚手のフリース、ダウンジャケット、手袋などの防寒着を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "長門・長門峡・萩の冬の温泉と観光時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "例年11月の奇岩と清流を彩る冬の温泉情緒散策と風情あふれる川床温泉街ステイが見頃となります。標高の高い山頂付近から徐々に色づきが始まり、山麓の温泉街へと冬の温泉情緒前線が降りてくるため、長期間にわたって楽しめます。"}}, {"@type": "Question", "name": "ふるさと納税クーポンと楽天トラベルの他セールクーポンは併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルでは、原則として自治体発行のふるさと納税クーポンと一部の宿クーポン等を組み合わせて利用可能です。予約ステップで適用可能なクーポンが自動表示されます。"}}, {"@type": "Question", "name": "冬の旅行時に必要な服装や装備は？", "acceptedAnswer": {"@type": "Answer", "text": "10月〜11月の長門・長門峡・萩は朝晩の冷え込みが厳しくなります。脱ぎ着しやすいフリースや厚手のジャケット、歩きやすいスニーカーやトレッキングシューズの着用をおすすめします。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】名勝「長門峡」阿武川渓谷美とそぞろ歩きが楽しい長門湯本温泉・山口冬の味覚「とらふぐ」尽くし｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">名勝「長門峡」阿武川渓谷美とそぞろ歩きが楽しい長門湯本温泉・山口冬の味覚「とらふぐ」尽くし</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             阿武川の清流と冬の温泉情緒が織りなす水墨画の世界。川床テラス揺れる長門湯本温泉で極上とらふぐに舌鼓。
           </p>
@@ -456,7 +438,7 @@ export default function Page() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -471,7 +453,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「下関出張・男一人旅」天然温泉関門の湯・関門海峡パノラマ・本場下関ふく料理！本州最西端の海峡拠点でととのう厳選3宿</span>
             </a>
-            <a href="/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/176762/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】 萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選</span>
             </a>
@@ -518,7 +500,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -571,6 +553,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-chogankyo-nagato-autumn-leaves-stay" />
 </div>
   );

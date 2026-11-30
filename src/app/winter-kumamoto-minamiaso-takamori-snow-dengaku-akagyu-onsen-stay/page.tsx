@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選',
-  description: '世界最大級の阿蘇カルデラが白銀に染まる11〜1月の冬旅完全ガイド。澄み渡る冬空にそびえる阿蘇五岳（根子岳・高岳）の雄大な雪景色パノラマと。',
+  title: '【冬の熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選',
+  description: '世界最大級の阿蘇カルデラが白銀に染まる11〜1月の冬旅完全ガイド。澄み渡る冬空にそびえる阿蘇五岳（根子岳・高岳）の雄大な雪景色パノラマと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '南阿蘇 温泉 旅館, 高森田楽 囲炉裏, 阿蘇あか牛 ステーキ, 南阿蘇ルナ天文台, 竹楽亭 露天風呂, 休暇村南阿蘇, 亀の井ホテル阿蘇, 阿蘇五岳 雪景色, 熊本 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kumamoto-minamiaso-takamori-snow-dengaku-akagyu-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選',
-    description: '世界最大級の阿蘇カルデラが白銀に染まる11〜1月の冬旅完全ガイド。澄み渡る冬空にそびえる阿蘇五岳（根子岳・高岳）の雄大な雪景色パノラマと。',
+    title: '【冬の熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選',
+    description: '世界最大級の阿蘇カルデラが白銀に染まる11〜1月の冬旅完全ガイド。澄み渡る冬空にそびえる阿蘇五岳（根子岳・高岳）の雄大な雪景色パノラマと。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kumamoto-minamiaso-takamori-snow-dengaku-akagyu-onsen-stay/',
     type: 'article',
     images: [
@@ -42,7 +42,7 @@ export default function KumamotoMinamiasoWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選",
+        "headline": "【冬の熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選",
         "description": "世界最大級の阿蘇カルデラが白銀に染まる11〜1月の冬旅完全ガイド。澄み渡る冬空にそびえる阿蘇五岳（根子岳・高岳）の雄大な雪景色パノラマと、南阿蘇鉄道トロッコ列車や白川水源の静寂。囲炉裏を囲んで炭火でじっくり焼き上げる冬の郷土料理「高森田楽」の香ばしい味噌とやまめ、そして肉の旨味が凝縮した「阿蘇あか牛」のステーキ・すき焼き。絶景雪見露天と美肌温泉、満天の冬の星空を満喫できる南阿蘇・高森の厳選名宿5選を詳しくご紹介します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/18413/18413.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function KumamotoMinamiasoWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "南阿蘇・高森名物の「高森田楽（たかもりでんがく）」とはどんな料理ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "高森田楽は、阿蘇郡高森町に伝わる約800年の歴史を持つ伝統的な郷土料理です。室町時代に京都から伝わった田楽が、この地独自の風土と結びついて発展しました。囲炉裏を囲み、炭火の灰に串を立ててじっくり焼き上げます。主な具材は、地元の清流で育ったヤマメ、阿蘇特産の里芋「つるの子芋（粘り気と甘みが強い幻の里芋）」、堅豆腐（水分が少なく崩れにくい豆腐）、こんにゃく、季節の野菜など。これらに、山椒やゆず、胡麻を練り込んだ自家製の秘伝甘味噌をたっぷり塗り、炭火で香ばしく焦げ目をつけながら熱々をいただきます。寒い冬に炭火の温もりを感じながら味わう高森田楽は格別の情緒があります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の阿蘇五岳の雪景色と「涅槃像（ねはんぞう）」とは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "阿蘇五岳（根子岳・高岳・中岳・烏帽子岳・杵島岳）は、遠くから眺めると、お釈迦様が仰向けに横たわっている姿に見えることから「阿蘇の涅槃像」と呼ばれています（根子岳が顔、高岳が胸、中岳がへそ、烏帽子岳・杵島岳が膝と足）。11月中旬から1月にかけては山頂付近に初冠雪が見られ、特に鋸の刃のようにギザギザとした岩峰を持つ根子岳（標高1,433m）が白銀に輝く姿は絵画のように壮麗です。南阿蘇側から見上げると、南斜面のため日当たりが良く、青空と白い雪稜のコントラストが最も美しく映えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬に阿蘇を訪れる際の道路状況（チェーン・スタッドレスタイヤ）の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "阿蘇カルデラ内（南阿蘇村や阿蘇市街）の平野部は、温暖な熊本県にありながら標高が約400〜500mあるため、真冬の12月下旬〜1月には氷点下に冷え込みます。特に阿蘇山上（中岳火口方面）や外輪山を越えるミルクロード、国道57号北側復旧道路、やまなみハイウェイなどは積雪や路面凍結が頻繁に発生します。冬期にマイカーやレンタカーで阿蘇エリアを周遊する場合は、必ずスタッドレスタイヤ装着車の予約をおすすめします。高速道路や主要幹線道路でも冬用タイヤ規制が出ることがあるため、当日の道路交通情報を事前に確認しましょう。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「阿蘇あか牛（褐毛和種）」の肉質の特徴と、冬のおすすめの食べ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "阿蘇あか牛は、阿蘇の大草原で放牧され清らかな湧水と牧草を食べて育った熊本の特産和牛です。黒毛和牛に比べて脂身（サシ）が適度で、タウリンや鉄分が豊富な良質の赤身肉が特徴。肉本来の力強い旨味と甘みがあり、たくさん食べても胃もたれしにくいヘルシーさが現代の旅行者に大人気です。冬は熱々の鉄板や陶板でさっと焼き上げるステーキをはじめ、すき焼き鍋やあか牛丼、しゃぶしゃぶで味わうと、肉汁が口いっぱいに広がり身体がぽかぽかと温まります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南阿蘇・高森を巡る1泊2日の冬の王道モデルコースを教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】熊本空港または熊本駅からレンタカーで出発 → 国道57号・新阿蘇大橋を渡り南阿蘇へ（絶景ビュースポット・ヨミュールで休憩） → 毎分60トンの水が湧き出る「白川水源」で名水汲み → 高森町へ移動し「高森田楽の里」または「高森田楽保存会」で囲炉裏炭火田楽のランチ → 高森湧水トンネル公園見学 → 南阿蘇温泉郷（竹楽亭やルナ天文台など）にチェックイン → 雪見露天風呂に浸かり阿蘇あか牛ディナー → 夜は満天の冬の星空観賞。【2日目】朝の清々しい空気の中、阿蘇パノラマラインを走り草千里ヶ浜へ（白銀の烏帽子岳と凍結した火口池の絶景） → 中岳火口を見学 → あそ望の郷くぎので阿蘇五岳のパノラマをバックにお土産購入 → 帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -286,13 +245,20 @@ export default function KumamotoMinamiasoWinterPage() {
               <span>11月・12月・1月冬の九州火の国旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">熊本・南阿蘇＆高森<br className="hidden sm:inline" /> 白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」囲炉裏炭火！<br className="hidden sm:inline" /> 美肌の南阿蘇温泉郷＆極上あか牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-emerald-100 leading-relaxed drop-shadow">
               カルデラの澄んだ冬空に輝く阿蘇五岳の雄大な雪稜。八百年の歴史を誇る「高森田楽」の炭火が灯る温もりと、清流で育ったやまめ。満天の星空を仰ぐ露天風呂に浸かり、ヘルシーで旨味あふれる「阿蘇あか牛」に舌鼓を打つ冬の南阿蘇・高森紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-minamiaso-takamori-snow-dengaku-akagyu-onsen-stay/"} />
+        <ShareButtons title={"【冬の熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-minamiaso-takamori-snow-dengaku-akagyu-onsen-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -344,7 +310,7 @@ export default function KumamotoMinamiasoWinterPage() {
           {/* Section: Spots to visit */}
           <section className="bg-slate-100 rounded-3xl p-6 md:p-10 space-y-6">
             <h3 className="text-xl md:text-2xl font-bold text-slate-900 flex items-center gap-2"><Compass className="w-6 h-6 text-emerald-600" />
-              <span>冬の南阿蘇・高森で絶対に巡りたい絶景と名所</span></h3>
+              <span>冬の南阿蘇・高森でぜひ巡りたい絶景と名所</span></h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 space-y-2">
                 <h4 className="font-bold text-slate-900 text-base text-emerald-900 flex items-center gap-1.5"><Flame className="w-4 h-4 text-emerald-600" />
@@ -576,7 +542,17 @@ export default function KumamotoMinamiasoWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-minamiaso-takamori-snow-dengaku-akagyu-onsen-stay/"} />
+        <ShareButtons title={"【冬の熊本】白銀の阿蘇五岳パノラマと冬の伝統「高森田楽」！美肌の南阿蘇温泉郷＆極上あか牛名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-minamiaso-takamori-snow-dengaku-akagyu-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kumamoto-minamiaso-takamori-snow-dengaku-akagyu-onsen-stay" />
 </div>

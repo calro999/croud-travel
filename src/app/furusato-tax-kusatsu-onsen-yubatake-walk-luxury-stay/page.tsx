@@ -52,7 +52,7 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [{"@type":"Question","name":"すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}},{"@type":"Question","name":"トラベルクーポンの有効期限はどれくらいですか？","acceptedAnswer":{"@type":"Answer","text":"楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}},{"@type":"Question","name":"草津や沖縄、京都などの繁忙期でも利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対象ホテルの空室があれば、ゴールデンウィークや夏休み、年末年始などのピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
+            "mainEntity": [{"@type": "Question", "name": "すでに予約している宿泊プランにもふるさと納税クーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい！楽天トラベルの「あとからクーポン適用」機能に対応している施設であれば、予約後でもマイページから自治体クーポンを適用して割引を受けられます。"}}, {"@type": "Question", "name": "トラベルクーポンの有効期限はどれくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天ふるさと納税トラベルクーポンの有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」となっています。旅行予定に合わせてじっくり使えます。"}}, {"@type": "Question", "name": "草津や沖縄、京都などの繁忙期でも利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、対象ホテルの空室があれば、ゴールデンウィークや夏休み、年末年始などのピークシーズンでも除外日なくクーポンをご利用いただけます。"}}]
           })
         }}
       />
@@ -72,6 +72,13 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
           日本一の名湯！草津温泉 湯畑名門宿特集
         </div>
         <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】草津温泉・冬の湯畑散策と雪見掛け流し露天！草津町ふるさと納税宿泊クーポン</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center gap-4 text-xs md:text-sm text-gray-500">
           <time dateTime="">公開</time>
           <span>•</span>
@@ -337,6 +344,16 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"天下の名湯・草津温泉の真髄を味わう！湯畑徒歩圏＆名物源泉掛け流し名門旅館×ふるさと納税極上旅ガイド櫻井・一井・奈良屋"} url={"https://croud-travel.pages.dev/furusato-tax-kusatsu-onsen-yubatake-walk-luxury-stay/"} />
       </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-kusatsu-onsen-yubatake-walk-luxury-stay" />
 </div>
       </section>
@@ -417,7 +434,7 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
               </div>
               <p className="text-xs text-slate-500">所在地：群馬県吾妻郡草津町草津396（湯畑から徒歩約1分）</p>
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                創業明治10年、伝統的な帳場と数寄屋造りの風情を色濃く残す純和風の最高級老舗旅館。草津温泉最古の源泉と称される「白旗源泉」を引湯しており、専任の「湯守（ゆもり）」が一晩中お湯の状態を見極め、湯揉みを行いながら温度と肌触りを極上のまろやかさに整えています。
+                創業明治10年、伝統的な帳場と数寄屋造りの風情を色濃く残す純和風の極上老舗旅館。草津温泉最古の源泉と称される「白旗源泉」を引湯しており、専任の「湯守（ゆもり）」が一晩中お湯の状態を見極め、湯揉みを行いながら温度と肌触りを極上のまろやかさに整えています。
                 客室はクラシックな和室から露天風呂付き特別室まで上質なしつらえ。夕食は旬の美味を散りばめた本格会席料理を個室の食事処で堪能でき、大人同士の静かな記念日旅行や両親へのプレゼント旅行に最も選ばれている一軒です。
               </p>
             </div>
@@ -494,7 +511,7 @@ export default function FurusatoKusatsuYubatakeWalkStayPage() {
       </section>
 
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
+      ,{/* 📊 【楽天トラベル公式実データ】宿泊クーポン額面＆有効期限早見表 */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">

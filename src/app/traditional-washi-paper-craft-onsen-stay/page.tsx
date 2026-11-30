@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 手漉き和紙アート×伝統美の隠れ宿
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「千年の技と灯りに癒やされる。手漉き和紙空間＆伝統工芸体験ができる風情宿5選」千年の技と灯りに癒やされる。手漉き和紙空間＆伝統工芸体験ができる風情宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             職人の繊細な手仕事が生み出す和紙の温かな質感と、行灯から漏れる柔らかな光。日本の美意識が息づく和紙アートに囲まれた客室で、静寂と名湯に浸る贅沢。日常を忘れさせる優美なクラフトリトリート。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「土佐和紙工芸村「くらうど」」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「土佐和紙工芸村「くらうど」」へは、JR伊野駅より北部交通バスで15分、岩村下車すぐ/高知市内より車で30分。最寄りの伊野駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「土佐和紙工芸村「くらうど」」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「土佐和紙工芸村「くらうど」」は『夕食評価4.8 土佐の自然の恵みを、見て、味わって、体験して。仁淀川の隠れ宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「土佐和紙工芸村「くらうど」」と「磐梯熱海温泉 萩姫の湯 栄楽館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「土佐和紙工芸村「くらうど」」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「土佐和紙工芸村「くらうど」」へは、JR伊野駅より北部交通バスで15分、岩村下車すぐ/高知市内より車で30分。最寄りの伊野駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「土佐和紙工芸村「くらうど」」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「土佐和紙工芸村「くらうど」」は『夕食評価4.8 土佐の自然の恵みを、見て、味わって、体験して。仁淀川の隠れ宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「土佐和紙工芸村「くらうど」」と「磐梯熱海温泉 萩姫の湯 栄楽館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -628,7 +635,7 @@ export default function FeatureDetailPage() {
             <h2 className="text-xl md:text-2xl font-bold text-stone-900">あわせて読みたい人気特集＆全国エリアガイド</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-            <a href="/winter-fukushima-bandaiatami-onsen-hagihime-fukushimagyu-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/176762/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月福島・磐梯熱海温泉】萩姫伝説の美肌ぬる湯・初冬猪苗代湖の白鳥と極上福島牛・地酒を味わう名宿5選</span>
             </a>
@@ -870,6 +877,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"千年の技と灯りに癒やされる。手漉き和紙空間＆伝統工芸体験ができる風情宿5選"} url={"https://croud-travel.pages.dev/traditional-washi-paper-craft-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="traditional-washi-paper-craft-onsen-stay" />
 </div>

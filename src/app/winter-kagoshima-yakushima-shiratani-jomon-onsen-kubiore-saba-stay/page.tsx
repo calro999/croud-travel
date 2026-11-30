@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 export default function WinterFeaturePage() {
-  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "冬の屋久島トレッキングで雪や凍結はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "標高600m〜1,000mの白谷雲水峡やヤクスギランドでは、強い寒波が来た際にうっすら積雪することがありますが、通常の防寒着と滑りにくいトレッキングシューズで歩行可能です。標高1,300mを超える縄文杉ルートでは12月〜1月に積雪・凍結することがあるため、事前にガイド情報や屋久島観光協会で路面状況を確認し、必要に応じて簡易軽アイゼンを用意してください。"}}, {"@type": "Question", "name": "名物「首折れサバ」は冬でも食べられますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、むしろ11月から1月は海水温が下がり、サバに上質な脂が乗る最高のシーズンです。水揚げされた当日の首折れサバは生臭さが一切なく、白身魚のような弾力と濃厚な甘みが楽しめます。天候による出漁状況に左右されるため、宿泊先や島内の名店へ事前に問い合わせ・予約しておくのが確実です。"}}, {"@type": "Question", "name": "冬の屋久島島内の移動はレンタカーが必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "島内を自由に巡るならレンタカーの利用を強くおすすめします。路線バス（種子島・屋久島交通、まつばんだ交通）も運行されていますが、冬期は本数が限られます。海岸沿いの主要道路（県道77号線・78号線）は凍結の心配がほとんどなく、冬のドライブを快適に楽しめます。白谷雲水峡へ向かう山道のみ積雪凍結時のチェーン規制にご注意ください。"}}]};
+  const faqJsonLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Q. 冬の屋久島トレッキングで雪や凍結はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "標高600m〜1,000mの白谷雲水峡やヤクスギランドでは、強い寒波が来た際にうっすら積雪することがありますが、通常の防寒着と滑りにくいトレッキングシューズで歩行可能です。標高1,300mを超える縄文杉ルートでは12月〜1月に積雪・凍結することがあるため、事前にガイド情報や屋久島観光協会で路面状況を確認し、必要に応じて簡易軽アイゼンを用意してください。"}}, {"@type": "Question", "name": "Q. 名物「首折れサバ」は冬でも食べられますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、むしろ11月から1月は海水温が下がり、サバに上質な脂が乗る最高のシーズンです。水揚げされた当日の首折れサバは生臭さが一切なく、白身魚のような弾力と濃厚な甘みが楽しめます。天候による出漁状況に左右されるため、宿泊先や島内の名店へ事前に問い合わせ・予約しておくのが確実です。"}}, {"@type": "Question", "name": "Q. 冬の屋久島島内の移動はレンタカーが必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "島内を自由に巡るならレンタカーの利用を強くおすすめします。路線バス（種子島・屋久島交通、まつばんだ交通）も運行されていますが、冬期は本数が限られます。海岸沿いの主要道路（県道77号線・78号線）は凍結の心配がほとんどなく、冬のドライブを快適に楽しめます。白谷雲水峡へ向かう山道のみ積雪凍結時のチェーン規制にご注意ください。"}}]};
   const breadcrumbJsonLd = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev"}, {"@type": "ListItem", "position": 2, "name": "鹿児島県の観光・温泉宿", "item": "https://croud-travel.pages.dev/prefectures/kagoshima"}, {"@type": "ListItem", "position": 3, "name": "【静寂の原生林と白谷雲水峡・極上温泉】2026-2027年冬の屋久島！首折れサバと天然露天風呂宿5選", "item": "https://croud-travel.pages.dev/winter-kagoshima-yakushima-shiratani-jomon-onsen-kubiore-saba-stay/"}]};
 
   return (
@@ -65,6 +65,13 @@ export default function WinterFeaturePage() {
               <span>2026-2027年 冬季限定・厳選名宿特集</span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-balance">「静寂の原生林と白谷雲水峡・極上温泉」2026-2027年冬の屋久島！首折れサバと天然露天風呂宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-2xl mx-auto text-xs sm:text-sm text-stone-300 leading-relaxed text-pretty">
               世界自然遺産の島・屋久島。夏期の登山客で賑わうハイシーズンが一段落した11月から1月、島は本来の神聖な静寂を取り戻します。凛と澄み渡る冬の大気の中、白谷雲水峡の苔むす原生林は朝露を宿してエメラルドグリーンに深く輝き、登山道を歩いていても他の登山者と行き交うことなく太古の森の呼吸を肌で感じ取ることができます。冬の屋久島は標高差によって多様な表情を見せ、宮之浦岳の頂がうっすらと雪化粧する一方で、海岸沿いは平均気温12〜15度と過ごしやすい別世界。冷えた身体を海辺の名湯や展望露天風呂で温め、冬に脂乗りが最高潮に達する名物「首折れサバ」の刺身や屋久鹿のロースト、プレミアム芋焼酎「三岳」に酔いしれる、大人のための贅沢な冬旅をご案内します。
             </p>

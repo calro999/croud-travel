@@ -15,13 +15,13 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童！美肌名湯と極上山形牛すき焼き名宿5選",
+  title: "白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童",
   description: "松尾芭蕉ゆかりの奇岩霊山「宝珠山立石寺（山寺）」が白銀に包まれる一幅の水墨画の絶景と冬の開運千段石段！将棋駒のまち「天童温泉」の美肌の湯、極上霜降り「山形牛」のすき焼き・ステーキと冬の手打ち蕎麦に心温まる東北の名宿5選。",
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-yamadera-snow-risshakuji-yamagatagyu-stay/",
   },
   openGraph: {
-    title: "白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童！美肌名湯と極上山形牛すき焼き名宿5選",
+    title: "白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童",
     description: "松尾芭蕉ゆかりの奇岩霊山「宝珠山立石寺（山寺）」が白銀に包まれる一幅の水墨画の絶景と冬の開運千段石段！将棋駒のまち「天童温泉」の美肌の湯、極上霜降り「山形牛」のすき焼き・ステーキと冬の手打ち蕎麦に心温まる東北の名宿5選。",
     url: "https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-yamadera-snow-risshakuji-yamagatagyu-stay/",
     siteName: "日本全国・旅宿クラウド",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童！美肌名湯と極上山形牛すき焼き名宿5選",
+    title: "白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童",
     description: "松尾芭蕉ゆかりの奇岩霊山「宝珠山立石寺（山寺）」が白銀に包まれる一幅の水墨画の絶景と冬の開運千段石段！将棋駒のまち「天童温泉」の美肌の湯、極上霜降り「山形牛」のすき焼き・ステーキと冬の手打ち蕎麦に心温まる東北の名宿5選。",
     images: ["https://img.travel.rakuten.co.jp/share/HOTEL/52812/52812.jpg"],
   },
@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉」2026-2027年冬の山形・山寺＆天童！美肌名湯と極上山形牛すき焼き名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>奥羽山脈と出羽丘陵に抱かれ、四季の移ろいが鮮やかな山形県の内陸部に位置する天童市と山形市山寺。貞観2年（860年）に慈覚大師円仁が開山した霊峰・宝珠山立石寺（通称・山寺）は、松尾芭蕉が「閑さや岩にしみ入る蝉の声」の名句を残したことで名高い東北屈指の古刹です。新緑や紅葉の美しさもさることながら、11月下旬から1月の厳冬期を迎えると、奇岩怪石の山肌や根本中堂、開山堂、五大堂が真っ白な雪に覆われ、一歩足を踏み入れればそこは静寂の極み、まるで一幅の墨絵の世界へと迷い込んだかのような神秘の絶景が出現します。</p>
@@ -166,7 +173,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童！美肌名湯と極上山形牛すき焼き名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-yamadera-snow-risshakuji-yamagatagyu-stay/"} />
+        <ShareButtons title={"白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-yamadera-snow-risshakuji-yamagatagyu-stay/"} />
       </div>
 
         {/* なぜこの冬訪れるべきか */}
@@ -260,7 +267,7 @@ export default function FeaturePage() {
                   </li>
                   <li className="flex items-start gap-1.5">
                     <span className="text-cyan-700 font-bold shrink-0">・</span>
-                    <span><strong className="text-stone-800 font-semibold">服装のポイント：</strong>山寺の石段（約1,015段）は雪や凍結で非常に滑りやすくなります。長靴またはアイゼン・滑り止め付きの防水スノーブーツが絶対に必要です（山寺登山口の売店等で長靴のレンタルもあります）。厚手のダウンジャケット、ニット帽、防寒手袋、カイロを完備してください。車でお越しの際はスタッドレスタイヤ装着が必須です。</span>
+                    <span><strong className="text-stone-800 font-semibold">服装のポイント：</strong>山寺の石段（約1,015段）は雪や凍結で非常に滑りやすくなります。長靴またはアイゼン・滑り止め付きの防水スノーブーツがぜひ必要です（山寺登山口の売店等で長靴のレンタルもあります）。厚手のダウンジャケット、ニット帽、防寒手袋、カイロを完備してください。車でお越しの際はスタッドレスタイヤ装着が必須です。</span>
                   </li>
                 </ul>
               </div>
@@ -313,7 +320,7 @@ export default function FeaturePage() {
                       <p>誰にも邪魔されず、冬の澄んだ風を感じながら24時間いつでも好きな時に名湯を満喫できます。夕食には厳しい基準をクリアした最高峰「山形牛」の極上サーロインステーキや、地元契約農家から届く新鮮野菜を贅沢に仕立てた月替わりの懐石料理が並び、記念日やご褒美旅行に最高の贅沢を約束します。</p>
                     </div>
                     <ul className="text-xs text-stone-700 space-y-1 pt-1">
-                      <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>全客室に天然温泉100%源泉掛け流しの半露天風呂を完備</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>山形牛の最高級部位ステーキや四季の山形味覚を味わう特別懐石</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>大正浪漫の面影とモダンが美しく調和した静寂の上質空間</span></li>
+                      <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>全客室に天然温泉100%源泉掛け流しの半露天風呂を完備</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>山形牛の極上部位ステーキや四季の山形味覚を味わう特別懐石</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>大正浪漫の面影とモダンが美しく調和した静寂の上質空間</span></li>
                     </ul>
                   </div>
 
@@ -718,7 +725,7 @@ export default function FeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童！美肌名湯と極上山形牛すき焼き名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-yamadera-snow-risshakuji-yamagatagyu-stay/"} />
+        <ShareButtons title={"白銀の水墨画世界・山寺立石寺と将棋のまち天童温泉：2026-2027年冬の山形・山寺＆天童"} url={"https://croud-travel.pages.dev/winter-yamagata-tendo-onsen-yamadera-snow-risshakuji-yamagatagyu-stay/"} />
       </div>
       </main>
     </>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ＆名物仙台せり鍋会席を味わう老舗宿5選',
+  title: '【冬の宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ',
   description: '11月から12月にかけて、杜の都・仙台の奥座敷として古くから親しまれる作並温泉および秋保温泉エリアは、広瀬川や名取川の深い渓谷が初雪に彩られ。',
   keywords: '作並温泉 宿泊, 作並温泉 一の坊, 岩松旅館, 仙台せり鍋, A5仙台牛, 美女づくりの湯, 作並温泉 雪見露天風呂, 秋保温泉 緑水亭, 11月 12月 宮城 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay/"
   },
   openGraph: {
-    title: '【11・12月宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ＆名物仙台せり鍋会席を味わう老舗宿5選',
+    title: '【冬の宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ',
     description: '11月から12月にかけて、杜の都・仙台の奥座敷として古くから親しまれる作並温泉および秋保温泉エリアは、広瀬川や名取川の深い渓谷が初雪に彩られ。',
     url: 'https://croud-travel.pages.dev/winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,8 +68,8 @@ export default function MiyagiSakunamiWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay/"
         },
-        "headline": "【11・12月宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ＆名物仙台せり鍋会席を味わう老舗宿5選",
-        "description": "11月から12月にかけて、杜の都・仙台の奥座敷として古くから親しまれる作並温泉および秋保温泉エリアは、広瀬川や名取川の深い渓谷が初雪に彩られ、湯けむりが白く立ち上る情緒豊かな初冬の温泉情緒に包まれます。奈良時代に行基菩薩が発見し、歴代仙台藩主も湯治に訪れた作並温泉は、肌をしっとりと包み込む弱アルカリ性の「美女づくりの湯」。夕食には見事なサシが入った最高級A5仙台牛の陶板ステーキやしゃぶしゃぶ、そして冬の宮城を代表する風物詩・根っこまでシャキシャキと甘い名物「仙台せり鍋」を地酒とともに味わう厳選名宿5選を徹底解説します。",
+        "headline": "【冬の宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ",
+        "description": "11月から12月にかけて、杜の都・仙台の奥座敷として古くから親しまれる作並温泉および秋保温泉エリアは、広瀬川や名取川の深い渓谷が初雪に彩られ、湯けむりが白く立ち上る情緒豊かな初冬の温泉情緒に包まれます。奈良時代に行基菩薩が発見し、歴代仙台藩主も湯治に訪れた作並温泉は、肌をしっとりと包み込む弱アルカリ性の「美女づくりの湯」。夕食には見事なサシが入った極上A5仙台牛の陶板ステーキやしゃぶしゃぶ、そして冬の宮城を代表する風物詩・根っこまでシャキシャキと甘い名物「仙台せり鍋」を地酒とともに味わう厳選名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28670/28670.jpg",
         "datePublished": "2026-10-25T13:00:00+09:00",
         "dateModified": "2026-10-25T13:00:00+09:00",
@@ -248,6 +248,13 @@ export default function MiyagiSakunamiWinterFeature() {
             11月・12月 広瀬川渓谷雪見＆仙台美食特集｜宮城・作並温泉＆仙台奥座敷
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬の広瀬川雪見露天と美女づくりの湯<br className="hidden sm:inline" /> 極上A5仙台牛ステーキ＆名物仙台せり鍋会席を味わう老舗宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             杜の都・仙台の奥座敷に湧く名湯「美女づくりの湯」。広瀬川の清流と初雪が織りなす渓谷美を天然岩風呂で愛で、シャキシャキの仙台せり鍋とA5仙台牛に舌鼓を打つ冬の贅沢。
           </p>
@@ -259,7 +266,7 @@ export default function MiyagiSakunamiWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ＆名物仙台せり鍋会席を味わう老舗宿5選"} url={"https://croud-travel.pages.dev/winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay/"} />
+        <ShareButtons title={"【冬の宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ"} url={"https://croud-travel.pages.dev/winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -284,7 +291,7 @@ export default function MiyagiSakunamiWinterFeature() {
               初冬の作並温泉の最大の魅力は、大自然の息吹をダイレクトに感じる湯浴み体験にあります。特に名門旅館の川底露天風呂では、川のすぐ際まで下りていき、目の前を流れる清流のせせらぎと川霧、岸壁に積もる純白の雪を間近に眺めながら温かい名湯に浸かることができます。水墨画のように静まり返った渓谷と、体の芯まで染み渡るまろやかな温泉の温もりが、旅人の心と体を深い安らぎで包み込みます。
             </p>
             <p>
-              そして冬のみちのく旅で絶対に外せないのが、冬の宮城が全国に誇る二大美食「仙台牛」と「仙台せり鍋」です。宮城の大自然と清らかな水で丹精込めて育てられた「仙台牛」は、最高ランクのA5・B5のみに許される日本屈指のブランド和牛。きめ細かな霜降りと芳醇な香りは、陶板焼きやしゃぶしゃぶで口に入れた瞬間にとろける極上の感動を与えてくれます。さらに、初冬に最も香りと甘みが増す宮城特産の伝統野菜「セリ」を根っこごと丸ごと味わう「仙台せり鍋」は、シャキシャキとした根の食感と鶏出汁の旨味が染み渡る至高のご当地鍋。宮城の銘酒・地酒とともに味わえば、冬の寒さも心地よい贅沢へと変わります。
+              そして冬のみちのく旅で見逃せないのが、冬の宮城が全国に誇る二大美食「仙台牛」と「仙台せり鍋」です。宮城の大自然と清らかな水で丹精込めて育てられた「仙台牛」は、最高ランクのA5・B5のみに許される日本屈指のブランド和牛。きめ細かな霜降りと芳醇な香りは、陶板焼きやしゃぶしゃぶで口に入れた瞬間にとろける極上の感動を与えてくれます。さらに、初冬に最も香りと甘みが増す宮城特産の伝統野菜「セリ」を根っこごと丸ごと味わう「仙台せり鍋」は、シャキシャキとした根の食感と鶏出汁の旨味が染み渡る至高のご当地鍋。宮城の銘酒・地酒とともに味わえば、冬の寒さも心地よい贅沢へと変わります。
             </p>
           </div>
 
@@ -469,7 +476,7 @@ export default function MiyagiSakunamiWinterFeature() {
                 仙台駅から仙山線で宮城峡へ・蒸溜所見学と広瀬川の雪見岩風呂
               </div>
               <p className="leading-relaxed text-xs sm:text-sm">
-                午前中に東北新幹線でJR仙台駅へ到着。仙台駅構内で名物牛たん定食のランチをいただいた後、12時台のJR仙山線に乗車して約35分で作並駅へ。まずは無料シャトルバスで「ニッカウヰスキー宮城峡蒸溜所」を訪問。赤レンガの美しい蒸溜棟と初雪を纏った木々を眺めながら見学ツアーとウイスキーのテイスティングを楽しみます。15時半頃に作並温泉の宿へチェックイン。広瀬川の清流が間近に迫る川底の天然岩風呂や雪見露天風呂に浸かり、弱アルカリ性の美肌湯で体を芯まで温めます。夕食は最高級A5ランク仙台牛のステーキと、根っこまで香ばしく甘い名物「仙台せり鍋」の特選会席を宮城の銘酒とともに堪能します。
+                午前中に東北新幹線でJR仙台駅へ到着。仙台駅構内で名物牛たん定食のランチをいただいた後、12時台のJR仙山線に乗車して約35分で作並駅へ。まずは無料シャトルバスで「ニッカウヰスキー宮城峡蒸溜所」を訪問。赤レンガの美しい蒸溜棟と初雪を纏った木々を眺めながら見学ツアーとウイスキーのテイスティングを楽しみます。15時半頃に作並温泉の宿へチェックイン。広瀬川の清流が間近に迫る川底の天然岩風呂や雪見露天風呂に浸かり、弱アルカリ性の美肌湯で体を芯まで温めます。夕食は極上A5ランク仙台牛のステーキと、根っこまで香ばしく甘い名物「仙台せり鍋」の特選会席を宮城の銘酒とともに堪能します。
               </p>
             </div>
             <div className="border-l-2 border-rose-600 pl-4 sm:pl-6 space-y-3">
@@ -574,7 +581,7 @@ export default function MiyagiSakunamiWinterFeature() {
               </p>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="group p-4 rounded-2xl bg-slate-50 hover:bg-rose-50/60 border border-slate-100 transition duration-200 space-y-2"
             >
               <span className="text-[10px] font-bold text-rose-700 bg-rose-100/60 px-2 py-0.5 rounded-full inline-block">山形・銀山</span>
@@ -585,7 +592,17 @@ export default function MiyagiSakunamiWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ＆名物仙台せり鍋会席を味わう老舗宿5選"} url={"https://croud-travel.pages.dev/winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay/"} />
+        <ShareButtons title={"【冬の宮城・作並温泉＆仙台奥座敷の初冬広瀬川雪見露天と美女づくりの湯】極上A5仙台牛ステーキ"} url={"https://croud-travel.pages.dev/winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-miyagi-sakunami-onsen-yukimi-sendai-beef-serinabe-stay" />
 </div>

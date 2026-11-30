@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: `【河口湖・富士山ビュー高級宿5選】全室客室露天から望む冠雪富士＆甲州牛懐石ステイ`,
-  description: `空気が澄み渡り、雪化粧をまとった雄大な富士山が最も鮮やかに映える11月〜12月の河口湖。木々の温もりと全室自家源泉露天風呂・バイオエタノール暖炉を備えた最高峰「ふふ 河口湖」や、富士と湖を正面に望む「人生を祝う宿 うぶや」など。客室からプライベートに冠雪富士を望み、極上の甲州牛や富士桜ポークを味わう贅沢リトリート厳選5選。`,
+  description: `空気が澄み渡り雪化粧の富士山が鮮やかに映える初冬の河口湖。全室自家源泉露天風呂・暖炉を備えた最高峰「ふふ 河口湖」や富士と湖を望む「うぶや」など、客室から冠雪富士を望み極上甲州牛を味わう贅沢リトリート厳選5選。`,
   openGraph: {
     title: `【河口湖・富士山ビュー高級宿5選】全室客室露天から望む冠雪富士＆甲州牛懐石ステイ`,
-    description: `空気が澄み渡り、雪化粧をまとった雄大な富士山が最も鮮やかに映える11月〜12月の河口湖。木々の温もりと全室自家源泉露天風呂・バイオエタノール暖炉を備えた最高峰「ふふ 河口湖」や、富士と湖を正面に望む「人生を祝う宿 うぶや」など。客室からプライベートに冠雪富士を望み、極上の甲州牛や富士桜ポークを味わう贅沢リトリート厳選5選。`,
+    description: `空気が澄み渡り雪化粧の富士山が鮮やかに映える初冬の河口湖。全室自家源泉露天風呂・暖炉を備えた最高峰「ふふ 河口湖」や富士と湖を望む「うぶや」など、客室から冠雪富士を望み極上甲州牛を味わう贅沢リトリート厳選5選。`,
     url: `https://croud-travel.pages.dev/winter-yamanashi-kawaguchiko-luxury-fufu-konansou-fuji-stay/`,
     siteName: 'トラベルNAVI',
     locale: 'ja_JP',
@@ -94,16 +94,23 @@ export default function LuxuryStayPage() {
             <span>/</span>
             <Link href="/prefectures/yamanashi/" className="hover:text-amber-600 transition">山梨県</Link>
             <span>/</span>
-            <span className="text-slate-800 font-semibold truncate">河口湖・富士吉田 最高級宿特集</span>
+            <span className="text-slate-800 font-semibold truncate">河口湖・富士吉田 極上宿特集</span>
           </div>
         </div>
 
         <section className="relative bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950 text-white py-16 md:py-24 px-4 overflow-hidden">
           <div className="max-w-5xl mx-auto text-center relative z-10">
             <span className="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">
-              2026-2027年 11-12月 初冬特選 高CPA最高級宿コレクション
+              2026-2027年 11-12月 初冬特選 高CPA極上宿コレクション
             </span>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight leading-tight md:leading-snug mb-6 text-slate-50">【河口湖・富士山ビュー高級宿5選】全室客室露天から望む冠雪富士＆甲州牛懐石ステイ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm md:text-lg text-slate-300 max-w-4xl mx-auto leading-relaxed">
               空気が澄み渡り、雪化粧をまとった雄大な富士山が最も鮮やかに映える11月〜12月の河口湖。木々の温もりと全室自家源泉露天風呂・バイオエタノール暖炉を備えた最高峰「ふふ 河口湖」や、富士と湖を正面に望む「人生を祝う宿 うぶや」など。客室からプライベートに冠雪富士を望み、極上の甲州牛や富士桜ポークを味わう贅沢リトリート厳選5選。
             </p>
@@ -171,7 +178,7 @@ export default function LuxuryStayPage() {
               02
             </div>
             <h3 className="text-lg font-bold text-slate-900 mb-2">極上ブランド「甲州牛」ステーキと山梨の滋味・銘醸勝沼ワインのマリアージュ</h3>
-            <p className="text-sm text-slate-600 leading-relaxed">きめ細やかな霜降りと柔らかな肉質が自慢の最高級甲州牛。富士山の溶岩プレートで焼き上げるステーキや特選すき焼き、旬の川魚や高原野菜を、世界に誇る山梨・勝沼の厳選ワインとともに堪能できます。</p>
+            <p className="text-sm text-slate-600 leading-relaxed">きめ細やかな霜降りと柔らかな肉質が自慢の極上甲州牛。富士山の溶岩プレートで焼き上げるステーキや特選すき焼き、旬の川魚や高原野菜を、世界に誇る山梨・勝沼の厳選ワインとともに堪能できます。</p>
           </div>
 
           <div className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
@@ -212,7 +219,7 @@ export default function LuxuryStayPage() {
               <span className="text-amber-600 font-extrabold tracking-wider text-xs md:text-sm uppercase block mb-1">
                 Luxury Stays Selection
               </span>
-              <h2 className="text-2xl md:text-4xl font-extrabold text-slate-900">厳選の最高級名宿 5選</h2>
+              <h2 className="text-2xl md:text-4xl font-extrabold text-slate-900">厳選の極上名宿 5選</h2>
               <p className="text-slate-600 text-sm mt-2">
                 楽天トラベル最新API生データに基づく客室露天風呂・極上会席のプレミアム宿
               </p>
@@ -223,7 +230,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第1位
+                厳選極上宿 第1位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">ふふ　河口湖</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -287,7 +294,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第2位
+                厳選極上宿 第2位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">富士河口湖温泉　湖南荘</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -351,7 +358,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第3位
+                厳選極上宿 第3位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">逆さ富士を望む湖畔の絶景宿　湖楽おんやど富士吟景</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -415,7 +422,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第4位
+                厳選極上宿 第4位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">富士河口湖温泉　秀峰閣　湖月</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -479,7 +486,7 @@ export default function LuxuryStayPage() {
           <div className="bg-white rounded-2xl shadow-md border border-slate-200/80 overflow-hidden hover:shadow-xl transition-all duration-300">
             <div className="p-6 md:p-8">
               <div className="inline-block bg-amber-100 text-amber-900 font-bold text-xs px-3 py-1 rounded-full mb-3">
-                厳選最高級宿 第5位
+                厳選極上宿 第5位
               </div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-3">ＴＨＥ　ＫＵＫＵＮＡ（ザ・ククナ）</h3>
               <p className="text-sm font-semibold text-amber-700 mb-4">
@@ -598,7 +605,7 @@ export default function LuxuryStayPage() {
             <span className="inline-block bg-white/20 backdrop-blur-sm text-white font-bold text-xs px-3 py-1 rounded-full">
               賢く泊まる節税旅
             </span>
-            <h2 className="text-2xl md:text-3xl font-black">楽天ふるさと納税で憧れの最高級宿に泊まる</h2>
+            <h2 className="text-2xl md:text-3xl font-black">楽天ふるさと納税で憧れの極上宿に泊まる</h2>
             <p className="text-white/90 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               寄附金額の最大30%相当が宿泊クーポンとして即時還元！3年間有効なので、初冬の記念日や憧れのラグジュアリーステイの予約に最適です。
             </p>
@@ -620,7 +627,7 @@ export default function LuxuryStayPage() {
               
           <li className="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition flex items-center justify-between">
             <a href="/winter-mie-ago-bay-luxury-basara-shimanokaze-matsusaka-stay/" className="font-bold text-slate-800 hover:text-amber-600 text-sm md:text-base">
-              三重・志摩英虞湾の最高級露天離れと伊勢海老・松阪牛名宿
+              三重・志摩英虞湾の極上露天離れと伊勢海老・松阪牛名宿
             </a>
             <span className="text-amber-500 text-sm font-bold ml-2">→</span>
           </li>

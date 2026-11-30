@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-seasonal-fruit-picking-vineyard-onsen-stay/' },
   openGraph: {
     title: '果樹園の旬フルーツ狩り＆名門ワイナリー・美肌温泉宿×ふるさと納税厳選ガイド石和・伊豆長岡・飯坂',
-    description: '桃・ぶどう・完熟いちご・蜜入りりんご！日本屈指の果樹王国で採れたて旬フルーツの芳醇な甘みと名湯を堪能する大人の贅沢旅。甲州ワインと果樹園の聖地・笛吹市石和温泉の老舗「みなもと旅館」、紅ほっぺや章姫のいちご狩り農園に囲まれた伊豆の国市「招福の宿 ゑびすや」、福島フルーツラインの果樹園群と摺上川の渓谷美を誇る「飯坂温泉 摺上亭 大鳥」。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ果実美酒温泉ステイ。',
+    description: '桃・ぶどう・完熟いちご・蜜入りりんご！日本屈指の果樹王国で採れたて旬フルーツの芳醇な甘みと名湯を堪能する大人の贅沢旅。甲州ワインと果樹園の聖地・笛吹市石和温泉の老舗「みなもと旅館」、紅ほっぺや章姫のいちご狩り農園に囲まれた伊豆の国市「招福の宿 ゑびすや」、福島フルーツラインの果樹園群と摺上川の渓谷美…',
     url: baseUrl + '/furusato-tax-seasonal-fruit-picking-vineyard-onsen-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoSeasonalFruitPickingStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「石和温泉 みなもと旅館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「石和温泉 みなもと旅館」へは、石和温泉駅より車で5分◇徒歩15分。最寄りの石和温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「石和温泉 みなもと旅館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「石和温泉 みなもと旅館」は『鴨鍋と露天ワイン風呂が自慢の宿◆内湯は24時間入浴OK♪ 露天風呂付き客室有。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「石和温泉 みなもと旅館」と「伊豆長岡温泉 招福の宿 ゑびすや」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「石和温泉 みなもと旅館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「石和温泉 みなもと旅館」へは、石和温泉駅より車で5分◇徒歩15分。最寄りの石和温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「石和温泉 みなもと旅館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「石和温泉 みなもと旅館」は『鴨鍋と露天ワイン風呂が自慢の宿◆内湯は24時間入浴OK♪ 露天風呂付き客室有。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「石和温泉 みなもと旅館」と「伊豆長岡温泉 招福の宿 ゑびすや」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoSeasonalFruitPickingStayPage() {
             旬のフルーツ狩り・果樹園＆ワイナリー温泉宿特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">果樹園の旬フルーツ狩り＆名門ワイナリー・美肌温泉宿×ふるさと納税厳選ガイド石和・伊豆長岡・飯坂</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             春の真っ赤な大粒いちご、初夏の甘美なサクランボ、夏のジューシーな白桃、秋の濃厚なシャインマスカットや巨峰、そして冬の蜜入りりんご――日本各地の果樹園地帯には、四季折々の恵みを五感いっぱいに味わえる素晴らしい旅の舞台が広がっています。日本有数のぶどう・桃の生産量を誇りワイナリー巡りも楽しい山梨県笛吹市・石和温泉の老舗「みなもと旅館」。ハウスいっぱいに甘い香りが漂ういちご狩り農園が点在し、歴史ある美肌の湯が湧く静岡県伊豆の国市・伊豆長岡温泉の「招福の宿 ゑびすや」。そして吾妻連峰の麓に約14kmにわたって果樹園が連なるフルーツラインの玄関口・福島市「飯坂温泉 摺上亭 大鳥」。朝摘みの新鮮なフルーツを心ゆくまで味わい、夕方には肌をしっとりと包み込む名湯露天風呂に浸かり、夕食には地場産ワインやフルーツ仕込みの創作会席を堪能する。楽天ふるさと納税のトラベルクーポン（寄付額の最大30％割引）を使えば、実質自己負担2,000円でこの上なく贅沢なフルーツ＆美肌温泉ステイが実現します。大地の実りに心ほどける、甘く豊かな休日へ出かけましょう。
           </p>
@@ -112,7 +119,7 @@ export default function FurusatoSeasonalFruitPickingStayPage() {
                 <span className="w-8 h-8 rounded-full bg-amber-100 text-amber-800 font-bold text-sm flex items-center justify-center shrink-0">
                   01
                 </span>
-                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">スーパーでは絶対に出会えない！樹上で完熟を迎えた「朝採り果実」の圧倒的な濃縮感</h3>
+                <h3 className="text-lg md:text-xl font-bold text-stone-900 font-serif">スーパーではぜひ出会えない！樹上で完熟を迎えた「朝採り果実」の圧倒的な濃縮感</h3>
               </div>
               <p className="text-stone-600 text-sm md:text-base leading-relaxed pl-11">
                 一般の流通に乗るフルーツは日持ちを考慮して完熟前に収穫されますが、産地の果樹園で食べるフルーツは樹上で限界まで糖度を高めた「本物の完熟品」。指先で触れるだけで果汁があふれ出す桃や、パリッと皮が弾けて甘い果汁が広がる大粒シャインマスカット、果肉の芯まで真っ赤に染まった完熟いちごの芳醇な香りは、産地に足を運んだ人だけが味わえる至高の特権です。
@@ -217,7 +224,7 @@ export default function FurusatoSeasonalFruitPickingStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -545,7 +552,7 @@ export default function FurusatoSeasonalFruitPickingStayPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12・1月宮城】陸奥総鎮守「鹽竈神社」新春初詣と日本三景「松島」雪景色！冬旬「三陸松島かき」・極上ひがしもの鮪＆松島温泉名宿5選</span>
             </a>
-            <a href="/autumn-budget-miyagi-sendai-station-zuihoden-gyutan-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-miyagi-sendai-onsen-gyutan-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">仙台駅前：瑞鳳殿紅葉ライトアップ＆名物牛たん炭火焼き！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
@@ -581,6 +588,16 @@ export default function FurusatoSeasonalFruitPickingStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"果樹園の旬フルーツ狩り＆名門ワイナリー・美肌温泉宿×ふるさと納税厳選ガイド石和・伊豆長岡・飯坂"} url={"https://croud-travel.pages.dev/furusato-tax-seasonal-fruit-picking-vineyard-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-seasonal-fruit-picking-vineyard-onsen-stay" />
 </div>

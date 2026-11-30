@@ -134,6 +134,13 @@ export default function FeaturePage() {
             <span>但馬牛＆城崎外湯めぐり</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight drop-shadow-md">「但馬牛ステーキ＆香住ガニ」兵庫・城崎温泉の七湯めぐりと極上グルメ宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base md:text-xl text-stone-100 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
             すべての黒毛和牛のルーツ「但馬牛」の極上サーロインステーキと、春の味覚「香住ガニ」！柳並木が美しい城崎温泉の外湯めぐり（七湯）を浴衣と下駄で楽しみ、関西最高峰の美食と温泉情緒に浸る贅沢ステイ。
           </p>
@@ -155,7 +162,7 @@ export default function FeaturePage() {
       <main className="max-w-5xl mx-auto px-4 py-8 md:py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「城崎温泉 旅館 つばき乃」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「城崎温泉 旅館 つばき乃」へは、中国自動車道及び山陽道から播但自動車道 こうのとり但馬空港I.C.より30分。最寄りの城崎駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「城崎温泉 旅館 つばき乃」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「城崎温泉 旅館 つばき乃」は『温泉街の入り口・外湯地蔵湯のそば。外湯めぐりや観光に便利な立地。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「城崎温泉 旅館 つばき乃」と「城崎温泉 西村屋ホテル招月庭」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「城崎温泉 旅館 つばき乃」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「城崎温泉 旅館 つばき乃」へは、中国自動車道及び山陽道から播但自動車道 こうのとり但馬空港I.C.より30分。最寄りの城崎駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「城崎温泉 旅館 つばき乃」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「城崎温泉 旅館 つばき乃」は『温泉街の入り口・外湯地蔵湯のそば。外湯めぐりや観光に便利な立地。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「城崎温泉 旅館 つばき乃」と「城崎温泉 西村屋ホテル招月庭」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -176,7 +183,7 @@ export default function FeaturePage() {
                 <CheckCircle2 className="w-5 h-5" />
                 <span>Point 1</span>
               </div>
-              <h3 className="font-bold text-stone-900 mb-1">最高級ブランド「但馬牛」の炭火焼きステーキ</h3>
+              <h3 className="font-bold text-stone-900 mb-1">極上ブランド「但馬牛」の炭火焼きステーキ</h3>
               <p className="text-xs md:text-sm text-stone-600 leading-relaxed">肉本来の濃厚な旨味と香ばしいサシ。わさび醤油や岩塩で味わう本物の黒毛和牛。</p>
             </div>
             <div className="p-4 rounded-xl bg-stone-50 border border-stone-100">
@@ -286,7 +293,7 @@ export default function FeaturePage() {
               <h3 className="font-bold text-amber-400 flex items-center gap-2"><ShieldCheck className="w-4 h-4" />
                 ベストシーズンの早期予約が鍵</h3>
               <p className="leading-relaxed text-xs md:text-sm">
-                「但馬牛ステーキ＆香住ガニ（兵庫・城崎温泉の七湯めぐりと極上グルメ宿5選）」エリアの週末や連休枠は早期に埋まりやすいため、予定が決まり次第「最高級ブランド「但馬牛」の炭火焼きステーキ」等の空室を早めに確保しておくのが安心です。
+                「但馬牛ステーキ＆香住ガニ（兵庫・城崎温泉の七湯めぐりと極上グルメ宿5選）」エリアの週末や連休枠は早期に埋まりやすいため、予定が決まり次第「極上ブランド「但馬牛」の炭火焼きステーキ」等の空室を早めに確保しておくのが安心です。
               </p>
             </div>
             <div className="space-y-2">
@@ -395,11 +402,11 @@ export default function FeaturePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">11月解禁！兵庫香住の松葉ガニ＆幻の香住ガニ！日本海の絶景温泉宿×ふるさと納税厳選ガイド兵庫</span>
             </a>
-            <a href="/furusato-tax-kinosaki-onsen-sotoyu-crab-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">城崎温泉をふるさと納税でお得に旅する！七つの外湯めぐり＆絶品松葉ガニ！老舗名旅館ガイド｜西村屋本館・招月庭・三木屋</span>
             </a>
-            <a href="/furusato-tax-retro-onsen-town-yukata-walk-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">色浴衣と下駄で外湯めぐり＆レトロ温泉街歩き情緒の名宿×ふるさと納税厳選ガイド城崎・渋・銀山</span>
             </a>
@@ -435,6 +442,16 @@ export default function FeaturePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"但馬牛ステーキ＆香住ガニ：兵庫・城崎温泉の七湯めぐりと極上グルメ宿5選"} url={"https://croud-travel.pages.dev/spring-hyogo-tajima-beef-crab-spa-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="spring-hyogo-tajima-beef-crab-spa-stay" />
 </div>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛＆陸奥湾ホタテ会席の宿5選',
-  description: '11月から12月にかけて青森県・十和田八甲田エリアは、奥入瀬渓流の滝が凍り始める神秘的な「氷瀑（ひょうばく）」や。',
+  title: '【冬の奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛',
+  description: '11月から12月にかけて青森県・十和田八甲田エリアは、奥入瀬渓流の滝が凍り始める神秘的な「氷瀑（ひょうばく）」や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '奥入瀬渓流 温泉 宿泊, 八甲田 温泉 11月 12月, 奥入瀬 氷瀑, 酸ヶ湯温泉, 八甲田ホテル, 蔦温泉旅館, ホテル城ヶ倉, 青森 倉石牛, 陸奥湾 ホタテ, 青森 雪見露天',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay/",
   },
   openGraph: {
-    title: '【11・12月奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛＆陸奥湾ホタテ会席の宿5選',
-    description: '11月から12月にかけて青森県・十和田八甲田エリアは、奥入瀬渓流の滝が凍り始める神秘的な「氷瀑（ひょうばく）」や。',
+    title: '【冬の奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛',
+    description: '11月から12月にかけて青森県・十和田八甲田エリアは、奥入瀬渓流の滝が凍り始める神秘的な「氷瀑（ひょうばく）」や。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/40434/40434.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛＆陸奥湾ホタテ会席の宿5選",
+        alt: "【冬の奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function OiraseOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay#article",
-        "headline": "【11・12月奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛＆陸奥湾ホタテ会席の宿5選",
+        "headline": "【冬の奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛",
         "description": "11月から12月にかけて青森県・十和田八甲田エリアは、奥入瀬渓流の滝が凍り始める神秘的な「氷瀑（ひょうばく）」や、八甲田山のブナ林やアオモリトドマツが純白の雪と氷を纏う「初期樹氷（スノーモンスター）」の季節を迎えます。千人風呂で知られる酸ヶ湯や足元湧出の蔦温泉、白銀のブナ原生林を望む八甲田リゾートの白濁硫黄泉、雪見露天風呂に浸かり、青森が誇る極上銘柄牛「倉石牛」や陸奥湾直送の甘みたっぷりの肉厚ホタテ、地酒を味わう至極の秘湯宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/40434/40434.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -144,7 +144,7 @@ export default function OiraseOnsenWinterPage() {
               highlights: [
                 "日本最大級のカナディアン・ログリゾート＆八甲田山麓の静寂な美肌自家源泉",
                 "ブナ原生林に囲まれた総木造ロッジ＆本格フレンチと倉石牛ステーキ",
-                "メインダイニング「MeDeRu」で味わう最高級倉石牛フィレ肉と津軽の味覚"
+                "メインダイニング「MeDeRu」で味わう極上倉石牛フィレ肉と津軽の味覚"
               ]
             },
             {
@@ -223,7 +223,14 @@ export default function OiraseOnsenWinterPage() {
             <span>11月・12月 冬の青森・奥入瀬＆八甲田特集</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛＆陸奥湾ホタテ会席の宿5選</h1>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">【冬の奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed max-w-4xl">
             11月から12月にかけて、青森県・奥入瀬渓流と八甲田連峰は、厳しい寒さと日本海の雪雲が織りなす息をのむような白銀の芸術世界へと変貌します。渓流の激流が凍てついて青く輝く「氷瀑（ひょうばく）」、八甲田のブナ原生林やアオモリトドマツに純白の雪と氷が張り付く「初期樹氷（スノーモンスター）」、そして300年の歴史を誇る総ヒバ造り千人風呂や足元湧出の奇跡の秘湯。雪見露天風呂で温まり、青森最高峰のブランド黒毛和牛「倉石牛」や陸奥湾直送の甘みたっぷりのホタテを地酒とともに味わう、至福の冬旅をお届けします。
@@ -238,7 +245,7 @@ export default function OiraseOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛＆陸奥湾ホタテ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay/"} />
+        <ShareButtons title={"【冬の奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛"} url={"https://croud-travel.pages.dev/winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -430,7 +437,7 @@ export default function OiraseOnsenWinterPage() {
                 <h3 className="font-bold text-slate-900 text-sm sm:text-base">白濁秘湯雪見露天〜倉石牛と陸奥湾ホタテ会席＆氷瀑ライトアップ鑑賞</h3>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                宿に到着後は名湯露天風呂へ。立ち上る湯煙の向こうに広がる雪景色を眺めながら温まり、夕食には最高級倉石牛ステーキや陸奥湾産ホタテの陶板焼きを地酒とともに味わいます。夜はライトアップされた幻想的な奥入瀬の氷瀑ツアーに参加し、青く照らし出された氷柱の迫力に息をのみます。
+                宿に到着後は名湯露天風呂へ。立ち上る湯煙の向こうに広がる雪景色を眺めながら温まり、夕食には極上倉石牛ステーキや陸奥湾産ホタテの陶板焼きを地酒とともに味わいます。夜はライトアップされた幻想的な奥入瀬の氷瀑ツアーに参加し、青く照らし出された氷柱の迫力に息をのみます。
               </p>
             </div>
 
@@ -520,14 +527,14 @@ export default function OiraseOnsenWinterPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-teal-300 font-semibold block mb-1">山形・蔵王温泉</span>
               <h3 className="text-sm font-bold group-hover:text-teal-200 transition">白銀の樹氷群と強酸性硫黄泉露天風呂・極上山形牛すき焼きの宿</h3>
             </Link>
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-teal-300 font-semibold block mb-1">秋田・乳頭温泉郷</span>
@@ -538,7 +545,7 @@ export default function OiraseOnsenWinterPage() {
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-teal-300 font-semibold block mb-1">宮城・鳴子温泉郷</span>
-              <h3 className="text-sm font-bold group-hover:text-teal-200 transition">多彩な湯めぐりと雪見露天風呂・最高級仙台牛ステーキの宿</h3>
+              <h3 className="text-sm font-bold group-hover:text-teal-200 transition">多彩な湯めぐりと雪見露天風呂・極上仙台牛ステーキの宿</h3>
             </Link>
             <Link 
               href="/winter-iwate-hanamaki-onsen-yukimi-maesawa-beef-stay/"
@@ -548,7 +555,7 @@ export default function OiraseOnsenWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-teal-200 transition">渓流雪見露天風呂と最高峰前沢牛すき焼き・宮沢賢治ゆかりの宿</h3>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-teal-300 font-semibold block mb-1">山形・銀山温泉</span>
@@ -563,7 +570,17 @@ export default function OiraseOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛＆陸奥湾ホタテ会席の宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay/"} />
+        <ShareButtons title={"【冬の奥入瀬渓流温泉と八甲田山樹氷の初冬秘湯】幻想的な氷瀑ライトアップ・白濁名湯露天風呂と青森倉石牛"} url={"https://croud-travel.pages.dev/winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aomori-oirase-hakkoda-onsen-frozen-waterfall-stay" />
 </div>

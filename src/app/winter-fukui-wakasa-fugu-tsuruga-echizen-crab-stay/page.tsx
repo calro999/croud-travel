@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ・海絶景温泉を満喫する名宿5選',
+  title: '【冬の福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ',
   description: '11月から1月、北陸新幹線延伸でアクセスが格段に向上した福井県・若狭湾（敦賀・美浜・若狭三方五湖・小浜）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '若狭ふぐ 温泉宿, 三方五湖 宿泊, 敦賀 越前がに 宿, 水月花, 波華楼, ホテル湾彩, 四季彩の宿花椿, 敦賀マンテンホテル駅前, 11月 12月 1月 福井旅行, 若狭湾 てっさ てっちり',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukui-wakasa-fugu-tsuruga-echizen-crab-stay/"
   },
   openGraph: {
-    title: '【11・12・1月福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ・海絶景温泉を満喫する名宿5選',
+    title: '【冬の福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ',
     description: '11月から1月、北陸新幹線延伸でアクセスが格段に向上した福井県・若狭湾（敦賀・美浜・若狭三方五湖・小浜）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-fukui-wakasa-fugu-tsuruga-echizen-crab-stay/',
     siteName: '旅宿クラウド',
@@ -101,7 +101,7 @@ export default function FukuiWakasaFuguWinterPage() {
         name: "「若狭ふぐ」の特徴や美味しさの理由は？いつが最も美味しい旬ですか？",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "若狭ふぐは、福井県若狭湾（主に若狭町・小浜市・敦賀市）で養殖される最高級のトラフグです。若狭湾は日本海におけるトラフグ養殖の最北端に位置し、冬の厳しい寒さと日本海の冷たい海水、そして雪解け水が流れ込む低水温の環境によって、トラフグの身がキュッと引き締まります。そのため、肉厚で歯ごたえが抜群に良く、噛むほどに芳醇な甘みと旨みが広がります。旬は水温が下がり脂と旨みが最高潮に達する11月から翌年2月下旬。定番の透き通るような「てっさ（薄造り）」はもちろん、プリプリの身を骨ごと煮込む熱々の「てっちり（ちり鍋）」、香ばしい「焼きフグ」や「唐揚げ」、そして香ばしく炙ったヒレを熱燗に浮かべる「ひれ酒」は冬の至福の味覚です。"
+          text: "若狭ふぐは、福井県若狭湾（主に若狭町・小浜市・敦賀市）で養殖される極上のトラフグです。若狭湾は日本海におけるトラフグ養殖の最北端に位置し、冬の厳しい寒さと日本海の冷たい海水、そして雪解け水が流れ込む低水温の環境によって、トラフグの身がキュッと引き締まります。そのため、肉厚で歯ごたえが抜群に良く、噛むほどに芳醇な甘みと旨みが広がります。旬は水温が下がり脂と旨みが最高潮に達する11月から翌年2月下旬。定番の透き通るような「てっさ（薄造り）」はもちろん、プリプリの身を骨ごと煮込む熱々の「てっちり（ちり鍋）」、香ばしい「焼きフグ」や「唐揚げ」、そして香ばしく炙ったヒレを熱燗に浮かべる「ひれ酒」は冬の至福の味覚です。"
         }
       },
       {
@@ -240,7 +240,7 @@ export default function FukuiWakasaFuguWinterPage() {
   const faqListItems = [
   {
     "q": "「若狭ふぐ」の特徴や美味しさの理由は？いつが最も美味しい旬ですか？",
-    "a": "若狭ふぐは、福井県若狭湾（主に若狭町・小浜市・敦賀市）で養殖される最高級のトラフグです。若狭湾は日本海におけるトラフグ養殖の最北端に位置し、冬の厳しい寒さと日本海の冷たい海水、そして雪解け水が流れ込む低水温の環境によって、トラフグの身がキュッと引き締まります。そのため、肉厚で歯ごたえが抜群に良く、噛むほどに芳醇な甘みと旨みが広がります。旬は水温が下がり脂と旨みが最高潮に達する11月から翌年2月下旬。定番の透き通るような「てっさ（薄造り）」はもちろん、プリプリの身を骨ごと煮込む熱々の「てっちり（ちり鍋）」、香ばしい「焼きフグ」や「唐揚げ」、そして香ばしく炙ったヒレを熱燗に浮かべる「ひれ酒」は冬の至福の味覚です。"
+    "a": "若狭ふぐは、福井県若狭湾（主に若狭町・小浜市・敦賀市）で養殖される極上のトラフグです。若狭湾は日本海におけるトラフグ養殖の最北端に位置し、冬の厳しい寒さと日本海の冷たい海水、そして雪解け水が流れ込む低水温の環境によって、トラフグの身がキュッと引き締まります。そのため、肉厚で歯ごたえが抜群に良く、噛むほどに芳醇な甘みと旨みが広がります。旬は水温が下がり脂と旨みが最高潮に達する11月から翌年2月下旬。定番の透き通るような「てっさ（薄造り）」はもちろん、プリプリの身を骨ごと煮込む熱々の「てっちり（ちり鍋）」、香ばしい「焼きフグ」や「唐揚げ」、そして香ばしく炙ったヒレを熱燗に浮かべる「ひれ酒」は冬の至福の味覚です。"
   },
   {
     "q": "冬の三方五湖（レインボーライン山頂公園など）の見どころと観光ポイントは？",
@@ -284,6 +284,13 @@ export default function FukuiWakasaFuguWinterPage() {
             11月・12月・1月 冬の日本海・若狭ふぐ＆越前がに極上美食特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月福井」冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ・海絶景温泉を満喫する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             日本海最北の冷たい海水が引き締める冬の王者「若狭ふぐ」。透き通るてっさの弾力と熱々のてっちり、香ばしいひれ酒。敦賀港で揚がる本場越前がにや三方五湖の寒うなぎに舌鼓を打ち、レインボーライン山頂公園からの360度パノラマ絶景と名湯に癒やされる贅沢な冬の旅へご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function FukuiWakasaFuguWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ・海絶景温泉を満喫する名宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-wakasa-fugu-tsuruga-echizen-crab-stay/"} />
+        <ShareButtons title={"【冬の福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ"} url={"https://croud-travel.pages.dev/winter-fukui-wakasa-fugu-tsuruga-echizen-crab-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -619,7 +626,17 @@ export default function FukuiWakasaFuguWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ・海絶景温泉を満喫する名宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-wakasa-fugu-tsuruga-echizen-crab-stay/"} />
+        <ShareButtons title={"【冬の福井】冬の若狭湾「若狭ふぐ」てっさ・てっちり＆敦賀港越前がに・三方五湖寒うなぎ"} url={"https://croud-travel.pages.dev/winter-fukui-wakasa-fugu-tsuruga-echizen-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukui-wakasa-fugu-tsuruga-echizen-crab-stay" />
 </div>

@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/okayama-station-solo-business-onsen-sauna-stay/" },
-  title: '岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿',
+  title: '岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区',
   description: '山陽新幹線「のぞみ」全列車停車・四国への特急マリンライナー始発！最上階天然温泉大浴場と高温サウナが自慢の「ドーミーイン岡山」、駅東口徒歩圏で男女別天然温泉を備える「スーパーホテル岡山駅東口」、新幹線口すぐの好立地に誕生した「アパホテル＆リゾート〈岡山駅新幹線口〉」を徹底比較。',
   keywords: '岡山 出張 ホテル,岡山駅 天然温泉 ホテル,ドーミーイン岡山,スーパーホテル岡山駅東口,岡山 サウナ ひとり旅,岡山 後楽園 観光',
   openGraph: {
-    title: '岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿',
+    title: '岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区',
     description: '山陽新幹線「のぞみ」全列車停車・四国への特急マリンライナー始発！最上階天然温泉大浴場と高温サウナが自慢の「ドーミーイン岡山」、駅東口徒歩圏で男女別天然温泉を備える「スーパーホテル岡山駅東口」、新幹線口すぐの好立地に誕生した「アパホテル＆リゾート〈岡山駅新幹線口〉」を徹底比較。',
     url: 'https://croud-travel.pages.dev/okayama-station-solo-business-onsen-sauna-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿',
+    headline: '岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区',
     description: '山陽新幹線「のぞみ」全列車停車・四国への特急マリンライナー始発！最上階天然温泉大浴場と高温サウナが自慢の「ドーミーイン岡山」、駅東口徒歩圏で男女別天然温泉を備える「スーパーホテル岡山駅東口」、新幹線口すぐの好立地に誕生した「アパホテル＆リゾート〈岡山駅新幹線口〉」を徹底比較。',
     author: {
       '@type': 'Organization',
@@ -48,7 +48,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「天然温泉 吉備の湯 ドーミーイン岡山」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「天然温泉 吉備の湯 ドーミーイン岡山」へは、■JR東海道・山陽新幹線・山陽本線・赤穂線「岡山」駅 東口（エスカレーターあり） 徒歩 約7分。最寄りの岡山駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「天然温泉 吉備の湯 ドーミーイン岡山」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「天然温泉 吉備の湯 ドーミーイン岡山」は『最上階11階には天然温泉大浴場完備、高温サウナにはセルフロウリュ完備。朝食バイキングも人気。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「天然温泉 吉備の湯 ドーミーイン岡山」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「天然温泉 吉備の湯 ドーミーイン岡山」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天然温泉 吉備の湯 ドーミーイン岡山」へは、■JR東海道・山陽新幹線・山陽本線・赤穂線「岡山」駅 東口（エスカレーターあり） 徒歩 約7分。最寄りの岡山駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「天然温泉 吉備の湯 ドーミーイン岡山」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天然温泉 吉備の湯 ドーミーイン岡山」は『最上階11階には天然温泉大浴場完備、高温サウナにはセルフロウリュ完備。朝食バイキングも人気。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「天然温泉 吉備の湯 ドーミーイン岡山」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -74,6 +74,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「岡山駅前出張・天然温泉サウナ」新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.13 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -94,7 +101,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿"} url={"https://croud-travel.pages.dev/okayama-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区"} url={"https://croud-travel.pages.dev/okayama-station-solo-business-onsen-sauna-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -431,9 +438,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -554,7 +561,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区！中国・四国の十字路を制する厳選3宿"} url={"https://croud-travel.pages.dev/okayama-station-solo-business-onsen-sauna-stay/"} />
+        <ShareButtons title={"岡山駅前出張・天然温泉サウナ：新幹線直結・天然温泉吉備の湯・後楽園＆白壁美観地区"} url={"https://croud-travel.pages.dev/okayama-station-solo-business-onsen-sauna-stay/"} />
       </div>
       </main>
   );

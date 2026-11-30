@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛＆冬限定真鴨鍋会席の宿5選',
+  title: '【冬の滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛',
   description: '11月から12月にかけて、京都駅からJR湖西線でわずか20分という好立地にありながら、雄大な琵琶湖の湖畔に静かに佇む「おごと温泉（雄琴温泉）」。',
   keywords: 'おごと温泉 宿泊, おごと温泉 11月 12月, びわこ緑水亭, びわ湖花街道, 暖灯館きくのや, 雄山荘, 湯の宿木もれび, 近江牛 宿, 琵琶湖 温泉 露天風呂, 比叡山 延暦寺 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/"
   },
   openGraph: {
-    title: '【11・12月滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛＆冬限定真鴨鍋会席の宿5選',
+    title: '【冬の滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛',
     description: '11月から12月にかけて、京都駅からJR湖西線でわずか20分という好立地にありながら、雄大な琵琶湖の湖畔に静かに佇む「おごと温泉（雄琴温泉）」。',
     url: 'https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,7 +68,7 @@ export default function ShigaOgotoWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/"
         },
-        "headline": "【11・12月滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛＆冬限定真鴨鍋会席の宿5選",
+        "headline": "【冬の滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛",
         "description": "11月から12月にかけて、京都駅からJR湖西線でわずか20分という好立地にありながら、雄大な琵琶湖の湖畔に静かに佇む「おごと温泉（雄琴温泉）」。平安時代初頭、比叡山延暦寺を開いた伝教大師・最澄によって開湯されたと伝わる歴史ある古湯は、pH9.0を誇る高アルカリ性単純温泉で、肌の角質をやさしく落としてしっとり潤す「美肌の湯」として名高い名泉です。初冬には比叡山の峰々が初冠雪の白をまとい、朝夕の琵琶湖は澄み切った水面が神秘的な茜色に染まります。夕食には日本三大和牛「近江牛」のとろける霜降りステーキやすき焼き、そして冬の琵琶湖の風物詩である天然真鴨の「鴨鍋」を味わう厳選名旅館5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/3165/3165.jpg",
         "datePublished": "2026-10-25T08:00:00+09:00",
@@ -110,54 +110,7 @@ export default function ShigaOgotoWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "おごと温泉の11月・12月の気温や気候、冬の雪の状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "滋賀県大津市に位置するおごと温泉は、琵琶湖南部に面しているため、豪雪地帯である滋賀県北部（長浜や高島）に比べて積雪は非常に少なく、11月・12月に道路が雪で閉ざされることはほとんどありません。11月の最高気温は14〜17℃、最低気温は6〜9℃前後で、秋の紅葉から初冬への移ろいを感じる心地よい気候です。12月に入ると最高気温は9〜12℃、最低気温は2〜4℃まで冷え込み、比叡山の山頂がうっすらと白く雪化粧する美しい姿が見られます。湖畔は風が吹くと体感温度が下がりますので、厚手のコートやダウンジャケット、マフラーをご準備いただくと安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "おごと温泉の泉質の特徴と「pH9.0の美肌の湯」の理由は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "おごと温泉の泉質は「アルカリ性単純温泉」で、湧出時のpH値が9.0という非常に高いアルカリ度を誇ります。アルカリ性の温泉は、皮膚の表面にある古い角質や皮脂汚れをやさしく乳化させて洗い流す天然のクレンジング作用（ピーリング効果）を持っています。入浴するとお湯が美容液のようにヌルヌル・トロトロと感じられ、湯上がりには肌が生まれたてのようにツルツル・スベスベになることから「美肌の湯」「美人の湯」として全国に知られています。刺激が極めて少なく肌に優しいため、小さなお子様からご年配の方まで安心して長湯を楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬のおごと温泉で味わう「近江牛」と「天然真鴨鍋」の魅力とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "滋賀県が誇る「近江牛」は、松阪牛・神戸牛と並ぶ日本三大和牛の一つで、400年以上の歴史を誇るブランド牛です。きめ細かな霜降りと融点の低い良質な脂が特徴で、口に入れた瞬間にとろけるような柔らかさと芳醇な香りが広がります。冬はすき焼きやしゃぶしゃぶでその真価を発揮します。また、11月中旬に狩猟が解禁される琵琶湖の「天然真鴨（マガモ）」は、越冬のために脂をしっかりと蓄えた最高のご馳走。鴨肉の野趣あふれる力強い旨味と、地元特産の芹（せり）や葱を出汁で煮込む「鴨鍋」は、冬にしか味わえない滋賀の極上郷土グルメです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "京都駅や大阪・名古屋方面からのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鉄道アクセスが抜群に優れています。JR京都駅からJR湖西線の普通・快速電車に乗れば、乗り換えなしわずか20分でおごと温泉駅に到着します。大阪駅からも新快速と湖西線で約50分、名古屋駅からも新幹線と京都経由で約1時間15分と極めて好立地です。おごと温泉駅からは各旅館の無料送迎バスが運行しており、車がなくても快適に移動できます。車の場合は名神高速道路・京都東ICより西大津バイパス（湖西道路）を経由して約20分。京都観光と組み合わせた1泊2日の温泉旅行に最適なロケーションです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月に訪れたい周辺の観光スポットや紅葉・世界遺産は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "世界文化遺産に登録されている天台宗総本山「比叡山延暦寺」へは、坂本ケーブルを利用してスムーズにアクセスできます。11月中旬から下旬は日吉大社や延暦寺の境内で見事な紅葉が楽しめます。また、近江八景の一つ「浮御堂（満月寺）」は湖上に浮かぶ堂宇が美しく、初冬の澄んだ琵琶湖の絶景スポットです。さらに、西教寺の美しい庭園や、近江神宮の歴史散策、琵琶湖バレイから望む雄大な琵琶湖の雪景色など、歴史情緒と大自然を巡る観光が充実しています。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -173,10 +126,10 @@ export default function ShigaOgotoWinterFeature() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F3165%2F3165.html",
               story: "琵琶湖の汀に寄り添うように佇み、優雅な日本庭園と全室から広がるレイクビューで高い人気を誇るおごと屈指の風雅な宿「おごと温泉 びわこ緑水亭」。館内を満たす和の情緒と温かいもてなしが旅人の心を解きほぐします。客室露天風呂や広々とした大浴場「風の音」「碧の音」からは、11月・12月の澄み切った朝の光を浴びて青く輝く琵琶湖の雄大なパノラマを一望。夕食には滋賀が誇る近江牛をメインに据えた贅沢な京風会席が並び、きめ細かな霜降りの甘みと芳醇な香りをすき焼きやしゃぶしゃぶで堪能できます。湯上がりに水上テラスで過ごす静かな夕暮れのひとときは格別です。",
               roomTip: "琵琶湖を一望する温泉露天風呂付き客室「風のへや」または「水と雲のへや」。刻々と移ろう湖面の色彩を独り占めしながら浸かる至福のプライベート湯浴み。",
-              gourmetTip: "「特選近江牛会席」。最高級A5ランク近江牛の陶板焼きやすき焼き、琵琶湖特産の小鮎やモロコ、近江米コシヒカリを美しく仕立てた本格和会席。",
+              gourmetTip: "「特選近江牛会席」。極上A5ランク近江牛の陶板焼きやすき焼き、琵琶湖特産の小鮎やモロコ、近江米コシヒカリを美しく仕立てた本格和会席。",
               highlights: [
                 "琵琶湖の汀に建つ圧倒的レイクビュー＆客室露天風呂「風のへや」で楽しむ至福の朝湯",
-                "最高級A5ランク近江牛すき焼き・しゃぶしゃぶ＆近江の旬素材を散りばめた京風料亭会席",
+                "極上A5ランク近江牛すき焼き・しゃぶしゃぶ＆近江の旬素材を散りばめた京風料亭会席",
                 "おごと温泉駅からの無料送迎バス運行＆水上テラスで過ごすロマンチックなトワイライト"
               ]
             },
@@ -283,13 +236,20 @@ export default function ShigaOgotoWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月滋賀・おごと温泉】<br className="hidden sm:inline" />
             初冬びわ湖景観と開湯1200年美肌霊泉・特選近江牛＆真鴨鍋の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             京都駅からJRでわずか20分。比叡山の初冠雪を仰ぎ、茜色に染まる琵琶湖を望む極上の湖畔リトリート。伝教大師最澄ゆかりのpH9.0美肌霊泉と、霜降り近江牛＆冬限定真鴨鍋の饗宴。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛＆冬限定真鴨鍋会席の宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛"} url={"https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -594,7 +554,7 @@ export default function ShigaOgotoWinterFeature() {
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-emerald-300 font-semibold block mb-1">兵庫・有馬温泉</span>
-              <h3 className="text-sm font-bold group-hover:text-emerald-200 transition">日本最古泉の赤湯金泉・銀泉と最高級神戸牛ステーキを堪能する名宿</h3>
+              <h3 className="text-sm font-bold group-hover:text-emerald-200 transition">日本最古泉の赤湯金泉・銀泉と極上神戸牛ステーキを堪能する名宿</h3>
             </Link>
             <Link 
               href="/winter-gifu-gero-onsen-fireworks-hida-beef-stay/"
@@ -619,7 +579,17 @@ export default function ShigaOgotoWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛＆冬限定真鴨鍋会席の宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/"} />
+        <ShareButtons title={"【冬の滋賀・おごと温泉の初冬びわ湖景観と開湯千二百年美肌霊泉】比叡山初雪・特選近江牛"} url={"https://croud-travel.pages.dev/winter-shiga-ogoto-onsen-biwako-omigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shiga-ogoto-onsen-biwako-omigyu-stay" />
 </div>

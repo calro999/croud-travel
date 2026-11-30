@@ -133,6 +133,13 @@ export default function FeaturePage() {
             極上温泉地特集・秘湯の露天風呂巡り
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">「今すぐ予約したい！秋の黒川温泉」<br className="hidden sm:inline" />入湯手形露天風呂巡りとあか牛会席の名旅館5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             「街全体が一つの宿、通りは廊下、旅館は客室」。名物の木製入湯手形を手に、色づく渓流沿いの露天風呂を浴衣姿で巡る贅沢な秋旅。今すぐ予約して訪れたい極上宿をご案内。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "黒川温泉名物「入湯手形」の仕組みや利用方法は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "地元小国杉で作られた入湯手形（1枚1,500円）を購入すると、参加旅館の中からお好きな3箇所の露天風呂に入浴できます（または2箇所の露天風呂＋1箇所の飲食・お土産利用）。有効期間は半年間あり、宿泊当日だけでなく翌日の湯巡りにも使えます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "秋の黒川温泉の紅葉見頃時期や気候は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "例年10月下旬から11月中旬にかけて、温泉街を流れる田の原川沿いや周囲の山々が鮮やかな紅葉に包まれます。標高約700mに位置するため朝晩は5〜10℃前後まで冷え込みます。浴衣の上に着る羽織物や厚手の靴下、散策用のアウターを用意しておくと快適です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "黒川温泉へのアクセス方法と注意点は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "福岡・博多駅や熊本駅・熊本空港から直行の高速バス（九州横断バス等）が運行しています。自家用車やレンタカーの場合は大分道日田ICまたは九州道熊本ICを利用します。秋の行楽シーズンは道路や駐車場が混雑するため、余裕をもった移動計画がおすすめです。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 黒川温泉名物「入湯手形」の仕組みや利用方法は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 地元小国杉で作られた入湯手形（1枚1,500円）を購入すると、参加旅館の中からお好きな3箇所の露天風呂に入浴できます（または2箇所の露天風呂＋1箇所の飲食・お土産利用）。有効期間は半年間あり、宿泊当日だけでなく翌日の湯巡りにも使えます。"}}, {"@type": "Question", "name": "Q. 秋の黒川温泉の紅葉見頃時期や気候は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 例年10月下旬から11月中旬にかけて、温泉街を流れる田の原川沿いや周囲の山々が鮮やかな紅葉に包まれます。標高約700mに位置するため朝晩は5〜10℃前後まで冷え込みます。浴衣の上に着る羽織物や厚手の靴下、散策用のアウターを用意しておくと快適です。"}}, {"@type": "Question", "name": "Q. 黒川温泉へのアクセス方法と注意点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 福岡・博多駅や熊本駅・熊本空港から直行の高速バス（九州横断バス等）が運行しています。自家用車やレンタカーの場合は大分道日田ICまたは九州道熊本ICを利用します。秋の行楽シーズンは道路や駐車場が混雑するため、余裕をもった移動計画がおすすめです。"}}]
           }) }}
         />
         <script
@@ -384,7 +366,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"今すぐ予約したい！秋の黒川温泉：入湯手形露天風呂巡りとあか牛会席の名旅館5選"} url={"https://croud-travel.pages.dev/autumn-kumamoto-kurokawa-onsen-rotenburo-hopping-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 今すぐ予約したいの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

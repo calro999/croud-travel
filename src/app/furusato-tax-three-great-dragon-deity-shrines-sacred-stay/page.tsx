@@ -50,7 +50,7 @@ export default function FurusatoRound63ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「奈良ホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「奈良ホテル」へは、近鉄奈良駅東改札口B出口より徒歩約15分。最寄りの近鉄奈良駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「奈良ホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「奈良ホテル」は『関西の迎賓館として1909年創業。伝統のおもてなしで心に残る旅を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「奈良ホテル」と「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「奈良ホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「奈良ホテル」へは、近鉄奈良駅東改札口B出口より徒歩約15分。最寄りの近鉄奈良駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「奈良ホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「奈良ホテル」は『関西の迎賓館として1909年創業。伝統のおもてなしで心に残る旅を。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「奈良ホテル」と「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound63ArticlePage() {
             日本三大龍穴・龍神パワースポット巡礼ステイ特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大龍穴＆龍神信仰の強力パワースポットと雲海・渓谷名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             日本列島の山河や気流のうねりそのものを龍の姿に見立て、水神・財運・昇運・心願成就の最高神として崇められてきた「龍神」。そのエネルギーが大地深くへと凝縮する聖なるポイントが「龍穴（りゅうけつ）」です。「日本三大龍穴」として知られる奈良室生の吉祥龍穴、京都貴船の奥宮龍穴、そして神奈川箱根芦ノ湖畔に鎮座する九頭龍神社。いずれも原生林の巨樹が立ち並び、清流が岩肌を噛み、濃密な神気が満ちる場所です。室生の山深い渓谷で龍神の棲む洞穴に向かって手を合わせ、貴船の清流川床でせせらぎを聴きながら旬の京会席に舌鼓を打ち、芦ノ湖の水上鳥居から富士山を仰ぐひととき。強大な開運・昇運のパワーを受け取った後は、歴史あるクラシックホテルや名門料理旅館で心身を解き放つ贅沢。楽天ふるさと納税トラベルクーポンを駆使して、人生の転機に訪れたい最高峰のスピリチュアルリトリートへ出かけましょう。
           </p>
@@ -211,7 +218,7 @@ export default function FurusatoRound63ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -563,6 +570,16 @@ export default function FurusatoRound63ArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大龍穴＆龍神信仰の強力パワースポットと雲海・渓谷名宿×ふるさと納税厳選ガイド室生・貴船・箱根"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-dragon-deity-shrines-sacred-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-dragon-deity-shrines-sacred-stay" />
 </div>

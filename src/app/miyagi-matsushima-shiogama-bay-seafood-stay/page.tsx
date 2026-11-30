@@ -52,7 +52,7 @@ export default function MicroTouristHubPage() {
     "key": "shiogama_seafood_sushi_stay",
     "title": "2. 塩竈港仲卸市場＆塩竈神社（生マグロ日本一の港町と千二百年の古社）",
     "timing": "通年（秋〜冬の「三陸塩竈ひがしもの」ブランドメバチマグロ、春の塩竈桜）",
-    "desc": "近海東沖で獲れる最高級メバチマグロ「三陸塩竈ひがしもの」で全国に名を知られる塩竈。一般人も買い物できる「塩竈市仲卸市場」では、購入した新鮮な刺身をその場でご飯に乗せて作る「マイ海鮮丼」が大人気。塩竈神社の荘厳な202段の石段と歴史も圧巻です。",
+    "desc": "近海東沖で獲れる極上メバチマグロ「三陸塩竈ひがしもの」で全国に名を知られる塩竈。一般人も買い物できる「塩竈市仲卸市場」では、購入した新鮮な刺身をその場でご飯に乗せて作る「マイ海鮮丼」が大人気。塩竈神社の荘厳な202段の石段と歴史も圧巻です。",
     "spots": "塩竈市仲卸市場（マイ海鮮丼）、志波彦神社・鹽竈神社、本塩釜すし激戦区、浦霞（佐浦）・一ノ蔵酒蔵処",
     "access": "JR仙石線「本塩釜駅」または「東塩釜駅」下車。松島海岸駅から電車でわずか約10分。仙台駅からも約30分。",
     "tip": "塩竈は人口あたりの寿司屋密度が日本一とも言われ、どの店でも格別の鮮度と職人技のマグロ握りを味わえます。"
@@ -101,6 +101,13 @@ export default function MicroTouristHubPage() {
             MATSUSHIMA & SHIOGAMA GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「宮城・松島＆塩竈」日本三景松島湾の島々・塩竈極上生マグロ＆焼き牡蠣温泉宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-teal-100/90 leading-relaxed">
             松尾芭蕉も言葉を失ったといわれる日本三景・松島湾の260余の島々。伊達政宗が再建した国宝・瑞巌寺の威厳と、塩竈港に揚がる極上の生マグロや冬の松島名物・焼き牡蠣。海風香る絶景温泉露天風呂から茜色に染まる朝日と湾を眺める、至福の宮城ステイへご案内します。
           </p>
@@ -183,7 +190,7 @@ export default function MicroTouristHubPage() {
                                 {hotel.hotelName}
                               </div>
                             )}
-                            {hotel.hotelMinCharge > 0 && (
+                            ,{hotel.hotelMinCharge > 0 && (
                               <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                                 ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                               </span>
@@ -466,6 +473,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"宮城・松島＆塩竈：日本三景松島・塩竈生マグロ＆焼き牡蠣温泉宿 厳選ガイド"} url={"https://croud-travel.pages.dev/miyagi-matsushima-shiogama-bay-seafood-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="miyagi-matsushima-shiogama-bay-seafood-stay" />
 </div>

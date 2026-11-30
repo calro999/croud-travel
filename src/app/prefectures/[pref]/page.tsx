@@ -62,8 +62,8 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
   const souvenirHook = (prefInfo.souvenirs || []).slice(0, 2).map(s => s.name.split("（")[0]).join("・");
 
   return {
-    title: `【${cleanName}の有名なもの＆観光名所】${spotHook}・名物グルメ（${gourmetHook}）・人気温泉ホテル＆お土産完全ガイド`,
-    description: `「${prefInfo.name}で有名なものは何？」「絶対外せない観光スポットや名物グルメ・日持ちするお土産・人気温泉宿は？」${spotHook}などの王道名所から、${gourmetHook}、定番お土産（${souvenirHook}）、銘醸地酒、楽天トラベル高評価の温泉旅館・ホテルまで徹底網羅。2026年秋冬（10月〜1月）の紅葉・冬味覚・年末年始旅行にも最適！`,
+    title: `【${cleanName}観光名所＆名物】${spotHook}・人気温泉ホテルガイド`,
+    description: `「${prefInfo.name}で有名なものは何？」${spotHook}などの王道名所や名物グルメ（${gourmetHook}）、定番お土産（${souvenirHook}）、人気温泉宿・ホテルまで網羅！2026年秋冬の紅葉・冬味覚・年末年始旅行ガイド。`,
     keywords: [
       prefInfo.name,
       `${prefInfo.name} 有名なもの`,
@@ -282,14 +282,14 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }}
         />
       )}
-      {jsonLdFaq && (
+      ,{jsonLdFaq && (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
         />
       )}
 
-      {/* パンくずナビ */}
+      ,{/* パンくずナビ */}
       <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center gap-2">
         <Link href="/" className="hover:text-teal-800 transition">ホーム</Link>
         <span>/</span>
@@ -313,6 +313,13 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </div>
 
         <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight text-white">「{prefInfo.name}」有名な場所・名物ご当地グルメ（有名なもの）・おすすめ絶景宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-100 text-stone-600 border border-stone-200">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
         <p className="text-emerald-100/90 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
           {prefInfo.description}
@@ -357,7 +364,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
       <SpecialCouponBanner />
 
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
-      {prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
+      ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
         if (!topHeroes || topHeroes.length === 0) return null;
         return (
@@ -380,7 +387,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   ♨️ {cleanPref}の温泉ランキング10選 →
                 </Link>
                 <Link
-                  href={`/posts/${prefInfo.slug}-hotels-selection-guide/`}
+                  href={prefInfo.slug === "ishikawa" ? "/kanazawa/" : `/posts/${prefInfo.slug}-hotels-selection-guide/`}
                   className="text-xs font-black text-teal-950 bg-teal-100 hover:bg-teal-200 px-3.5 py-2 rounded-xl transition shadow-2xs"
                 >
                   🏨 {cleanPref}の厳選名宿10選 →
@@ -454,12 +461,12 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         );
       })()}
 
-      {/* 目次アンカーナビゲーション */}
+      ,{/* 目次アンカーナビゲーション */}
       <section className="bg-white border border-emerald-950/10 rounded-2xl p-6 shadow-sm space-y-4">
         <h2 className="text-xs font-extrabold text-teal-900/60 uppercase tracking-widest flex items-center gap-1.5"><span>目的のエリア・特集へ即座にスキップ</span></h2>
         
         {/* 特設ハブページへのダイレクトリンク */}
-        {(() => {
+        ,{(() => {
           const hubLinks: Record<string, { title: string; desc: string; href: string; badge: string }> = {
             kyoto: { title: "京都旅行 厳選ガイド：1泊2日・2泊3日モデルコース＆おすすめホテル・温泉旅館", desc: "カップル・子連れ・女子旅・穴場・雨の日・夜観光・京都駅ホテル選びまで完全網羅", href: "/kyoto/", badge: "特集 🍁" },
             okinawa: { title: "沖縄旅行 厳選ガイド：2泊3日・3泊4日モデルコース＆ビーチリゾートホテル", desc: "那覇国際通り・恩納村・美ら海水族館・子連れプール付き宿・レンタカー情報完全網羅", href: "/okinawa/", badge: "特集 🌺" },
@@ -493,8 +500,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           );
         })()}
 
-        {/* 市町村別サブハブリンク */}
-        {getCitiesByPrefectures(prefInfo.slug).length > 0 && (
+        ,{/* 市町村別サブハブリンク */}
+        ,{getCitiesByPrefectures(prefInfo.slug).length > 0 && (
           <div className="space-y-2 pt-2 border-t border-emerald-950/5">
             <span className="text-[10px] font-bold text-amber-900 block">【市町村別 おすすめ・観光・名物料理特化ガイド】</span>
             <div className="flex flex-wrap gap-2">
@@ -512,7 +519,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           </div>
         )}
 
-        {/* エリアボタン */}
+        ,{/* エリアボタン */}
         <div className="space-y-2">
           <span className="text-[10px] font-bold text-emerald-950/50 block">【広域エリア別ガイド】</span>
           <div className="flex flex-wrap gap-2">
@@ -565,7 +572,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
       </section>
 
       {/* 0. 🏰 【都道府県】一度は訪れたい有名な場所・王道名所ガイド */}
-      {prefInfo.famousSpots && prefInfo.famousSpots.length > 0 && (
+      ,{prefInfo.famousSpots && prefInfo.famousSpots.length > 0 && (
         <section id="famous-spots" className="scroll-mt-24 bg-gradient-to-br from-rose-50/60 via-amber-50/40 to-orange-50/30 border border-rose-300/40 rounded-3xl p-6 md:p-10 space-y-6 shadow-sm">
           <div className="space-y-2 border-b border-rose-300/40 pb-4">
             <span className="text-[10px] font-extrabold text-rose-800 bg-rose-200/60 px-3 py-0.5 rounded-full uppercase tracking-widest inline-block">
@@ -573,7 +580,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             </span>
             <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-rose-950 flex items-center gap-2"><span>【{prefInfo.name}】一度は訪れたい有名な場所・王道観光名所まとめ</span></h2>
             <p className="text-xs text-rose-900/80 leading-relaxed font-medium">
-              {prefInfo.name}を象徴する世界遺産・国宝・歴史名所から絶景景勝地まで、「{prefInfo.name}旅行で絶対に外せない有名な場所」を厳選ガイド。
+              {prefInfo.name}を象徴する世界遺産・国宝・歴史名所から絶景景勝地まで、「{prefInfo.name}旅行で見逃せない有名な場所」を厳選ガイド。
             </p>
           </div>
 
@@ -603,7 +610,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
-      {/* 0.5 🎯 【都道府県】旅の目的・こだわり条件・同行者から探す */}
+      ,{/* 0.5 🎯 【都道府県】旅の目的・こだわり条件・同行者から探す */}
       <section id="style-search" className="scroll-mt-24 bg-white border border-teal-900/10 rounded-3xl p-6 md:p-10 space-y-6 shadow-sm">
         <div className="space-y-2 border-b border-teal-900/10 pb-4">
           <span className="text-[10px] font-extrabold text-teal-800 bg-teal-50 border border-teal-200 px-3 py-0.5 rounded-full uppercase tracking-widest inline-block">
@@ -720,7 +727,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               </div>
 
               {/* 🍱 名物グルメ */}
-              {subArea.gourmet && subArea.gourmet.length > 0 && (
+              ,{subArea.gourmet && subArea.gourmet.length > 0 && (
                 <div className="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/20 space-y-2">
                   <span className="text-[10px] font-extrabold text-amber-800 uppercase tracking-widest block">
                     🍱 {subArea.areaName}で味わいたい名物グルメ・特産品
@@ -735,7 +742,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 </div>
               )}
 
-              {/* 🏨 このエリアの厳選宿・ホテル */}
+              ,{/* 🏨 このエリアの厳選宿・ホテル */}
               <div className="space-y-6 pt-4 border-t border-emerald-950/10">
                 <div className="flex items-center justify-between">
                   <div>
@@ -844,7 +851,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
       </div>
 
       {/* 2. ☕ オススメ絶景＆レトロカフェ・スイーツ特集セクション */}
-      {prefInfo.cafes && prefInfo.cafes.length > 0 && (
+      ,{prefInfo.cafes && prefInfo.cafes.length > 0 && (
         <section id="cafes" className="scroll-mt-24 bg-gradient-to-br from-amber-50/60 via-amber-100/30 to-orange-50/40 border border-amber-300/40 rounded-3xl p-6 md:p-10 space-y-6 shadow-sm">
           <div className="space-y-2 border-b border-amber-300/40 pb-4">
             <span className="text-[10px] font-extrabold text-amber-800 bg-amber-200/60 px-3 py-0.5 rounded-full uppercase tracking-widest inline-block">
@@ -889,8 +896,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
-      {/* 3. 🛍️ トレンドお土産＆銘菓・工芸品特集セクション */}
-      {prefInfo.souvenirs && prefInfo.souvenirs.length > 0 && (
+      ,{/* 3. 🛍️ トレンドお土産＆銘菓・工芸品特集セクション */}
+      ,{prefInfo.souvenirs && prefInfo.souvenirs.length > 0 && (
         <section id="souvenirs" className="scroll-mt-24 bg-gradient-to-br from-emerald-50/60 via-teal-100/30 to-emerald-50/40 border border-emerald-300/40 rounded-3xl p-6 md:p-10 space-y-6 shadow-sm">
           <div className="space-y-2 border-b border-emerald-300/40 pb-4">
             <span className="text-[10px] font-extrabold text-emerald-800 bg-emerald-200/60 px-3 py-0.5 rounded-full uppercase tracking-widest inline-block">
@@ -929,8 +936,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
-      {/* 4. 🍶 銘酒・地酒＆地ビール・日本酒特集セクション */}
-      {prefInfo.sakes && prefInfo.sakes.length > 0 && (
+      ,{/* 4. 🍶 銘酒・地酒＆地ビール・日本酒特集セクション */}
+      ,{prefInfo.sakes && prefInfo.sakes.length > 0 && (
         <section id="sakes" className="scroll-mt-24 bg-gradient-to-br from-indigo-950/90 via-slate-900 to-teal-950 text-white border border-indigo-800/40 rounded-3xl p-6 md:p-10 space-y-6 shadow-xl">
           <div className="space-y-2 border-b border-white/10 pb-4">
             <span className="text-[10px] font-extrabold text-amber-300 bg-amber-500/20 border border-amber-500/30 px-3 py-0.5 rounded-full uppercase tracking-widest inline-block">
@@ -974,8 +981,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
-      {/* 5. 旅のプロが厳選！よくある質問 (FAQ) */}
-      {faqList.length > 0 && (
+      ,{/* 5. 旅のプロが厳選！よくある質問 (FAQ) */}
+      ,{faqList.length > 0 && (
         <section className="bg-white border border-emerald-950/10 rounded-3xl p-6 md:p-10 shadow-sm space-y-6">
           <div className="space-y-2 border-b border-emerald-950/10 pb-4">
             <h2 className="text-xl md:text-2xl font-black font-journal-serif text-emerald-950 flex items-center gap-2"><span>{prefInfo.name}旅行のプロに聞く！よくある質問（FAQ）</span></h2>
@@ -996,8 +1003,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
-      {/* 🔍 次にユーザーが検索する疑問＆先回りガイド */}
-      {(() => {
+      ,{/* 🔍 次にユーザーが検索する疑問＆先回りガイド */}
+      ,{(() => {
         const prefCities = getCitiesByPrefectures(prefInfo.slug);
         const prefSpots = SPOTS_DATA.filter(s => s.prefSlug === prefInfo.slug);
         const recommendedHubs = getRecommendedFeatureHubs({
@@ -1060,8 +1067,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         );
       })()}
 
-      {/* 🚌 交通アクセス・高速バス・新幹線 比較＆1泊2日モデルコース */}
-      {(() => {
+      ,{/* 🚌 交通アクセス・高速バス・新幹線 比較＆1泊2日モデルコース */}
+      ,{(() => {
         const transitGuides = getTransitGuidesForPrefecture(prefInfo.slug, 4);
         if (transitGuides.length === 0) return null;
 
@@ -1115,8 +1122,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         );
       })()}
 
-      {/* 🏨 【全件完全インデックス】この都道府県の宿泊ルポ・特集記事一覧（孤立ページ完全解消） */}
-      {(() => {
+      ,{/* 🏨 【全件完全インデックス】この都道府県の宿泊ルポ・特集記事一覧（孤立ページ完全解消） */}
+      ,{(() => {
         const cleanPref = prefInfo.name.replace(/(県|府|東京都)$/, "");
         const prefPosts = allPosts.filter(
           p => p.prefecture === prefInfo.name || p.prefecture.includes(cleanPref)
@@ -1167,7 +1174,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             </p>
 
             {/* ① 都道府県の二大決定版キラー記事（有名なもの＆温泉ランキング） */}
-            {prefFeaturePosts.length > 0 && (
+            ,{prefFeaturePosts.length > 0 && (
               <div className="space-y-4">
                 <div className="flex items-center gap-2 border-b border-amber-200 pb-2">
                   <span className="text-base font-bold text-amber-950">🌟 【{prefInfo.name}】必読の完全攻略決定版ガイド</span>
@@ -1210,8 +1217,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               </div>
             )}
 
-            {/* ② 全国横断キラー特集への相互誘導バナー */}
-            {nationalKillerGuides.length > 0 && (
+            ,{/* ② 全国横断キラー特集への相互誘導バナー */}
+            ,{nationalKillerGuides.length > 0 && (
               <div className="p-5 md:p-6 rounded-2xl bg-gradient-to-r from-stone-900 via-teal-950 to-stone-900 text-white space-y-3 shadow-md">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold text-amber-400 tracking-wider">🔥 日本全国メガヒットキラー特集</span>
@@ -1236,7 +1243,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               </div>
             )}
 
-            {/* ③ 個別ホテル・宿泊ルポ・温泉宿ディレクトリ一覧 */}
+            ,{/* ③ 個別ホテル・宿泊ルポ・温泉宿ディレクトリ一覧 */}
             <div className="space-y-4 pt-2">
               <div className="flex items-center justify-between border-b border-stone-200 pb-2">
                 <h4 className="text-sm md:text-base font-bold text-stone-900">【{prefInfo.name}】厳選ホテル・旅館宿泊ルポ＆エリア別記事一覧</h4>
@@ -1285,7 +1292,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         );
       })()}
 
-      {/* 他都道府県への簡単アクセス */}
+      ,{/* 他都道府県への簡単アクセス */}
       <section className="p-8 rounded-3xl bg-teal-50/50 border border-teal-900/10 text-center space-y-4">
         <h3 className="text-lg font-bold font-journal-serif text-emerald-950">全国他の都道府県の見所・絶景カフェ・地酒・近隣宿を探す</h3>
         <p className="text-xs text-emerald-950/70 max-w-xl mx-auto leading-relaxed">
@@ -1318,6 +1325,15 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         hotelName={`${prefInfo.name}の人気名宿・宿泊プラン`}
         isSpecialFeature={true}
       />
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 都道府県が見つかりませんの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

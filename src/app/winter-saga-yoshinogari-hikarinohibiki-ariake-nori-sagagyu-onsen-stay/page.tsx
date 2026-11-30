@@ -61,7 +61,7 @@ export default function Page() {
           "item": {
             "@type": "Hotel",
             "name": "ガーデンテラス佐賀ホテル＆リゾート",
-            "description": "佐賀市内に佇み、都会の喧騒を離れたリゾート空間を提供するハイエンドホテル。全客室が広々としたテラスを備えたスイート仕様で、木と石の温もりが調和した上質なインテリアが非日常を演出します。宿泊者専用クラブラウンジでは、佐賀の銘酒やフィンガーフードが自由に楽しめる贅沢なもてなし。夕食には専属シェフが目の前で焼き上げる最高級A5ランク佐賀牛の鉄板焼きコースを堪能でき、舌の上でとろける芳醇な肉の甘みと旨味に酔いしれる至福の夜を過ごせます。",
+            "description": "佐賀市内に佇み、都会の喧騒を離れたリゾート空間を提供するハイエンドホテル。全客室が広々としたテラスを備えたスイート仕様で、木と石の温もりが調和した上質なインテリアが非日常を演出します。宿泊者専用クラブラウンジでは、佐賀の銘酒やフィンガーフードが自由に楽しめる贅沢なもてなし。夕食には専属シェフが目の前で焼き上げる極上A5ランク佐賀牛の鉄板焼きコースを堪能でき、舌の上でとろける芳醇な肉の甘みと旨味に酔いしれる至福の夜を過ごせます。",
             "image": "https://img.travel.rakuten.co.jp/share/HOTEL/166515/166515.jpg",
             "address": {
               "@type": "PostalAddress",
@@ -103,7 +103,7 @@ export default function Page() {
           "item": {
             "@type": "Hotel",
             "name": "ホテルマリターレ創世　佐賀",
-            "description": "佐賀駅北口からほど近く、イタリア・ルネサンス様式の壮麗な建築が目を引くプレミアムホテル。一歩足を踏み入れれば、ヨーロッパのクラシックホテルを訪れたかのような気品あふれるロビーと調度品が出迎えてくれます。客室は優雅でゆとりのある設計が施され、最高級の寝具が極上の眠りをお届け。館内レストランでは佐賀牛や玄界灘・有明海の新鮮食材を駆使した華やかな本格フレンチや日本料理会席が味わえ、吉野ヶ里歴史公園の光の響や佐賀城下散策の後に優雅な余韻に浸れる名宿です。",
+            "description": "佐賀駅北口からほど近く、イタリア・ルネサンス様式の壮麗な建築が目を引くプレミアムホテル。一歩足を踏み入れれば、ヨーロッパのクラシックホテルを訪れたかのような気品あふれるロビーと調度品が出迎えてくれます。客室は優雅でゆとりのある設計が施され、極上の寝具が極上の眠りをお届け。館内レストランでは佐賀牛や玄界灘・有明海の新鮮食材を駆使した華やかな本格フレンチや日本料理会席が味わえ、吉野ヶ里歴史公園の光の響や佐賀城下散策の後に優雅な余韻に浸れる名宿です。",
             "image": "https://img.travel.rakuten.co.jp/share/HOTEL/79385/79385.jpg",
             "address": {
               "@type": "PostalAddress",
@@ -161,37 +161,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "吉野ヶ里歴史公園「光の響」の開催時期と熱気球を見るためのコツは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "例年12月中旬〜下旬の土日を中心に開催されます（17:00〜21:00頃）。熱気球の夜間係留（ナイトグロー）は風の影響を受けやすいため、天候や風速の穏やかな日が最も美しく立ち上がります。点灯直後のトワイライト（マジックアワー）の時間帯から入場すると、夕景とキャンドル、熱気球の素晴らしいグラデーションを鑑賞できます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「古湯温泉」のぬる湯は冬でも寒くありませんか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "古湯温泉の源泉温度は約38℃〜40℃前後で、人間の体温に非常に近い「ぬる湯」です。最初はぬるく感じられますが、アルカリ性単純温泉の成分がじっくりと皮膚に浸透し、30分以上浸かることで血管が拡張して身体の芯からポカポカと温まり、湯冷めしにくいのが大きな特徴です。多くの宿では加温したあつ湯の浴槽も併設されているため交互浴も楽しめます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "佐賀市内で本場の佐賀牛や初摘み海苔をお土産に購入できるスポットは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "佐賀駅直結の「えきマチ1丁目」や佐賀城近くの「佐賀工房」、道の駅「吉野ヶ里」で初摘み海苔の最高級品を購入できます。また、佐賀牛はJAさが直営の「佐賀牛レストラン季楽」や専門精肉店でギフト発送が可能です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 };
 
   return (
@@ -221,6 +191,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight leading-tight text-white">「古代環濠の灯火・吉野ヶ里光の響と冬の初摘み有明海苔」2026-2027年冬の佐賀・神埼＆佐賀城下！古湯名湯と最高峰佐賀牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-300 leading-relaxed max-w-3xl pt-2">
               数千個のキャンドルと熱気球が幻想的に夜空を彩る12月の吉野ヶ里歴史公園「光の響」と佐賀城下町！11〜1月に旬を迎える冬の最高峰「有明海初摘み海苔」と口の中でとろける極上「佐賀牛」、ぬる湯名湯・古湯温泉に癒やされる冬の厳選名宿5選。
@@ -356,7 +333,7 @@ export default function Page() {
                   </div>
                   <div className="w-full space-y-3">
                     <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                      佐賀市内に佇み、都会の喧騒を離れたリゾート空間を提供するハイエンドホテル。全客室が広々としたテラスを備えたスイート仕様で、木と石の温もりが調和した上質なインテリアが非日常を演出します。宿泊者専用クラブラウンジでは、佐賀の銘酒やフィンガーフードが自由に楽しめる贅沢なもてなし。夕食には専属シェフが目の前で焼き上げる最高級A5ランク佐賀牛の鉄板焼きコースを堪能でき、舌の上でとろける芳醇な肉の甘みと旨味に酔いしれる至福の夜を過ごせます。
+                      佐賀市内に佇み、都会の喧騒を離れたリゾート空間を提供するハイエンドホテル。全客室が広々としたテラスを備えたスイート仕様で、木と石の温もりが調和した上質なインテリアが非日常を演出します。宿泊者専用クラブラウンジでは、佐賀の銘酒やフィンガーフードが自由に楽しめる贅沢なもてなし。夕食には専属シェフが目の前で焼き上げる極上A5ランク佐賀牛の鉄板焼きコースを堪能でき、舌の上でとろける芳醇な肉の甘みと旨味に酔いしれる至福の夜を過ごせます。
                     </p>
                     <ul className="text-xs text-stone-700 space-y-1 bg-stone-50 p-3 rounded-xl border border-stone-100">
                       <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>全室テラス付きのラグジュアリーリゾート！クラブラウンジで優雅なフリーフロー</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>鉄板焼きレストランで味わう最上級A5ランク佐賀牛と有明海の海の幸</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>フィンランドサウナや屋外プールを望む洗練された大人のモダン空間</span></li>
@@ -486,7 +463,7 @@ export default function Page() {
                   </div>
                   <div className="w-full space-y-3">
                     <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                      佐賀駅北口からほど近く、イタリア・ルネサンス様式の壮麗な建築が目を引くプレミアムホテル。一歩足を踏み入れれば、ヨーロッパのクラシックホテルを訪れたかのような気品あふれるロビーと調度品が出迎えてくれます。客室は優雅でゆとりのある設計が施され、最高級の寝具が極上の眠りをお届け。館内レストランでは佐賀牛や玄界灘・有明海の新鮮食材を駆使した華やかな本格フレンチや日本料理会席が味わえ、吉野ヶ里歴史公園の光の響や佐賀城下散策の後に優雅な余韻に浸れる名宿です。
+                      佐賀駅北口からほど近く、イタリア・ルネサンス様式の壮麗な建築が目を引くプレミアムホテル。一歩足を踏み入れれば、ヨーロッパのクラシックホテルを訪れたかのような気品あふれるロビーと調度品が出迎えてくれます。客室は優雅でゆとりのある設計が施され、極上の寝具が極上の眠りをお届け。館内レストランでは佐賀牛や玄界灘・有明海の新鮮食材を駆使した華やかな本格フレンチや日本料理会席が味わえ、吉野ヶ里歴史公園の光の響や佐賀城下散策の後に優雅な余韻に浸れる名宿です。
                     </p>
                     <ul className="text-xs text-stone-700 space-y-1 bg-stone-50 p-3 rounded-xl border border-stone-100">
                       <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>ヨーロッパの宮殿を思わせるクラシカルで壮麗なイタリア調建築美</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>広々としたラグジュアリー客室と充実の本格スパ・トリートメント施設</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>フランス料理・日本料理の熟練シェフが織りなす佐賀牛特選フルコース</span></li>
@@ -703,7 +680,7 @@ export default function Page() {
               <h3 className="font-bold text-stone-900 text-sm sm:text-base flex items-start gap-2"><span className="text-cyan-800 font-black">Q.</span>
                 <span>佐賀市内で本場の佐賀牛や初摘み海苔をお土産に購入できるスポットは？</span></h3>
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pl-5">
-                佐賀駅直結の「えきマチ1丁目」や佐賀城近くの「佐賀工房」、道の駅「吉野ヶ里」で初摘み海苔の最高級品を購入できます。また、佐賀牛はJAさが直営の「佐賀牛レストラン季楽」や専門精肉店でギフト発送が可能です。
+                佐賀駅直結の「えきマチ1丁目」や佐賀城近くの「佐賀工房」、道の駅「吉野ヶ里」で初摘み海苔の極上品を購入できます。また、佐賀牛はJAさが直営の「佐賀牛レストラン季楽」や専門精肉店でギフト発送が可能です。
               </p>
             </div>
             </div>

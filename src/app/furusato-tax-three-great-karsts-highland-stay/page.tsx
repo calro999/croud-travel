@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】日本三大カルストの白銀石灰岩パノラマと高原リゾート宿×ふるさと納税厳選ガイド秋吉台・四国カルスト・平尾台',
+  title: '日本三大カルストの絶景リゾート宿×ふるさと納税ガイド秋吉台・四国カルスト・平尾台',
   description: '緑の高原に無数の白大理石・石灰岩が羊の群れのように広がる日本三大カルスト（秋吉台・四国カルスト・平尾台）。標高1400mの星空リゾートやカルスト山麓の天然温泉宿で非日常を満喫。楽天ふるさと納税を活用したお得で開放感溢れる絶景高原旅行術を徹底解説。',
   keywords: ["2026年最新", "秋吉台", "四国カルスト", "平尾台", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-karsts-highland-stay/",
   },
   openGraph: {
-    title: '【12/31締切】日本三大カルストの白銀石灰岩パノラマと高原リゾート宿×ふるさと納税厳選ガイド秋吉台・四国カルスト・平尾台',
+    title: '日本三大カルストの絶景リゾート宿×ふるさと納税ガイド秋吉台・四国カルスト・平尾台',
     description: '緑の高原に無数の白大理石・石灰岩が羊の群れのように広がる日本三大カルスト（秋吉台・四国カルスト・平尾台）。標高1400mの星空リゾートやカルスト山麓の天然温泉宿で非日常を満喫。楽天ふるさと納税を活用したお得で開放感溢れる絶景高原旅行術を徹底解説。',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-karsts-highland-stay/',
     siteName: '旅宿クラウド',
@@ -109,7 +109,14 @@ export default function FurusatoUpgradedPage() {
             <span>✨</span>
             <span>日本三大カルスト・高原リゾート特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】日本三大カルストの白銀石灰岩パノラマと高原リゾート宿×ふるさと納税厳選ガイド秋吉台・四国カルスト・平尾台</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">日本三大カルストの白銀石灰岩パノラマと高原リゾート宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+        </div>
+        <p className="text-xs sm:text-sm text-stone-400 mb-6">最終更新日: 2026年11月30日 ｜ 監修：旅宿クラウド編集部</p>
           <p className="text-base sm:text-lg lg:text-xl text-stone-300 max-w-3xl mx-auto leading-relaxed mb-8">
             青空と緑の草原に純白の石灰岩が点在する、まるでヨーロッパの高原や異世界を思わせる「日本三大カルスト」。秋吉台の悠久の鍾乳洞、四国カルストの雲海と満天の星、平尾台の雄大な羊群原パノラマ。大地の造形美に抱かれながら過ごす休日は、心洗われる爽快感に満ちています。楽天ふるさと納税の宿泊割引クーポンを駆使して、天空のカルスト高原リゾートを賢くスマートにお楽しみください。
           </p>
@@ -460,40 +467,7 @@ export default function FurusatoUpgradedPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "すでに予約している宿泊にもふるさと納税クーポンは使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、楽天トラベルでは予約完了後でもチェックイン前日23:59まで「あとからクーポン適用」が可能です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ワンストップ特例申請の締め切りはいつですか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "寄付した翌年の1月10日必着です。遅れた場合は確定申告を行うことで税金控除を受けられます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "宿泊クーポンの有効期限はどのくらいありますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "利用開始日（原則として寄付日の翌々日）から3年間有効です。年末に寄付して翌年・翌々年の旅行に利用できます。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "山口県秋吉台や愛媛・高知県境の四国カルストで、満天の星空鑑賞やカルスト牛ステーキ付きプランにも使えますか？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "はい、白い石灰岩が羊の群れのように連なる高原カルストの高原リゾートホテルで、地元ブランド牛ステーキディナーや星空案内付きプランの宿泊代金に利用可能です。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. すでに予約している宿泊にもクーポンは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、チェックイン前日23:59までなら予約後に個人ページから「あとからクーポン適用」が可能です。ただし東横インなど一部対象外施設や、利用開始日（原則寄付日の翌々日）前の予約には適用できません。"}}, {"@type": "Question", "name": "Q. ワンストップ特例申請の提出期限はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 寄付した翌年の1月10日自治体必着です。マイナンバーカードをお持ちならスマホ（自治体マイページ／IAM）によるオンラインワンストップ申請で即日手続きできます。"}}, {"@type": "Question", "name": "Q. 宿泊クーポンの有効期限はどのくらいありますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベル公式定義に基づき、利用開始日（原則として寄付日の翌々日）から3年間利用可能です。年内に寄付して翌年・翌々年の旅行予約に使えます。"}}, {"@type": "Question", "name": "Q. 山口県秋吉台や愛媛・高知県境の四国カルストで、満天の星空鑑賞やカルスト牛ステーキ付きプランにも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "A. はい、白い石灰岩が羊の群れのように連なる高原カルストの高原リゾートホテルで、地元ブランド牛ステーキディナーや星空案内付きプランの宿泊代金に利用可能です。"}}]
           })
         }}
       />
@@ -523,6 +497,16 @@ export default function FurusatoUpgradedPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-karsts-highland-stay" />
 </div>
   );

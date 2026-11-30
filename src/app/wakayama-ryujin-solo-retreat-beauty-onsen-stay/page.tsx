@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/wakayama-ryujin-solo-retreat-beauty-onsen-stay/" },
-  title: "日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘",
+  title: "日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚",
   description: '島根の斐乃上・群馬の川中と並ぶ日本三美人の湯・和歌山・龍神温泉！紀州徳川家の殿様風呂の歴史を伝える「下御殿」、料理自慢の主人が手掛ける地魚と猪肉会席が評判の「料理旅館 萬屋」、登録有形文化財の風情と高野槇風呂を誇る名門「上御殿」を楽天API最新データに基づき徹底比較。',
   keywords: '龍神温泉 一人旅 宿,龍神 ホテル 一人 温泉,下御殿 龍神,萬屋 龍神温泉,上御殿 龍神,日本三美人の湯 ひとり旅 おこもり',
   openGraph: {
-    title: "日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘",
+    title: "日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚",
     description: '島根の斐乃上・群馬の川中と並ぶ日本三美人の湯・和歌山・龍神温泉！紀州徳川家の殿様風呂の歴史を伝える「下御殿」、料理自慢の主人が手掛ける地魚と猪肉会席が評判の「料理旅館 萬屋」、登録有形文化財の風情と高野槇風呂を誇る名門「上御殿」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/wakayama-ryujin-solo-retreat-beauty-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘！弘法大師ゆかりの厳選3宿',
+    headline: '日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚！弘法大師ゆかりの厳選3宿',
     description: '島根の斐乃上・群馬の川中と並ぶ日本三美人の湯・和歌山・龍神温泉！紀州徳川家の殿様風呂の歴史を伝える「下御殿」、料理自慢の主人が手掛ける地魚と猪肉会席が評判の「料理旅館 萬屋」、登録有形文化財の風情と高野槇風呂を誇る名門「上御殿」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             和歌山・龍神温泉ひとり旅＆日本三美人の湯おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり」pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘！弘法大師ゆかりの厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘"} url={"https://croud-travel.pages.dev/wakayama-ryujin-solo-retreat-beauty-onsen-stay/"} />
+        <ShareButtons title={"日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚"} url={"https://croud-travel.pages.dev/wakayama-ryujin-solo-retreat-beauty-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -362,7 +369,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -424,9 +431,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘！弘法大師ゆかりの厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚！弘法大師ゆかりの厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘！弘法大師ゆかりの厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚！弘法大師ゆかりの厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -548,7 +555,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚＆あまご・徳川頼宣公の別荘"} url={"https://croud-travel.pages.dev/wakayama-ryujin-solo-retreat-beauty-onsen-stay/"} />
+        <ShareButtons title={"日本三美人の湯・紀州龍神温泉ひとり旅・日高川渓谷おこもり：pH8.4極上とろみ重曹泉・紀州梅豚"} url={"https://croud-travel.pages.dev/wakayama-ryujin-solo-retreat-beauty-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="wakayama-ryujin-solo-retreat-beauty-onsen-stay" />
 </div>

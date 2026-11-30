@@ -8,12 +8,12 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税厳選ガイド京都・松江・金沢',
+  title: '日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税',
   description: '侘び寂びの精神と粋なもてなしが息づく「日本三大茶道文化都市」（京都・千利休と三千家本山、島根・不昧公ゆかりの出雲松江、石川・加賀前田家の茶の湯金沢）。名勝日本庭園の茶室、老舗和菓子司の上生菓子、伝統数寄屋建築の老舗名旅館。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ大人の茶の湯リトリート完全ガイド。',
   keywords: ["日本三大茶道文化都市", "茶室庭園と抹茶", "2026年最新", "京都", "松江", "金沢", "温泉宿"],
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-tea-ceremony-cities-stay/' },
   openGraph: {
-    title: '日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税厳選ガイド京都・松江・金沢',
+    title: '日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税',
     description: '侘び寂びの精神と粋なもてなしが息づく「日本三大茶道文化都市」（京都・千利休と三千家本山、島根・不昧公ゆかりの出雲松江、石川・加賀前田家の茶の湯金沢）。名勝日本庭園の茶室、老舗和菓子司の上生菓子、伝統数寄屋建築の老舗名旅館。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ大人の茶の湯リトリート完全ガイド。',
     url: baseUrl + '/furusato-tax-three-great-tea-ceremony-cities-stay',
     siteName: '旅宿クラウド',
@@ -50,7 +50,7 @@ export default function FurusatoRound65ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテル ザ セレスティン京都祇園」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテル ザ セレスティン京都祇園」へは、京都駅八条口より無料シャトルバスで約10分。最寄りの京都駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテル ザ セレスティン京都祇園」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテル ザ セレスティン京都祇園」は『祇園 八坂通りに位置し、京都駅より無料送迎バスで約10分。名店八坂圓堂の食事と大浴場も満喫。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテル ザ セレスティン京都祇園」と「松江しんじ湖温泉 なにわ一水」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテル ザ セレスティン京都祇園」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル ザ セレスティン京都祇園」へは、京都駅八条口より無料シャトルバスで約10分。最寄りの京都駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテル ザ セレスティン京都祇園」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル ザ セレスティン京都祇園」は『祇園 八坂通りに位置し、京都駅より無料送迎バスで約10分。名店八坂圓堂の食事と大浴場も満喫。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテル ザ セレスティン京都祇園」と「松江しんじ湖温泉 なにわ一水」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound65ArticlePage() {
             日本三大茶道都市・茶の湯文化と数寄屋名宿特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             一服の温かいお茶に心を込め、静寂の中で庭の木々や器の景色を愛でる茶の湯の文化。武将たちが戦乱の世に心の平安を求め、町衆たちが粋と美を競い合った茶道文化が、今なお市民の暮らしの中に色濃く根付く都市、それが「日本三大茶道文化都市」です。千利休以来の茶の湯の本山であり表千家・裏千家・武者小路千家が今に伝える都・京都。大名茶人として名高い松平不昧（ふまい）公が茶道「不昧流」を打ち立て、和菓子の消費量日本一を誇る島根・松江。そして加賀百万石の前田家歴代藩主が京都の文化人を招いて武家茶道を極めた石川・金沢。名勝日本庭園の静けさの中でお点前をいただき、季節の移ろいを繊細に表現した美しい上生菓子に舌鼓を打った後は、名匠の技が光る数寄屋造りの名門旅館で極上のもてなしを受ける時間。楽天ふるさと納税トラベルクーポンを活用して、五感が研ぎ澄まされる極上の茶の湯ステイへ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoRound65ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税厳選ガイド京都・松江・金沢"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tea-ceremony-cities-stay/"} />
+        <ShareButtons title={"日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tea-ceremony-cities-stay/"} />
       </div>
 
         {/* 3つの魅力・深掘り解説 */}
@@ -211,7 +218,7 @@ export default function FurusatoRound65ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -433,7 +440,7 @@ export default function FurusatoRound65ArticlePage() {
 
         {/* フッター */}
         <footer className="text-center text-xs text-stone-400 pt-6 border-t border-stone-200">
-          <p>※「日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税厳選ガイド京都・松江・金沢」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
+          <p>※「日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税」の掲載情報は最新データに基づいています。日程別の空室状況や配布中クーポンは楽天トラベル各宿ページにてご確認ください。</p>
           <p className="mt-2">
             <Link href="/" className="text-stone-500 hover:text-stone-800 underline transition">旅宿クラウド トップページへ</Link>
           </p>
@@ -562,7 +569,17 @@ export default function FurusatoRound65ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税厳選ガイド京都・松江・金沢"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tea-ceremony-cities-stay/"} />
+        <ShareButtons title={"日本三大茶道文化都市＆茶室庭園と抹茶・上生菓子を愛でる数寄屋名宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-tea-ceremony-cities-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-tea-ceremony-cities-stay" />
 </div>

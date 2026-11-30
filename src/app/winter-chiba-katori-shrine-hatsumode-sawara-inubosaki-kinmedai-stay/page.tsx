@@ -165,37 +165,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "香取神宮の新春初詣の混雑状況とおすすめの参拝時間帯は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元旦の未明（午前0時〜3時）および三が日の日中（10:00〜15:00）は表参道周辺や駐車場が大混雑します。ゆっくり参拝したい場合は、早朝（朝7:00〜8:30）または夕方（16:00以降）の参拝がおすすめです。また、1月4日以降の松の内期間であれば比較的ゆったりと荘厳な空気を味わうことができます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "犬吠埼で初日の出を見る場合の注意点とビュースポットは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元旦の犬吠埼周辺は全国から初日の出を目当てに訪れる車で深夜から大規模な交通規制が敷かれます。犬吠埼灯台下、君ヶ浜しおさい公園、または海岸沿いの温泉旅館の客室・露天風呂が絶好のビューポイントです。夜明け前は氷点下近い寒風が吹き付けるため、防寒対策を万全にして臨んでください。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "冬の「銚子つりきんめ」は他の金目鯛と何が違うのですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "銚子沖は親潮と黒潮が交差するプランクトン豊富な好漁場。銚子の金目鯛は一本釣りで丁寧に釣り上げられ、傷がつかないよう氷水で厳格に管理されます。特に11月〜1月の冬期はプランクトンをたっぷり食べて皮下に極上の脂を蓄えており、身がふっくらと柔らかく、煮付けにすると濃厚な甘辛いタレと調和して絶品です。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -233,6 +203,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「下総国一宮・香取神宮新春初詣と小江戸佐原の雪情話」2026-2027年冬の千葉・香取＆犬吠埼！本州最速初日の出と極上寒金目鯛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               全国約400社ある香取神社の総本社・下総国一之宮「香取神宮」新春初詣！江戸情緒残る水郷・佐原の重伝建の町並みと本州で最も早い初日の出を望む犬吠埼温泉。冬に脂が乗る銚子の至宝「寒つり金目鯛」や極上和牛に心奪われる北総・東総の厳選名宿5選。
@@ -256,7 +233,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>

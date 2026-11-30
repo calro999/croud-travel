@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【1月沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リゾート・島豚アグー・本部牛を味わう名宿5選',
+  title: '【沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リ',
   description: '本州が真冬の寒波に包まれる1月中旬、沖縄・やんばるの森から日本一早い春が始まります。標高453mの八重岳を濃いピンク色に染め上げる約7,00。',
   keywords: '本部 ホテル, 今帰仁 ホテル, 八重岳桜まつり, 今帰仁城跡 桜, オリオンモトブリゾート, アラマハイナコンドホテル, 美ら海水族館 ホテル, ヒルトン沖縄瀬底リゾート, 1月 沖縄 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay/"
   },
   openGraph: {
-    title: '【1月沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リゾート・島豚アグー・本部牛を味わう名宿5選',
+    title: '【沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リ',
     description: '本州が真冬の寒波に包まれる1月中旬、沖縄・やんばるの森から日本一早い春が始まります。標高453mの八重岳を濃いピンク色に染め上げる約7,00。',
     url: 'https://croud-travel.pages.dev/winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay/',
     siteName: '地域の宿探訪',
@@ -105,7 +105,7 @@ export default function OkinawaMotobuWinterPage() {
               access: "美ら海水族館、エメラルドビーチ車で5分（無料送迎バス有）／那覇空港～車で約100分（沖縄自動車道経由）（有料高速バス有）",
               special: "オーシャンビューの客室、大型プール、大浴場等、リゾートを快適に過ごす施設が整っています。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F14584%2F14584.html",
-              story: "本部半島の丘の上に建ち、全室オーシャンビューのバルコニーから名護湾の碧い海を一望する大型リゾート「ホテルマハイナ ウェルネスリゾートオキナワ」。館内中央には開放感あふれるアトリウムラウンジがあり、南国の陽光と心地よい海風が吹き抜けます。自慢の大浴場「マハイナ塩温泉」は、海水成分を含むミネラル豊富な泉質で、湯上がり後も肌がぽかぽかと温まり冷めにくいのが特徴です。美ら海水族館や備瀬のフクギ並木への無料送迎シャトルバスが運行されており、フットワークも抜群。夕食は和洋琉ビュッフェのほか、本格炭火焼肉店が併設されており、最高級のやんばる和牛やあぐー豚を香ばしい炭火焼きで堪能できます。",
+              story: "本部半島の丘の上に建ち、全室オーシャンビューのバルコニーから名護湾の碧い海を一望する大型リゾート「ホテルマハイナ ウェルネスリゾートオキナワ」。館内中央には開放感あふれるアトリウムラウンジがあり、南国の陽光と心地よい海風が吹き抜けます。自慢の大浴場「マハイナ塩温泉」は、海水成分を含むミネラル豊富な泉質で、湯上がり後も肌がぽかぽかと温まり冷めにくいのが特徴です。美ら海水族館や備瀬のフクギ並木への無料送迎シャトルバスが運行されており、フットワークも抜群。夕食は和洋琉ビュッフェのほか、本格炭火焼肉店が併設されており、極上のやんばる和牛やあぐー豚を香ばしい炭火焼きで堪能できます。",
               roomTip: "オーシャンビュースーペリアファミリー。広々としたバルコニーから海と夕日を眺め、畳スペースで手足を伸ばして寛げる居心地の良い客室。",
               gourmetTip: "炭火焼肉「やんばる」。厳選された本部牛カルビや厚切りあぐー豚、島野菜を無煙ロースターでじっくり香ばしく焼き上げるスタミナディナー。",
               highlights: [
@@ -168,7 +168,7 @@ export default function OkinawaMotobuWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay/"
         },
-        "headline": "【1月沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リゾート・島豚アグー・本部牛を味わう名宿5選",
+        "headline": "【沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リ",
         "description": "本州が真冬の寒波に包まれる1月中旬、沖縄・やんばるの森から日本一早い春が始まります。標高453mの八重岳を濃いピンク色に染め上げる約7,000本の寒緋桜（琉球彼岸桜）を愛でる「もとぶ八重岳桜まつり」、世界遺産・今帰仁城跡の城壁に映える幻想的な夜桜ライトアップ「今帰仁グスク桜まつり」。冬期ならではの圧倒的な透明度を誇るエメラルドグリーンの東シナ海、混雑の落ち着いた沖縄美ら海水族館、極上のやんばる島豚アグーしゃぶしゃぶと黒毛和牛本部牛。南国の桜と海に癒やされる冬の本部・今帰仁の名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function OkinawaMotobuWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">本部＆今帰仁・名護！<br className="hidden sm:inline" /> 日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リゾート・島豚アグー・本部牛を味わう名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             日本で最も早く春が訪れる沖縄。1月中旬、八重岳の山頂から山麓へ向けて約7,000本の濃いピンク色に染まる寒緋桜が咲き乱れる「もとぶ八重岳桜まつり」、世界遺産・今帰仁城跡の石垣と夜桜のライトアップ。冬期ならではの澄み切ったエメラルドグリーンの東シナ海、混雑知らずの沖縄美ら海水族館、極上のやんばる島豚アグー豚と本部牛。南国の桜と海に癒やされる冬の本部・今帰仁リゾートステイをお届けします。
@@ -260,7 +267,7 @@ export default function OkinawaMotobuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【1月沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リゾート・島豚アグー・本部牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay/"} />
+        <ShareButtons title={"【沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リ"} url={"https://croud-travel.pages.dev/winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -483,7 +490,7 @@ export default function OkinawaMotobuWinterPage() {
               <h3 className="font-bold text-slate-900 text-base flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-pink-500" />
                 極上の脂の甘み「やんばる島豚アグーの出汁しゃぶしゃぶ」</h3>
               <p className="leading-relaxed">
-                コレステロール値が低く、一般豚の数倍の旨味成分（グルタミン酸）を含む沖縄の宝「アグー豚」。澄んだ出汁にさっとくぐらせると、真っ白な脂身がとろけるような甘みに変わり、口いっぱいに上品なコクが広がります。たっぷりの島ネギや海ぶどうとともに味わう鍋は、冬の沖縄旅で絶対に味わいたい至高の逸品です。
+                コレステロール値が低く、一般豚の数倍の旨味成分（グルタミン酸）を含む沖縄の宝「アグー豚」。澄んだ出汁にさっとくぐらせると、真っ白な脂身がとろけるような甘みに変わり、口いっぱいに上品なコクが広がります。たっぷりの島ネギや海ぶどうとともに味わう鍋は、冬の沖縄旅でぜひ味わいたい至高の逸品です。
               </p>
             </div>
 
@@ -615,7 +622,17 @@ export default function OkinawaMotobuWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【1月沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リゾート・島豚アグー・本部牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay/"} />
+        <ShareButtons title={"【沖縄】本部＆今帰仁・名護！日本一早い春を告げる八重岳桜まつり＆今帰仁城跡ライトアップと美ら海リ"} url={"https://croud-travel.pages.dev/winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-okinawa-motobu-nakijin-yaedake-sakura-festival-agu-resort-stay" />
 </div>

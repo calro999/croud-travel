@@ -52,6 +52,13 @@ export default function Page() {
             <span>IBUSUKI & KAIMONDAKE GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「鹿児島・指宿＆開聞岳・知覧」天然砂むし温泉・薩摩富士開聞岳＆知覧武家屋敷宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             南国情緒あふれる薩摩半島の最南端「指宿」。波打ち際の海岸から湧き出る温泉熱を利用した世界でも唯一無二の入浴法「天然砂むし温泉」。波音を聞きながら温かい砂に包まれ、全身から汗が噴き出すデトックス体験は究極の癒やし。見事に均整の取れた名峰「薩摩富士・開聞岳」。枯山水庭園が美しい薩摩の小京都「知覧武家屋敷」。南国の太陽と大地のエネルギーに心身が満ち潮のように潤う薩摩ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「指宿温泉 いぶすき秀水園」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「指宿温泉 いぶすき秀水園」へは、ＪＲ指宿枕崎線指宿駅まで送迎あり／九州自動車道谷山インターより５０分。最寄りの指宿駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「指宿温泉 いぶすき秀水園」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「指宿温泉 いぶすき秀水園」は『南薩摩の湯の里指宿にて心尽くしの料理とやすらぎのひとときを。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「指宿温泉 いぶすき秀水園」と「指宿温泉 こらんの湯 錦江楼」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「指宿温泉 いぶすき秀水園」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「指宿温泉 いぶすき秀水園」へは、ＪＲ指宿枕崎線指宿駅まで送迎あり／九州自動車道谷山インターより５０分。最寄りの指宿駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「指宿温泉 いぶすき秀水園」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「指宿温泉 いぶすき秀水園」は『南薩摩の湯の里指宿にて心尽くしの料理とやすらぎのひとときを。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「指宿温泉 いぶすき秀水園」と「指宿温泉 こらんの湯 錦江楼」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -785,6 +792,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"鹿児島・指宿＆開聞岳・知覧：天然砂むし・開聞岳＆知覧武家屋敷・黒豚宿 厳選ガイド"} url={"https://croud-travel.pages.dev/kagoshima-ibusuki-sand-bath-kaimondake-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kagoshima-ibusuki-sand-bath-kaimondake-stay" />
 </div>

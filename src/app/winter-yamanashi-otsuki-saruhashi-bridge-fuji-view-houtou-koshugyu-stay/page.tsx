@@ -10,11 +10,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/winter-yamanashi-otsuki-saruhashi-bridge-fuji-view-houtou-koshugyu-stay/",
   },
 
-  title: '日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留！名物手打ちほうとうと甲州牛会席名宿5選',
+  title: '日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留',
   description: '歌川広重の浮世絵にも描かれた日本三奇橋・国の名勝「猿橋」の冬峡谷雪景色と、岩殿山から仰ぐ秀麗富嶽十二景・冠雪の富士山大パノラマ！熱々の名物手打ちかぼちゃほうとうや甲州富士桜ポーク、最高峰甲州牛会席。都留の美肌天然温泉「より道の湯」や快適ホテルで寛ぐ冬の東山梨厳選名宿5選。',
   keywords: ['大月・都留・富士東部・上野原', '山梨県', '冬旅行', '温泉旅館', '楽天トラベル', 'ふるさと納税', 'ホテルおすすめ'],
   openGraph: {
-    title: '日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留！名物手打ちほうとうと甲州牛会席名宿5選',
+    title: '日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留',
     description: '歌川広重の浮世絵にも描かれた日本三奇橋・国の名勝「猿橋」の冬峡谷雪景色と、岩殿山から仰ぐ秀麗富嶽十二景・冠雪の富士山大パノラマ！熱々の名物手打ちかぼちゃほうとうや甲州富士桜ポーク、最高峰甲州牛会席。都留の美肌天然温泉「より道の湯」や快適ホテルで寛ぐ冬の東山梨厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-yamanashi-otsuki-saruhashi-bridge-fuji-view-houtou-koshugyu-stay/',
     siteName: '旅宿クラウド',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留！名物手打ちほうとうと甲州牛会席名宿5選',
+    title: '日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留',
     description: '歌川広重の浮世絵にも描かれた日本三奇橋・国の名勝「猿橋」の冬峡谷雪景色と、岩殿山から仰ぐ秀麗富嶽十二景・冠雪の富士山大パノラマ！熱々の名物手打ちかぼちゃほうとうや甲州富士桜ポーク、最高峰甲州牛会席。都留の美肌天然温泉「より道の湯」や快適ホテルで寛ぐ冬の東山梨厳選名宿5選。',
   },
 };
@@ -149,6 +149,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">「日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ」2026-2027年冬の山梨・大月＆都留！名物手打ちほうとうと甲州牛会席名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
               歌川広重の浮世絵にも描かれた日本三奇橋・国の名勝「猿橋」の冬峡谷雪景色と、岩殿山から仰ぐ秀麗富嶽十二景・冠雪の富士山大パノラマ！熱々の名物手打ちかぼちゃほうとうや甲州富士桜ポーク、最高峰甲州牛会席。都留の美肌天然温泉「より道の湯」や快適ホテルで寛ぐ冬の東山梨厳選名宿5選。
@@ -171,7 +178,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留！名物手打ちほうとうと甲州牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-otsuki-saruhashi-bridge-fuji-view-houtou-koshugyu-stay/"} />
+        <ShareButtons title={"日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留"} url={"https://croud-travel.pages.dev/winter-yamanashi-otsuki-saruhashi-bridge-fuji-view-houtou-koshugyu-stay/"} />
       </div>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 space-y-16">
@@ -751,7 +758,7 @@ export default function FeaturePage() {
         </div>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留！名物手打ちほうとうと甲州牛会席名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-otsuki-saruhashi-bridge-fuji-view-houtou-koshugyu-stay/"} />
+        <ShareButtons title={"日本三奇橋・名勝猿橋の冬峡谷美と霊峰富士パノラマ：2026-2027年冬の山梨・大月＆都留"} url={"https://croud-travel.pages.dev/winter-yamanashi-otsuki-saruhashi-bridge-fuji-view-houtou-koshugyu-stay/"} />
       </div>
       </article>
     </>

@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-stalactite-caves-stay/" },
-  title: '日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税厳選ガイドあぶくま洞・玉泉洞・井倉洞',
+  title: '日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税',
   description: '数十万年の滴が創り上げた天然のシャンデリア！福島「あぶくま洞」東洋一の鍾乳石種類と磐梯熱海温泉ホテル華の湯、沖縄南城「玉泉洞」100万本の石筍とサザンビーチホテル＆リゾート沖縄、岡山新見「井倉洞」高さ240m絶壁と地底滝の奇観・新見グランドホテルみよしや。',
   keywords: '日本三大鍾乳石・地底アート特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税厳選ガイドあぶくま洞・玉泉洞・井倉洞',
-    description: '数十万年の滴が創り上げた天然のシャンデリア！福島「あぶくま洞」東洋一の鍾乳石種類と磐梯熱海温泉ホテル華の湯、沖縄南城「玉泉洞」100万本の石筍とサザンビーチホテル＆リゾート沖縄、岡山新見「井倉洞」高さ240m絶壁と地底滝の奇観・新見グランドホテルみよしや。日本三大鍾乳石洞窟の神秘の地底美を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税',
+    description: '数十万年の滴が創り上げた天然のシャンデリア！福島「あぶくま洞」東洋一の鍾乳石種類と磐梯熱海温泉ホテル華の湯、沖縄南城「玉泉洞」100万本の石筍とサザンビーチホテル＆リゾート沖縄、岡山新見「井倉洞」高さ240m絶壁と地底滝の奇観・新見グランドホテルみよしや。日本三大鍾乳石洞窟の神秘の地底美を楽天ふるさ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-stalactite-caves-stay/',
     siteName: 'トラベルポータル',
@@ -109,7 +109,7 @@ export default function Page() {
     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F9151%2F9151.html",
     "label": "岡山県新見市ふるさと納税・高さ240mの石灰岩断崖と地底滝の巨大洞窟「井倉洞」千屋牛と新見グランドホテル",
     "themeTitle": "岡山県新見市ふるさと納税：高さ240mの絶壁に開く地底滝の洞窟「井倉洞」と「新見 グランドホテルみよしや」",
-    "themeDesc": "高梁川上流の巨大絶壁に開口する井倉洞・絹掛の滝の観光拠点。新見市街に位置するグランドホテルみよしやで寛ぎ、日本最古の蔓牛の血統を引く最高級ブランド黒毛和牛「千屋牛」のすき焼きやステーキを贅沢に味わえます。",
+    "themeDesc": "高梁川上流の巨大絶壁に開口する井倉洞・絹掛の滝の観光拠点。新見市街に位置するグランドホテルみよしやで寛ぎ、日本最古の蔓牛の血統を引く極上ブランド黒毛和牛「千屋牛」のすき焼きやステーキを贅沢に味わえます。",
     "revAvg": "4.2",
     "minCharge": "5,500"
   }
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大鍾乳石・地底アート特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大鍾乳石洞窟＆地底宮殿宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             石灰岩台地の地下で炭酸ガスを含んだ地下水が数十万年もの歳月をかけて溶かし、再結晶化させることで形成された「日本三大鍾乳石洞窟（三大鍾乳洞窟美）」――鍾乳石の種類と密度の豊富さで東洋一と称され「滝根御殿」や「月の世界」のイルミネーションが輝く福島の「あぶくま洞」、全長5000mにおよび30万年の歳月が創り出した100万本以上の鍾乳石が林立する国内最大級の沖縄の「玉泉洞（おきなわワールド）」、そして高さ240mのカルスト絶壁の裂け目に広がり落差50mの地底の滝が轟音を立てる岡山の「井倉洞」。年間を通して一定の気温に保たれた洞内は、夏は涼しく冬は暖かく、一歩踏み入れれば自然が創り出した現代アートのような美しさに圧倒されます。洞窟探検の後は、名湯露天風呂やリゾートホテルでゆったり寛ぎ、福島牛・沖縄黒豚・千屋牛を味わう特別な休日を楽天ふるさと納税でお楽しみください。
           </p>
@@ -177,15 +184,12 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税厳選ガイドあぶくま洞・玉泉洞・井倉洞"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-stalactite-caves-stay/"} />
+        <ShareButtons title={"日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-stalactite-caves-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「磐梯熱海温泉 ホテル華の湯」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「磐梯熱海温泉 ホテル華の湯」へは、磐越自動車道磐梯熱海ＩＣより車で8分、磐越西線磐梯熱海駅より送迎可能です。最寄りの磐梯熱海駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「磐梯熱海温泉 ホテル華の湯」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「磐梯熱海温泉 ホテル華の湯」は『ファミリーに人気のビュッフェダイニングや、露天風呂付客室でゆったり贅沢な大人旅を！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「磐梯熱海温泉 ホテル華の湯」と「サザンビーチホテル&リゾート沖縄」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
-      />
+      
         
         {/* 特集の魅力セクション */}
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200/80">
@@ -380,7 +384,7 @@ export default function Page() {
           <h2 className="text-lg md:text-xl font-bold text-slate-900 border-l-4 border-emerald-500 pl-3">あわせて読みたい日本の名城・麺道・絶景特集</h2>
           <div className="grid md:grid-cols-3 gap-4">
             
-            <Link href="/furusato-tax-three-great-limestone-caves-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
+            <Link href="/furusato-tax-three-great-limestone-caves-mystery-stay/" className="group block bg-slate-50 hover:bg-emerald-50/50 p-4 rounded-xl border border-slate-200/70 hover:border-emerald-300 transition duration-200">
               <div className="font-bold text-sm text-slate-800 group-hover:text-emerald-700 transition">
                 日本三大鍾乳洞＆地底神秘美・名湯宿×ふるさと納税完全ガイド
               </div>
@@ -489,7 +493,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">東北シルバーウィーク グランピング：宮城・福島・秋田の雄大な自然＆紅葉先取りステイ</span>
             </a>
-            <a href="/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/posts/176762/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月磐梯熱海温泉の冬名湯と美肌ぬる湯】萩姫伝説の美人の湯・猪苗代湖白鳥飛来と極上福島牛＆会津新酒の宿5選</span>
             </a>
@@ -541,11 +545,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税厳選ガイドあぶくま洞・玉泉洞・井倉洞"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-stalactite-caves-stay/"} />
+        <ShareButtons title={"日本三大鍾乳石洞窟＆無数の石筍が創る地底宮殿・ジオアドベンチャー名湯宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-stalactite-caves-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -598,6 +602,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-stalactite-caves-stay" />
 </div>
   );

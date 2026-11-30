@@ -31,6 +31,7 @@ interface PostItem {
 interface FeatureHub {
   slug: string;
   title: string;
+  href?: string;
 }
 
 function getPosts(): PostItem[] {
@@ -62,9 +63,26 @@ function getFeatureHubs(): FeatureHub[] {
             if (titleMatch) {
               cleanTitle = titleMatch[1].replace(/ ｜ 日本全国・旅宿クラウド/, "").replace(/【/g, "").replace(/】/g, " - ");
             }
+            // check if redirected
+            let href = `/${entry.name}`;
+            try {
+              const redirectsFile = path.join(process.cwd(), "public", "_redirects");
+              if (fs.existsSync(redirectsFile)) {
+                const lines = fs.readFileSync(redirectsFile, "utf8").split("\n");
+                for (const line of lines) {
+                  const parts = line.trim().split(/\s+/);
+                  if (parts.length >= 2 && (parts[0] === `/${entry.name}` || parts[0] === `/${entry.name}/`)) {
+                    href = parts[1];
+                    break;
+                  }
+                }
+              }
+            } catch (e) {}
+
             featurePages.push({
               slug: entry.name,
-              title: cleanTitle
+              title: cleanTitle,
+              href: href
             });
           }
         }
@@ -207,7 +225,7 @@ export default function SitemapPage() {
                       </div>
 
                       {/* 市町村リンク */}
-                      {prefCities.length > 0 && (
+                      ,{prefCities.length > 0 && (
                         <div className="pt-1 border-t border-emerald-950/5 flex flex-wrap gap-1 items-center">
                           <span className="text-[9px] font-bold text-emerald-950/40">市町村:</span>
                           {prefCities.map(c => (
@@ -222,8 +240,8 @@ export default function SitemapPage() {
                         </div>
                       )}
 
-                      {/* 観光名所スポットリンク */}
-                      {prefSpots.length > 0 && (
+                      ,{/* 観光名所スポットリンク */}
+                      ,{prefSpots.length > 0 && (
                         <div className="pt-0.5 flex flex-wrap gap-1 items-center">
                           <span className="text-[9px] font-bold text-amber-900/40">名所:</span>
                           {prefSpots.map(s => (
@@ -247,7 +265,7 @@ export default function SitemapPage() {
       </section>
 
       {/* 3. テーマ別・目的別・季節別 特集ハブ（全166テーマ） */}
-      {featureHubs.length > 0 && (
+      ,{featureHubs.length > 0 && (
         <section className="bg-white rounded-3xl p-6 md:p-8 border border-emerald-950/10 shadow-sm space-y-6">
           <div className="border-b border-emerald-950/10 pb-3 flex items-center justify-between">
             <h2 className="text-xl font-black font-journal-serif text-emerald-950 flex items-center gap-2"><span>目的別・季節別 テーマ特化特集ハブ（全{featureHubs.length}テーマ）</span></h2>
@@ -259,7 +277,7 @@ export default function SitemapPage() {
             {featureHubs.map((hub) => (
               <Link
                 key={hub.slug}
-                href={`/${hub.slug}`}
+                href={hub.href || `/${hub.slug}`}
                 className="p-3 rounded-xl bg-teal-50/30 hover:bg-teal-100/60 border border-teal-900/5 transition flex items-start gap-2 group"
               >
                 <span className="text-teal-700 font-bold mt-0.5">✨</span>
@@ -272,7 +290,7 @@ export default function SitemapPage() {
         </section>
       )}
 
-      {/* 4. 全特集比較記事一覧 (都道府県別) */}
+      ,{/* 4. 全特集比較記事一覧 (都道府県別) */}
       <section className="bg-white rounded-3xl p-6 md:p-8 border border-emerald-950/10 shadow-sm space-y-8">
         <div className="border-b border-emerald-950/10 pb-4 space-y-1">
           <div className="flex items-center justify-between">
@@ -328,8 +346,8 @@ export default function SitemapPage() {
             );
           })}
 
-          {/* その他の記事 */}
-          {otherPosts.length > 0 && (
+          ,{/* その他の記事 */}
+          ,{otherPosts.length > 0 && (
             <div className="space-y-3 pt-4 border-t border-emerald-950/10">
               <div className="flex items-center gap-2 border-l-4 border-emerald-800 pl-3">
                 <h3 className="font-bold text-emerald-950 text-base font-journal-serif">その他の特集・全国比較記事</h3>

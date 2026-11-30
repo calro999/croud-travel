@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理＆名湯「鶴巻・七沢温泉」厳選名宿5選',
-  description: '江戸時代から庶民の信仰を集め日本遺産にも認定された「大山詣り」。11〜1月の冬シーズンは空気が研ぎ澄まされ。',
+  title: '【冬の神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理',
+  description: '江戸時代から庶民の信仰を集め日本遺産にも認定された「大山詣り」。11〜1月の冬シーズンは空気が研ぎ澄まされ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '大山阿夫利神社 初詣, 大山詣り, 大山豆腐, 鶴巻温泉 元湯陣屋, 七沢温泉 福元館, 七扇, 玉翠楼, ルートイン伊勢原, ミシュラン 相模湾 絶景, 神奈川 冬温泉',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-kanagawa-isehara-oyama-afuri-shrine-hatsumode-tofu-tsurumaki-stay/'
   },
   openGraph: {
-    title: '【11・12・1月神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理＆名湯「鶴巻・七沢温泉」厳選名宿5選',
-    description: '江戸時代から庶民の信仰を集め日本遺産にも認定された「大山詣り」。11〜1月の冬シーズンは空気が研ぎ澄まされ。',
+    title: '【冬の神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理',
+    description: '江戸時代から庶民の信仰を集め日本遺産にも認定された「大山詣り」。11〜1月の冬シーズンは空気が研ぎ澄まされ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kanagawa-isehara-oyama-afuri-shrine-hatsumode-tofu-tsurumaki-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function KanagawaOyamaWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理＆名湯「鶴巻・七沢温泉」厳選名宿5選",
+    "headline": "【冬の神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理",
     "description": "江戸時代から庶民の信仰を集め日本遺産にも認定された「大山詣り」。11〜1月の冬シーズンは空気が研ぎ澄まされ、大山阿夫利神社下社境内からミシュラン二つ星に輝く相模湾・江の島・房総半島までの絶景パノラマが広がります。標高1,252mの霊峰で迎える厳かな新春初詣と大山寺の静寂。参道で味わう名水仕込みの熱々大山豆腐会席や名物猪鍋。冷えた身体を芯から解きほぐす世界屈指のカルシウム含有量を誇る「鶴巻温泉」や東丹沢の秘湯「七沢温泉」の厳選名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/192432/192432.jpg",
     "datePublished": "2026-10-18T00:00:00+09:00",
@@ -283,6 +283,13 @@ export default function KanagawaOyamaWinterPage() {
             <span>関東・神奈川 湘南・東丹沢 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">「大山阿夫利神社」新春初詣と相模湾冬パノラマ！<br className="hidden md:inline" /> 名水大山豆腐料理＆名湯「鶴巻・七沢温泉」厳選名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             新宿駅から小田急ロマンスカーで伊勢原まで約50分。古代より「雨降山（あふりやま）」として水の神・山の神を祀り、江戸時代には庶民の爆発的なブームとなった日本遺産「大山詣り」。11〜1月の冬期は、大気中の湿度が劇的に下がり、阿夫利神社下社から見渡す相模湾・江の島・三浦半島・房総半島の大パノラマがミシュラン二つ星の輝きを放ちます。名水で仕立てる熱々大山豆腐会席、丹沢の野趣あふれるぼたん鍋。そして世界屈指の名湯・鶴巻温泉や東丹沢屈指のとろみ湯・七沢温泉の名旅館へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function KanagawaOyamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理＆名湯「鶴巻・七沢温泉」厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-isehara-oyama-afuri-shrine-hatsumode-tofu-tsurumaki-stay/"} />
+        <ShareButtons title={"【冬の神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理"} url={"https://croud-travel.pages.dev/winter-kanagawa-isehara-oyama-afuri-shrine-hatsumode-tofu-tsurumaki-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -630,7 +637,17 @@ export default function KanagawaOyamaWinterPage() {
           </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理＆名湯「鶴巻・七沢温泉」厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-isehara-oyama-afuri-shrine-hatsumode-tofu-tsurumaki-stay/"} />
+        <ShareButtons title={"【冬の神奈川】「大山阿夫利神社」新春初詣と相模湾冬パノラマ！名水大山豆腐料理"} url={"https://croud-travel.pages.dev/winter-kanagawa-isehara-oyama-afuri-shrine-hatsumode-tofu-tsurumaki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kanagawa-isehara-oyama-afuri-shrine-hatsumode-tofu-tsurumaki-stay" />
 </div>

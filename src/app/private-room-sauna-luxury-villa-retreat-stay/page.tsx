@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「シーサイドホテル舞子ビラ神戸」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「シーサイドホテル舞子ビラ神戸」へは、ＪＲ神戸線「舞子駅」から徒歩で7分。最寄りの舞子駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「シーサイドホテル舞子ビラ神戸」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「シーサイドホテル舞子ビラ神戸」は『1月ポイント10倍！得旅キャンペーンエントリー必須 25年5月新館リニューアル！大浴場/サ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「シーサイドホテル舞子ビラ神戸」と「伊香保温泉 ホテル松本楼」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「シーサイドホテル舞子ビラ神戸」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「シーサイドホテル舞子ビラ神戸」へは、ＪＲ神戸線「舞子駅」から徒歩で7分。最寄りの舞子駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「シーサイドホテル舞子ビラ神戸」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「シーサイドホテル舞子ビラ神戸」は『【1月ポイント10倍！得旅キャンペーンエントリー必須】25年5月新館リニューアル！大浴場/サウナ無料。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「シーサイドホテル舞子ビラ神戸」と「伊香保温泉 ホテル松本楼」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             客室専用サウナ・貸切ヴィラ特化
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-emerald-50">客室専用サウナ＆プライベートヴィラ宿厳選ガイド「完全貸切・ととのいスイート」</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl">
             ドアを開ければ、そこは自分たちだけの完全プライベートサウナ。好みの温度へのセッティング、好きなタイミングでのセルフロウリュ、テラスに備えられた専用水風呂への直行、そしてバスローブのままベッドやテラスチェアへダイブ。順番待ちもマナーの気兼ねも一切ない、サウナーにとっての究極の贅沢がここにあります。大切なパートナーや友人、家族と過ごす至福のステイへご案内します。
           </p>
@@ -88,7 +95,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: room_barrel_sauna_villa_stay */}
+        ,{/* セクション: room_barrel_sauna_villa_stay */}
         <section className="mb-16 bg-white rounded-2xl shadow-sm border border-emerald-900/10 p-6 md:p-8">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3 py-1 bg-emerald-100 text-emerald-900 rounded-full text-xs font-bold tracking-wider">
@@ -171,7 +178,7 @@ export default function Page() {
           </div>
           <h2 className="text-2xl md:text-3xl font-bold text-stone-900 mb-4 font-serif">{secData['private_spa_suite_stay']?.label || 'ラグジュアリースイート＆サウナ'}</h2>
           <p className="text-stone-700 leading-relaxed mb-8 text-base md:text-lg">
-            客室内にドライサウナやロウリュ対応スチームサウナをビルトインした最高級客室。源泉かけ流しの客室露天風呂と水風呂が並んで配置され、お部屋から一歩も出ることなく完璧な温冷交代浴が完結します。
+            客室内にドライサウナやロウリュ対応スチームサウナをビルトインした極上客室。源泉かけ流しの客室露天風呂と水風呂が並んで配置され、お部屋から一歩も出ることなく完璧な温冷交代浴が完結します。
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -474,6 +481,16 @@ export default function Page() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"客室専用サウナ＆プライベートヴィラ宿厳選ガイド「完全貸切・ととのいスイート」"} url={"https://croud-travel.pages.dev/private-room-sauna-luxury-villa-retreat-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="private-room-sauna-luxury-villa-retreat-stay" />
 </div>

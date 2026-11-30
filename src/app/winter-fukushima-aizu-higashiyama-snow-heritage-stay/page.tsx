@@ -68,46 +68,8 @@ export default function HigashiyamaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-fukushima-aizu-higashiyama-snow-heritage-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-fukushima-aizu-higashiyama-snow-heritage-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "会津東山温泉の初雪や積雪の時期はいつ頃ですか？11月や12月の気候は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "会津若松および東山温泉では、例年11月中旬から下旬にかけて初雪が降ります。本格的に温泉街や木造旅館の屋根に雪が積もり、雪見露天風呂のシーズンとなるのは12月上旬から中旬以降です。12月の平均気温は0〜3℃前後で、朝晩は氷点下に冷え込みます。ダウンコート、マフラー、手袋、滑り止め付きの暖かいスノーブーツが必須です。お車の場合は11月下旬以降スタッドレスタイヤが絶対不可欠です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "会津東山温泉の泉質や効能、歴史的特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "東山温泉は約1300年前、名僧・行基によって発見されたと伝わる歴史ある古湯です。江戸時代には会津藩の湯治場として栄え、新選組の土方歳三が戊辰戦争の傷を癒やした湯としても知られます。泉質はカルシウム・ナトリウム―硫酸塩・塩化物温泉（低張性・弱アルカリ性・高温泉）。サラサラとした無色透明の柔らかな湯で、切り傷や冷え性、神経痛、疲労回復に優れた効能があります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "会津の名物グルメ「馬刺し」の特徴と美味しい食べ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "会津の馬刺しは、サシ（霜降り）を重んじる熊本などとは異なり、鮮やかな赤身肉（モモやロース）を食べるのが最大の特徴です。脂っこさがなく肉本来の濃厚な旨味と甘みがあり、非常にヘルシー。これを醤油ではなく、すりおろした生ニンニクと唐辛子、味噌を練り合わせた特製の「辛子味噌（にんにく味噌）」を醤油に溶いて食べるのが会津伝統のスタイルです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "会津若松駅から東山温泉へのアクセスや観光の移動手段は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JR磐越西線会津若松駅から東山温泉街までは、路線バスまたは観光周遊バス「あかべぇ」「ハイカラさん」で約15〜20分です。タクシーなら約10分（約1,500円〜2,000円）。鶴ヶ城や武家屋敷、飯盛山などの主要観光地を結ぶ周遊バスが約30分間隔で運行しているため、冬期でも雪道を運転することなく快適に観光地巡りが楽しめます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-fukushima-aizu-higashiyama-snow-heritage-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function HigashiyamaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月会津東山温泉の初雪と武家文化】<br className="hidden sm:inline" />
             雪化粧の湯川渓谷露天と会津地鶏・極上馬刺し会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             1300年の歴史を紡ぐ湯川渓谷の湯けむり。中庭を照らす温かな雪見ろうそく、白銀の山肌を望む雪見露天風呂に浸かり、会津漆器でいただく極上馬刺しと金賞受賞の会津美酒に酔いしれる至高の冬旅へ。
           </p>
@@ -636,7 +605,7 @@ export default function HigashiyamaWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-white p-4 rounded-2xl border border-stone-200/80 hover:border-red-700 hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-extrabold text-red-800 uppercase block mb-1">東北の初雪</span>
@@ -644,7 +613,7 @@ export default function HigashiyamaWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-white p-4 rounded-2xl border border-stone-200/80 hover:border-red-700 hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-extrabold text-red-800 uppercase block mb-1">秋田の秘湯雪見</span>
@@ -660,7 +629,7 @@ export default function HigashiyamaWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-zao-snow-monster-ice-tree-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="bg-white p-4 rounded-2xl border border-stone-200/80 hover:border-red-700 hover:shadow-md transition group block"
             >
               <span className="text-[10px] font-extrabold text-red-800 uppercase block mb-1">山形の樹氷絶景</span>
@@ -677,6 +646,16 @@ export default function HigashiyamaWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月会津東山温泉の初雪と武家文化】雪化粧の湯川渓谷露天と会津地鶏・極上馬刺し会席の宿5選"} url={"https://croud-travel.pages.dev/winter-fukushima-aizu-higashiyama-snow-heritage-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukushima-aizu-higashiyama-snow-heritage-stay" />
 </div>

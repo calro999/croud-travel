@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を巡る名宿5選',
+  title: '【冬の津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を',
   description: '11月から12月の初冬、世界自然遺産・白神山地から吹き降ろす寒風と日本海の荒波が打ち寄せる青森県津軽西海岸（鰺ヶ沢町・深浦町）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '鰺ヶ沢温泉 宿泊, 黄金崎不老ふ死温泉, 鰺ヶ沢 ヒラメのヅケ丼, 深浦マグロ 宿, ホテルグランメール山海荘, 水軍の宿 鰺ヶ沢, 11月 12月 青森西海岸, 五能線 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aomori-ajigasawa-fukaura-onsen-hirame-maguro-stay/"
   },
   openGraph: {
-    title: '【11・12月津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を巡る名宿5選',
+    title: '【冬の津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を',
     description: '11月から12月の初冬、世界自然遺産・白神山地から吹き降ろす寒風と日本海の荒波が打ち寄せる青森県津軽西海岸（鰺ヶ沢町・深浦町）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-aomori-ajigasawa-fukaura-onsen-hirame-maguro-stay/',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function AomoriAjigasawaFukauraWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を巡る名宿5選",
+        "headline": "【冬の津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を",
         "description": "11月から12月の初冬、世界自然遺産・白神山地から吹き降ろす寒風と日本海の荒波が打ち寄せる青森県津軽西海岸（鰺ヶ沢町・深浦町）は、冬の海の幸と極上の温泉が最も力強く輝く季節を迎えます。白神山地から注ぐミネラル豊富な雪解け水で育つ「鰺ヶ沢ヒラメ」は、冷たい海水で身が極限まで引き締まり、脂が乗り切る最高潮。名物のヒラメのヅケ丼や薄造り、そして初冬の日本海を南下する極上の「深浦マグロ」が食卓を贅沢に彩ります。温泉は、数十万年前の古代海水が地中に閉じ込められた「化石海水源泉」。強烈な塩分が肌に皮膜を作って体温を逃さず、極寒の北風に吹かれても湯冷め知らずの驚異的な保温力を誇ります。波打ち際ギリギリに位置し茶褐色の湯を湛える「黄金崎不老ふ死温泉」や、大正ロマンの風情漂う名宿など、津軽西海岸の冬旅情を満喫できる厳選5宿をご案内します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function AomoriAjigasawaFukauraWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "津軽西海岸（鰺ヶ沢・深浦）の冬の味覚「鰺ヶ沢ヒラメ」と「深浦マグロ」の特徴や旬は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "世界遺産・白神山地のブナ原生林から注ぎ込む栄養豊富な伏流水が流れ込む津軽西海岸は、上質なプランクトンが多く日本海屈指の好漁場です。11月から翌年2月にかけて獲れる「鰺ヶ沢ヒラメ」は、冷たい海水で身が引き締まり、白身魚でありながら濃厚な脂の甘みとコリコリとした抜群の歯応えを誇ります。町内の飲食店や旅館では、特製ダレに漬け込んだ「ヒラメのヅケ丼」がご当地名物として大人気。また深浦町は青森県内一の天然本マグロの水揚げを誇り、冬の荒波を泳ぐ深浦マグロはクロマグロ本来の力強い旨味と上質な中トロが絶品です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鰺ヶ沢温泉の「化石海水温泉」とは？なぜ冬の冷え性や保温に効果的なの？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "鰺ヶ沢温泉の源泉は、数十万年前の氷河期に地中に閉じ込められた海水が地熱で温められて湧き出した「古代化石海水温泉（強塩温泉）」です。塩分濃度が一般的な温泉よりもはるかに高く、入浴すると塩分が皮膚の表面をコーティングして汗の蒸発を防ぐ「塩のパック効果」を発揮します。これにより、体内の温熱が外へ逃げず、入浴後も長時間にわたって体の芯からポカポカとした温もりが持続します。厳しい冬風が吹き荒れる津軽の地で、「熱の湯」「温まりの湯」として湯治客に絶大な信頼を得ています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "「黄金崎不老ふ死温泉」の海辺露天風呂は冬でも入れますか？入浴時の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "黄金崎不老ふ死温泉の海辺露天風呂は、冬期間も日の出から日没まで入浴可能です（荒天や高波時は安全のため一時閉鎖される場合があります）。冬は日本海の白波が間近に迫り、初冬の冷気と赤褐色の熱い源泉が素晴らしいコントラストを生み出します。冬の海辺露天風呂は吹きさらしのため、浴槽までの移動時は非常に寒くなります。本館または新館の内湯で体を十分に温めてから、防寒用のガウンやタオルを羽織って海辺露天へ向かうのが冬の快適な入浴のコツです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の津軽西海岸の気候と道路状況、五能線の運行状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月中旬を過ぎると鰺ヶ沢・深浦エリアは日本海からの強い季節風が吹き始め、初雪が舞う日が増えます。12月に入ると道路の積雪や路面凍結が発生するため、車やレンタカーを利用する場合は必ずスタッドレスタイヤ（冬用タイヤ）の装着が必須です。また、JR五能線（リゾートしらかみ等）は冬の絶景路線として世界的な人気を誇りますが、強風や大雪・高波によって遅延や運休が発生することがあります。天気予報とJRの運行情報を事前に確認し、時間に余裕を持った日程を組みましょう。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "青森空港や新青森駅、弘前方面から鰺ヶ沢・深浦へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "電車を利用する場合、新青森駅または弘前駅からJR奥羽本線で川部駅へ、そこからJR五能線に乗り換えて鰺ヶ沢駅まで約1時間30分、深浦駅・ウェスパ椿山駅まで約2時間30分です（観光列車「リゾートしらかみ」を利用すれば新青森・弘前から直通）。車の場合は、新青森駅や青森空港から東北自動車道「浪岡IC」経由、津軽自動車道「鰺ヶ沢IC」まで約1時間〜1時間15分、深浦までは国道101号線を経由して約1時間50分です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function AomoriAjigasawaFukauraWinterPage() {
             11月・12月津軽西海岸初冬特集・鰺ヶ沢ヒラメ＆化石海水温まり湯
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             白神山地の伏流水が育む冬旬「鰺ヶ沢ヒラメ」と極上深浦マグロの圧倒的旨味。
             三十万年前の古代海水が湧く化石海水の温まり湯と、荒波に迫る黄金崎不老ふ死温泉の絶景へ。
@@ -376,7 +337,7 @@ export default function AomoriAjigasawaFukauraWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-ajigasawa-fukaura-onsen-hirame-maguro-stay/"} />
+        <ShareButtons title={"【冬の津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を"} url={"https://croud-travel.pages.dev/winter-aomori-ajigasawa-fukaura-onsen-hirame-maguro-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -685,7 +646,17 @@ export default function AomoriAjigasawaFukauraWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-ajigasawa-fukaura-onsen-hirame-maguro-stay/"} />
+        <ShareButtons title={"【冬の津軽西海岸】冬旬「鰺ヶ沢ヒラメ」＆深浦マグロ・太古の化石海水温まり湯と黄金崎不老ふ死温泉を"} url={"https://croud-travel.pages.dev/winter-aomori-ajigasawa-fukaura-onsen-hirame-maguro-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aomori-ajigasawa-fukaura-onsen-hirame-maguro-stay" />
 </div>

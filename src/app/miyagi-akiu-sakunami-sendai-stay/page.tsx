@@ -59,7 +59,7 @@ export default function MicroTouristHubPage() {
   },
   {
     "key": "sendai_beef_sasakamaboko_stay",
-    "title": "3. 最高級「A5仙台牛」＆極上牛たん（全国で唯一肉質等級5のみ許される最高峰）",
+    "title": "3. 極上「A5仙台牛」＆極上牛たん（全国で唯一肉質等級5のみ許される最高峰）",
     "timing": "通年（とろけるサシの旨味と香ばしい炭火焼き）",
     "desc": "厳しい基準をクリアした肉質等級「5」のみに呼称が許される日本最高峰の黒毛和牛「仙台牛」。芳醇なサーロインステーキや握り寿司。熟成させた厚切り牛たんの炭火焼き、笹かまぼこ、三陸直送の海の幸。",
     "spots": "主婦の店さいち（名物おはぎ）、秋保ワイナリー（宮城ワイン）、仙台牛炭火焼き処",
@@ -101,6 +101,13 @@ export default function MicroTouristHubPage() {
             AKIU & SAKUNAMI GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「宮城・秋保温泉＆作並温泉」仙台奥座敷・磊々峡＆ニッカウヰスキー・仙台牛宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-amber-100/90 leading-relaxed">
             杜の都・仙台の奥座敷として歴代藩主や文人に愛された「秋保温泉」と「作並温泉」。名取川が削り出した奇岩の渓谷「磊々峡」と大迫力の秋保大滝。清流の水で仕込まれる宮城峡ウイスキーと、A5仙台牛に舌鼓を打つ大人の休日。
           </p>
@@ -182,7 +189,7 @@ export default function MicroTouristHubPage() {
                               {hotel.hotelName}
                             </div>
                           )}
-                          {hotel.hotelMinCharge > 0 && (
+                          ,{hotel.hotelMinCharge > 0 && (
                             <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                               ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                             </span>
@@ -460,6 +467,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"宮城・秋保温泉＆作並温泉：仙台奥座敷・磊々峡＆ニッカウヰスキー・仙台牛宿 厳選ガイド"} url={"https://croud-travel.pages.dev/miyagi-akiu-sakunami-sendai-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="miyagi-akiu-sakunami-sendai-stay" />
 </div>

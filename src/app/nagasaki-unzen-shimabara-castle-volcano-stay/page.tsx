@@ -52,6 +52,13 @@ export default function Page() {
             <span>UNZEN & SHIMABARA VOLCANO GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「長崎・雲仙＆島原城・有明海」雲仙地獄白濁名湯・島原湧水武家屋敷＆具雑煮宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             地球のマグマの息吹が地表に噴き出す「雲仙地獄」の湯けむりと、強酸性の白濁硫黄泉が旅人を癒やす高原の名湯「雲仙温泉」。明治時代には外国人の避暑地として栄えた日本最古のパブリックリゾート。裾野に広がる「島原」は、湧水が路傍を潤し名水で泳ぐ錦鯉と白壁の武家屋敷、天草四郎の島原の乱を伝える白亜の島原城。有明海と橘湾の絶景海鮮を味わう島原半島周遊ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「雲仙温泉 ゆやど 雲仙新湯」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「雲仙温泉 ゆやど 雲仙新湯」へは、ＪＲ諫早駅より車で60分、長崎空港から車で90分。最寄りの諫早駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「雲仙温泉 ゆやど 雲仙新湯」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「雲仙温泉 ゆやど 雲仙新湯」は『美肌の湯 は、どこよりも濃く。“最上のご褒美” をお届け。個室食プラン、露天風呂付きプラ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「雲仙温泉 ゆやど 雲仙新湯」と「島原温泉 旅館海望荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「雲仙温泉 ゆやど 雲仙新湯」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「雲仙温泉 ゆやど 雲仙新湯」へは、ＪＲ諫早駅より車で60分、長崎空港から車で90分。最寄りの諫早駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「雲仙温泉 ゆやど 雲仙新湯」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「雲仙温泉 ゆやど 雲仙新湯」は『【美肌の湯】 は、どこよりも濃く。 “最上のご褒美” をお届け。個室食プラン、露天風呂付きプランあり。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「雲仙温泉 ゆやど 雲仙新湯」と「島原温泉 旅館海望荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -655,6 +662,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"長崎・雲仙＆島原城：雲仙地獄・名水湧水武家屋敷＆小浜夕日温泉宿 厳選ガイド"} url={"https://croud-travel.pages.dev/nagasaki-unzen-shimabara-castle-volcano-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="nagasaki-unzen-shimabara-castle-volcano-stay" />
 </div>

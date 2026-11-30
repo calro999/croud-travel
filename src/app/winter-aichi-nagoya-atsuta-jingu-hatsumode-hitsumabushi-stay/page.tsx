@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋を味わう名宿5選',
+  title: '【冬の愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」',
   description: '11月の晩秋から新春1月にかけて、年間約200万人以上の参拝客で賑わう東海随一の聖地「熱田神宮」。三種の神器の一つ「草薙神剣（くさなぎのみつ。',
   keywords: '熱田神宮 初詣, 熱田神宮 ひつまぶし, 名古屋 冬 旅行, 名古屋コーチン 鍋, 名古屋マリオットアソシアホテル, ANAクラウンプラザホテルグランコート名古屋, 名古屋観光ホテル, ヒルトン名古屋, 三井ガーデンホテル名古屋プレミア, 11月 12月 1月 愛知 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/"
   },
   openGraph: {
-    title: '【11・12・1月愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋を味わう名宿5選',
+    title: '【冬の愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」',
     description: '11月の晩秋から新春1月にかけて、年間約200万人以上の参拝客で賑わう東海随一の聖地「熱田神宮」。三種の神器の一つ「草薙神剣（くさなぎのみつ。',
     url: 'https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/',
     type: 'article',
@@ -75,7 +75,7 @@ export default function AichiNagoyaAtsutaPage() {
               special: "市内で最も長い歴史あるホテルで洗練されたおもてなしを体験。滞在中は駐車場を無料でご利用頂けます。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F2046%2F2046.html",
               story: "昭和11年創業、名古屋で最も長い歴史と伝統を誇る格式高きグランドホテル「名古屋観光ホテル」。歴代の皇族や国内外の賓客を迎えてきた気品あふれるクラシックホテルで、都心・伏見の好立地に佇みます。中世ヨーロッパの趣を残す重厚なロビーや上質な調度品に囲まれ、冬の喧騒を離れた落ち着きある滞在が叶います。メインダイニングでは伝統のレシピを受け継ぐ正統派フランス料理や日本料理を提供。熱田神宮への初詣にも地下鉄やタクシーでスムーズに移動でき、駐車場が滞在中無料なのも嬉しいポイントです。",
-              roomTip: "エスパシオフロア客室。専任コンシェルジュによる細やかなもてなしと最高級のアメニティ、独立したリビング空間で過ごす極上ステイ。",
+              roomTip: "エスパシオフロア客室。専任コンシェルジュによる細やかなもてなしと極上のアメニティ、独立したリビング空間で過ごす極上ステイ。",
               gourmetTip: "「フレンチレストラン エスコフィエ伝統ディナー」。半世紀以上磨かれたコンソメスープや愛知県産和牛のフィレステーキ。",
               highlights: [
                 "昭和11年創業の格調高い歴史あるグランドホテル・宿泊者駐車場無料特典",
@@ -149,7 +149,7 @@ export default function AichiNagoyaAtsutaPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'ItemPage',
-    name: "【11・12・1月愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋を味わう名宿5選",
+    name: "【冬の愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」",
     description: "11月の晩秋から新春1月にかけて、年間約200万人以上の参拝客で賑わう東海随一の聖地「熱田神宮」。三種の神器の一つ「草薙神剣（くさなぎのみつるぎ）」を祀る熱田の杜は、巨木が茂る神聖な静寂に包まれます。織田信長が桶狭間の戦い出陣前に必勝祈願したことでも知られ、新春の開運・厄除け初詣スポットとして絶大な人気を誇ります。参拝の後は、熱田発祥の伝統を誇る名物「本場ひつまぶし」の香ばしい鰻、冬の寒さに染み渡る濃厚な「名古屋コーチン鍋」、そして名駅や栄の煌びやかな冬イルミネーションを満喫。上質なもてなしと美食に酔いしれる厳選ホテル5選を徹底紹介します。",
     url: 'https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/',
     breadcrumb: {
@@ -199,7 +199,7 @@ export default function AichiNagoyaAtsutaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋を味わう名宿5選",
+    "headline": "【冬の愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」",
     "description": "11月の晩秋から新春1月にかけて、年間約200万人以上の参拝客で賑わう東海随一の聖地「熱田神宮」。三種の神器の一つ「草薙神剣（くさなぎのみつるぎ）」を祀る熱田の杜は、巨木が茂る神聖な静寂に包まれます。織田信長が桶狭間の戦い出陣前に必勝祈願したことでも知られ、新春の開運・厄除け初詣スポットとして絶大な人気を誇ります。参拝の後は、熱田発祥の伝統を誇る名物「本場ひつまぶし」の香ばしい鰻、冬の寒さに染み渡る濃厚な「名古屋コーチン鍋」、そして名駅や栄の煌びやかな冬イルミネーションを満喫。上質なもてなしと美食に酔いしれる厳選ホテル5選を徹底紹介します。",
     "url": "https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/",
     "publisher": {
@@ -213,7 +213,7 @@ export default function AichiNagoyaAtsutaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋を味わう名宿5選", "item": "https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」", "item": "https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/" }
     ]
   };
 
@@ -240,6 +240,13 @@ export default function AichiNagoyaAtsutaPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight sm:leading-snug text-stone-100 font-serif">草薙神剣が鎮まる熱田の杜と香ばしき秘伝の鰻<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-300 to-yellow-200"> 熱田神宮の新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋の名宿 </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-light">
             三種の神器の一つ「草薙神剣」をお祀りする東海屈指の大社・熱田神宮。織田信長が祈願した信長塀や樹齢千年の大楠が厳かな空気を放つ熱田の杜で、一年の開運を願う新春初詣。熱田発祥のカリッと香ばしい「本場ひつまぶし」、冬の寒さに染み渡る濃厚な「名古屋コーチン鍋」、そして都会の夜を彩るイルミネーションと洗練されたホテルステイをご案内します。
@@ -259,7 +266,7 @@ export default function AichiNagoyaAtsutaPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/"} />
+        <ShareButtons title={"【冬の愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」"} url={"https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -635,7 +642,17 @@ export default function AichiNagoyaAtsutaPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」・極上名古屋コーチン鍋を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/"} />
+        <ShareButtons title={"【冬の愛知】三種の神器を祀る「熱田神宮」新春初詣＆名物「本場ひつまぶし」"} url={"https://croud-travel.pages.dev/winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aichi-nagoya-atsuta-jingu-hatsumode-hitsumabushi-stay" />
 </div>

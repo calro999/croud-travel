@@ -6,14 +6,14 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '日本三大美港＆客船クルーズ・ウォーターフロント名門ホテル×ふるさと納税厳選ガイド神戸・横浜・長崎',
-  description: '開港の歴史とエキゾチックな港町パノラマ！兵庫「神戸港」メリケンパークのハーバービューと最高級神戸牛鉄板焼き、神奈川「横浜港」みなとみらいベイブリッジ夜景とクラシックホテル、長崎「長崎港」稲佐山から見下ろす1000万ドル夜景と南蛮卓袱料理。',
+  description: '開港の歴史とエキゾチックな港町パノラマ！兵庫「神戸港」メリケンパークのハーバービューと極上神戸牛鉄板焼き、神奈川「横浜港」みなとみらいベイブリッジ夜景とクラシックホテル、長崎「長崎港」稲佐山から見下ろす1000万ドル夜景と南蛮卓袱料理。',
   keywords: 'ふるさと納税, 楽天トラベル, 旅行クーポン, 宿泊記, ホテル予約, 国内旅行, おすすめ宿, 温泉旅館',
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-ports-waterfront-luxury-stay/",
   },
   openGraph: {
     title: '日本三大美港＆客船クルーズ・ウォーターフロント名門ホテル×ふるさと納税厳選ガイド神戸・横浜・長崎',
-    description: '開港の歴史とエキゾチックな港町パノラマ！兵庫「神戸港」メリケンパークのハーバービューと最高級神戸牛鉄板焼き、神奈川「横浜港」みなとみらいベイブリッジ夜景とクラシックホテル、長崎「長崎港」稲佐山から見下ろす1000万ドル夜景と南蛮卓袱料理。日本三大美港のベイサイドステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '開港の歴史とエキゾチックな港町パノラマ！兵庫「神戸港」メリケンパークのハーバービューと極上神戸牛鉄板焼き、神奈川「横浜港」みなとみらいベイブリッジ夜景とクラシックホテル、長崎「長崎港」稲佐山から見下ろす1000万ドル夜景と南蛮卓袱料理。日本三大美港のベイサイドステイを楽天ふるさと納税宿泊クーポンで…',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-ports-waterfront-luxury-stay/',
     siteName: 'トラベル総合ナビ',
     locale: 'ja_JP',
@@ -29,7 +29,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "日本三大美港＆客船クルーズ・ウォーターフロント名門ホテル×ふるさと納税完全ガイド【2026年最新】神戸・横浜・長崎",
-    "description": "開港の歴史とエキゾチックな港町パノラマ！兵庫「神戸港」メリケンパークのハーバービューと最高級神戸牛鉄板焼き、神奈川「横浜港」みなとみらいベイブリッジ夜景とクラシックホテル、長崎「長崎港」稲佐山から見下ろす1000万ドル夜景と南蛮卓袱料理。日本三大美港のベイサイドステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。",
+    "description": "開港の歴史とエキゾチックな港町パノラマ！兵庫「神戸港」メリケンパークのハーバービューと極上神戸牛鉄板焼き、神奈川「横浜港」みなとみらいベイブリッジ夜景とクラシックホテル、長崎「長崎港」稲佐山から見下ろす1000万ドル夜景と南蛮卓袱料理。日本三大美港のベイサイドステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。",
     "url": "https://croud-travel.pages.dev/furusato-tax-three-great-ports-waterfront-luxury-stay/",
     "publisher": {
       "@type": "Organization",
@@ -58,6 +58,13 @@ export default function Page() {
             <span>日本三大美港・ベイサイド特集</span>
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6 text-white drop-shadow-sm">日本三大美港＆ウォーターフロント名門ホテル×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-xl text-slate-200 leading-relaxed font-normal max-w-4xl">
             行き交う大型客船と海を染める夕暮れのマジックアワー。異国情緒薫る港町のリゾートホテルステイ
           </p>
@@ -76,7 +83,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「神戸メリケンパークオリエンタルホテル」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「神戸メリケンパークオリエンタルホテル」へは、JR三ノ宮間の送迎バス運行。最寄りの元町（兵庫）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「神戸メリケンパークオリエンタルホテル」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「神戸メリケンパークオリエンタルホテル」は『神戸リゾートの時間へ、ようこそ。全てのお部屋にバルコニーをご用意！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「神戸メリケンパークオリエンタルホテル」と「ＨＯＴＥＬ メリケンポート神戸元町」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「神戸メリケンパークオリエンタルホテル」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「神戸メリケンパークオリエンタルホテル」へは、JR三ノ宮間の送迎バス運行。最寄りの元町（兵庫）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「神戸メリケンパークオリエンタルホテル」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「神戸メリケンパークオリエンタルホテル」は『神戸リゾートの時間へ、ようこそ。 全てのお部屋にバルコニーをご用意！ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「神戸メリケンパークオリエンタルホテル」と「ＨＯＴＥＬ メリケンポート神戸元町」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Card */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
@@ -122,7 +129,7 @@ export default function Page() {
               <div className="w-8 h-8 rounded-full bg-indigo-600 text-white font-bold flex items-center justify-center mb-3">
                 3
               </div>
-              <h3 className="font-bold text-slate-900 text-base mb-2">最高級神戸牛・横浜本格中華コース・長崎卓袱料理の極上ディナー</h3>
+              <h3 className="font-bold text-slate-900 text-base mb-2">極上神戸牛・横浜本格中華コース・長崎卓袱料理の極上ディナー</h3>
               <p className="text-slate-600 text-sm leading-relaxed">国際貿易港が育んだ最高峰の食文化をホテルのシグネチャーレストランで味わい、ふるさと納税クーポンでお得にアップグレードできます。</p>
             </div>
             
@@ -134,7 +141,7 @@ export default function Page() {
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 space-y-8">
           <div className="border-b border-slate-200 pb-4">
             <span className="text-xs font-bold text-indigo-600 tracking-wider uppercase bg-indigo-50 px-2.5 py-1 rounded-md">Featured Region</span>
-            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mt-2">兵庫県神戸市中央区ふるさと納税：六甲山と海が織りなす「神戸港メリケンパーク」ハーバーランド夜景と最高級神戸牛鉄板焼き</h2>
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mt-2">兵庫県神戸市中央区ふるさと納税：六甲山と海が織りなす「神戸港メリケンパーク」ハーバーランド夜景と極上神戸牛鉄板焼き</h2>
             <p className="text-slate-600 mt-2 text-sm sm:text-base leading-relaxed">
               開港150年の歴史を誇るポートタワーのお膝元。ハーバーを行き交うクルーズ船を眺めながら、世界的ブランド牛「神戸牛」のサーロインステーキや地元瀬戸内海の海の幸を堪能する極上のアーバンリゾートです。
             </p>
@@ -906,7 +913,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -959,6 +966,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-ports-waterfront-luxury-stay" />
 </div>
   );

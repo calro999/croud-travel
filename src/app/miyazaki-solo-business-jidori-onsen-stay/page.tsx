@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/miyazaki-solo-business-jidori-onsen-stay/" },
-  title: '宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホテル 厳選3選',
+  title: '宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホ',
   description: '温暖な気候と青い空が広がる南国・宮崎市！「繁華街・橘通りの真ん中で天然温泉大浴場と冷汁朝食」を誇る「天然温泉 日向の湯 ドーミーイン宮崎」、大淀川のほとりに佇み名湯たまゆらの湯が湧く老舗「宮崎観光ホテル」、宮崎駅西口すぐでシティビューを望む「アートホテル宮崎 スカイタワー」を徹底特集。',
   keywords: '宮崎 出張 ホテル 温泉,宮崎 一人旅 ホテル おすすめ,ドーミーイン宮崎 宿泊,宮崎観光ホテル たまゆらの湯,宮崎 地鶏炭火焼 ホテル',
   openGraph: {
-    title: '宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホテル 厳選3選',
+    title: '宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホ',
     description: '温暖な気候と青い空が広がる南国・宮崎市！「繁華街・橘通りの真ん中で天然温泉大浴場と冷汁朝食」を誇る「天然温泉 日向の湯 ドーミーイン宮崎」、大淀川のほとりに佇み名湯たまゆらの湯が湧く老舗「宮崎観光ホテル」、宮崎駅西口すぐでシティビューを望む「アートホテル宮崎 スカイタワー」を徹底特集。',
     url: 'https://croud-travel.pages.dev/miyazaki-solo-business-jidori-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホテル 厳選3選',
+    headline: '宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホ',
     description: '温暖な気候と青い空が広がる南国・宮崎市！「繁華街・橘通りの真ん中で天然温泉大浴場と冷汁朝食」を誇る「天然温泉 日向の湯 ドーミーイン宮崎」、大淀川のほとりに佇み名湯たまゆらの湯が湧く老舗「宮崎観光ホテル」、宮崎駅西口すぐでシティビューを望む「アートホテル宮崎 スカイタワー」を徹底特集。',
     author: {
       '@type': 'Organization',
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>宮崎・出張＆地鶏炭火焼・天然温泉特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「宮崎出張＆南国ソログルメ泊」橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホテル 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           温暖な気候と青い空が広がる南国・宮崎市！「繁華街・橘通りの真ん中で天然温泉大浴場と冷汁朝食」を誇る「天然温泉 日向の湯 ドーミーイン宮崎」、大淀川のほとりに佇み名湯たまゆらの湯が湧く老舗「宮崎観光ホテル」、宮崎駅西口すぐでシティビューを望む「アートホテル宮崎 スカイタワー」を徹底特集。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホテル 厳選3選"} url={"https://croud-travel.pages.dev/miyazaki-solo-business-jidori-onsen-stay/"} />
+        <ShareButtons title={"宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホ"} url={"https://croud-travel.pages.dev/miyazaki-solo-business-jidori-onsen-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -424,7 +431,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -439,7 +446,7 @@ export default function ArticlePage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宮崎・日南海岸＆青島」青島神社・鬼の洗濯板＆サンメッセ日南モアイ・宮崎牛宿 厳選ガイド</span>
             </a>
-            <a href="/miyazaki-takachiho-gorge-myth-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/miyazaki-takachiho-gorge-myth-power-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「宮崎・高千穂峡」真名井の滝・高千穂神楽＆天安河原・宮崎牛極上宿 厳選ガイド</span>
             </a>
@@ -478,7 +485,17 @@ export default function ArticlePage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホテル 厳選3選"} url={"https://croud-travel.pages.dev/miyazaki-solo-business-jidori-onsen-stay/"} />
+        <ShareButtons title={"宮崎出張＆南国ソログルメ泊：橘通り中心街・天然温泉大浴場・地鶏炭火焼！チキン南蛮を満喫する極上ホ"} url={"https://croud-travel.pages.dev/miyazaki-solo-business-jidori-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="miyazaki-solo-business-jidori-onsen-stay" />
 </div>

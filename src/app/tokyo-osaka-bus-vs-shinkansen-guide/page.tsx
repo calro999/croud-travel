@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tokyo-osaka-bus-vs-shinkansen-guide/" },
-  title: "東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ・道頓堀1泊2日モデルコース",
+  title: "東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ",
   description: "東京から大阪へ安く行く方法！東海道新幹線（約14,920円）と夜行高速バス（約2,500円〜）の料金・時間を徹底比較。往復2万円以上浮く夜行便で早朝USJ開園待ち、道頓堀たこ焼きはしご酒、なんば・梅田の人気ホテルに泊まる1泊2日モデルコース。",
   keywords: ["東京から大阪", "安く行く方法", "新幹線", "vs", "道頓堀1泊2日モデルコース", "温泉宿", "宿泊予約"],
   openGraph: {
-    title: "東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ・道頓堀1泊2日モデルコース",
+    title: "東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ",
     description: "東京から大阪へ安く行く方法！東海道新幹線（約14,920円）と夜行高速バス（約2,500円〜）の料金・時間を徹底比較。往復2万円以上浮く夜行便で早朝USJ開園待ち、道頓堀たこ焼きはしご酒、なんば・梅田の人気ホテルに泊まる1泊2日モデルコース。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ・道頓堀1泊2日モデルコース",
+    title: "東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ",
     description: "東京から大阪へ安く行く方法！東海道新幹線（約14,920円）と夜行高速バス（約2,500円〜）の料金・時間を徹底比較。往復2万円以上浮く夜行便で早朝USJ開園待ち、道頓堀たこ焼きはしご酒、なんば・梅田の人気ホテルに泊まる1泊2日モデルコース。",
   }
 };
@@ -161,13 +161,20 @@ export default function HighwayBusArticlePage() {
             </span>
           </div>
           <h1 className="text-2xl md:text-4xl font-black font-journal-serif tracking-tight leading-tight text-white">「東京から大阪 安く行く方法」新幹線 vs 夜行バス徹底比較！差額2万円でUSJ・道頓堀1泊2日モデルコース</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-cyan-100/90 leading-relaxed font-medium">
             東海道新幹線なら東京〜新大阪約2時間30分・片道約14,920円（往復約29,840円）。高速バスなら片道約2,500円〜7,000円！往復で2万円以上浮くため、USJのワンデーパス購入や道頓堀でのたこ焼き・串カツ食べ歩き、難波・心斎橋のハイクラスホテルを満喫できます。
           </p>
         </div>
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ・道頓堀1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-osaka-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ"} url={"https://croud-travel.pages.dev/tokyo-osaka-bus-vs-shinkansen-guide/"} />
       </div>
 
       {/* 📊 交通手段・料金・所要時間の徹底比較テーブル */}
@@ -198,7 +205,7 @@ export default function HighwayBusArticlePage() {
                 <tr key={idx} className={idx === 0 ? "bg-amber-50/50 hover:bg-amber-50" : "hover:bg-slate-50/60"}>
                   <td className="py-4 px-4 font-black text-slate-900 whitespace-nowrap">
                     {idx === 0 && <span className="mr-1 text-amber-600 font-black">★最安</span>}
-                    {row.mode}
+                    ,{row.mode}
                   </td>
                   <td className="py-4 px-4 font-bold text-amber-700 whitespace-nowrap">
                     <div>{row.price}</div>
@@ -312,7 +319,7 @@ export default function HighwayBusArticlePage() {
                         {hotel.hotelName}
                       </div>
                     )}
-                    {hotel.hotelMinCharge > 0 && (
+                    ,{hotel.hotelMinCharge > 0 && (
                       <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                         ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                       </span>
@@ -432,7 +439,17 @@ export default function HighwayBusArticlePage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ・道頓堀1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-osaka-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"東京から大阪 安く行く方法：新幹線 vs 夜行バス徹底比較！差額2万円でUSJ"} url={"https://croud-travel.pages.dev/tokyo-osaka-bus-vs-shinkansen-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="tokyo-osaka-bus-vs-shinkansen-guide" />
 </div>

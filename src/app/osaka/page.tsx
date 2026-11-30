@@ -29,19 +29,19 @@ interface RakutenCategoryData {
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.dev";
 
 export const metadata: Metadata = {
-  title: "大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀グルメ・おすすめホテル",
+  title: "大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀",
   description:
     "大阪観光の計画を完全サポート！梅田・なんば・道頓堀・USJ（ユニバーサル・スタジオ・ジャパン）の1泊2日/2泊3日モデルコース、たこ焼き・串カツ食べ歩き、夜景ホテルから駅チカ格安宿までおすすめの宿泊プランまで徹底網羅。",
   keywords: ["大阪観光", "完全計画ガイド", "2026", "1泊2日", "2泊3日モデルコース", "梅田", "なんば"],
   alternates: { canonical: "https://croud-travel.pages.dev/osaka/" },
   openGraph: {
-    title: "大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀グルメ・おすすめホテル",
+    title: "大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀",
     description: "大阪観光の計画を完全サポート！梅田・なんば・道頓堀・USJ（ユニバーサル・スタジオ・ジャパン）の1泊2日/2泊3日モデルコース、たこ焼き・串カツ食べ歩き、夜景ホテルから駅チカ格安宿までおすすめの宿泊プランまで徹底網羅。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀グルメ・おすすめホテル",
+    title: "大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀",
     description: "大阪観光の計画を完全サポート！梅田・なんば・道頓堀・USJ（ユニバーサル・スタジオ・ジャパン）の1泊2日/2泊3日モデルコース、たこ焼き・串カツ食べ歩き、夜景ホテルから駅チカ格安宿までおすすめの宿泊プランまで徹底網羅。",
   }
 };
@@ -110,17 +110,24 @@ export default function OsakaHubPage() {
         </div>
 
         <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight text-white">「大阪観光 厳選ガイド」<br /> <span className="bg-gradient-to-r from-amber-200 via-rose-200 to-amber-100 bg-clip-text text-transparent"> 道頓堀グルメ・USJ・梅田・なんば＆駅チカ人気ホテル </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
         <p className="text-amber-100/90 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
           食い倒れの街・大阪。「1泊2日モデルコースは？」「USJオフィシャルホテルの選び方は？」「梅田となんば、泊まるならどっち？」を縦掘りし、おすすめの宿泊施設情報で繋ぐ総合ガイド。
         </p>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀グルメ・おすすめホテル"} url={"https://croud-travel.pages.dev/osaka/"} />
+        <ShareButtons title={"大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀"} url={"https://croud-travel.pages.dev/osaka/"} />
       </div>
 
       {/* 梅田・なんば・USJの公式おすすめホテル */}
-      {osakaData.station_hotel && (
+      ,{osakaData.station_hotel && (
         <section className="space-y-6 bg-white border border-rose-950/10 rounded-3xl p-6 md:p-10 shadow-sm">
           <div className="space-y-2 border-b border-rose-950/10 pb-4">
             <span className="text-[10px] font-extrabold text-amber-800 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase tracking-wider">
@@ -161,9 +168,9 @@ export default function OsakaHubPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀グルメ・おすすめホテル：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀グルメ・おすすめホテル」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -382,7 +389,17 @@ export default function OsakaHubPage() {
       )}
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀グルメ・おすすめホテル"} url={"https://croud-travel.pages.dev/osaka/"} />
+        <ShareButtons title={"大阪観光 完全計画ガイド 2026：1泊2日・2泊3日モデルコース＆梅田・なんば・USJ・道頓堀"} url={"https://croud-travel.pages.dev/osaka/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="osaka" />
 </div>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ＆冬の讃岐でんぶく会席の宿5選',
+  title: '【冬の小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ',
   description: '11月下旬から12月にかけて瀬戸内海の小豆島は、温暖で穏やかな気候の中、日本三大渓谷美「寒霞渓」の紅葉から初冬の岩肌へと移ろうダイナミックな景観と。',
   keywords: '小豆島 温泉 宿泊, 小豆島 11月 12月, 小豆島国際ホテル, ベイリゾートホテル小豆島, 島宿真里, 海音真里, 国民宿舎小豆島, 寒霞渓 冬, エンジェルロード 夕日, 小豆島オリーブ牛 宿, 讃岐でんぶく フグ',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ＆冬の讃岐でんぶく会席の宿5選',
+    title: '【冬の小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ',
     description: '11月下旬から12月にかけて瀬戸内海の小豆島は、温暖で穏やかな気候の中、日本三大渓谷美「寒霞渓」の紅葉から初冬の岩肌へと移ろうダイナミックな景観と。',
     url: 'https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,8 +68,8 @@ export default function ShodoshimaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/"
         },
-        "headline": "【11・12月小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ＆冬の讃岐でんぶく会席の宿5選",
-        "description": "11月下旬から12月にかけて瀬戸内海の小豆島は、温暖で穏やかな気候の中、日本三大渓谷美「寒霞渓」の紅葉から初冬の岩肌へと移ろうダイナミックな景観と、オリーブの収穫・搾りたて初摘みオリーブオイルの豊かな香りに包まれます。干潮時に海の中から現れる神秘の砂の道「エンジェルロード」の冬の澄んだ夕景、瀬戸内海を行き交う船を眺めながら癒やされる絶景温泉露天風呂、オリーブの搾り果実で育った最高級黒毛和牛「小豆島オリーブ牛」、冬の瀬戸内海の隠れた極上フグ「讃岐でんぶく」、島仕込み手延べそうめんや木桶仕込み醤油会席を味わう至高のアイランド名宿5選を徹底解説。",
+        "headline": "【冬の小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ",
+        "description": "11月下旬から12月にかけて瀬戸内海の小豆島は、温暖で穏やかな気候の中、日本三大渓谷美「寒霞渓」の紅葉から初冬の岩肌へと移ろうダイナミックな景観と、オリーブの収穫・搾りたて初摘みオリーブオイルの豊かな香りに包まれます。干潮時に海の中から現れる神秘の砂の道「エンジェルロード」の冬の澄んだ夕景、瀬戸内海を行き交う船を眺めながら癒やされる絶景温泉露天風呂、オリーブの搾り果実で育った極上黒毛和牛「小豆島オリーブ牛」、冬の瀬戸内海の隠れた極上フグ「讃岐でんぶく」、島仕込み手延べそうめんや木桶仕込み醤油会席を味わう至高のアイランド名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/17990/17990.jpg",
         "datePublished": "2026-10-25T04:00:00+09:00",
         "dateModified": "2026-10-25T04:00:00+09:00",
@@ -110,54 +110,7 @@ export default function ShodoshimaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "小豆島の11月・12月の気候や気温は？冬でも寒くないですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小豆島を含む瀬戸内海地域は「瀬戸内海式気候」に属し、年間を通じて降水量が少なく温暖で晴天率が高いのが特徴です。11月の最高気温は15〜18℃、最低気温は8〜11℃と日中は秋の爽やかさが残ります。12月に入ると最高気温は11〜13℃、朝晩は3〜6℃前後まで冷え込みますが、雪が積もることは山間部の寒霞渓山頂を除いて平地ではほとんどありません。日中は厚手のコートやセーターで快適に観光できますが、朝晩の海風や寒霞渓山頂は冷え込むため、マフラーや手袋をご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の「寒霞渓（かんかけい）」の見どころと紅葉の時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "寒霞渓は日本三大渓谷美のひとつに数えられ、1300万年前の火山活動によってできた奇岩怪石がそびえる名勝です。紅葉の見頃は例年11月上旬から下旬にかけて山頂から山麓へと移り変わります。11月下旬から12月上旬にかけては、残る紅葉と冬の露出したダイナミックな岩肌が美しいグラデーションを描きます。寒霞渓ロープウェイから見下ろす渓谷美と、山頂展望台から望む瀬戸内海の多島美パノラマは初冬の必見スポットです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月が旬の「小豆島オリーブ」と初摘みオリーブオイルについて教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小豆島では毎年10月から11月下旬にかけてオリーブの実の収穫が行われます。11月中旬から12月にかけては、その年に収穫された新鮮な果実から搾油されたばかりの「初摘みエキストラバージンオリーブオイル（新油）」が解禁される特別なシーズンです。フレッシュな青リンゴや若草のような爽やかな香りとスパイシーな辛味が特徴で、島内の宿では搾りたてのオイルを地魚の刺身や小豆島オリーブ牛にかけて味わう贅沢な料理が楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の小豆島名物「讃岐でんぶく（フグ）」とはどんな魚ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「讃岐でんぶく」とは、瀬戸内海で漁獲される「ナシフグ」の香川県ブランド名です。全国でも香川県と岡山県の有資格者のみが処理・提供を許されている希少なフグで、トラフグに匹敵する上品な甘みと適度な歯ごたえを持っています。初冬から冬にかけて旨味が最も凝縮され、薄造り（てっさ）、唐揚げ、鍋（てっちり）などで手頃かつ贅沢に堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "小豆島へのアクセス方法とフェリーの注意点は？車で行くべきですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小豆島へは香川県（高松港）、岡山県（新岡山港・宇野港・日生港）、兵庫県（姫路港・神戸港）から多数のフェリー・高速艇が運航しています。観光スポットが島内各地に点在しているため、自家用車をフェリーに載せて渡るか、島内の港（土庄港など）でレンタカーを借りるのが最も効率的です。11月・12月の週末や連休はフェリーの車両積載が混み合うことがあるため、事前予約をおすすめします。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function ShodoshimaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月小豆島温泉】<br className="hidden sm:inline" />
             初冬の寒霞渓奇岩絶景とエンジェルロード夕日・オリーブ牛＆でんぶくの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
-            穏やかな瀬戸内海に抱かれたオリーブ香る島。潮の満ち引きが現す神秘の砂の道、寒霞渓のダイナミックな渓谷美、初摘みオリーブオイルと最高級小豆島オリーブ牛を堪能する大人のアイランドステイ。
+            穏やかな瀬戸内海に抱かれたオリーブ香る島。潮の満ち引きが現す神秘の砂の道、寒霞渓のダイナミックな渓谷美、初摘みオリーブオイルと極上小豆島オリーブ牛を堪能する大人のアイランドステイ。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ＆冬の讃岐でんぶく会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/"} />
+        <ShareButtons title={"【冬の小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ"} url={"https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -620,7 +580,17 @@ export default function ShodoshimaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ＆冬の讃岐でんぶく会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/"} />
+        <ShareButtons title={"【冬の小豆島温泉の初冬寒霞渓奇岩絶景とエンジェルロード夕日】海一望露天風呂・小豆島オリーブ牛ステーキ"} url={"https://croud-travel.pages.dev/winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagawa-shodoshima-onsen-kankakei-olive-beef-stay" />
 </div>

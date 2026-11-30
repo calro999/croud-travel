@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋＆特選平戸和牛会席を堪能する城下町名宿5選',
-  description: '11月から12月にかけて、長崎県北西端に浮かぶ歴史と異国情緒の島・平戸温泉郷の魅力とおすすめ宿泊施設を詳しくご紹介します。',
+  title: '【冬の長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋',
+  description: '11月から12月にかけて、長崎県北西端に浮かぶ歴史と異国情緒の島・平戸温泉郷の魅力とおすすめ宿泊施設を詳しくご紹介します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '平戸温泉 宿泊, 旗松亭, 平戸海上ホテル, サムソンホテル, ホテル彩陽, ホテル蘭風, 天然クエ鍋, 寒ヒラメ 11月 12月, 平戸和牛, 平戸城',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋＆特選平戸和牛会席を堪能する城下町名宿5選',
-    description: '11月から12月にかけて、長崎県北西端に浮かぶ歴史と異国情緒の島・平戸温泉郷の魅力とおすすめ宿泊施設を詳しくご紹介します。',
+    title: '【冬の長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋',
+    description: '11月から12月にかけて、長崎県北西端に浮かぶ歴史と異国情緒の島・平戸温泉郷の魅力とおすすめ宿泊施設を詳しくご紹介します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -168,7 +168,7 @@ export default function WinterNagasakiHiradoPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋＆特選平戸和牛会席を堪能する城下町名宿5選",
+        'headline': "【冬の長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋",
         'description': "11月から12月にかけて、長崎県北西端に浮かぶ歴史と異国情緒の島・平戸温泉郷は、日本屈指の激流「平戸瀬戸」で身が引き締まった冬の味覚の王様「天然クエ（アラ）」と「寒ヒラメ」が最盛期を迎えます。日本初の西洋貿易港として栄えたオランダ商館跡やカトリック教会、青い海を見下ろす平戸城の歴史散策を楽しみ、夜は美肌効果抜群のナトリウム炭酸水素塩泉に浸かりながら満天の星と漁火を眺める至福の時間。とろける脂が絶品の幻の高級魚クエ鍋、透き通るヒラメの姿造り、そして全国のブランド牛のルーツとも称される特選平戸和牛の陶板ステーキを味わう厳選名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay/',
@@ -225,6 +225,13 @@ export default function WinterNagasakiHiradoPage() {
             <span className="block text-teal-300 text-lg sm:text-2xl mt-3 font-normal">
               幻の高級魚クエ鍋＆特選平戸和牛会席を堪能する城下町名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、長崎県北西端の平戸温泉郷は、平戸瀬戸の激流が育む冬の味覚の王様「天然クエ（アラ）」と「寒ヒラメ」が最盛期を迎える最高の旬を迎えます。日本初の西洋貿易港として栄えたオランダ商館跡やカトリック教会、平戸城が織りなす和洋折衷の歴史散策を楽しみ、美肌効果の高い重曹泉の露天風呂から海峡を行き交う船を眺める極上の時間。幻の高級魚クエ鍋、透き通るヒラメのお造り、特選平戸和牛の陶板ステーキを味わう厳選5宿を徹底解説します。
@@ -247,7 +254,7 @@ export default function WinterNagasakiHiradoPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋＆特選平戸和牛会席を堪能する城下町名宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay/"} />
+        <ShareButtons title={"【冬の長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋"} url={"https://croud-travel.pages.dev/winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay/"} />
       </div>
 
       {/* Main Content Area */}
@@ -605,7 +612,17 @@ export default function WinterNagasakiHiradoPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋＆特選平戸和牛会席を堪能する城下町名宿5選"} url={"https://croud-travel.pages.dev/winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay/"} />
+        <ShareButtons title={"【冬の長崎・平戸温泉郷の初冬黒潮絶景と天然クエ＆寒ヒラメ】幻の高級魚クエ鍋"} url={"https://croud-travel.pages.dev/winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagasaki-hirado-onsen-kue-hirame-hirado-beef-stay" />
 </div>

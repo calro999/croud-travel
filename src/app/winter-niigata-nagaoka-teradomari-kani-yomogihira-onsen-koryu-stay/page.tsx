@@ -15,13 +15,13 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡！とろみ美肌湯と越後牛名宿5選",
+  title: "日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡",
   description: "冬の日本海の至宝・本ズワイガニや寒ブリが活気あふれる寺泊「魚のアメ横」と、全国の起業家が詣でる商売繁盛の奇跡「高龍神社」新春初詣！長岡の奥座敷・蓬平温泉の極上とろみ美肌湯と、越後牛・地酒に心満たされる新潟の冬名宿5選。",
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-niigata-nagaoka-teradomari-kani-yomogihira-onsen-koryu-stay/",
   },
   openGraph: {
-    title: "日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡！とろみ美肌湯と越後牛名宿5選",
+    title: "日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡",
     description: "冬の日本海の至宝・本ズワイガニや寒ブリが活気あふれる寺泊「魚のアメ横」と、全国の起業家が詣でる商売繁盛の奇跡「高龍神社」新春初詣！長岡の奥座敷・蓬平温泉の極上とろみ美肌湯と、越後牛・地酒に心満たされる新潟の冬名宿5選。",
     url: "https://croud-travel.pages.dev/winter-niigata-nagaoka-teradomari-kani-yomogihira-onsen-koryu-stay/",
     siteName: "日本全国・旅宿クラウド",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡！とろみ美肌湯と越後牛名宿5選",
+    title: "日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡",
     description: "冬の日本海の至宝・本ズワイガニや寒ブリが活気あふれる寺泊「魚のアメ横」と、全国の起業家が詣でる商売繁盛の奇跡「高龍神社」新春初詣！長岡の奥座敷・蓬平温泉の極上とろみ美肌湯と、越後牛・地酒に心満たされる新潟の冬名宿5選。",
     images: ["https://img.travel.rakuten.co.jp/share/HOTEL/109516/109516.jpg"],
   },
@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社」2026-2027年冬の新潟・寺泊＆長岡！とろみ美肌湯と越後牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>日本海の雄大な荒波を眼前に臨む新潟県長岡市寺泊。国道402号沿いに鮮魚店や海産物問屋がずらりと軒を連ねる「寺泊魚の市場通り（通称・魚のアメ横）」は、冬になると一年で最も熱気にあふれる黄金期を迎えます。11月上旬に解禁された本ズワイガニや紅ズワイガニ、日本海の荒波で揉まれた極上の寒ブリ、甘みたっぷりの南蛮エビが店頭に山積みされ、店先で香ばしく焼かれるイカやホタテの浜焼きの煙が食欲を刺激。そして長岡の山懐に分け入ると、龍神伝説が息づく商売繁盛の奇跡の古社「高龍神社（こうりゅうじんじゃ）」が鎮座。</p>
@@ -166,7 +173,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡！とろみ美肌湯と越後牛名宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-nagaoka-teradomari-kani-yomogihira-onsen-koryu-stay/"} />
+        <ShareButtons title={"日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡"} url={"https://croud-travel.pages.dev/winter-niigata-nagaoka-teradomari-kani-yomogihira-onsen-koryu-stay/"} />
       </div>
 
         {/* なぜこの冬訪れるべきか */}
@@ -718,7 +725,7 @@ export default function FeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡！とろみ美肌湯と越後牛名宿5選"} url={"https://croud-travel.pages.dev/winter-niigata-nagaoka-teradomari-kani-yomogihira-onsen-koryu-stay/"} />
+        <ShareButtons title={"日本海魚のアメ横・寺泊冬のカニ市場と商売繁盛高龍神社：2026-2027年冬の新潟・寺泊＆長岡"} url={"https://croud-travel.pages.dev/winter-niigata-nagaoka-teradomari-kani-yomogihira-onsen-koryu-stay/"} />
       </div>
       </main>
     </>

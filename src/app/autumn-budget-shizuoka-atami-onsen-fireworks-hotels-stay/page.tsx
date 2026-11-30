@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/",
   },
 
-  title: '秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」',
+  title: '秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選',
   description: '秋の澄んだ夜空を彩る「熱海海上花火大会」と熱海梅園の日本一遅い紅葉！東京から新幹線40分で気軽に行ける熱海温泉。オーシャンビュー展望風呂や源泉かけ流し温泉付きで1泊4,000円〜6,000円台で泊まれる格安名宿5選。ホテルリゾーピア、レクトーレ熱海小嵐を徹底比較！',
   keywords: '熱海温泉 格安 宿, 熱海 花火大会 宿泊 安い, 熱海 オーシャンビュー ホテル, 熱海梅園 紅葉, ホテルリゾーピア熱海, レクトーレ熱海小嵐',
   openGraph: {
-    title: '秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」',
+    title: '秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選',
     description: '秋の熱海海上花火大会と相模湾絶景！1泊4,000円台〜泊まれる熱海温泉のコスパ最強おすすめ宿5選。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/',
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 export default function AtamiBudgetAutumnPage() {
   return (
     <article className="min-h-screen bg-stone-50 text-stone-800 pb-20 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」\",\"description\":\"秋の澄んだ夜空を彩る「熱海海上花火大会」と熱海梅園の日本一遅い紅葉！東京から新幹線40分で気軽に行ける熱海温泉。オーシャンビュー展望風呂や源泉かけ流し温泉付きで1泊4,000円〜6,000円台で泊まれる格安名宿5選。ホテルリゾーピア、レクトーレ熱海小嵐を徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」\",\"numberOfItems\":7,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"熱海温泉ホテル　夢いろは\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"熱海温泉　ウオミサキホテル（伊東園ホテルズ）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"熱海温泉　ホテル　サンミ倶楽部\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"横浜みなとみらい21\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"鎌倉大仏（高徳院）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"箱根 芦ノ湖・大涌谷\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"江の島\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選\",\"description\":\"秋の澄んだ夜空を彩る「熱海海上花火大会」と熱海梅園の日本一遅い紅葉！東京から新幹線40分で気軽に行ける熱海温泉。オーシャンビュー展望風呂や源泉かけ流し温泉付きで1泊4,000円〜6,000円台で泊まれる格安名宿5選。ホテルリゾーピア、レクトーレ熱海小嵐を徹底比較！\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\",\"datePublished\":\"2026-10-18T12:00:00+09:00\",\"dateModified\":\"2026-10-19T07:00:00+09:00\",\"author\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド 編集部\",\"url\":\"https://croud-travel.pages.dev/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"日本全国・旅宿クラウド\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://croud-travel.pages.dev/icon.png\"}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://croud-travel.pages.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"特集一覧\",\"item\":\"https://croud-travel.pages.dev/features/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選\",\"item\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"name\":\"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選\",\"numberOfItems\":7,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"熱海温泉ホテル　夢いろは\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"熱海温泉　ウオミサキホテル（伊東園ホテルズ）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"熱海温泉　ホテル　サンミ倶楽部\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"横浜みなとみらい21\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"鎌倉大仏（高徳院）\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"箱根 芦ノ湖・大涌谷\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"江の島\",\"url\":\"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/\"}]}" }} />
       <div className="relative h-[480px] w-full overflow-hidden bg-stone-900">
         <Image
           src="https://img.travel.rakuten.co.jp/share/HOTEL/50212/50212.jpg"
@@ -42,6 +42,13 @@ export default function AtamiBudgetAutumnPage() {
             <span className="px-3 py-1 bg-stone-800 text-amber-300 text-xs font-medium rounded-full border border-amber-400/30">1泊目安: 4,000円台〜6,000円台</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-4 drop-shadow-md">「秋の熱海温泉×格安」海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-200 text-sm md:text-base max-w-3xl">
             三方を山に囲まれたすり鉢状の熱海湾に響き渡る大迫力の秋の海上花火大会。温暖な気候のなか、サンビーチ沿いの夜景散策と豊富な自家源泉を財布に優しい低料金で満喫できる穴場宿をご案内します。
           </p>
@@ -65,7 +72,7 @@ export default function AtamiBudgetAutumnPage() {
           </p>
         </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/"} />
+        <ShareButtons title={"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選"} url={"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/"} />
       </div>
 
         
@@ -319,9 +326,9 @@ export default function AtamiBudgetAutumnPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -440,10 +447,20 @@ export default function AtamiBudgetAutumnPage() {
             </div>
           </div></section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選「2026最新」"} url={"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/"} />
+        <ShareButtons title={"秋の熱海温泉×格安：海上花火大会と相模湾絶景！1泊4,000円台〜のコスパ最強おすすめ温泉宿5選"} url={"https://croud-travel.pages.dev/autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay/"} />
       </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <HubRelatedPosts currentSlug="autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay" />
+          
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="autumn-budget-shizuoka-atami-onsen-fireworks-hotels-stay" />
         </div>
 
       </article>

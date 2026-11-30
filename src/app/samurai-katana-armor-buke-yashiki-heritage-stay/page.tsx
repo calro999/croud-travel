@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「東山温泉 元湯有馬屋」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「東山温泉 元湯有馬屋」へは、JR磐越西線会津若松駅よりバスで20分／磐越自動車道会津若松ICより車で15分。最寄りの会津若松駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「東山温泉 元湯有馬屋」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「東山温泉 元湯有馬屋」は『囲炉裏でのお食事と源泉掛け流しの宿』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「東山温泉 元湯有馬屋」と「秋田天然温泉ルートイングランティア秋田ＳＰＡ ＲＥＳＯＲＴ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「東山温泉 元湯有馬屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「東山温泉 元湯有馬屋」へは、JR磐越西線会津若松駅よりバスで20分／磐越自動車道会津若松ICより車で15分。最寄りの会津若松駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「東山温泉 元湯有馬屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「東山温泉 元湯有馬屋」は『囲炉裏でのお食事と源泉掛け流しの宿』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「東山温泉 元湯有馬屋」と「秋田天然温泉ルートイングランティア秋田ＳＰＡ ＲＥＳＯＲＴ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             武家屋敷・サムライ体験特化
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">武家屋敷＆サムライ・甲冑・刀剣体験宿厳選ガイド「会津・角館・知覧歴史旅」</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl">
             重厚な長屋門、美しく手入れされた枯山水庭園、刀傷の残る柱。会津藩士の義の心、角館の枝垂れ桜と黒板塀、そして薩摩武士の美意識が息づく知覧。当時の武家屋敷そのものや蔵をリノベーションした歴史的建造物の宿に泊まり、本物の甲冑着付けや居合切り体験、武家伝統の会席料理を味わう、侍の美学に浸るヘリテージステイへご案内します。
           </p>
@@ -88,7 +95,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: aizu_samurai_buke_stay */}
+        ,{/* セクション: aizu_samurai_buke_stay */}
         <section className="mb-16 bg-white rounded-2xl shadow-sm border border-stone-200/80 p-6 md:p-8">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3 py-1 bg-amber-100 text-amber-900 rounded-full text-xs font-bold tracking-wider">
@@ -474,6 +481,16 @@ export default function Page() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"武家屋敷＆サムライ・甲冑・刀剣体験宿厳選ガイド「会津・角館・知覧歴史旅」"} url={"https://croud-travel.pages.dev/samurai-katana-armor-buke-yashiki-heritage-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="samurai-katana-armor-buke-yashiki-heritage-stay" />
 </div>

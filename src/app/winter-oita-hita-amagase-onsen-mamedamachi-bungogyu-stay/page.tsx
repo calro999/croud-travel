@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛・初冬鮎うるかを味わう名宿5選',
+  title: '【冬の日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛',
   description: '11月中旬から12月の初冬を迎えた大分県日田市は、阿蘇や九重連山を源流とする清流・三隈川（みくまがわ）から立ちのぼる幻想的な朝霧「川霧」に包まれ。',
   keywords: '日田温泉 宿泊, 天瀬温泉 旅館, 豆田町 小江戸, おおいた豊後牛, 三隈川 川霧, 山荘天水 亀山亭 うめひびき, 天領 日田観光, 玖珠川 露天風呂, 11月 12月 大分旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-oita-hita-amagase-onsen-mamedamachi-bungogyu-stay/"
   },
   openGraph: {
-    title: '【11・12月日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛・初冬鮎うるかを味わう名宿5選',
+    title: '【冬の日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛',
     description: '11月中旬から12月の初冬を迎えた大分県日田市は、阿蘇や九重連山を源流とする清流・三隈川（みくまがわ）から立ちのぼる幻想的な朝霧「川霧」に包まれ。',
     url: 'https://croud-travel.pages.dev/winter-oita-hita-amagase-onsen-mamedamachi-bungogyu-stay/',
     siteName: '旅宿クラウド',
@@ -53,7 +53,7 @@ export default function OitaHitaAmagaseWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛・初冬鮎うるかを味わう名宿5選",
+        "headline": "【冬の日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛",
         "description": "11月中旬から12月の初冬を迎えた大分県日田市は、阿蘇や九重連山を源流とする清流・三隈川（みくまがわ）から立ちのぼる幻想的な朝霧「川霧」に包まれ、水郷情緒が最もロマンチックに高まる季節を迎えます。江戸幕府の西国筋郡代が置かれた天領として繁栄した豆田町（まめだまち）には、白壁土蔵や格子窓の商家が連なり、まるで江戸時代にタイムスリップしたかのような風情が漂います。日田温泉の屋形船が浮かぶ川沿いの温泉街から、少し足を伸ばせば玖珠川（くすがわ）の渓流沿いに野趣あふれる露天風呂が点在する「天瀬温泉（あまがせおんせん）」、さらには響渓谷の断崖絶景を見下ろす「奥日田温泉」まで、多彩な名湯が旅人を迎えます。初冬の食卓を飾るのは、美しい霜降りと芳醇な脂の甘みが際立つ「おおいた豊後牛（おおいた和牛）」のすき焼きやステーキ、卵を抱いた冬の子持ち鮎の甘露煮や珍味「鮎うるか」、地鶏鍋、そして地元で愛されるパリッと香ばしい「日田やきそば」。水と緑と歴史が織りなす初冬の豊後路を満喫する厳選宿5選を詳しく紹介します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -187,48 +187,7 @@ export default function OitaHitaAmagaseWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "水郷日田の初冬に見られる「川霧（朝霧）」の発生時期とおすすめ観賞スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日田盆地は山々に囲まれた地形のため、晩秋の11月から初冬の12月にかけて、夜間の放射冷却によって冷え込んだ大気が三隈川の水温との温度差によって水面から湯煙のように立ちのぼる「川霧（かわぎり）」が頻繁に発生します。発生しやすい時間帯は早朝の日の出前後から午前8時頃まで。おすすめ観賞スポットは、三隈川沿いの旅館最上階にある展望大浴場や客室、沈下橋周辺、そして少し高台にある「亀山公園（きざんこうえん）」です。朝日に照らされて霧が黄金色に輝く光景は幻想的です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "江戸の天領「豆田町（まめだまち）」の見どころと所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "豆田町は江戸時代に幕府直轄地「天領」として日田商人たちが栄華を極めた歴史ある商家町で、国の重要伝統的建造物群保存地区に選定されています。国の重要文化財「草野本家」をはじめ、伝統的な下駄作りを受け継ぐ履物店、江戸時代創業の醤油・味噌蔵「原次郎左衛門」、酒蔵「クンチョウ酒造」などが軒を連ねます。古い白壁土蔵の町並みを歩き、日田下駄や羊羹、醤油の買い物を楽しむなら、所要時間は約1.5〜2時間程度が目安です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "天瀬温泉（あまがせおんせん）の特徴と、名物の共同露天風呂とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天瀬温泉は開湯1300年以上の歴史を誇り、別府・由布院と並ぶ「豊後三大温泉」の一つです。玖珠川の川沿いや河原に、川のせせらぎを間近に感じる開放的な共同露天風呂（「神田湯（じんでんゆ）」「益次郎温泉」「薬師湯」など・入浴料100円）が点在しているのが最大の特徴です。豊富な湯量と硫黄の香る良質な単純温泉は、入浴後すぐに肌がすべすべになる美肌の湯として古くから湯治客に親しまれています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の日田・天瀬の気候と気温、服装の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "日田市は典型的な盆地気候のため、初冬の寒暖差が非常に大きいのが特徴です。11月の日中は15〜18℃前後と穏やかですが、朝晩は5℃以下まで冷え込みます。12月に入ると最高気温は10℃前後、朝晩は氷点近くまで下がります。特に早朝の川霧散策や夜の温泉街歩きには、厚手のダウンジャケットやコート、マフラー、手袋などのしっかりとした防寒着が必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "福岡（博多）・大分空港・熊本方面からのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "福岡・博多駅からは、JR久大本線の特急「ゆふいんの森」または特急「ゆふ」で日田駅まで直通約1時間15分、天ヶ瀬駅まで約1時間30分。高速バス「ひた号」（西鉄天神・博多駅〜日田）も約1時間40分で頻発しています。車の場合は、大分自動車道「日田IC」または「天瀬高塚IC」を利用。福岡ICから日田ICまでは高速道路で約1時間と、九州各都市からのアクセスが非常に良好です。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "この宿の初冬ステイおすすめポイント\n                    \n                      {hotel.highlights.map((hl, hlIdx) => (\n                        \n                          \n                          {hl}\n                        \n                      ))}\n                    \n                  \n\n                  {/* CTA & Access */}\n                  \n                    \n                      \n                      {hotel.access}\n                    \n                    \n                      楽天トラベルで空室・プランを見る\n                      \n                    \n                  \n\n                \n              \n            ))}\n          \n        \n\n        {/* Local Gourmet Section */}\n        \n          \n            \n            初冬の日田・天瀬美食手帖\n          \n          11月・12月の日田で味わい尽くす極上豊後牛・初冬鮎・名水地鶏\n          \n            \n              \n                最高峰「おおいた豊後牛」\n              \n                百年の歴史を誇る大分県産黒毛和牛の最高峰。オレイン酸を豊富に含み、舌の上でとろけるような口溶けと赤身の深い旨味が特徴。すき焼き小鍋や陶板ステーキで熱々のまま味わうのが冬の醍醐味です。\n              \n            \n\n            \n              \n                冬の子持ち鮎甘露煮＆うるか\n              \n                三隈川の清流で育った鮎は日田の象徴。初冬には卵をたっぷり抱えた子持ち鮎を骨までじっくり煮込んだ甘露煮や、鮎の内臓を塩漬けにして熟成させた伝統の珍味「うるか」が地酒の最高の供になります。\n              \n            \n\n            \n              \n                大山特産「熟成梅酒」\n              \n                「梅栗植えてハワイへ行こう」のキャッチフレーズで知られる奥日田・大山町。厳選された鶯宿梅や南高梅をじっくり漬け込み熟成させたプレミアム梅酒は、芳醇な香りと上品な酸味が肉料理の旨味を引き立てます。\n              \n            \n          \n        \n\n        {/* 1 Night 2 Days Itinerary Section */}\n        \n          \n            \n            おすすめ滞在プラン\n          \n          初冬の水郷小江戸と渓流露天風呂を満喫する1泊2日モデルコース\n          \n            \n              \n                1日目：日田駅到着から豆田町天領小江戸散策・三隈川温泉ステイ\n              \n              白壁土蔵の町家と酒蔵を巡り、川沿いの展望露天風呂とおおいた豊後牛を堪能\n              \n                午前中にJR日田駅へ到着。まずは豆田町へ向かい、草野本家や薫長酒造の白壁土蔵が連なる町並みを散策。名物の日田焼きそばでランチを済ませた後、伝統の日田下駄や柚子胡椒のお土産を購入。15時に三隈川沿いまたは天瀬の温泉宿へチェックイン。展望大浴場から三隈川や玖珠川のせせらぎを眺めながら、弱アルカリ性の柔らかな美肌湯を満喫。夕食には美しい霜降りのおおいた豊後牛すき焼き、冬の子持ち鮎甘露煮、大山特産の梅酒に舌鼓を打ちます。\n              \n            \n\n            \n              \n                2日目：幻想的な川霧の朝風呂・天瀬温泉の渓流共同露天巡りへ\n              \n              黄金色に輝く川霧を眺め、桜滝の飛瀑と野趣あふれる川沿い名湯で心身を再生\n              \n                早朝、三隈川の水面から立ち上る幻想的な「川霧」を展望露天風呂から鑑賞。朝食後にチェックアウトし、天瀬温泉方面へ移動。天瀬駅近くの名瀑「桜滝」を訪れ、初冬の澄んだ空気の中で豪快な瀑布を体感。川沿いに佇む風情ある共同露天風呂（神田湯など）を巡り、硫黄が香る掛け流しの湯で足元から温まります。水郷日田の豊かな自然と温かなおもてなしの記憶を胸に帰路へ。\n              \n            \n          \n        \n\n        {/* Local Souvenir & Spot Guide Section */}\n        \n          \n            \n            初冬の日田・天瀬・おみやげ＆天領散策手帖\n          \n          天領の歴史と名水が育んだ初冬の伝統工芸と名物みやげ\n          \n            \n              \n                日田杉の伝統下駄と木工クラフト\n              \n                江戸時代の天領時代から杉の産地として栄えた日田は、日本屈指の「下駄（げた）」の生産地です。豆田町の履物店には、日田杉の美しい木目を生かした素焼き下駄や塗り下駄、モダンな室内用サンダルなどが並びます。足裏に心地よくフィットする温もりある木製品は、旅の記念やお土産に大変喜ばれています。\n              \n            \n\n            \n              \n                創業160年原次郎左衛門の鮎魚醤と柚子胡椒\n              \n                安政6年創業の老舗蔵元「原次郎左衛門（まるはら）」が手がける「鮎魚醤（あゆぎょしょう）」は、新鮮な鮎と塩のみで長期熟成させた世界唯一の調味料。臭みが全くなく、上品で奥深い旨味がひと垂らしで料理を劇的に引き立てます。また、大分特産の青唐辛子と黄柚子で作る風味豊かな柚子胡椒や赤司羊羹も、初冬の温泉土産の定番です。\n              \n            \n          \n        \n\n        {/* Climate & Access Guide */}\n        \n          \n            \n            11月・12月の気候・服装・快適アクセス案内\n          \n          初冬の日田・天瀬旅行のポイントと防寒・移動のコツ\n          \n            \n              \n                盆地特有の朝晩の寒暖差対策\n              \n                日田市は周囲を山に囲まれた盆地のため、日中は穏やかでも朝晩の冷え込みが急速に進みます。11月・12月の早朝に川霧を見学したり豆田町を歩く際は、厚手のダウンコートや裏起毛のパンツ、マフラー、手袋を着用してください。\n              \n            \n\n            \n              \n                福岡・大分からの快適アクセス\n              \n                JR博多駅から特急「ゆふいんの森」や「ゆふ」で日田駅まで直通約1時間15分、天ヶ瀬駅まで約1時間30分。高速バス「ひた号」も頻発しています。車の場合は大分道日田ICまたは天瀬高塚ICから約15分。平野部は積雪の心配が少なく快適にドライブできます。\n              \n            \n          \n        \n\n        {/* FAQ Section */}\n        \n          \n            \n            よくある質問\n          \n          初冬の日田・天瀬温泉旅行 FAQ\n          \n            {faqList.map((faq, fIdx) => (\n              \n                Q.\n                  {faq.q}\n                \n                  {faq.a}\n                \n              \n            ))}\n          \n        \n\n        {/* Internal Link Section */}\n        \n          \n            \n              あわせて読みたい九州・豊後路の冬名湯・美食特集\n            \n              冬の味覚と雪見露天風呂、極上豊後牛を堪能するおすすめ旅ガイド\n            \n          \n\n          \n            \n              大分・九重筋湯\n              筋湯温泉 うたせ湯雪見露天＆極上豊後牛名宿", "acceptedAnswer": {"@type": "Answer", "text": "九重連山の雄大な初冬雪景色と日本一の打たせ湯、豊後牛すき焼きを味わう秘湯旅。"}}]
       }
     ]
   };
@@ -370,6 +329,13 @@ export default function OitaHitaAmagaseWinterPage() {
             11月・12月初冬の水郷名湯＆豊後美食特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             三隈川を包む幻想的な朝霧「川霧」と天領豆田町の白壁土蔵。
             玖珠川渓流露天風呂のせせらぎ、最高峰おおいた豊後牛と初冬鮎料理、大山の芳醇な梅酒に酔いしれる初冬の旅。
@@ -377,7 +343,7 @@ export default function OitaHitaAmagaseWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛・初冬鮎うるかを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-oita-hita-amagase-onsen-mamedamachi-bungogyu-stay/"} />
+        <ShareButtons title={"【冬の日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛"} url={"https://croud-travel.pages.dev/winter-oita-hita-amagase-onsen-mamedamachi-bungogyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -686,7 +652,17 @@ export default function OitaHitaAmagaseWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛・初冬鮎うるかを味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-oita-hita-amagase-onsen-mamedamachi-bungogyu-stay/"} />
+        <ShareButtons title={"【冬の日田温泉＆天瀬温泉】水郷ひたの初冬川霧と天領豆田町の小江戸情緒・玖珠川渓流露天とおおいた豊後牛"} url={"https://croud-travel.pages.dev/winter-oita-hita-amagase-onsen-mamedamachi-bungogyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-oita-hita-amagase-onsen-mamedamachi-bungogyu-stay" />
 </div>

@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣・極上戻り鰹藁焼き塩タタキ＆土佐あかうし厳選名宿5選',
-  description: '黒潮洗う南国土佐の冬景色！11〜1月は澄み渡る青空と群青の太平洋が広がり。',
+  title: '【冬の高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣',
+  description: '黒潮洗う南国土佐の冬景色！11〜1月は澄み渡る青空と群青の太平洋が広がり。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '桂浜 初日の出, 坂本龍馬像 桂浜, 竹林寺 初詣, 高知 鰹のタタキ, 戻り鰹 藁焼き, 土佐あかうし, 城西館, 三翠園, ひろめ市場, 高知 冬 旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-kochi-katsurahama-ryoma-sunrise-chikurinji-hatsumode-tataki-stay/'
   },
   openGraph: {
-    title: '【11・12・1月高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣・極上戻り鰹藁焼き塩タタキ＆土佐あかうし厳選名宿5選',
-    description: '黒潮洗う南国土佐の冬景色！11〜1月は澄み渡る青空と群青の太平洋が広がり。',
+    title: '【冬の高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣',
+    description: '黒潮洗う南国土佐の冬景色！11〜1月は澄み渡る青空と群青の太平洋が広がり。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kochi-katsurahama-ryoma-sunrise-chikurinji-hatsumode-tataki-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function KochiKatsurahamaWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣・極上戻り鰹藁焼き塩タタキ＆土佐あかうし厳選名宿5選",
+    "headline": "【冬の高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣",
     "description": "黒潮洗う南国土佐の冬景色！11〜1月は澄み渡る青空と群青の太平洋が広がり、名勝「桂浜」の弓状の渚からは水平線から昇る感動的な初日の出と威風堂々の坂本龍馬銅像を拝することができます。四国八十八ヶ所第31番札所「五台山 竹林寺」では国名勝庭園の静寂と文殊菩薩への新春初詣・合格学業祈願。冬に脂が乗る戻り鰹の豪快な藁焼き塩タタキや幻の和牛「土佐あかうし」のすき焼き・土佐皿鉢料理を堪能し、高知城下の天然温泉や老舗旅館など厳選名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8075/8075.jpg",
     "datePublished": "2026-10-25T06:00:00+09:00",
@@ -87,53 +87,7 @@ export default function KochiKatsurahamaWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "冬の「桂浜」で初日の出や坂本龍馬像を鑑賞するベストな時間帯と防寒対策は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "桂浜からの初日の出（元旦は概ね午前7時05分〜7時10分頃）は、太平洋の水平線から真っ赤な太陽が昇り、白波が立つ砂浜と竜頭岬の龍王宮が朝日に染まる日本屈指の絶景です。元旦の早朝は駐車場が大変混雑するため、午前5時半〜6時頃までの到着をおすすめします。南国土佐とはいえ、冬の早朝の太平洋岸は強い潮風が吹き付けるため体感温度は氷点下近くまで下がります。防風性の高いダウンジャケットやマフラー、手袋、カイロをしっかりと準備してください。坂本龍馬銅像（高さ約13.5m）は、朝日に照らされる東向きの姿が最も勇壮でフォトジェニックです。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "四国霊場第31番「五台山 竹林寺」の新春初詣の見どころと御利益は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "竹林寺は行基菩薩が唐の五台山に見立てて開創したと伝わる名刹で、「日本三文殊」の一つに数えられる文殊菩薩を御本尊として祀っています。知恵の仏様として学業成就や合格祈願、仕事運向上の御利益が名高く、正月三が日は多くの受験生や家族連れで賑わいます。夢窓国師作と伝わる国名勝庭園は、冬の静寂の中に苔と石組みが凛とした美しさを放ちます。また、白銀の冬空に映える朱塗りの五重塔や、五台山展望台から見渡す高知市街と浦戸湾の冬のパノラマビューも必見です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の高知で味わう「戻り鰹の藁焼きタタキ」と「土佐あかうし」の特徴は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "秋から冬にかけて三陸沖から南下してくる「戻り鰹（もどりガツオ）」は、初鰹に比べて脂の乗りが圧倒的で、マグロのトロにも匹敵する濃厚な旨味を持ちます。強火の藁の炎で一気に皮目を炙ることで、魚の生臭さを消しつつ香ばしい燻煙の風味をまとわせます。ポン酢ではなく粗塩とスライス生ニンニク、ワサビで食べる「塩タタキ」は、脂の甘みを最大限に引き出す本場ならではの醍醐味です。また、年間数百頭しか出荷されない幻の和牛「土佐あかうし（褐毛和種）」は、赤身の芳醇な旨味とキレの良い脂が特徴で、冬のすき焼きやステーキで至福の美味を堪能できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の高知市内観光と「ひろめ市場」を楽しむコツは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "高知城のふもとに位置する「ひろめ市場」は、約60軒の飲食店や鮮魚店が軒を連ねる巨大な屋台村。冬でも熱気にあふれ、昼間から地元客と観光客が相席で乾杯する土佐のおきゃく（宴会）文化を体験できます。「やいろ亭」や「明神丸」の焼き立て藁焼きタタキ、「安兵衛」のパリパリ屋台餃子、青さのりの天ぷらなどを買い集めてテーブルで楽しめます。混雑する夕方17時〜19時を避け、平日の昼下がりや早めの16時台に訪れると席を確保しやすく快適です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "高知城下の「三翠園温泉」の歴史と泉質・効能は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "三翠園の敷地はかつて土佐藩十代藩主・山内豊策が造営した下屋敷の跡地であり、西郷隆盛と山内容堂の会見など幕末史の舞台となった由緒ある地です。1997年に高知市中心部で初めて湧出した自家源泉「三翠園温泉」は、ナトリウム-塩化物温泉（弱アルカリ性高温泉）。塩分が肌の表面に膜を作り、水分の蒸発を防ぐため抜群の保温・保湿効果を発揮します。「温まりの湯」「傷の湯」として親しまれ、冬の冷えた身体を芯からポカポカに温めてくれます。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function KochiKatsurahamaWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-blue-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -291,6 +240,13 @@ export default function KochiKatsurahamaWinterFeaturePage() {
               11月・12月・1月冬の南国土佐探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「高知・桂浜＆五台山竹林寺」<br className="hidden sm:inline" /> 太平洋望む名勝「桂浜」初日の出と坂本龍馬像！<br /> 知恵の文殊「五台山 竹林寺」新春初詣・極上戻り鰹＆名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               黒潮が躍る土佐湾の雄大な地平線。冬の澄んだ大気のもと、桂浜の弓状の渚から拝する感動の初日の出と、未来を見据える坂本龍馬の巨像。四国屈指の名刹「五台山 竹林寺」で授かる文殊菩薩の知恵と新春厄除祈願。皮目はパリッと香ばしく身は濃厚にトロける冬の戻り鰹・藁焼き塩タタキと、幻の和牛「土佐あかうし」。高知城下の天然温泉と伝統の老舗宿を巡る、心熱くなる冬の高知旅をお届けします。
             </p>
@@ -308,7 +264,7 @@ export default function KochiKatsurahamaWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣・極上戻り鰹藁焼き塩タタキ＆土佐あかうし厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-katsurahama-ryoma-sunrise-chikurinji-hatsumode-tataki-stay/"} />
+        <ShareButtons title={"【冬の高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣"} url={"https://croud-travel.pages.dev/winter-kochi-katsurahama-ryoma-sunrise-chikurinji-hatsumode-tataki-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -580,7 +536,7 @@ export default function KochiKatsurahamaWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣・極上戻り鰹藁焼き塩タタキ＆土佐あかうし厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-kochi-katsurahama-ryoma-sunrise-chikurinji-hatsumode-tataki-stay/"} />
+        <ShareButtons title={"【冬の高知】太平洋望む名勝「桂浜」初日の出と坂本龍馬像！知恵の文殊「五台山 竹林寺」新春初詣"} url={"https://croud-travel.pages.dev/winter-kochi-katsurahama-ryoma-sunrise-chikurinji-hatsumode-tataki-stay/"} />
       </div>
       </main>
       </article>

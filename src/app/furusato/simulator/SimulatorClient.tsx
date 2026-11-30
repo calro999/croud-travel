@@ -144,6 +144,13 @@ export default function SimulatorClient() {
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-black font-journal-serif text-emerald-950 leading-tight">
           ふるさと納税 控除上限シミュレーター＆残り枠ぴったり使い切り提案
         </h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-xs md:text-sm text-emerald-950/75 leading-relaxed max-w-3xl">
           年間の控除枠をオーバーしてしまうと実質負担が増え、余らせてしまうと本来受けられるはずの宿泊割引を逃してしまいます。年収と家族構成を入力し、今年使える「残り枠」をぴったり使い切る楽天トラベル宿泊クーポンの組み合わせを確認しましょう。
         </p>

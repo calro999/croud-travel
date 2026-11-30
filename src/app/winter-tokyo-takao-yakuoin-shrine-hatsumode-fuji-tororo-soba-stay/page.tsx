@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば＆極楽湯・八王子厳選名宿5選',
-  description: '都心から電車でわずか約50分の霊峰・高尾山。11〜1月の冬シーズンは澄み切った大気の中。',
+  title: '【冬の東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば',
+  description: '都心から電車でわずか約50分の霊峰・高尾山。11〜1月の冬シーズンは澄み切った大気の中。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '高尾山 初詣, 高尾山薬王院, ダイヤモンド富士 高尾山, とろろそば 高尾山, 京王高尾山温泉 極楽湯, 京王プラザホテル八王子, タカオネ, 八王子 ホテル, 冬 高尾山 登山, 天狗焼',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-tokyo-takao-yakuoin-shrine-hatsumode-fuji-tororo-soba-stay/'
   },
   openGraph: {
-    title: '【11・12・1月東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば＆極楽湯・八王子厳選名宿5選',
-    description: '都心から電車でわずか約50分の霊峰・高尾山。11〜1月の冬シーズンは澄み切った大気の中。',
+    title: '【冬の東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば',
+    description: '都心から電車でわずか約50分の霊峰・高尾山。11〜1月の冬シーズンは澄み切った大気の中。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tokyo-takao-yakuoin-shrine-hatsumode-fuji-tororo-soba-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function TokyoTakaoWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば＆極楽湯・八王子厳選名宿5選",
+    "headline": "【冬の東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば",
     "description": "都心から電車でわずか約50分の霊峰・高尾山。11〜1月の冬シーズンは澄み切った大気の中、山頂から富士山の冠雪美や冬至前後の奇跡「ダイヤモンド富士」を一望できます。開山1200余年の祈祷寺「高尾山薬王院」で迎える厳かな新春大護摩供と天狗信仰初詣。参道で味わう熱々の名物自然薯とろろそばや焼きたて天狗焼、いろり炭火焼の美食。登山後の冷えた身体を癒やす「京王高尾山温泉 極楽湯」と、八王子駅周辺の洗練されたハイクオリティ名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1582/1582.jpg",
     "datePublished": "2026-10-18T00:00:00+09:00",
@@ -120,7 +120,7 @@ export default function TokyoTakaoWinterPage() {
       },
       {
         "@type": "Question",
-        "name": "冬の高尾山で絶対に食べたい名物グルメ「とろろそば」と甘味は？",
+        "name": "冬の高尾山でぜひ食べたい名物グルメ「とろろそば」と甘味は？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "高尾山の名物グルメといえば、自然薯（じねんじょ）や長芋をたっぷり使った「高尾山とろろそば」です。山麓から山頂にかけて20軒近いそば処が軒を連ね、老舗「高橋家」の信州産石臼挽きそばや、「栄茶屋」の自然薯100%とろろなど店ごとに個性豊かな出汁とコシを競い合っています。寒い冬には温かいとろろそばが冷えた身体に染み渡ります。また、ケーブルカー高尾山駅前で販売されている名物「天狗焼」（黒豆あんが入った香ばしい焼き菓子）や、炭火で焼く「三福だんご」も冬の定番人気です。"
@@ -249,7 +249,7 @@ export default function TokyoTakaoWinterPage() {
       a: "高尾山薬王院有喜寺は真言宗智山派の大本山で、成田山新勝寺・川崎大師平間寺と並ぶ関東三大本山の一つです。正月三が日は例年数十万人の初詣参拝客で賑わい、ケーブルカー・リフトは元旦未明から終夜運転が行われます。初詣の混雑ピークは元旦の午前0時〜3時頃、および日中の10時〜15時頃です。混雑を避けるなら早朝7時〜8時台の参拝が狙い目。本堂で厳修される「新春大護摩供」では、天狗の御利益である開運厄除や家内安全の祈祷札を授かることができます。"
     },
     {
-      q: "冬の高尾山で絶対に食べたい名物グルメ「とろろそば」と甘味は？",
+      q: "冬の高尾山でぜひ食べたい名物グルメ「とろろそば」と甘味は？",
       a: "高尾山の名物グルメといえば、自然薯（じねんじょ）や長芋をたっぷり使った「高尾山とろろそば」です。山麓から山頂にかけて20軒近いそば処が軒を連ね、老舗「高橋家」の信州産石臼挽きそばや、「栄茶屋」の自然薯100%とろろなど店ごとに個性豊かな出汁とコシを競い合っています。寒い冬には温かいとろろそばが冷えた身体に染み渡ります。また、ケーブルカー高尾山駅前で販売されている名物「天狗焼」（黒豆あんが入った香ばしい焼き菓子）や、炭火で焼く「三福だんご」も冬の定番人気です。"
     },
     {
@@ -283,6 +283,13 @@ export default function TokyoTakaoWinterPage() {
             <span>関東・東京 多摩・八王子 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！<br className="hidden md:inline" /> 名物自然薯とろろそば＆極楽湯・八王子厳選名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             新宿駅から京王線特急でわずか約47分。標高599mの霊峰・高尾山は、世界一の登山客数を誇りながら、冬になると凛とした静寂と圧倒的な透明度の大気に包まれます。12月下旬の冬至前後に山頂から拝む奇跡の「ダイヤモンド富士」、奈良時代開山の古刹「高尾山薬王院」で炎高く立ち上る新春大護摩供と天狗信仰の初詣。参道に漂う香ばしい出汁と滋養豊かな「自然薯とろろそば」、駅直結の「極楽湯」で味わう至福の天然温泉。八王子駅前の快適なシティホテルから麓の体験型拠点まで、冬の東京の奥座敷を満喫する極上の滞在プランを詳しく紐解きます。
           </p>
@@ -301,7 +308,7 @@ export default function TokyoTakaoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば＆極楽湯・八王子厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-takao-yakuoin-shrine-hatsumode-fuji-tororo-soba-stay/"} />
+        <ShareButtons title={"【冬の東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば"} url={"https://croud-travel.pages.dev/winter-tokyo-takao-yakuoin-shrine-hatsumode-fuji-tororo-soba-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -627,7 +634,17 @@ export default function TokyoTakaoWinterPage() {
           </div>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば＆極楽湯・八王子厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-takao-yakuoin-shrine-hatsumode-fuji-tororo-soba-stay/"} />
+        <ShareButtons title={"【冬の東京】霊峰「高尾山薬王院」新春初詣と冬晴れのダイヤモンド富士！名物自然薯とろろそば"} url={"https://croud-travel.pages.dev/winter-tokyo-takao-yakuoin-shrine-hatsumode-fuji-tororo-soba-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokyo-takao-yakuoin-shrine-hatsumode-fuji-tororo-soba-stay" />
 </div>

@@ -198,7 +198,7 @@ export default function TokyoStationEarlyMorningBreakfastPage() {
     <main className="min-h-screen bg-slate-950 text-slate-100 selection:bg-indigo-500 selection:text-white font-sans pb-24">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「夜行バス到着後のリフレッシュ完全ガイド」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"東京駅 早朝6時・7時オープンの朝食カフェ＆コインロッカー：夜行バス到着後のリフレッシュ厳選ガイドエリアでは、「アパホテル〈銀座京橋南〉（東京駅八重洲南口）２０２６年５月リニューアル」（楽天評価★4.08・クチコミ557件、所在地：東京都中央区京橋3-11-2）をはじめとする宿を拠点にし、最寄り駅（宝町（東京））やアクセス条件（都営地下鉄浅草線宝町駅Ａ1出口から徒歩1分◆東京駅八重洲南口から徒歩12分◆銀座線京橋駅1番出口から徒歩5分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「アパホテル〈日本橋　馬喰横山駅前〉」は1名あたり¥3,847〜）や駐車場条件（無し ※近隣のコインパーキングをご案内しております。）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「夜行バス到着後のリフレッシュ完全ガイド」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 東京駅 早朝6時・7時オープンの朝食カフェ＆コインロッカー：夜行バス到着後のリフレッシュ厳選ガイドでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       {/* ヒーローセクション（ミッドナイトインディゴ調） */}
       <section className="relative overflow-hidden bg-gradient-to-b from-indigo-950/70 via-slate-900 to-slate-950 pt-16 pb-20 border-b border-indigo-500/20">
@@ -208,6 +208,13 @@ export default function TokyoStationEarlyMorningBreakfastPage() {
             <span className="animate-pulse">☕</span> 鍛冶橋駐車場・八重洲口降車後の完全エスコート
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight leading-snug mb-5">「東京駅 早朝6時・7時オープンの朝食カフェ＆コインロッカー」 <span className="block text-indigo-400 mt-2 text-xl sm:text-3xl font-black"> 夜行バス到着後のリフレッシュ厳選ガイド </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
             夜行高速バスで東京駅鍛冶橋駐車場やバスタ新宿へ早朝に到着した旅行者が真っ先に直面する
             「重い荷物をどこに預ける？」「スマホを充電できるカフェは？」「朝風呂でさっぱりしたい」という切実な悩みを全解決。
@@ -425,7 +432,7 @@ export default function TokyoStationEarlyMorningBreakfastPage() {
                           {hotel.address1 && (
                             <span className="text-slate-400">
                               ({hotel.address1}
-                              {hotel.address2 ? ` ${hotel.address2}` : ""})
+                              ,{hotel.address2 ? ` ${hotel.address2}` : ""})
                             </span>
                           )}
                         </div>
@@ -438,7 +445,7 @@ export default function TokyoStationEarlyMorningBreakfastPage() {
                           </p>
                         )}
 
-                        {hotel.access && (
+                        ,{hotel.access && (
                           <p className="text-[11px] text-slate-400">
                             🚌 {hotel.access}
                           </p>
@@ -544,7 +551,7 @@ export default function TokyoStationEarlyMorningBreakfastPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">「上野出張・極上サウナステイ」新幹線直結・徒士の湯・アメ横グルメ！下町情緒と北の玄関口を極める厳選3宿</span>
             </a>
-            <a href="/winter-tokyo-marunouchi-illumination-luxury-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/winter-tokyo-marunouchi-illumination-tokyo-station-hatsumode-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">【11・12月！丸の内シャンパンゴールド夜景】大手町・銀座の煌めきと極上クラブラウンジ宿5選</span>
             </a>
@@ -580,6 +587,16 @@ export default function TokyoStationEarlyMorningBreakfastPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"東京駅 早朝6時・7時オープンの朝食カフェ＆コインロッカー：夜行バス到着後のリフレッシュ厳選ガイド"} url={"https://croud-travel.pages.dev/tokyo-station-early-morning-breakfast-cafe-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="tokyo-station-early-morning-breakfast-cafe-guide" />
 </div>

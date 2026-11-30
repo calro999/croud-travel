@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選',
-  description: '11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。',
+  title: '【冬の草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き',
+  description: '11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '草津温泉 宿泊, 草津温泉 11月 12月, ホテル櫻井, 奈良屋, 望雲, 季の庭, 大阪屋旅館, 湯畑 ライトアップ, 白旗源泉, 万代鉱源泉, 上州牛 すき焼き, 草津 湯もみショー',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選',
-    description: '11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。',
+    title: '【冬の草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き',
+    description: '11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,14 +28,14 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/56137/56137.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選",
+        alt: "【冬の草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き",
       }
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: "草津温泉の冬名湯と湯畑ライトアップの冬旅・名湯美食ガイド！湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選",
-    description: "11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。標高1,200mの澄んだ冷気の中で楽しむ酸性・含硫黄・アルミニウム・硫酸塩・塩化物温泉の圧倒的な温まり効果、天下の名湯「湯畑源泉」「万代鉱源泉」「西の河原源泉」の湯巡り、最高級「上州牛」のすき焼きや陶板ステーキ、群馬の銘酒を堪能する極上名宿5選を徹底解説。",
+    description: "11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。標高1,200mの澄んだ冷気の中で楽しむ酸性・含硫黄・アルミニウム・硫酸塩・塩化物温泉の圧倒的な温まり効果、天下の名湯「湯畑源泉」「万代鉱源泉」「西の河原源泉」の湯巡り、極上「上州牛」のすき焼きや陶板ステーキ、群馬の銘酒を堪能する極上名宿5選を徹底解説。",
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/56137/56137.jpg'],
   }
 };
@@ -59,7 +59,7 @@ const faqList = [
   },
   {
     "q": "冬の草津温泉で味わうべきご当地グルメは何ですか？",
-    "a": "冬の草津で絶対に味わいたいのが、群馬県が世界に誇るブランド黒毛和牛「上州牛」のすき焼きやしゃぶしゃぶです。冷えた体を芯から温めてくれます。また、群馬名物の幅広うどん「お切込み（おきりこみ）」や、地元特産の肉厚な「六合（くに）村の舞茸」、湯畑周辺で蒸したての湯気が立ち上る「温泉まんじゅう」の食べ比べ、草津の地酒「草津節」や「浅間山」の熱燗も冬旅の大きな楽しみです。"
+    "a": "冬の草津でぜひ味わいたいのが、群馬県が世界に誇るブランド黒毛和牛「上州牛」のすき焼きやしゃぶしゃぶです。冷えた体を芯から温めてくれます。また、群馬名物の幅広うどん「お切込み（おきりこみ）」や、地元特産の肉厚な「六合（くに）村の舞茸」、湯畑周辺で蒸したての湯気が立ち上る「温泉まんじゅう」の食べ比べ、草津の地酒「草津節」や「浅間山」の熱燗も冬旅の大きな楽しみです。"
   }
 ];
 
@@ -70,8 +70,8 @@ export default function KusatsuOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay#article",
-        "headline": "【11・12月草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選",
-        "description": "11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。標高1,200mの澄んだ冷気の中で楽しむ酸性・含硫黄・アルミニウム・硫酸塩・塩化物温泉の圧倒的な温まり効果、天下の名湯「湯畑源泉」「万代鉱源泉」「西の河原源泉」の湯巡り、最高級「上州牛」のすき焼きや陶板ステーキ、群馬の銘酒を堪能する極上名宿5選を徹底解説。",
+        "headline": "【冬の草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き",
+        "description": "11月から12月にかけて日本屈指の名湯・草津温泉は湯畑から立ち上る真っ白な湯煙と初冬の幻想的なイルミネーションに包まれます。標高1,200mの澄んだ冷気の中で楽しむ酸性・含硫黄・アルミニウム・硫酸塩・塩化物温泉の圧倒的な温まり効果、天下の名湯「湯畑源泉」「万代鉱源泉」「西の河原源泉」の湯巡り、極上「上州牛」のすき焼きや陶板ステーキ、群馬の銘酒を堪能する極上名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/56137/56137.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function KusatsuOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "草津温泉の11月・12月の気候や寒さはどのくらいですか？雪道運転対策は必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "草津温泉は標高約1,200メートルの高地に位置するため、東京や平野部と比べて気温が約7℃〜10℃低くなります。11月上旬から朝晩の気温は氷点下に達し、11月中旬から下旬にかけて初雪が降ることが珍しくありません。12月に入ると最高気温でも3℃前後、夜間や早朝はマイナス5℃以下まで冷え込みます。道路には積雪や凍結（ブラックアイスバーン）が発生するため、11月中旬以降にお車で訪れる場合は必ずスタッドレスタイヤの装着、またはタイヤチェーンの携行が必須です。防寒着はダウンジャケット、手袋、マフラー、滑りにくい冬用ブーツを必ずご用意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の『湯畑ライトアップ』やイルミネーションの見どころと開催時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "草津温泉のシンボルである湯畑では、年間を通じて日没から24時頃までライトアップが行われていますが、特に11月から12月は冬期限定の「湯畑イルミネーション」が開催されます。冬の冷え切った外気によって湯畑から立ち上る湯煙の量が圧倒的に増え、光のグラデーションが白い煙に反射して、まるでファンタジーの世界のような幻想的な光景が広がります。湯畑周辺の湯滝や光泉寺の階段イルミネーション、足湯「湯けむり亭」など、夜の湯畑散策は冬の草津観光最大のハイライトです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "草津温泉には複数の源泉があると聞きましたが、どのような違いがありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "草津温泉には主に6つの主要源泉があり、それぞれ泉質や効能、湯ざわりが異なります。「湯畑源泉」はpH2.08の強酸性で硫黄の香りが強く肌を引き締める代表格。「白旗源泉」は白濁したまろやかな湯ざわりで美肌効果が高い名湯。「万代鉱（ばんだいこう）源泉」はpH1.5〜1.7と草津で最も強い酸性度を誇り、強力な殺菌力と温まり効果を持ちます。「西の河原源泉」は湧出量が豊富で刺激が比較的穏やか。「わたの湯」は真綿のように柔らかく乳白色に濁る希少源泉です。宿によって引いている源泉が異なるため、複数の源泉を巡るのが草津温泉の醍醐味です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "草津名物の『熱乃湯（ねつのゆ）』湯もみと踊りショーの予約や混雑状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "湯畑のすぐ横にある「熱乃湯」で行われる『湯もみと踊りショー』は、草津節に合わせて六尺板で湯をもむ伝統芸能を間近で見学できる大人気アトラクションです。事前予約は受け付けておらず、当日窓口でのチケット購入順となります。特に土日祝日や11月の紅葉ラストシーズン、12月の連休などは開演前から長い行列ができるため、各回（午前9:30/10:00/10:30、午後15:30/16:00/16:30）の30分前には現地に並ぶことをおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の草津温泉で味わうべきご当地グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の草津で絶対に味わいたいのが、群馬県が世界に誇るブランド黒毛和牛「上州牛」のすき焼きやしゃぶしゃぶです。冷えた体を芯から温めてくれます。また、群馬名物の幅広うどん「お切込み（おきりこみ）」や、地元特産の肉厚な「六合（くに）村の舞茸」、湯畑周辺で蒸したての湯気が立ち上る「温泉まんじゅう」の食べ比べ、草津の地酒「草津節」や「浅間山」の熱燗も冬旅の大きな楽しみです。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay#hotels",
         "itemListElement": [
@@ -195,7 +149,7 @@ export default function KusatsuOnsenWinterPage() {
               highlights: [
                 "草津最大級の30m大浴場＆貴重な源泉「わたの湯」を引く広大な庭園大露天風呂",
                 "毎晩ロビーで開催される大迫力の伝統「湯もみショー＆和太鼓演奏」",
-                "最高級上州牛のすき焼き・陶板焼き＆群馬の郷土素材を味わう極上会席"
+                "極上上州牛のすき焼き・陶板焼き＆群馬の郷土素材を味わう極上会席"
               ]
             },
             {
@@ -301,6 +255,13 @@ export default function KusatsuOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月草津温泉の冬名湯と湯畑ライトアップ】<br className="hidden sm:inline" />
             湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             標高1,200メートルの高地に広がる日本屈指の温泉天国。冬の澄んだ冷気に立ち昇る湯煙の柱、幻想的な湯畑イルミネーション、圧倒的な殺菌力と温まりを誇る酸性硫黄泉、とろける上州牛すき焼きを味わう冬の至高旅。
           </p>
@@ -311,7 +272,7 @@ export default function KusatsuOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay/"} />
+        <ShareButtons title={"【冬の草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -647,7 +608,7 @@ export default function KusatsuOnsenWinterPage() {
               <h3 className="font-bold text-slate-900 text-sm flex items-center gap-2"><ShieldCheck className="w-4 h-4 text-rose-700" />
                 <span>冬道ドライブと公共交通機関のポイント</span></h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                関越道「渋川伊香保IC」から国道353号・145号（八ッ場バイパス）・292号を経由して約80分。11月中旬以降は峠道や日陰を中心に路面凍結（ブラックアイスバーン）や積雪が発生するため、スタッドレスタイヤの装着が絶対に不可欠です。雪道運転に不安がある方は、JR吾妻線「長野原草津口駅」からJRバスを利用するか、東京・新宿・バスタ新宿から運行している直通高速バス「上州ゆめぐり号」の利用が安心かつ快適です。
+                関越道「渋川伊香保IC」から国道353号・145号（八ッ場バイパス）・292号を経由して約80分。11月中旬以降は峠道や日陰を中心に路面凍結（ブラックアイスバーン）や積雪が発生するため、スタッドレスタイヤの装着がぜひ不可欠です。雪道運転に不安がある方は、JR吾妻線「長野原草津口駅」からJRバスを利用するか、東京・新宿・バスタ新宿から運行している直通高速バス「上州ゆめぐり号」の利用が安心かつ快適です。
               </p>
             </div>
           </div>
@@ -731,7 +692,17 @@ export default function KusatsuOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き・群馬地酒の宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay/"} />
+        <ShareButtons title={"【冬の草津温泉の冬名湯と湯畑ライトアップ】湯畑の冬幻想イルミ・湯けむり露天と極上上州牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-kusatsu-onsen-yubatake-joshu-beef-stay" />
 </div>

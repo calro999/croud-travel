@@ -195,6 +195,13 @@ export default function FeatureDetailPage() {
             <Sparkles className="w-4 h-4" /> 八ヶ岳完熟いちご×高原展望名湯
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">「甘い香りに満ちる春の高原（完熟いちご狩り＆摘みたて苺パフェと八ヶ岳温泉宿5選）」甘い香りに満ちる春の高原！完熟いちご狩り＆摘みたて苺パフェと八ヶ岳温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed pt-2">
             澄んだ空気と豊富な日照時間が育む、糖度抜群の高原完熟いちご。契約農園でのいちご狩りやパティシエ特製のいちごパフェを堪能し、八ヶ岳や南アルプス連峰の絶景を望む高原温泉で心ほどける春の休日。
           </p>
@@ -208,7 +215,7 @@ export default function FeatureDetailPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」へは、JR小海線・清里駅から車で5分／中央道・長坂ICから25分。最寄りの清里駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」は『自家農園野菜を使ったレストランが人気！牧場、工房、農園など体験も充実のホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」と「八ヶ岳温泉 樅の木荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」へは、JR小海線・清里駅から車で5分／中央道・長坂ICから25分。最寄りの清里駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」は『自家農園野菜を使ったレストランが人気！牧場、工房、農園など体験も充実のホテル。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「八ヶ岳の恵みを味わうレストラン＆ホテル オーベルジュ清里」と「八ヶ岳温泉 樅の木荘」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* 特集の魅力と選び方 */}
         <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-4">
@@ -640,7 +647,7 @@ export default function FeatureDetailPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">苗場ドラゴンドラの紅葉空中散歩と越後湯沢温泉！南魚沼産新米コシヒカリと地酒を味わう秋の新潟旅</span>
             </a>
-            <a href="/niigata-echigo-yuzawa-solo-retreat-snow-country-onsen-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/niigata-echigo-yuzawa-solo-retreat-onsen-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">新潟・越後湯沢温泉ひとり旅・川端康成『雪国』の文学湯治おこもり：新幹線直結・谷川連峰一望の露天風呂・魚沼産コシヒカリ会席！白銀の温泉郷厳選3宿</span>
             </a>
@@ -870,6 +877,16 @@ export default function FeatureDetailPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"甘い香りに満ちる春の高原！完熟いちご狩り＆摘みたて苺パフェと八ヶ岳温泉宿5選"} url={"https://croud-travel.pages.dev/spring-yatsugatake-highland-strawberry-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 甘い香りに満ちる春の高原の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="spring-yatsugatake-highland-strawberry-stay" />
 </div>

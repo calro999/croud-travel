@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯＆加賀丸いも・加能ガニ名宿5選',
-  description: '全国3,000余社の白山神社総本宮「白山比咩神社（しらやまひめじんじゃ）」が最も神聖な空気に包まれる11〜1月の冬旅特集。',
+  title: '【冬の石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯',
+  description: '全国3,000余社の白山神社総本宮「白山比咩神社（しらやまひめじんじゃ）」が最も神聖な空気に包まれる11〜1月の冬旅特集。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '白山比咩神社 初詣, 辰口温泉 冬, 加能ガニ 石川, 加賀丸いも, まつさき 辰口温泉, たがわ龍泉閣, 白山 手取川 雪景色, 北陸 初詣 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ishikawa-hakusan-shirayamahime-hatsumode-tatsunokuchi-onsen-kanougani-stay/"
   },
   openGraph: {
-    title: '【11・12・1月石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯＆加賀丸いも・加能ガニ名宿5選',
-    description: '全国3,000余社の白山神社総本宮「白山比咩神社（しらやまひめじんじゃ）」が最も神聖な空気に包まれる11〜1月の冬旅特集。',
+    title: '【冬の石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯',
+    description: '全国3,000余社の白山神社総本宮「白山比咩神社（しらやまひめじんじゃ）」が最も神聖な空気に包まれる11〜1月の冬旅特集。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ishikawa-hakusan-shirayamahime-hatsumode-tatsunokuchi-onsen-kanougani-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function IshikawaHakusanWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯＆加賀丸いも・加能ガニ名宿5選",
+    "headline": "【冬の石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯",
     "description": "全国3,000余社の白山神社総本宮「白山比咩神社（しらやまひめじんじゃ）」が最も神聖な空気に包まれる11〜1月の冬旅特集。加賀一ノ宮の荘厳な新春初詣、霊峰白山を源流とする手取川の雪景色、1400年の歴史を刻む辰口温泉の柔らかな湯、冬の日本海がもたらす極上の「加能ガニ」や香箱ガニ、粘りとコクが際立つ伝統野菜「加賀丸いも」のとろろ汁。白山麓と能美・加賀エリアを満喫する厳選名宿5選を徹底解説します。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/38847/38847.jpg",
     "datePublished": "2026-10-25T12:00:00+09:00",
@@ -115,7 +115,7 @@ export default function IshikawaHakusanWinterPage() {
         "name": "冬の石川県で旬を迎える「加能ガニ」と「香箱ガニ」の違いは何ですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "「加能ガニ」は石川県内の漁港（橋立港・金石港など）で水揚げされたオスのズワイガニのブランド呼称で、青いタグが目印です。ぎっしり詰まった上品な甘みの脚肉と濃厚な蟹味噌が絶品です。一方「香箱ガニ（こうばこがに）」はメスのズワイガニのことで、プチプチとした外子（卵）と濃厚な内子、小ぶりながら旨味が凝縮した身が特徴です。香箱ガニの漁期は11月上旬〜12月末頃までの約2ヶ月間と非常に短いため、11〜12月に訪れたら絶対に外せない冬の贅沢です。"
+          "text": "「加能ガニ」は石川県内の漁港（橋立港・金石港など）で水揚げされたオスのズワイガニのブランド呼称で、青いタグが目印です。ぎっしり詰まった上品な甘みの脚肉と濃厚な蟹味噌が絶品です。一方「香箱ガニ（こうばこがに）」はメスのズワイガニのことで、プチプチとした外子（卵）と濃厚な内子、小ぶりながら旨味が凝縮した身が特徴です。香箱ガニの漁期は11月上旬〜12月末頃までの約2ヶ月間と非常に短いため、11〜12月に訪れたら見逃せない冬の贅沢です。"
         }
       },
       {
@@ -246,7 +246,7 @@ export default function IshikawaHakusanWinterPage() {
     },
     {
       q: "冬の石川県で旬を迎える「加能ガニ」と「香箱ガニ」の違いは何ですか？",
-      a: "「加能ガニ」は石川県内の漁港（橋立港・金石港など）で水揚げされたオスのズワイガニのブランド呼称で、青いタグが目印です。ぎっしり詰まった上品な甘みの脚肉と濃厚な蟹味噌が絶品です。一方「香箱ガニ（こうばこがに）」はメスのズワイガニのことで、プチプチとした外子（卵）と濃厚な内子、小ぶりながら旨味が凝縮した身が特徴です。香箱ガニの漁期は11月上旬〜12月末頃までの約2ヶ月間と非常に短いため、11〜12月に訪れたら絶対に外せない冬の贅沢です。"
+      a: "「加能ガニ」は石川県内の漁港（橋立港・金石港など）で水揚げされたオスのズワイガニのブランド呼称で、青いタグが目印です。ぎっしり詰まった上品な甘みの脚肉と濃厚な蟹味噌が絶品です。一方「香箱ガニ（こうばこがに）」はメスのズワイガニのことで、プチプチとした外子（卵）と濃厚な内子、小ぶりながら旨味が凝縮した身が特徴です。香箱ガニの漁期は11月上旬〜12月末頃までの約2ヶ月間と非常に短いため、11〜12月に訪れたら見逃せない冬の贅沢です。"
     },
     {
       q: "能美・白山エリアの特産「加賀丸いも」とはどのような食材ですか？",
@@ -283,6 +283,13 @@ export default function IshikawaHakusanWinterPage() {
             <span>北陸・石川 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色<br className="hidden md:inline" /> 開湯1400年・辰口温泉の美肌名湯＆加能ガニ名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             日本三名山の一つ、霊峰白山を仰ぐ石川県白山市と能美市。全国三千余社の総本宮・白山比咩神社が厳粛な雪化粧に包まれる11月から1月、手取川の扇状地には名水と寒風が育む冬の至福が満ち溢れます。開湯1400年の辰口温泉で湯浴みを楽しみ、橋立港直送の「加能ガニ」と伝統野菜「加賀丸いも」に舌鼓を打つ、心洗われる冬の旅をご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function IshikawaHakusanWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯＆加賀丸いも・加能ガニ名宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-hakusan-shirayamahime-hatsumode-tatsunokuchi-onsen-kanougani-stay/"} />
+        <ShareButtons title={"【冬の石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯"} url={"https://croud-travel.pages.dev/winter-ishikawa-hakusan-shirayamahime-hatsumode-tatsunokuchi-onsen-kanougani-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -652,7 +659,17 @@ export default function IshikawaHakusanWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯＆加賀丸いも・加能ガニ名宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-hakusan-shirayamahime-hatsumode-tatsunokuchi-onsen-kanougani-stay/"} />
+        <ShareButtons title={"【冬の石川】加賀一ノ宮「白山比咩神社」新春初詣と手取川雪景色！開湯1400年「辰口温泉」美肌名湯"} url={"https://croud-travel.pages.dev/winter-ishikawa-hakusan-shirayamahime-hatsumode-tatsunokuchi-onsen-kanougani-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ishikawa-hakusan-shirayamahime-hatsumode-tatsunokuchi-onsen-kanougani-stay" />
 </div>

@@ -72,7 +72,7 @@ export default function FeaturePage() {
               reviews: 401,
               price: "¥5,500〜",
               access: "松尾八幡平ICから35分。盛岡駅→いわて銀河鉄道→JR花輪線 安比高原駅下車★JR安比高原駅・安比高原スキー場へ送迎あり",
-              features: ["自家源泉「モルデンの湯」の湯めぐりと最高級「前沢牛」を存分にお楽しみ頂ける温泉リゾート", "八幡平市安比高原605-30", "楽天アワード受賞歴"]
+              features: ["自家源泉「モルデンの湯」の湯めぐりと極上「前沢牛」を存分にお楽しみ頂ける温泉リゾート", "八幡平市安比高原605-30", "楽天アワード受賞歴"]
             },
             {
               name: "ＡＮＡクラウンプラザリゾート安比高原　ｂｙ　ＩＨＧ",
@@ -134,6 +134,13 @@ export default function FeaturePage() {
             <span>安比高原シルキースノー＆白樺温泉</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight drop-shadow-md">【12月オープン！安比高原シルキースノー】東北随一のビッグゲレンデと白樺美肌温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base md:text-xl text-stone-100 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
             12月上旬から東北屈指の極上シルキースノーが楽しめる「安比（あっぴ）高原スキー場」！全21コース・総滑走距離43kmの広大なゲレンデを満喫した後は、白樺林に囲まれた天然温泉大浴場と前沢牛ディナーに寛ぐ極上リゾート。
           </p>
@@ -155,7 +162,7 @@ export default function FeaturePage() {
       <main className="max-w-5xl mx-auto px-4 py-8 md:py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」へは、ＪＲ花輪線・安比高原駅／東北新幹線・盛岡駅より路線バス約60分／東北道・松尾八幡平IC～Ｒ282経由15ＫＭ。最寄りの安比高原駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」は『高原ウエディングと、クラウンプラザリゾートで安比高原の自然を生かした滞在体験を満喫いただけ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」と「ＡＮＡインターコンチネンタル安比高原リゾート ｂｙ ＩＨＧ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」へは、ＪＲ花輪線・安比高原駅／東北新幹線・盛岡駅より路線バス約60分／東北道・松尾八幡平IC～Ｒ282経由15ＫＭ。最寄りの安比高原駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」は『高原ウエディングと、クラウンプラザリゾートで安比高原の自然を生かした滞在体験を満喫いただけます。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ＡＮＡクラウンプラザリゾート安比高原 ｂｙ ＩＨＧ」と「ＡＮＡインターコンチネンタル安比高原リゾート ｂｙ ＩＨＧ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -391,11 +398,11 @@ export default function FeaturePage() {
         </section>
       
         {/* Model Course Section */}
-                {/* Model Course Section */}
-                {/* FAQ Section */}
+                ,{/* Model Course Section */}
+                ,{/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -450,6 +457,16 @@ export default function FeaturePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【12月オープン！安比高原シルキースノー】東北随一のビッグゲレンデと白樺美肌温泉宿5選"} url={"https://croud-travel.pages.dev/winter-iwate-appi-kogen-snow-resort-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-iwate-appi-kogen-snow-resort-stay" />
 </div>

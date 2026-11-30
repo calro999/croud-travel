@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-stay/" },
-  title: '日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ',
+  title: '日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税',
   description: '夜空を埋め尽くす数百〜数千万球の煌めき！栃木足利「あしかがフラワーパーク」光の藤棚とホテルルートイン第２足利、長崎佐世保「ハウステンボス」世界最大1,300万球の光の王国と直営ホテルアムステルダム、北海道札幌「さっぽろホワイトイルミネーション」大通公園の雪景色とホテルルートイン札幌北…',
   keywords: '日本三大イルミネーション・夜景遺産特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
-    title: '日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ',
-    description: '夜空を埋め尽くす数百〜数千万球の煌めき！栃木足利「あしかがフラワーパーク」光の藤棚とホテルルートイン第２足利、長崎佐世保「ハウステンボス」世界最大1,300万球の光の王国と直営ホテルアムステルダム、北海道札幌「さっぽろホワイトイルミネーション」大通公園の雪景色とホテルルートイン札幌北四条。日本三大イルミネーションの幻想ステイを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    title: '日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税',
+    description: '夜空を埋め尽くす数百〜数千万球の煌めき！栃木足利「あしかがフラワーパーク」光の藤棚とホテルルートイン第２足利、長崎佐世保「ハウステンボス」世界最大1,300万球の光の王国と直営ホテルアムステルダム、北海道札幌「さっぽろホワイトイルミネーション」大通公園の雪景色とホテルルートイン札幌北四条。日本三大イ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大イルミネーション・夜景遺産特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大イルミネーション＆光の祭典宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             一般社団法人夜景観光コンベンション・ビューローが認定する冬の風物詩の最高峰「日本三大イルミネーション」――樹齢160年におよぶ大藤を光の芸術として再現した奇蹟の大藤や光のバラ園が500万球超で輝く栃木足利の「あしかがフラワーパーク『光の花の庭』」、1300万球という世界最大の圧倒的スケールを誇り運河や宮殿が黄金にライトアップされる長崎佐世保の「ハウステンボス『光の王国』」、そして日本におけるイルミネーションの発祥として大通公園の銀世界を幻想的なオブジェで彩る北海道の「さっぽろホワイトイルミネーション」。澄み切った冬の夜空に瞬く光の海は、日常を忘れさせる感動を与えてくれます。会場まで好アクセスの直営クラシックホテルや快適ホテルを拠点に、冬の味覚やご当地ディナーに酔いしれる特別な夜を楽天ふるさと納税でお楽しみください。
           </p>
@@ -177,14 +184,14 @@ export default function Page() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-stay/"} />
+        <ShareButtons title={"日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテルルートイン第２足利ー国道50号沿ー」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン第２足利ー国道50号沿ー」へは、◆ＪＲ足利駅→車で10分 ◆東武線足利市駅→車で7分 ◆高速道太田桐生IC→車で10分 ◆高速道佐野藤岡IC→車で25分。最寄りの足利駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテルルートイン第２足利ー国道50号沿ー」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン第２足利ー国道50号沿ー」は『朝食無料・大浴場完備・駐車場無料 あしかがフラワーパークや佐野プレミアムアウトレットへアク。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテルルートイン第２足利ー国道50号沿ー」と「ホテルアムステルダム ハウステンボス」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテルルートイン第２足利ー国道50号沿ー」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン第２足利ー国道50号沿ー」へは、◆ＪＲ足利駅→車で10分 ◆東武線足利市駅→車で7分 ◆高速道太田桐生IC→車で10分 ◆高速道佐野藤岡IC→車で25分。最寄りの足利駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテルルートイン第２足利ー国道50号沿ー」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン第２足利ー国道50号沿ー」は『朝食無料・大浴場完備・駐車場無料 あしかがフラワーパークや佐野プレミアムアウトレットへアクセス抜群。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルルートイン第２足利ー国道50号沿ー」と「ホテルアムステルダム ハウステンボス」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -497,7 +504,7 @@ export default function Page() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">旭川駅前：大雪山層雲峡の紅葉＆名物旭川醤油ラーメン！2,000円台〜泊まれる格安ホテル5選</span>
             </a>
-            <a href="/autumn-budget-hokkaido-kushiro-sunset-robata-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/autumn-budget-hokkaido-kushiro-station-sunset-robata-hotels-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">釧路：世界三大夕陽の幣舞橋と釧路湿原紅葉！天然温泉・3,000円台〜格安ホテル5選</span>
             </a>
@@ -541,11 +548,11 @@ export default function Page() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税厳選ガイドあしかが・ハウステンボス・さっぽろ"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-stay/"} />
+        <ShareButtons title={"日本三大イルミネーション＆光の祭典・ファンタジーリゾートホテル宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-illuminations-stay/"} />
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -598,6 +605,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-illuminations-stay" />
 </div>
   );

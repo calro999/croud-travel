@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA SKY夜景を味わう名宿5選',
+  title: '【冬の東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA',
   description: '11月中旬から1月にかけて、渋谷・表参道・原宿は世界中から注目を集める光と祝祭の街へと進化します。表参道約1kmを黄金色に染め上げるケヤキ並。',
   keywords: '渋谷 ホテル, 表参道 イルミネーション, 明治神宮 初詣, 青の洞窟 渋谷, SHIBUYA SKY 富士山, セルリアンタワー東急ホテル, sequence MIYASHITA PARK, 渋谷エクセルホテル東急, 11月 12月 1月 東京 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay/"
   },
   openGraph: {
-    title: '【11・12・1月東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA SKY夜景を味わう名宿5選',
+    title: '【冬の東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA',
     description: '11月中旬から1月にかけて、渋谷・表参道・原宿は世界中から注目を集める光と祝祭の街へと進化します。表参道約1kmを黄金色に染め上げるケヤキ並。',
     url: 'https://croud-travel.pages.dev/winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay/',
     siteName: '地域の宿探訪',
@@ -168,7 +168,7 @@ export default function TokyoShibuyaOmotesandoWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay/"
         },
-        "headline": "【11・12・1月東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA SKY夜景を味わう名宿5選",
+        "headline": "【冬の東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA",
         "description": "11月中旬から1月にかけて、渋谷・表参道・原宿は世界中から注目を集める光と祝祭の街へと進化します。表参道約1kmを黄金色に染め上げるケヤキ並木イルミネーション、代々木公園へと続く幻想的な「青の洞窟 SHIBUYA」、そして地上229m「SHIBUYA SKY」から冬の澄んだ夜空に広がる富士山夕景と都心360度パノラマ夜景。新春には日本一の参拝者数を誇る明治神宮で厳かな初詣。最新カルチャーと上質なホテルステイが交差する冬の渋谷滞在。楽天APIから最新取得した実力派ホテル5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function TokyoShibuyaOmotesandoWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">渋谷＆表参道・原宿！<br className="hidden sm:inline" /> 明治神宮初詣＆青の洞窟・表参道イルミとSHIBUYA SKY夜景を味わう名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             ケヤキ並木を黄金色に染め上げる表参道イルミネーション、代々木公園へと続く「青の洞窟」、そして地上229m「SHIBUYA SKY」から冬の澄んだ大気越しに望む夕富士と摩天楼の夜景。新年には日本一の参拝者数を誇る明治神宮の凛とした杜で初詣。世界最先端のカルチャーと上質なホテルステイが交差する冬の渋谷・表参道滞在をお届けします。
@@ -260,7 +267,7 @@ export default function TokyoShibuyaOmotesandoWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA SKY夜景を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay/"} />
+        <ShareButtons title={"【冬の東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA"} url={"https://croud-travel.pages.dev/winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -282,7 +289,7 @@ export default function TokyoShibuyaOmotesandoWinterPage() {
               さらに渋谷公園通りから代々木公園ケヤキ並木へと足を伸ばせば、冬の風物詩として定着した「青の洞窟 SHIBUYA」が待っています。一面が澄み渡る深い青の光で染め上げられ、足元に敷かれた反射シートに青の光が鏡のように映り込む光景は、都心にいながら異次元の幻想空間へと迷い込んだかのような圧倒的な没入感をもたらします。
             </p>
             <p>
-              冬の東京観光において絶対に見逃せないのが、地上229mの展望空間「SHIBUYA SKY（渋谷スカイ）」です。冬は年間で最も大気中の水蒸気が少なく視界がクリアになるため、日没時には茜色に染まる富士山の壮大なシルエットをくっきりと捉えることができます。夕闇が深まるにつれ、直下に広がるスクランブル交差点の無数の光の筋から、東京タワー、六本木ヒルズ、新宿副都心へと連なる360度の摩天楼夜景が立ち現れます。
+              冬の東京観光においてぜひ見逃せないのが、地上229mの展望空間「SHIBUYA SKY（渋谷スカイ）」です。冬は年間で最も大気中の水蒸気が少なく視界がクリアになるため、日没時には茜色に染まる富士山の壮大なシルエットをくっきりと捉えることができます。夕闇が深まるにつれ、直下に広がるスクランブル交差点の無数の光の筋から、東京タワー、六本木ヒルズ、新宿副都心へと連なる360度の摩天楼夜景が立ち現れます。
             </p>
             <p>
               そして年が明けると、日本屈指のパワースポット「明治神宮」が初詣の参拝者を迎えます。約70万平方メートルの広大な鎮守の杜に一歩足を踏み入れれば、都会の喧騒は一瞬で消え去り、凛とした冬の朝の冷気と玉砂利を踏みしめる心地よい音が心身を浄化してくれます。最新トレンドの発信地と、百年の杜が紡ぐ日本の祈りの文化。その両方を歩いて巡ることができるのが、このエリアの冬旅の真髄です。
@@ -600,7 +607,17 @@ export default function TokyoShibuyaOmotesandoWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA SKY夜景を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay/"} />
+        <ShareButtons title={"【冬の東京】渋谷＆表参道・原宿！明治神宮初詣＆青の洞窟・表参道ケヤキ並木イルミとSHIBUYA"} url={"https://croud-travel.pages.dev/winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokyo-shibuya-omotesando-meijijingu-hatsumode-illumination-stay" />
 </div>

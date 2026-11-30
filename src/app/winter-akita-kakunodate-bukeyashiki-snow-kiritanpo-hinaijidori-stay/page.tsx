@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ名宿5選',
+  title: '【冬の秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ',
   description: '冬の秋田・角館と田沢湖は、黒板塀が続く武家屋敷通りに純白の粉雪が降り積もり、日本一の深さを誇る田沢湖が神秘的な瑠璃色を湛える極上の雪国世界。',
   keywords: '角館 ホテル, 田沢湖 温泉, 角館武家屋敷 雪景色, 比内地鶏 きりたんぽ鍋, 和のゐ角館, 田沢湖レイクリゾート, 稲庭うどん, 11月 12月 1月 秋田 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-akita-kakunodate-bukeyashiki-snow-kiritanpo-hinaijidori-stay/"
   },
   openGraph: {
-    title: '【11・12・1月秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ名宿5選',
+    title: '【冬の秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ',
     description: '冬の秋田・角館と田沢湖は、黒板塀が続く武家屋敷通りに純白の粉雪が降り積もり、日本一の深さを誇る田沢湖が神秘的な瑠璃色を湛える極上の雪国世界。',
     url: 'https://croud-travel.pages.dev/winter-akita-kakunodate-bukeyashiki-snow-kiritanpo-hinaijidori-stay/',
     type: 'article',
@@ -231,6 +231,13 @@ export default function AkitaKakunodatePage() {
             11月・12月・1月冬の特選旅｜秋田・角館＆田沢湖
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！<br className="hidden sm:inline" /> 本場比内地鶏きりたんぽ鍋と名湯に寛ぐ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             みちのくの歴史が息づく仙北市・角館と田沢湖。11月の晩秋の静寂から1月の本格的な白銀世界まで、黒板塀が続く武家屋敷通りに粉雪が舞い降りる景観は言葉を失う静謐な美しさ。日本一深い瑠璃色の田沢湖、新米あきたこまちと比内地鶏の出汁が染み渡る熱々きりたんぽ鍋、そして乳白色の天然温泉。冬の東北旅の醍醐味が詰まった厳選宿をご紹介します。
           </p>
@@ -242,7 +249,7 @@ export default function AkitaKakunodatePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-kakunodate-bukeyashiki-snow-kiritanpo-hinaijidori-stay/"} />
+        <ShareButtons title={"【冬の秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ"} url={"https://croud-travel.pages.dev/winter-akita-kakunodate-bukeyashiki-snow-kiritanpo-hinaijidori-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -549,14 +556,14 @@ export default function AkitaKakunodatePage() {
               <div className="text-slate-500 text-xs">七湯めぐりと湯治文化・本場きりたんぽ鍋の名宿特集</div>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/" 
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/" 
               className="p-4 rounded-2xl bg-white border border-slate-200 hover:border-sky-400 hover:shadow-xs transition-all group block"
             >
               <div className="font-bold text-slate-900 group-hover:text-sky-700 mb-1">山形・銀山温泉の大正ロマン雪景色</div>
               <div className="text-slate-500 text-xs">ガス灯揺れる白銀の温泉街と尾花沢牛の極上会席</div>
             </Link>
             <Link 
-              href="/winter-aomori-hachinohe-kabushima-ginsaba-senbeijiru-stay/" 
+              href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/" 
               className="p-4 rounded-2xl bg-white border border-slate-200 hover:border-sky-400 hover:shadow-xs transition-all group block"
             >
               <div className="font-bold text-slate-900 group-hover:text-sky-700 mb-1">青森・八戸の銀鯖＆せんべい汁</div>
@@ -585,7 +592,17 @@ export default function AkitaKakunodatePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-kakunodate-bukeyashiki-snow-kiritanpo-hinaijidori-stay/"} />
+        <ShareButtons title={"【冬の秋田】陸奥の小京都・角館武家屋敷の雪景色＆冬の田沢湖！本場比内地鶏きりたんぽ鍋と名湯に寛ぐ"} url={"https://croud-travel.pages.dev/winter-akita-kakunodate-bukeyashiki-snow-kiritanpo-hinaijidori-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-akita-kakunodate-bukeyashiki-snow-kiritanpo-hinaijidori-stay" />
 </div>

@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし＆朝獲れ地魚を味わう三浦名宿5選',
+  title: '【冬の神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし',
   description: '11月から1月、三浦半島最南端の城ヶ島や三浦海岸は、冬の澄み渡る青空の下で相模湾越しに純白の富士山が鮮やかに浮かび上がる絶景の季節を迎えます。',
   keywords: '三浦半島 冬 旅行, 城ヶ島 水仙まつり, 三崎まぐろ 宿, マホロバマインズ三浦, ふふ 城ヶ島 海風のしらべ, 三浦半島の旅宿 三崎宿, 鮪のわらやき屋宿, 城ヶ島 港屋, 馬の背洞門 富士山, 三浦大根, みさきまぐろきっぷ, 11月 12月 1月 神奈川旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kanagawa-miura-misaki-maguro-suisen-fuji-stay/"
   },
   openGraph: {
-    title: '【11・12・1月神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし＆朝獲れ地魚を味わう三浦名宿5選',
+    title: '【冬の神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし',
     description: '11月から1月、三浦半島最南端の城ヶ島や三浦海岸は、冬の澄み渡る青空の下で相模湾越しに純白の富士山が鮮やかに浮かび上がる絶景の季節を迎えます。',
     url: 'https://croud-travel.pages.dev/winter-kanagawa-miura-misaki-maguro-suisen-fuji-stay/',
     siteName: '旅宿クラウド',
@@ -169,7 +169,7 @@ export default function KanagawaMiuraMisakiWinterPage() {
               access: "三崎口駅より路線バスにて約30分(施設まで徒歩約5分）、タクシーにて約20分。三浦縦貫道路 林ICより約35～50分",
               special: "「ふふ」初の海を望むリゾート。広大な海原と空を目の前に、心ほどける滞在。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F198710%2F198710.html",
-              story: "三浦半島の最南端、太平洋と相模湾の荒波が削り出した絶景の孤島・城ヶ島に誕生した最高峰スモールラグジュアリーリゾート「ふふ 城ヶ島 海風のしらべ」。島の大自然と海風に寄り添う静寂なロケーションにあり、すべての客室に自家源泉の天然温泉露天風呂とデイベッドを完備しています。テラスからは、夕暮れ時に相模湾を茜色に染めながらシルエットを浮かび上がらせる富士山の神々しい夕景を独占。食事処では、三崎港のまぐろはもちろん、外房・相模湾の高級地魚や三浦牛など、旬の最高級食材を日本料理の技で仕立てた至高のコースを堪能できます。洗練を極めた空間で大人の冬の休日を過ごすのにふさわしい珠玉の宿です。",
+              story: "三浦半島の最南端、太平洋と相模湾の荒波が削り出した絶景の孤島・城ヶ島に誕生した最高峰スモールラグジュアリーリゾート「ふふ 城ヶ島 海風のしらべ」。島の大自然と海風に寄り添う静寂なロケーションにあり、すべての客室に自家源泉の天然温泉露天風呂とデイベッドを完備しています。テラスからは、夕暮れ時に相模湾を茜色に染めながらシルエットを浮かび上がらせる富士山の神々しい夕景を独占。食事処では、三崎港のまぐろはもちろん、外房・相模湾の高級地魚や三浦牛など、旬の極上食材を日本料理の技で仕立てた至高のコースを堪能できます。洗練を極めた空間で大人の冬の休日を過ごすのにふさわしい珠玉の宿です。",
               roomTip: "温泉露天風呂付プレシャススイート。波音を聴きながら露天風呂に浸かり、冬の澄んだ夜空に輝く満天の星と遠くの灯台の光を眺められます。",
               gourmetTip: "「城ヶ島海の恵み日本料理特選会席」。厳選された天然本まぐろの霜降り造りや炭火焼き、鮑の肝ソース焼きなど、贅を極めた冬の饗宴が楽しめます。",
               highlights: [
@@ -284,6 +284,13 @@ export default function KanagawaMiuraMisakiWinterPage() {
             11月・12月・1月 冬の神奈川・三浦半島＆城ヶ島水仙まつり・極上三崎まぐろ特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月神奈川」冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし＆朝獲れ地魚を味わう三浦名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             冬の澄み渡る蒼穹の下、相模湾越しに純白の富士山が神々しくそびえ立つ三浦半島。城ヶ島公園一面を甘い芳香で包む30万株の「水仙まつり」、雄大な海蝕崖「馬の背洞門」の造形美、そして日本屈指の遠洋漁業基地・三崎港で味わう極上の天然まぐろと旬の三浦大根。冷えた体を温泉で解きほぐし、都心からわずか1時間半で別天地の絶景と美食に出逢える冬の旅へご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function KanagawaMiuraMisakiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし＆朝獲れ地魚を味わう三浦名宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-miura-misaki-maguro-suisen-fuji-stay/"} />
+        <ShareButtons title={"【冬の神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし"} url={"https://croud-travel.pages.dev/winter-kanagawa-miura-misaki-maguro-suisen-fuji-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -675,7 +682,17 @@ export default function KanagawaMiuraMisakiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし＆朝獲れ地魚を味わう三浦名宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-miura-misaki-maguro-suisen-fuji-stay/"} />
+        <ShareButtons title={"【冬の神奈川】冬の三浦半島・城ヶ島30万本の水仙まつりと富士山絶景・名物三崎まぐろ尽くし"} url={"https://croud-travel.pages.dev/winter-kanagawa-miura-misaki-maguro-suisen-fuji-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kanagawa-miura-misaki-maguro-suisen-fuji-stay" />
 </div>

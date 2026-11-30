@@ -133,6 +133,13 @@ export default function FeaturePage() {
             10月下旬〜11月中旬！日本一の渓谷美と信玄隠し湯特集
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【10月下旬〜11月中旬！甲府昇仙峡の紅葉】<br className="hidden sm:inline" />日本一の渓谷美と武田信玄の隠し湯・湯村温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-2xl mx-auto text-sm md:text-base text-stone-200 leading-relaxed">
             国の特別名勝に指定された日本一の渓谷美「御岳昇仙峡」！天を突く奇岩「覚円峰」と名瀑「仙娥滝」を彩る深紅のモミジ。散策後は開湯1200年の武田信玄ゆかりの名湯・甲府湯村温泉へ。
           </p>
@@ -156,32 +163,7 @@ export default function FeaturePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "昇仙峡の紅葉の見頃時期とおすすめ散策コースは？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "昇仙峡の紅葉は例年10月下旬から11月中旬（11月上旬が最盛期）が見頃です。標高差があるため、上流の仙娥滝・覚円峰周辺から下流の長潭橋（ながとろばし）へと約1ヶ月かけて見頃が移り変わります。落差30mの「仙娥滝」から奇岩が連なる「覚円峰・夢の松島」を巡る遊歩道散策（約1時間〜1時間半）が定番です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "甲府湯村温泉（ゆむらおんせん）の特徴と昇仙峡からの距離は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "弘法大師が開湯し、武田信玄公が陣中傷を癒やした「信玄の隠し湯」として知られる名湯です。弱アルカリ性のやわらかな泉質で肌を潤します。昇仙峡の入口まで車で約15〜20分と至近距離にあり、都心からの特急あずさ・かいじが停まる甲府駅からも車で10分とアクセス抜群です。"
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "秋の昇仙峡散策の服装や歩き方の注意点は？",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "渓谷沿いの遊歩道は舗装されていますが、石段や階段、濡れた落ち葉で滑りやすい箇所があるため、スニーカーやトレッキングシューズが必須です。11月の渓谷内は日陰が多く冷え込むため、脱ぎ着しやすいフリースやジャケット、ストールを持参しましょう。"
-                }
-              }
-            ]
+            "mainEntity": [{"@type": "Question", "name": "Q. 昇仙峡の紅葉の見頃時期とおすすめ散策コースは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 昇仙峡の紅葉は例年10月下旬から11月中旬（11月上旬が最盛期）が見頃です。標高差があるため、上流の仙娥滝・覚円峰周辺から下流の長潭橋（ながとろばし）へと約1ヶ月かけて見頃が移り変わります。落差30mの「仙娥滝」から奇岩が連なる「覚円峰・夢の松島」を巡る遊歩道散策（約1時間〜1時間半）が定番です。"}}, {"@type": "Question", "name": "Q. 甲府湯村温泉（ゆむらおんせん）の特徴と昇仙峡からの距離は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 弘法大師が開湯し、武田信玄公が陣中傷を癒やした「信玄の隠し湯」として知られる名湯です。弱アルカリ性のやわらかな泉質で肌を潤します。昇仙峡の入口まで車で約15〜20分と至近距離にあり、都心からの特急あずさ・かいじが停まる甲府駅からも車で10分とアクセス抜群です。"}}, {"@type": "Question", "name": "Q. 秋の昇仙峡散策の服装や歩き方の注意点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 渓谷沿いの遊歩道は舗装されていますが、石段や階段、濡れた落ち葉で滑りやすい箇所があるため、スニーカーやトレッキングシューズが必須です。11月の渓谷内は日陰が多く冷え込むため、脱ぎ着しやすいフリースやジャケット、ストールを持参しましょう。"}}]
           }) }}
         />
         <script
@@ -383,7 +365,17 @@ export default function FeaturePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【10月下旬〜11月中旬！甲府昇仙峡の紅葉】日本一の渓谷美と武田信玄の隠し湯・湯村温泉宿5選"} url={"https://croud-travel.pages.dev/autumn-yamanashi-kofu-shosenkyo-yumura-onsen-hotels-stay/"} />
       </div>
-        <HubRelatedPosts currentSlug="" />
+        
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
+      <HubRelatedPosts currentSlug="" />
       </main>
     </div>
   );

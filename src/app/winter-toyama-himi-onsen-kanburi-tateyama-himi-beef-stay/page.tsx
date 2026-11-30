@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛＆寒ブリづくし会席の宿5選',
+  title: '【冬の富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛',
   description: '11月下旬から12月にかけて富山湾で水揚げのピークを迎える冬の味覚の王様「ひみ寒ぶり」と、海越しに白銀の3,000m級立山連峰を望む富山県・氷見温泉郷。',
   keywords: '氷見温泉 宿泊, 氷見 11月 12月, ひみ寒ぶり宣言, 寒ブリ ブリしゃぶ, 立山連峰 絶景, くつろぎの宿 うみあかり, 永芳閣, 磯はなび, イミグレ, 民宿 叶, 氷見牛, 富山 温泉 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛＆寒ブリづくし会席の宿5選',
+    title: '【冬の富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛',
     description: '11月下旬から12月にかけて富山湾で水揚げのピークを迎える冬の味覚の王様「ひみ寒ぶり」と、海越しに白銀の3,000m級立山連峰を望む富山県・氷見温泉郷。',
     url: 'https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/20589/20589.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛＆寒ブリづくし会席の宿5選",
+        alt: "【冬の富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛",
       }
     ],
   },
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 const faqList = [
   {
     "q": "氷見の『ひみ寒ぶり宣言』とは何ですか？いつからいつまで食べられますか？",
-    "a": "「ひみ寒ぶり宣言」とは、富山湾の定置網で漁獲され、氷見漁港で競りにかけられたブリの中で、脂の乗り・形・重量（概ね6kg以上）などの厳しい品質基準を満たした最高級ブランドブリに対して、氷見魚ブランド対策協議会が出す公式の宣言です。例年11月下旬から12月上旬にかけて宣言が出され、翌年2月頃までが最も脂の乗った旬の時期となります。初冬の荒波（鰤起こしと呼ばれる雷）を経験した寒ブリは、背肉の引き締まったコリコリ感と腹身のとろける脂の甘みが絶品です。"
+    "a": "「ひみ寒ぶり宣言」とは、富山湾の定置網で漁獲され、氷見漁港で競りにかけられたブリの中で、脂の乗り・形・重量（概ね6kg以上）などの厳しい品質基準を満たした極上ブランドブリに対して、氷見魚ブランド対策協議会が出す公式の宣言です。例年11月下旬から12月上旬にかけて宣言が出され、翌年2月頃までが最も脂の乗った旬の時期となります。初冬の荒波（鰤起こしと呼ばれる雷）を経験した寒ブリは、背肉の引き締まったコリコリ感と腹身のとろける脂の甘みが絶品です。"
   },
   {
     "q": "富山湾越しに立山連峰が見える条件やおすすめの時期・時間帯は？",
@@ -70,7 +70,7 @@ export default function HimiOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay#article",
-        "headline": "【11・12月富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛＆寒ブリづくし会席の宿5選",
+        "headline": "【冬の富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛",
         "description": "11月下旬から12月にかけて富山湾で水揚げのピークを迎える冬の味覚の王様「ひみ寒ぶり」と、海越しに白銀の3,000m級立山連峰を望む富山県・氷見温泉郷。冷え込んだ早朝に富山湾から立ち上る幻想的な「気嵐（けあらし）」、太古の化石海水を湛えた美肌と保温の強塩泉露天風呂、脂が乗った極上の寒ブリ刺身・ブリしゃぶ・ブリ大根、希少な黒毛和牛「氷見牛」のステーキを心ゆくまで堪能する名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/20589/20589.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -92,54 +92,8 @@ export default function HimiOnsenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "氷見の『ひみ寒ぶり宣言』とは何ですか？いつからいつまで食べられますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「ひみ寒ぶり宣言」とは、富山湾の定置網で漁獲され、氷見漁港で競りにかけられたブリの中で、脂の乗り・形・重量（概ね6kg以上）などの厳しい品質基準を満たした最高級ブランドブリに対して、氷見魚ブランド対策協議会が出す公式の宣言です。例年11月下旬から12月上旬にかけて宣言が出され、翌年2月頃までが最も脂の乗った旬の時期となります。初冬の荒波（鰤起こしと呼ばれる雷）を経験した寒ブリは、背肉の引き締まったコリコリ感と腹身のとろける脂の甘みが絶品です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "富山湾越しに立山連峰が見える条件やおすすめの時期・時間帯は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "海越しに3,000m級の立山連峰が見える景観は、世界でも極めて珍しい自然の絶景です。最もくっきりと見える確率が高いのは、大気が乾燥して澄み渡る11月から2月にかけての冬季です。特に放射冷却で冷え込んだ、冬晴れの早朝（日の出直後から午前9時頃まで）がベストタイミング。冷たい空気によって海面から水蒸気が立ち上る「気嵐（けあらし）」が発生し、海上に雪化粧した立山連峰が浮かび上がる幻想的な光景に出会えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "氷見温泉郷の泉質や特徴、効能について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "氷見温泉郷の温泉は、主に「ナトリウム・塩化物強塩温泉」です。太古に地中に閉じ込められた海水が地熱で温められて湧き出している「化石海水型温泉」で、塩分濃度が非常に高いのが特徴です。塩分が肌に膜を形成して汗の蒸発を防ぐため、抜群の保温効果を誇り、「熱の湯」「温まりの湯」と呼ばれています。冬の寒風で冷えた体を芯からポカポカに温め、神経痛や筋肉痛、冷え性、乾燥肌の改善に高い効果を発揮します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の富山・氷見旅行での車運転や雪道対策は必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月下旬から12月にかけての氷見エリアは、初雪が降る時期を迎えます。平野部では積雪が少なくても、朝晩の路面凍結や、北陸道・能越道などの高速道路、峠道での降雪が考えられます。お車で訪れる場合は、11月下旬以降は必ずスタッドレスタイヤを装着してください。北陸新幹線を利用される場合は、「新高岡駅」からJR城端線・氷見線、または加越能バスの「わくライナー（特急バス）」を利用して氷見温泉街へスムーズにアクセスできます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "寒ブリ以外に冬の氷見で味わうべきご当地グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の氷見では、寒ブリのほかに「富山湾の宝石」と呼ばれる白えびや、冬に身がぎっしり詰まる紅ズワイガニが名物です。また、緑豊かな氷見の中山間地で清らかな水と澄んだ空気で育てられるブランド黒毛和牛「氷見牛（ひみぎゅう）」は、年間出荷頭数が少なく「幻の和牛」と呼ばれ、霜降りの甘みと芳醇な香りが絶品です。さらに、手延べ製法で作られるモチモチとした強いコシが魅力の「氷見うどん」も必食の郷土グルメです。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay#hotels",
         "itemListElement": [
@@ -208,7 +162,7 @@ export default function HimiOnsenWinterPage() {
               access: "【ＪＲ】氷見線　氷見駅から車で１０分（無料送迎あり）/【車】北陸（東海北陸）自動車道⇒能越自動車道　氷見北ＩＣより５分",
               special: "北陸の富山を代表する、お魚処氷見の旅館。評判の魚料理と絶景の露天。海一望の客室。貸切風呂無料プランも",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F29954%2F29954.html",
-              story: "創業以来、魚屋直営ならではの圧倒的な鮮度と目利きを誇り、氷見の美味を極める温泉旅館「魚巡りの宿 永芳閣（えいほうかく）」。全客室が富山湾に面したオーシャンビュー設計で、初冬の日本海の雄大な景色と潮騒に包まれます。館内の展望大浴場と露天風呂からは、天候に恵まれれば雪化粧した立山連峰の稜線がくっきりと浮かび上がります。毎朝氷見漁港で競り落とされる最高級の寒ブリや紅ズワイガニ、白えびなど、富山湾の「天然の生簀（いけす）」から届く新鮮な魚介を惜しみなく使った会席料理は全国から集まる食通を唸らせています。",
+              story: "創業以来、魚屋直営ならではの圧倒的な鮮度と目利きを誇り、氷見の美味を極める温泉旅館「魚巡りの宿 永芳閣（えいほうかく）」。全客室が富山湾に面したオーシャンビュー設計で、初冬の日本海の雄大な景色と潮騒に包まれます。館内の展望大浴場と露天風呂からは、天候に恵まれれば雪化粧した立山連峰の稜線がくっきりと浮かび上がります。毎朝氷見漁港で競り落とされる極上の寒ブリや紅ズワイガニ、白えびなど、富山湾の「天然の生簀（いけす）」から届く新鮮な魚介を惜しみなく使った会席料理は全国から集まる食通を唸らせています。",
               roomTip: "最上階フロアのプレミアム客室または露天風呂付き和洋室。朝の澄み切った海と雪山をベッドや湯船から一望でき、刻一刻と変化する富山湾の情景に癒やされます。",
               gourmetTip: "名物「寒ブリ会席」と富山湾の味覚三昧。寒ブリのトロ刺身、さっと出汁にくぐらせる贅沢なブリしゃぶ、氷見牛の陶板ステーキや富山名物白えびのかき揚げなど贅を尽くした膳。",
               highlights: [
@@ -301,6 +255,13 @@ export default function HimiOnsenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】<br className="hidden sm:inline" />
             海越しの白銀絶景露天風呂・極上氷見牛＆寒ブリづくし会席の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             富山湾を望む波打ち際で、海上に浮かぶ白銀の立山連峰に息をのむ。身体の芯まで温める強塩泉の名湯、脂が極限まで乗った本場「ひみ寒ぶり」の刺身とブリしゃぶ、幻の氷見牛を味わい尽くす冬の贅沢旅。
           </p>
@@ -311,7 +272,7 @@ export default function HimiOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛＆寒ブリづくし会席の宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay/"} />
+        <ShareButtons title={"【冬の富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛"} url={"https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -697,7 +658,17 @@ export default function HimiOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛＆寒ブリづくし会席の宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay/"} />
+        <ShareButtons title={"【冬の富山氷見温泉郷のひみ寒ぶりと雪化粧立山連峰】海越しの白銀絶景露天風呂・極上氷見牛"} url={"https://croud-travel.pages.dev/winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-toyama-himi-onsen-kanburi-tateyama-himi-beef-stay" />
 </div>

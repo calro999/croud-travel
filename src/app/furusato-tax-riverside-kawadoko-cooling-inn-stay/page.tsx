@@ -66,6 +66,13 @@ export default function FurusatoTaxPage() {
             清流川床料理・避暑せせらぎ特集
           </span>
           <h1 className="text-2xl md:text-5xl font-black text-white leading-tight tracking-tight mb-6">清流川床料理＆避暑せせらぎ名宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-lg text-slate-300 leading-relaxed font-medium">
             足元を流れる清流の冷気と涼風！京都貴船の元祖川床料理、日本最後の清流四万十川の鮎尽くし、新潟岩室温泉の庭園宿を楽天ふるさと納税宿泊クーポンでお得に予約する清涼美食ガイド。
           </p>
@@ -90,7 +97,7 @@ export default function FurusatoTaxPage() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」へは、叡山電車鞍馬線 貴船口駅より徒歩２０分（送迎有り・事前予約不要。最寄りの貴船口駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」は『貴船・川床の元祖 創業天保年間 貴船神社門前に佇み、洛北の四季を盛り込んだ川魚生簀料理が自。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」と「料理旅館 ひろ文」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」へは、叡山電車鞍馬線 貴船口駅より徒歩２０分（送迎有り・事前予約不要。最寄りの貴船口駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」は『貴船・川床の元祖 創業天保年間 貴船神社門前に佇み、洛北の四季を盛り込んだ川魚生簀料理が自慢。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都“元祖川床”発祥の老舗料理旅館 貴船ふじや」と「料理旅館 ひろ文」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* リード文ブロック */}
         <section className="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 md:p-10 shadow-xl relative overflow-hidden">
@@ -747,7 +754,7 @@ export default function FurusatoTaxPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -800,6 +807,16 @@ export default function FurusatoTaxPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-riverside-kawadoko-cooling-inn-stay" />
 </div>
   );

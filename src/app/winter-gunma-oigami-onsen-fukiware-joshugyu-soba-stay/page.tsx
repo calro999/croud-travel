@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き＆上州麦豚・手打ち十割蕎麦を味わう名宿5選',
+  title: '【冬の老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き',
   description: '11月中旬から12月の初冬を迎えた群馬県沼田市の利根町、老神温泉（おいがみおんせん）は、赤城山と日光白根山に挟まれた片品川の深い渓谷に佇み。',
   keywords: '老神温泉 宿泊, 吹割の滝 旅館, 上州牛 すき焼き 宿, 上州麦豚 温泉, 手打ち十割蕎麦 沼田, 単純硫黄泉 美肌湯, 混浴露天風呂 老神, 11月 12月 群馬旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-gunma-oigami-onsen-fukiware-joshugyu-soba-stay/"
   },
   openGraph: {
-    title: '【11・12月老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き＆上州麦豚・手打ち十割蕎麦を味わう名宿5選',
+    title: '【冬の老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き',
     description: '11月中旬から12月の初冬を迎えた群馬県沼田市の利根町、老神温泉（おいがみおんせん）は、赤城山と日光白根山に挟まれた片品川の深い渓谷に佇み。',
     url: 'https://croud-travel.pages.dev/winter-gunma-oigami-onsen-fukiware-joshugyu-soba-stay/',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function GunmaOigamiWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き＆上州麦豚・手打ち十割蕎麦を味わう名宿5選",
+        "headline": "【冬の老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き",
         "description": "11月中旬から12月の初冬を迎えた群馬県沼田市の利根町、老神温泉（おいがみおんせん）は、赤城山と日光白根山に挟まれた片品川の深い渓谷に佇み、凛とした澄み渡る冷気の中に情緒ある湯煙が立ちのぼる格別の秘湯シーズンを迎えます。赤城の神（大蛇）と日光男体山の神（大百足）の神話伝説が残る歴史ある名湯は、肌あたりが柔らかくほのかな硫黄の香りが漂う単純硫黄温泉。湯船に身を沈めれば、冷えた体の芯からじんわりと温まり、湯上がりも潤いと保温が持続します。車で約10分の距離には「東洋のナイアガラ」と称される名勝・吹割の滝が静寂に包まれ、初冬の澄んだ水流と奇岩の絶景が広がります。夕食には群馬の大自然が育んだ最高峰ブランド「上州牛」のすき焼き鍋や陶板ステーキ、きめ細やかな肉質の「上州麦豚」、尾瀬山麓の清らかな伏流水で打つ風味豊かな「手打ち十割蕎麦」、大粒の名物「尾瀬花豆」など滋味豊かな上州の恵みが勢揃い。初冬の北関東で心温まる山里リトリートを約束する厳選宿5選をご紹介します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function GunmaOigamiWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の老神温泉・吹割の滝の積雪状況と道路の路面凍結、ノーマルタイヤでのアクセス可否は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "老神温泉は標高約600m前後の山間部に位置するため、11月下旬以降は朝晩の気温が氷点下近くまで下がり、路面凍結（ブラックアイスバーン）が発生しやすくなります。12月に入ると初雪が降り、雪道の走行が必要となる日が増加します。そのため、11月中旬以降に車やレンタカーで訪れる際は、スタッドレスタイヤ（冬用タイヤ）の装着が不可欠です。関越自動車道の沼田ICから老神温泉へ至る国道120号線（日本ロマンチック街道）は除雪体制が整っていますが、日陰や橋の上、早朝・夜間の運転には十分ご注意ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "初冬の「吹割の滝（ふきわれのたき）」は見学可能？冬期閉鎖期間や歩行時の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "名勝「吹割の滝」の遊歩道は、例年12月中旬頃から翌年3月下旬まで安全確保のため冬季閉鎖（立ち入り禁止）となります。ただし、11月中旬から12月上旬の閉鎖前までは、初冬の澄み切った冷気の中で水量豊かな滝の絶景を観賞できます。冬の間は岩場や階段が凍結して滑りやすくなるため、ヒールや革靴は避け、滑りにくいスニーカーやトレッキングシューズで訪れるのが鉄則です。閉鎖期間中であっても、国道120号線沿いの展望台やドライブインからは遠景を眺めることができます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "老神温泉の泉質と効能、そして「大蛇伝説」の由来とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "老神温泉の泉質は、主に単純硫黄温泉（アルカリ性低張性温泉）です。無色透明ながらほのかに心地よい硫黄の香りが漂い、美肌成分メタケイ酸を豊富に含みます。皮膚の古い角質を軟化させ、血行を促進して冷えた体を芯から温めてくれるため「傷治しの湯」「美肌の湯」として親しまれてきました。大蛇伝説とは、赤城山の神（大蛇）が日光男体山の神（大百足）と戦って傷を負った際、この地に湧く温泉に矢を刺して傷を癒やし、男体山の神を追い返した（追神＝おいがみ）ことから名付けられたと伝えられています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "群馬・沼田エリアの冬の名物グルメ「上州牛」や「上州麦豚」「十割蕎麦」の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「上州牛」は、利根川水系の清らかな水と群馬の大自然で育まれた上質な黒毛和種・交雑種の牛肉で、きめ細やかな霜降りと赤身のしっかりとした旨味、くどさのない上質な脂の甘みが特徴です。すき焼きや陶板焼きステーキでいただくのが極上です。また、「上州麦豚」は麦類を多く含む専用飼料で育てられた豚で、肉質が柔らかく白身（脂）の甘みが際立ち、しゃぶしゃぶ鍋に最適。さらに利根・尾瀬山麓はそば処としても名高く、初冬の新そば時期には香り高い手打ち十割蕎麦が楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京（上野・東京駅）からの公共交通機関・車でのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "電車の場合、上越新幹線で「上毛高原駅」まで約1時間15分。駅前から関越交通バス（尾瀬・鳩待峠方面行き等）に乗車し、約60分で老神温泉バス停に到着します。また、JR上越線「沼田駅」からも路線バスで約45分です。車の場合は、関越自動車道「沼田IC」から国道120号線（日光・尾瀬方面）を経由して約25分（約16km）。日光方面から金精峠を越えるルートは11月下旬以降冬季閉鎖となるため、必ず沼田IC側からアクセスしてください。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -268,10 +222,10 @@ export default function GunmaOigamiWinterPage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8427%2F8427.html",
               story: "片品川の清流を望む静寂な高台に約1万坪の広大な敷地を有し、皇族も宿泊された格式と贅沢な静寂を誇る老神随一の高級老舗宿「群馬県・老神温泉 仙郷」。宿の自慢は、美しい日本庭園越しに片品渓谷の初冬風景を望む大浴場と野趣あふれる露天風呂です。加水を行わない純粋な自家源泉は、ほのかな硫黄の香りとメタケイ酸を豊富に含み、肌にしっとりと吸い付くような美肌の湯。夕食は、料理長が一品一品丹精込めて仕立てる本格月替わり会席。見事な霜降りを誇る極上上州牛の石焼きステーキやしゃぶしゃぶをはじめ、沼田特産の朝採れ冬野菜や岩魚料理が並びます。全客室が広々とした間取りで、日常の喧騒から完全に解き放たれる極上の休息を約束します。",
               roomTip: "片品渓谷または手入れの行き届いた日本庭園を望む贅沢な和室。窓外の初冬木立と静寂を眺めながら心豊かな時間が流れます。",
-              gourmetTip: "「最高級上州牛ステーキと旬彩山里会席」。柔らかく甘みのある上州牛の旨味を天然塩と本わさびでシンプルかつ贅沢に堪能。",
+              gourmetTip: "「極上上州牛ステーキと旬彩山里会席」。柔らかく甘みのある上州牛の旨味を天然塩と本わさびでシンプルかつ贅沢に堪能。",
               highlights: [
                 "1万坪の広大な敷地と日本庭園＆皇族ゆかりの格式と加水なしの極上自家源泉",
-                "最高級上州牛ステーキ会席＆広々とした贅沢な間取りの渓谷ビュー和室",
+                "極上上州牛ステーキ会席＆広々とした贅沢な間取りの渓谷ビュー和室",
                 "吹割の滝まで車で10分の好立地＆静寂を愛する大人のためのプレミアム休息"
               ]
             },
@@ -369,6 +323,13 @@ export default function GunmaOigamiWinterPage() {
             11月・12月初冬の群馬沼田・老神温泉＆吹割の滝特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             片品川の深い渓谷に漂う硫黄の湯煙と、大蛇伝説が息づく開湯の歴史。
             とろける最高峰上州牛すき焼き、上州麦豚、尾瀬の湧水で打つ十割蕎麦を堪能する初冬の群馬旅へ。
@@ -376,7 +337,7 @@ export default function GunmaOigamiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き＆上州麦豚・手打ち十割蕎麦を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-oigami-onsen-fukiware-joshugyu-soba-stay/"} />
+        <ShareButtons title={"【冬の老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gunma-oigami-onsen-fukiware-joshugyu-soba-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -663,7 +624,17 @@ export default function GunmaOigamiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き＆上州麦豚・手打ち十割蕎麦を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-gunma-oigami-onsen-fukiware-joshugyu-soba-stay/"} />
+        <ShareButtons title={"【冬の老神温泉】赤城山北麓・初冬の片品渓谷美と美肌単純硫黄泉・極上上州牛すき焼き"} url={"https://croud-travel.pages.dev/winter-gunma-oigami-onsen-fukiware-joshugyu-soba-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-gunma-oigami-onsen-fukiware-joshugyu-soba-stay" />
 </div>

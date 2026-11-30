@@ -59,7 +59,7 @@ export default function Page() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「民宿 神楽の館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「民宿 神楽の館」へは、たかちほ号 「高千穂バスセンター」下車後、ふれあいバス 岩戸線 乗車「天岩戸温泉入り口バス停」下車 より徒歩にて約５分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}},{"@type":"Question","name":"「民宿 神楽の館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「民宿 神楽の館」は『高千穂牛を味わえる宿。戸を開けると、そこには神楽が舞う神秘な場所。天岩戸神社まで車で１０分。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「民宿 神楽の館」と「～あなご料理専門店～ 民宿 青島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「民宿 神楽の館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「民宿 神楽の館」へは、たかちほ号 「高千穂バスセンター」下車後、ふれあいバス 岩戸線 乗車「天岩戸温泉入り口バス停」下車 より徒歩にて約５分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「民宿 神楽の館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「民宿 神楽の館」は『高千穂牛を味わえる宿。戸を開けると、そこには神楽が舞う神秘な場所。天岩戸神社まで車で１０分。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「民宿 神楽の館」と「～あなご料理専門店～ 民宿 青島」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       {jsonLdItemList && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
@@ -78,6 +78,13 @@ export default function Page() {
             ふるさと納税×ご当地グルメ特化宿
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">「舌鼓を打つ美食旅」高千穂牛・あなご・伊勢海老！ご当地グルメ宿をふるさと納税で堪能する旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-6">
             「旅先での一番の楽しみは、その土地ならではの美味しい料理」。そんな食通トラベラーにこそ強くおすすめしたいのが、地方の食材や郷土の味を極めた料理自慢の宿へのふるさと納税ステイです。楽天ふるさと納税で自治体に寄付し、返礼品として手に入れたトラベルクーポンを使えば、地元でしか出回らない希少なブランド牛や、港町で揚がったばかりの天然あなご、獲れたての伊勢海老・鮑を贅沢に使った特別会席が実質負担を抑えて楽しめます。自治体の生産者や料理人の情熱が詰まったごちそうを宿で心ゆくまで味わい、そのまま温かいお風呂に入って眠りにつく――これ以上ない贅沢な美食の旅をご紹介します。
           </p>
@@ -149,7 +156,7 @@ export default function Page() {
 
         {/* メインコンテンツセクション */}
         
-        {/* セクション: takachiho_beef_gourmet */}
+        ,{/* セクション: takachiho_beef_gourmet */}
         <section className="mb-16 bg-white rounded-3xl shadow-sm border border-stone-200/80 p-6 md:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 bg-amber-100 text-amber-900 border border-amber-300/60 rounded-full text-xs font-bold tracking-wider">
@@ -158,7 +165,7 @@ export default function Page() {
           </div>
           <h2 className="text-2xl md:text-3xl font-bold text-stone-900 mb-4 font-serif">高千穂町への寄付で味わう、最高峰A5ランク高千穂牛と神楽宿の温もり会席</h2>
           <p className="text-stone-700 leading-relaxed mb-8 text-base md:text-lg">
-            神話と伝説が息づく宮崎県高千穂町。厳しい山間の気候と澄んだ名水で育まれた「高千穂牛」は、和牛のオリンピックとも称される全国和牛能力共進会で日本一に輝いた実績を持つ幻の最高級黒毛和牛です。融点が低く口の中でとろける上質な霜降りと芳醇な赤身の旨味は感動もの。高千穂町のふるさと納税トラベルクーポンを使って、夜には伝統の夜神楽が舞われる郷土情緒あふれる宿に泊まり、地元野菜とともに味わう高千穂牛会席に酔いしれる特別な夜をお過ごしください。
+            神話と伝説が息づく宮崎県高千穂町。厳しい山間の気候と澄んだ名水で育まれた「高千穂牛」は、和牛のオリンピックとも称される全国和牛能力共進会で日本一に輝いた実績を持つ幻の極上黒毛和牛です。融点が低く口の中でとろける上質な霜降りと芳醇な赤身の旨味は感動もの。高千穂町のふるさと納税トラベルクーポンを使って、夜には伝統の夜神楽が舞われる郷土情緒あふれる宿に泊まり、地元野菜とともに味わう高千穂牛会席に酔いしれる特別な夜をお過ごしください。
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -605,7 +612,7 @@ export default function Page() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -658,6 +665,16 @@ export default function Page() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-local-gourmet-inn-stay" />
 </div>
         </section>

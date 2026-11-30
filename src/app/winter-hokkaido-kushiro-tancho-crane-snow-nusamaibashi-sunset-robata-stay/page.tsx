@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」！炭火炉端焼き・冬の真だち＆釧路天然温泉名宿5選',
-  description: '道東の冬が織りなす白銀の詩情・釧路の11〜1月冬紀行。純白の雪原に優美な翼を広げる特別天然記念物「タンチョウ（丹頂鶴）」の求愛ダンス。',
+  title: '【冬の北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」',
+  description: '道東の冬が織りなす白銀の詩情・釧路の11〜1月冬紀行。純白の雪原に優美な翼を広げる特別天然記念物「タンチョウ（丹頂鶴）」の求愛ダンス。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '丹頂鶴 冬, 鶴居村 タンチョウ, 幣舞橋 夕日, 釧路 炉端焼き, 真だち 白子, ラビスタ釧路川, ドーミーイン釧路, 釧路 天然温泉, 勝手丼 和商市場, 道東 冬旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-hokkaido-kushiro-tancho-crane-snow-nusamaibashi-sunset-robata-stay/'
   },
   openGraph: {
-    title: '【11・12・1月北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」！炭火炉端焼き・冬の真だち＆釧路天然温泉名宿5選',
-    description: '道東の冬が織りなす白銀の詩情・釧路の11〜1月冬紀行。純白の雪原に優美な翼を広げる特別天然記念物「タンチョウ（丹頂鶴）」の求愛ダンス。',
+    title: '【冬の北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」',
+    description: '道東の冬が織りなす白銀の詩情・釧路の11〜1月冬紀行。純白の雪原に優美な翼を広げる特別天然記念物「タンチョウ（丹頂鶴）」の求愛ダンス。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-kushiro-tancho-crane-snow-nusamaibashi-sunset-robata-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function HokkaidoKushiroWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」！炭火炉端焼き・冬の真だち＆釧路天然温泉名宿5選",
+    "headline": "【冬の北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」",
     "description": "道東の冬が織りなす白銀の詩情・釧路の11〜1月冬紀行。純白の雪原に優美な翼を広げる特別天然記念物「タンチョウ（丹頂鶴）」の求愛ダンス、世界三大夕日と称賛される幣舞橋のドラマチックな真紅の黄昏。氷点下の静寂に包まれる釧路湿原の霧氷パノラマ。北の海が育む冬の至宝「真だち（タラの白子）」や脂ののったメンメ（キンキ）、炭火の煙が立ち上る元祖「釧路炉端焼き」、和商市場の名物勝手丼。冷えた身体を包み込む展望天然温泉と極上名宿5選を徹底紹介。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/56846/56846.jpg",
     "datePublished": "2026-10-25T18:00:00+09:00",
@@ -192,7 +192,7 @@ export default function HokkaidoKushiroWinterPage() {
               highlights: [
                 "釧路港を一望するハイグレードホテル・世界三大夕日を望む客室と道東ガストロノミー" ,
                 "フィッシャーマンズワーフMOO隣接・特別な記念日や夫婦旅に選ばれる洗練のおもてなし" ,
-                "バーラウンジから望む釧路川の夕暮れ・最高級メンメ（キンキ）や道東黒毛和牛ディナー"
+                "バーラウンジから望む釧路川の夕暮れ・極上メンメ（キンキ）や道東黒毛和牛ディナー"
               ]
             },
             {
@@ -283,6 +283,13 @@ export default function HokkaidoKushiroWinterPage() {
             <span>北海道・道東 釧路湿原 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」<br className="hidden md:inline" /> 炭火炉端焼き・冬の真だち＆釧路天然温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             氷点下の澄み切った空気が広大な釧路湿原を包み込む11〜1月の道東紀行。純白の雪原に優美な翼を広げて舞う特別天然記念物「タンチョウ（丹頂鶴）」の求愛ダンス、太平洋と釧路川の境を真紅に染め上げる世界三大夕日・幣舞橋のドラマチックな黄昏。北の海が育む冬の至宝「真だち（タラの白子）」や脂ののったメンメ（キンキ）、炭火の香ばしい煙が立ち上る元祖「釧路炉端焼き」、和商市場の勝手丼。冷え切った身体を温もりで満たす最上階の展望天然温泉と厳選名宿へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function HokkaidoKushiroWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」！炭火炉端焼き・冬の真だち＆釧路天然温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-kushiro-tancho-crane-snow-nusamaibashi-sunset-robata-stay/"} />
+        <ShareButtons title={"【冬の北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」"} url={"https://croud-travel.pages.dev/winter-hokkaido-kushiro-tancho-crane-snow-nusamaibashi-sunset-robata-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -594,7 +601,7 @@ export default function HokkaidoKushiroWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-aomori-hachinohe-kabushima-ginsaba-senbeijiru-stay/"
+              href="/posts/hachinohe-tatehana-shimokita-ooma-hotels-guide/"
               className="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:bg-sky-50/30 transition block space-y-1"
             >
               <span className="font-bold text-sky-950 block">【青森】八戸蕪島神社初詣と八食センター・銀鯖名宿</span>
@@ -631,7 +638,17 @@ export default function HokkaidoKushiroWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」！炭火炉端焼き・冬の真だち＆釧路天然温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-hokkaido-kushiro-tancho-crane-snow-nusamaibashi-sunset-robata-stay/"} />
+        <ShareButtons title={"【冬の北海道】雪原に舞う特別天然記念物「丹頂鶴」と世界三大夕日「幣舞橋」"} url={"https://croud-travel.pages.dev/winter-hokkaido-kushiro-tancho-crane-snow-nusamaibashi-sunset-robata-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hokkaido-kushiro-tancho-crane-snow-nusamaibashi-sunset-robata-stay" />
 </div>

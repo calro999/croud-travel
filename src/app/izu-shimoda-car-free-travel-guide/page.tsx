@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/izu-shimoda-car-free-travel-guide/" },
-  title: "伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード・金目鯛旅",
+  title: "伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード",
   description: "レンタカーなしで楽しむ伊豆急下田の旅！特急踊り子直通、伊豆急行フリーきっぷ、東海バスを活用して白浜大浜海岸、ペリーロードのレトロカフェ、下田海中水族館、駅前＆海一望の温泉宿を満喫する完全ガイド。",
   keywords: ["伊豆", "下田", "車なし観光", "1泊2日モデルコース", "伊豆急行", "路線バスで巡る白浜海岸", "ペリーロード"],
   openGraph: {
-    title: "伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード・金目鯛旅",
+    title: "伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード",
     description: "レンタカーなしで楽しむ伊豆急下田の旅！特急踊り子直通、伊豆急行フリーきっぷ、東海バスを活用して白浜大浜海岸、ペリーロードのレトロカフェ、下田海中水族館、駅前＆海一望の温泉宿を満喫する完全ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード・金目鯛旅",
+    title: "伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード",
     description: "レンタカーなしで楽しむ伊豆急下田の旅！特急踊り子直通、伊豆急行フリーきっぷ、東海バスを活用して白浜大浜海岸、ペリーロードのレトロカフェ、下田海中水族館、駅前＆海一望の温泉宿を満喫する完全ガイド。",
   }
 };
@@ -198,6 +198,13 @@ export default function IzuShimodaCarFreeTravelGuidePage() {
           </div>
 
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white drop-shadow-sm">「伊豆・下田 車なし観光 1泊2日モデルコース」<br /> <span className="text-cyan-200">伊豆急行＆路線バスで巡る白浜海岸・ペリーロード・金目鯛旅</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-cyan-50 leading-relaxed font-medium pt-2">
             「伊豆の先端・下田は車がないと行けない」と思っていませんか？実は東京駅から特急踊り子号で乗り換えなし直通！駅前からは路線バスと伊豆急行線が網の目のように結ばれ、エメラルドグリーンの白浜大浜海岸や風情あふれるペリーロード、絶品金目鯛料理まで、レンタカーいらずで驚くほど快適に巡ることができます。
@@ -216,7 +223,7 @@ export default function IzuShimodaCarFreeTravelGuidePage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード・金目鯛旅"} url={"https://croud-travel.pages.dev/izu-shimoda-car-free-travel-guide/"} />
+        <ShareButtons title={"伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード"} url={"https://croud-travel.pages.dev/izu-shimoda-car-free-travel-guide/"} />
       </div>
       </section>
 
@@ -395,15 +402,15 @@ export default function IzuShimodaCarFreeTravelGuidePage() {
                           NO IMAGE
                         </div>
                       )}
-                      {hotel.nearestStation && (
+                      ,{hotel.nearestStation && (
                         <span className="absolute top-3 left-3 bg-cyan-700/90 backdrop-blur-sm text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
                           🚉 {hotel.nearestStation}駅アクセス
                         </span>
                       )}
-                      {hotel.reviewAverage && (
+                      ,{hotel.reviewAverage && (
                         <span className="absolute top-3 right-3 bg-amber-500 text-white text-[11px] font-black px-2.5 py-1 rounded-full shadow flex items-center gap-1">
                           ★ {hotel.reviewAverage.toFixed(1)}
-                          {hotel.reviewCount && (
+                          ,{hotel.reviewCount && (
                             <span className="text-[9px] opacity-80">({hotel.reviewCount})</span>
                           )}
                         </span>
@@ -426,7 +433,7 @@ export default function IzuShimodaCarFreeTravelGuidePage() {
                             <span className="">{hotel.access}</span>
                           </div>
                         )}
-                        {hotel.address1 && hotel.address2 && (
+                        ,{hotel.address1 && hotel.address2 && (
                           <div className="flex items-center gap-1.5 text-[11px] text-slate-400">
                             <span className="shrink-0">📍</span>
                             <span>{hotel.address1}{hotel.address2}</span>
@@ -488,7 +495,17 @@ export default function IzuShimodaCarFreeTravelGuidePage() {
       </section>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード・金目鯛旅"} url={"https://croud-travel.pages.dev/izu-shimoda-car-free-travel-guide/"} />
+        <ShareButtons title={"伊豆・下田 車なし観光 1泊2日モデルコース：伊豆急行＆路線バスで巡る白浜海岸・ペリーロード"} url={"https://croud-travel.pages.dev/izu-shimoda-car-free-travel-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="izu-shimoda-car-free-travel-guide" />
 </div>

@@ -6,14 +6,14 @@ import Link from 'next/link';
 import { MapPin, Calendar, ExternalLink, HelpCircle, ChevronRight, ShieldCheck, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原！高原温泉と冬絶景宿5選',
+  title: '標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原',
   description: '四国とは思えない白銀の別世界が広がる「四国カルスト天狗高原」と澄み切った満天の星空！四国霊場第44番大寶寺の新春初詣、滋味豊かな愛媛ブランド牛・きじ鍋と心温まる高原の名湯に寛ぐ大自然の冬名宿5選。',
   keywords: ['愛媛県冬旅行', '久万高原・四国カルスト・面河渓', '冬温泉', '2026', '2027', '雪景色', '冬の味覚', '楽天トラベル', 'ふるさと納税'],
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-ehime-kumakogen-shikoku-karst-snow-starry-hoshifuru-stay/',
   },
   openGraph: {
-    title: '標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原！高原温泉と冬絶景宿5選',
+    title: '標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原',
     description: '四国とは思えない白銀の別世界が広がる「四国カルスト天狗高原」と澄み切った満天の星空！四国霊場第44番大寶寺の新春初詣、滋味豊かな愛媛ブランド牛・きじ鍋と心温まる高原の名湯に寛ぐ大自然の冬名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-ehime-kumakogen-shikoku-karst-snow-starry-hoshifuru-stay/',
     siteName: '旅宿クラウド',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原！高原温泉と冬絶景宿5選',
+    title: '標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原',
     description: '四国とは思えない白銀の別世界が広がる「四国カルスト天狗高原」と澄み切った満天の星空！四国霊場第44番大寶寺の新春初詣、滋味豊かな愛媛ブランド牛・きじ鍋と心温まる高原の名湯に寛ぐ大自然の冬名宿5選。',
   },
 };
@@ -39,7 +39,7 @@ export default function Page() {
             name: "冬の四国カルスト天狗高原へノーマルタイヤのレンタカーで行けますか？",
             acceptedAnswer: {
               '@type': 'Answer',
-              text: "絶対にノーマルタイヤでは行けません。12月から3月にかけての四国カルスト周辺の道路は、四国であっても完全に積雪・アイスバーン凍結します。レンタカーを利用する場合は必ずスタッドレスタイヤ装着指定の車両を予約してください。また積雪の深さによっては通行止め規制がかかる場合があるため、宿泊施設（星ふるヴィレッジTENGU等）へ当日の道路状況を事前連絡して確認してください。"
+              text: "ぜひノーマルタイヤでは行けません。12月から3月にかけての四国カルスト周辺の道路は、四国であっても完全に積雪・アイスバーン凍結します。レンタカーを利用する場合は必ずスタッドレスタイヤ装着指定の車両を予約してください。また積雪の深さによっては通行止め規制がかかる場合があるため、宿泊施設（星ふるヴィレッジTENGU等）へ当日の道路状況を事前連絡して確認してください。"
             }
           },
           {
@@ -120,17 +120,24 @@ export default function Page() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-stone-900 leading-tight">「標高1400mの白銀カルストと満天の星空」2026-2027年冬の愛媛・久万高原！高原温泉と冬絶景宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pt-1">
             四国とは思えない白銀の別世界が広がる「四国カルスト天狗高原」と澄み切った満天の星空！四国霊場第44番大寶寺の新春初詣、滋味豊かな愛媛ブランド牛・きじ鍋と心温まる高原の名湯に寛ぐ大自然の冬名宿5選。
           </p>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原！高原温泉と冬絶景宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-kumakogen-shikoku-karst-snow-starry-hoshifuru-stay/"} />
+        <ShareButtons title={"標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原"} url={"https://croud-travel.pages.dev/winter-ehime-kumakogen-shikoku-karst-snow-starry-hoshifuru-stay/"} />
       </div>
 
         {/* 導入解説セクション */}
-        {/* 宿一覧セクション */}
+        ,{/* 宿一覧セクション */}
         <section className="max-w-4xl mx-auto px-4 space-y-8 mb-12">
           <div className="text-center space-y-2">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-900">久万高原・四国カルスト・面河渓 厳選の温泉＆名宿5選</h2>
@@ -495,7 +502,7 @@ export default function Page() {
                   <span className="transition group-open:-rotate-180 text-stone-400">▼</span>
                 </summary>
                 <p className="mt-3 text-xs sm:text-sm text-stone-600 leading-relaxed border-t border-stone-200/60 pt-3">
-                  絶対にノーマルタイヤでは行けません。12月から3月にかけての四国カルスト周辺の道路は、四国であっても完全に積雪・アイスバーン凍結します。レンタカーを利用する場合は必ずスタッドレスタイヤ装着指定の車両を予約してください。また積雪の深さによっては通行止め規制がかかる場合があるため、宿泊施設（星ふるヴィレッジTENGU等）へ当日の道路状況を事前連絡して確認してください。
+                  ぜひノーマルタイヤでは行けません。12月から3月にかけての四国カルスト周辺の道路は、四国であっても完全に積雪・アイスバーン凍結します。レンタカーを利用する場合は必ずスタッドレスタイヤ装着指定の車両を予約してください。また積雪の深さによっては通行止め規制がかかる場合があるため、宿泊施設（星ふるヴィレッジTENGU等）へ当日の道路状況を事前連絡して確認してください。
                 </p>
               </details>
               <details className="group border border-stone-200 rounded-xl p-4 [&_summary::-webkit-details-marker]:hidden bg-stone-50/50">
@@ -546,7 +553,7 @@ export default function Page() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原！高原温泉と冬絶景宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-kumakogen-shikoku-karst-snow-starry-hoshifuru-stay/"} />
+        <ShareButtons title={"標高1400mの白銀カルストと満天の星空：2026-2027年冬の愛媛・久万高原"} url={"https://croud-travel.pages.dev/winter-ehime-kumakogen-shikoku-karst-snow-starry-hoshifuru-stay/"} />
       </div>
       </main>
     </>

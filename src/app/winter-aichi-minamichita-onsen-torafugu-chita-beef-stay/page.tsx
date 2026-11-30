@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ＆日間賀島たこ会席の海辺宿5選',
-  description: '11月から12月にかけて愛知県・知多半島の最南端に位置する南知多温泉郷（内海・山海・師崎）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
+  title: '【冬の南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ',
+  description: '11月から12月にかけて愛知県・知多半島の最南端に位置する南知多温泉郷（内海・山海・師崎）の魅力とおすすめ宿泊施設を詳しくご紹介します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '南知多温泉 宿泊, 南知多 とらふぐ 宿, 南知多 11月 12月 温泉, 源氏香, 花乃丸, 粛海風, THE BEACH KUROTAKE, 山海館, 知多牛 ステーキ 宿, 日間賀島 たこ, 伊勢湾 夕日 露天風呂',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ＆日間賀島たこ会席の海辺宿5選',
-    description: '11月から12月にかけて愛知県・知多半島の最南端に位置する南知多温泉郷（内海・山海・師崎）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
+    title: '【冬の南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ',
+    description: '11月から12月にかけて愛知県・知多半島の最南端に位置する南知多温泉郷（内海・山海・師崎）の魅力とおすすめ宿泊施設を詳しくご紹介します。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function MinamichitaOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/"
         },
-        "headline": "【11・12月南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ＆日間賀島たこ会席の海辺宿5選",
+        "headline": "【冬の南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ",
         "description": "11月から12月にかけて愛知県・知多半島の最南端に位置する南知多温泉郷（内海・山海・師崎）は、全国屈指の天然とらふぐ水揚げ高を誇る日間賀島・篠島・師崎港から、冬の味覚の王様「とらふぐ」が届く最高潮シーズンを迎えます。伊勢湾の水平線に沈む黄金色の夕日と満天の星を望む展望露天風呂、地下1,300mから湧き出る濃厚な塩化物強塩泉（熱の湯）、薄造りの透き通るてっさ、旨味あふれるてっちり（ふぐ鍋）、香ばしいふぐ唐揚げやひれ酒、愛知の誇る銘柄黒毛和牛「知多牛」のヒレ・サーロインステーキ、名物タコ料理を堪能する海辺の名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28124/28124.jpg",
         "datePublished": "2026-10-25T04:00:00+09:00",
@@ -110,54 +110,7 @@ export default function MinamichitaOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "南知多温泉郷の11月・12月の気候や気温は？冬の観光におすすめの服装は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南知多半島は知多湾・三河湾・伊勢湾に囲まれた海洋性気候のため、内陸部に比べて冬でも比較的温暖で雪が降ることは極めて稀です。11月の最高気温は15〜18℃、12月でも10〜13℃前後と日中は日差しが心地よく感じられます。ただし海沿いのため、伊勢湾から吹き付ける冬の季節風（伊勢湾のからっ風）が吹く日は体感温度が下がります。風を通しにくい防風コートやウインドブレーカー、マフラーやストールを準備しておくと安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "愛知・南知多が「日本有数のとらふぐの本場」と呼ばれる理由は？旬の時期は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "愛知県・知多半島の先端に位置する日間賀島・篠島・師崎港周辺は、実は日本全国の天然とらふぐ漁獲量のトップクラスを占める大産地です。かつては水揚げされたとらふぐの多くが下関へ送られていましたが、現在では地元南知多で獲れたての本場天然とらふぐを堪能できる「ふぐの王国」として知られています。漁の解禁は10月で、11月から2月にかけてが最も身が締まり旨味が凝縮するベストシーズンです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南知多名物「知多牛（ちたぎゅう）」とはどんなお肉ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「知多牛」は、温暖な知多半島の豊かな自然と良質な伏流水で丹精込めて育てられた愛知県を代表する銘柄黒毛和牛（知多牛「響」など）です。きめ細やかなサシ（霜降り）と柔らかい肉質、融点の低い上質な脂の甘みが特徴で、くどさがなくあっさりと上品な味わいを楽しめます。南知多の宿では、冬のとらふぐ会席に知多牛のヒレステーキや石焼きを組み合わせた贅沢なコースが大人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "南知多温泉郷のお湯（泉質）の特徴と効能について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南知多温泉郷（内海温泉・山海温泉など）の源泉は、太古の化石海水を豊富に含む「ナトリウム・カルシウム-塩化物強塩温泉」が中心です。塩分濃度が高いため、入浴すると皮膚に塩分が付着して汗の蒸発を防ぐ「塩のパック効果」が働き、湯上がり後も驚くほど身体の芯まで温かさが持続し湯冷めしません。「温まりの湯」「熱の湯」として親しまれ、冷え性改善、関節痛、疲労回復、美肌効果に優れています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "名古屋やセントレア（中部国際空港）からのアクセス時間はどれくらいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "南知多温泉郷は、名古屋市街地から車（名古屋高速・知多半島道路・南知多道路経由）で約50〜60分という抜群のアクセスの良さを誇ります。中部国際空港（セントレア）からも車で約30〜40分です。公共交通機関利用の場合も、名鉄名古屋駅から名鉄特急（内海行）で乗り換えなし約50分で内海駅に到着し、各宿の無料送訳バスや路線バスを利用できます。ドライブ旅行にも気軽な週末温泉旅にも最適です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function MinamichitaOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月南知多温泉郷】<br className="hidden sm:inline" />
             伊勢湾パノラマ夕日露天と本場とらふぐフルコース・知多牛の海辺宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             日本有数の水揚げ高を誇る天然とらふぐの聖地。伊勢湾の水平線に沈む黄金の夕日を望む天空露天風呂で温まり、透き通るてっさと極上知多牛ステーキを堪能する知多半島の冬の極上旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ＆日間賀島たこ会席の海辺宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/"} />
+        <ShareButtons title={"【冬の南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ"} url={"https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -620,7 +580,17 @@ export default function MinamichitaOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ＆日間賀島たこ会席の海辺宿5選"} url={"https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/"} />
+        <ShareButtons title={"【冬の南知多温泉郷の伊勢湾パノラマ夕日露天と本場とらふぐ】天然とらふぐフルコース・知多牛ステーキ"} url={"https://croud-travel.pages.dev/winter-aichi-minamichita-onsen-torafugu-chita-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aichi-minamichita-onsen-torafugu-chita-beef-stay" />
 </div>

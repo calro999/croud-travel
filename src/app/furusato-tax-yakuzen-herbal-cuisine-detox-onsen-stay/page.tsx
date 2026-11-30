@@ -8,13 +8,13 @@ import Link from 'next/link';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://croud-travel.pages.dev';
 
 export const metadata: Metadata = {
-  title: '身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税厳選ガイド金沢湯涌・箱根仙石原・別府鉄輪',
+  title: '身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税',
   description: '陰陽五行の知恵と旬の素材で胃腸からリセット！百万石の奥座敷で金沢伝統の薬膳会席と美肌温泉を味わう「金沢湯涌温泉 湯の出旅館」、富士山を望む絶景露天風呂と健康薬膳ビュッフェ「ホテルグリーンプラザ箱根」、鉄輪温泉の地熱蒸気と薬草・客室露天風呂付き離れ宿「癒しの宿 彩葉」。',
   keywords: ["地熱ハーブ温泉宿×ふるさと納税", "2026年最新", "金沢湯涌", "箱根仙石原", "別府鉄輪", "温泉宿", "宿泊予約"],
   alternates: { canonical: baseUrl + '/furusato-tax-yakuzen-herbal-cuisine-detox-onsen-stay/' },
   openGraph: {
-    title: '身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税厳選ガイド金沢湯涌・箱根仙石原・別府鉄輪',
-    description: '陰陽五行の知恵と旬の素材で胃腸からリセット！百万石の奥座敷で金沢伝統の薬膳会席と美肌温泉を味わう「金沢湯涌温泉 湯の出旅館」、富士山を望む絶景露天風呂と健康薬膳ビュッフェ「ホテルグリーンプラザ箱根」、鉄輪温泉の地熱蒸気と薬草・客室露天風呂付き離れ宿「癒しの宿 彩葉」。身体を芯から温める薬膳鍋やハーブ風呂を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。',
+    title: '身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税',
+    description: '陰陽五行の知恵と旬の素材で胃腸からリセット！百万石の奥座敷で金沢伝統の薬膳会席と美肌温泉を味わう「金沢湯涌温泉 湯の出旅館」、富士山を望む絶景露天風呂と健康薬膳ビュッフェ「ホテルグリーンプラザ箱根」、鉄輪温泉の地熱蒸気と薬草・客室露天風呂付き離れ宿「癒しの宿 彩葉」。身体を芯から温める薬膳鍋やハーブ…',
     url: baseUrl + '/furusato-tax-yakuzen-herbal-cuisine-detox-onsen-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoYakuzenHerbalCuisineStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「金沢湯涌温泉 湯の出旅館」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「金沢湯涌温泉 湯の出旅館」へは、兼六園より車で25分、金沢駅より車で約40分。最寄りの金沢駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「金沢湯涌温泉 湯の出旅館」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「金沢湯涌温泉 湯の出旅館」は『金沢市街から車で15分～20分。金沢の奥座敷。温泉と料理と趣贅沢にお愉しみいただける宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「金沢湯涌温泉 湯の出旅館」と「富士山を一望できる宿 ホテルグリーンプラザ箱根」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「金沢湯涌温泉 湯の出旅館」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「金沢湯涌温泉 湯の出旅館」へは、兼六園より車で25分、金沢駅より車で約40分。最寄りの金沢駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「金沢湯涌温泉 湯の出旅館」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「金沢湯涌温泉 湯の出旅館」は『金沢市街から車で15分～20分。金沢の奥座敷。温泉と料理と趣贅沢にお愉しみいただける宿。 荷物を解き、落ち着いた室内でまず一息つく。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「金沢湯涌温泉 湯の出旅館」と「富士山を一望できる宿 ホテルグリーンプラザ箱根」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -71,7 +71,14 @@ export default function FurusatoYakuzenHerbalCuisineStayPage() {
           <div className="inline-block px-3.5 py-1 bg-amber-500/20 text-amber-200 border border-amber-400/30 rounded-full text-xs font-semibold mb-4 tracking-wider">
             本格薬膳料理＆ハーブデトックス温泉宿特集
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税厳選ガイド金沢湯涌・箱根仙石原・別府鉄輪</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             日々の忙しさや不規則な食生活で疲れた胃腸と心身を、東洋医学の「医食同源」の知恵によって内側から優しくリセットする「薬膳料理＆ハーブ温泉宿」。クコの実、高麗人参、生姜、ハトムギ、地元で採れた滋養豊かな季節の薬草や根菜を、熟練の料理人が出汁の旨味と絶妙に調和させた薬膳会席は、苦みやクセがなく、身体が自然と求める深い美味しさに満ちています。金沢百万石の奥座敷・湯涌温泉で国際薬膳調理師が監修する本格的な加賀薬膳会席と美肌の名湯を誇る「湯の出旅館」、箱根仙石原の高原に位置し富士山を望む露天風呂と健康志向の薬膳旬菜プレミアムビュッフェが人気の「ホテルグリーンプラザ箱根」、そして別府鉄輪の豊かな地熱蒸気と薬草スチーム、全室源泉掛け流しの客室露天風呂を備える大人の隠れ離れ宿「癒しの宿 彩葉」。温泉の温熱効果と薬膳の相乗効果で、滞在するだけで肌の透明感が増し、身体が羽のように軽くなる至福のウェルネス旅を、楽天ふるさと納税トラベルクーポン（寄付額の最大30％割引）を使って実質2,000円で賢く予約し、極上のインナービューティー体験へ出かけましょう。
           </p>
@@ -98,7 +105,7 @@ export default function FurusatoYakuzenHerbalCuisineStayPage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税厳選ガイド金沢湯涌・箱根仙石原・別府鉄輪"} url={"https://croud-travel.pages.dev/furusato-tax-yakuzen-herbal-cuisine-detox-onsen-stay/"} />
+        <ShareButtons title={"身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-yakuzen-herbal-cuisine-detox-onsen-stay/"} />
       </div>
 
         {/* 3つの醍醐味セクション */}
@@ -217,7 +224,7 @@ export default function FurusatoYakuzenHerbalCuisineStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -580,7 +587,17 @@ export default function FurusatoYakuzenHerbalCuisineStayPage() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税厳選ガイド金沢湯涌・箱根仙石原・別府鉄輪"} url={"https://croud-travel.pages.dev/furusato-tax-yakuzen-herbal-cuisine-detox-onsen-stay/"} />
+        <ShareButtons title={"身体の内側から美しく整う！本格薬膳会席＆地熱ハーブ温泉宿×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-yakuzen-herbal-cuisine-detox-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 身体の内側から美しく整うの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-yakuzen-herbal-cuisine-detox-onsen-stay" />
 </div>

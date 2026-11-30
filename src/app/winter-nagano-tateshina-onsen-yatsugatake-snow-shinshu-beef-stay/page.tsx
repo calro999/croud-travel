@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ＆信州サーモン・新蕎麦会席を愉しむ高原名宿5選',
-  description: '11月から12月にかけて、長野県・八ヶ岳連峰の裾野に広がる蓼科高原・蓼科温泉郷は、静寂な白樺林やカラマツ林が初雪に彩られ。',
+  title: '【冬の長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ',
+  description: '11月から12月にかけて、長野県・八ヶ岳連峰の裾野に広がる蓼科高原・蓼科温泉郷は、静寂な白樺林やカラマツ林が初雪に彩られ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '蓼科温泉 宿泊, 蓼科 親湯温泉, 蓼科グランドホテル滝の湯, 蓼科東急ホテル, リゾートホテル蓼科, 信州蓼科牛, 御射鹿池 11月 12月, 八ヶ岳 雪見露天風呂, 武田信玄 隠し湯',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ＆信州サーモン・新蕎麦会席を愉しむ高原名宿5選',
-    description: '11月から12月にかけて、長野県・八ヶ岳連峰の裾野に広がる蓼科高原・蓼科温泉郷は、静寂な白樺林やカラマツ林が初雪に彩られ。',
+    title: '【冬の長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ',
+    description: '11月から12月にかけて、長野県・八ヶ岳連峰の裾野に広がる蓼科高原・蓼科温泉郷は、静寂な白樺林やカラマツ林が初雪に彩られ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function NaganoTateshinaWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay/"
         },
-        "headline": "【11・12月長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ＆信州サーモン・新蕎麦会席を愉しむ高原名宿5選",
+        "headline": "【冬の長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ",
         "description": "11月から12月にかけて、長野県・八ヶ岳連峰の裾野に広がる蓼科高原・蓼科温泉郷は、静寂な白樺林やカラマツ林が初雪に彩られ、蓼科湖や御射鹿池（みしゃかいけ）が氷雪の神秘的な冬景色へと移ろう息を呑むような初冬を迎えます。戦国武将・武田信玄公が川中島の戦いで傷ついた兵士を癒やしたと伝わる「信玄の隠し湯」は、美肌効果と疲労回復に優れた名湯。夕食にはジューシーで上品な甘みの「信州蓼科牛」ステーキ、清流が育む「信州サーモン」、収穫したての香り高い信州新蕎麦を味わう厳選高原名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/2938/2938.jpg",
         "datePublished": "2026-10-25T13:00:00+09:00",
@@ -248,6 +248,13 @@ export default function NaganoTateshinaWinterFeature() {
             11月・12月 八ヶ岳初雪＆信玄隠し湯特集｜長野・蓼科温泉郷
           </div>
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">初冬の八ヶ岳雪景色と信玄の隠し湯<br className="hidden sm:inline" /> 極上信州蓼科牛ステーキ＆信州サーモン・新蕎麦会席を愉しむ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             静寂な白樺林に降る初雪と、神秘的な御射鹿池・蓼科湖の冬景色。武田信玄ゆかりの名湯渓流露天風呂で温まり、ジューシーな信州蓼科牛と新蕎麦を味わう、高原の大人の休日。
           </p>
@@ -259,7 +266,7 @@ export default function NaganoTateshinaWinterFeature() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ＆信州サーモン・新蕎麦会席を愉しむ高原名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay/"} />
+        <ShareButtons title={"【冬の長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ"} url={"https://croud-travel.pages.dev/winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -585,7 +592,17 @@ export default function NaganoTateshinaWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ＆信州サーモン・新蕎麦会席を愉しむ高原名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay/"} />
+        <ShareButtons title={"【冬の長野・蓼科温泉郷の初冬八ヶ岳雪景色と信玄の隠し湯】極上信州蓼科牛ステーキ"} url={"https://croud-travel.pages.dev/winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-tateshina-onsen-yatsugatake-snow-shinshu-beef-stay" />
 </div>

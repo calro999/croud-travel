@@ -21,36 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function TravelSavingsGuide() {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'ふるさと納税で旅行が安くなるって本当？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'はい。楽天ふるさと納税の「トラベルクーポン」を利用すれば、寄付額の最大30%相当が宿泊クーポンとして還元されます。控除上限額内なら自己負担実質2,000円のみで（寄付額の最大30%クーポン還元）、高級旅館やリゾートホテルの宿泊費を大幅に節約できます。有効期限は3年間と長く、予約済みの宿泊にもあとから適用できます。',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: '旅行費を安くする方法は？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: '旅行費を節約する主な方法は7つ。早期予約割引（早割60〜120日前）、楽天トラベルスーパーSALE活用、ポイント10倍プラン、平日・オフシーズン利用、全国旅行支援、ふるさと納税トラベルクーポン、セット予約（航空券+ホテル）です。中でもふるさと納税は実質自己負担2,000円で寄付額の最大30%が還元される最強の方法です。',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'ふるさと納税クーポンは予約済みのホテルにも使える？',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'はい、楽天トラベルのふるさと納税クーポンは「あとから適用」に対応しています。すでに予約済みの宿泊にも遡ってクーポンを適用し、宿泊費を割引できます。',
-        },
-      },
-    ],
-  };
 
   const jsonLdBreadcrumb = {
     '@context': 'https://schema.org',
@@ -78,8 +48,7 @@ export default function TravelSavingsGuide() {
   return (
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <div className="max-w-5xl mx-auto">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
+              <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
         
 
@@ -96,6 +65,13 @@ export default function TravelSavingsGuide() {
             旅行費の節約術 完全ガイド
           </div>
           <h1 className="text-3xl md:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">旅行費を最大30%安くする裏ワザ7選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-base md:text-lg leading-relaxed max-w-3xl mb-4">
             「もう少し安く泊まれたらなぁ」。旅行の計画中、誰もが一度は感じるこの気持ち。実は、ちょっとした工夫と知識だけで宿泊費は劇的に変わります。年間の旅行費を数万円単位で圧縮できる7つの方法を、旅行ライターが本音で解説します。
           </p>
@@ -403,7 +379,7 @@ export default function TravelSavingsGuide() {
                 <li key="furusato-tax-kuroge-wagyu-teppanyaki-luxury-stay">
                   <Link href="/furusato-tax-kuroge-wagyu-teppanyaki-luxury-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
-                    <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">最高級黒毛和牛ステーキ＆鉄板焼きカウンター宿</span>
+                    <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">極上黒毛和牛ステーキ＆鉄板焼きカウンター宿</span>
                   </Link>
                 </li>
                                                 <li key="furusato-tax-luxury-buffet-gourmet-resort-stay">
@@ -497,7 +473,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-morning-markets-gourmet-stay">
-                  <Link href="/furusato-tax-three-great-morning-markets-gourmet-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-morning-markets-seafood-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大朝市＆獲れたて鮮魚と旬の恵み・活気あふれる市場宿</span>
                   </Link>
@@ -539,7 +515,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-terraced-paddy-rice-harvest-stay">
-                  <Link href="/furusato-tax-three-great-terraced-paddy-rice-harvest-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-terraced-rice-fields-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大棚田＆日本の原風景と黄金色に実る稲穂・農村リトリート宿</span>
                   </Link>
@@ -569,7 +545,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-wagyu-beef-luxury-stay">
-                  <Link href="/furusato-tax-three-great-wagyu-beef-luxury-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-wagyu-beef-gourmet-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大銘牛の極上鉄板焼き＆すき焼き名湯宿</span>
                   </Link>
@@ -910,13 +886,13 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-manza-onsen-cloud-sulfur-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/furusato-tax-manza-onsen-milky-sulfur-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【万座温泉×ふるさと納税】日本一濃厚な白濁硫黄泉＆雲上の星空露天！日進舘・万座プリンス・高原ホテル</span>
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-jozankei-onsen-keikoku-retreat-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/furusato-tax-jozankei-onsen-sapporo-retreat-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【定山渓温泉×ふるさと納税】札幌の奥座敷・豊平峡渓谷美＆源泉かけ流し！翠山亭・ゆらく草庵・森の謌</span>
                 </Link>
@@ -1072,7 +1048,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/posts/arima-hyoe-koyokaku-guide/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【有馬温泉×ふるさと納税】日本最古の名湯・金泉銀泉＆神戸牛会席！兵衛向陽閣・月光園鴻朧館・御所坊</span>
                 </Link>
@@ -1084,7 +1060,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-kurokawa-onsen-nyuto-tegata-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/posts/kurokawa-famous-things-gourmet-hotels-guide/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【黒川温泉×ふるさと納税】入湯手形で巡る露天風呂＆あか牛会席！山みず木・旅館わかば・山の宿新明館</span>
                 </Link>
@@ -1108,7 +1084,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-kinugawa-onsen-valley-luxury-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/posts/theme-baby-family-welcome-onsen-guide/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【鬼怒川温泉×ふるさと納税】渓谷美と大露天風呂！あさや・鬼怒川金谷ホテル・鬼怒川プラザホテル</span>
                 </Link>
@@ -1132,7 +1108,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-kinosaki-onsen-sotoyu-crab-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【城崎温泉×ふるさと納税】七田外湯めぐり＆絶品松葉ガニ・但馬牛！西村屋本館・三木屋・川口屋リバーサイド</span>
                 </Link>
@@ -1324,7 +1300,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-arima-onsen-kinsen-ginsen-luxury-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/posts/arima-hyoe-koyokaku-guide/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【有馬温泉 金泉銀泉＆名門旅館×ふるさと納税】兵衛向陽閣・御所坊・月光園鴻朧館</span>
                 </Link>
@@ -1336,7 +1312,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-kinugawa-onsen-valley-view-luxury-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/posts/theme-baby-family-welcome-onsen-guide/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【鬼怒川温泉 渓谷美＆名門旅館×ふるさと納税】あさや・金谷ホテル・ホテル三日月</span>
                 </Link>
@@ -1498,7 +1474,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
               <li>
-                <Link href="/furusato-tax-dog-friendly-dogrun-luxury-resort-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
+                <Link href="/furusato-tax-dog-friendly-luxury-onsen-stay/" className="text-amber-800 hover:underline flex items-center gap-1.5 py-1">
                   <span className="text-amber-600">▸</span>
                   <span>【愛犬同伴＆天然芝ドッグラン宿×ふるさと納税】伊豆・那須・びわ湖長浜</span>
                 </Link>
@@ -1612,7 +1588,7 @@ export default function TravelSavingsGuide() {
                 </Link>
               </li>
                 <li key="furusato-tax-retro-onsen-town-yukata-walk-stay">
-                  <Link href="/furusato-tax-retro-onsen-town-yukata-walk-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/posts/charcoal-hearth-matsuba-echizen-crab-hotels-guide/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">【浴衣で巡るレトロ温泉街×ふるさと納税】城崎・信州渋・銀山温泉の外湯めぐり＆情緒名宿ガイド</span>
                   </Link>
@@ -1744,7 +1720,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-medicinal-baths-onsen-stay">
-                  <Link href="/furusato-tax-three-great-medicinal-baths-onsen-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-medicinal-springs-healing-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大薬湯＆奇跡の濃厚湯治宿</span>
                   </Link>
@@ -1893,7 +1869,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-daimyo-gardens-stay">
-                  <Link href="/furusato-tax-three-great-daimyo-gardens-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-gardens-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大名園＆江戸大名庭園の四季美と城下町風雅宿</span>
                   </Link>
@@ -1911,7 +1887,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-gardens-heritage-luxury-stay">
-                  <Link href="/furusato-tax-three-great-gardens-heritage-luxury-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-gardens-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大名園＆大名庭園を愛でる名門宿</span>
                   </Link>
@@ -1947,7 +1923,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-mountain-castles-stay">
-                  <Link href="/furusato-tax-three-great-mountain-castles-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-mountain-castles-history-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大山城＆天空の要塞・雲海に浮かぶ石垣美ホテル宿</span>
                   </Link>
@@ -1995,7 +1971,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-water-castles-stay">
-                  <Link href="/furusato-tax-three-great-water-castles-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-water-castles-seaside-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大水城＆海を抱く名城天守・海水堀クルーズ宿</span>
                   </Link>
@@ -2025,7 +2001,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-sacred-mountains-sky-resort-stay">
-                  <Link href="/furusato-tax-three-sacred-mountains-sky-resort-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-sacred-mountains-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三霊山＆富士山・白山・立山を仰ぐ天空パノラマリゾート</span>
                   </Link>
@@ -2049,7 +2025,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-torii-sacred-stay">
-                  <Link href="/furusato-tax-three-great-torii-sacred-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-torii-gates-sacred-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大鳥居＆神聖なる巨木の門・古都の歴史宿</span>
                   </Link>
@@ -2162,13 +2138,13 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-gorges-canyon-scenery-stay">
-                  <Link href="/furusato-tax-three-great-gorges-canyon-scenery-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-gorges-canyon-onsen-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大峡谷＆断崖絶壁・エメラルド渓谷宿</span>
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-gorges-scenery-stay">
-                  <Link href="/furusato-tax-three-great-gorges-scenery-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-gorges-canyon-onsen-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大渓谷美＆エメラルドグリーンの清流・奇岩絶景宿</span>
                   </Link>
@@ -2186,19 +2162,19 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-pine-groves-ocean-stay">
-                  <Link href="/furusato-tax-three-great-pine-groves-ocean-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-pine-groves-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大松原＆白砂青松オーシャンビュー宿</span>
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-pine-groves-oceanview-stay">
-                  <Link href="/furusato-tax-three-great-pine-groves-oceanview-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-pine-groves-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大松原の白砂青松オーシャンビュー宿</span>
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-pine-groves-sandbar-stay">
-                  <Link href="/furusato-tax-three-great-pine-groves-sandbar-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-pine-groves-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大松原＆白砂青松オーシャンビュー宿</span>
                   </Link>
@@ -2210,13 +2186,13 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-ports-waterfront-luxury-stay">
-                  <Link href="/furusato-tax-three-great-ports-waterfront-luxury-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-beautiful-ports-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大美港＆客船クルーズ・ウォーターフロント名門ホテル</span>
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-rapid-currents-strait-stay">
-                  <Link href="/furusato-tax-three-great-rapid-currents-strait-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-rapid-tidal-currents-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大急潮＆豪快うず潮パノラマ・激流海峡オーシャンビュー宿</span>
                   </Link>
@@ -2234,7 +2210,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-rapids-river-activity-stay">
-                  <Link href="/furusato-tax-three-great-rapids-river-activity-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-rapids-river-boat-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大急流＆爽快川下り・リバーアクティビティ名宿</span>
                   </Link>
@@ -2246,7 +2222,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-rapids-river-stay">
-                  <Link href="/furusato-tax-three-great-rapids-river-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-rapids-river-boat-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大急流の豪快な舟下りと大自然リバーサイド温泉宿</span>
                   </Link>
@@ -2264,13 +2240,13 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-sand-dunes-resort-stay">
-                  <Link href="/furusato-tax-three-great-sand-dunes-resort-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-sand-dunes-coastal-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大砂丘＆雄大パノラマ・砂の絶景リゾート宿</span>
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-sand-dunes-stay">
-                  <Link href="/furusato-tax-three-great-sand-dunes-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-sand-dunes-coastal-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大砂丘＆雄大な風紋美と夕日オーシャンビュー宿</span>
                   </Link>
@@ -2318,7 +2294,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-waterfalls-resort-stay">
-                  <Link href="/furusato-tax-three-great-waterfalls-resort-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-waterfalls-onsen-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大名瀑＆豪快な水煙と滝見リゾート・温泉宿</span>
                   </Link>
@@ -2353,7 +2329,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-ancient-salt-trails-heritage-stay">
-                  <Link href="/furusato-tax-three-great-ancient-salt-trails-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-ancient-trails-historic-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大塩の道＆歴史古道トレッキングと日本海の塩・山の幸美食宿</span>
                   </Link>
@@ -2371,7 +2347,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-beautiful-forests-stay">
-                  <Link href="/furusato-tax-three-great-beautiful-forests-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-beautiful-forests-wood-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿</span>
                   </Link>
@@ -2401,7 +2377,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-caves-underground-stay">
-                  <Link href="/furusato-tax-three-great-caves-underground-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-limestone-caves-mystery-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大鍾乳洞の神秘の地底美と山麓名湯宿</span>
                   </Link>
@@ -2443,7 +2419,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-karsts-highland-stay">
-                  <Link href="/furusato-tax-three-great-karsts-highland-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-karsts-highland-drive-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大カルストの白銀石灰岩パノラマと高原リゾート宿</span>
                   </Link>
@@ -2461,7 +2437,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-limestone-caves-stay">
-                  <Link href="/furusato-tax-three-great-limestone-caves-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-limestone-caves-mystery-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大鍾乳洞＆地底の神秘美・涼感アドベンチャー宿</span>
                   </Link>
@@ -2479,7 +2455,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-scenic-wonders-stay">
-                  <Link href="/furusato-tax-three-great-scenic-wonders-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-wonders-rock-scenery-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大奇勝の壮麗な岩壁美と秘湯宿</span>
                   </Link>
@@ -2688,7 +2664,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-illuminations-resort-stay">
-                  <Link href="/furusato-tax-three-great-illuminations-resort-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-illuminations-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大イルミネーション直結リゾートホテル</span>
                   </Link>
@@ -2718,7 +2694,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-valley-train-views-scenic-stay">
-                  <Link href="/furusato-tax-three-great-valley-train-views-scenic-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-train-views-scenic-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大渓谷鉄道＆嵯峨野トロッコ・大井川SL・只見線の絶景鉄道旅と名湯宿</span>
                   </Link>
@@ -2771,7 +2747,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-fireworks-resort-stay">
-                  <Link href="/furusato-tax-three-great-fireworks-resort-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-fireworks-riverside-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大花火大会の特等席と快適眺望ホテル</span>
                   </Link>
@@ -2865,7 +2841,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-ancient-glass-craft-towns-stay">
-                  <Link href="/furusato-tax-three-great-ancient-glass-craft-towns-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-glass-craft-towns-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大ガラスの街＆煌めく切子・吹きガラス体験と海辺・湖畔の眺望宿</span>
                   </Link>
@@ -2948,7 +2924,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-bridges-history-stay">
-                  <Link href="/furusato-tax-three-great-bridges-history-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-bridges-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大名橋＆伝統建築美を渡る歴史街道宿</span>
                   </Link>
@@ -2960,7 +2936,7 @@ export default function TravelSavingsGuide() {
                   </Link>
                 </li>
                 <li key="furusato-tax-three-great-stone-bridges-heritage-stay">
-                  <Link href="/furusato-tax-three-great-stone-bridges-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                  <Link href="/furusato-tax-three-great-bridges-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                     <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                     <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大眼鏡橋＆石造アーチの造形美・川風感じる水辺宿</span>
                   </Link>
@@ -3197,6 +3173,16 @@ export default function TravelSavingsGuide() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"旅行費を最大30%安くする裏ワザ7選"} url={"https://croud-travel.pages.dev/travel-savings-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="travel-savings-guide" />
 </div>

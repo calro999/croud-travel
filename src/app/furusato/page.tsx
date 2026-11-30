@@ -174,51 +174,12 @@ export default function FurusatoPage() {
     ],
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "楽天トラベルのふるさと納税クーポンの実質負担が2,000円になる仕組みとは？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "ふるさと納税制度では、年間の寄付総額のうち2,000円を超える部分について、原則として所得税の還付および住民税の控除が受けられます。寄付金額の最大30%相当の楽天トラベル宿泊クーポンが進呈されるため、上限額の範囲内であれば自己負担実質2,000円のみで宿泊券クーポンを獲得できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "すでに予約済みの宿泊予約にふるさと納税クーポンを後から適用できますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "はい、楽天トラベルのふるさと納税クーポンは「予約後のあとから適用」に対応しています。予約詳細画面から獲得したふるさと納税クーポンを選択して再計算するだけで、予約を取り直すことなく割引が適用されます。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "ふるさと納税宿泊クーポンの有効期限はどのくらいありますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "楽天トラベルのふるさと納税クーポンは、寄付翌日から「最長3年間」有効です。年末の駆け込み寄付でクーポンだけ確保しておき、翌年や翌々年のゴールデンウィーク・夏休み・記念日旅行にゆっくり使うことが可能です。"
-        }
-      },
-      {
-        "@type": "Question",
-        name: "楽天の「5と0のつく日」クーポンや他の割引と併用できますか？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "はい、楽天トラベルでは自治体発行クーポン（ふるさと納税クーポン）と、楽天トラベルが発行する他のキャンペーンクーポン（例: 宿クーポンや5と0のつく日クーポンなど）の併用が可能なプランが多数用意されています。併用することで半額以下の破格で宿泊することも可能です。"
-        }
-      }
-    ]
-  };
 
   return (
     <div className="space-y-12 md:space-y-16 max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10">
       {/* 構造化データ */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-
+      
       {/* パンくずリスト */}
       <nav aria-label="Breadcrumb" className="text-xs text-emerald-950/60 flex items-center gap-2">
         <Link href="/" className="hover:text-emerald-900 transition underline underline-offset-2">ホーム</Link>
@@ -239,6 +200,13 @@ export default function FurusatoPage() {
             <span className="bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-300 bg-clip-text text-transparent">
               宿泊クーポン完全活用ガイド
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           {/* 📢 ポイント付与終了と旅行クーポンの明記 */}
           <div className="p-3 bg-white/10 rounded-xl border border-white/20 text-xs text-amber-100 leading-relaxed">
@@ -814,7 +782,7 @@ export default function FurusatoPage() {
               </a>
               <a href="/furusato-tax-hida-furukawa-okuhida-autumn-stay/" className="p-2.5 rounded-xl border border-stone-100 hover:border-amber-400 hover:bg-amber-50/50 transition flex items-start gap-2 group/item">
                 <span className="text-amber-500 font-bold shrink-0 mt-0.5">›</span>
-                <span className="text-stone-700 group-hover/item:text-amber-900 leading-snug font-medium">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の紅葉露天・最高級…</span>
+                <span className="text-stone-700 group-hover/item:text-amber-900 leading-snug font-medium">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の紅葉露天・極上…</span>
               </a>
               <a href="/furusato-tax-hida-seseragi-highway-autumn-stay/" className="p-2.5 rounded-xl border border-stone-100 hover:border-amber-400 hover:bg-amber-50/50 transition flex items-start gap-2 group/item">
                 <span className="text-amber-500 font-bold shrink-0 mt-0.5">›</span>
@@ -1859,7 +1827,7 @@ export default function FurusatoPage() {
               </a>
               <a href="/furusato-tax-kuroge-wagyu-teppanyaki-luxury-stay/" className="p-2.5 rounded-xl border border-stone-100 hover:border-amber-400 hover:bg-amber-50/50 transition flex items-start gap-2 group/item">
                 <span className="text-amber-500 font-bold shrink-0 mt-0.5">›</span>
-                <span className="text-stone-700 group-hover/item:text-amber-900 leading-snug font-medium">最高級黒毛和牛ステーキ＆鉄板焼きカウンター宿</span>
+                <span className="text-stone-700 group-hover/item:text-amber-900 leading-snug font-medium">極上黒毛和牛ステーキ＆鉄板焼きカウンター宿</span>
               </a>
               <a href="/furusato-tax-lake-biwa-metasequoia-autumn-leaves-stay/" className="p-2.5 rounded-xl border border-stone-100 hover:border-amber-400 hover:bg-amber-50/50 transition flex items-start gap-2 group/item">
                 <span className="text-amber-500 font-bold shrink-0 mt-0.5">›</span>
@@ -3478,6 +3446,15 @@ export default function FurusatoPage() {
         hotelName="楽天トラベル ふるさと納税宿泊クーポン"
         price="寄付額の最大30%相当還元"
       />
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

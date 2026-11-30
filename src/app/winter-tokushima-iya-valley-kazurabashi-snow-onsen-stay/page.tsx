@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡・ケーブルカーで行く谷底秘湯露天風呂＆阿波尾鶏を堪能する名宿5選',
-  description: '11月晩秋の紅葉から12月・1月の白銀の世界へと移り変わる徳島県・祖谷渓谷（いやけいこく）。岐阜県の白川郷。',
+  title: '【冬の徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡',
+  description: '11月晩秋の紅葉から12月・1月の白銀の世界へと移り変わる徳島県・祖谷渓谷（いやけいこく）。岐阜県の白川郷。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '祖谷のかずら橋 冬, 祖谷温泉 宿泊, ホテル祖谷温泉 ケーブルカー, 大歩危峡まんなか, ホテルかずら橋, サンリバー大歩危, ホテル秘境の湯, 大歩危 こたつ舟, 阿波尾鶏, 祖谷そば, 11月 12月 1月 徳島旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tokushima-iya-valley-kazurabashi-snow-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡・ケーブルカーで行く谷底秘湯露天風呂＆阿波尾鶏を堪能する名宿5選',
-    description: '11月晩秋の紅葉から12月・1月の白銀の世界へと移り変わる徳島県・祖谷渓谷（いやけいこく）。岐阜県の白川郷。',
+    title: '【冬の徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡',
+    description: '11月晩秋の紅葉から12月・1月の白銀の世界へと移り変わる徳島県・祖谷渓谷（いやけいこく）。岐阜県の白川郷。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tokushima-iya-valley-kazurabashi-snow-onsen-stay/',
     siteName: '旅宿クラウド',
     images: [
@@ -284,6 +284,13 @@ export default function TokushimaIyaValleyWinterPage() {
             11月・12月・1月 冬の四国・日本三大秘境「祖谷のかずら橋」雪景色＆谷底自噴露天風呂特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月徳島」日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡・ケーブルカーで行く谷底秘湯露天風呂＆阿波尾鶏を堪能する名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             白川郷、椎葉村と並び「日本三大秘境」と称される四国の山懐・祖谷渓谷。国指定重要有形民俗文化財「祖谷のかずら橋」が白銀の雪化粧をまとい、眼下には透き通る祖谷川のエメラルドグリーンが息を呑む静寂を描き出します。傾斜42度の専用ケーブルカーで下る谷底の源泉掛け流し露天風呂、大歩危峡の風情あふれるこたつ舟、そして囲炉裏端で焼き上げる阿波尾鶏と素朴な祖谷そば。日常の喧騒から完全に解き放たれる冬の秘境旅へご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function TokushimaIyaValleyWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡・ケーブルカーで行く谷底秘湯露天風呂＆阿波尾鶏を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-iya-valley-kazurabashi-snow-onsen-stay/"} />
+        <ShareButtons title={"【冬の徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡"} url={"https://croud-travel.pages.dev/winter-tokushima-iya-valley-kazurabashi-snow-onsen-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -670,7 +677,17 @@ export default function TokushimaIyaValleyWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡・ケーブルカーで行く谷底秘湯露天風呂＆阿波尾鶏を堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-tokushima-iya-valley-kazurabashi-snow-onsen-stay/"} />
+        <ShareButtons title={"【冬の徳島】日本三大秘境・冬の祖谷渓谷「祖谷のかずら橋」雪景色と大歩危峡"} url={"https://croud-travel.pages.dev/winter-tokushima-iya-valley-kazurabashi-snow-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokushima-iya-valley-kazurabashi-snow-onsen-stay" />
 </div>

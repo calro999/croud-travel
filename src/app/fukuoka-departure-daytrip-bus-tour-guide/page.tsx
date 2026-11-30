@@ -168,6 +168,13 @@ export default function FukuokaDepartureDaytripBusTourPage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight leading-tight md:leading-[1.2] text-white">「福岡・博多発 日帰りバスツアー」 <br /> <span className="text-teal-300">呼子活イカ・由布院温泉街散策・阿蘇カルデラ絶景</span> <span className="text-teal-100">の格安ツアー比較</span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-teal-100/90 text-sm md:text-base max-w-3xl leading-relaxed pt-2">
             博多駅・天神から出発する人気日帰りバスツアーを完全ナビ！佐賀呼子の透明な活きイカ会席、大分湯布院の金鱗湖散策と立ち寄り温泉、熊本阿蘇の雄大なカルデラとあか牛ランチまで、電車や車より手軽でコスパ抜群な九州日帰り旅の決定版。
@@ -198,7 +205,7 @@ export default function FukuokaDepartureDaytripBusTourPage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「呼子活イカ・由布院温泉街散策・阿蘇カルデラ絶景の格安ツアー比較」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"福岡・博多発 日帰りバスツアー：呼子活イカ・由布院温泉街散策・阿蘇カルデラ絶景の格安ツアー比較エリアでは、「由布院温泉　楓の小舎」（楽天評価★4.54・クチコミ283件、所在地：大分県由布市湯布院町川上1270-28）をはじめとする宿を拠点にし、最寄り駅（由布院）やアクセス条件（湯布院ＩＣより車で８分。由布院駅よりタクシーで５分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「由布院温泉　ゆふいん山水館」は1名あたり¥8,800〜）や駐車場条件（有り　１０台　無料　予約不要）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「呼子活イカ・由布院温泉街散策・阿蘇カルデラ絶景の格安ツアー比較」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 福岡・博多発 日帰りバスツアー：呼子活イカ・由布院温泉街散策・阿蘇カルデラ絶景の格安ツアー比較では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* 🌟 Official Banner Section */}
         <section className="bg-gradient-to-r from-teal-700 via-teal-600 to-cyan-700 rounded-3xl p-6 md:p-8 text-white shadow-xl shadow-teal-950/10 flex flex-col items-center justify-between gap-6 border border-teal-400/30">
@@ -374,7 +381,7 @@ export default function FukuokaDepartureDaytripBusTourPage() {
                           {hotel.hotelName}
                         </div>
                       )}
-                      {hotel.hotelMinCharge > 0 && (
+                      ,{hotel.hotelMinCharge > 0 && (
                         <span className="absolute bottom-2 right-2 text-[10px] font-black bg-teal-950/90 text-teal-300 px-2 py-0.5 rounded shadow">
                           ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                         </span>
@@ -550,6 +557,16 @@ export default function FukuokaDepartureDaytripBusTourPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"福岡・博多発 日帰りバスツアー：呼子活イカ・由布院温泉街散策・阿蘇カルデラ絶景の格安ツアー比較"} url={"https://croud-travel.pages.dev/fukuoka-departure-daytrip-bus-tour-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="fukuoka-departure-daytrip-bus-tour-guide" />
 </div>

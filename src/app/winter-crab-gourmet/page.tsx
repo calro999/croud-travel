@@ -52,7 +52,7 @@ export default function SeasonalFeaturePage() {
     "key": "echizen_crab",
     "title": "2. 福井・越前海岸＆三国温泉（皇室献上品質！本場の越前ガニを食す）",
     "timing": "カニ漁解禁：11月上旬〜翌年3月下旬",
-    "desc": "黄色いタグが最高級の証である「越前ガニ」。日本海の荒波を望む三国温泉や越前海岸沿いの料理旅館では、水揚げ当日の活ガニを豪快に茹で上げ、濃厚なカニ味噌と上品な甘みの身を心ゆくまで堪能できます。",
+    "desc": "黄色いタグが極上の証である「越前ガニ」。日本海の荒波を望む三国温泉や越前海岸沿いの料理旅館では、水揚げ当日の活ガニを豪快に茹で上げ、濃厚なカニ味噌と上品な甘みの身を心ゆくまで堪能できます。",
     "spots": "東尋坊、三国のレトロな町並み、越前がにミュージアム、越前松島水族館、あわら温泉",
     "access": "北陸新幹線「芦原温泉駅」または「福井駅」より車・路線バスで約30〜45分。",
     "tip": "三国港近くの宿では「茹でたて熱々」の越前ガニを丸ごと1杯提供するプランが名物。三国温泉の夕日と日本海ビュー露天風呂も格別です。"
@@ -110,6 +110,13 @@ export default function SeasonalFeaturePage() {
             WINTER GOURMET
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「冬の味覚」カニ食べ尽くし＆絶景雪見温泉旅館 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-amber-100/90 leading-relaxed">
             冬の旅の醍醐味といえば、獲れたて極上のカニ料理と雪見露天風呂。茹でガニ、カニ刺し、焼きガニ、カニすき鍋から甲羅酒まで。北陸・山陰の名湯旅館で極上の美食ステイを。
           </p>
@@ -191,7 +198,7 @@ export default function SeasonalFeaturePage() {
                               {hotel.hotelName}
                             </div>
                           )}
-                          {hotel.hotelMinCharge > 0 && (
+                          ,{hotel.hotelMinCharge > 0 && (
                             <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                               ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                             </span>
@@ -246,6 +253,16 @@ export default function SeasonalFeaturePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【冬の味覚】カニ食べ尽くし＆絶景雪見温泉旅館 完全ガイド"} url={"https://croud-travel.pages.dev/winter-crab-gourmet/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-crab-gourmet" />
 </div>

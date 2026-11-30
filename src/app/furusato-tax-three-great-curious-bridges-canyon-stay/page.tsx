@@ -58,6 +58,13 @@ export default function Page() {
             日本三奇橋・建築と渓谷美特集
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6 leading-tight">日本三奇橋＆スリル満点の名橋・渓谷宿×ふるさと納税ガイド ｜ 日本全国・旅宿クラウド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-normal">
             先人たちの驚異的な木造建築美！山口「錦帯橋」五連の木造アーチ橋とアパホテル山口岩国駅前西、山梨「甲斐の猿橋」橋脚を使わない刎橋構造と石和温泉ホテル平安、徳島「祖谷のかずら橋」足元が透けるスリルと秘境の新祖谷温泉ホテルかずら橋。日本三奇橋の絶景と渓谷美を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。
           </p>
@@ -82,7 +89,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「アパホテル〈山口岩国駅前西〉」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「アパホテル〈山口岩国駅前西〉」へは、JR山陽本線「岩国駅」（西口）より徒歩5分。最寄りの岩国駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「アパホテル〈山口岩国駅前西〉」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「アパホテル〈山口岩国駅前西〉」は『JR山陽本線「岩国駅」徒歩5分の好立地！50型大型テレビ、Wi-Fi6完備のビジネス・観光』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「アパホテル〈山口岩国駅前西〉」と「石和温泉 ホテル平安」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「アパホテル〈山口岩国駅前西〉」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「アパホテル〈山口岩国駅前西〉」へは、JR山陽本線「岩国駅」（西口）より徒歩5分。最寄りの岩国駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「アパホテル〈山口岩国駅前西〉」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「アパホテル〈山口岩国駅前西〉」は『JR山陽本線「岩国駅」徒歩5分の好立地！50型大型テレビ、Wi-Fi6完備のビジネス・観光の新拠点！』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「アパホテル〈山口岩国駅前西〉」と「石和温泉 ホテル平安」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         {/* Intro Lead */}
         <section className="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 backdrop-blur shadow-2xl">
@@ -398,7 +405,7 @@ export default function Page() {
             </Link>
             <Link
               key="1"
-              href="/furusato-tax-three-great-gorges-canyon-scenery-stay/"
+              href="/furusato-tax-three-great-gorges-canyon-onsen-stay/"
               className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition flex flex-col justify-between group"
             >
               <div>
@@ -686,6 +693,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三奇橋＆スリル満点の名橋・渓谷宿×ふるさと納税ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-curious-bridges-canyon-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-curious-bridges-canyon-stay" />
 </div>

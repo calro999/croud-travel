@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選',
+  title: '【冬の皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選',
   description: '日本海美保湾と秀峰・大山の白銀雪景色を望む「海の温泉」鳥取県・皆生温泉。11月6日のズワイガニ漁解禁とともに、隣接する境港から直送される一級品のタグ付き活松葉ガニ会席が開幕。ミネラル豊富な塩化物泉の美肌湯と、鳥取和牛オレイン55を堪能する冬の山陰美食宿ガイド。',
   keywords: '皆生温泉 宿泊 11月 12月, 皆生温泉 カニ 解禁, 境港 松葉ガニ 旅館 皆生, 皆生游月, 華水亭 皆生温泉, 大山 雪景色 皆生温泉, 鳥取和牛 オレイン55, 海の温泉 塩化物泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tottori-kaike-onsen-matsuba-crab-stay/",
   },
   openGraph: {
-    title: '【11・12月皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選',
+    title: '【冬の皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選',
     description: '日本海美保湾と秀峰・大山の白銀雪景色を望む「海の温泉」鳥取県・皆生温泉。11月6日のズワイガニ漁解禁とともに、隣接する境港から直送される一級品のタグ付き活松葉ガニ会席が開幕。ミネラル豊富な塩化物泉の美肌湯と、鳥取和牛オレイン55を堪能する冬の山陰美食宿ガイド。',
     url: 'https://croud-travel.pages.dev/winter-tottori-kaike-onsen-matsuba-crab-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/168732/168732.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選",
+        alt: "【冬の皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function KaikeWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-tottori-kaike-onsen-matsuba-crab-stay#article",
-        "headline": "【11・12月皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選",
+        "headline": "【冬の皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選",
         "description": "日本海美保湾と秀峰・大山の白銀雪景色を望む「海の温泉」鳥取県・皆生温泉。11月6日のズワイガニ漁解禁とともに、隣接する境港から直送される一級品のタグ付き活松葉ガニ会席が開幕。ミネラル豊富な塩化物泉の美肌湯と、鳥取和牛オレイン55を堪能する冬の山陰美食宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/168732/168732.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -262,6 +262,13 @@ export default function KaikeWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月皆生温泉の大山雪景色とカニ漁解禁】<br className="hidden sm:inline" />
             日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             11月6日、日本海屈指のカニ水揚げを誇る境港で冬の松葉ガニ漁が一斉解禁。弓ヶ浜の波打ち際から湧く美肌の塩化物泉。白銀に輝く秀峰・大山の冠雪パノラマを望み、青タグ付き極上活松葉ガニと鳥取和牛オレイン55に酔いしれる冬の山陰旅。
           </p>
@@ -272,7 +279,7 @@ export default function KaikeWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-kaike-onsen-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-kaike-onsen-matsuba-crab-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -406,7 +413,7 @@ export default function KaikeWinterPage() {
             11月下旬になると大山山頂に純白の初雪が降り積もり、12月には山全体が雪化粧をまといます。皆生温泉の露天風呂から望む、冬の荒々しい日本海のコバルトブルーと、白銀に輝く大山のコントラストは、山陰の冬旅を象徴する無二の絶景パノラマです。
           </p>
           <p className="text-stone-700 leading-relaxed text-sm sm:text-base">
-            また、11月6日のカニ解禁で絶対に味わいたいのが、雌のズワイガニである「親ガニ（セコガニ・コッペガニ）」です。雄の松葉ガニに比べて小ぶりですが、甲羅の内側にある鮮やかなオレンジ色の「内子（うちこ）」と、腹に抱えたプチプチ食感の「外子（そとこ）」、そして濃厚なカニ味噌が凝縮された冬の宝箱。資源保護のため漁期が12月末までの約2ヶ月間と極めて短く、地元の名物「親ガニ汁」や甲羅盛りとして、初冬の皆生温泉を訪れる美食家だけが味わえる至高の季節限定品です。
+            また、11月6日のカニ解禁でぜひ味わいたいのが、雌のズワイガニである「親ガニ（セコガニ・コッペガニ）」です。雄の松葉ガニに比べて小ぶりですが、甲羅の内側にある鮮やかなオレンジ色の「内子（うちこ）」と、腹に抱えたプチプチ食感の「外子（そとこ）」、そして濃厚なカニ味噌が凝縮された冬の宝箱。資源保護のため漁期が12月末までの約2ヶ月間と極めて短く、地元の名物「親ガニ汁」や甲羅盛りとして、初冬の皆生温泉を訪れる美食家だけが味わえる至高の季節限定品です。
           </p>
         </section>
 
@@ -675,7 +682,17 @@ export default function KaikeWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-kaike-onsen-matsuba-crab-stay/"} />
+        <ShareButtons title={"【冬の皆生温泉の大山雪景色とカニ漁解禁】日本海の美肌塩湯・11月解禁境港活松葉ガニ＆鳥取和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-kaike-onsen-matsuba-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tottori-kaike-onsen-matsuba-crab-stay" />
 </div>

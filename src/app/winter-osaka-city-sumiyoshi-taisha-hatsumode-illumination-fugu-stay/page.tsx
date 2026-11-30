@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景・天然温泉に寛ぐ名宿5選',
-  description: '冬の大阪は、全長4kmに及ぶ世界最大級の御堂筋イルミネーションや中之島「OSAKA光のルネサンス」が街を眩く彩り。',
+  title: '【冬の大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景',
+  description: '冬の大阪は、全長4kmに及ぶ世界最大級の御堂筋イルミネーションや中之島「OSAKA光のルネサンス」が街を眩く彩り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '大阪 ホテル, 御堂筋 イルミネーション, 住吉大社 初詣, スイスホテル南海大阪, コンラッド大阪, 御宿野乃 大阪淀屋橋, 大阪 てっちり, 11月 12月 1月 大阪 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景・天然温泉に寛ぐ名宿5選',
-    description: '冬の大阪は、全長4kmに及ぶ世界最大級の御堂筋イルミネーションや中之島「OSAKA光のルネサンス」が街を眩く彩り。',
+    title: '【冬の大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景',
+    description: '冬の大阪は、全長4kmに及ぶ世界最大級の御堂筋イルミネーションや中之島「OSAKA光のルネサンス」が街を眩く彩り。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay/',
     type: 'article'
   }
@@ -55,7 +55,7 @@ export default function OsakaCityWinterFeaturePage() {
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F162668%2F162668.html",
               story: "水都大阪の象徴・中之島フェスティバルタワー・ウェストの最高層階（33〜40階）に位置する「コンラッド大阪」。「Your Address in the Sky（空のアドレス）」をコンセプトに掲げ、地上200mからの360度パノラマビューが旅人を迎えます。ロビーに足を踏み入れた瞬間、風神雷神をイメージした壮大なアートと全面ガラス窓から広がる冬の大阪の摩天楼が圧倒的な非日常を演出。冬期は眼下の中之島公園や堂島川沿いが「OSAKA光のルネサンス」で幻想的な光に包まれます。客室は全室50平米以上の贅沢な広さを誇り、独立した円形バスタブからも絶景を堪能。洗練されたダイニングで味わうグリル料理や鉄板焼きは記念日ステイにも最高の選択肢です。",
               roomTip: "プレミアムビュールーム（キング/ツイン）。地上約200mから大阪の街並みと淀川、遠く六甲山系まで見晴らす息をのむ大パノラマ。",
-              gourmetTip: "「アトモス・ダイニング冬のビュッフェ＆蔵・鉄板焼」。最高級黒毛和牛と冬の新鮮魚介をシェフが目の前で焼き上げる極上の美食体験。",
+              gourmetTip: "「アトモス・ダイニング冬のビュッフェ＆蔵・鉄板焼」。極上黒毛和牛と冬の新鮮魚介をシェフが目の前で焼き上げる極上の美食体験。",
               highlights: [
                 "中之島最高層地上200mの天空ラグジュアリー・全室50㎡以上・OSAKA光のルネサンス至近",
                 "風神雷神のアート空間・天空の絶景バーとミシュラン掲載の鉄板焼ダイニング",
@@ -165,14 +165,14 @@ export default function OsakaCityWinterFeaturePage() {
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "【11・12・1月大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景・天然温泉に寛ぐ名宿5選",
+            "name": "【冬の大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景",
             "item": 'https://croud-travel.pages.dev/winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay/'
           }
         ]
       },
       {
         "@type": "Article",
-        "headline": "【11・12・1月大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景・天然温泉に寛ぐ名宿5選",
+        "headline": "【冬の大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景",
         "description": "冬の大阪は、全長4kmに及ぶ世界最大級の御堂筋イルミネーションや中之島「OSAKA光のルネサンス」が街を眩く彩り、新春には全国2300社の総本社・住吉大社が初詣の活気に包まれる華やかな季節。大阪人がこよなく愛する冬の味覚の王様「本場てっちり（とらふぐ鍋）」や黒毛和牛、なにわ割烹を堪能。地上200mの絶景パノラマや都心の天然温泉に癒やされる厳選宿5選をご案内します。",
         "author": {
           "@type": "Organization",
@@ -188,53 +188,7 @@ export default function OsakaCityWinterFeaturePage() {
         },
         "datePublished": "2026-11-01",
         "dateModified": "2026-11-15"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬（11月〜1月）の大阪イルミネーション（御堂筋・中之島）の見どころと開催期間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大阪の冬を代表するイベント「大阪・光の饗宴」は、主に11月上旬から12月下旬（一部1月まで）に開催されます。中心となる「御堂筋イルミネーション」は梅田から難波までの約4kmにわたり、エリアごとに異なるカラー（シャンパンゴールド、ブルー、パープル、ピンク等）の光で街路樹が彩られる世界記録級のスケールです。また中之島エリアで開催される「OSAKA光のルネサンス」では、国指定重要文化財である大阪市中央公会堂の壁面に映し出されるプロジェクションマッピングや水辺のライトアップが圧巻の美しさを誇ります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "全国総本社・住吉大社の新春初詣（1月）の特徴、見どころ、混雑回避のポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "住吉大社は全国に約2,300社ある住吉神社の総本社で、三が日には例年200万人以上の参拝客が訪れる関西屈指の初詣スポットです。名物の「反橋（太鼓橋）」を渡ることで罪や穢れが祓われるとされ、本殿4棟はすべて国宝に指定されています。境内の「五所御前」で小石に書かれた「五・大・力」の文字を探してお守りにする五大力信仰や、楠珺社の招福猫（初辰まいり）も大人気です。三が日の日中は大変混み合うため、早朝6時〜8時頃、または夕方16時以降の参拝が比較的スムーズです。なんば駅から南海本線で約9分（住吉大社駅下車すぐ）とアクセスも極めて良好です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "大阪の冬の代表グルメ「てっちり（とらふぐ）」の魅力とおすすめの楽しみ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大阪は日本全国のとらふぐ消費量の約6割を占めると言われる「ふぐの本場」です。冬の寒さとともに身が引き締まり、旨みとコラーゲンが凝縮する11月〜1月が最高潮の旬。大阪ではふぐちり鍋を「てっちり（鉄砲のちり鍋）」、刺身を「てっさ」と呼びます。昆布出汁にぶつ切りのふぐ、白菜、春菊、豆腐を入れ、自家製ポン酢と紅葉おろしでいただく熱々のてっちりは絶品。鍋の最後にとらふぐの濃厚な出汁をたっぷり吸わせた卵雑炊と、香ばしいひれ酒を合わせるのが大阪通の至福の冬の宴です。黒門市場周辺やミナミ、北新地に名店が多数集まっています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の大阪市内の気候、気温、観光に適した服装は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大阪市内の11月は平均気温約13℃（日中は18℃前後、朝晩は10℃前後）と過ごしやすいですが、12月に入ると平均気温約8℃、1月は平均気温約6℃（最低気温は1〜2℃）まで下がります。海や川に近いため「堂島川」「道頓堀川」周辺や大阪ベイエリアではビル風や寒風が吹き抜け、体感温度は低くなります。御堂筋イルミネーションや夜景観賞、住吉大社での参拝など屋外を歩く時間が長くなるため、防風性のあるダウンジャケットやコート、マフラー、手袋などの防寒対策を万全に整えておくのが安心です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "大阪で夜景やイルミネーションを効率よく楽しむ宿泊エリアの選び方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "御堂筋イルミネーションを中心にミナミのグルメを満喫したいなら「なんば・心斎橋エリア」がベスト。南海電鉄で住吉大社へ直行できる利便性も抜群です。中之島光のルネサンスや水都の洗練された雰囲気を味わうなら「中之島・淀屋橋・北浜エリア」、大阪湾の夕日とパノラマ夜景、USJや海遊館も視野に入れるなら「弁天町・ベイエリア」が最適です。目的や好みの滞在スタイルに合わせてホテルを選ぶことで、冬の大阪ステイの満足度が格段に上がります。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
 
@@ -253,6 +207,13 @@ export default function OsakaCityWinterFeaturePage() {
             11月・12月・1月冬の特選旅｜大阪・御堂筋＆住吉大社
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！<br className="hidden sm:inline" /> 本場てっちりと煌めく夜景・天然温泉に寛ぐ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             水都大阪が一年で最も眩い輝きを放つ冬。全長4kmの光の街道「御堂筋イルミネーション」や中之島の水辺を彩る「OSAKA光のルネサンス」が都会の夜を幻想的に染め上げ、新春には全国2300社の総本社・住吉大社が開運厄除けの初詣客で賑わいます。大阪人が愛してやまない冬の味覚の王様「本場てっちり（とらふぐ鍋）」となにわ割烹に舌鼓を打ち、地上高層ホテルの絶景や都心の天然温泉に癒やされる特別な冬ステイをご提案します。
           </p>
@@ -264,7 +225,7 @@ export default function OsakaCityWinterFeaturePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景・天然温泉に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay/"} />
+        <ShareButtons title={"【冬の大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景"} url={"https://croud-travel.pages.dev/winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -591,7 +552,17 @@ export default function OsakaCityWinterFeaturePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景・天然温泉に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay/"} />
+        <ShareButtons title={"【冬の大阪】冬の大阪・住吉大社新春初詣＆御堂筋イルミネーション！本場てっちりと煌めく夜景"} url={"https://croud-travel.pages.dev/winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-osaka-city-sumiyoshi-taisha-hatsumode-illumination-fugu-stay" />
 </div>

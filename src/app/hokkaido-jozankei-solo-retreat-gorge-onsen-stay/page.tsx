@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/hokkaido-jozankei-solo-retreat-gorge-onsen-stay/" },
   title: "札幌の奥座敷・定山渓温泉ひとり旅・豊平川渓谷おこもり：全室客室温泉露天・囲炉裏会席・源泉掛け流し湯守",
-  description: '原生林と豊平川の深い渓谷美に包まれる札幌の奥座敷・定山渓温泉！全室展望風呂付きで広大な敷地に静寂が広がる最高峰リゾート「奥定山渓温泉 佳松御苑」、民芸調の温もりと囲炉裏焼き・手作り温泉情緒が口コミ★4.6超の「ぬくもりの宿 ふる川」、名門の伝統と多彩な大浴場を誇る「定山渓第一寶亭留 翠山亭」を楽天API最新データに基づき徹底比較。',
+  description: '原生林と豊平川の深い渓谷美に包まれる札幌の奥座敷・定山渓温泉！全室展望風呂付きで広大な敷地に静寂が広がる最高峰リゾート「奥定山渓温泉 佳松御苑」、民芸調の温もりと囲炉裏焼き・手作り温泉情緒が口コミ★4.6超の「ぬくもりの宿 ふる川」、名門の伝統と多彩な大浴場を誇る「定山渓第一寶亭留 翠山亭」を楽天API最新デ…',
   keywords: '定山渓温泉 一人旅 宿,定山渓 ホテル 一人 温泉,佳松御苑 定山渓,ぬくもりの宿ふる川,定山渓第一寶亭留翠山亭,定山渓 ひとり旅 おこもり',
   openGraph: {
     title: "札幌の奥座敷・定山渓温泉ひとり旅・豊平川渓谷おこもり：全室客室温泉露天・囲炉裏会席・源泉掛け流し湯守",
-    description: '原生林と豊平川の深い渓谷美に包まれる札幌の奥座敷・定山渓温泉！全室展望風呂付きで広大な敷地に静寂が広がる最高峰リゾート「奥定山渓温泉 佳松御苑」、民芸調の温もりと囲炉裏焼き・手作り温泉情緒が口コミ★4.6超の「ぬくもりの宿 ふる川」、名門の伝統と多彩な大浴場を誇る「定山渓第一寶亭留 翠山亭」を楽天API最新データに基づき徹底比較。',
+    description: '原生林と豊平川の深い渓谷美に包まれる札幌の奥座敷・定山渓温泉！全室展望風呂付きで広大な敷地に静寂が広がる最高峰リゾート「奥定山渓温泉 佳松御苑」、民芸調の温もりと囲炉裏焼き・手作り温泉情緒が口コミ★4.6超の「ぬくもりの宿 ふる川」、名門の伝統と多彩な大浴場を誇る「定山渓第一寶亭留 翠山亭」を楽天API最新デ…',
     url: 'https://croud-travel.pages.dev/hokkaido-jozankei-solo-retreat-gorge-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -24,7 +24,7 @@ export default function ArticlePage() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: '札幌の奥座敷・定山渓温泉ひとり旅・豊平川渓谷おこもり：全室客室温泉露天・囲炉裏会席・源泉掛け流し湯守！札幌直通バス60分の極上リトリート厳選3宿',
-    description: '原生林と豊平川の深い渓谷美に包まれる札幌の奥座敷・定山渓温泉！全室展望風呂付きで広大な敷地に静寂が広がる最高峰リゾート「奥定山渓温泉 佳松御苑」、民芸調の温もりと囲炉裏焼き・手作り温泉情緒が口コミ★4.6超の「ぬくもりの宿 ふる川」、名門の伝統と多彩な大浴場を誇る「定山渓第一寶亭留 翠山亭」を楽天API最新データに基づき徹底比較。',
+    description: '原生林と豊平川の深い渓谷美に包まれる札幌の奥座敷・定山渓温泉！全室展望風呂付きで広大な敷地に静寂が広がる最高峰リゾート「奥定山渓温泉 佳松御苑」、民芸調の温もりと囲炉裏焼き・手作り温泉情緒が口コミ★4.6超の「ぬくもりの宿 ふる川」、名門の伝統と多彩な大浴場を誇る「定山渓第一寶亭留 翠山亭」を楽天API最新デ…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・出張調査班',
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             北海道・定山渓温泉ひとり旅＆豊平川渓谷おこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「札幌の奥座敷・定山渓温泉ひとり旅・豊平川渓谷おこもり」全室客室温泉露天・囲炉裏会席・源泉掛け流し湯守！札幌直通バス60分の極上リトリート厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -360,7 +367,7 @@ export default function ArticlePage() {
         {/* FAQ Section */}
         
 
-        {/* Internal Link Mesh: Related Features & Prefectures */}
+        ,{/* Internal Link Mesh: Related Features & Prefectures */}
         <section className="bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-200/80">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />

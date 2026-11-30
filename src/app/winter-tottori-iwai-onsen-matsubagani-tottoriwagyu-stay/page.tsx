@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛＆世界ジオパーク浦富海岸を巡る名宿5選',
+  title: '【冬の山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛',
   description: '毎年11月6日、日本海の荒波が冬の始まりを告げると同時に、山陰の海岸線は歓喜に包まれます。冬の味覚の絶対王者「松葉ガニ（ズワイガニの雄）」の。',
   keywords: '岩井温泉 宿泊, 鳥取 松葉ガニ 宿, 活松葉ガニ 解禁 11月 12月, 岩井屋 民藝, 湯かむり温泉, 浦富海岸 ジオパーク, 鳥取和牛オレイン55, 山陰最古の温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tottori-iwai-onsen-matsubagani-tottoriwagyu-stay/"
   },
   openGraph: {
-    title: '【11・12月山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛＆世界ジオパーク浦富海岸を巡る名宿5選',
+    title: '【冬の山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛',
     description: '毎年11月6日、日本海の荒波が冬の始まりを告げると同時に、山陰の海岸線は歓喜に包まれます。冬の味覚の絶対王者「松葉ガニ（ズワイガニの雄）」の。',
     url: 'https://croud-travel.pages.dev/winter-tottori-iwai-onsen-matsubagani-tottoriwagyu-stay/',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function TottoriIwaiUradomeWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛＆世界ジオパーク浦富海岸を巡る名宿5選",
+        "headline": "【冬の山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛",
         "description": "毎年11月6日、日本海の荒波が冬の始まりを告げると同時に、山陰の海岸線は歓喜に包まれます。冬の味覚の絶対王者「松葉ガニ（ズワイガニの雄）」の漁がついに解禁。11月中旬から12月にかけて、鳥取県東部の岩美町は、獲れたての極上松葉ガニを求めて全国から食通が集まる至福の季節を迎えます。近隣の網代港や田後港から直送される松葉ガニは、ぎっしりと詰まった繊細な甘みの身、濃厚で芳醇なカニ味噌が別格。花咲くカニ刺し、香ばしい炭火焼きガニ、熱々のカニ鍋に甲羅酒と、贅を尽くしたカニ尽くし会席は冬旅の最高峰です。この美食の拠点となるのが、奈良時代神亀年間に開湯したと伝わる山陰最古の名湯「岩井温泉（いわいおんせん）」。頭に手ぬぐいを乗せ、柄杓で湯をかぶりながら長湯する奇習「湯かむり」が今に息づく源泉完全かけ流しの硫酸塩泉は、芯まで体を温めて冷えを寄せ付けません。さらに車で10分の浦富海岸では、ユネスコ世界ジオパークに認定された荒波削る洞門や奇岩の冬絶景が広がります。霜降り鳥取和牛オレイン55とともに、初冬の山陰の真髄を味わい尽くす厳選5宿を徹底ガイドします。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function TottoriIwaiUradomeWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "鳥取の「松葉ガニ」の漁期と11月・12月が最もおすすめな理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山陰地方における松葉ガニ（ズワイガニの雄）の漁期は、毎年11月6日から翌年3月20日までと法律で厳格に定められています。特に11月中旬から12月にかけては、解禁直後の初競りで活気にあふれ、脱皮を終えて甲羅が硬くなり身がパンパンに詰まった最も上質なカニが水揚げされます。冷たい日本海の荒波にもまれた松葉ガニは、繊維一本一本に芳醇な甘みがあり、ぎっしり詰まったカニ味噌は濃厚そのもの。初冬こそが本場鳥取で松葉ガニを味わう最高の黄金期です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "岩井温泉に伝わる奇習「湯かむり」とは？その歴史と健康効果は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「湯かむり」は、開湯1300年の歴史を持つ岩井温泉に江戸時代から伝わる独自の入浴法です。手ぬぐいを頭に乗せ、柄杓（ひしゃく）で源泉を頭から何十回もかぶりながら長湯をします。これは、温泉成分によるのぼせを防ぎつつ、頭部の血行を促進して脳卒中や高血圧を予防するための先人の知恵。泉質はカルシウム・ナトリウム-硫酸塩泉（低張性中性高温泉）で、動脈硬化症や慢性皮膚病、冷え性に優れた効能を持ちます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鳥取が誇るブランド牛「鳥取和牛オレイン55」の特徴とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「鳥取和牛オレイン55」は、肉の風味と口どけの良さを決定づけるオリーブオイルの主成分「オレイン酸」の含有率が55%以上という極めて厳しい基準をクリアした鳥取県自慢の最高級黒毛和牛です。脂の融点が約16℃と人の体温よりも低いため、口に入れた瞬間にサラリと溶け出し、しつこさのない上品な甘みと芳醇な香りが広がります。すき焼きや陶板ステーキで松葉ガニとともに味わうのが贅沢な山陰の冬の楽しみです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ユネスコ世界ジオパーク「浦富海岸」の初冬の見どころと冬期の楽しみ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "浦富海岸（うらどめかいがん）は、日本海の激しい波浪や風雪によって侵食された花崗岩の海食崖、洞門、洞窟、奇岩が約15kmにわたって連なる国の名勝・天然記念物です。11月・12月の初冬は、日本海特有の白い波しぶきと荒涼とした岩肌がダイナミックな冬の景観を作り出し、千貫松島や菜種五島を巡る遊歩道からの眺めは圧巻です。冬期は遊覧船が運航休止となる場合がありますが、展望所からの散策や海辺の絶景ドライブが存分に楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京や大阪・京都方面から岩井温泉・岩美エリアへのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "関西方面からは、JR大阪駅・京都駅から特急「スーパーはくと」で鳥取駅まで約2時間30分。鳥取駅からJR山陰本線で岩美駅まで約25分、岩美駅からは町営バスまたはタクシーで約10分で岩井温泉に到着します。東京方面からは、羽田空港から鳥取砂丘コナン空港まで飛行機で約1時間15分、空港から連絡バスまたはレンタカーで約40分です。車の場合は、鳥取自動車道「鳥取IC」から国道9号線を経由して約30分でアクセス可能です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -243,7 +197,7 @@ export default function TottoriIwaiUradomeWinterPage() {
   },
   {
     "q": "鳥取が誇るブランド牛「鳥取和牛オレイン55」の特徴とは？",
-    "a": "「鳥取和牛オレイン55」は、肉の風味と口どけの良さを決定づけるオリーブオイルの主成分「オレイン酸」の含有率が55%以上という極めて厳しい基準をクリアした鳥取県自慢の最高級黒毛和牛です。脂の融点が約16℃と人の体温よりも低いため、口に入れた瞬間にサラリと溶け出し、しつこさのない上品な甘みと芳醇な香りが広がります。すき焼きや陶板ステーキで松葉ガニとともに味わうのが贅沢な山陰の冬の楽しみです。"
+    "a": "「鳥取和牛オレイン55」は、肉の風味と口どけの良さを決定づけるオリーブオイルの主成分「オレイン酸」の含有率が55%以上という極めて厳しい基準をクリアした鳥取県自慢の極上黒毛和牛です。脂の融点が約16℃と人の体温よりも低いため、口に入れた瞬間にサラリと溶け出し、しつこさのない上品な甘みと芳醇な香りが広がります。すき焼きや陶板ステーキで松葉ガニとともに味わうのが贅沢な山陰の冬の楽しみです。"
   },
   {
     "q": "ユネスコ世界ジオパーク「浦富海岸」の初冬の見どころと冬期の楽しみ方は？",
@@ -342,7 +296,7 @@ export default function TottoriIwaiUradomeWinterPage() {
               access: "鳥取駅より徒歩10分・無料送迎バス有 / 中国道佐用JCT経由鳥取ＩＣより車８分　鳥取砂丘へ車２０分　コンビニ徒歩2分",
               special: "鳥取市街地にありながら天然温泉かけ流しの湯を満喫できる閑静な佇まいの小宿。◆WIFI全室対応◆",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F14072%2F14072.html",
-              story: "鳥取駅からも徒歩圏内、鳥取市街地に湧く全国でも珍しい自家源泉かけ流しの老舗温泉旅館「鳥取温泉 観水庭こぜにや」。白砂青松の美しい日本庭園と池を泳ぐ色鮮やかな錦鯉が訪れる人を優雅に迎えます。敷地内の2本の自家源泉から湧出するナトリウム-硫酸塩・塩化物泉は、加水・加温・循環一切なしの純生温泉。初冬の夕食には、鳥取港直送の獲れたて松葉ガニ会席や、オレイン酸を55%以上含む最高級「鳥取和牛オレイン55」のすき焼き・ステーキ会席が用意され、山陰観光の拠点としても極めて利便性の高い名宿です。",
+              story: "鳥取駅からも徒歩圏内、鳥取市街地に湧く全国でも珍しい自家源泉かけ流しの老舗温泉旅館「鳥取温泉 観水庭こぜにや」。白砂青松の美しい日本庭園と池を泳ぐ色鮮やかな錦鯉が訪れる人を優雅に迎えます。敷地内の2本の自家源泉から湧出するナトリウム-硫酸塩・塩化物泉は、加水・加温・循環一切なしの純生温泉。初冬の夕食には、鳥取港直送の獲れたて松葉ガニ会席や、オレイン酸を55%以上含む極上「鳥取和牛オレイン55」のすき焼き・ステーキ会席が用意され、山陰観光の拠点としても極めて利便性の高い名宿です。",
               roomTip: "日本庭園と鯉の池を望む風情ある和室。市街地にありながら驚くほどの静寂が広がり、プライベートな寛ぎを約束します。",
               gourmetTip: "「特選松葉ガニ会席＆鳥取和牛オレイン55」。きめ細やかな霜降り和牛の上品な甘みと、冬の日本海が育んだ濃厚な松葉ガニの贅沢なコラボレーション。",
               highlights: [
@@ -369,6 +323,13 @@ export default function TottoriIwaiUradomeWinterPage() {
             11月・12月山陰初冬特集・11月解禁本場松葉ガニ＆開湯1300年湯かむり
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             11月6日のカニ漁解禁とともに湧き立つ鳥取岩美の港町。獲れたて活松葉ガニの甘みと濃厚な甲羅味噌。
             奈良時代開湯の山陰最古「湯かむり」硫酸塩泉と、世界ジオパーク浦富海岸の荒波景観に浸る初冬の贅沢。
@@ -376,7 +337,7 @@ export default function TottoriIwaiUradomeWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛＆世界ジオパーク浦富海岸を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-iwai-onsen-matsubagani-tottoriwagyu-stay/"} />
+        <ShareButtons title={"【冬の山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛"} url={"https://croud-travel.pages.dev/winter-tottori-iwai-onsen-matsubagani-tottoriwagyu-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -684,11 +645,21 @@ export default function TottoriIwaiUradomeWinterPage() {
               className="bg-white p-4 rounded-xl shadow-2xs hover:shadow-xs transition border border-stone-200/60 block space-y-1"
             >
               <span className="text-sky-700 font-bold block text-[10px]">兵庫・香住＆柴山</span>
-              <p className="font-bold text-stone-800">最高級柴山ゴールド松葉ガニと香住温泉・日本海冬美食名宿</p>
+              <p className="font-bold text-stone-800">極上柴山ゴールド松葉ガニと香住温泉・日本海冬美食名宿</p>
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛＆世界ジオパーク浦富海岸を巡る名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-iwai-onsen-matsubagani-tottoriwagyu-stay/"} />
+        <ShareButtons title={"【冬の山陰】11月解禁の本場鳥取松葉ガニと山陰最古1300年の名湯「湯かむり」・鳥取和牛"} url={"https://croud-travel.pages.dev/winter-tottori-iwai-onsen-matsubagani-tottoriwagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tottori-iwai-onsen-matsubagani-tottoriwagyu-stay" />
 </div>

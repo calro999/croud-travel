@@ -7,14 +7,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」・「若狭ふぐ」極上会席＆敦賀名宿5選',
+  title: '【冬の福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」',
   description: '北陸新幹線敦賀開業で首都圏・関西からのアクセスが飛躍的に進化した福井・若狭路の11〜1月冬紀行。北陸道総鎮守「氣比神宮」で迎える厳粛な新春初詣。',
   keywords: '氣比神宮 初詣, 敦賀 越前がに, 若狭ふぐ てっさ, 三方五湖 冬, 敦賀マンテンホテル駅前, 水月花, 福井 冬旅行, 越前蟹 名宿',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-fukui-tsuruga-kehi-jingu-mikata-goko-echizengani-wakasa-fugu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」・「若狭ふぐ」極上会席＆敦賀名宿5選',
+    title: '【冬の福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」',
     description: '北陸新幹線敦賀開業で首都圏・関西からのアクセスが飛躍的に進化した福井・若狭路の11〜1月冬紀行。北陸道総鎮守「氣比神宮」で迎える厳粛な新春初詣。',
     url: 'https://croud-travel.pages.dev/winter-fukui-tsuruga-kehi-jingu-mikata-goko-echizengani-wakasa-fugu-stay/',
     type: 'article',
@@ -41,7 +41,7 @@ export default function FukuiTsurugaWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」・「若狭ふぐ」極上会席＆敦賀名宿5選",
+    "headline": "【冬の福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」",
     "description": "北陸新幹線敦賀開業で首都圏・関西からのアクセスが飛躍的に進化した福井・若狭路の11〜1月冬紀行。北陸道総鎮守「氣比神宮」で迎える厳粛な新春初詣、日本三大松原・気比の松原の冬景色、神秘の五色湖「三方五湖」の静寂。11月6日解禁の黄色タグ「越前がに」や極上セイコガニ、若狭湾の寒波が身を極限まで引き締める「若狭ふぐ（とらふぐ）」のてっさ・てっちり。冬の味覚の二大巨頭を味わい尽くす厳選名宿5選と旅の極意を徹底紹介。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/128494/128494.jpg",
     "datePublished": "2026-10-25T15:00:00+09:00",
@@ -167,7 +167,7 @@ export default function FukuiTsurugaWinterPage() {
               access: "JR敦賀駅西口より徒歩1分です。",
               special: "余裕の広さを誇る客室と最新の設備、最上級のホスピタリティで快適なご滞在をお約束いたします。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F184200%2F184200.html",
-              story: "JR敦賀駅西口駅前広場に直結し、気品ある洗練されたホスピタリティで迎える「ホテルグランビナリオTSURUGA」。敦賀の玄関口に相応しいモダンで上質なデザインが施され、全室に洗い場付き独立バスルーム（一部客室除く）とシモンズ製最高級マットレスを導入。真冬の滞在でも自宅のようにゆったりと温まることができます。館内レストランでは日本海で獲れた新鮮な魚介や福井県産ブランド食材を使用した創作和洋食が提供され、地酒「黒龍」や「梵」とのペアリングも秀逸。敦賀新時代の象徴としてカップルや家族連れ、上質な一人旅に選ばれています。",
+              story: "JR敦賀駅西口駅前広場に直結し、気品ある洗練されたホスピタリティで迎える「ホテルグランビナリオTSURUGA」。敦賀の玄関口に相応しいモダンで上質なデザインが施され、全室に洗い場付き独立バスルーム（一部客室除く）とシモンズ製極上マットレスを導入。真冬の滞在でも自宅のようにゆったりと温まることができます。館内レストランでは日本海で獲れた新鮮な魚介や福井県産ブランド食材を使用した創作和洋食が提供され、地酒「黒龍」や「梵」とのペアリングも秀逸。敦賀新時代の象徴としてカップルや家族連れ、上質な一人旅に選ばれています。",
               roomTip: "スーペリアツインまたはエグゼクティブルーム。広々としたリビングスペースと独立洗面台で冬の防寒着や荷物の整理も快適。",
               gourmetTip: "「福井の旬彩朝食膳」。地元の契約農家が育てる福井米に、焼き鯖、若狭カレイの一夜干し、蟹真丈の吸い物が添えられた贅沢な膳。",
               highlights: [
@@ -283,6 +283,13 @@ export default function FukuiTsurugaWinterPage() {
             <span>北陸・福井 若狭路 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂<br className="hidden md:inline" /> 黄色タグ「越前がに」・「若狭ふぐ」極上会席＆敦賀名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             北陸新幹線の敦賀開業により、いま最も熱い注目を集める福井県敦賀・若狭エリア。日本三大木造鳥居が雪をまとう北陸道総鎮守「氣比神宮」で迎える厳かな新春、ラムサール条約湿地「三方五湖」の水墨画のような静寂。そして11月に解禁される黄色タグの王者「越前がに」と、厳寒の若狭湾で極限まで身を引き締めた「若狭ふぐ（とらふぐ）」の饗宴。冬の味覚と祈りが交差する至高の旅路へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function FukuiTsurugaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」・「若狭ふぐ」極上会席＆敦賀名宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-tsuruga-kehi-jingu-mikata-goko-echizengani-wakasa-fugu-stay/"} />
+        <ShareButtons title={"【冬の福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」"} url={"https://croud-travel.pages.dev/winter-fukui-tsuruga-kehi-jingu-mikata-goko-echizengani-wakasa-fugu-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -670,7 +677,17 @@ export default function FukuiTsurugaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」・「若狭ふぐ」極上会席＆敦賀名宿5選"} url={"https://croud-travel.pages.dev/winter-fukui-tsuruga-kehi-jingu-mikata-goko-echizengani-wakasa-fugu-stay/"} />
+        <ShareButtons title={"【冬の福井】北陸道総鎮守「氣比神宮」新春初詣と三方五湖の冬静寂！黄色タグ「越前がに」"} url={"https://croud-travel.pages.dev/winter-fukui-tsuruga-kehi-jingu-mikata-goko-echizengani-wakasa-fugu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-fukui-tsuruga-kehi-jingu-mikata-goko-echizengani-wakasa-fugu-stay" />
 </div>

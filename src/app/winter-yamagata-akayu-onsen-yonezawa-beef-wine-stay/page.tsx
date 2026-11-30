@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン＆自家源泉掛け流しの宿5選',
+  title: '【冬の山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン',
   description: '11月から12月にかけて山形県置賜地方の赤湯温泉は、晩秋の澄み切った冷気の中で置賜盆地全体を真っ白な霧が覆う幻想的な「白竜湖の雲海」が発生し。',
   keywords: '赤湯温泉 宿泊, 山形 赤湯 温泉 11月 12月, 御殿守, 瀧波 赤湯, 森の湯 赤湯, 丹泉ホテル, 大文字屋, 米沢牛 すき焼き 宿, 赤湯ワイン, 置賜盆地 雲海',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/"
   },
   openGraph: {
-    title: '【11・12月山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン＆自家源泉掛け流しの宿5選',
+    title: '【冬の山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン',
     description: '11月から12月にかけて山形県置賜地方の赤湯温泉は、晩秋の澄み切った冷気の中で置賜盆地全体を真っ白な霧が覆う幻想的な「白竜湖の雲海」が発生し。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
@@ -68,7 +68,7 @@ export default function AkayuOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/"
         },
-        "headline": "【11・12月山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン＆自家源泉掛け流しの宿5選",
+        "headline": "【冬の山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン",
         "description": "11月から12月にかけて山形県置賜地方の赤湯温泉は、晩秋の澄み切った冷気の中で置賜盆地全体を真っ白な霧が覆う幻想的な「白竜湖の雲海」が発生し、奥羽山脈の山々が初冠雪で輝く美しい季節を迎えます。寛治7年（1093年）開湯、源義家の弟・義綱が発見したと伝わる名湯は、湯上がりに肌がしっとりと潤う弱アルカリ性硫黄・塩化物泉。日本三大和牛と称される最高峰「米沢牛」のとろける霜降りすき焼きやステーキ、明治時代から続く酒井ワイナリーなど日本屈指の老舗ワイナリーが醸す赤湯ワイン、山形新幹線赤湯駅からの抜群のアクセスを誇る名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/18448/18448.jpg",
         "datePublished": "2026-10-25T05:00:00+09:00",
@@ -110,54 +110,7 @@ export default function AkayuOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "赤湯温泉の11月・12月の気候や気温、積雪状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "赤湯温泉が位置する南陽市（置賜盆地）は、内陸性気候のため初冬の寒暖差が大きいのが特徴です。11月上旬から中旬は平均気温が8〜12℃前後で朝晩は2〜5℃まで冷え込み、放射冷却により置賜盆地名物の幻想的な「白竜湖の雲海」が発生しやすくなります。11月下旬には初雪が舞い、12月に入ると平年で20〜50cm前後の積雪が見られます。真冬日（最高気温0℃未満）となる日もあるため、厚手のダウンコート、裏起毛の防寒インナー、防滑性のあるスノーブーツが必要です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "赤湯温泉の泉質の特徴と開湯の歴史について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "赤湯温泉は平安時代の寛治7年（1093年）、前九年の役で戦った源義家の弟・加茂次郎義綱が負傷した家臣たちを湯に浸からせたところ、傷口から流れた血で湯が真っ赤に染まり、たちまち傷が癒えたという伝説から「赤湯」と名付けられました。江戸時代には米沢藩主・上杉家の御湯所として愛された格式ある温泉です。泉質は「含硫黄-ナトリウム・カルシウム-塩化物温泉（中性低張性高温泉）」。ほのかな硫黄の香りと肌を包み込む塩分が特徴で、血行促進、神経痛の緩和、乾燥肌の保湿に絶大な効果があります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "山形新幹線でのアクセスや、車で訪れる場合の冬道・タイヤの注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "アクセスは非常に便利で、東京駅から山形新幹線「つばさ」で乗り換えなし約2時間25分でJR赤湯駅に到着します。駅から温泉街まではタクシーで約5分（徒歩でも約20分）と、雪道運転を避けたい冬旅に最適です。車の場合は東北中央自動車道・南陽高畠ICから約10分ですが、11月下旬以降は峠道（福島〜米沢間の栗子峠など）や市街地で路面凍結や積雪が発生するため、必ずスタッドレスタイヤを装着してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "赤湯温泉で楽しめる冬の旬グルメと赤湯ワインの魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "赤湯の冬グルメの筆頭は、日本三大和牛の一つ「米沢牛」です。厳しい冬の寒さを乗り越えた米沢牛は上質な脂のサシがきめ細かく入り、すき焼きやしゃぶしゃぶ、ステーキで味わうととろけるような食感と芳醇な香りが広がります。また、赤湯は明治25年創業の「酒井ワイナリー」や「大浦葡萄酒」「須藤ぶどう酒」など4つの老舗ワイナリーが集まる日本屈指のワイン郷。初冬の新酒ワイン（ヌーヴォー）や生樽ワインと米沢牛の組み合わせは格別です。名物の「赤湯からみそラーメン（龍上海など）」も冬の温まりグルメとして外せません。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "置賜盆地の「雲海」を見るためのおすすめスポットや時間帯は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月から12月上旬にかけての早朝（午前6時〜8時頃）、「十分一山（じゅうぶいちやま）展望台」からの眺望が絶景スポットとして有名です。前日の昼間に暖かく、夜間に放射冷却で急激に冷え込み、風がない晴れた朝に白竜湖（白竜沼）周辺から濃い霧が立ち込め、盆地全体を真っ白な雲海が覆い尽くします。遠く朝日連峰や吾妻連峰の初雪の山並みが雲海の上に浮かび上がる息をのむ光景に出会えます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -190,7 +143,7 @@ export default function AkayuOnsenWinterFeature() {
               access: "JR山形新幹線『赤湯駅』より車で8分／東北中央自動車道『南陽高畠IC』より車で10分",
               special: "瀧波の母屋は築350年。 米沢上杉藩時代の庄屋の屋敷を移築復元した建物です。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F13459%2F13459.html",
-              story: "創業百余年の歴史を誇り、全館をリノベーションして木の温もりあふれるモダンラグジュアリーな劇場型空間へと進化を遂げた「山形座 瀧波（たきなみ）」。全客室に十和田石造りの源泉100%掛け流し露天風呂が備えられ、生まれたてのフレッシュな生源泉を24時間いつでも独占できます。夕食はオープンキッチンカウンターで料理人がライブ感たっぷりに仕立てる「1/365のオーガニックディナー」。近隣農家の採れたて冬野菜や最高級米沢牛を、厳選された山形ワインとともに味わう大人のための極上ステイです。",
+              story: "創業百余年の歴史を誇り、全館をリノベーションして木の温もりあふれるモダンラグジュアリーな劇場型空間へと進化を遂げた「山形座 瀧波（たきなみ）」。全客室に十和田石造りの源泉100%掛け流し露天風呂が備えられ、生まれたてのフレッシュな生源泉を24時間いつでも独占できます。夕食はオープンキッチンカウンターで料理人がライブ感たっぷりに仕立てる「1/365のオーガニックディナー」。近隣農家の採れたて冬野菜や極上米沢牛を、厳選された山形ワインとともに味わう大人のための極上ステイです。",
               roomTip: "露天風呂付きKURA棟またはSAKURA棟客室。蔵や古民家の梁を活かしたスタイリッシュな和モダン空間で、湯船から初冬の雪明かりを眺める贅沢。",
               gourmetTip: "「山形テロワール会席」。目の前で焼き上げられる米沢牛サーロイン、南陽市特産の冬野菜やきのこ、日本最古の酒井ワイナリーの生樽ワインとの極上マリアージュ。",
               highlights: [
@@ -283,13 +236,20 @@ export default function AkayuOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月山形・赤湯温泉】<br className="hidden sm:inline" />
             置賜盆地雲海と開湯920年名湯・特選米沢牛＆老舗ワイナリーの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             平安開湯の古湯にして上杉鷹山公も愛した名湯郷。晩秋から初冬の置賜盆地を包む幻想の白竜湖雲海を仰ぎ、霜降り極まる米沢牛と日本最古級の赤湯ワインに酔いしれる贅沢な冬の隠れ宿。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン＆自家源泉掛け流しの宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/"} />
+        <ShareButtons title={"【冬の山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン"} url={"https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -568,14 +528,14 @@ export default function AkayuOnsenWinterFeature() {
               <h3 className="text-sm font-bold group-hover:text-rose-200 transition">小野小町伝説の美肌湯と米沢牛すき焼き・冬のかまくら村の宿</h3>
             </Link>
             <Link 
-              href="/winter-yamagata-zao-onsen-snow-jyuhyo-beef-stay/"
+              href="/posts/zao-onsen-yamagata-ranking-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-rose-300 font-semibold block mb-1">山形・蔵王温泉</span>
               <h3 className="text-sm font-bold group-hover:text-rose-200 transition">樹氷ライトアップと強酸性にごり湯露天・山形牛すき焼きの宿</h3>
             </Link>
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-rose-300 font-semibold block mb-1">山形・銀山温泉</span>
@@ -589,7 +549,7 @@ export default function AkayuOnsenWinterFeature() {
               <h3 className="text-sm font-bold group-hover:text-rose-200 transition">多彩な泉質めぐりと雪見風呂・仙台牛ステーキを味わう名宿</h3>
             </Link>
             <Link 
-              href="/winter-fukushima-bandai-atami-onsen-bihada-swan-stay/"
+              href="/posts/176762/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-rose-300 font-semibold block mb-1">福島・磐梯熱海温泉</span>
@@ -604,7 +564,17 @@ export default function AkayuOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン＆自家源泉掛け流しの宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/"} />
+        <ShareButtons title={"【冬の山形・赤湯温泉の置賜盆地雲海と開湯920年名湯】特選米沢牛すき焼き・日本最古級赤湯ワイン"} url={"https://croud-travel.pages.dev/winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-akayu-onsen-yonezawa-beef-wine-stay" />
 </div>

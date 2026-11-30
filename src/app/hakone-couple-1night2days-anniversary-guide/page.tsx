@@ -173,6 +173,13 @@ export default function HakoneCoupleAnniversaryGuidePage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight md:leading-[1.2] text-rose-50">「箱根カップル温泉旅行 1泊2日」<br className="hidden sm:inline" /> 客室露天風呂・フレンチ懐石ディナー＆<br className="hidden sm:inline" /> 記念日サプライズ宿厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm md:text-base text-rose-100/90 max-w-2xl mx-auto leading-relaxed font-light">
             大切なパートナーの誕生日や交際・結婚記念日。「二人きりで静かに贅沢な時間を過ごしたい」を叶える、客室専用露天風呂付きおこもり宿と1泊2日の洗練デートコース。サプライズ手配のポイントまで徹底解説します。
@@ -195,7 +202,7 @@ export default function HakoneCoupleAnniversaryGuidePage() {
       <main className="max-w-4xl mx-auto px-4 py-10 space-y-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「客室露天風呂・フレンチ懐石ディナー＆記念日サプライズ宿」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"箱根カップル温泉旅行 1泊2日モデルコース：客室露天風呂・フレンチ懐石ディナー＆記念日サプライズ宿エリアでは、「強羅温泉　強羅にごりの湯宿　のうのう箱根」（楽天評価★4.3・クチコミ2401件、所在地：神奈川県足柄下郡箱根町強羅1320-1080）をはじめとする宿を拠点にし、最寄り駅（主要駅）やアクセス条件（【無料送迎あり（15時～18時）】 早雲山駅より徒歩8分、強羅駅より車で5分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ラフォーレ箱根強羅　湯の棲」は1名あたり¥8,800〜）や駐車場条件（有り　１０台　無料　予約不要）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「客室露天風呂・フレンチ懐石ディナー＆記念日サプライズ宿」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 箱根カップル温泉旅行 1泊2日モデルコース：客室露天風呂・フレンチ懐石ディナー＆記念日サプライズ宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* 記念日旅行を成功させる3大ポイント */}
         <section className="bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-rose-200/80 space-y-6">
@@ -393,7 +400,7 @@ export default function HakoneCoupleAnniversaryGuidePage() {
                             ({hotel.reviewCount.toLocaleString()}件のクチコミ)
                           </span>
                         ) : null}
-                        {hotel.access ? (
+                        ,{hotel.access ? (
                           <span className="text-[11px] text-stone-600 break-words ml-auto max-w-[180px]">
                             {hotel.access}
                           </span>
@@ -548,6 +555,16 @@ export default function HakoneCoupleAnniversaryGuidePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"箱根カップル温泉旅行 1泊2日モデルコース：客室露天風呂・フレンチ懐石ディナー＆記念日サプライズ宿"} url={"https://croud-travel.pages.dev/hakone-couple-1night2days-anniversary-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="hakone-couple-1night2days-anniversary-guide" />
 </div>

@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tokyo-asakusa-solo-retreat-onsen-stay/" },
-  title: '浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿',
+  title: '浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ',
   description: '羽田・成田空港や都内各所から直通アクセス！隅田川と東京スカイツリーの絶景を望む展望足湯＆露天風呂が名物の「ドーミーインEXPRESS浅草」、銀座線田原町駅徒歩2分でシモンズベッド快眠を約束する「ホテルサンルート浅草」、最上階に展望大浴殿を完備した「アパホテル〈浅草 蔵前〉」を楽天トラベルの最新データに基づき徹底比較。',
   keywords: '浅草 一人旅 ホテル,浅草 温泉 宿,ドーミーインEXPRESS浅草,ホテルサンルート浅草,浅草 ひとり 大浴場,スカイツリー 夜景 ホテル',
   openGraph: {
-    title: '浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿',
+    title: '浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ',
     description: '羽田・成田空港や都内各所から直通アクセス！隅田川と東京スカイツリーの絶景を望む展望足湯＆露天風呂が名物の「ドーミーインEXPRESS浅草」、銀座線田原町駅徒歩2分でシモンズベッド快眠を約束する「ホテルサンルート浅草」、最上階に展望大浴殿を完備した「アパホテル〈浅草 蔵前〉」を楽天トラベルの最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/tokyo-asakusa-solo-retreat-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿',
+    headline: '浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ',
     description: '羽田・成田空港や都内各所から直通アクセス！隅田川と東京スカイツリーの絶景を望む展望足湯＆露天風呂が名物の「ドーミーインEXPRESS浅草」、銀座線田原町駅徒歩2分でシモンズベッド快眠を約束する「ホテルサンルート浅草」、最上階に展望大浴殿を完備した「アパホテル〈浅草 蔵前〉」を楽天トラベルの最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -48,7 +48,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「ホテルサンルート浅草」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「ホテルサンルート浅草」へは、地下鉄銀座線 田原町駅３番出口より徒歩2分。最寄りの田原町（東京）駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「ホテルサンルート浅草」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「ホテルサンルート浅草」は『『銀座線田原町駅』から徒歩2分！世界のベッド！シモンズ社製ベッドとロフテー社オリジナル製枕』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「ホテルサンルート浅草」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「ホテルサンルート浅草」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルサンルート浅草」へは、地下鉄銀座線 田原町駅３番出口より徒歩2分。最寄りの田原町（東京）駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「ホテルサンルート浅草」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルサンルート浅草」は『『銀座線田原町駅』から徒歩2分！世界のベッド！シモンズ社製ベッドとロフテー社オリジナル製枕』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「ホテルサンルート浅草」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -74,6 +74,13 @@ export default function ArticlePage() {
           ひとり旅・出張・サウナ＆名湯特集
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-4">「浅草ひとり旅・下町温泉おこもり」隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <div className="flex flex-wrap items-center text-xs text-stone-500 gap-4 border-b border-stone-200 pb-4">
           <time dateTime="">2026.09.13 更新</time>
           <span>執筆：旅宿クラウド ひとり旅・出張調査班</span>
@@ -94,7 +101,7 @@ export default function ArticlePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿"} url={"https://croud-travel.pages.dev/tokyo-asakusa-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ"} url={"https://croud-travel.pages.dev/tokyo-asakusa-solo-retreat-onsen-stay/"} />
       </div>
 
       {/* 目次インデックス */}
@@ -453,9 +460,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -576,7 +583,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ！歴史と現代が交差する厳選3宿"} url={"https://croud-travel.pages.dev/tokyo-asakusa-solo-retreat-onsen-stay/"} />
+        <ShareButtons title={"浅草ひとり旅・下町温泉おこもり：隅田川スカイツリー夜景・天然温泉展望露天・老舗江戸前グルメ"} url={"https://croud-travel.pages.dev/tokyo-asakusa-solo-retreat-onsen-stay/"} />
       </div>
       </main>
   );

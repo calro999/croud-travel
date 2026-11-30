@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-three-great-ancient-salt-beds-coastal-stay/' },
   openGraph: {
     title: '日本三大塩田跡＆揚げ浜式塩田の伝統技と日本海シーサイド温泉宿×ふるさと納税厳選ガイド能登・鳴門・赤穂',
-    description: '海水と太陽、潮風が織りなす日本の塩づくりの原点「日本三大塩田」（石川能登・珠洲の揚げ浜式塩田、徳島・鳴門の入浜式塩田、兵庫・播州赤穂の塩田）。五百年の伝統を受け継ぐ国指定重要無形民俗文化財の塩づくり見学、ミネラル豊富な塩でいただく極上海鮮会席、海を望むインフィニティ絶景露天風呂。楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ海辺の歴史温泉旅完全ガイド。',
+    description: '海水と太陽、潮風が織りなす日本の塩づくりの原点「日本三大塩田」（石川能登・珠洲の揚げ浜式塩田、徳島・鳴門の入浜式塩田、兵庫・播州赤穂の塩田）。五百年の伝統を受け継ぐ国指定重要無形民俗文化財の塩づくり見学、ミネラル豊富な塩でいただく極上海鮮会席、海を望むインフィニティ絶景露天風呂。楽天ふるさと納税トラ…',
     url: baseUrl + '/furusato-tax-three-great-ancient-salt-beds-coastal-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoRound66ArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「和倉温泉 ホテル海望」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「和倉温泉 ホテル海望」へは、JR和倉温泉駅から当館無料送迎バスで5分。最寄りの和倉温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「和倉温泉 ホテル海望」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「和倉温泉 ホテル海望」は『お客様に愛され続けて創業130余年。海を望むという名である理由、感動を一度ご体感ください。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「和倉温泉 ホテル海望」と「アオアヲナルトリゾート」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「和倉温泉 ホテル海望」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「和倉温泉 ホテル海望」へは、JR和倉温泉駅から当館無料送迎バスで5分。最寄りの和倉温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「和倉温泉 ホテル海望」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「和倉温泉 ホテル海望」は『お客様に愛され続けて創業130余年。海を望むという名である理由、感動を一度ご体感ください。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「和倉温泉 ホテル海望」と「アオアヲナルトリゾート」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoRound66ArticlePage() {
             日本三大塩田・伝統製塩とシーサイド温泉ステイ特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">日本三大塩田跡＆揚げ浜式塩田の伝統技と日本海シーサイド温泉宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             日本海や瀬戸内海の荒波から海水を汲み上げ、砂浜一面に撒いて天日で乾燥させ、塩分濃度の高いかん水を大釜で煮詰める——。山国日本において人々の生命を支え、豊かな食文化の基礎を築いた「日本三大塩田」。五百年以上前の室町時代から唯一現役で受け継がれ、国の重要無形民俗文化財に指定された石川能登・珠洲の「揚げ浜式塩田」。渦潮が巻く鳴門海峡の潮の流れを活かして江戸時代に天下の塩どころとして栄えた徳島・鳴門の塩田。そして忠臣蔵の赤穂義士の財源ともなり、「赤穂の塩」として全国に名を馳せた兵庫・播州赤穂の塩田。海辺の塩田跡を訪ね、海水と太陽の結晶であるミネラルたっぷりの天然塩を自ら作る製塩体験を楽しんだ後は、潮騒が心地よいシーサイド温泉旅館で、天然塩で甘みを最大限に引き出した獲れたて鮮魚やブランド牛に舌鼓を打つ贅沢。楽天ふるさと納税の宿泊割引クーポンを活用して、海と大地の力強いエネルギーに満たされる極上の海辺ステイへ出かけましょう。
           </p>
@@ -211,7 +218,7 @@ export default function FurusatoRound66ArticlePage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -385,7 +392,7 @@ export default function FurusatoRound66ArticlePage() {
           <ul className="grid sm:grid-cols-2 gap-2">
 
               <li key="furusato-tax-three-great-ancient-salt-trails-heritage-stay">
-                <Link href="/furusato-tax-three-great-ancient-salt-trails-heritage-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
+                <Link href="/furusato-tax-three-great-ancient-trails-historic-stay/" className="group flex items-start gap-2 py-2 px-3 rounded-xl hover:bg-amber-50 transition">
                   <span className="text-amber-600 mt-0.5 text-sm shrink-0">▸</span>
                   <span className="text-stone-700 group-hover:text-amber-800 transition text-sm leading-relaxed">日本三大塩の道＆歴史古道トレッキング宿（千国・三州・秋葉）</span>
                 </Link>
@@ -563,6 +570,16 @@ export default function FurusatoRound66ArticlePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大塩田跡＆揚げ浜式塩田の伝統技と日本海シーサイド温泉宿×ふるさと納税厳選ガイド能登・鳴門・赤穂"} url={"https://croud-travel.pages.dev/furusato-tax-three-great-ancient-salt-beds-coastal-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-great-ancient-salt-beds-coastal-stay" />
 </div>

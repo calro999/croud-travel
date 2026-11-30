@@ -133,19 +133,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
   ];
 
   // 構造化データ (FAQPage Schema)
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer,
-      },
-    })),
-  };
-
+  
 
   const jsonLdArticle = {
     "@context": "https://schema.org",
@@ -171,10 +159,6 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
   return (
     <div className="min-h-screen bg-teal-950/5 text-stone-800 py-10 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-12">
       {/* 構造化データ挿入 */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
 
@@ -205,6 +189,13 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug font-journal-serif">「3世代家族で行くシルバーウィーク グランピング」祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-teal-100/90 text-sm sm:text-base leading-relaxed pt-1">
             「自然を満喫したい孫」と「足腰に負担をかけたくない祖父母」。両方の願いを叶えるのが、近年の進化系バリアフリーヴィラ＆温泉併設グランピング。段差のないフラットフロア、立ち座りが楽なテーブルダイニング、本館温泉利用など、シニア世代も安心の滞在設計を徹底解説します。
@@ -308,7 +299,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
                       画像準備中
                     </div>
                   )}
-                  {hotel.reviewAverage && (
+                  ,{hotel.reviewAverage && (
                     <div className="absolute top-3 right-3 bg-white/95 backdrop-blur-sm px-2.5 py-1 rounded-full text-xs font-black text-teal-800 shadow-sm flex items-center gap-1">
                       <span>★</span>
                       <span>{hotel.reviewAverage.toFixed(1)}</span>
@@ -333,7 +324,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
                         <span>{hotel.address1}{hotel.address2}</span>
                       </div>
                     )}
-                    {(hotel.nearestStation || hotel.access) && (
+                    ,{(hotel.nearestStation || hotel.access) && (
                       <div className="flex items-start gap-1">
                         <span className="text-teal-600 font-bold shrink-0">交通:</span>
                         <span>{hotel.nearestStation ? `最寄駅: ${hotel.nearestStation} // ` : ""}{hotel.access}</span>
@@ -437,6 +428,16 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"3世代家族で行くシルバーウィーク グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="silver-week-glamping-three-generation-family-guide" />
 </div>

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ＆答志島トロさわら会席の宿5選',
+  title: '【冬の鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ',
   description: '11月から12月にかけて三重県・伊勢志摩の鳥羽温泉郷は、秋の禁漁明けから本番を迎える冬の二大味覚「本場伊勢海老」と「的矢牡蠣（まとやかき）」。',
   keywords: '鳥羽温泉 宿泊, 鳥羽 11月 12月, 伊勢海老 宿 鳥羽, 的矢牡蠣, 鳥羽国際ホテル 潮路亭, 戸田家, 鳥羽シーサイドホテル, 季さら, ホテルアルティア鳥羽, 松阪牛, 伊勢志摩 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay/",
   },
   openGraph: {
-    title: '【11・12月鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ＆答志島トロさわら会席の宿5選',
+    title: '【冬の鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ',
     description: '11月から12月にかけて三重県・伊勢志摩の鳥羽温泉郷は、秋の禁漁明けから本番を迎える冬の二大味覚「本場伊勢海老」と「的矢牡蠣（まとやかき）」。',
     url: 'https://croud-travel.pages.dev/winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/8528/8528.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ＆答志島トロさわら会席の宿5選",
+        alt: "【冬の鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ",
       }
     ],
   },
@@ -70,7 +70,7 @@ export default function TobaOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay#article",
-        "headline": "【11・12月鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ＆答志島トロさわら会席の宿5選",
+        "headline": "【冬の鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ",
         "description": "11月から12月にかけて三重県・伊勢志摩の鳥羽温泉郷は、秋の禁漁明けから本番を迎える冬の二大味覚「本場伊勢海老」と「的矢牡蠣（まとやかき）」の最高峰シーズンに突入します。波静かな鳥羽湾に浮かぶ島々や朝焼けパノラマを望む絶景展望露天風呂、ミキモト真珠パウダーを配合したパールオーロラ風呂、一本釣りで水揚げされる脂の乗った「答志島トロさわら」の炙り、世界に誇る銘柄牛「松阪牛」の陶板焼きやすき焼きを心ゆくまで堪能する至福の海辺名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8528/8528.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -182,7 +182,7 @@ export default function TobaOnsenWinterPage() {
               highlights: [
                 "全室に温泉露天風呂を備えた独立離れ＆榊原温泉のとろみ美肌湯を独占",
                 "完全プライベートな個室食事処で味わう大人のための贅沢なおこもり滞在",
-                "伊勢海老姿造りと最高級松阪牛すき焼きが主役の月替わり創作美食懐石"
+                "伊勢海老姿造りと極上松阪牛すき焼きが主役の月替わり創作美食懐石"
               ]
             },
             {
@@ -223,7 +223,14 @@ export default function TobaOnsenWinterPage() {
             <span>11月・12月 冬の三重・伊勢志摩・鳥羽温泉郷特集</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ＆答志島トロさわら会席の宿5選</h1>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">【冬の鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed max-w-4xl">
             11月から12月にかけて三重県・鳥羽温泉郷は、秋の禁漁が明けて最高潮の美味しさを迎える本場の「活伊勢海老」と、的矢湾が育む濃厚な「的矢牡蠣（まとやかき）」の二大冬味覚が出揃う年間最良の美食シーズンを迎えます。波静かな鳥羽湾を行き交う船や朝日に輝く島影を望む絶景パノラマ露天風呂、ミキモト真珠パウダーが虹色にきらめくパールオーロラ風呂、一本釣りで知られる「答志島トロさわら」の炙り、世界に名を馳せるブランド牛「松阪牛」の陶板焼きやすき焼きを心ゆくまで堪能する、海辺の名宿を厳選してご紹介します。
@@ -238,7 +245,7 @@ export default function TobaOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ＆答志島トロさわら会席の宿5選"} url={"https://croud-travel.pages.dev/winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay/"} />
+        <ShareButtons title={"【冬の鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ"} url={"https://croud-travel.pages.dev/winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -563,7 +570,17 @@ export default function TobaOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ＆答志島トロさわら会席の宿5選"} url={"https://croud-travel.pages.dev/winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay/"} />
+        <ShareButtons title={"【冬の鳥羽温泉郷の旬を迎える伊勢海老と的矢牡蠣】鳥羽湾パノラマ絶景露天風呂・極上松阪牛ステーキ"} url={"https://croud-travel.pages.dev/winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-mie-toba-onsen-ise-ebi-matoya-oyster-stay" />
 </div>

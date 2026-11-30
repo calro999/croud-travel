@@ -8,14 +8,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策＆名物いもたき・内子豚名宿5選',
+  title: '【冬の愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策',
   description: '肱川の清流と歴史情緒が息づく伊予の小京都、愛媛・大洲＆内子の11〜1月冬旅特集。江戸の古図面をもとに完全木造復元された名城「大洲城」と肱川あ。',
   keywords: '大洲城 木造天守, 臥龍山荘 不老庵, 内子 町並み保存地区, 大洲 いもたき, 内子豚, NIPPONIA 大洲, オーベルジュ内子, 肱川あらし, 愛媛 冬 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ehime-ozu-uchiko-castle-garyusanso-bikan-uchikobuta-stay/"
   },
   openGraph: {
-    title: '【11・12・1月愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策＆名物いもたき・内子豚名宿5選',
+    title: '【冬の愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策',
     description: '肱川の清流と歴史情緒が息づく伊予の小京都、愛媛・大洲＆内子の11〜1月冬旅特集。江戸の古図面をもとに完全木造復元された名城「大洲城」と肱川あ。',
     url: 'https://croud-travel.pages.dev/winter-ehime-ozu-uchiko-castle-garyusanso-bikan-uchikobuta-stay/',
     type: 'article',
@@ -42,7 +42,7 @@ export default function EhimeOzuUchikoWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策＆名物いもたき・内子豚名宿5選",
+        "headline": "【冬の愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策",
         "description": "肱川の清流と歴史情緒が息づく伊予の小京都、愛媛・大洲＆内子の11〜1月冬旅特集。江戸の古図面をもとに完全木造復元された名城「大洲城」と肱川あらしの冬絶景、崖上に建つ数寄屋建築の至宝「臥龍山荘」、木蝋と白壁の町並みが美しい国の重伝建地区「内子八日市・護国」、愛媛の冬を代表する郷土鍋「大洲のいもたき」、柔らかく甘み豊かな「内子豚」。大洲・内子の歴史滞在に最適な厳選ホテル・名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/179179/179179.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -90,48 +90,7 @@ export default function EhimeOzuUchikoWinterPage() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "伊予の小京都「大洲城」とミシュラン名園「臥龍山荘」の冬の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "大洲城は、明治期に解体された天守を、江戸時代の棟梁が残した木組み模型や古写真・古図面をもとに、伝統工法のみを用いて2004年に完全木造復元した日本初の城です。冬は木造建築ならではのヒノキの香りが凛とした空気の中に満ち、最上階からは澄んだ冬の肱川と大洲盆地を見渡せます。また、肱川の景勝地・臥龍の淵に建つ「臥龍山荘」は、ミシュラン・グリーンガイド・ジャポンで1つ星を獲得した名園です。特に断崖上に張り出すように建てられた懸造（かけづくり）の「不老庵」は、真冬の澄んだ水面が反射して天井の網代を照らす「水かがみ」の光景が美しく、日本の侘び寂び建築の頂点を体感できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "大洲の冬の自然現象「肱川あらし（ひじかわあらし）」とは？鑑賞のポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「肱川あらし」とは、10月頃から翌年1月頃にかけての大洲盆地で発生する世界でも極めて珍しい局地気象現象です。内陸の大洲盆地で夜間に冷やされた大量の霧が、早朝になると冷気とともに肱川沿いを一気に駆け下り、伊予灘（瀬戸内海）の河口へ向かって白い霧の帯となって吹き出します。晴天で放射冷却が強く、朝夕の寒暖差が大きい日の朝7時〜9時頃が最も発生しやすいタイミングです。長浜大橋（赤橋）付近の河口海岸や「肱川あらし展望公園」から眺めると、うねる白い龍のような圧巻の自然美を目撃できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "内子町の「八日市・護国町並み保存地区」と「内子座」の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "内子は、江戸時代後期から明治時代にかけて、ハゼの実から採れる「木蝋（もくろう）」と「和紙」の生産で世界的な富を築いた町です。約600メートルにわたって続く「八日市・護国町並み保存地区」には、木蝋の豪商・本芳我家や上芳我家をはじめとする白壁や黄土色の漆喰壁、なまこ壁、出格子が並び、国の重要伝統的建造物群保存地区に選定されています。冬は観光客が落ち着き、静寂の中で歴史の重みを実感できます。また、大正5年に創建された現役の木造芝居小屋「内子座」では、廻り舞台や奈落（舞台下）など、当時の職人技の結晶を内部見学できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "愛媛の冬の伝統郷土料理「大洲のいもたき」とブランド肉「内子豚」とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「大洲のいもたき」は、大洲の肥沃な土壌で育つねっとりと甘い里芋を主役に、鶏肉、こんにゃく、椎茸、ゴボウなどを特製の醤油出汁でじっくり煮込んだ300年以上の歴史を誇る郷土鍋です。秋の河原でのいもたき会が有名ですが、冬は旅館や割烹で熱々の土鍋で提供され、冷えた身体を芯から温めてくれます。また、「内子豚（うちこぶた）」は、内子の澄んだ空気と山水、大麦を中心とした良質な飼料で育てられる銘柄豚です。きめ細やかな肉質と甘みのある脂身が特徴で、冬はローストポークや豚しゃぶ、角煮で極上の旨味を堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "松山空港発着で大洲・内子を巡る1泊2日の冬の王道モデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】松山空港またはJR松山駅に到着 → 特急宇和海または車で内子へ（約40分） → 「八日市・護国町並み保存地区」を散策＆「内子座」見学 → 木蝋資料館上芳我邸の豪商建築に感嘆 → 古民家カフェで内子豚ランチ → 車またはJRで大洲へ移動（約15分） → 「大洲城」へ登城し木造復元天守の壮大さを体感 → 大洲または内子の名宿にチェックイン → 夕食は大洲のいもたきや内子豚会席に舌鼓。【2日目】早朝、肱川あらし展望公園へ足を延ばし冬の霧景色を見学 → 朝の澄んだ光に包まれる名園「臥龍山荘」の不老庵をじっくり鑑賞 → 「おおず赤煉瓦館」やポコペン横丁を散策 → 特産品直売所「たいきの郷」で大洲の銘菓「志ぐれ」や柑橘を購入して帰路へ。"
-            }
-          }
-        ]
+        "mainEntity": [{"@type": "Question", "name": "{faq.q}", "acceptedAnswer": {"@type": "Answer", "text": "{faq.a}"}}]
       }
     ]
   };
@@ -286,13 +245,20 @@ export default function EhimeOzuUchikoWinterPage() {
               <span>11月・12月・1月冬の伊予小京都＆白壁町並み特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">愛媛・大洲＆内子<br className="hidden sm:inline" /> 大洲城の冬霧とミシュラン名園「臥龍山荘」！<br className="hidden sm:inline" /> 白壁の内子町並み散策＆名物いもたき・内子豚名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-amber-100 leading-relaxed drop-shadow">
               肱川の清流に浮かぶ木造完全復元の名城・大洲城と、懸造の不老庵が静まり返るミシュラン名園・臥龍山荘。木蝋と和紙の豪商屋敷が連なる内子八日市の白壁散策。熱々出汁の郷土鍋「大洲のいもたき」と極上「内子豚」に心まで温まる冬の南予紀行。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策＆名物いもたき・内子豚名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-ozu-uchiko-castle-garyusanso-bikan-uchikobuta-stay/"} />
+        <ShareButtons title={"【冬の愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策"} url={"https://croud-travel.pages.dev/winter-ehime-ozu-uchiko-castle-garyusanso-bikan-uchikobuta-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -578,7 +544,17 @@ export default function EhimeOzuUchikoWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策＆名物いもたき・内子豚名宿5選"} url={"https://croud-travel.pages.dev/winter-ehime-ozu-uchiko-castle-garyusanso-bikan-uchikobuta-stay/"} />
+        <ShareButtons title={"【冬の愛媛】大洲城の冬霧とミシュラン名園「臥龍山荘」！白壁の内子町並み散策"} url={"https://croud-travel.pages.dev/winter-ehime-ozu-uchiko-castle-garyusanso-bikan-uchikobuta-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ehime-ozu-uchiko-castle-garyusanso-bikan-uchikobuta-stay" />
 </div>

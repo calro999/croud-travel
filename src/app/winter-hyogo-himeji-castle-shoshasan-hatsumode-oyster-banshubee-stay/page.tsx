@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名宿5選',
-  description: '冬の兵庫・姫路は、白漆喰総塗籠造りの大天守「国宝・世界文化遺産 姫路城（白鷺城）」が澄み渡る冬空に白く眩しく輝き。',
+  title: '【冬の兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名',
+  description: '冬の兵庫・姫路は、白漆喰総塗籠造りの大天守「国宝・世界文化遺産 姫路城（白鷺城）」が澄み渡る冬空に白く眩しく輝き。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '姫路 ホテル, 姫路城 冬景色, 書写山圓教寺 初詣, 播磨灘 牡蠣, 播州牛, ホテル日航姫路, ドーミーイン姫路, 11月 12月 1月 兵庫 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-hyogo-himeji-castle-shoshasan-hatsumode-oyster-banshubee-stay/"
   },
   openGraph: {
-    title: '【11・12・1月兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名宿5選',
-    description: '冬の兵庫・姫路は、白漆喰総塗籠造りの大天守「国宝・世界文化遺産 姫路城（白鷺城）」が澄み渡る冬空に白く眩しく輝き。',
+    title: '【冬の兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名',
+    description: '冬の兵庫・姫路は、白漆喰総塗籠造りの大天守「国宝・世界文化遺産 姫路城（白鷺城）」が澄み渡る冬空に白く眩しく輝き。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-hyogo-himeji-castle-shoshasan-hatsumode-oyster-banshubee-stay/',
     type: 'article',
     images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/39176/39176.jpg', width: 1200, height: 630, alt: '国宝世界遺産姫路城白鷺城の冬景色' }]
@@ -231,6 +231,13 @@ export default function HyogoHimejiPage() {
             11月・12月・1月冬の特選旅｜兵庫・姫路＆播磨灘
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！<br className="hidden sm:inline" /> 播磨灘の旬牡蠣と極上播州牛を味わう名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-stone-200/90 leading-relaxed max-w-4xl mb-8">
             日本初の世界文化遺産にして国宝、純白の天守群が天に舞う白鷺の如くそびえる「姫路城」。11月から1月にかけての冬は、澄み渡る瀬戸内の青空に白漆喰の城壁が鮮烈に輝き、年間で最もその白さが際立つ美しき季節。映画ロケ地でも知られる名刹「書写山圓教寺」での新春開運初詣、好古園の雪景色。そして播磨灘の豊かな海が育む大粒のぷりぷり牡蠣、香ばしい穴子、とろける最高峰黒毛和牛「播州牛」。天然温泉やキャッスルビューに寛ぐ厳選宿をご案内します。
           </p>
@@ -242,7 +249,7 @@ export default function HyogoHimejiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-himeji-castle-shoshasan-hatsumode-oyster-banshubee-stay/"} />
+        <ShareButtons title={"【冬の兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名"} url={"https://croud-travel.pages.dev/winter-hyogo-himeji-castle-shoshasan-hatsumode-oyster-banshubee-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -585,7 +592,17 @@ export default function HyogoHimejiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-hyogo-himeji-castle-shoshasan-hatsumode-oyster-banshubee-stay/"} />
+        <ShareButtons title={"【冬の兵庫】世界遺産・白鷺城の冬絶景＆書写山圓教寺新春初詣！播磨灘の旬牡蠣と極上播州牛を味わう名"} url={"https://croud-travel.pages.dev/winter-hyogo-himeji-castle-shoshasan-hatsumode-oyster-banshubee-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-hyogo-himeji-castle-shoshasan-hatsumode-oyster-banshubee-stay" />
 </div>

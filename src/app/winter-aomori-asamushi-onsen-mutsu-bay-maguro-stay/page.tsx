@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ＆津軽三味線響く宿5選',
-  description: '11月から12月にかけて青森の奥座敷「浅虫温泉」は、初冠雪を戴く八甲田連峰を背に、冷たい潮風が吹き抜ける陸奥湾（青森湾）の海原と湯の島が水墨画のように浮かぶ風光明媚な初冬の季節を迎えます。平安時代に慈覚大師円仁が開湯したと伝わる名湯は、肌触り柔らかで体の芯まで温もりを届ける無色透明の弱アルカリ性単純温泉。津軽海峡の荒波で脂が乗り切った最高峰の「冬の本マグロ」、陸奥湾の恵みが凝縮した肉厚で甘みたっぷりの「活ホタテ」、毎夜ロビーに力強く響き渡る津軽三味線の生演奏、棟方志功ゆかりの芸術情緒を堪能する厳選名宿5選を徹底解説。',
+  title: '【冬の青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ',
+  description: '11月から12月にかけて青森の奥座敷「浅虫温泉」は、初冠雪を戴く八甲田連峰を背に、冷たい潮風が吹き抜ける陸奥湾（青森湾）の海原と湯の島が水墨画のように浮かぶ風光明媚な初冬の季節を迎えます。平安時代に慈覚大師円仁が開湯したと伝わる名湯は、肌触り柔らかで体の芯まで温もりを届ける無色透明の弱アルカリ性単純温泉。津軽…',
   keywords: '浅虫温泉 宿泊, 浅虫温泉 11月 12月, 海扇閣 浅虫, 浅虫さくら観光ホテル, 椿館 浅虫, 割烹旅館さつき, 辰巳館 浅虫, 津軽海峡マグロ 宿, 陸奥湾ホタテ, 津軽三味線 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/"
   },
   openGraph: {
-    title: '【11・12月青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ＆津軽三味線響く宿5選',
-    description: '11月から12月にかけて青森の奥座敷「浅虫温泉」は、初冠雪を戴く八甲田連峰を背に、冷たい潮風が吹き抜ける陸奥湾（青森湾）の海原と湯の島が水墨画のように浮かぶ風光明媚な初冬の季節を迎えます。平安時代に慈覚大師円仁が開湯したと伝わる名湯は、肌触り柔らかで体の芯まで温もりを届ける無色透明の弱アルカリ性単純温泉。津軽海峡の荒波で脂が乗り切った最高峰の「冬の本マグロ」、陸奥湾の恵みが凝縮した肉厚で甘みたっぷりの「活ホタテ」、毎夜ロビーに力強く響き渡る津軽三味線の生演奏、棟方志功ゆかりの芸術情緒を堪能する厳選名宿5選を徹底解説。',
+    title: '【冬の青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ',
+    description: '11月から12月にかけて青森の奥座敷「浅虫温泉」は、初冠雪を戴く八甲田連峰を背に、冷たい潮風が吹き抜ける陸奥湾（青森湾）の海原と湯の島が水墨画のように浮かぶ風光明媚な初冬の季節を迎えます。平安時代に慈覚大師円仁が開湯したと伝わる名湯は、肌触り柔らかで体の芯まで温もりを届ける無色透明の弱アルカリ性単純温泉。津軽…',
     url: 'https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function AsamushiOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/"
         },
-        "headline": "【11・12月青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ＆津軽三味線響く宿5選",
+        "headline": "【冬の青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ",
         "description": "11月から12月にかけて青森の奥座敷「浅虫温泉」は、初冠雪を戴く八甲田連峰を背に、冷たい潮風が吹き抜ける陸奥湾（青森湾）の海原と湯の島が水墨画のように浮かぶ風光明媚な初冬の季節を迎えます。平安時代に慈覚大師円仁が開湯したと伝わる名湯は、肌触り柔らかで体の芯まで温もりを届ける無色透明の弱アルカリ性単純温泉。津軽海峡の荒波で脂が乗り切った最高峰の「冬の本マグロ」、陸奥湾の恵みが凝縮した肉厚で甘みたっぷりの「活ホタテ」、毎夜ロビーに力強く響き渡る津軽三味線の生演奏、棟方志功ゆかりの芸術情緒を堪能する厳選名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/4962/4962.jpg",
         "datePublished": "2026-10-25T06:00:00+09:00",
@@ -110,54 +110,7 @@ export default function AsamushiOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "浅虫温泉の11月・12月の気候や気温、積雪状況はどうですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "青森市東部の陸奥湾沿いに位置する浅虫温泉は、北東北の冬の厳しい寒さが訪れます。11月上旬から中旬は平均気温が6〜10℃前後で、朝晩は1〜4℃まで冷え込みます。八甲田山系からの冷たい風「八甲田颪（おろし）」と海風が吹き抜けるため、体感温度は低くなります。11月下旬になると初雪が降り始め、12月に入ると最高気温が2〜5℃、朝晩は氷点下（-1〜-4℃）となり、平年で30〜60cm程度の積雪が見られます。防寒には厚手のダウンコート、保温インナー、マフラー、手袋に加え、路面の凍結（ブラックアイスバーン）に備えた滑り止めの付いた防水スノーブーツが必須となります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "浅虫温泉の泉質の特徴と開湯の歴史について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "浅虫温泉の歴史は古く、平安時代の寛平年間（889〜898年）、慈覚大師円仁が諸国巡錫の折に傷ついた鹿が湯浴みして傷を癒やしているのを発見したのが始まりと伝えられます。当初は布を織る麻を蒸すために使われていたことから「麻蒸（あさむし）」と呼ばれ、後に火難を避けるため「浅虫」の字に改められました。泉質は「弱アルカリ性単純温泉（低張性弱アルカリ性高温泉）」。無色透明で無味無臭、肌当たりが非常に滑らかで、刺激が少ないため赤ちゃんからお年寄りまで安心して入れます。塩分と微量のミネラルが皮膚を包んで保温効果を高め、神経痛や筋肉痛、疲労回復、冷え性の改善に優れた効果があります。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "新幹線や飛行機からのアクセス方法と冬道運転の注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "公共交通機関でのアクセスが極めて良好です。東北新幹線・新青森駅からJR奥羽本線で青森駅へ（約6分）、青森駅から青い森鉄道に乗り換えて約20分で「浅虫温泉駅」に到着します。駅から多くの旅館へは徒歩3〜5分と近く、雪道運転の心配なしに訪れることができます。青森空港からは連絡バスで青森駅を経由して約1時間です。車の場合は青森自動車道・青森東ICより国道4号経由で約15分ですが、11月下旬以降は国道4号を含め完全な圧雪・凍結路面となるため、必ずスタッドレスタイヤを装着し、車間距離を十分にとって慎重に運転してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "浅虫温泉で味わうべき冬の旬グルメと「ホタテ貝焼き味噌」とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の浅虫温泉の美食の二大看板は「陸奥湾ホタテ」と「津軽海峡冬本マグロ」です。陸奥湾は八甲田連峰からミネラル豊富な雪解け水が注ぎ込み、プランクトンが豊富なため、ここで育つホタテは身が肉厚で甘みが際立ちます。名物の郷土料理「ホタテ貝焼き味噌」は、大きなホタテの貝殻を鍋代わりに使い、刻んだホタテ、ネギ、味噌を出汁で煮込み、最後に溶き卵を回し入れた素朴で深い味わいの逸品です。また、11月〜12月は下北・大間や三厩の津軽海峡で水揚げされる本マグロの脂の乗りが最高潮に達し、とろけるような極上の赤身とトロを堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "浅虫温泉で楽しめる文化・芸術体験や津軽三味線ライブは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "浅虫温泉は古くから多くの文人墨客や芸術家に愛された文化の街です。特に世界的版画家・棟方志功は浅虫の風光と温泉をこよなく愛し、昭和初期から足繁く訪れました。「椿館」には志功ゆかりの作品が数多く展示され、アートファン垂涎のスポットとなっています。また、「南部屋・海扇閣」では毎晩ロビーで津軽三味線の生ライブが開催されており、宿泊者は無料で本物の迫力ある演奏を間近で鑑賞できます。津軽民謡のリズムと激しい撥の音が、旅情を最高潮に盛り上げてくれます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function AsamushiOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月青森・浅虫温泉】<br className="hidden sm:inline" />
             初冬陸奥湾絶景と開湯千二百年名湯・津軽海峡冬マグロ＆津軽三味線の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             平安開湯の歴史を誇る青森の奥座敷。初冬の陸奥湾パノラマと湯の島を仰ぎ、津軽海峡冬本マグロや肉厚活ホタテ、心揺さぶる津軽三味線の響きに酔いしれる北国の情熱温泉旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ＆津軽三味線響く宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/"} />
+        <ShareButtons title={"【冬の青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ"} url={"https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -594,7 +554,7 @@ export default function AsamushiOnsenWinterFeature() {
               <h3 className="text-sm font-bold group-hover:text-blue-200 transition">渓流雪見露天風呂と前沢牛ステーキ・宮沢賢治ゆかりの名宿</h3>
             </Link>
             <Link 
-              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-stay/"
+              href="/winter-akita-nyuto-onsen-yukimi-kiritanpo-hinaijidori-stay/"
               className="bg-slate-900/90 hover:bg-slate-800 p-4 rounded-2xl transition border border-slate-800 block group"
             >
               <span className="text-xs text-blue-300 font-semibold block mb-1">秋田・乳頭温泉郷</span>
@@ -616,7 +576,17 @@ export default function AsamushiOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ＆津軽三味線響く宿5選"} url={"https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/"} />
+        <ShareButtons title={"【冬の青森・浅虫温泉の初冬陸奥湾絶景と開湯千二百年名湯】津軽海峡冬本マグロ・肉厚陸奥湾ホタテ"} url={"https://croud-travel.pages.dev/winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-aomori-asamushi-onsen-mutsu-bay-maguro-stay" />
 </div>

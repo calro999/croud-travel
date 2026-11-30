@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/hakone-travel-budget-guide/" },
-  title: "箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費＆温泉旅館の宿泊費シミュレーション",
+  title: "箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費",
   description: "箱根旅行の費用を日帰り・1泊2日で完全シミュレーション！箱根フリーパス（6,100円）で元を取る回り方、芦ノ湖・大涌谷・彫刻の森の入場料、箱根湯本・強羅・仙石原の温泉旅館相場まで全公開。",
   keywords: ["箱根旅行", "費用", "日帰り", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
-    title: "箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費＆温泉旅館の宿泊費シミュレーション",
+    title: "箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費",
     description: "箱根旅行の費用を日帰り・1泊2日で完全シミュレーション！箱根フリーパス（6,100円）で元を取る回り方、芦ノ湖・大涌谷・彫刻の森の入場料、箱根湯本・強羅・仙石原の温泉旅館相場まで全公開。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費＆温泉旅館の宿泊費シミュレーション",
+    title: "箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費",
     description: "箱根旅行の費用を日帰り・1泊2日で完全シミュレーション！箱根フリーパス（6,100円）で元を取る回り方、芦ノ湖・大涌谷・彫刻の森の入場料、箱根湯本・強羅・仙石原の温泉旅館相場まで全公開。",
   }
 };
@@ -72,12 +72,19 @@ export default function HakoneBudgetGuidePage() {
             箱根フリーパスで元が取れるのか？を検証する実用ガイド
           </div>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif leading-tight">「箱根旅行 費用」<br className="hidden md:block"/>日帰り・1泊2日それぞれいくら？</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm md:text-base font-medium text-orange-50 max-w-2xl">
             新宿からのロマンスカー代、大涌谷の黒たまご、彫刻の森美術館の入場料から、強羅や仙石原の温泉旅館の相場まで。リアルな出費を包み隠さず計算します。
           </p>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費＆温泉旅館の宿泊費シミュレーション"} url={"https://croud-travel.pages.dev/hakone-travel-budget-guide/"} />
+        <ShareButtons title={"箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費"} url={"https://croud-travel.pages.dev/hakone-travel-budget-guide/"} />
       </div>
       </section>
 
@@ -181,7 +188,7 @@ export default function HakoneBudgetGuidePage() {
                   {hotel.hotelImageUrl && (
                     <img src={hotel.hotelImageUrl} alt={hotel.hotelName} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="eager" fetchPriority="high" />
                   )}
-                  {hotel.hotelMinCharge > 0 && (
+                  ,{hotel.hotelMinCharge > 0 && (
                     <span className="absolute bottom-2 left-2 text-[11px] font-black bg-white/90 text-slate-900 px-2 py-1 rounded shadow">
                       ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                     </span>
@@ -205,9 +212,9 @@ export default function HakoneBudgetGuidePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費＆温泉旅館の宿泊費シミュレーション：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費＆温泉旅館の宿泊費シミュレーション」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -435,7 +442,7 @@ export default function HakoneBudgetGuidePage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費＆温泉旅館の宿泊費シミュレーション"} url={"https://croud-travel.pages.dev/hakone-travel-budget-guide/"} />
+        <ShareButtons title={"箱根旅行 費用：日帰り・1泊2日それぞれいくら？フリーパス活用の交通費"} url={"https://croud-travel.pages.dev/hakone-travel-budget-guide/"} />
       </div>
       <HubRelatedPosts currentSlug="hakone-travel-budget-guide" />
 </div>

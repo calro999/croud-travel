@@ -64,6 +64,13 @@ export default function HokkaidoBudgetGuide() {
       <div className="bg-blue-50 py-12 px-4 border-b border-blue-100">
         <div className="max-w-4xl mx-auto">
           <h1 className="font-journal-serif text-3xl md:text-4xl font-bold text-blue-900 mb-6 leading-tight">「北海道旅行 予算」2泊3日・3泊4日はいくら必要？<br/> レンタカーなしでも回れる費用計画ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-blue-800 text-lg">
             「北海道はお金がかかる」「レンタカーがないと無理」と思っていませんか？<br/>
             実は、移動手段と日数の組み合わせ次第で費用は劇的に変わります！
@@ -219,10 +226,7 @@ export default function HokkaidoBudgetGuide() {
               </p>
             </div>
           </div>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"北海道旅行はレンタカーなしでも楽しめますか？","acceptedAnswer":{"@type":"Answer","text":"札幌・小樽・函館・旭川などの主要都市観光であれば、JR快速エアポートや特急列車、都市間高速バスが非常に充実しているため、レンタカーなしで全く問題なく楽しめます。冬期の雪道運転リスクも回避できるため公共交通機関の利用は特におすすめです。"}},{"@type":"Question","name":"北海道2泊3日の総額費用の相場はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"LCCや早割航空券を活用した節約プランで1人約35,000円〜45,000円、大手航空会社＋駅前大浴場ホテル＋海鮮・ジンギスカンを満喫する標準プランで1人約60,000円〜80,000円がリアルな目安です。"}}]}) }}
-          />
+          
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
         </section>
@@ -477,6 +481,16 @@ export default function HokkaidoBudgetGuide() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"北海道旅行 予算：2泊3日・3泊4日はいくら必要？レンタカーなしでも回れる費用計画ガイド"} url={"https://croud-travel.pages.dev/hokkaido-travel-budget-plan/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="hokkaido-travel-budget-plan" />
 </div>

@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ＆塩化物強塩泉ポカポカ温まりの宿5選',
-  description: '11月から12月にかけて石川県加賀市の片山津温泉は、柴山潟の穏やかな水面に初冠雪で純白に輝く霊峰白山連峰が鏡のように映り込む。',
+  title: '【冬の石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ',
+  description: '11月から12月にかけて石川県加賀市の片山津温泉は、柴山潟の穏やかな水面に初冠雪で純白に輝く霊峰白山連峰が鏡のように映り込む。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '片山津温泉 宿泊, 柴山潟 白山 絶景 11月 12月, 佳水郷, 季がさね, かのや光楽苑, 矢田屋松濤園, 湖畔の宿森本, 加能ガニ 石川, 香箱ガニ 宿, 片山津温泉 塩化物泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/"
   },
   openGraph: {
-    title: '【11・12月石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ＆塩化物強塩泉ポカポカ温まりの宿5選',
-    description: '11月から12月にかけて石川県加賀市の片山津温泉は、柴山潟の穏やかな水面に初冠雪で純白に輝く霊峰白山連峰が鏡のように映り込む。',
+    title: '【冬の石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ',
+    description: '11月から12月にかけて石川県加賀市の片山津温泉は、柴山潟の穏やかな水面に初冠雪で純白に輝く霊峰白山連峰が鏡のように映り込む。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/',
     siteName: '旅宿クラウド (Croud Travel)',
     locale: 'ja_JP',
@@ -68,7 +68,7 @@ export default function KatayamazuOnsenWinterFeature() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/"
         },
-        "headline": "【11・12月石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ＆塩化物強塩泉ポカポカ温まりの宿5選",
+        "headline": "【冬の石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ",
         "description": "11月から12月にかけて石川県加賀市の片山津温泉は、柴山潟の穏やかな水面に初冠雪で純白に輝く霊峰白山連峰が鏡のように映り込む、北陸屈指の絶景パノラマが広がります。承応2年（1653年）発見、湖底から湧き出る塩化物強塩泉は「熱の湯」とも呼ばれ、湯冷めしにくく冬の身体を芯まで温める名湯。11月上旬に解禁される石川県の誇る青タグ付きブランドズワイガニ「加能ガニ」、内子と外子がぎっしり詰まった冬の至宝「香箱ガニ（こうばこがに）」、脂の乗った寒ブリや能登牛を堪能する湖畔の厳選宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28355/28355.jpg",
         "datePublished": "2026-10-25T05:00:00+09:00",
@@ -110,54 +110,7 @@ export default function KatayamazuOnsenWinterFeature() {
             "item": "https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "石川県の「加能ガニ」と「香箱ガニ」の解禁日と特徴は何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "石川県沖のズワイガニ漁は、毎年11月6日に一斉に解禁されます。「加能ガニ（かのうがに）」は石川県内の港（橋立港、金沢港など）に水揚げされる雄のズワイガニで、品質基準を満たしたものには水色の「青タグ」が付けられます。極上の甘みとギッシリ詰まった繊維、濃厚なカニ味噌が魅力です。一方、「香箱ガニ（こうばこがに）」は雌のズワイガニで、資源保護のため漁期が11月6日から12月29日頃までのわずか2ヶ月弱に限られます。甲羅の内側にある朱色の未受精卵「内子（うちこ）」の芳醇なコクと、腹に抱えた「外子（そとこ）」のプチプチとした食感は冬の北陸でしか味わえない至宝の味覚です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "片山津温泉の泉質の特徴と「柴山潟」の湖底から湧く温泉の効能は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "片山津温泉の源泉は、柴山潟の湖底から自噴している極めて珍しい温泉です。泉質は「ナトリウム・カルシウム-塩化物泉（高張性中性高温泉）」で、源泉温度は約70℃と高温。海水の成分に極めて近い高濃度の塩分を含んでいるため、入浴すると皮膚表面に塩分の皮膜が作られ、毛穴を塞いで発汗後の気化熱による体温低下を強力に防ぎます。そのため「熱の湯」「温まりの湯」として古くから親しまれ、冬の冷え性、関節痛、神経痛、疲労回復に絶大な効果を発揮します。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の加賀片山津の天候・雪の状況とアクセス注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "北陸地方の初冬は、11月下旬以降「雪起こし（ゆきおこし）」と呼ばれる雷鳴とともに冷たい時雨やあられが降り始めます。11月中は平野部での積雪は少ないですが、12月中旬以降は平野部でも数十センチの降雪や凍結路面が発生します。車の場合は北陸自動車道・片山津ICから約5分と極めて近いですが、11月下旬以降はスタッドレスタイヤ必須です。2024年春に開業した北陸新幹線の「加賀温泉駅」を利用すれば、東京から乗り換えなし約2時間45分、大阪から特急サンダーバードと新幹線乗り換えで約2時間15分でアクセスでき、各宿の無料送迎バスも利用できるため電車移動が非常に快適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "片山津温泉のシンボル「柴山潟」から見える白山連峰の絶景について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "柴山潟は周囲約7kmの汽水湖で、日に7回湖面の色を変えると言われる神秘的な湖です。初冬の晴れ間、湖面の向こうにそびえ立つ標高2,702mの霊峰「白山（日本百名山・日本三名山）」が初冠雪で真っ白に輝き、柴山潟の水面に鏡のように逆さ白山を映し出す光景は息をのむ美しさです。また、湖畔には世界的な建築家・谷口吉生氏が設計した全面ガラス張りのモダンな公共温泉施設「片山津温泉 総湯」があり、水鏡の湯と森の湯を体験できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の片山津温泉で味わえる、カニ以外の北陸ご当地グルメは何ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "冬の北陸はカニ以外にも味覚が満載です。まず、日本海で荒波に揉まれて丸々と太った「寒ブリ」。刺身はもちろん、サッと出汁にくぐらせて余分な脂を落として旨味を凝縮させた「ブリしゃぶ」は絶品です。また、石川県が誇る黒毛和牛「能登牛」のステーキ、加賀の冬の伝統鴨猟（坂網猟）にちなんだ鴨肉とすだれ麩の「治部煮」、加賀丸いもや源助大根などの加賀伝統野菜、石川の地酒（菊姫、天狗舞、手取川など）の新酒しぼりたてが楽しめます。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotels = [
@@ -283,13 +236,20 @@ export default function KatayamazuOnsenWinterFeature() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月石川・加賀片山津温泉】<br className="hidden sm:inline" />
             柴山潟と白山初冠雪パノラマ・11月解禁加能ガニ＆香箱ガニの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-base text-slate-200 max-w-3xl mx-auto leading-relaxed">
             日に七度色を変える柴山潟の水鏡に映る霊峰白山の初雪。湖底から自噴する高濃度塩化物泉のポカポカ温まり湯に浸かり、青タグ加能ガニと冬限定香箱ガニを堪能する北陸の贅沢旅。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ＆塩化物強塩泉ポカポカ温まりの宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/"} />
+        <ShareButtons title={"【冬の石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ"} url={"https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -604,7 +564,17 @@ export default function KatayamazuOnsenWinterFeature() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ＆塩化物強塩泉ポカポカ温まりの宿5選"} url={"https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/"} />
+        <ShareButtons title={"【冬の石川・加賀片山津温泉の柴山潟と霊峰白山初冠雪】11月解禁加能ガニ・香箱ガニ"} url={"https://croud-travel.pages.dev/winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ishikawa-katayamazu-onsen-hakusan-kano-crab-stay" />
 </div>

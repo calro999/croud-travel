@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初冬の静岡・熱海伊豆山…",
-  description: '都心から新幹線でわずか45分、相模湾のコバルトブルーを一望する熱海・伊豆山。太平洋を見下ろす高台に建ち、全室に源泉掛け流し露天風呂を備えた名門「ATAMI せかいえ」や、大人の静寂を約束する迎賓館リゾート。初冬の澄んだ夜空を彩る名物「熱海海上花火大会」の特等席と、冬に甘みを増す駿河湾・相模湾の活伊勢海老、ブランド牛「静岡そだち」の鉄板焼き。海と空が溶け合う至高のラグジュアリーステイ厳選5選。',
+  title: "【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初",
+  description: '都心から新幹線でわずか45分、相模湾のコバルトブルーを一望する熱海・伊豆山。太平洋を見下ろす高台に建ち、全室に源泉掛け流し露天風呂を備えた名門「ATAMI せかいえ」や、大人の静寂を約束する迎賓館リゾート。初冬の澄んだ夜空を彩る名物「熱海海上花火大会」の特等席と、冬に甘みを増す駿河湾・相模湾の活伊勢海老、ブラ…',
   keywords: '静岡県, 伊豆山神社, 高級旅館, 客室露天風呂, 記念日旅行, 11月旅行, 12月旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初冬の静岡・熱海伊豆山…",
-    description: '都心から新幹線でわずか45分、相模湾のコバルトブルーを一望する熱海・伊豆山。太平洋を見下ろす高台に建ち、全室に源泉掛け流し露天風呂を備えた名門「ATAMI せかいえ」や、大人の静寂を約束する迎賓館リゾート。初冬の澄んだ夜空を彩る名物「熱海海上花火大会」の特等席と、冬に甘みを増す駿河湾・相模湾の活伊勢海老、ブランド牛「静岡そだち」の鉄板焼き。海と空が溶け合う至高のラグジュアリーステイ厳選5選。',
+    title: "【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初",
+    description: '都心から新幹線でわずか45分、相模湾のコバルトブルーを一望する熱海・伊豆山。太平洋を見下ろす高台に建ち、全室に源泉掛け流し露天風呂を備えた名門「ATAMI せかいえ」や、大人の静寂を約束する迎賓館リゾート。初冬の澄んだ夜空を彩る名物「熱海海上花火大会」の特等席と、冬に甘みを増す駿河湾・相模湾の活伊勢海老、ブラ…',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-atami-izusan-luxury-sekaie-ocean-roten-iseebi-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -60,32 +60,7 @@ export default function UltraLuxuryWinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "熱海の冬の花火大会はいつ開催されますか？部屋から見えますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "熱海海上花火大会は年間を通して開催されており、12月にも冬の部が開催されます。空気が乾燥して澄み渡る冬の花火は一年で最も美しく見えると言われます。今回選定した伊豆山や海岸沿いの高台宿（パールスターホテルや迎賓館など）のオーシャンビュー客室からは、混雑を避けてお部屋や専用バルコニーから大迫力の花火を鑑賞できます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「伊豆山神社」へはホテルから歩いて行けますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "伊豆山温泉の高台にあるホテルからは、車で約5分、または徒歩約15〜20分でアクセス可能です。参道は海岸から本殿まで800段以上の石段が続いており、上からの相模湾の眺望は圧巻です。宿の送迎車で本殿近くまで送迎してくれるプランもあります。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "客室露天風呂の温泉は源泉掛け流しですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "今回選定した熱海のラグジュアリー宿の多くは、客室露天風呂にも豊富な熱海温泉・伊豆山温泉の天然源泉を引湯しています。海を見下ろすテラスで、いつでも自分たちだけの適温の湯に身を委ねることができます。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "熱海の冬の花火大会はいつ開催されますか？部屋から見えますか？", "acceptedAnswer": {"@type": "Answer", "text": "熱海海上花火大会は年間を通して開催されており、12月にも冬の部が開催されます。空気が乾燥して澄み渡る冬の花火は一年で最も美しく見えると言われます。今回選定した伊豆山や海岸沿いの高台宿（パールスターホテルや迎賓館など）のオーシャンビュー客室からは、混雑を避けてお部屋や専用バルコニーから大迫力の花火を鑑賞できます。"}}, {"@type": "Question", "name": "「伊豆山神社」へはホテルから歩いて行けますか？", "acceptedAnswer": {"@type": "Answer", "text": "伊豆山温泉の高台にあるホテルからは、車で約5分、または徒歩約15〜20分でアクセス可能です。参道は海岸から本殿まで800段以上の石段が続いており、上からの相模湾の眺望は圧巻です。宿の送迎車で本殿近くまで送迎してくれるプランもあります。"}}, {"@type": "Question", "name": "客室露天風呂の温泉は源泉掛け流しですか？", "acceptedAnswer": {"@type": "Answer", "text": "今回選定した熱海のラグジュアリー宿の多くは、客室露天風呂にも豊富な熱海温泉・伊豆山温泉の天然源泉を引湯しています。海を見下ろすテラスで、いつでも自分たちだけの適温の湯に身を委ねることができます。"}}]
             }
           ])
         }}
@@ -111,13 +86,20 @@ export default function UltraLuxuryWinterFeaturePage() {
             <span>2026-2027年 憧れの高級宿・ラグジュアリー特選</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初冬の静岡・熱海伊豆山＆南熱海！最高峰「ATAMI せかいえ」＆迎賓館・冬の熱海海上花火と伊豆天然伊勢海老・静岡そだち和牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             都心から新幹線でわずか45分、相模湾のコバルトブルーを一望する熱海・伊豆山。太平洋を見下ろす高台に建ち、全室に源泉掛け流し露天風呂を備えた名門「ATAMI せかいえ」や、大人の静寂を約束する迎賓館リゾート。初冬の澄んだ夜空を彩る名物「熱海海上花火大会」の特等席と、冬に甘みを増す駿河湾・相模湾の活伊勢海老、ブランド牛「静岡そだち」の鉄板焼き。海と空が溶け合う至高のラグジュアリーステイ厳選5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初冬の静岡・熱海伊豆山…"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-izusan-luxury-sekaie-ocean-roten-iseebi-stay/"} />
+        <ShareButtons title={"【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-izusan-luxury-sekaie-ocean-roten-iseebi-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -571,9 +553,18 @@ export default function UltraLuxuryWinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初冬の静岡・熱海伊豆山…"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-izusan-luxury-sekaie-ocean-roten-iseebi-stay/"} />
+        <ShareButtons title={"【相模湾を見下ろす断崖の絶景露天風呂と極上プライベートヴィラ】2026-2027年11-12月初"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-izusan-luxury-sekaie-ocean-roten-iseebi-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯・鹿児島黒豚しゃぶしゃぶ＆黒毛和牛の宿5選',
+  title: '【冬の霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯',
   description: '坂本龍馬とおりょうが日本初の新婚旅行で訪れた九州屈指の名湯「霧島温泉郷」。初冬の澄み渡る空気の中に立ち上る雄大な湯煙と、霧島連山を望む絶景露天風呂、天然泥パックの美肌泥湯。極上の甘みを誇る「かごしま黒豚」しゃぶしゃぶと黒毛和牛、国宝・霧島神宮参拝を堪能する名宿5選。',
   keywords: '霧島温泉 宿泊 11月 12月, 霧島ホテル 硫黄谷庭園大浴場, 霧島国際ホテル, 旅行人山荘 赤松の湯, さくらさくら温泉 泥湯, ラビスタ霧島ヒルズ, かごしま黒豚 しゃぶしゃぶ, 霧島神宮 国宝',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay/",
   },
   openGraph: {
-    title: '【11・12月霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯・鹿児島黒豚しゃぶしゃぶ＆黒毛和牛の宿5選',
+    title: '【冬の霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯',
     description: '坂本龍馬とおりょうが日本初の新婚旅行で訪れた九州屈指の名湯「霧島温泉郷」。初冬の澄み渡る空気の中に立ち上る雄大な湯煙と、霧島連山を望む絶景露天風呂、天然泥パックの美肌泥湯。極上の甘みを誇る「かごしま黒豚」しゃぶしゃぶと黒毛和牛、国宝・霧島神宮参拝を堪能する名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/38553/38553.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯・鹿児島黒豚しゃぶしゃぶ＆黒毛和牛の宿5選",
+        alt: "【冬の霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯",
       }
     ],
   },
@@ -69,7 +69,7 @@ export default function KirishimaWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay#article",
-        "headline": "【11・12月霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯・鹿児島黒豚しゃぶしゃぶ＆黒毛和牛の宿5選",
+        "headline": "【冬の霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯",
         "description": "坂本龍馬とおりょうが日本初の新婚旅行で訪れた九州屈指の名湯「霧島温泉郷」。初冬の澄み渡る空気の中に立ち上る雄大な湯煙と、霧島連山を望む絶景露天風呂、天然泥パックの美肌泥湯。極上の甘みを誇る「かごしま黒豚」しゃぶしゃぶと黒毛和牛、国宝・霧島神宮参拝を堪能する名宿5選。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/38553/38553.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -91,54 +91,8 @@ export default function KirishimaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "坂本龍馬と妻おりょうが霧島温泉を訪れた『日本初の新婚旅行』とは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "慶応2年（1866年）、京都・寺田屋事件で九死に一生を得た坂本龍馬は、西郷隆盛や小松帯刀の勧めを受け、傷の湯治と静養のために妻のおりょうを伴って薩摩（鹿児島）へ渡りました。霧島の塩浸温泉や硫黄谷温泉（現在の霧島ホテル周辺）に逗留し、高千穂峰へ登って天逆鉾（あまのさかほこ）を引っこ抜いたエピソードが龍馬の姉への手紙に残されています。これが記録に残る『日本最初の新婚旅行』とされ、霧島は日本のハネムーン発祥の地として親しまれています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "霧島温泉郷の主な泉質と、さくらさくら温泉の『泥湯』の特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "霧島連山の火山活動に育まれた霧島温泉郷は、硫黄泉、炭酸水素塩泉、塩化物泉、単純温泉など多種多様な泉質が湧き出す日本屈指の温泉天国です。特に乳白色の硫黄泉は血行促進や冷え性改善に優れ、冬の寒さを忘れさせてくれます。また『さくらさくら温泉』の泥湯は、湯底に堆積した天然の湯泥をすくって肌に塗り、パックとして楽しむ珍しい温泉。クレイの吸着力で毛穴の汚れや古い角質を吸着し、驚くほど滑らかな肌触りになると評判です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "かごしま黒豚（六白黒豚）の美味しさの秘密は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "『かごしま黒豚』は、約400年の歴史を持つバークシャー種の純粋黒豚で、4本の足先、鼻先、尾の先の計6箇所に白い斑点があることから『六白（ろっぱく）』と呼ばれます。サツマイモを飼料に加えることで、脂肪の融点が高くなり、ベタつかずサッパリとした甘みと白身の心地よい弾力が生まれます。アミノ酸などの旨味成分が豊富に含まれ、初冬の澄んだ冷気の中で味わう熱々の『黒豚しゃぶしゃぶ』は格別の美味です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "鹿児島空港からのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "霧島温泉郷は鹿児島空港からのアクセスが非常に良好です。鹿児島空港から霧島いわさきホテル行きまたは丸尾温泉行きの特急・路線バスを利用すれば、約30〜40分で温泉街の中心（丸尾バス停）に到着します。レンタカーを利用する場合も、九州自動車道・溝辺鹿児島空港ICまたは一般道経由で約30分。東京（羽田・成田）や大阪（伊丹・関空）から飛行機で約1時間半〜2時間で飛べるため、関東・関西から1泊2日の週末温泉旅行としても大人気のエリアです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "国宝・霧島神宮の初冬の見どころと参拝ポイントは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "天孫降臨神話の主人公・ニニギノミコトを主祭神として祀る『霧島神宮』は、2022年に本殿・幣殿・拝殿が国宝に指定されました。深い杉木立に囲まれた境内は、11月中旬から下旬にかけて鮮やかな紅葉が社殿の朱色と見事に調和し、12月に入ると厳かな初冬の凛とした静寂に包まれます。初冬の朝に立ち寄ると、木漏れ日の中に立ち込める朝霧と神聖な空気が参拝者の心を洗い清めてくれます。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay#hotels",
         "itemListElement": [
@@ -300,6 +254,13 @@ export default function KirishimaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】<br className="hidden sm:inline" />
             湯煙立ち上る霧島連山と乳白色泥湯・鹿児島黒豚しゃぶしゃぶ＆黒毛和牛の宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             坂本龍馬とおりょうが愛した日本最初の新婚旅行の地「霧島温泉郷」。初冬の澄み渡る大気の中に立ち上る無数の湯煙と、乳白色の硫黄泉や天然泥湯。本場「かごしま黒豚」の甘美なしゃぶしゃぶと黒毛和牛、国宝・霧島神宮の初冬参拝に心洗われる至高の湯旅。
           </p>
@@ -310,7 +271,7 @@ export default function KirishimaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯・鹿児島黒豚しゃぶしゃぶ＆黒毛和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay/"} />
+        <ShareButtons title={"【冬の霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -671,7 +632,7 @@ export default function KirishimaWinterPage() {
               <h3 className="text-sm font-bold group-hover:text-rose-200 transition">別府八湯 湯煙パノラマと地獄蒸し＆関アジ関サバの宿</h3>
             </Link>
             <Link 
-              href="/winter-yufuin-morning-mist-lake-kinrin-stay/"
+              href="/posts/198983/"
               className="bg-rose-900/80 hover:bg-rose-900 p-4 rounded-2xl transition border border-rose-800/50 block group"
             >
               <span className="text-xs text-rose-300 font-semibold block mb-1">大分・由布院</span>
@@ -700,7 +661,17 @@ export default function KirishimaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯・鹿児島黒豚しゃぶしゃぶ＆黒毛和牛の宿5選"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay/"} />
+        <ShareButtons title={"【冬の霧島温泉郷の冬パノラマと坂本龍馬ゆかりの名湯】湯煙立ち上る霧島連山と乳白色泥湯"} url={"https://croud-travel.pages.dev/winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagoshima-kirishima-onsen-ryoma-black-pork-stay" />
 </div>

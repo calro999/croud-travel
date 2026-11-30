@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび＆幻の極上「秋川牛」会席と清流名湯宿5選',
-  description: '都心から電車でわずか約90〜120分、東京都とは思えない大自然と霊峰が広がる奥多摩・青梅の11〜1月冬紀行。',
+  title: '【冬の東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび',
+  description: '都心から電車でわずか約90〜120分、東京都とは思えない大自然と霊峰が広がる奥多摩・青梅の11〜1月冬紀行。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '武蔵御嶽神社 初詣, 御岳山 冬, 氷川渓谷, 鳩ノ巣渓谷, 奥多摩わさび, 秋川牛, 奥多摩の風 はとのす荘, 亀の井ホテル 青梅, おくたま路, 瀬音の湯, 奥多摩温泉 宿泊',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-tokyo-okutama-mitake-shrine-hatsumode-hikawa-gorge-akikawagyu-stay/'
   },
   openGraph: {
-    title: '【11・12・1月東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび＆幻の極上「秋川牛」会席と清流名湯宿5選',
-    description: '都心から電車でわずか約90〜120分、東京都とは思えない大自然と霊峰が広がる奥多摩・青梅の11〜1月冬紀行。',
+    title: '【冬の東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび',
+    description: '都心から電車でわずか約90〜120分、東京都とは思えない大自然と霊峰が広がる奥多摩・青梅の11〜1月冬紀行。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tokyo-okutama-mitake-shrine-hatsumode-hikawa-gorge-akikawagyu-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function TokyoOkutamaWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび＆幻の極上「秋川牛」会席と清流名湯宿5選",
+    "headline": "【冬の東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび",
     "description": "都心から電車でわずか約90〜120分、東京都とは思えない大自然と霊峰が広がる奥多摩・青梅の11〜1月冬紀行。標高929mの御岳山山頂に鎮座し「おいぬ様（狼）」を祀る天空の古社「武蔵御嶽神社」で迎える厳粛な新春初詣、エメラルドグリーンの多摩川と奇岩が雪化粧をまとう氷川渓谷・鳩ノ巣渓谷の冬静寂。清流仕込みの「奥多摩生わさび」や名酒「澤乃井」の新酒、都内唯一の幻のブランド黒毛和牛「秋川牛」の極上会席。冷えた身体を芯から解きほぐす清流の美肌温泉と隠れ家宿5選を徹底解説。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/148933/148933.jpg",
     "datePublished": "2026-10-25T18:00:00+09:00",
@@ -283,6 +283,13 @@ export default function TokyoOkutamaWinterPage() {
             <span>関東・東京 多摩・奥武蔵 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂<br className="hidden md:inline" /> 奥多摩わさび＆幻の極上「秋川牛」会席と清流名湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             新宿駅から電車でわずか約90〜120分、東京都内とは思えない深山幽谷が広がる奥多摩・青梅エリア。標高929mの霊峰・御岳山山頂に鎮座し「おいぬ様」を守護神と崇める武蔵御嶽神社で迎える厳かな新春初詣、エメラルドグリーンの多摩川と巨岩が雪化粧をまとう氷川渓谷・鳩ノ巣渓谷の静謐な絶景。多摩源流の清冽な名水が育む「奥多摩生わさび」や名酒「澤乃井」の搾りたて新酒、都内唯一の幻のブランド黒毛和牛「秋川牛」の極上会席。冷えた心身を解きほぐす清流の美肌温泉と、大人の冬籠りにふさわしい厳選名宿へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function TokyoOkutamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび＆幻の極上「秋川牛」会席と清流名湯宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-okutama-mitake-shrine-hatsumode-hikawa-gorge-akikawagyu-stay/"} />
+        <ShareButtons title={"【冬の東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび"} url={"https://croud-travel.pages.dev/winter-tokyo-okutama-mitake-shrine-hatsumode-hikawa-gorge-akikawagyu-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -631,7 +638,17 @@ export default function TokyoOkutamaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび＆幻の極上「秋川牛」会席と清流名湯宿5選"} url={"https://croud-travel.pages.dev/winter-tokyo-okutama-mitake-shrine-hatsumode-hikawa-gorge-akikawagyu-stay/"} />
+        <ShareButtons title={"【冬の東京】天空の古社「武蔵御嶽神社」新春初詣と氷川渓谷の冬静寂！奥多摩わさび"} url={"https://croud-travel.pages.dev/winter-tokyo-okutama-mitake-shrine-hatsumode-hikawa-gorge-akikawagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tokyo-okutama-mitake-shrine-hatsumode-hikawa-gorge-akikawagyu-stay" />
 </div>

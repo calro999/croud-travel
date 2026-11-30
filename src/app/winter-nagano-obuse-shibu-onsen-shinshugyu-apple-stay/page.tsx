@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味わう名宿5選',
-  description: '11月中旬から12月の初冬、北信五岳の山々が白銀の雪化粧をまとい、信州の大地に凛とした清澄な空気が満ちる季節。',
+  title: '【冬の北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味',
+  description: '11月中旬から12月の初冬、北信五岳の山々が白銀の雪化粧をまとい、信州の大地に凛とした清澄な空気が満ちる季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '渋温泉 宿泊, 小布施 栗おこわ, 金具屋 渋温泉, 渋温泉 九湯めぐり, 湯田中温泉 よろづや, 信州プレミアム牛, サンふじ りんご, 11月 12月 長野温泉, スノーモンキー',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-nagano-obuse-shibu-onsen-shinshugyu-apple-stay/"
   },
   openGraph: {
-    title: '【11・12月北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味わう名宿5選',
-    description: '11月中旬から12月の初冬、北信五岳の山々が白銀の雪化粧をまとい、信州の大地に凛とした清澄な空気が満ちる季節。',
+    title: '【冬の北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味',
+    description: '11月中旬から12月の初冬、北信五岳の山々が白銀の雪化粧をまとい、信州の大地に凛とした清澄な空気が満ちる季節。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-nagano-obuse-shibu-onsen-shinshugyu-apple-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -52,7 +52,7 @@ export default function NaganoObuseShibuWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味わう名宿5選",
+        "headline": "【冬の北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味",
         "description": "11月中旬から12月の初冬、北信五岳の山々が白銀の雪化粧をまとい、信州の大地に凛とした清澄な空気が満ちる季節。葛飾北斎が晩年逗留した栗と歴史の町・小布施（おぶせ）では、秋から初冬限定の蒸したて「栗おこわ」や濃厚な栗菓子、そして蜜がたっぷりと詰まった信州りんごの王様「完熟サンふじ」が最盛期を迎えます。小布施から車で約20分の湯田中・渋温泉郷は、開湯1300年を超える名湯。下駄の音をカランコロンと響かせながら浴衣で巡る石畳の「渋温泉九湯めぐり（外湯厄除け巡浴）」は、冬の北信州を象徴する情趣あふれる風物詩です。国の登録有形文化財・金具屋をはじめとする木造建築の美、湯煙が立ち上る地獄谷野猿公苑の愛らしいスノーモンキー、夕食には霜降り信州プレミアム牛肉のすき焼きと薫り高い十割新そばの贅沢。冬の信州旅情を心ゆくまで堪能できる厳選5宿をご案内します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,59 +183,13 @@ export default function NaganoObuseShibuWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "小布施の「冬栗おこわ」やりんご「完熟サンふじ」の旬・特徴について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "長野県小布施町は江戸時代から将軍家への献上栗として名を馳せた栗の名産地です。秋に収穫された大粒の栗を蒸し上げた「栗おこわ」や「栗かの子」「栗羊羹」は、冬になっても風味豊かで濃厚な甘みを保ち、町内の老舗（竹風堂・小布施堂・桜井甘精堂など）で蒸したての温かい味を楽しめます。また、11月中旬から12月にかけて最盛期を迎える「完熟サンふじ」は、太陽の光をたっぷり浴びて芯まで蜜が入った信州りんごの最高峰。シャキシャキとした食感と濃厚な果汁は、冬の小布施・北信州を訪れたら絶対に入手したい逸品です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "渋温泉の伝統「九湯めぐり（厄除け巡浴外湯めぐり）」のルールや入浴方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "渋温泉の宿泊客には、温泉街に点在する9つの共同浴場（外湯）の専用鍵（宿泊者専用の巡浴キー）が無料で貸し出されます。一番湯「初湯」から九番湯「大湯」まで順番に巡り、専用の手ぬぐいに記念スタンプを押しながら最後に高薬師へ参詣すると、満願成就・厄除け・不老長寿のご利益があるとされています。大湯以外は地元の人々が日常的に管理する素朴な木造湯屋で、源泉温度が高いため、湯もみ板でかき混ぜたり適度に適温にして入浴するのが作法です。浴衣に下駄を履き、カランコロンと石畳を歩く時間は北信州ならではの情緒です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "地獄谷野猿公苑（スノーモンキー）の見どころや、渋温泉からのアクセスは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "世界で唯一、温泉に浸かる野生のニホンザル（スノーモンキー）を間近で観察できる「地獄谷野猿公苑」は、渋温泉から車で約10分の「上林温泉」無料駐車場、または渋温泉からの直行路線バスで向かいます。駐車場・バス停からは雪の降る針葉樹林の遊歩道を約30分（約1.6km）徒歩で進みます。11月下旬〜12月の雪が舞う寒い日ほど、サルたちが暖を求めて気持ちよさそうに露天風呂に浸かる姿を見られる確率が高くなります。雪道・山道を歩くため、滑り止めの効いたスノーブーツや防寒防水のアウターが必須です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の小布施・渋温泉・湯田中の気候と積雪、車の装備は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月中旬以降、北信州エリアは朝晩の気温が0℃を下回り、山沿いから初雪が降り始めます。12月に入ると渋温泉や地獄谷周辺は本格的な雪景色となり、道路の積雪や路面凍結（アイスバーン）が日常的になります。そのため、車やレンタカーで訪れる際は必ずスタッドレスタイヤ（冬用タイヤ）の装着車を利用してください。また、雪道運転に不慣れな場合は、長野駅から長野電鉄の特急「ゆけむり」「スノーモンキー」を利用し、湯田中駅まで電車でアクセスするのが安全で快適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京や名古屋・金沢方面から小布施・渋温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "新幹線を利用する場合、JR東京駅から北陸新幹線（かがやき・はくたか）で長野駅まで約1時間20〜30分。長野駅で長野電鉄長野線（特急電車）に乗り換えて、小布施駅まで約20分、終点の湯田中駅まで約45分です。湯田中駅からは各旅館の送迎バスまたは路線バスで渋温泉まで約7〜10分。名古屋方面からはJR特急しなので長野駅へ約3時間、金沢方面からは北陸新幹線で約1時間5分で長野駅に到着します。高速道路の場合は、上信越自動車道「信州中野IC」または「小布施スマートIC」から約15〜20分です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
   {
     "q": "小布施の「冬栗おこわ」やりんご「完熟サンふじ」の旬・特徴について教えてください。",
-    "a": "長野県小布施町は江戸時代から将軍家への献上栗として名を馳せた栗の名産地です。秋に収穫された大粒の栗を蒸し上げた「栗おこわ」や「栗かの子」「栗羊羹」は、冬になっても風味豊かで濃厚な甘みを保ち、町内の老舗（竹風堂・小布施堂・桜井甘精堂など）で蒸したての温かい味を楽しめます。また、11月中旬から12月にかけて最盛期を迎える「完熟サンふじ」は、太陽の光をたっぷり浴びて芯まで蜜が入った信州りんごの最高峰。シャキシャキとした食感と濃厚な果汁は、冬の小布施・北信州を訪れたら絶対に入手したい逸品です。"
+    "a": "長野県小布施町は江戸時代から将軍家への献上栗として名を馳せた栗の名産地です。秋に収穫された大粒の栗を蒸し上げた「栗おこわ」や「栗かの子」「栗羊羹」は、冬になっても風味豊かで濃厚な甘みを保ち、町内の老舗（竹風堂・小布施堂・桜井甘精堂など）で蒸したての温かい味を楽しめます。また、11月中旬から12月にかけて最盛期を迎える「完熟サンふじ」は、太陽の光をたっぷり浴びて芯まで蜜が入った信州りんごの最高峰。シャキシャキとした食感と濃厚な果汁は、冬の小布施・北信州を訪れたらぜひ入手したい逸品です。"
   },
   {
     "q": "渋温泉の伝統「九湯めぐり（厄除け巡浴外湯めぐり）」のルールや入浴方法は？",
@@ -305,7 +259,7 @@ export default function NaganoObuseShibuWinterPage() {
               special: "歴史に触れる宿へようこそ。登録有形文化財「桃山風呂」で、ゆっくり寛ぎの一時を",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F52848%2F52848.html",
               story: "寛政年間の創業、桃山風建築の傑作として国の登録有形文化財に指定された名物風呂「桃山風呂」を有する湯田中温泉の最高峰老舗旅館「湯田中温泉 よろづや」。日本の温泉建築の白眉と称される桃山風呂は、純木造の伽藍建築様式で造られ、天井の梁や彫刻の美しさは圧巻。広大な庭園露天風呂とともに、豊富な自家源泉がなみなみと注がれます。夕食は北信州の豊かな大地と清流が育んだ旬の食材を活かした本格京風会席。信州黒毛和牛のすき焼きや信州新そば、地元の手作り味噌を使った郷土料理が、格式ある個室食事処でゆったりと提供されます。",
-              roomTip: "有形文化財の風情を伝える本館和室または庭園を望む松籟荘の特別室。日本の伝統美と静寂が息づく最高級の寛ぎ空間です。",
+              roomTip: "有形文化財の風情を伝える本館和室または庭園を望む松籟荘の特別室。日本の伝統美と静寂が息づく極上の寛ぎ空間です。",
               gourmetTip: "「信州牛すき焼きと冬の旬彩会席」。伝統のタレでいただく柔らかな牛肉と、冬の信州ネギ・キノコの旨味が溶け合う絶品鍋。",
               highlights: [
                 "国登録有形文化財「桃山風呂」の社寺建築美＆名湯かけ流しの日本庭園露天風呂",
@@ -369,6 +323,13 @@ export default function NaganoObuseShibuWinterPage() {
             11月・12月北信州初冬特集・小布施冬栗＆渋温泉九湯めぐり
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             北斎ゆかりの小布施で味わう出来立て栗おこわと、蜜あふれる信州完熟サンふじりんご。
             開湯1300年・石畳の渋温泉九湯めぐりと登録有形文化財・金具屋、信州牛すき焼きの贅沢へ。
@@ -376,7 +337,7 @@ export default function NaganoObuseShibuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-obuse-shibu-onsen-shinshugyu-apple-stay/"} />
+        <ShareButtons title={"【冬の北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味"} url={"https://croud-travel.pages.dev/winter-nagano-obuse-shibu-onsen-shinshugyu-apple-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -685,7 +646,17 @@ export default function NaganoObuseShibuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味わう名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-obuse-shibu-onsen-shinshugyu-apple-stay/"} />
+        <ShareButtons title={"【冬の北信州】小布施の冬栗おこわ＆完熟サンふじ・石畳の渋温泉「九湯めぐり」と信州プレミアム牛を味"} url={"https://croud-travel.pages.dev/winter-nagano-obuse-shibu-onsen-shinshugyu-apple-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-nagano-obuse-shibu-onsen-shinshugyu-apple-stay" />
 </div>

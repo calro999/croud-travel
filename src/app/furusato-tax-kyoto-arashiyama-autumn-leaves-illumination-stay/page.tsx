@@ -5,14 +5,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド',
+  title: '古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂',
   description: '10月下旬〜11月下旬、嵐山全体が朱と黄金の錦絵に染まる秋の京都！天龍寺庭園・常寂光寺・宝厳院の冬の温泉情緒ライトアップと、嵐山温泉のとろりとした美肌湯に癒やされる「渡月亭」「花伝抄」「花筏」。本格京懐石と風雅な滞在を、楽天ふるさと納税トラベルクーポンで実質自己負担2,000円で楽しむ完全ガイド。',
   keywords: ["嵯峨野冬の温泉情緒ライトアップ", "2026年末・冬休み対応", "旅宿クラウド", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/"
   },
   openGraph: {
-    title: '【12/31締切】古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド',
+    title: '古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂',
     description: '10月下旬〜11月下旬、嵐山全体が朱と黄金の錦絵に染まる秋の京都！天龍寺庭園・常寂光寺・宝厳院の冬の温泉情緒ライトアップと、嵐山温泉のとろりとした美肌湯に癒やされる「渡月亭」「花伝抄」「花筏」。本格京懐石と風雅な滞在を、楽天ふるさと納税トラベルクーポンで実質自己負担2,000円で楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay/',
     siteName: '旅宿クラウド',
@@ -48,7 +48,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「京都 嵐山温泉 渡月亭」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「京都 嵐山温泉 渡月亭」へは、京都駅よりＪＲ嵯峨野線嵯峨嵐山駅下車徒歩１５分。最寄りの嵯峨嵐山駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「京都 嵐山温泉 渡月亭」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「京都 嵐山温泉 渡月亭」は『料亭旅館 嵐山・嵯峨野散策に最適な京都・嵐山温泉の宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「京都 嵐山温泉 渡月亭」と「京都 嵐山温泉 花伝抄」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「京都 嵐山温泉 渡月亭」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都 嵐山温泉 渡月亭」へは、京都駅よりＪＲ嵯峨野線嵯峨嵐山駅下車徒歩１５分。最寄りの嵯峨嵐山駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「京都 嵐山温泉 渡月亭」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都 嵐山温泉 渡月亭」は『料亭旅館 嵐山・嵯峨野散策に最適な京都・嵐山温泉の宿。 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「京都 嵐山温泉 渡月亭」と「京都 嵐山温泉 花伝抄」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -68,7 +68,14 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               京都嵐山＆嵯峨野・錦秋冬の温泉情緒ライトアップ温泉旅館特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂＆渡月橋畔名門温泉宿×ふるさと納税厳選ガイド</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">古都が白銀に輝く冬景色と名湯！京都嵐山・嵯峨野冬のライトアップと雪見風呂</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月下旬〜11月下旬、嵐山全体が朱と黄金の錦絵に染まる秋の京都！天龍寺庭園・常寂光寺・宝厳院の冬の温泉情緒ライトアップと、嵐山温泉のとろりとした美肌湯に癒やされる「渡月亭」「花伝抄」「花筏」。本格京懐石と風雅な滞在を、楽天ふるさと納税トラベルクーポンで実質自己負担2,000円で楽しむ完全ガイド。
             </p>
@@ -398,7 +405,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
 
             <li key="furusato-tax-three-great-daimyo-gardens-stay">
               <Link
-                href="/furusato-tax-three-great-daimyo-gardens-stay/"
+                href="/furusato-tax-three-great-gardens-heritage-stay/"
                 className="block p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition text-stone-800 text-sm font-bold group"
               >
                 <span className="text-amber-700 group-hover:text-amber-900 mr-1.5">👉</span>
@@ -568,7 +575,7 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -621,6 +628,16 @@ export default function FurusatoKyotoArashiyamaAutumnLeavesStayPage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 古都が白銀に輝く冬景色と名湯の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-kyoto-arashiyama-autumn-leaves-illumination-stay" />
 </div>
         </section>

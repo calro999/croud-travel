@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: baseUrl + '/furusato-tax-kanreki-celebration-oyakoukou-onsen-stay/' },
   openGraph: {
     title: '還暦・古希・長寿祝い＆親孝行温泉旅に選ぶ極上名旅館×ふるさと納税厳選ガイド有馬・金沢湯涌・淡路島',
-    description: 'ご両親への感謝を込めた最高の親孝行！還暦・古希・傘寿など長寿のお祝い旅行にふさわしい名門温泉宿を厳選。日本最古の名湯・有馬温泉で金泉銀泉と贅を尽くした花懐石を味わう「御幸荘 花結び」、加賀百万石の奥座敷・金沢湯涌温泉で数寄屋造りの静寂に浸る「湯の出旅館」、全室オーシャンビューとバリアフリー対応の安心リゾート「淡路インターナショナルホテル ザ・サンプラザ」。ちゃんちゃんこ貸出や記念写真・個室食などおもてなしの宿に、楽天ふるさと納税トラベルクーポンで控除上限内で実質2,000円負担・宿泊クーポンで宿泊する完全ガイド。',
+    description: 'ご両親への感謝を込めた最高の親孝行！還暦・古希・傘寿など長寿のお祝い旅行にふさわしい名門温泉宿を厳選。日本最古の名湯・有馬温泉で金泉銀泉と贅を尽くした花懐石を味わう「御幸荘 花結び」、加賀百万石の奥座敷・金沢湯涌温泉で数寄屋造りの静寂に浸る「湯の出旅館」、全室オーシャンビューとバリアフリー対応の安心…',
     url: baseUrl + '/furusato-tax-kanreki-celebration-oyakoukou-onsen-stay',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -50,7 +50,7 @@ export default function FurusatoKanrekiCelebrationStayPage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 py-12 px-4 sm:px-6 lg:px-8 font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「有馬温泉 御幸荘 花結び」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 御幸荘 花結び」へは、阪神高速北神線有馬口ICより5分/中国道西宮ICより10分/神戸電鉄・阪急バス『有馬温泉駅』。最寄りの有馬温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「有馬温泉 御幸荘 花結び」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 御幸荘 花結び」は『全室お部屋食|四季の花と旬のお料理、有馬温泉でも有数の金泉・銀泉2種の天然温泉を堪能する贅。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 御幸荘 花結び」と「金沢湯涌温泉 湯の出旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「有馬温泉 御幸荘 花結び」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 御幸荘 花結び」へは、阪神高速北神線有馬口ICより5分/中国道西宮ICより10分/神戸電鉄・阪急バス『有馬温泉駅』。最寄りの有馬温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「有馬温泉 御幸荘 花結び」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 御幸荘 花結び」は『全室お部屋食|四季の花と旬のお料理、有馬温泉でも有数の金泉・銀泉2種の天然温泉を堪能する贅沢な寛ぎを。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 御幸荘 花結び」と「金沢湯涌温泉 湯の出旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -72,6 +72,13 @@ export default function FurusatoKanrekiCelebrationStayPage() {
             還暦・古希長寿祝い＆親孝行温泉旅特集
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif mb-6 leading-tight tracking-tight text-amber-50">還暦・古希・長寿祝い＆親孝行温泉旅に選ぶ極上名旅館×ふるさと納税厳選ガイド有馬・金沢湯涌・淡路島</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base lg:text-lg leading-relaxed max-w-4xl mb-6">
             人生の大きな節目である還暦（60歳）、古希（70歳）、喜寿（77歳）、傘寿（80歳）の長寿祝い。「これまで育ててくれた両親に、記憶に残る特別な旅行をプレゼントしたい」という親孝行の想いを叶えるには、細やかな配慮と上質なおもてなしを兼ね備えた温泉旅館選びが欠かせません。段差の少ないバリアフリー客室、家族水入らずで気兼ねなく会話が弾む個室食や部屋食、身体の負担を和らげる客室露天風呂、そして赤や紫のちゃんちゃんこ貸出や記念写真サービス。古来より皇族や文人に愛された名湯・有馬温泉の「御幸荘 花結び」、加賀百万石の美意識と料理人の技が息づく金沢湯涌温泉の「湯の出旅館」、そして波穏やかな紀淡海峡を一望する淡路島の絶景宿「ザ・サンプラザ」。家族みんなで集まる特別なお祝い旅行は宿泊費がまとまった額になりますが、楽天ふるさと納税のトラベルクーポン（寄付額の最大30％割引）を使えば、実質自己負担2,000円で驚くほどお得に最高の親孝行ステイが実現します。かけがえのない家族の笑顔と思い出を紡ぐ、至福の長寿祝い温泉旅行へご案内します。
           </p>
@@ -217,7 +224,7 @@ export default function FurusatoKanrekiCelebrationStayPage() {
               </div>
             
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -581,6 +588,16 @@ export default function FurusatoKanrekiCelebrationStayPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"還暦・古希・長寿祝い＆親孝行温泉旅に選ぶ極上名旅館×ふるさと納税厳選ガイド有馬・金沢湯涌・淡路島"} url={"https://croud-travel.pages.dev/furusato-tax-kanreki-celebration-oyakoukou-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-kanreki-celebration-oyakoukou-onsen-stay" />
 </div>

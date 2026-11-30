@@ -4,14 +4,14 @@ import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
 import ShareButtons from "@/app/components/ShareButtons";
 
 export const metadata = {
-  title: "【実録・あとから割引】楽天トラベルふるさと納税クーポンを予約済みの宿に適用する全手順と失敗しやすい落とし穴",
+  title: "【実録・あとから割引】楽天トラベルふるさと納税クーポンを予約済みの宿に適用する全手順と失敗しやす",
   description: "すでに予約している宿泊プランに、後から楽天ふるさと納税宿泊クーポンを適用する具体的な操作手順（チェックイン前日23:59まで）を図解。適用できない失敗パターンや東横イン除外など注意点を網羅解説。",
   keywords: ["楽天トラベル あとから割引", "ふるさと納税 あとからクーポン適用", "楽天トラベル クーポン 予約後", "チェックイン前日23:59", "あとから適用 失敗"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-rakuten-travel-coupon-retroactive-discount-guide/",
   },
   openGraph: {
-    title: "【実録・あとから割引】楽天トラベルふるさと納税クーポンを予約済みの宿に適用する全手順と失敗しやすい落とし穴",
+    title: "【実録・あとから割引】楽天トラベルふるさと納税クーポンを予約済みの宿に適用する全手順と失敗しやす",
     description: "すでに予約している宿泊プランに、後から楽天ふるさと納税宿泊クーポンを適用する具体的な操作手順（チェックイン前日23:59まで）を図解。",
     url: "https://croud-travel.pages.dev/furusato-tax-rakuten-travel-coupon-retroactive-discount-guide/",
     siteName: "旅行とホテル・ふるさと納税の総合ポータル",
@@ -68,6 +68,13 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
           <h1 className="text-2xl sm:text-4xl font-extrabold text-stone-950 font-journal-serif leading-tight">
             {metadata.title}
           </h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
             「もう正月の温泉宿を楽天トラベルで予約しちゃったから、今年のふるさと納税クーポンは使えないよね…？」と諦めていませんか？
             実は、楽天トラベルには<strong>「あとからクーポン適用」</strong>という公式機能があり、<strong>予約済みの宿泊予約に対して、後から獲得したふるさと納税宿泊クーポンを充当して差額割引を受けることが可能</strong>です。
@@ -365,7 +372,7 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
               <p><strong>ステップ3（あとから割引のワンクリック実行）：</strong> クーポンが付与されたら、マイページから先ほどの予約にクーポンを適用。宿泊代金が即座に30%割り引かれます。</p>
             </div>
             <p>
-              この「予約先行・あとから寄付割引」の戦略をとることで、人気宿の争奪戦に100%勝利しつつ、ふるさと納税の控除メリットとポイント還元の三重取りを完全に達成することが可能です。
+              この「予約先行・あとから寄付割引」の戦略をとることで、人気宿の争奪戦に100%勝利しつつ、ふるさと納税の控除メリットとふるさと納税控除と楽天トラベルクーポンの併用活用を完全に達成することが可能です。
             </p>
           </div>
         </section>
@@ -376,6 +383,15 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
         affiliateUrl={AFFILIATE_FURUSATO_URL}
         hotelName="楽天トラベル あとから割引クーポン"
       />
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

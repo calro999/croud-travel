@@ -11,11 +11,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/winter-shizuoka-atami-plum-garden-winter-fireworks-kinmedai-stay/",
   },
 
-  title: '日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天＆金目鯛名宿5選',
+  title: '日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天',
   description: '日本一早咲きを誇る熱海梅園の梅まつりと冬の澄んだ夜空を彩る熱海海上花火大会！波打ち際の絶景露天風呂と脂が乗った冬の金目鯛煮付け会席を味わう熱海温泉の人気名旅館5選。',
   keywords: ['静岡県温泉', '熱海梅園', '熱海・伊豆', '冬の旅行', '温泉宿5選', '楽天トラベル', 'ふるさと納税'],
   openGraph: {
-    title: '日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天＆金目鯛名宿5選',
+    title: '日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天',
     description: '日本一早咲きを誇る熱海梅園の梅まつりと冬の澄んだ夜空を彩る熱海海上花火大会！波打ち際の絶景露天風呂と脂が乗った冬の金目鯛煮付け会席を味わう熱海温泉の人気名旅館5選。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/winter-shizuoka-atami-plum-garden-winter-fireworks-kinmedai-stay/',
@@ -114,13 +114,20 @@ export default function WinterFeaturePage() {
               <span>冬の厳選旅行特集（11月・12月・1月）</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug">「日本一早咲きの熱海梅園と冬海上花火」2026-2027年冬の熱海温泉！絶景オーシャンビュー露天＆金目鯛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm md:text-base text-cyan-100/90 max-w-2xl mx-auto leading-relaxed">
               日本一早咲きを誇る熱海梅園の梅まつりと冬の澄んだ夜空を彩る熱海海上花火大会！波打ち際の絶景露天風呂と脂が乗った冬の金目鯛煮付け会席を味わう熱海温泉の人気名旅館5選。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天＆金目鯛名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-plum-garden-winter-fireworks-kinmedai-stay/"} />
+        <ShareButtons title={"日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-plum-garden-winter-fireworks-kinmedai-stay/"} />
       </div>
 
         {/* 導入セクション */}
@@ -689,7 +696,7 @@ export default function WinterFeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天＆金目鯛名宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-plum-garden-winter-fireworks-kinmedai-stay/"} />
+        <ShareButtons title={"日本一早咲きの熱海梅園と冬海上花火：2026-2027年冬の熱海温泉！絶景オーシャンビュー露天"} url={"https://croud-travel.pages.dev/winter-shizuoka-atami-plum-garden-winter-fireworks-kinmedai-stay/"} />
       </div>
       </main>
     </>

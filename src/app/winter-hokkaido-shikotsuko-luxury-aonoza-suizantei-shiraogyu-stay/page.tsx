@@ -10,12 +10,12 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12月の北海道・支笏湖",
-  description: '日本屈指の透明度を誇るカルデラ湖・支笏湖。11月〜12月の初冬は観光の混雑が去り、澄み渡る「支笏湖ブルー」の静寂と冠雪した恵庭岳の雄姿が湖面に映る最も美しい季節。鶴雅グループの最高峰ブランド「しこつ湖 鶴雅別荘 碧の座」をはじめ、全室に温泉露天風呂を備えた大人のプレミアムリゾート。とろける極上白老牛や噴火湾・オホーツクの冬の味覚を堪能する大人の記念日ステイ厳選5選。',
+  title: "【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12",
+  description: '日本屈指の透明度を誇るカルデラ湖・支笏湖。11月〜12月の初冬は観光の混雑が去り、澄み渡る「支笏湖ブルー」の静寂と冠雪した恵庭岳の雄姿が湖面に映る最も美しい季節。鶴雅グループの最高峰ブランド「しこつ湖 鶴雅別荘 碧の座」をはじめ、全室に温泉露天風呂を備えた大人のプレミアムリゾート。とろける極上白老牛や噴火湾・…',
   keywords: '北海道, 支笏湖, 高級旅館, 客室露天風呂, 記念日旅行, 11月旅行, 12月旅行, 楽天トラベル, ふるさと納税',
   openGraph: {
-    title: "【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12月の北海道・支笏湖",
-    description: '日本屈指の透明度を誇るカルデラ湖・支笏湖。11月〜12月の初冬は観光の混雑が去り、澄み渡る「支笏湖ブルー」の静寂と冠雪した恵庭岳の雄姿が湖面に映る最も美しい季節。鶴雅グループの最高峰ブランド「しこつ湖 鶴雅別荘 碧の座」をはじめ、全室に温泉露天風呂を備えた大人のプレミアムリゾート。とろける極上白老牛や噴火湾・オホーツクの冬の味覚を堪能する大人の記念日ステイ厳選5選。',
+    title: "【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12",
+    description: '日本屈指の透明度を誇るカルデラ湖・支笏湖。11月〜12月の初冬は観光の混雑が去り、澄み渡る「支笏湖ブルー」の静寂と冠雪した恵庭岳の雄姿が湖面に映る最も美しい季節。鶴雅グループの最高峰ブランド「しこつ湖 鶴雅別荘 碧の座」をはじめ、全室に温泉露天風呂を備えた大人のプレミアムリゾート。とろける極上白老牛や噴火湾・…',
     url: 'https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-luxury-aonoza-suizantei-shiraogyu-stay/',
     type: 'article',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function UltraLuxuryWinterFeaturePage() {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12月の北海道・支笏湖！最高峰「碧の座」＆レイクサイド名宿・北海道産白老牛と冬の極上毛ガニ名宿5選",
+                  "name": "【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12！最高峰「碧の座」＆レイクサイド名宿・北海道産白老牛と冬の極上毛ガニ名宿5選",
                   "item": "https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-luxury-aonoza-suizantei-shiraogyu-stay/"
                 }
               ]
@@ -60,32 +60,7 @@ export default function UltraLuxuryWinterFeaturePage() {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "支笏湖の「碧の座」はオールインクルーシブですか？何が含まれますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "『しこつ湖 鶴雅別荘 碧の座』はオールインクルーシブスタイルを採用しており、ご夕食時やバーラウンジでの厳選された銘酒（シャンパン、ワイン、北海道の地酒、ウイスキー等）、客室内の冷蔵庫のドリンク、スイーツ、ラウンジでの軽食サービスがすべて宿泊代金に含まれています（一部の特別ヴィンテージボトルを除く）。チェックインからアウトまで追加料金を気にせず贅沢に寛げます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "真冬でも支笏湖が凍らないのはなぜですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "支笏湖は最大水深が363mと非常に深く、膨大な水量を蓄えています。秋から冬にかけて冷却された表面の水が沈み、温かい深層水と循環し続けるため、水温が湖全体で下がりにくく、極寒の北海道にあっても湖面全体が凍結しない「日本最北の不凍湖」となっています。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "11月・12月に新千歳空港から車で向かう場合の道路状況は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "道道16号線（支笏湖公園線）は整備された幹線道路ですが、11月中旬以降は峠付近や日陰で路面凍結や積雪が発生します。レンタカーを利用する場合は必ず4WD・スタッドレスタイヤ装着車を指定し、急ブレーキや急ハンドルを避けた安全運転を心掛けてください。"
-          }
-        }
-              ]
+              "mainEntity": [{"@type": "Question", "name": "支笏湖の「碧の座」はオールインクルーシブですか？何が含まれますか？", "acceptedAnswer": {"@type": "Answer", "text": "『しこつ湖 鶴雅別荘 碧の座』はオールインクルーシブスタイルを採用しており、ご夕食時やバーラウンジでの厳選された銘酒（シャンパン、ワイン、北海道の地酒、ウイスキー等）、客室内の冷蔵庫のドリンク、スイーツ、ラウンジでの軽食サービスがすべて宿泊代金に含まれています（一部の特別ヴィンテージボトルを除く）。チェックインからアウトまで追加料金を気にせず贅沢に寛げます。"}}, {"@type": "Question", "name": "真冬でも支笏湖が凍らないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "支笏湖は最大水深が363mと非常に深く、膨大な水量を蓄えています。秋から冬にかけて冷却された表面の水が沈み、温かい深層水と循環し続けるため、水温が湖全体で下がりにくく、極寒の北海道にあっても湖面全体が凍結しない「日本最北の不凍湖」となっています。"}}, {"@type": "Question", "name": "11月・12月に新千歳空港から車で向かう場合の道路状況は？", "acceptedAnswer": {"@type": "Answer", "text": "道道16号線（支笏湖公園線）は整備された幹線道路ですが、11月中旬以降は峠付近や日陰で路面凍結や積雪が発生します。レンタカーを利用する場合は必ず4WD・スタッドレスタイヤ装着車を指定し、急ブレーキや急ハンドルを避けた安全運転を心掛けてください。"}}]
             }
           ])
         }}
@@ -98,7 +73,7 @@ export default function UltraLuxuryWinterFeaturePage() {
           <ChevronRight className="w-3 h-3 text-slate-400" />
           <Link href="/features/" className="hover:text-slate-800 transition">特集一覧</Link>
           <ChevronRight className="w-3 h-3 text-slate-400" />
-          <span className="text-slate-800 font-medium truncate max-w-xs">【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12月の北海道・支笏湖！最高峰「碧の座」＆レイクサイド名宿・北海道産白老牛と冬の極上毛ガニ名宿5選</span>
+          <span className="text-slate-800 font-medium truncate max-w-xs">【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12！最高峰「碧の座」＆レイクサイド名宿・北海道産白老牛と冬の極上毛ガニ名宿5選</span>
         </div>
       </div>
 
@@ -110,14 +85,21 @@ export default function UltraLuxuryWinterFeaturePage() {
             <Sparkles className="w-3.5 h-3.5" />
             <span>2026-2027年 憧れの高級宿・ラグジュアリー特選</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12月の北海道・支笏湖！最高峰「碧の座」＆レイクサイド名宿・北海道産白老牛と冬の極上毛ガニ名宿5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug">【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12！最高峰「碧の座」＆レイクサイド名宿・北海道産白老牛と冬の極上毛ガニ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
             日本屈指の透明度を誇るカルデラ湖・支笏湖。11月〜12月の初冬は観光の混雑が去り、澄み渡る「支笏湖ブルー」の静寂と冠雪した恵庭岳の雄姿が湖面に映る最も美しい季節。鶴雅グループの最高峰ブランド「しこつ湖 鶴雅別荘 碧の座」をはじめ、全室に温泉露天風呂を備えた大人のプレミアムリゾート。とろける極上白老牛や噴火湾・オホーツクの冬の味覚を堪能する大人の記念日ステイ厳選5選。
           </p>
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12月の北海道・支笏湖"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-luxury-aonoza-suizantei-shiraogyu-stay/"} />
+        <ShareButtons title={"【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-luxury-aonoza-suizantei-shiraogyu-stay/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -128,7 +110,7 @@ export default function UltraLuxuryWinterFeaturePage() {
           <h2 className="text-xl md:text-2xl font-bold text-slate-900 flex items-center gap-2"><Compass className="w-5 h-5 text-amber-600 shrink-0" />
             <span>初冬にこの地を訪れるべき理由と風土の魅力</span></h2>
           <p className="text-xs md:text-sm text-slate-700 leading-relaxed whitespace-pre-line">
-            新千歳空港から車でわずか40分、原生林を抜けた先に突如として広がる紺碧のカルデラ湖『支笏湖（しこつこ）』。環境省の水質測定調査で幾度も全国1位に輝く驚異的な透明度を誇り、水深が360mを超えるため真冬でも湖水が凍結しない『日本最北の不凍湖』として知られます。11月から12月にかけての初冬は、夏のカヌー客や紅葉観光の賑わいが去り、ピンと張り詰めた清冽な大気の中に『支笏湖ブルー』と冠雪した恵庭岳（標高1320m）の静寂が広がる年間で最も神聖なシーズン。湖畔に湧き出る支笏湖温泉は、重曹と食塩を豊富に含み『美肌の湯』として名高く、とろみのある湯が冬の冷えた肌をしっとりと包み込みます。この静寂の湖畔に誕生した北海道のラグジュアリーの頂点が、鶴雅グループのフラッグシップ『しこつ湖 鶴雅別荘 碧の座（あおのざ）』。全室が100平米を超えるレイクビューの温泉露天風呂付きスイートで構成され、縄文文化やアイヌ文様の美意識を取り入れた調度品に囲まれながら、オールインクルーシブで極上の美酒と美食に浸ることができます。夕食には、厳しい寒さの中で脂の乗りが最高潮に達する噴火湾・オホーツク海の活毛ガニやウニ、そして洞爺湖サミットの晩餐会でも称賛された最高級ブランド『白老牛（しらおいぎゅう）』の炭火焼きステーキ。湖のさざ波と木々のざわめきだけが響く完全プライベート空間で過ごす初冬の支笏湖は、日常のすべてをリセットし魂を満たす至高の隠れ里です。
+            新千歳空港から車でわずか40分、原生林を抜けた先に突如として広がる紺碧のカルデラ湖『支笏湖（しこつこ）』。環境省の水質測定調査で幾度も全国1位に輝く驚異的な透明度を誇り、水深が360mを超えるため真冬でも湖水が凍結しない『日本最北の不凍湖』として知られます。11月から12月にかけての初冬は、夏のカヌー客や紅葉観光の賑わいが去り、ピンと張り詰めた清冽な大気の中に『支笏湖ブルー』と冠雪した恵庭岳（標高1320m）の静寂が広がる年間で最も神聖なシーズン。湖畔に湧き出る支笏湖温泉は、重曹と食塩を豊富に含み『美肌の湯』として名高く、とろみのある湯が冬の冷えた肌をしっとりと包み込みます。この静寂の湖畔に誕生した北海道のラグジュアリーの頂点が、鶴雅グループのフラッグシップ『しこつ湖 鶴雅別荘 碧の座（あおのざ）』。全室が100平米を超えるレイクビューの温泉露天風呂付きスイートで構成され、縄文文化やアイヌ文様の美意識を取り入れた調度品に囲まれながら、オールインクルーシブで極上の美酒と美食に浸ることができます。夕食には、厳しい寒さの中で脂の乗りが最高潮に達する噴火湾・オホーツク海の活毛ガニやウニ、そして洞爺湖サミットの晩餐会でも称賛された極上ブランド『白老牛（しらおいぎゅう）』の炭火焼きステーキ。湖のさざ波と木々のざわめきだけが響く完全プライベート空間で過ごす初冬の支笏湖は、日常のすべてをリセットし魂を満たす至高の隠れ里です。
           </p>
           
           <div className="pt-4 space-y-3">
@@ -218,7 +200,7 @@ export default function UltraLuxuryWinterFeaturePage() {
                 </div>
                 
                 <ul className="space-y-1.5 pt-2 border-t border-slate-100">
-                  <li className="flex items-start gap-2 text-xs md:text-sm text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">・</span><span>日本最北の不凍湖・支笏湖を望むわずか数室のみの最高級リゾート。すべての客室が100平米を超える広大なスイートで、専用の温泉露天風呂とジェットバスを完備しています。</span></li><li className="flex items-start gap-2 text-xs md:text-sm text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">・</span><span>オールインクルーシブを採用し、バーラウンジや夕食時の上質なシャンパン、ワイン、プレミアムウイスキーが気兼ねなく楽しめる極上の空間です。</span></li><li className="flex items-start gap-2 text-xs md:text-sm text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">・</span><span>夕食は北海道の最高峰食材を結集した料理長特選の懐石料理。極上の白老牛や旬の毛ガニ、ウニなど北の美味を一皿ごとに芸術のように味わえます。</span></li>
+                  <li className="flex items-start gap-2 text-xs md:text-sm text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">・</span><span>日本最北の不凍湖・支笏湖を望むわずか数室のみの極上リゾート。すべての客室が100平米を超える広大なスイートで、専用の温泉露天風呂とジェットバスを完備しています。</span></li><li className="flex items-start gap-2 text-xs md:text-sm text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">・</span><span>オールインクルーシブを採用し、バーラウンジや夕食時の上質なシャンパン、ワイン、プレミアムウイスキーが気兼ねなく楽しめる極上の空間です。</span></li><li className="flex items-start gap-2 text-xs md:text-sm text-slate-700 leading-relaxed"><span className="text-amber-500 font-bold shrink-0">・</span><span>夕食は北海道の最高峰食材を結集した料理長特選の懐石料理。極上の白老牛や旬の毛ガニ、ウニなど北の美味を一皿ごとに芸術のように味わえます。</span></li>
                 </ul>
                 
                 <div className="pt-3 border-t border-slate-100 flex flex-wrap items-baseline justify-between gap-3">
@@ -571,9 +553,18 @@ export default function UltraLuxuryWinterFeaturePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12月の北海道・支笏湖"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-luxury-aonoza-suizantei-shiraogyu-stay/"} />
+        <ShareButtons title={"【支笏湖ブルーの初冬静寂と全室温泉露天付きラグジュアリースイート】2026-2027年11-12"} url={"https://croud-travel.pages.dev/winter-hokkaido-shikotsuko-luxury-aonoza-suizantei-shiraogyu-stay/"} />
       </div>
       </main>
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
     </div>
   );
 }

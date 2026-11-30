@@ -4,11 +4,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: "有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛！名門老舗旅館ステイ厳選ガイド",
+  title: "有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛",
   description: '日本三古湯・日本三名泉の頂点に立つ名湯・有馬温泉を楽天ふるさと納税でお得に旅する！創業七百年の伝統を誇る名門「兵衛向陽閣」、落葉山の絶景と自家源泉金泉の「月光園 鴻朧館」、創業八百年・谷崎潤一郎ゆかりの最古の湯宿「陶泉 御所坊」を徹底比較。神戸牛会席や神戸市トラベルクーポン活用術を網羅。',
   keywords: '有馬温泉 ふるさと納税,兵衛向陽閣 ふるさと納税,有馬温泉 金の湯 旅館,月光園鴻朧館 クーポン,神戸市 ふるさと納税 宿泊',
   openGraph: {
-    title: "有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛！名門老舗旅館ステイ厳選ガイド",
+    title: "有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛",
     description: '日本三古湯・日本三名泉の頂点に立つ名湯・有馬温泉を楽天ふるさと納税でお得に旅する！創業七百年の伝統を誇る名門「兵衛向陽閣」、落葉山の絶景と自家源泉金泉の「月光園 鴻朧館」、創業八百年・谷崎潤一郎ゆかりの最古の湯宿「陶泉 御所坊」を徹底比較。神戸牛会席や神戸市トラベルクーポン活用術を網羅。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay/',
@@ -45,7 +45,7 @@ export default function FurusatoTaxArticle() {
     <main className="min-h-screen bg-stone-50 text-stone-900 leading-relaxed font-sans">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「有馬温泉 兵衛向陽閣」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 兵衛向陽閣」へは、神戸より電車で約３０分／神戸電鉄有馬温泉駅・バス有馬温泉駅より徒歩約６分／阪神高速道路北神戸線有馬口出口より約５分。最寄りの有馬温泉駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「有馬温泉 兵衛向陽閣」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 兵衛向陽閣」は『創業700年の老舗旅館。有馬温泉の高台に位置し、有馬最大級の悠々とした三大浴場でお寛ぎ。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「有馬温泉 兵衛向陽閣」と「有馬温泉 月光園 鴻朧館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「有馬温泉 兵衛向陽閣」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 兵衛向陽閣」へは、神戸より電車で約３０分／神戸電鉄有馬温泉駅・バス有馬温泉駅より徒歩約６分／阪神高速道路北神戸線有馬口出口より約５分。最寄りの有馬温泉駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「有馬温泉 兵衛向陽閣」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 兵衛向陽閣」は『創業700年の老舗旅館。有馬温泉の高台に位置し、有馬最大級の悠々とした三大浴場でお寛ぎいただけます。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「有馬温泉 兵衛向陽閣」と「有馬温泉 月光園 鴻朧館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -57,7 +57,14 @@ export default function FurusatoTaxArticle() {
             <span>•</span>
             <span>自治体公認 宿泊割引</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛！名門老舗旅館ステイ厳選ガイド｜兵衛向陽閣・月光園鴻朧館・陶泉御所坊</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white font-serif leading-tight">有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛｜兵衛向陽閣・月光園鴻朧館・陶泉御所坊</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base max-w-2xl mx-auto pt-2 leading-relaxed">
             日本三古湯・日本三名泉の頂点に立つ名湯・有馬温泉を楽天ふるさと納税でお得に旅する！創業七百年の伝統を誇る名門「兵衛向陽閣」、落葉山の絶景と自家源泉金泉の「月光園 鴻朧館」、創業八百年・谷崎潤一郎ゆかりの最古の湯宿「陶泉 御所坊」を徹底比較。神戸牛会席や神戸市トラベルクーポン活用術を網羅。
           </p>
@@ -71,7 +78,7 @@ export default function FurusatoTaxArticle() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛！名門老舗旅館ステイ厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay/"} />
+        <ShareButtons title={"有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-12">
@@ -82,7 +89,7 @@ export default function FurusatoTaxArticle() {
             神代の昔、大己貴命と少彦名命の二神によって発見されたと伝わる日本最古の温泉・有馬温泉。奈良時代の行基、平安時代の仁西によって拓かれ、戦国時代には天下人・豊臣秀吉が戦傷と激務の体を癒やすために足繁く通ったことで知られます。地中深くから火山活動とは無関係に湧き出る温泉は、塩分と鉄分を豊富に含み空気に触れると赤褐色に濁る「金泉」と、ラジウムや炭酸を含む透明な「銀泉」という、全く異なる二大名湯を誇ります。
           </p>
           <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
-            風情ある有馬の温泉街には、細い路地に格子戸の町家が連なり、炭酸せんべいの焼き立ての香ばしい匂いが漂います。そして夕食の主役は、世界に名だたる最高級ブランド牛「神戸ビーフ」。サシの入った柔らかな肉質を、すき焼きやしゃぶしゃぶ、ステーキで味わう体験は、旅のクライマックスにふさわしい贅沢です。兵庫県神戸市へのふるさと納税を利用すれば、30%相当のトラベルクーポンにより名門老舗旅館へお得に滞在でき、一生の記念に残る優雅なひとときを過ごせます。
+            風情ある有馬の温泉街には、細い路地に格子戸の町家が連なり、炭酸せんべいの焼き立ての香ばしい匂いが漂います。そして夕食の主役は、世界に名だたる極上ブランド牛「神戸ビーフ」。サシの入った柔らかな肉質を、すき焼きやしゃぶしゃぶ、ステーキで味わう体験は、旅のクライマックスにふさわしい贅沢です。兵庫県神戸市へのふるさと納税を利用すれば、30%相当のトラベルクーポンにより名門老舗旅館へお得に滞在でき、一生の記念に残る優雅なひとときを過ごせます。
           </p>
           <div className="bg-amber-50 rounded-2xl p-4 sm:p-5 border border-amber-200/80 text-amber-950 text-xs sm:text-sm space-y-2">
             <h3 className="font-bold text-amber-900 flex items-center gap-2">この記事でわかること</h3>
@@ -206,7 +213,7 @@ export default function FurusatoTaxArticle() {
             </div>
           
       {/* 🚨 12月駆け込み完全ガイド＆上限シミュレーター内部リンク */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 bg-white border border-slate-200 rounded-2xl p-5 md:p-6 shadow-xs space-y-3">
         <div className="border-b border-slate-100 pb-2">
           <h3 className="text-base md:text-lg font-bold text-slate-900">
@@ -514,7 +521,7 @@ export default function FurusatoTaxArticle() {
               </Link>
             </li>
             <li>
-              <Link href="/furusato-tax-kurokawa-onsen-nyuto-tegata-stay/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
+              <Link href="/posts/kurokawa-famous-things-gourmet-hotels-guide/" className="hover:text-amber-800 underline flex items-center gap-1.5 py-1">
                 <span>▸</span> 黒川温泉 入湯手形露天めぐり＆あか牛美食ステイ特集
               </Link>
             </li>
@@ -644,7 +651,17 @@ export default function FurusatoTaxArticle() {
             </div>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛！名門老舗旅館ステイ厳選ガイド"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay/"} />
+        <ShareButtons title={"有馬温泉をふるさと納税でお得に旅する！日本最古の名湯・金泉銀泉めぐり＆極上神戸牛"} url={"https://croud-travel.pages.dev/furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 有馬温泉をふるさと納税でお得に旅するの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-arima-onsen-kinsen-ginsen-kobe-beef-stay" />
 </div>

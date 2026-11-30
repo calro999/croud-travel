@@ -68,46 +68,8 @@ export default function ArashiyamaWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kyoto-arashiyama-onsen-yudofu-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kyoto-arashiyama-onsen-yudofu-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月下旬から12月の嵐山の紅葉と冬の混雑状況は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月中旬から下旬は紅葉の最盛期で国内外から多くの観光客で賑わいます。12月に入ると紅葉は終盤を迎え、木々が葉を落として落ち着いた冬の静寂が戻ってきます。特に朝8時前後の竹林の小径や渡月橋は観光客が非常に少なく、冬ならではの澄み切った空気と静謐な風情を心ゆくまで堪能できる絶好のタイミングです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "嵐山温泉の泉質や特徴、効能について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "嵐山温泉は2004年に開湯した比較的新しい天然温泉で、泉質は単純温泉（低張性・弱アルカリ性・温泉）です。微かに白濁したまろやかなお湯はお肌に優しく刺激が少ないため「美肌の湯」として親しまれています。神経痛や筋肉痛、冷え性の改善に効果があり、冬の底冷えする京都散策で冷えた体を芯から温めてくれます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の嵐山名物「湯豆腐」のおすすめの食べ方や名店は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "嵯峨野の湧水で作られる木綿豆腐（特に名店・森嘉の嵯峨豆腐）は、大豆の豊かな風味と滑らかな舌触りが特徴です。利尻昆布を敷いた土鍋で温め、熱々を特製の出汁醤油や薬味（生姜、葱、七味）でいただくのが王道。宿の会席料理で供される自家製豆乳の出来立て湯豆腐も格別の味わいです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の嵐山・嵯峨野観光の服装と寒さ対策は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "京都の冬は「京の底冷え」と呼ばれる独特の厳しい寒さがあります。愛宕山からの吹き下ろしの風や川沿いの冷え込みが強いため、厚手のウールコートやダウンジャケット、マフラー、手袋、ヒートテックなどの防寒インナーが欠かせません。名刹の寺院拝観では靴を脱いで本堂の板の間を歩くことが多いため、厚手の靴下やカイロを持参すると安心です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-kyoto-arashiyama-onsen-yudofu-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function ArashiyamaWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月冬の嵐山と静寂の名刹】<br className="hidden sm:inline" />
             嵯峨野の竹林雪景色と嵐山温泉・熱々湯豆腐宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             晩秋の深紅の紅葉が去り、研ぎ澄まされた静寂が訪れる初冬の嵐山・嵯峨野。渡月橋にかかる幻想的な朝霧を歩き、嵐山温泉のまろやかな湯に寛ぎ、老舗の熱々湯豆腐に舌鼓を打つ極上の冬旅へ。
           </p>
@@ -682,6 +651,16 @@ export default function ArashiyamaWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月冬の嵐山と静寂の名刹】嵯峨野の竹林雪景色と嵐山温泉・熱々湯豆腐宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-arashiyama-onsen-yudofu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-arashiyama-onsen-yudofu-stay" />
 </div>

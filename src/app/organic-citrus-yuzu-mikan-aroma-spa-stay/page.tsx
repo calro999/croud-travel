@@ -7,14 +7,14 @@ import ShareButtons from '@/app/components/ShareButtons';
 
 export const metadata: Metadata = {
   title: '甘酸っぱい柚子・みかんの香りに包まれる！名産柑橘風呂＆アロマスパ温泉宿5選',
-  description: '2026年最新！愛媛や高知、湯河原などの特産ゆず・みかんを浮かべた爽快な柑橘温泉風呂と、天然精油アロマトリートメントで心癒やされる宿5選。',
+  description: '2026年最新！愛媛や高知、湯河原などの特産ゆず・みかんを浮かべた爽快な柑橘温泉風呂と、天然精油アロマトリートメントで心癒やされる宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: ["2026年", "甘酸っぱい柚子", "アロマスパ温泉宿5選", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/organic-citrus-yuzu-mikan-aroma-spa-stay/",
   },
   openGraph: {
     title: '甘酸っぱい柚子・みかんの香りに包まれる！名産柑橘風呂＆アロマスパ温泉宿5選',
-    description: '2026年最新！愛媛や高知、湯河原などの特産ゆず・みかんを浮かべた爽快な柑橘温泉風呂と、天然精油アロマトリートメントで心癒やされる宿5選。',
+    description: '2026年最新！愛媛や高知、湯河原などの特産ゆず・みかんを浮かべた爽快な柑橘温泉風呂と、天然精油アロマトリートメントで心癒やされる宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/organic-citrus-yuzu-mikan-aroma-spa-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -48,24 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "特産柑橘アロマ風呂＆リフレッシュ温泉宿の旅行でおすすめの予約時期やタイミングは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "人気の日程（連休や週末）は1〜2ヶ月前には満室になることが多いため、早期予約（早割プラン）の利用がおすすめです。また楽天トラベルの「5と0のつく日」キャンペーンを活用すると最大20%オフのクーポンが併用でき、最もお得に予約できます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "特産柑橘アロマ風呂＆リフレッシュ温泉宿の宿選びで失敗しないためのポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "宿泊者レビューのお風呂・お食事・接客評価が4.3以上の宿を選ぶと満足度が非常に高くなります。またアクセス手段（送迎バスの有無など）やプランに含まれる特典を事前に確認しておくと安心です。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「瀬見温泉 旅館 小川屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「瀬見温泉 旅館 小川屋」へは、瀬見温泉駅よりお車にて２分、徒歩にて１０分。詳しい送迎情報や道順は楽天トラベルの最新宿情報をご確認ください。"}}, {"@type": "Question", "name": "Q. 「瀬見温泉 旅館 小川屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「瀬見温泉 旅館 小川屋」は『口コミ総合評価4.6 個室食＆貸切風呂で安心♪山形牛、馬刺し…山形の ごっつぉ を堪能！ 館内の設えを確かめながら、これからの滞在に備えてゆっくり休息する。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「瀬見温泉 旅館 小川屋」と「榊原温泉 旅館 清少納言」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]
   };
 
   const hotels: any[] = [
@@ -173,6 +156,13 @@ export default function Page() {
             <span>柑橘アロマ風呂×ビタミン美肌湯</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight font-journal-serif leading-tight">「甘酸っぱい柚子・みかんの香りに包まれる（名産柑橘風呂＆アロマスパ温泉宿5選）」甘酸っぱい柚子・みかんの香りに包まれる！名産柑橘風呂＆アロマスパ温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-stone-300 text-sm md:text-base leading-relaxed">
             湯船いっぱいに浮かぶ黄色い柚子やフレッシュなみかんの爽やかな香り。ビタミンCと精油成分が溶け込んだビタミン風呂で肌はつるつる、芯から温まる癒やしのひととき。地元の柑橘を使ったデザートやスパトリートメントで五感リフレッシュ。
           </p>
@@ -589,6 +579,16 @@ export default function Page() {
         </div>
       </main>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 甘酸っぱい柚子・みかんの香りに包まれるの旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="organic-citrus-yuzu-mikan-aroma-spa-stay" />
 </div>
   );

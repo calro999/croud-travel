@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚＆湯野浜・あつみ温泉名宿5選',
-  description: '霊峰月山・鳥海山を仰ぐ山形県庄内地方の11〜1月冬紀行。白銀の老杉回廊に佇む羽黒山「国宝五重塔」と出羽三山神社新春初詣。',
+  title: '【冬の山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚',
+  description: '霊峰月山・鳥海山を仰ぐ山形県庄内地方の11〜1月冬紀行。白銀の老杉回廊に佇む羽黒山「国宝五重塔」と出羽三山神社新春初詣。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '羽黒山 五重塔 雪景色, 酒田 山居倉庫 冬, 寒鱈どんがら汁 庄内, 湯野浜温泉 冬, あつみ温泉 たちばなや, 萬国屋, 鶴岡 冬観光, 出羽三山 初詣',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-shonai-hagurosan-sakata-kandarajiru-yunohama-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚＆湯野浜・あつみ温泉名宿5選',
-    description: '霊峰月山・鳥海山を仰ぐ山形県庄内地方の11〜1月冬紀行。白銀の老杉回廊に佇む羽黒山「国宝五重塔」と出羽三山神社新春初詣。',
+    title: '【冬の山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚',
+    description: '霊峰月山・鳥海山を仰ぐ山形県庄内地方の11〜1月冬紀行。白銀の老杉回廊に佇む羽黒山「国宝五重塔」と出羽三山神社新春初詣。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-shonai-hagurosan-sakata-kandarajiru-yunohama-onsen-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function YamagataShonaiWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚＆湯野浜・あつみ温泉名宿5選",
+    "headline": "【冬の山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚",
     "description": "霊峰月山・鳥海山を仰ぐ山形県庄内地方の11〜1月冬紀行。白銀の老杉回廊に佇む羽黒山「国宝五重塔」と出羽三山神社新春初詣、明治の面影を留める酒田「山居倉庫」の雪ケヤキ並木。日本海の猛烈な地吹雪と寒波が育む冬の至宝「寒鱈どんがら汁（寒鱈汁）」の濃厚な肝と白子、庄内浜の寒ヒラメ・のどぐろ、山形牛。名湯・湯野浜温泉やあつみ温泉で雪見風呂を満喫する厳選名宿5選を徹底解説します。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/67149/67149.jpg",
     "datePublished": "2026-10-25T15:00:00+09:00",
@@ -283,6 +283,13 @@ export default function YamagataShonaiWinterPage() {
             <span>東北・山形 庄内平野 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">羽黒山「国宝五重塔」雪景色と酒田山居倉庫の冬静寂<br className="hidden md:inline" /> 冬名物「寒鱈どんがら汁」・日本海寒魚＆湯野浜・あつみ温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             霊峰月山・羽黒山・湯殿山の出羽三山と、鳥海山に抱かれた山形県庄内地方。数百年を数える老杉並木に白雪が降り積もり、凛然と聳える羽黒山「国宝五重塔」の神秘。北前船の歴史を今に伝える酒田「山居倉庫」の雪ケヤキ並木。そして日本海の猛烈な寒波に揉まれた真鱈を骨も肝も丸ごと煮込む冬の至宝「寒鱈どんがら汁」。名湯・湯野浜温泉やあつみ温泉の湯煙とともに、心洗われるみちのくの冬を巡ります。
           </p>
@@ -301,7 +308,7 @@ export default function YamagataShonaiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚＆湯野浜・あつみ温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-hagurosan-sakata-kandarajiru-yunohama-onsen-stay/"} />
+        <ShareButtons title={"【冬の山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-hagurosan-sakata-kandarajiru-yunohama-onsen-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -670,7 +677,17 @@ export default function YamagataShonaiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚＆湯野浜・あつみ温泉名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-hagurosan-sakata-kandarajiru-yunohama-onsen-stay/"} />
+        <ShareButtons title={"【冬の山形】羽黒山「国宝五重塔」雪景色と酒田山居倉庫！冬名物「寒鱈どんがら汁」・日本海寒魚"} url={"https://croud-travel.pages.dev/winter-yamagata-shonai-hagurosan-sakata-kandarajiru-yunohama-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-shonai-hagurosan-sakata-kandarajiru-yunohama-onsen-stay" />
 </div>

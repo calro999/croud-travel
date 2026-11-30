@@ -135,38 +135,7 @@ export default function Page() {
           "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F68559%2F68559.html"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://croud-travel.pages.dev/winter-ehime-niihama-besshi-copper-mine-ishizuchi-shrine-hatsumode-iyogyu-stay#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "冬期に別子銅山・東平（とうなる）へ行く際の注意点は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "東平へ至る山道（市道別子ライン）は道幅が狭く、12月〜2月の冬期は積雪や路面凍結が発生することがあります。マイカーでの通行には冬用タイヤ（スタッドレスまたはチェーン）が必要となる場合があります。道の駅「マインピア別子」から運行される定期観光バスツアーの利用が最も安全でおすすめです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "西条の「うちぬき」とはどのようなものですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "西条市内の平野部において、石鎚山系から浸透した清冽な地下水が鉄パイプを打ち込むだけで自然に自噴する井戸のことです。名水百選に選定されており、年間を通じて水温が約14℃前後と一定で、冬でもまろやかな名水を街中の自噴広場で自由に味わうことができます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "石鎚神社の新春初詣の見どころは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "西条市西田に鎮座する本社（口之宮）は、荘厳な朱塗りの本殿と拝殿を備え、境内からは霊峰石鎚山の冠雪パノラマを遥拝できます。三が日には多くの参拝客で賑わい、招福の破魔矢や神矢を受ける人々で活気に満ちあふれます。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -204,6 +173,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold leading-tight tracking-tight text-white drop-shadow-sm">「東洋のマチュピチュ・別子銅山の冬霧氷と石鎚神社新春初詣」2026-2027年冬の愛媛・新居浜＆西条！名水うちぬきの里と伊予牛会席名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-cyan-100/90 leading-relaxed max-w-3xl pt-2">
               標高750mに聳える産業遺産・別子銅山「東平」の雪化粧と、霊峰石鎚山を仰ぐ石鎚神社新春開運初詣！日本名水百選・西条「うちぬき」が育む地酒と瀬戸内海の旬魚介、極上の霜降り伊予牛に舌鼓。道後温泉に次ぐ名湯・本谷温泉や快適ホテルで寛ぐ冬の東予・新居浜＆西条厳選名宿5選。

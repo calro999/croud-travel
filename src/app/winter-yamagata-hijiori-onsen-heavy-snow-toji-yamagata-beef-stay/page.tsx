@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛＆名物芋煮鍋に心温まる名宿5選',
+  title: '【冬の山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛',
   description: '11月から12月にかけて、山形県大蔵村の出羽山地に抱かれたカルデラ盆地「肘折温泉（ひじおりおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '肘折温泉 宿泊, 肘折温泉 旅館, 湯宿 元河原湯, 丸屋, 優心の宿 観月, 三春屋, 亀屋旅館, 山形牛, 芋煮鍋, 豪雪秘湯, 11月 12月 肘折温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay/"
   },
   openGraph: {
-    title: '【11・12月山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛＆名物芋煮鍋に心温まる名宿5選',
+    title: '【冬の山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛',
     description: '11月から12月にかけて、山形県大蔵村の出羽山地に抱かれたカルデラ盆地「肘折温泉（ひじおりおんせん）」の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay/',
     siteName: '旅宿クラウド',
@@ -174,7 +174,7 @@ export default function WinterYamagataHijioriPage() {
           'name': '旅宿クラウド',
           'url': 'https://croud-travel.pages.dev/'
         },
-        'headline': "【11・12月山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛＆名物芋煮鍋に心温まる名宿5選",
+        'headline': "【冬の山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛",
         'description': "11月から12月にかけて、山形県大蔵村の出羽山地に抱かれたカルデラ盆地「肘折温泉（ひじおりおんせん）」は、日本屈指の豪雪地帯ならではの壮麗な白銀世界へと姿を変えます。西暦807年の開湯から1200年以上の歴史を刻むこの秘湯は、肘を折った老僧が湯に入って完治したという伝説から名付けられ、古くから湯治場として栄えてきました。銅山川沿いに木造三階建ての風情ある旅館がひしめき合い、降る雪の中に湯煙が立ち上る光景はまさに日本の原風景。炭酸水素塩泉や塩化物泉など豊富なメタケイ酸を含む名湯は「温まりの湯」「傷治りの湯」として親しまれ、雪冷えした身体を芯から解きほぐします。夕食には山形牛のすき焼きや陶板焼き、寒さが増すほど旨味を深める郷土の熱々芋煮鍋、最上地方の山の幸。雪深き静寂に包まれる肘折温泉で、本物の湯治情緒と温もりに浸る厳選名宿5選を徹底解説します。",
         'inLanguage': 'ja',
         'mainEntityOfPage': 'https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay/',
@@ -253,6 +253,13 @@ export default function WinterYamagataHijioriPage() {
             <span className="block text-amber-300 text-lg sm:text-2xl mt-3 font-normal">
               白銀のカルデラ盆地・朝市情緒と極上山形牛＆熱々芋煮鍋を巡る名宿5選
             </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-stone-200 leading-relaxed max-w-4xl">
             11月から12月にかけて、山形県大蔵村の出羽山地に抱かれたカルデラ盆地「肘折温泉（ひじおりおんせん）」は、日本屈指の豪雪地帯ならではの壮麗な白銀世界へと姿を変えます。西暦807年の開湯から1200年以上の歴史を刻むこの秘湯は、肘を折った老僧が湯に入って完治したという伝説から名付けられ、古くから湯治場として栄えてきました。銅山川沿いに木造三階建ての風情ある旅館がひしめき合い、降る雪の中に湯煙が立ち上る光景はまさに日本の原風景。炭酸水素塩泉や塩化物泉など豊富なメタケイ酸を含む名湯は「温まりの湯」「傷治りの湯」として親しまれ、雪冷えした身体を芯から解きほぐします。夕食には山形牛のすき焼きや陶板焼き、寒さが増すほど旨味を深める郷土の熱々芋煮鍋、最上地方の山の幸。雪深き静寂に包まれる肘折温泉で、本物の湯治情緒と温もりに浸る厳選名宿5選を徹底解説します。
@@ -275,7 +282,7 @@ export default function WinterYamagataHijioriPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛＆名物芋煮鍋に心温まる名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay/"} />
+        <ShareButtons title={"【冬の山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -512,7 +519,7 @@ export default function WinterYamagataHijioriPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link 
-              href="/winter-yamagata-ginzan-onsen-snow-taisho-stay/"
+              href="/posts/ginzan-onsen-obanazawa-hotels-guide/"
               className="group p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition duration-200 space-y-2"
             >
               <span className="text-[10px] font-bold text-amber-300 bg-amber-400/20 px-2 py-0.5 rounded-full inline-block">山形・銀山温泉</span>
@@ -545,7 +552,17 @@ export default function WinterYamagataHijioriPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛＆名物芋煮鍋に心温まる名宿5選"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay/"} />
+        <ShareButtons title={"【冬の山形・肘折温泉の豪雪秘湯】開湯1200年の霊泉と朝市情緒・極上山形牛"} url={"https://croud-travel.pages.dev/winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-yamagata-hijiori-onsen-heavy-snow-toji-yamagata-beef-stay" />
 </div>

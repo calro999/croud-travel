@@ -8,17 +8,17 @@ import path from "path";
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/hakone-vs-atami-which-better/" },
   title: "箱根 vs 熱海 どっちに行く？：日帰り・1泊2日それぞれのおすすめを本気で比較",
-  description: "箱根と熱海、週末にどっちに行くか迷ったらこの記事。日帰りなら熱海、1泊なら箱根。交通費・宿泊費・グルメで徹底比較。",
+  description: "箱根と熱海、週末にどっちに行くか迷ったらこの記事。日帰りなら熱海、1泊なら箱根。交通費・宿泊費・グルメで徹底比較。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。",
   keywords: ["箱根", "vs", "熱海", "どっちに行く？", "日帰り", "温泉宿", "宿泊予約"],
   openGraph: {
     title: "箱根 vs 熱海 どっちに行く？：日帰り・1泊2日それぞれのおすすめを本気で比較",
-    description: "箱根と熱海、週末にどっちに行くか迷ったらこの記事。日帰りなら熱海、1泊なら箱根。交通費・宿泊費・グルメで徹底比較。",
+    description: "箱根と熱海、週末にどっちに行くか迷ったらこの記事。日帰りなら熱海、1泊なら箱根。交通費・宿泊費・グルメで徹底比較。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "箱根 vs 熱海 どっちに行く？：日帰り・1泊2日それぞれのおすすめを本気で比較",
-    description: "箱根と熱海、週末にどっちに行くか迷ったらこの記事。日帰りなら熱海、1泊なら箱根。交通費・宿泊費・グルメで徹底比較。",
+    description: "箱根と熱海、週末にどっちに行くか迷ったらこの記事。日帰りなら熱海、1泊なら箱根。交通費・宿泊費・グルメで徹底比較。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。",
   }
 };
 
@@ -76,6 +76,13 @@ export default function HakoneVsAtamiPage() {
             週末旅行ガイド
           </span>
           <h1 className="font-journal-serif text-3xl md:text-5xl font-bold text-slate-800 leading-tight mb-6">「箱根 vs 熱海 どっちに行く？」<br/>日帰り・1泊2日それぞれのおすすめを本気で比較</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             都心から気軽に行ける二大温泉地。「今週末どっちに行こう？」と悩んでいませんか？交通費、宿泊費、グルメのリアルな情報を元に徹底比較しました。
           </p>
@@ -227,7 +234,7 @@ export default function HakoneVsAtamiPage() {
         </div>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"箱根と熱海、日帰りで行くならどちらがおすすめですか？","acceptedAnswer":{"@type":"Answer","text":"日帰りなら圧倒的に熱海がおすすめ。東京駅から東海道線普通列車で約1時間40分（1,980円）、新幹線なら約45分で到着し、駅前から熱海銀座商店街やサンビーチまで徒歩圏内。移動に時間を取られずランチ・温泉・海散歩をコンパクトに満喫できます。"}},{"@type":"Question","name":"1泊2日で記念日や贅沢な温泉旅行をするなら？","acceptedAnswer":{"@type":"Answer","text":"1泊2日なら箱根が優勢です。箱根フリーパスを活用して登山電車、ケーブルカー、大涌谷ロープウェイ、芦ノ湖海賊船をぐるりと周遊でき、強羅や仙石原のにごり湯・隠れ家露天風呂旅館で非日常のステイを楽しめます。"}},{"@type":"Question","name":"海鮮グルメが目的ならどちらが満足度が高い？","acceptedAnswer":{"@type":"Answer","text":"海鮮料理なら相模湾の地魚・金目鯛煮付け・海鮮丼が充実している熱海の圧勝です。一方、箱根は名水仕込みの湯葉・豆腐料理、大涌谷の黒たまご、老舗ホテルのベーカリーなど山のリゾートグルメが充実しています。"}}]}) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「日帰り・1泊2日それぞれのおすすめを本気で比較」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 箱根 vs 熱海 どっちに行く？：日帰り・1泊2日それぞれのおすすめを本気で比較エリアでは、「箱根つたや旅館」（楽天評価★4.6・クチコミ93件、所在地：神奈川県足柄下郡箱根町底倉240-1）をはじめとする宿を拠点にし、最寄り駅（宮ノ下）やアクセス条件（箱根登山バス　箱根町線「神社下」バス停より徒歩にて約１分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 宿泊予約時は最安料金目安（例：「熱海温泉　ウオミサキホテル（伊東園ホテルズ）」は1名あたり¥5,698〜）や駐車場条件（有り　４台　要予約(1000円／泊)　※空車状況に関しては施設に直接ご連絡ください）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
         />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -266,7 +273,7 @@ export default function HakoneVsAtamiPage() {
         )}
         
 
-        {/* FAQ Section */}
+        ,{/* FAQ Section */}
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -519,6 +526,16 @@ export default function HakoneVsAtamiPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"箱根 vs 熱海 どっちに行く？：日帰り・1泊2日それぞれのおすすめを本気で比較"} url={"https://croud-travel.pages.dev/hakone-vs-atami-which-better/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="hakone-vs-atami-which-better" />
 </div>

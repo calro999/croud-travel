@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選',
+  title: '【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒',
   description: '冬の京都南部（伏見・宇治）は、全国3万社を数える稲荷神社の総本宮「伏見稲荷大社」の朱塗り千本鳥居が冬の青空に鮮やかに映える絶景ロケーションとともに楽しむ宿泊ガイドです。',
   keywords: '伏見稲荷 ホテル, 宇治 旅館, 伏見稲荷大社 初詣, 平等院鳳凰堂 雪景色, 伏見 酒蔵巡り, 花やしき浮舟園, 都ホテル京都八条, アルモントホテル京都, 11月 12月 1月 京都 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/"
   },
   openGraph: {
-    title: '【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選',
+    title: '【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒',
     description: '冬の京都南部（伏見・宇治）は、全国3万社を数える稲荷神社の総本宮「伏見稲荷大社」の朱塗り千本鳥居が冬の青空に鮮やかに映える絶景ロケーションとともに楽しむ宿泊ガイドです。',
     url: 'https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/1445/1445.jpg' , alt: "【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/1445/1445.jpg' , alt: "【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒"}]
   }
 };
 
@@ -150,7 +150,7 @@ export default function KyotoFushimiPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選",
+        "headline": "【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒",
         "description": "冬の京都南部（伏見・宇治）は、全国3万社を数える稲荷神社の総本宮「伏見稲荷大社」の朱塗り千本鳥居が冬の青空に鮮やかに映え、新春初詣の祈りに包まれる特別な季節。伏見名水「伏水」が育む老舗酒蔵群では11月から1月にかけて新酒の寒仕込みが最盛期を迎え、搾りたての原酒や温かい酒粕鍋の芳醇な香りが漂います。白雪をまとった世界遺産「平等院鳳凰堂」の優美な佇まい、冬の宇治茶や滋味豊かな京鴨鍋・京会席に舌鼓を打ち、静寂の古都の隠れ家宿で寛ぐ大人の冬旅。楽天APIから最新取得した信頼の名宿5選を徹底特集します。",
         "url": 'https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/',
         "publisher": {
@@ -200,7 +200,7 @@ export default function KyotoFushimiPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選",
+    "headline": "【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒",
     "description": "冬の京都南部（伏見・宇治）は、全国3万社を数える稲荷神社の総本宮「伏見稲荷大社」の朱塗り千本鳥居が冬の青空に鮮やかに映え、新春初詣の祈りに包まれる特別な季節。伏見名水「伏水」が育む老舗酒蔵群では11月から1月にかけて新酒の寒仕込みが最盛期を迎え、搾りたての原酒や温かい酒粕鍋の芳醇な香りが漂います。白雪をまとった世界遺産「平等院鳳凰堂」の優美な佇まい、冬の宇治茶や滋味豊かな京鴨鍋・京会席に舌鼓を打ち、静寂の古都の隠れ家宿で寛ぐ大人の冬旅。楽天APIから最新取得した信頼の名宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/",
     "publisher": {
@@ -214,7 +214,7 @@ export default function KyotoFushimiPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選", "item": "https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒", "item": "https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/" }
     ]
   };
 
@@ -235,6 +235,13 @@ export default function KyotoFushimiPage() {
             11月・12月・1月冬の特選旅｜京都・伏見＆宇治
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！<br className="hidden sm:inline" /> 冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             京都駅からJR奈良線でわずか5〜17分。冬の京都南部（伏見・宇治）は、全国3万社の総本宮「伏見稲荷大社」の朱塗り千本鳥居が冬晴れの光に神々しく輝き、新春の開運招福祈願で賑わう季節です。名水「伏水」が醸す老舗酒蔵の冬限定「寒仕込み」搾りたて新酒と温かい酒粕鍋。白雪が映える世界遺産「平等院鳳凰堂」の優美な阿字池、冬の宇治川のせせらぎと極上の京鴨鍋会席。古都の静寂と風雅に包まれる冬の厳選宿へご案内します。
           </p>
@@ -246,7 +253,7 @@ export default function KyotoFushimiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/"} />
+        <ShareButtons title={"【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒"} url={"https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -559,7 +566,17 @@ export default function KyotoFushimiPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒！冬の平等院鳳凰堂と京鴨鍋に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/"} />
+        <ShareButtons title={"【冬の京都伏見宇治】伏見稲荷大社新春千本鳥居初詣＆伏見名水寒仕込み新酒"} url={"https://croud-travel.pages.dev/winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kyoto-fushimi-inari-hatsumode-uji-sake-matcha-stay" />
 </div>

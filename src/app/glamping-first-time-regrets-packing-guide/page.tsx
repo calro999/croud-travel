@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/glamping-first-time-regrets-packing-guide/" },
-  title: "初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズ",
+  title: "初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊",
   description:
     "手ぶらOKの謳い文句を信じて後悔したリアル体験談！標高の高い高原グランピングの夜間極寒、焚き火の火の粉で穴あき服、夜間トイレ移動のランタン不足、虫除けスプレー選びと温泉付きグランピングヴィラ。",
   keywords: ["夜の冷え込み", "虫対策", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズ",
+    title: "初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊",
     description: "手ぶらOKの謳い文句を信じて後悔したリアル体験談！標高の高い高原グランピングの夜間極寒、焚き火の火の粉で穴あき服、夜間トイレ移動のランタン不足、虫除けスプレー選びと温泉付きグランピングヴィラ。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズ",
+    title: "初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊",
     description: "手ぶらOKの謳い文句を信じて後悔したリアル体験談！標高の高い高原グランピングの夜間極寒、焚き火の火の粉で穴あき服、夜間トイレ移動のランタン不足、虫除けスプレー選びと温泉付きグランピングヴィラ。",
   }
 };
@@ -187,6 +187,13 @@ export default function GlampingFirstTimeRegretsPage() {
             グランピング初心者レスキューバイブル
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「初めてのグランピングで後悔したことワースト5」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-300 via-cyan-200 to-emerald-300"> 夜の冷え込み・虫対策・煙で服崩壊！ </span> <br /> 持って行くべき神グッズ＆客室温泉ヴィラ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
             「手ぶらで豪華なキャンプ」という甘い広告の裏側には、初心者キャンパーを待ち受ける数々の罠が存在します。
             高原の容赦ない夜間極寒、お気に入りの服を焼き焦がす火の粉、ブヨの猛烈な痒み——。
@@ -218,14 +225,14 @@ export default function GlampingFirstTimeRegretsPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズ"} url={"https://croud-travel.pages.dev/glamping-first-time-regrets-packing-guide/"} />
+        <ShareButtons title={"初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊"} url={"https://croud-travel.pages.dev/glamping-first-time-regrets-packing-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズ」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズエリアでは、「全室源泉かけ流し温泉付き旅館＆グランピング　美肌の湯　こしかの温泉」（楽天評価★4.58・クチコミ525件、所在地：鹿児島県霧島市隼人町松永2625）をはじめとする宿を拠点にし、最寄り駅（日当山）やアクセス条件（鹿児島空港より車で約15分【19時までなら鹿児島空港・国分駅まで無料送迎（要予約）】）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「全室源泉かけ流し温泉付き旅館＆グランピング　美肌の湯　こしかの温泉」は1名あたり¥4,620〜）や駐車場条件（有り（無料））を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズ」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         <SpecialCouponBanner variant="prominent" />
 
@@ -396,7 +403,7 @@ export default function GlampingFirstTimeRegretsPage() {
                       極上グランピングリゾート
                     </div>
                   )}
-                  {hotel.reviewAverage && (
+                  ,{hotel.reviewAverage && (
                     <div className="absolute bottom-2.5 left-2.5 bg-slate-900/80 backdrop-blur-xs text-white text-xs font-bold px-2.5 py-1 rounded-lg flex items-center gap-1">
                       <span className="text-amber-400">★</span>
                       <span>{hotel.reviewAverage.toFixed(1)}</span>
@@ -519,7 +526,7 @@ export default function GlampingFirstTimeRegretsPage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -591,7 +598,17 @@ export default function GlampingFirstTimeRegretsPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊！持って行くべき神グッズ"} url={"https://croud-travel.pages.dev/glamping-first-time-regrets-packing-guide/"} />
+        <ShareButtons title={"初めてのグランピングで後悔したことワースト5：夜の冷え込み・虫対策・煙で服崩壊"} url={"https://croud-travel.pages.dev/glamping-first-time-regrets-packing-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="glamping-first-time-regrets-packing-guide" />
 </div>

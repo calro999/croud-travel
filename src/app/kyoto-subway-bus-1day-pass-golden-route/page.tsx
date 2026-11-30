@@ -88,6 +88,13 @@ export default function KyotoSubwayBusPassPage() {
             <span>交通渋滞ゼロ作戦</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">「地下鉄・バス1日券で巡る京都観光」<br className="hidden sm:inline" /> <span className="text-teal-300">1,100円で元を取る黄金ルート</span>＆市バス大渋滞を完全回避する裏ワザ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="mt-5 text-base sm:text-lg text-teal-100/90 leading-relaxed">
             かつての「市バス1日乗車券（700円）」が観光公害・大混雑により廃止され、現在のスタンダードとなったのが「地下鉄・バス1日券（大人1,100円）」。
             「値上がりして損？」と思いきや、実は地下鉄（初乗り220円〜）と市バス（一律230円）をハイブリッド活用することで、京都駅の超絶バス待ち列をパスし、移動時間を半減させながら余裕で元が取れる最強チケットです。
@@ -107,7 +114,7 @@ export default function KyotoSubwayBusPassPage() {
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「1,100円で元を取る黄金ルート＆市バス大渋滞を完全回避する裏ワザ」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"地下鉄・バス1日券で巡る京都観光：1,100円で元を取る黄金ルート＆市バス大渋滞を完全回避する裏ワザエリアでは、「ダイワロイネットホテル京都駅前　ＰＲＥＭＩＥＲ」（楽天評価★4.55・クチコミ700件、所在地：京都府京都市下京区烏丸通七条下る東塩小路町707-2）をはじめとする宿を拠点にし、最寄り駅（京都）やアクセス条件（JR「京都駅」中央口より徒歩約4分。「京都駅」地下道と直結（地下道からの入り口は夜間23:30～翌7:00閉鎖））に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「ホテルテトラ京都駅前」は1名あたり¥4,700〜）や駐車場条件（当ホテルには駐車場、及び提携駐車場がございません。公共交通機関でご来館をお勧めいたします。）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「1,100円で元を取る黄金ルート＆市バス大渋滞を完全回避する裏ワザ」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 地下鉄・バス1日券で巡る京都観光：1,100円で元を取る黄金ルート＆市バス大渋滞を完全回避する裏ワザでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
 
         {/* Section 1: なぜ市バスだけだと京都観光は破綻するのか */}
@@ -389,7 +396,7 @@ export default function KyotoSubwayBusPassPage() {
                           最寄：{hotel.nearestStation}駅
                         </div>
                       )}
-                      {hotel.reviewAverage && (
+                      ,{hotel.reviewAverage && (
                         <div className="absolute top-3 right-3 bg-white/95 text-amber-600 text-xs font-bold px-2 py-1 rounded-md shadow-sm">
                           ★ {hotel.reviewAverage} ({hotel.reviewCount || 0}件)
                         </div>

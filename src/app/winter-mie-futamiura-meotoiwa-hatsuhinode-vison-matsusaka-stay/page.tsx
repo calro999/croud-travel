@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/winter-mie-futamiura-meotoiwa-hatsuhinode-vison-matsusaka-stay/",
   },
 
-  title: "伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見＆多気",
+  title: "伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見",
   description: '冬の澄んだ朝日に輝く二見興玉神社「夫婦岩」の新春初日の出・初詣と冬の満月の神秘！日本最大級の商業リゾート「VISON」の本草湯と美食巡り、本場伊勢の極上「松阪牛」すき焼きや冬の伊勢海老・的矢牡蠣に満たされる三重の厳選名宿5選。',
   keywords: ['二見浦・多気・伊勢', '冬旅行', '新春初詣', '温泉', '名宿', '三重県観光', '楽天トラベル', 'ふるさと納税'],
   openGraph: {
-    title: '伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見＆多気！薬草温泉と極上松阪牛名宿5選',
+    title: '伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見！薬草温泉と極上松阪牛名宿5選',
     description: '冬の澄んだ朝日に輝く二見興玉神社「夫婦岩」の新春初日の出・初詣と冬の満月の神秘！日本最大級の商業リゾート「VISON」の本草湯と美食巡り、本場伊勢の極上「松阪牛」すき焼きや冬の伊勢海老・的矢牡蠣に満たされる三重の厳選名宿5選。',
-    images: [{ url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Futamiokitama_jinja_Haiden.jpg/1280px-Futamiokitama_jinja_Haiden.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail", alt: "伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見＆多気！薬草温泉と極上松阪牛名宿5選 | 旅行キュレーション" }],
+    images: [{ url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Futamiokitama_jinja_Haiden.jpg/1280px-Futamiokitama_jinja_Haiden.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail", alt: "伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見！薬草温泉と極上松阪牛名宿5選 | 旅行キュレーション" }],
     type: 'article',
   },
 };
@@ -161,37 +161,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "二見興玉神社の夫婦岩で「初日の出」を拝むためのおすすめスポットと時間は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "元旦の日の出時刻は午前6時55分〜7時00分頃です。夫婦岩の正面にある二見興玉神社境内や参道海岸沿いが定番のビュースポットです。冬期は太陽が夫婦岩の右側（南寄り）の水平線から昇り、茜色の朝焼けと夫婦岩のシルエットが美しく調和します。初日の出の時間帯は周辺駐車場が大変混雑するため、近隣の宿に宿泊して徒歩で向かうのが最も確実でおすすめです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「VISON（ヴィソン）」を1日で効率よく楽しむためのポイントは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "敷地が非常に広大なため、到着後はまず「マルシェ ヴィソン」で新鮮な地元食材やスイーツを巡り、午後は「サンセバスチャン通り」でバスク地方のバル文化を体験。夕方に「本草湯」で薬草温泉にゆっくり浸かり、夜は「和ヴィソン」で松阪牛や伊勢志摩の海鮮ディナーを味わう流れがスムーズです。敷地内巡回モビリティやバスも運行されています。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「浜参宮」として二見浦にお参りしてから伊勢神宮へ向かう正式なルートは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "古来の習わしでは、まず二見興玉神社でお祓い（無垢塩祓）を受け、身を清めてから伊勢神宮外宮、そして内宮へと参拝するのが正式な参宮ルートとされています。二見浦から伊勢神宮（外宮・内宮）へは車で15〜20分程度と近いため、朝一番に二見浦でお参りしてから伊勢神宮へ向かう行程が大変おすすめです。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 };
 
   return (
@@ -221,6 +191,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight leading-tight text-white">「伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON」2026-2027年冬の三重・伊勢二見＆多気！薬草温泉と極上松阪牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-300 leading-relaxed max-w-3xl pt-2">
               冬の澄んだ朝日に輝く二見興玉神社「夫婦岩」の新春初日の出・初詣と冬の満月の神秘！日本最大級の商業リゾート「VISON」の本草湯と美食巡り、本場伊勢の極上「松阪牛」すき焼きや冬の伊勢海老・的矢牡蠣に満たされる三重の厳選名宿5選。
@@ -228,7 +205,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見＆多気"} url={"https://croud-travel.pages.dev/winter-mie-futamiura-meotoiwa-hatsuhinode-vison-matsusaka-stay/"} />
+        <ShareButtons title={"伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見"} url={"https://croud-travel.pages.dev/winter-mie-futamiura-meotoiwa-hatsuhinode-vison-matsusaka-stay/"} />
       </div>
 
         {/* リード文セクション */}
@@ -748,7 +725,7 @@ export default function Page() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見＆多気"} url={"https://croud-travel.pages.dev/winter-mie-futamiura-meotoiwa-hatsuhinode-vison-matsusaka-stay/"} />
+        <ShareButtons title={"伊勢湾の霊峰・二見浦夫婦岩の初日の出と日本最大級VISON：2026-2027年冬の三重・伊勢二見"} url={"https://croud-travel.pages.dev/winter-mie-futamiura-meotoiwa-hatsuhinode-vison-matsusaka-stay/"} />
       </div>
       </main>
     </>

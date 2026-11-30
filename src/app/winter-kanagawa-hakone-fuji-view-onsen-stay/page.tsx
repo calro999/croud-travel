@@ -68,46 +68,8 @@ export default function HakoneWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-kanagawa-hakone-fuji-view-onsen-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-kanagawa-hakone-fuji-view-onsen-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の箱根・芦ノ湖から富士山が見える確率はどのくらいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "11月から12月は冬型の気圧配置が安定し、1年の中で最も晴天率が高くなる季節です。気象データによると初冬の箱根エリアの晴天率は70%〜80%に達し、夏場（30%前後）と比べて富士山をくっきりと望める確率が圧倒的に高くなります。特に早朝から午前10時頃までは雲が湧きにくく、青空と純白の雪を冠した富士山の絶景に出会えます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "芦ノ湖周辺で富士山の絶景が楽しめるおすすめスポットはどこですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "代表的なスポットは、元箱根港周辺の遊歩道、箱根神社「平和の鳥居」付近、旧東海道杉並木近くの恩賜箱根公園展望館です。恩賜箱根公園からは芦ノ湖の青い湖水、行き交う海賊船、そして富士山の裾野までが絵画のように重なり合う絶景が望めます。また箱根ロープウェイ（大涌谷〜早雲山）のゴンドラからの空中パノラマも圧巻です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の箱根の気温と道路の凍結・積雪状況は？ノーマルタイヤでも行けますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "芦ノ湖周辺は標高約720mの高地に位置するため、平野部（小田原や東京）より気温が5℃〜7℃ほど低くなります。11月下旬以降は朝晩の気温が0℃前後に冷え込み、12月に入ると降雪や路面凍結のリスクが高まります。車で訪れる場合は必ずスタッドレスタイヤを装着するか、箱根登山鉄道・路線バス等の公共交通機関を利用してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "芦ノ湖温泉の泉質や特徴について教えてください。",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "芦ノ湖周辺の温泉は、単純温泉や塩化物泉、硫黄泉など宿や源泉井戸によって多彩な泉質を持ちます。弱アルカリ性の柔らかな美肌の湯や、姥子温泉の滑らかな単純温泉、元箱根周辺のにごり湯など、冷えた身体を芯から温める保温・保湿効果に優れた湯処が揃っています。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-kanagawa-hakone-fuji-view-onsen-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function HakoneWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月箱根芦ノ湖の冬晴れ富士山絶景】<br className="hidden sm:inline" />
             澄み渡る空と雪化粧の富士を望む露天風呂＆極上湯宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             年間で最も晴天率が高く、空気が凛と澄み渡る初冬の芦ノ湖。紺碧の湖面に映る雪化粧の白銀富士、朱色の箱根神社平和の鳥居。絶景露天風呂で身体を温め、相模湾の冬魚と足柄牛に舌鼓を打つ極上の箱根リゾートステイ。
           </p>
@@ -779,7 +748,7 @@ export default function HakoneWinterPage() {
             </Link>
 
             <Link 
-              href="/winter-tokyo-marunouchi-illumination-luxury-stay/"
+              href="/winter-tokyo-marunouchi-illumination-tokyo-station-hatsumode-stay/"
               className="p-4 rounded-2xl bg-stone-50 hover:bg-cyan-50/60 border border-stone-200 hover:border-cyan-300 transition-all space-y-1.5 group"
             >
               <span className="text-[11px] font-bold text-teal-800 bg-teal-100/80 px-2 py-0.5 rounded">首都圏冬ステイ</span>
@@ -804,6 +773,16 @@ export default function HakoneWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月箱根芦ノ湖の冬晴れ富士山絶景】澄み渡る空と雪化粧の富士を望む露天風呂＆極上湯宿5選"} url={"https://croud-travel.pages.dev/winter-kanagawa-hakone-fuji-view-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kanagawa-hakone-fuji-view-onsen-stay" />
 </div>

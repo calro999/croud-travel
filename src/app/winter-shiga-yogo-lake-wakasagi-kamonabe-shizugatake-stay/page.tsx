@@ -15,13 +15,13 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北！賤ヶ岳雪景色と近江牛名宿5選",
+  title: "神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北",
   description: "白銀の賤ヶ岳を映す羽衣伝説の余呉湖で冬のワカサギ釣りと雪景色散策！湖北の冬の至宝「天然真鴨鍋」の芳醇な旨味と最高峰「近江牛」すき焼き、信長・浅井三姉妹ゆかりの名湯・須賀谷温泉に温まる贅沢な冬名宿5選。",
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-shiga-yogo-lake-wakasagi-kamonabe-shizugatake-stay/",
   },
   openGraph: {
-    title: "神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北！賤ヶ岳雪景色と近江牛名宿5選",
+    title: "神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北",
     description: "白銀の賤ヶ岳を映す羽衣伝説の余呉湖で冬のワカサギ釣りと雪景色散策！湖北の冬の至宝「天然真鴨鍋」の芳醇な旨味と最高峰「近江牛」すき焼き、信長・浅井三姉妹ゆかりの名湯・須賀谷温泉に温まる贅沢な冬名宿5選。",
     url: "https://croud-travel.pages.dev/winter-shiga-yogo-lake-wakasagi-kamonabe-shizugatake-stay/",
     siteName: "日本全国・旅宿クラウド",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北！賤ヶ岳雪景色と近江牛名宿5選",
+    title: "神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北",
     description: "白銀の賤ヶ岳を映す羽衣伝説の余呉湖で冬のワカサギ釣りと雪景色散策！湖北の冬の至宝「天然真鴨鍋」の芳醇な旨味と最高峰「近江牛」すき焼き、信長・浅井三姉妹ゆかりの名湯・須賀谷温泉に温まる贅沢な冬名宿5選。",
     images: ["https://img.travel.rakuten.co.jp/share/HOTEL/8796/8796.jpg"],
   },
@@ -64,7 +64,7 @@ export default function FeaturePage() {
       "name": "湖北の「天然真鴨鍋」と一般的な合鴨鍋の違いは何ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "合鴨（アヒルと鴨の交配種）に比べ、冬の自然の中で飛び交い越冬する野生の「天然真鴨」は、赤身の味が非常に濃厚で鉄分と旨味が凝縮されており、脂身が驚くほど甘くしつこさが全くありません。湖北地方では11月15日の狩猟解禁から2月頃までのみ味わえる冬限定の最高級の味覚です。"
+        "text": "合鴨（アヒルと鴨の交配種）に比べ、冬の自然の中で飛び交い越冬する野生の「天然真鴨」は、赤身の味が非常に濃厚で鉄分と旨味が凝縮されており、脂身が驚くほど甘くしつこさが全くありません。湖北地方では11月15日の狩猟解禁から2月頃までのみ味わえる冬限定の極上の味覚です。"
       }
     },
     {
@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「神秘の余呉湖ワカサギと本場天然真鴨鍋」2026-2027年冬の滋賀・湖北！賤ヶ岳雪景色と近江牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>琵琶湖の最北端、山々に囲まれた周囲わずか約6.4kmの静寂の湖「余呉湖（よごこ）」。風が穏やかな冬の日には周囲の雪山を鏡のように湖面に映し出すことから「鏡湖」とも称され、天女の羽衣伝説や菊石姫の伝承が残る神秘的な湖です。11月下旬から1月の冬期、余呉湖は冬の風物詩である「ワカサギ釣り」で活況を呈し、桟橋やボートから透き通った美魚を釣り上げる太公望たちで賑わいます。</p>
@@ -166,7 +173,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北！賤ヶ岳雪景色と近江牛名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-yogo-lake-wakasagi-kamonabe-shizugatake-stay/"} />
+        <ShareButtons title={"神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北"} url={"https://croud-travel.pages.dev/winter-shiga-yogo-lake-wakasagi-kamonabe-shizugatake-stay/"} />
       </div>
 
         {/* なぜこの冬訪れるべきか */}
@@ -203,7 +210,7 @@ export default function FeaturePage() {
         </section>
 
         {/* 現地アクセス・服装ガイド */}
-        {/* 宿一覧セクション */}
+        ,{/* 宿一覧セクション */}
         <section className="max-w-4xl mx-auto px-4 space-y-8 mb-12">
           <div className="text-center space-y-2">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-900">余呉湖・長浜湖北・賤ヶ岳 厳選の温泉＆名宿5選</h2>
@@ -239,7 +246,7 @@ export default function FeaturePage() {
                     <h3 className="text-lg md:text-xl font-bold text-stone-900 leading-snug">ＹＡＭＡＴＯ　ＴＨＥ　ＳＥＡＳＯＮＳ　須賀谷温泉</h3>
                     <div className="space-y-2 text-sm sm:text-base text-stone-700 leading-relaxed">
                       <p>浅井長政の居城であった小谷城の麓、山あいの静寂に佇む歴史ある名旅館。お市の方が湯治に訪れたと伝わる源泉は、空気に触れると赤褐色に変化する特異な含鉄炭酸泉で、浸かれば肌をじんわりと包み込み湯冷めしにくい極上の泉質を誇ります。</p>
-                      <p>冬の夕食には、滋賀が誇る最高級A5ランク近江牛のすき焼きや陶板焼きに加え、湖北の伝統である冬限定の真鴨鍋を堪能できる会席プランが大好評。雪化粧した庭園を眺めながら、心静かに歴史と美食に浸る極上のひとときを過ごせます。</p>
+                      <p>冬の夕食には、滋賀が誇る極上A5ランク近江牛のすき焼きや陶板焼きに加え、湖北の伝統である冬限定の真鴨鍋を堪能できる会席プランが大好評。雪化粧した庭園を眺めながら、心静かに歴史と美食に浸る極上のひとときを過ごせます。</p>
                     </div>
                     <ul className="text-xs sm:text-sm text-stone-700 space-y-2 pt-2 border-t border-stone-100">
                       <li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>小谷城山麓に湧く赤茶色のにごり湯（ヒドロ炭酸鉄泉）の内湯と露天風呂</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>冬季限定の極上近江牛すき焼きと本場天然鴨鍋プラン</span></li><li className="flex items-start gap-1.5"><span className="text-cyan-700 font-bold">✓</span><span>静寂に包まれた和の客室と戦国ロマン漂う心温まるおもてなし</span></li>
@@ -548,7 +555,7 @@ export default function FeaturePage() {
               <h3 className="text-sm sm:text-base font-bold text-stone-900 mb-2 flex items-start gap-2"><span className="text-cyan-700 font-extrabold">Q.</span>
                 <span>湖北の「天然真鴨鍋」と一般的な合鴨鍋の違いは何ですか？</span></h3>
               <p className="text-sm sm:text-base text-stone-600 leading-relaxed pl-5">
-                合鴨（アヒルと鴨の交配種）に比べ、冬の自然の中で飛び交い越冬する野生の「天然真鴨」は、赤身の味が非常に濃厚で鉄分と旨味が凝縮されており、脂身が驚くほど甘くしつこさが全くありません。湖北地方では11月15日の狩猟解禁から2月頃までのみ味わえる冬限定の最高級の味覚です。
+                合鴨（アヒルと鴨の交配種）に比べ、冬の自然の中で飛び交い越冬する野生の「天然真鴨」は、赤身の味が非常に濃厚で鉄分と旨味が凝縮されており、脂身が驚くほど甘くしつこさが全くありません。湖北地方では11月15日の狩猟解禁から2月頃までのみ味わえる冬限定の極上の味覚です。
               </p>
             </div>
             
@@ -591,7 +598,7 @@ export default function FeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北！賤ヶ岳雪景色と近江牛名宿5選"} url={"https://croud-travel.pages.dev/winter-shiga-yogo-lake-wakasagi-kamonabe-shizugatake-stay/"} />
+        <ShareButtons title={"神秘の余呉湖ワカサギと本場天然真鴨鍋：2026-2027年冬の滋賀・湖北"} url={"https://croud-travel.pages.dev/winter-shiga-yogo-lake-wakasagi-kamonabe-shizugatake-stay/"} />
       </div>
       </main>
     </>

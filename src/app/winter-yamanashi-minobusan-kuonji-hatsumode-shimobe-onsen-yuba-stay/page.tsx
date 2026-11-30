@@ -7,14 +7,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉！富士川冬景色・名物身延湯葉会席＆信玄隠し湯「下部温泉」ぬる湯治厳選名宿5選',
+  title: '【冬の山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉',
   description: '山梨県南部、富士川の清流と峻嶺な山々に抱かれた身延・下部エリア。11〜1月は澄み渡る冬晴れの下、日蓮宗総本山「身延山久遠寺」が荘厳な冬景色に包まれます。',
   keywords: '身延山久遠寺 初詣, 奥之院思親閣 富士山, 身延山ロープウェイ 冬, 下部温泉 ぬる湯治, 下部ホテル, 旅館田中屋 身延山, 身延ゆば 会席, 富士川 冬 観光, 山梨 冬 旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-yamanashi-minobusan-kuonji-hatsumode-shimobe-onsen-yuba-stay/'
   },
   openGraph: {
-    title: '【11・12・1月山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉！富士川冬景色・名物身延湯葉会席＆信玄隠し湯「下部温泉」ぬる湯治厳選名宿5選',
+    title: '【冬の山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉',
     description: '山梨県南部、富士川の清流と峻嶺な山々に抱かれた身延・下部エリア。11〜1月は澄み渡る冬晴れの下、日蓮宗総本山「身延山久遠寺」が荘厳な冬景色に包まれます。',
     url: 'https://croud-travel.pages.dev/winter-yamanashi-minobusan-kuonji-hatsumode-shimobe-onsen-yuba-stay/',
     siteName: '旅宿クラウド',
@@ -39,7 +39,7 @@ export default function YamanashiMinobusanWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉！富士川冬景色・名物身延湯葉会席＆信玄隠し湯「下部温泉」ぬる湯治厳選名宿5選",
+    "headline": "【冬の山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉",
     "description": "山梨県南部、富士川の清流と峻嶺な山々に抱かれた身延・下部エリア。11〜1月は澄み渡る冬晴れの下、日蓮宗総本山「身延山久遠寺」が荘厳な冬景色に包まれます。標高1153mの奥之院思親閣からは冠雪の富士山と駿河湾を一望し、樹齢400年を超える千本杉や国登録有形文化財の三門で迎える清冽な新春初詣。滋味豊かな伝統「身延山ゆば料理」を賞味し、武田信玄公が川中島の傷を癒やしたと伝わる名湯百選「下部温泉」のぬる湯治を満喫する、冬の開運紀行と厳選名宿5選。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/40916/40916.jpg",
     "datePublished": "2026-10-25T09:00:00+09:00",
@@ -87,53 +87,7 @@ export default function YamanashiMinobusanWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "冬（11・12・1月）の身延山久遠寺で新春初詣を行う際の見どころと防寒対策は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "身延山久遠寺は標高約400mの山腹に位置し、山頂の奥之院思親閣は標高1153mに達するため、真冬の早朝や夜間は氷点下に冷え込みます。最大の見どころは、国登録有形文化財の三門、本堂での荘厳な読経（毎朝行われる朝勤）、そして身延山ロープウェイで登る奥之院思親閣からの富士山パノラマです。石段の「菩提梯（287段）」は傾斜が急で凍結の恐れもあるため、滑りにくい冬用トレッキングシューズの着用が必須。厚手のダウンコート、手袋、マフラー、使い捨てカイロを準備して参拝に臨むのが鉄則です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "身延山ロープウェイの冬期運行状況と、奥之院思親閣からの富士山絶景のベスト時間帯は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "身延山ロープウェイは通年運行されており、久遠寺本堂裏手の山麓駅から奥之院駅まで高低差763mを片道約7分で結びます。冬（11〜1月）は空気が極めて澄み渡るため、年間を通じて最も富士山が美しく見える季節。特に午前9時〜11時頃の午前中は順光となり、白銀に輝く富士山と南アルプス、眼下を流れる富士川、遠く駿河湾まで広がる360度大パノラマをくっきりと拝めます。元旦には初日の出運行も実施されます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "武田信玄の隠し湯「下部温泉」のぬる湯治（温冷交互浴）の正しい入浴法と効能は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "下部温泉の最大の特徴は、30度〜32度前後の冷鉱泉（アルカリ性単純温泉）と、約50度の高温泉（硫黄泉等）の2種類の源泉が存在することです。正しい入浴法は、まず加温されたあつ湯で身体を温めた後、ぬる湯（30度台）に20分〜30分ほどじっくり浸かります。体温に近いぬる湯は心臓や血管に負担をかけず副交感神経を優位にし、その後再びあつ湯に数分入る「温冷交互浴」を2〜3回繰り返すことで、末梢血管が拡張して驚くほどの血行促進・保温効果と免疫力向上効果が得られます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "身延山名物「身延湯葉（ゆば）」の歴史と、他産地の湯葉との違いは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "身延湯葉の起源は鎌倉時代、日蓮聖人が身延山で草庵を結んだ際、弟子たちが師の健康と栄養を気遣って大豆から湯葉を作り献上したのが始まりと伝えられています。京都や日光の湯葉が薄手で繊細な食感を重んじるのに対し、身延山ゆばは良質な国産大豆と富士川水系の清らかな天然水を贅沢に使い、厚みがあり大豆の甘みと濃厚なコクが際立つのが特徴です。生湯葉のお造り、煮物、豆乳しゃぶしゃぶ、湯葉丼など多彩な調理法で親しまれています。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の富士川沿い・身延エリアへのアクセスと、道路の積雪・凍結対策は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "鉄道を利用する場合、JR身延線の特急「ふじかわ」が甲府駅および静岡駅から直通運転しており、下部温泉駅や身延駅まで乗り換えなしで快適にアクセスできます。自動車を利用する場合、中部横断自動車道（下部温泉早川ICまたは身延山IC）により新東名高速や中央自動車道からスムーズに直結しています。平野部は降雪が比較的少ない地域ですが、山間部の朝晩や橋の上、トンネル出入口付近は路面凍結（ブラックアイスバーン）が発生しやすいため、12月〜2月はスタッドレスタイヤの装着が必須となります。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function YamanashiMinobusanWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-indigo-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -293,6 +242,13 @@ export default function YamanashiMinobusanWinterFeaturePage() {
               11月・12月・1月冬の山梨・富士川探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「山梨・身延山久遠寺＆下部温泉」<br className="hidden sm:inline" /> 日蓮宗総本山「身延山久遠寺」白銀の奥之院新春初詣と三門！<br /> 富士川冬景色・名物身延湯葉会席＆信玄隠し湯「下部温泉」名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-stone-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               峻嶺な山々と富士川の清流に抱かれた甲州の聖地・身延。冬晴れの澄んだ青空の下、標高1153mの身延山山頂「奥之院思親閣」から拝する雪化粧の富士山と駿河湾の大パノラマ。750年の歴史を紡ぐ日蓮宗総本山久遠寺の厳かな新春初詣と千本杉の静寂。大豆の旨味が凝縮した伝統の「身延山ゆば会席」に舌鼓を打ち、武田信玄公の隠し湯として名高い「下部温泉」のぬる湯治で心身を解きほぐす開運湯旅をご案内します。
             </p>
@@ -310,7 +266,7 @@ export default function YamanashiMinobusanWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉！富士川冬景色・名物身延湯葉会席＆信玄隠し湯「下部温泉」ぬる湯治厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-minobusan-kuonji-hatsumode-shimobe-onsen-yuba-stay/"} />
+        <ShareButtons title={"【冬の山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉"} url={"https://croud-travel.pages.dev/winter-yamanashi-minobusan-kuonji-hatsumode-shimobe-onsen-yuba-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -601,7 +557,7 @@ export default function YamanashiMinobusanWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉！富士川冬景色・名物身延湯葉会席＆信玄隠し湯「下部温泉」ぬる湯治厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-yamanashi-minobusan-kuonji-hatsumode-shimobe-onsen-yuba-stay/"} />
+        <ShareButtons title={"【冬の山梨】日蓮宗総本山「身延山久遠寺」白銀の奥之院思親閣新春初詣と三門・千本杉"} url={"https://croud-travel.pages.dev/winter-yamanashi-minobusan-kuonji-hatsumode-shimobe-onsen-yuba-stay/"} />
       </div>
       </main>
       </article>

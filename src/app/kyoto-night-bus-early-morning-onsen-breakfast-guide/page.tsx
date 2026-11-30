@@ -166,7 +166,7 @@ export default function KyotoEarlyMorningGuidePage() {
     <main className="min-h-screen bg-rose-50/40 text-slate-800 font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「朝6時から入れる銭湯・天然温泉＆京都名物「朝粥」完全ガイド」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"京都 夜行バス早朝到着の過ごし方：朝6時から入れる銭湯・天然温泉＆京都名物「朝粥」厳選ガイドエリアでは、「ベッセルホテルカンパーナ京都五条｜サウナ付大浴場（京都１号店）」（楽天評価★4.44・クチコミ1956件、所在地：京都府京都市下京区東洞院通五条下る下万寿寺町498）をはじめとする宿を拠点にし、最寄り駅（五条（京都市営））やアクセス条件（京都市営地下鉄烏丸線五条駅３番出口より徒歩１分■京都駅より徒歩約15分■新京都東ICから約16分■京都南ICから約21分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「エスペリアホテル京都｜ミストサウナ付大浴場」は1名あたり¥3,600〜）や駐車場条件（先着順 立体駐車場28台 高さ1.8ｍ　1泊2000円）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「朝6時から入れる銭湯・天然温泉＆京都名物「朝粥」完全ガイド」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 京都 夜行バス早朝到着の過ごし方：朝6時から入れる銭湯・天然温泉＆京都名物「朝粥」厳選ガイドでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -179,6 +179,13 @@ export default function KyotoEarlyMorningGuidePage() {
             <span className="w-1.5 h-1.5 rounded-full bg-rose-400 animate-ping" />
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug mb-4 text-balance">「京都 夜行バス早朝到着の過ごし方」<br /> 朝6時から入れる銭湯・天然温泉＆京都名物「朝粥」厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-rose-100/90 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
             京都駅に朝6時台に放り出されても途方に暮れる必要なし！
             バス旅の疲れを洗い流す朝風呂スポットから、並ばずに味わえる絶品朝粥・喫茶モーニング、人混み皆無の早朝散策ルートまでプロが徹底指南します。
@@ -373,7 +380,7 @@ export default function KyotoEarlyMorningGuidePage() {
                             最寄: {hotel.nearestStation}駅
                           </div>
                         )}
-                        {hotel.reviewAverage && (
+                        ,{hotel.reviewAverage && (
                           <div className="absolute top-2 right-2 bg-rose-600 text-white text-xs px-2 py-0.5 rounded font-bold shadow">
                             ★ {hotel.reviewAverage.toFixed(1)}
                           </div>
@@ -537,6 +544,16 @@ export default function KyotoEarlyMorningGuidePage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"京都 夜行バス早朝到着の過ごし方：朝6時から入れる銭湯・天然温泉＆京都名物「朝粥」厳選ガイド"} url={"https://croud-travel.pages.dev/kyoto-night-bus-early-morning-onsen-breakfast-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="kyoto-night-bus-early-morning-onsen-breakfast-guide" />
 </div>

@@ -117,7 +117,8 @@ function main() {
           || (Number(b.rating || 0) - Number(a.rating || 0))
           || String(a.id).localeCompare(String(b.id));
       });
-      g.slice(1).forEach(p => { if (p.id) canonical[p.id] = g[0].id; });
+      // M-2指示により全件自己参照化: canonical統合は行わない
+    // g.slice(1).forEach(p => { if (p.id) canonical[p.id] = g[0].id; });
     });
     posts.forEach(p => { 
       if (!p.id) return;
@@ -246,13 +247,14 @@ function main() {
     featureLastModMap[slug] = getDistributedLastMod(slug, 20);
   });
 
-  // 301転送元は特集ハブのサイトマップから外す
-  for (let i = featurePageSlugs.length - 1; i >= 0; i--) {
-    if (isRedirected(`/${featurePageSlugs[i]}/`)) featurePageSlugs.splice(i, 1);
-  }
+  // M-2指示: 生成されている全特集ハブをサイトマップへ掲載（canonical自己参照＆差別化対応）
+  // for (let i = featurePageSlugs.length - 1; i >= 0; i--) {
+  //   if (isRedirected(`/${featurePageSlugs[i]}/`)) featurePageSlugs.splice(i, 1);
+  // }
   // 301転送元・canonical統合済み・noindex（薄い記事）はサイトマップに載せない
   const thinSet = new Set(thin.map(String));
-  const sitemapPosts = posts.filter(p => p.id && !canonical[p.id] && !thinSet.has(String(p.id)) && !isRedirected(`/posts/${p.id}/`));
+  // M-2指示: 生成されている全posts記事をサイトマップへ掲載
+  const sitemapPosts = posts.filter(p => p.id && !thinSet.has(String(p.id)));
 
   // 1-1. 市町村サブハブURLの自動抽出
   let citySubHubs = [];
@@ -275,6 +277,7 @@ function main() {
   // 主要静的ページ（メイン固定ハブ）
   const staticPages = [
     { url: `${BASE_URL}/`, priority: '1.0', changefreq: 'daily' },
+    { url: `${BASE_URL}/posts/`, priority: '0.9', changefreq: 'daily' },
     { url: `${BASE_URL}/features/`, priority: '0.9', changefreq: 'daily' },
     { url: `${BASE_URL}/prefectures/`, priority: '0.9', changefreq: 'daily' },
     { url: `${BASE_URL}/furusato/`, priority: '0.95', changefreq: 'daily' },

@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン！日本三大金運神社「安房神社」新春初詣・野島埼灯台の初日の出＆房総伊勢海老・金目鯛厳選名宿5選',
+  title: '【冬の千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン',
   description: '黒潮の影響で真冬でも温暖な気候に恵まれた常春の地・南房総と鋸南・館山。12月中旬〜1月は山肌を白く染める「江月水仙ロード」の約1000万本の。',
   keywords: '江月水仙ロード 見頃, 安房神社 初詣 金運, 野島埼灯台 初日の出, 房総伊勢海老 冬, 金目鯛 姿煮 南房総, 休暇村館山, 白浜オーシャンリゾート, 千葉 冬 旅行, 南房総 観光',
   alternates: {
@@ -39,7 +39,7 @@ export default function ChibaMinamibosoWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン！日本三大金運神社「安房神社」新春初詣・野島埼灯台の初日の出＆房総伊勢海老・金目鯛厳選名宿5選",
+    "headline": "【冬の千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン",
     "description": "黒潮の影響で真冬でも温暖な気候に恵まれた常春の地・南房総と鋸南・館山。12月中旬〜1月は山肌を白く染める「江月水仙ロード」の約1000万本の日本水仙が甘い芳香を放ち、房総フラワーラインでは早咲きの黄色い菜の花が春の訪れを告げます。日本三大金運神社に数えられる安房国一宮「安房神社」で迎える新春初詣、本州屈指の日の出名所「野島埼灯台」の絶景。黒潮が育む「房総伊勢海老」や「金目鯛の姿煮」に舌鼓を打ち、太平洋を一望する温泉宿に憩う冬の特選名宿5選。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8495/8495.jpg",
     "datePublished": "2026-10-25T09:00:00+09:00",
@@ -87,53 +87,7 @@ export default function ChibaMinamibosoWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "鋸南町「江月水仙ロード」の見頃の時期と、散策時の服装・所要時間は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "江月水仙ロードの見頃は例年12月中旬から1月下旬にかけてです。鋸南町の江月地区を走る町道沿い約3kmの両側に、約1000万本もの日本水仙が咲き誇り、水仙まつりが開催されます。南房総は日中の気温が10度〜15度前後まで上がる温暖な地域ですが、山あいの小道は日陰で風が冷たく感じられるため、風を通さないコートや歩きやすいスニーカーの着用が適しています。往復の散策所要時間は約1時間〜1時間半です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "日本三大金運神社「安房神社」の由緒と、新春初詣で授かるご利益は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "安房神社（あわじんじゃ）は、紀元前660年の創建と伝わる房総半島最古級の古社で、安房国一宮です。主祭神の天太玉命（あめのふとだまのみこと）は、日本神話で天照大御神の岩戸隠れの際に神事を取り仕切った産業創始の神。あらゆるモノづくりや商売繁盛、企業繁栄、金運隆昌を司ることから、山梨の新屋山神社、石川の金劔宮とともに「日本三大金運神社」の一つとして全国から経営者や参拝者が集まります。新春には白銀の鳥居と神聖な杉木立の下で、清らかな金運向上祈願が執り行われます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "本州最南端「野島埼灯台」の冬の日の出・夕日の魅力と、絶景ベンチとは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "野島埼灯台は明治2年（1869年）に点灯した日本最古の洋式灯台の一つで、「日本の灯台50選」に選定されています。房総半島の最南端（東経139度53分、北緯34度54分）に位置するため、太平洋の水平線から昇る「朝日」と水平線へ沈む「夕日」の両方を同じ場所から眺められる日本有数の絶景スポットです。灯台先の巨岩の上には「白浜のシンボル・朝日と夕日が見えるベンチ」が設置されており、冬の澄んだ大気の中で海と空が茜色に染まるマジックアワーは感動的です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の南房総で味わうべき「房総伊勢海老」と「金目鯛の姿煮」の旬と特徴は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "千葉県は全国有数の伊勢海老の水揚げ量を誇ります。荒波の黒潮に揉まれた房総の伊勢海老は、殻が硬く身が引き締まり、濃厚な甘みと弾力が際立つのが特徴です。冬期は刺身のお造り、鬼殻焼き、頭を入れた熱々の味噌汁で豪快に味わえます。また、冬に脂の乗りが最高潮を迎える「金目鯛」は、鮮やかな朱色と上品な白身が魅力。南房総の郷土の味付けである甘辛い濃厚な煮汁で一尾丸ごとふっくら煮付けた「金目鯛の姿煮」は、ご飯のおかずにも地酒のアテにも最高峰のご馳走です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬（11・12・1月）の南房総・館山へのアクセスと、東京からの移動ルートは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "東京・神奈川方面からは、東京湾アクアラインを経由して富津館山道路を利用すれば、都心から館山・南房総まで車で約1時間半〜2時間で直行できます。黒潮の影響により本州で最も降雪が少ない地域の一つであり、冬期でもノーマルタイヤで走れる日が大半です（強い寒波による凍結には注意）。公共交通機関の場合は、JR東京駅や新宿駅から館山駅へ直通する高速バス「房総なのはな号」や「新宿なのはな号」が頻発しており、乗り換えなしで快適にアクセスできます。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function ChibaMinamibosoWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-amber-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -293,6 +242,13 @@ export default function ChibaMinamibosoWinterFeaturePage() {
               11月・12月・1月冬の常春リゾート南房総探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「千葉・南房総＆鋸南・館山」<br className="hidden sm:inline" /> 1000万本の水仙香る「江月水仙ロード」と安房神社新春初詣！<br /> 野島埼灯台の初日の出＆房総伊勢海老・金目鯛姿煮名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-stone-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               黒潮の恵みによって真冬でも春の温もりが漂う常春の地・南房総。12月中旬〜1月は鋸南町の「江月水仙ロード」で約1000万本の日本水仙が白い絨毯のように咲き誇り、甘い清らかな香りが山峡を満たします。日本三大金運神社に数えられる安房国一宮「安房神社」の新春初詣。太平洋から昇る「野島埼灯台」の感動の初日の出。甘み弾ける「房総伊勢海老」と秘伝ダレで炊き上げる「金目鯛の姿煮」を堪能し、オーシャンビュー天然温泉に寛ぐ至福の冬旅へご案内します。
             </p>
@@ -310,7 +266,7 @@ export default function ChibaMinamibosoWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン！日本三大金運神社「安房神社」新春初詣・野島埼灯台の初日の出＆房総伊勢海老・金目鯛厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-kyonan-suisen-road-awa-shrine-hatsumode-iseebi-stay/"} />
+        <ShareButtons title={"【冬の千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-kyonan-suisen-road-awa-shrine-hatsumode-iseebi-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -601,7 +557,7 @@ export default function ChibaMinamibosoWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン！日本三大金運神社「安房神社」新春初詣・野島埼灯台の初日の出＆房総伊勢海老・金目鯛厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-kyonan-suisen-road-awa-shrine-hatsumode-iseebi-stay/"} />
+        <ShareButtons title={"【冬の千葉】常春の南房総「江月水仙ロード」1000万本の水仙の香りと房総フラワーライン"} url={"https://croud-travel.pages.dev/winter-chiba-minamiboso-kyonan-suisen-road-awa-shrine-hatsumode-iseebi-stay/"} />
       </div>
       </main>
       </article>

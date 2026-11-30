@@ -11,11 +11,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/winter-nagano-hakuba-valley-powder-snow-happo-onsen-stay/",
   },
 
-  title: 'HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓！高アルカリ美肌湯と信州牛名宿5選',
+  title: 'HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓',
   description: '世界水準の極上ドライパウダースノーHAKUBA VALLEYと日本屈指の強アルカリ美肌の湯「白馬八方温泉」！白馬三山の白銀絶景パノラマ、信州プレミアム牛や信州サーモンを堪能するリゾートホテル＆名旅館5選。',
   keywords: ['長野県温泉', '白馬八方尾根スキー場', '白馬・八方尾根・栂池高原', '冬の旅行', '温泉宿5選', '楽天トラベル', 'ふるさと納税'],
   openGraph: {
-    title: 'HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓！高アルカリ美肌湯と信州牛名宿5選',
+    title: 'HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓',
     description: '世界水準の極上ドライパウダースノーHAKUBA VALLEYと日本屈指の強アルカリ美肌の湯「白馬八方温泉」！白馬三山の白銀絶景パノラマ、信州プレミアム牛や信州サーモンを堪能するリゾートホテル＆名旅館5選。',
     type: 'article',
     url: 'https://croud-travel.pages.dev/winter-nagano-hakuba-valley-powder-snow-happo-onsen-stay/',
@@ -69,7 +69,7 @@ export default function WinterFeaturePage() {
         'name': '冬の白馬へ車や電車で行く際の注意点は？',
         'acceptedAnswer': {
           '@type': 'Answer',
-          'text': '電車・新幹線利用の場合、北陸新幹線「長野駅」東口から特急バス（アルピコ交通）で白馬八方バスターミナルまで約75分と非常に快適です。車の場合は、長野道「安曇野IC」または上信越道「長野IC」から約60分ですが、豪雪地帯のためスタッドレスタイヤまたはタイヤチェーンの装着が絶対に不可欠です。'
+          'text': '電車・新幹線利用の場合、北陸新幹線「長野駅」東口から特急バス（アルピコ交通）で白馬八方バスターミナルまで約75分と非常に快適です。車の場合は、長野道「安曇野IC」または上信越道「長野IC」から約60分ですが、豪雪地帯のためスタッドレスタイヤまたはタイヤチェーンの装着がぜひ不可欠です。'
         }
       }
     ]
@@ -114,13 +114,20 @@ export default function WinterFeaturePage() {
               <span>冬の厳選旅行特集（11月・12月・1月）</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug">「HAKUBA VALLEY極上パウダースノーと白馬八方温泉」2026-2027年冬の白馬山麓！高アルカリ美肌湯と信州牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm md:text-base text-cyan-100/90 max-w-2xl mx-auto leading-relaxed">
               世界水準の極上ドライパウダースノーHAKUBA VALLEYと日本屈指の強アルカリ美肌の湯「白馬八方温泉」！白馬三山の白銀絶景パノラマ、信州プレミアム牛や信州サーモンを堪能するリゾートホテル＆名旅館5選。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓！高アルカリ美肌湯と信州牛名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-hakuba-valley-powder-snow-happo-onsen-stay/"} />
+        <ShareButtons title={"HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓"} url={"https://croud-travel.pages.dev/winter-nagano-hakuba-valley-powder-snow-happo-onsen-stay/"} />
       </div>
 
         {/* 導入セクション */}
@@ -649,7 +656,7 @@ export default function WinterFeaturePage() {
               <div className="p-4 rounded-xl bg-stone-50 border border-stone-200/70">
                 <h3 className="font-bold text-stone-900 text-sm mb-2">Q3. 冬の白馬へ車や電車で行く際の注意点は？</h3>
                 <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                  電車・新幹線利用の場合、北陸新幹線「長野駅」東口から特急バス（アルピコ交通）で白馬八方バスターミナルまで約75分と非常に快適です。車の場合は、長野道「安曇野IC」または上信越道「長野IC」から約60分ですが、豪雪地帯のためスタッドレスタイヤまたはタイヤチェーンの装着が絶対に不可欠です。
+                  電車・新幹線利用の場合、北陸新幹線「長野駅」東口から特急バス（アルピコ交通）で白馬八方バスターミナルまで約75分と非常に快適です。車の場合は、長野道「安曇野IC」または上信越道「長野IC」から約60分ですが、豪雪地帯のためスタッドレスタイヤまたはタイヤチェーンの装着がぜひ不可欠です。
                 </p>
               </div>
             </div>
@@ -682,7 +689,7 @@ export default function WinterFeaturePage() {
         </section>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓！高アルカリ美肌湯と信州牛名宿5選"} url={"https://croud-travel.pages.dev/winter-nagano-hakuba-valley-powder-snow-happo-onsen-stay/"} />
+        <ShareButtons title={"HAKUBA VALLEY極上パウダースノーと白馬八方温泉：2026-2027年冬の白馬山麓"} url={"https://croud-travel.pages.dev/winter-nagano-hakuba-valley-powder-snow-happo-onsen-stay/"} />
       </div>
       </main>
     </>

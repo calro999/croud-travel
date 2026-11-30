@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイド',
+  title: '鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅',
   description: '10月・11月の鳥取・鳥取砂丘＆鳥取温泉特集！日本海に沈む夕日と風紋が美しい鳥取砂丘、世界最高峰の砂像アート「砂の美術館」、県庁所在地に湧く全国的にも珍しい鳥取温泉の自家源泉、11月6日解禁の山陰の冬の味覚「鳥取松葉がに」と鳥取和牛オレイン55をふるさと納税で堪能。',
   keywords: ["旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-tottori-dune-sand-museum-stay/",
   },
   openGraph: {
-    title: '【12/31締切】鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイド',
+    title: '鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅',
     description: '10月・11月の鳥取・鳥取砂丘＆鳥取温泉特集！日本海に沈む夕日と風紋が美しい鳥取砂丘、世界最高峰の砂像アート「砂の美術館」、県庁所在地に湧く全国的にも珍しい鳥取温泉の自家源泉、11月6日解禁の山陰の冬の味覚「鳥取松葉がに」と鳥取和牛オレイン55をふるさと納税で堪能。',
     url: 'https://croud-travel.pages.dev/furusato-tax-tottori-dune-sand-museum-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -48,32 +48,7 @@ export default function Page() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "鳥取・鳥取砂丘・鳥取温泉の秋（10月〜11月）のベストシーズン・見どころはいつですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "例年10月〜11月下旬（鳥取砂丘夕日と風紋・砂の美術館秋期展・11月6日松葉がに解禁・鳥取和牛）が見頃のピークとなります。山々や景勝地の鮮やかなグラデーションとともに、旬を迎える極上の地場食材を心ゆくまで満喫いただけます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "楽天ふるさと納税のトラベルクーポンは予約時にすぐ使えますか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "はい、寄附完了後即時〜数日以内に楽天トラベルのアカウントに付与されます。予約時にクーポンを適用することで、最大30%相当の宿泊補助が受けられます。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の鳥取・鳥取砂丘・鳥取温泉旅行における服装や持ち物のポイントは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "10月〜11月の鳥取・鳥取砂丘・鳥取温泉は昼夜の寒暖差が大きくなります。日中は快適に散策できますが、朝夕の散策や露天風呂への移動時には防寒用のアウター（フリースやジャケット等）を必ずご用意ください。"
-        }
-      }
-    ]
+    "mainEntity": [{"@type": "Question", "name": "Q. 「鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイド」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイドエリアでは、「鳥取温泉　ホテルモナーク鳥取」（楽天評価★4.19・クチコミ2272件、所在地：鳥取県鳥取市永楽温泉町403）をはじめとする宿を拠点にし、最寄り駅（鳥取）やアクセス条件（ＪＲ鳥取駅北口出口より徒歩5分 / 鳥取自動車道鳥取ICより車で10分 / コンビニへ徒歩1分 / 鳥取砂丘へ車で20分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 宿泊予約時は最安料金目安（例：「鳥取温泉　白兎会館」は1名あたり¥4,100〜）や駐車場条件（70台（出し入れ自由）　普通車500円/1泊　二輪車500円/1泊　大型車2,000円/1泊）を事前に確認しましょう。連休や冬の温泉情緒・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]
   };
 
 
@@ -102,7 +77,14 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-amber-100 max-w-3xl leading-relaxed">
             黄金の砂丘に沈む茜色の夕日と、街中に湧く自家源泉・冬の王様松葉がにの贅沢
           </p>
@@ -381,7 +363,7 @@ export default function Page() {
         {/* FAQ */}
         
 
-        {/* FAQ Section */}
+        ,{/* FAQ Section */}
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
@@ -553,6 +535,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"鳥取砂丘の夕日と砂の美術館！鳥取温泉の源泉かけ流し・11月解禁の松葉がにと鳥取和牛を味わう冬旅"} url={"https://croud-travel.pages.dev/furusato-tax-tottori-dune-sand-museum-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 鳥取砂丘の夕日と砂の美術館の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-tottori-dune-sand-museum-stay" />
 </div>

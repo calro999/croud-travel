@@ -158,6 +158,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight">「世界遺産熊野古道と鬼ヶ城の絶景」2026-2027年冬の三重・熊野＆尾鷲！尾鷲真鯛と熊野牛名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <div className="space-y-3 pt-3 max-w-3xl text-stone-200 text-sm sm:text-base leading-relaxed sm:leading-loose">
               <p>紀伊半島の南東部に位置し、紺碧の熊野灘と峻険な紀伊山地に抱かれた三重県熊野市および尾鷲市。世界遺産「紀伊山地の霊場と参詣道」の重要な一角を担う熊野古道伊勢路（馬越峠や松本峠）は、真夏の酷暑や湿気とは無縁の11月から1月の冬こそが、温暖な黒潮気候に恵まれて最も快適に踏破できる黄金期を迎えます。熊野灘の荒波が削り出した国の名勝「鬼ヶ城」や巨岩「獅子岩」は、冬の澄み渡る青空と白波のコントラストで一年で最も劇的な景観を現出。</p>
@@ -203,7 +210,7 @@ export default function FeaturePage() {
         </section>
 
         {/* 現地アクセス・服装ガイド */}
-        {/* 宿一覧セクション */}
+        ,{/* 宿一覧セクション */}
         <section className="max-w-4xl mx-auto px-4 space-y-8 mb-12">
           <div className="text-center space-y-2">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-900">熊野・尾鷲・熊野古道 厳選の温泉＆名宿5選</h2>

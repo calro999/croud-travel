@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ＆本場三関せり鍋・稲庭うどん名宿5選',
+  title: '【冬の小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ',
   description: '11月中旬から12月の初冬を迎えた秋田県湯沢市の奥羽山脈の懐、小安峡温泉（おやすきょうおんせん）と秋の宮温泉郷（あきのみやおんせんきょう）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
   keywords: '小安峡温泉 宿泊, 秋の宮温泉郷 旅館, 小安峡 大噴湯 冬, 皆瀬牛 ステーキ, 三関せり鍋 湯沢, 本場稲庭うどん 秋田, 秘湯 秋田 雪見風呂, 11月 12月 秋田旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-akita-oyasukyo-akinomiya-onsen-minasegyu-seri-stay/"
   },
   openGraph: {
-    title: '【11・12月小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ＆本場三関せり鍋・稲庭うどん名宿5選',
+    title: '【冬の小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ',
     description: '11月中旬から12月の初冬を迎えた秋田県湯沢市の奥羽山脈の懐、小安峡温泉（おやすきょうおんせん）と秋の宮温泉郷（あきのみやおんせんきょう）の魅力とおすすめ宿泊施設を詳しくご紹介します。',
     url: 'https://croud-travel.pages.dev/winter-akita-oyasukyo-akinomiya-onsen-minasegyu-seri-stay/',
     siteName: '旅宿クラウド',
@@ -52,7 +52,7 @@ export default function AkitaOyasukyoAkinomiyaWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ＆本場三関せり鍋・稲庭うどん名宿5選",
+        "headline": "【冬の小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ",
         "description": "11月中旬から12月の初冬を迎えた秋田県湯沢市の奥羽山脈の懐、小安峡温泉（おやすきょうおんせん）と秋の宮温泉郷（あきのみやおんせんきょう）は、山肌が純白の雪をまとい、澄み渡る冷気の中に轟音とともに純白の蒸気が立ちのぼる格別の秘湯シーズンを迎えます。皆瀬川の浸食によってできた落差約60mのV字渓谷「小安峡大噴湯」は、岩壁の裂け目から98℃の温泉蒸気が勢いよく吹き出す地球の鼓動を感じる絶景。初雪と岩肌に下がる氷柱（つらら）、立ちのぼる白煙の対比は冬ならではの圧巻の美しさです。さらに役内川沿いに広がる秋の宮温泉郷は、開湯から約1200年を誇る秋田県内最古の温泉地で、武者小路実篤をはじめ多くの文人が逗留した静寂の里。夕食には地元・皆瀬で丹精込めて肥育された幻の黒毛和牛「皆瀬牛」のステーキ、根っこが白く甘みたっぷりの湯沢名物「三関セリ」と比内地鶏の極上せり鍋、そして日本三大うどん「手綯い本場稲庭うどん」が並びます。初冬の秋田の贅を心ゆくまで堪能できる厳選5宿をご紹介します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function AkitaOyasukyoAkinomiyaWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "11月・12月の小安峡温泉・秋の宮温泉郷の積雪状況と道路の路面凍結、冬用タイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小安峡温泉および秋の宮温泉郷は栗駒山麓・奥羽山脈の山間部に位置するため、11月中旬以降は初雪が観測され、朝晩の路面凍結（アイスバーン）が頻発します。12月に入ると完全な積雪期となり、道路脇に雪の壁ができる本格的な雪国となります。したがって、11月中旬以降に車やレンタカーで訪れる場合は、スタッドレスタイヤ（冬用タイヤ）の装着が必須です。また、国道398号線の栗駒山を越えて宮城県側へ抜けるルートなど山岳道路は冬季通行止めとなるため、湯沢市街地（国道13号線・湯沢IC）側からのアクセスルートを確認してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "小安峡大噴湯（だいふんとう）は冬でも見学できる？遊歩道の歩きやすさと見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "小安峡大噴湯は冬でも見学可能ですが、積雪状況や遊歩道の凍結により一部通行止めとなる区間があります。国道398号線沿いの「大噴湯パーキング」から見下ろす展望スペースからは、冬期でも白い蒸気が立ちのぼる大噴湯の全景を安全に眺めることができます。遊歩道を降りる際は階段が約200段あり、初冬は雪や凍結で滑りやすくなるため、防滑性の高いスノーブーツや長靴の着用が強く推奨されます。冬の冷気によって蒸気が真っ白に際立ち、岩壁から下がる氷柱とのコントラストは冬にしか見られない絶景です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "湯沢名物「三関（みつせき）せり」とはどんなセリで、なぜ冬の鍋に欠かせないのですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "湯沢市三関地区で江戸時代から栽培されている「三関せり」は、奥羽山脈の冷涼な伏流水と厳しい冬の寒さによって育まれる秋田屈指の伝統野菜です。特徴は、茎や葉よりも長く伸びる真っ白な「根っこ」。通常のセリに比べて根が太くシャキシャキとした抜群の歯ごたえがあり、噛むほどに芳醇な甘みと香りが広がります。11月から翌年2月がまさに最盛期で、比内地鶏の出汁で根っこごとサッと煮ていただく「三関せり鍋」は、冬の湯沢・秋田を代表する究極のご馳走です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "秋の宮温泉郷の歴史と小安峡温泉との泉質・雰囲気の違いは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "秋の宮温泉郷は開湯約1200年前と伝わり、秋田県内で最も古い温泉地です。役内川沿いに旅館が点在し、かつて武者小路実篤が長期滞在して執筆活動を行ったことでも知られる静寂の湯治場です。泉質は保温効果の高いナトリウム-塩化物・炭酸水素塩泉が中心。一方の小安峡温泉は皆瀬川のダイナミックなV字渓谷に位置し、大噴湯の蒸気が立ち込める活気ある温泉街。泉質は弱アルカリ性単純温泉が多く、肌触りが柔らかで癖がなく長湯に適しています。車で約20分の距離なので、両方の温泉情緒を比較する湯めぐりが人気です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京や仙台方面からのアクセス方法と所要時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "新幹線をご利用の場合、秋田新幹線「大曲駅」でJR奥羽本線に乗り換えて「湯沢駅」まで約3時間30分、または山形新幹線「新庄駅」から奥羽本線で湯沢駅へ約4時間。湯沢駅からは羽後交通バス（小安温泉行き）で約50分です。秋の宮温泉郷へは、湯沢駅から乗合タクシーや路線バス利用、またはJR奥羽本線「横堀駅」からタクシーで約20分。車の場合は東北中央自動車道（湯沢横手道路）「湯沢IC」または「三関IC」から国道398号線または108号線経由で約35〜45分です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function AkitaOyasukyoAkinomiyaWinterPage() {
             11月・12月初冬の秋田湯沢・小安峡大噴湯＆最古の秘湯特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             大地が息吹く小安峡大噴湯の壮大な白煙と、開湯1200年を誇る秋田最古・秋の宮温泉郷の静寂。
             根っこまで甘い三関セリ鍋、幻の皆瀬牛、手綯い本場稲庭うどんを味わい尽くす初冬の秋田秘湯旅へ。
@@ -376,7 +337,7 @@ export default function AkitaOyasukyoAkinomiyaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ＆本場三関せり鍋・稲庭うどん名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-oyasukyo-akinomiya-onsen-minasegyu-seri-stay/"} />
+        <ShareButtons title={"【冬の小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ"} url={"https://croud-travel.pages.dev/winter-akita-oyasukyo-akinomiya-onsen-minasegyu-seri-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -663,7 +624,17 @@ export default function AkitaOyasukyoAkinomiyaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ＆本場三関せり鍋・稲庭うどん名宿5選"} url={"https://croud-travel.pages.dev/winter-akita-oyasukyo-akinomiya-onsen-minasegyu-seri-stay/"} />
+        <ShareButtons title={"【冬の小安峡・秋の宮温泉】白い湯煙の大噴湯と渓谷初雪・秋田最古の湯・極上皆瀬牛ステーキ"} url={"https://croud-travel.pages.dev/winter-akita-oyasukyo-akinomiya-onsen-minasegyu-seri-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-akita-oyasukyo-akinomiya-onsen-minasegyu-seri-stay" />
 </div>

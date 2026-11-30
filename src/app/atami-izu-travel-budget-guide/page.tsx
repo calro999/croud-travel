@@ -74,6 +74,13 @@ export default function AtamiBudgetGuidePage() {
             コスパ最強の温泉リゾート費用白書
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif text-slate-800 leading-tight">「熱海・伊豆旅行 費用」<br />日帰り・1泊2日でいくらかかる？</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm text-slate-600 max-w-2xl mx-auto font-medium">
             東京から片道たったの1,980円！思い立ったらすぐ行ける距離感が最大の魅力。大人気の「熱海プリン」や海鮮丼、絶景オーシャンビュー旅館まで、今週末の旅行にすぐ使えるリアルな予算ガイドです。
           </p>
@@ -207,7 +214,7 @@ export default function AtamiBudgetGuidePage() {
                   {hotel.hotelImageUrl && (
                     <img src={hotel.hotelImageUrl} alt={hotel.hotelName} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="eager" fetchPriority="high" />
                   )}
-                  {hotel.hotelMinCharge > 0 && (
+                  ,{hotel.hotelMinCharge > 0 && (
                     <span className="absolute top-2 right-2 text-[10px] font-black bg-rose-500 text-white px-2 py-1 rounded-full shadow">
                       ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                     </span>
@@ -462,6 +469,16 @@ export default function AtamiBudgetGuidePage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"熱海・伊豆旅行 費用：日帰り・1泊2日でいくら？東京から片道2,000円で行ける温泉リゾートの全費用"} url={"https://croud-travel.pages.dev/atami-izu-travel-budget-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="atami-izu-travel-budget-guide" />
 </div>

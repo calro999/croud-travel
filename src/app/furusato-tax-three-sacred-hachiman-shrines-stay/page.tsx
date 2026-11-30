@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   keywords: '日本三大八幡宮・開運聖地特集, 楽天ふるさと納税, 温泉宿, ふるさと納税 旅行, 高級旅館, ホテル予約, 2026年旅行',
   openGraph: {
     title: '日本三大八幡宮＆厄除開運・勝運祈願の聖地巡礼宿×ふるさと納税厳選ガイド宇佐神宮・石清水八幡宮・筥崎宮',
-    description: '全国4万社の総本宮と国家鎮護の神域！大分宇佐「宇佐神宮」国宝本殿と宇佐ホテルリバーサイド、京都八幡「石清水八幡宮」エジソンゆかりの男山と京都竹の郷温泉ホテル京都エミナース、福岡博多「筥崎宮」勝運と敵国降伏の扁額と都ホテル博多。日本三大八幡宮の開運・厄除け祈願と名湯・グルメを楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
+    description: '全国4万社の総本宮と国家鎮護の神域！大分宇佐「宇佐神宮」国宝本殿と宇佐ホテルリバーサイド、京都八幡「石清水八幡宮」エジソンゆかりの男山と京都竹の郷温泉ホテル京都エミナース、福岡博多「筥崎宮」勝運と敵国降伏の扁額と都ホテル博多。日本三大八幡宮の開運・厄除け祈願と名湯・グルメを楽天ふるさと納税宿泊クーポ…',
     type: 'article',
     url: 'https://croud-travel.pages.dev/furusato-tax-three-sacred-hachiman-shrines-stay/',
     siteName: 'トラベルポータル',
@@ -157,6 +157,13 @@ export default function Page() {
             日本三大八幡宮・開運聖地特集
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight">日本三大八幡宮＆開運厄除け宿×ふるさと納税ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto pt-2">
             皇室や武家からの篤い信仰を集め、全国に4万社以上点在する八幡神社の最高峰「日本三大八幡宮」――神仏習合発祥の霊地であり、一之御殿から三之御殿まで国宝の壮麗な本殿が森の中に立ち並ぶ全国八幡宮の総本宮・大分の「宇佐神宮」、平安京の裏鬼門を守護し織田信長や豊臣秀吉も社殿を修復した山上の国宝・京都の「石清水八幡宮」、そして蒙古襲来の際に神風を呼んだとされ勝運・厄除けの神として名将たちの崇敬を集めた福岡の「筥崎宮（または鎌倉鶴岡八幡宮）」。静謐な境内に足を踏み入れれば、背筋がすっと伸びるような神聖な気に包まれます。門前町や近隣の天然温泉ホテルを拠点に、厄除け祈願とともにご当地グルメや名湯を満喫する心清らかな旅を楽天ふるさと納税でお楽しみください。
           </p>
@@ -184,7 +191,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「宇佐ホテルリバーサイド」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「宇佐ホテルリバーサイド」へは、電車：JR日豊本線、柳ヶ浦駅より車で8分／お車：東九州自動車道、宇佐ICより5分。最寄りの柳ヶ浦駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「宇佐ホテルリバーサイド」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「宇佐ホテルリバーサイド」は『フロントは安心の24時間対応 国宝宇佐神宮のお膝元、駅館川のほとり、今日もなごやかに営業中。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「宇佐ホテルリバーサイド」と「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「宇佐ホテルリバーサイド」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「宇佐ホテルリバーサイド」へは、電車：JR日豊本線、柳ヶ浦駅より車で8分／お車：東九州自動車道、宇佐ICより5分。最寄りの柳ヶ浦駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「宇佐ホテルリバーサイド」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「宇佐ホテルリバーサイド」は『フロントは安心の24時間対応 国宝宇佐神宮のお膝元、駅館川のほとり、今日もなごやかに営業中♪ 窓外に広がる景色を眺めながらチェックイン後の寛ぎ時間を。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「宇佐ホテルリバーサイド」と「京都竹の郷温泉 万葉の湯 ホテル京都エミナース」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
         
         {/* 特集の魅力セクション */}
@@ -670,6 +677,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"日本三大八幡宮＆厄除開運・勝運祈願の聖地巡礼宿×ふるさと納税厳選ガイド宇佐神宮・石清水八幡宮・筥崎宮"} url={"https://croud-travel.pages.dev/furusato-tax-three-sacred-hachiman-shrines-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="furusato-tax-three-sacred-hachiman-shrines-stay" />
 </div>

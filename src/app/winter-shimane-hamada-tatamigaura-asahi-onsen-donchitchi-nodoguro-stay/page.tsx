@@ -5,13 +5,13 @@ import Link from 'next/link';
 import { Star, MapPin, Calendar, Compass, ShieldCheck, Heart, Sparkles, ExternalLink, ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田！美肌名湯旭温泉と石見神楽冬情話名宿5選',
+  title: '冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田',
   description: '天然記念物「石見畳ヶ浦」の豪快な日本海白波と冬の奇岩絶景！脂の乗り日本一と称される浜田港特選「どんちっちノドグロ」の姿焼き・小鍋と石見神楽の夜。PH高き美肌のぬる湯・旭温泉や有福温泉で温まる冬の石見厳選名宿5選。',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-shimane-hamada-tatamigaura-asahi-onsen-donchitchi-nodoguro-stay/',
   },
   openGraph: {
-    title: '冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田！美肌名湯旭温泉と石見神楽冬情話名宿5選',
+    title: '冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田',
     description: '天然記念物「石見畳ヶ浦」の豪快な日本海白波と冬の奇岩絶景！脂の乗り日本一と称される浜田港特選「どんちっちノドグロ」の姿焼き・小鍋と石見神楽の夜。PH高き美肌のぬる湯・旭温泉や有福温泉で温まる冬の石見厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-shimane-hamada-tatamigaura-asahi-onsen-donchitchi-nodoguro-stay/',
     siteName: '冬の日本厳選旅行ガイド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田！美肌名湯旭温泉と石見神楽冬情話名宿5選',
+    title: '冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田',
     description: '天然記念物「石見畳ヶ浦」の豪快な日本海白波と冬の奇岩絶景！脂の乗り日本一と称される浜田港特選「どんちっちノドグロ」の姿焼き・小鍋と石見神楽の夜。PH高き美肌のぬる湯・旭温泉や有福温泉で温まる冬の石見厳選名宿5選。',
     images: ['https://img.travel.rakuten.co.jp/share/HOTEL/431/431.jpg'],
   },
@@ -164,37 +164,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "石見畳ヶ浦を観光する際の注意点や見学時間は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "畳ヶ浦の散策所要時間は約45〜60分です。海岸へ通じるトンネルを抜けると岩場を歩くため、足元に注意が必要です。また、冬場は日本海の波が高くなる日があるため、高波警報や強風時は無理に波打ち際に近づかないよう十分注意してください。干潮の時間帯に合わせて訪れると、より広大な平坦面を歩くことができます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「どんちっちノドグロ」とは他のノドグロと何が違うのですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "「どんちっち」は浜田市が誇る水産ブランド名（ノドグロ・アジ・カレイ）です。特にどんちっちノドグロは、80g以上のサイズで脂質含有量が15%以上（平均20%以上）という極めて厳しい基準をクリアしたものだけが名乗ることができます。通常のノドグロに比べて脂の乗りが圧倒的で、焼けば脂が滴り落ち、とろけるような甘みがあります。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "石見神楽を鑑賞できる場所やスケジュールは？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "浜田市内では、週末の夜を中心に「定期公演」が開催されています。浜田駅前の交流施設や三宮神社、温泉街の湯元などで、大迫力の「八岐大蛇（やまたのおろち）」や「恵比須」などの演目が上演されます。観光案内所や宿泊施設で当日の開催情報を確認し、ぜひ生で鑑賞することをおすすめします。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -232,6 +202,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ」2026-2027年冬の島根・浜田！美肌名湯旭温泉と石見神楽冬情話名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               天然記念物「石見畳ヶ浦」の豪快な日本海白波と冬の奇岩絶景！脂の乗り日本一と称される浜田港特選「どんちっちノドグロ」の姿焼き・小鍋と石見神楽の夜。PH高き美肌のぬる湯・旭温泉や有福温泉で温まる冬の石見厳選名宿5選。
@@ -239,7 +216,7 @@ export default function Page() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田！美肌名湯旭温泉と石見神楽冬情話名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-hamada-tatamigaura-asahi-onsen-donchitchi-nodoguro-stay/"} />
+        <ShareButtons title={"冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田"} url={"https://croud-travel.pages.dev/winter-shimane-hamada-tatamigaura-asahi-onsen-donchitchi-nodoguro-stay/"} />
       </div>
 
         <main className="max-w-4xl mx-auto px-4 mt-10 space-y-12">
@@ -255,7 +232,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>
@@ -710,7 +687,7 @@ export default function Page() {
           </section>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田！美肌名湯旭温泉と石見神楽冬情話名宿5選"} url={"https://croud-travel.pages.dev/winter-shimane-hamada-tatamigaura-asahi-onsen-donchitchi-nodoguro-stay/"} />
+        <ShareButtons title={"冬の日本海白波奇勝・石見畳ヶ浦と幻のどんちっちノドグロ：2026-2027年冬の島根・浜田"} url={"https://croud-travel.pages.dev/winter-shimane-hamada-tatamigaura-asahi-onsen-donchitchi-nodoguro-stay/"} />
       </div>
       </main>
       </article>

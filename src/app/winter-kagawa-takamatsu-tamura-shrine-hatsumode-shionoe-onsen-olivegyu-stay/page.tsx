@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」＆熱々しっぽくうどん・オリーブ牛名宿5選',
-  description: '龍神信仰息づく讃岐国一ノ宮「田村神社（たむらじんじゃ）」が約20万人の新春参拝客を迎える11〜1月の冬旅特集。',
+  title: '【冬の香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」',
+  description: '龍神信仰息づく讃岐国一ノ宮「田村神社（たむらじんじゃ）」が約20万人の新春参拝客を迎える11〜1月の冬旅特集。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '田村神社 初詣, 栗林公園 雪吊り, しっぽくうどん 香川, 塩江温泉 冬, 讃岐オリーブ牛, クレメント高松, ロイヤルパークホテル高松, 香川 初詣 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagawa-takamatsu-tamura-shrine-hatsumode-shionoe-onsen-olivegyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」＆熱々しっぽくうどん・オリーブ牛名宿5選',
-    description: '龍神信仰息づく讃岐国一ノ宮「田村神社（たむらじんじゃ）」が約20万人の新春参拝客を迎える11〜1月の冬旅特集。',
+    title: '【冬の香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」',
+    description: '龍神信仰息づく讃岐国一ノ宮「田村神社（たむらじんじゃ）」が約20万人の新春参拝客を迎える11〜1月の冬旅特集。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kagawa-takamatsu-tamura-shrine-hatsumode-shionoe-onsen-olivegyu-stay/',
     type: 'article',
     images: [
@@ -41,7 +41,7 @@ export default function KagawaTakamatsuWinterPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」＆熱々しっぽくうどん・オリーブ牛名宿5選",
+    "headline": "【冬の香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」",
     "description": "龍神信仰息づく讃岐国一ノ宮「田村神社（たむらじんじゃ）」が約20万人の新春参拝客を迎える11〜1月の冬旅特集。国の特別名勝「栗林公園」で見事な枝ぶりを誇る冬の雪吊りと名松美、屋島から見晴らす冬の瀬戸内海の夕景、行基開湯・奈良時代から続く高松の奥座敷「塩江温泉郷」の湯浴み、冬野菜をたっぷり煮込んだ讃岐の冬名物「しっぽくうどん」と極上の「讃岐オリーブ牛」。高松市街＆塩江温泉の滞在拠点に最適な厳選ホテル・名宿5選を徹底解説します。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/14862/14862.jpg",
     "datePublished": "2026-10-25T12:00:00+09:00",
@@ -167,12 +167,12 @@ export default function KagawaTakamatsuWinterPage() {
               access: "ＪＲ高松駅より車で７分、徒歩３０分/高松空港よりＪＲ高松駅行リムジンバス瓦町下車　徒歩５分",
               special: "四国初のオールクラブフロアが叶える、ワンランク上の寛ぎ空間。",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F9486%2F9486.html",
-              story: "高松市の繁華街・瓦町駅近くに位置し、アール・デコ様式の気品と上質なプライベート感を湛えるスモールラグジュアリーホテル「ロイヤルパークホテル高松」。全館がクラシックモダンな調度品で統一され、宿泊者専用のプレミアムラウンジでは冬のティータイムやカクテルアワーを優雅に過ごせます。シモンズ社製最高級ベッドと加湿空気清浄機を完備した客室は静寂に包まれ、冬の参拝や散策の疲れを優しく解きほぐします。地元の旬食材を美しく仕立てた和洋朝食も宿泊者から絶賛を集めています。",
+              story: "高松市の繁華街・瓦町駅近くに位置し、アール・デコ様式の気品と上質なプライベート感を湛えるスモールラグジュアリーホテル「ロイヤルパークホテル高松」。全館がクラシックモダンな調度品で統一され、宿泊者専用のプレミアムラウンジでは冬のティータイムやカクテルアワーを優雅に過ごせます。シモンズ社製極上ベッドと加湿空気清浄機を完備した客室は静寂に包まれ、冬の参拝や散策の疲れを優しく解きほぐします。地元の旬食材を美しく仕立てた和洋朝食も宿泊者から絶賛を集めています。",
               roomTip: "エグゼクティブフロア客室。専用ラウンジアクセス付きで、冬の夕暮れに温かいドリンクやワインを嗜む至福の時間。",
               gourmetTip: "「ライブラリーラウンジの朝食」。讃岐コーチンの卵料理や温かい野菜スープ、焼きたてペストリーが朝を彩ります。",
               highlights: [
                 "瓦町駅徒歩すぐ・アールデコ調の上質空間とプレミアムラウンジ完備のラグジュアリーステイ" ,
-                "シモンズ最高級ベッド＆個別空調完備・静寂と気品あふれる大人の隠れ家" ,
+                "シモンズ極上ベッド＆個別空調完備・静寂と気品あふれる大人の隠れ家" ,
                 "田村神社初詣や高松市内グルメ散策のハブとして最高の利便性と居心地"
               ]
             },
@@ -283,6 +283,13 @@ export default function KagawaTakamatsuWinterPage() {
             <span>讃岐国・香川 冬の特別紀行（11月・12月・1月）</span>
           </div>
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 font-journal-serif">讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り<br className="hidden md:inline" /> 奥座敷・塩江温泉の美肌湯＆熱々しっぽくうどん・オリーブ牛名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl mb-6">
             瀬戸内海の穏やかな潮風と阿讃山脈の懐に抱かれた香川県高松市。約20万人が新春の開運を祈る讃岐国一ノ宮「田村神社」、国の特別名勝「栗林公園」で見事な枝ぶりを誇る冬の雪吊りと名松、行基開湯1300年の歴史を誇る奥座敷「塩江温泉郷」の湯煙。冬野菜をたっぷり煮込んだ讃岐の冬の味覚「しっぽくうどん」と極上の「讃岐オリーブ牛」を味わう、心温まる冬の讃岐旅へご案内します。
           </p>
@@ -301,7 +308,7 @@ export default function KagawaTakamatsuWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」＆熱々しっぽくうどん・オリーブ牛名宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-tamura-shrine-hatsumode-shionoe-onsen-olivegyu-stay/"} />
+        <ShareButtons title={"【冬の香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-tamura-shrine-hatsumode-shionoe-onsen-olivegyu-stay/"} />
       </div>
 
       {/* Summary Box */}
@@ -652,7 +659,17 @@ export default function KagawaTakamatsuWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」＆熱々しっぽくうどん・オリーブ牛名宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-tamura-shrine-hatsumode-shionoe-onsen-olivegyu-stay/"} />
+        <ShareButtons title={"【冬の香川】讃岐一ノ宮「田村神社」新春初詣と栗林公園の冬雪吊り！奥座敷「塩江温泉郷」"} url={"https://croud-travel.pages.dev/winter-kagawa-takamatsu-tamura-shrine-hatsumode-shionoe-onsen-olivegyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagawa-takamatsu-tamura-shrine-hatsumode-shionoe-onsen-olivegyu-stay" />
 </div>

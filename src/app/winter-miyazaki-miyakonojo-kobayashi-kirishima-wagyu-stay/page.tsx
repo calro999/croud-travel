@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣・日本一の肉のまち「都城産宮崎牛」＆美肌温泉宿5選',
-  description: '冬の澄み渡る大空に白銀の冠雪をいただく霧島連山の大パノラマと、天孫降臨神話が息づく11〜1月の宮崎・都城＆高原・小林エリア特集。',
+  title: '【冬の宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣',
+  description: '冬の澄み渡る大空に白銀の冠雪をいただく霧島連山の大パノラマと、天孫降臨神話が息づく11〜1月の宮崎・都城＆高原・小林エリア特集。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '都城 宮崎牛 宿, 狭野神社 初詣, 霧島東神社 パワースポット, 極楽温泉 匠の宿, 都城市 温泉 ホテル, えびの高原 冬, 霧島連山 雪景色, 11月 12月 1月 宮崎 旅行, 黒霧島 蔵元',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣・日本一の肉のまち「都城産宮崎牛」＆美肌温泉宿5選',
-    description: '冬の澄み渡る大空に白銀の冠雪をいただく霧島連山の大パノラマと、天孫降臨神話が息づく11〜1月の宮崎・都城＆高原・小林エリア特集。',
+    title: '【冬の宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣',
+    description: '冬の澄み渡る大空に白銀の冠雪をいただく霧島連山の大パノラマと、天孫降臨神話が息づく11〜1月の宮崎・都城＆高原・小林エリア特集。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay/',
     type: 'article',
     images: [
@@ -42,7 +42,7 @@ export default function MiyazakiMiyakonojoWinterPage() {
     "@graph": [
       {
         "@type": "Article",
-        "headline": "【11・12・1月宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣・日本一の肉のまち「都城産宮崎牛」＆美肌温泉宿5選",
+        "headline": "【冬の宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣",
         "description": "冬の澄み渡る大空に白銀の冠雪をいただく霧島連山の大パノラマと、天孫降臨神話が息づく11〜1月の宮崎・都城＆高原・小林エリア特集。神武天皇生誕の地・狭野神社や天逆鉾を遥拝する霧島東神社での厳かな初詣。日本一の肉のまち・都城が誇る最高峰ブランド「都城産宮崎牛」の贅沢鉄板焼きやすき焼き、本場本格芋焼酎の芳醇な味わい。そして高濃度炭酸泉やえびの高原の美肌温泉に癒やされる厳選名宿5選を徹底解説します。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/30940/30940.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,53 +87,7 @@ export default function MiyazakiMiyakonojoWinterPage() {
             "item": "https://croud-travel.pages.dev/winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay/"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "天孫降臨神話の古刹「狭野神社」と「霧島東神社」の初詣の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "宮崎県高原町に鎮座する「狭野神社（さのじんじゃ）」は、初代神武天皇（幼名：狭野尊）のご生誕の地に創建された日本屈指の由緒を誇る古刹です。樹齢400年を超える杉並木が続く直線参道は国の天然記念物に指定されており、冬の澄んだ凛とした空気の中での参拝は心が洗われます。また、高千穂峰の中腹、祓川を見下ろす高台に鎮座する「霧島東神社（きりしまひがしじんじゃ）」は、山頂の「天逆鉾（あまのさかほこ）」を社宝・飛地境内として祀る霧島六社権現の東の要です。境内からは白銀の御池（みいけ）や霧島連山が一望でき、新年の強力な開運厄除・心願成就のパワースポットとして多くの初詣客が訪れます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "都城市が「日本一の肉のまち」と呼ばれる理由と、冬の宮崎牛の魅力は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "宮崎県都城市は、市町村別の農業産出額（特に肉用牛・豚・鶏の畜産部門）で全国第1位を誇る正真正銘の「日本一の肉のまち」です。都城で肥育される「都城産宮崎牛」は、5年に一度開催される全国和牛能力共進会（和牛のオリンピック）で最高賞の内閣総理大臣賞を連続受賞した最高峰の黒毛和牛です。冬の時期は、細かく美しい霜降り（サシ）に含まれるオレイン酸の融点が低く、熱々のすき焼きやしゃぶしゃぶ、炭火焼きでいただくと、口の中でとろけるような柔らかさと芳醇な甘みが広がります。都城市内にはリーズナブルに宮崎牛を堪能できる名店や焼肉店が数多く集まっています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の都城・霧島エリアをドライブする際のスタッドレスタイヤの必要性は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "都城市街地や小林市街地などの平野部は、冬でも比較的温暖で積雪することは極めて稀です。ただし、霧島連山の高千穂峰山麓やえびの高原（標高1,000m超）、霧島東神社へ至る山道、県境を越える霧島バードラインなどの山間部道路は、12月中旬から1月にかけて積雪や激しい路面凍結が発生します。高原町やえびの高原方面の山道を通行する場合は、スタッドレスタイヤの装着またはタイヤチェーンの携行が必須となります。平野部の観光のみであれば夏タイヤでも走行可能ですが、寒波の日は天気予報と道路規制情報を必ず確認してください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "都城観光で立ち寄るべき本格芋焼酎の蔵元や観光スポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "都城市は、日本を代表する本格芋焼酎「黒霧島」を製造する霧島酒造の本拠地です。霧島酒造が運営する複合施設「焼酎の里 霧島ファクトリーガーデン」では、焼酎の製造工程見学や焼酎モルトを使ったクラフトビールの試飲、霧島裂罅水（れっかすい）の仕込み水を使ったグルメが楽しめます。また、日本の滝百選に選ばれた落差18m・幅40mの大滝「関之尾滝（せきのおのたき）」と世界最大規模の甌穴（おうけつ）群、国の重要文化財に指定されている都城島津邸の日本庭園も冬の散策に最適です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の都城・小林・高原を巡る1泊2日のおすすめ観光モデルコースは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "【1日目】宮崎空港または鹿児島空港を出発 → 都城市へ移動し「関之尾滝」の甌穴群を見学 → 市内で日本一の都城産宮崎牛ランチ → 「焼酎の里 霧島ファクトリーガーデン」で蔵元見学とお土産選び → 高原町の「狭野神社」で静謐な杉並木を参拝 → 極楽温泉または常盤荘にチェックイン → 黄金炭酸泉の湯浴みと極上宮崎牛すき焼き会席に舌鼓。【2日目】宿を出発し「霧島東神社」へ初詣・高千穂峰と御池の大パノラマを遥拝 → 御池展望台で冬の湖畔美を鑑賞 → 生駒高原または小林市内で名物チョウザメ料理や地鶏ランチ → 道の駅都城NiQLLで新鮮な宮崎牛や特産品を購入 → 帰路へ。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const hotelsList = [
@@ -152,7 +106,7 @@ export default function MiyazakiMiyakonojoWinterPage() {
               gourmetTip: "「厳選A5等級宮崎牛＆山里会席膳」。霜降りの宮崎牛サーロインステーキと、地元高原町名産の採れたて冬根菜を使った熱々小鍋仕立て。",
               highlights: [
                 "一万年の石風呂！日本屈指の高濃度黄金炭酸泉＆温冷交互浴でポカポカ",
-                "最高級A5ランク宮崎牛サーロイン陶板焼き＆清流ヤマメの山里会席",
+                "極上A5ランク宮崎牛サーロイン陶板焼き＆清流ヤマメの山里会席",
                 "高千穂峰麓の静謐な森に佇む秘湯の一軒宿・囲炉裏のある重厚建築"
               ]
             },
@@ -286,13 +240,20 @@ export default function MiyazakiMiyakonojoWinterPage() {
               <span>11月・12月・1月冬の南九州旅情特集</span>
             </div>
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6 text-white drop-shadow-md">宮崎・都城＆小林・えびの<br className="hidden sm:inline" /> 白銀の霧島連山と神話の「狭野神社・霧島東神社」初詣<br className="hidden sm:inline" /> 日本一の肉のまち「都城産宮崎牛」＆美肌温泉宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="max-w-3xl mx-auto text-sm md:text-lg text-emerald-100 leading-relaxed drop-shadow">
               冬の澄み渡る大空に映える白銀の霧島連山と、天孫降臨神話の古刹での新春初詣。全国和牛能力共進会で日本一を誇る極上「都城産宮崎牛」の芳醇な味わいと、黄金色の高濃度炭酸泉に浸かり心身を温める贅沢な冬の宮崎旅をお届けします。
             </p>
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣・日本一の肉のまち「都城産宮崎牛」＆美肌温泉宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay/"} />
+        <ShareButtons title={"【冬の宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣"} url={"https://croud-travel.pages.dev/winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay/"} />
       </div>
 
         {/* Article Summary Box */}
@@ -332,7 +293,7 @@ export default function MiyazakiMiyakonojoWinterPage() {
                 宮崎県南西部に位置する都城盆地と、その背後にそびえ立つ霧島山麓の高原町・小林市は、日本神話の天孫降臨や初代神武天皇にまつわる数々の伝承が色濃く息づく神話のふるさとです。11月から1月にかけての冬期は空気が一段と澄み渡り、霧島連山の霊峰・高千穂峰（標高1,574m）や最高峰・韓国岳（標高1,700m）が白銀の雪化粧をまとい、紺碧の冬空を背景に息を呑むような荘厳な姿を現します。
               </p>
               <p>
-                この地を訪れたら絶対に外せないのが、新年の開運と心願成就を祈る二大古刹への初詣です。高原町に鎮座する「狭野神社（さのじんじゃ）」は、初代神武天皇（幼名：狭野尊）がご生誕された地に創建されたと伝わる格式高い神社です。樹齢400年を超える雄大な杉並木がどこまでも真っ直ぐに続く参道は国の天然記念物に指定されており、足を踏み入れるだけで心が静まり返る圧倒的な神聖さに包まれます。参道の玉砂利を踏みしめながら本殿へと歩みを進めると、木漏れ日の中に立ち上る朝霧が幻想的な光の筋を描き出し、新年の厳かな誓いを立てるのにふさわしい空間が広がります。
+                この地を訪れたら見逃せないのが、新年の開運と心願成就を祈る二大古刹への初詣です。高原町に鎮座する「狭野神社（さのじんじゃ）」は、初代神武天皇（幼名：狭野尊）がご生誕された地に創建されたと伝わる格式高い神社です。樹齢400年を超える雄大な杉並木がどこまでも真っ直ぐに続く参道は国の天然記念物に指定されており、足を踏み入れるだけで心が静まり返る圧倒的な神聖さに包まれます。参道の玉砂利を踏みしめながら本殿へと歩みを進めると、木漏れ日の中に立ち上る朝霧が幻想的な光の筋を描き出し、新年の厳かな誓いを立てるのにふさわしい空間が広がります。
               </p>
               <p>
                 もう一つの聖地が、高千穂峰の中腹・祓川の高台に佇む「霧島東神社（きりしまひがしじんじゃ）」です。霧島六社権現の東の拠点として崇敬を集め、山頂に突き刺さる神話の遺産「天逆鉾（あまのさかほこ）」を社宝・飛地境内として祀っています。境内奥の展望台からは、カルデラ湖「御池（みいけ）」の深いエメラルドグリーンの湖面と霧島連山の山並みが一望でき、新年の強力なパワーを全身でチャージできます。
@@ -482,11 +443,11 @@ export default function MiyazakiMiyakonojoWinterPage() {
                 </div>
                 <div className="pl-4 border-l-2 border-emerald-200 space-y-3 text-sm text-slate-700">
                   <p><strong>10:00 宮崎空港または鹿児島空港を出発</strong> - レンタカーで都城方面へ快適なドライブ。車窓から望む霧島連山の雪景色を満喫。</p>
-                  <p><strong>11:30 都城市街地で宮崎牛ランチ</strong> - 老舗レストランでジューシーな最高級宮崎牛ステーキやハンバーグを堪能。</p>
+                  <p><strong>11:30 都城市街地で宮崎牛ランチ</strong> - 老舗レストランでジューシーな極上宮崎牛ステーキやハンバーグを堪能。</p>
                   <p><strong>13:00 関之尾滝＆世界一の甌穴群見学</strong> - 轟音とともに流れ落ちる日本の滝百選・関之尾滝と奇岩群の冬景色を散策。</p>
                   <p><strong>14:30 焼酎の里 霧島ファクトリーガーデン見学</strong> - 「黒霧島」の仕込み水や焼酎文化を学び、お土産を購入。</p>
                   <p><strong>16:00 高原町「狭野神社」参拝</strong> - 巨木が立ち並ぶ国の天然記念物杉並木を歩き、新年の開運を祈願。</p>
-                  <p><strong>17:30 宿にチェックイン</strong> - 黄金色の濃厚炭酸泉「一万年の石風呂」で温冷交互浴を満喫後、最高級宮崎牛すき焼き会席と本格芋焼酎に舌鼓。</p>
+                  <p><strong>17:30 宿にチェックイン</strong> - 黄金色の濃厚炭酸泉「一万年の石風呂」で温冷交互浴を満喫後、極上宮崎牛すき焼き会席と本格芋焼酎に舌鼓。</p>
                 </div>
               </div>
 
@@ -594,7 +555,17 @@ export default function MiyazakiMiyakonojoWinterPage() {
         </main>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣・日本一の肉のまち「都城産宮崎牛」＆美肌温泉宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay/"} />
+        <ShareButtons title={"【冬の宮崎】都城＆小林・えびの！白銀の霧島連山ジオパークと神話の「狭野神社・霧島東神社」初詣"} url={"https://croud-travel.pages.dev/winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-miyazaki-miyakonojo-kobayashi-kirishima-wagyu-stay" />
 </div>

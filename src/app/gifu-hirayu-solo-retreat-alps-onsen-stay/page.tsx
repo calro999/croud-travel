@@ -6,11 +6,11 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/gifu-hirayu-solo-retreat-alps-onsen-stay/" },
-  title: "奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ",
+  title: "奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き",
   description: '北アルプスの麓に湧く奥飛騨最古の名湯・平湯温泉！岐阜料理師範の主人が手掛ける飛騨牛会席と無料貸切露天風呂が口コミ★4.7超の「お宿 栄太郎」、庭園露天風呂と自家源泉掛け流しが自慢の「湯の平館」、築150年の飛騨民家を移築した囲炉裏情緒の「おやど 甚九郎」を楽天API最新データに基づき徹底比較。',
   keywords: '平湯温泉 一人旅 宿,平湯温泉 ホテル 一人,お宿栄太郎 平湯,湯の平館 平湯温泉,おやど甚九郎,奥飛騨 ひとり旅 おこもり',
   openGraph: {
-    title: "奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ",
+    title: "奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き",
     description: '北アルプスの麓に湧く奥飛騨最古の名湯・平湯温泉！岐阜料理師範の主人が手掛ける飛騨牛会席と無料貸切露天風呂が口コミ★4.7超の「お宿 栄太郎」、庭園露天風呂と自家源泉掛け流しが自慢の「湯の平館」、築150年の飛騨民家を移築した囲炉裏情緒の「おやど 甚九郎」を楽天API最新データに基づき徹底比較。',
     url: 'https://croud-travel.pages.dev/gifu-hirayu-solo-retreat-alps-onsen-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
@@ -23,7 +23,7 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿',
+    headline: '奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き！乗鞍・上高地玄関口の厳選3宿',
     description: '北アルプスの麓に湧く奥飛騨最古の名湯・平湯温泉！岐阜料理師範の主人が手掛ける飛騨牛会席と無料貸切露天風呂が口コミ★4.7超の「お宿 栄太郎」、庭園露天風呂と自家源泉掛け流しが自慢の「湯の平館」、築150年の飛騨民家を移築した囲炉裏情緒の「おやど 甚九郎」を楽天API最新データに基づき徹底比較。',
     author: {
       '@type': 'Organization',
@@ -65,7 +65,7 @@ export default function ArticlePage() {
       <main className="max-w-4xl mx-auto px-4 py-8 sm:py-12">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿エリアでは、「無料露天付貸切風呂と岐阜料理師範の宿　お宿　栄太郎」（楽天評価★4.74・クチコミ300件、所在地：岐阜県高山市奥飛騨温泉郷平湯温泉）をはじめとする宿を拠点にし、最寄り駅（高山）やアクセス条件（ＪＲ高山線高山駅又はＪＲ中央線松本駅よりバス／東海北陸道清見ＩＣ、長野自動車道松本ＩＣよりＲ158経由で平湯温泉）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「築１５０年の飛騨民家　おやど　甚九郎」は1名あたり¥12,870〜）や駐車場条件（有り　１５台　無料　先着順）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き！乗鞍・上高地玄関口の厳選3宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -77,6 +77,13 @@ export default function ArticlePage() {
             岐阜・平湯温泉ひとり旅＆奥飛騨北アルプスおこもり特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">「奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり」毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-500 mb-6">更新日：2026年11月 ｜ 監修：旅宿クラウド編集部
           </p>
           
@@ -93,7 +100,7 @@ export default function ArticlePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ"} url={"https://croud-travel.pages.dev/gifu-hirayu-solo-retreat-alps-onsen-stay/"} />
+        <ShareButtons title={"奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き"} url={"https://croud-travel.pages.dev/gifu-hirayu-solo-retreat-alps-onsen-stay/"} />
       </div>
 
         {/* 目次 */}
@@ -344,7 +351,7 @@ export default function ArticlePage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き！乗鞍・上高地玄関口の厳選3宿では、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -365,9 +372,9 @@ export default function ArticlePage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き！乗鞍・上高地玄関口の厳選3宿：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ！乗鞍・上高地玄関口の厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き！乗鞍・上高地玄関口の厳選3宿」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -489,7 +496,7 @@ export default function ArticlePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き・新穂高ロープウェイ"} url={"https://croud-travel.pages.dev/gifu-hirayu-solo-retreat-alps-onsen-stay/"} />
+        <ShareButtons title={"奥飛騨・平湯温泉ひとり旅・北アルプス秘湯おこもり：毎分1万リットル湧出・飛騨牛炭火焼き"} url={"https://croud-travel.pages.dev/gifu-hirayu-solo-retreat-alps-onsen-stay/"} />
       </div>
       <HubRelatedPosts currentSlug="gifu-hirayu-solo-retreat-alps-onsen-stay" />
 </div>

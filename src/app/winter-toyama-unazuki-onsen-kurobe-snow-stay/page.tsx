@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ＆紅ズワイガニの宿5選',
+  title: '【冬の宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ',
   description: '北アルプス最深部を穿つ黒部川の清流と断崖絶壁に抱かれた名湯・宇奈月温泉。11月中旬の晩秋から12月の初雪へと移ろう初冬、日本一の透明度を誇る弱アルカリ性美肌泉と、富山湾の冬の王者「寒ブリ」＆獲れたて紅ズワイガニ会席を堪能する名宿ガイド。',
   keywords: '宇奈月温泉 宿泊 11月 12月, 宇奈月温泉 寒ブリ 紅ズワイガニ, 黒部峡谷 雪景色 露天風呂, 黒部 宇奈月温泉 やまのは, 宇奈月温泉 延楽, 延対寺荘, サン柳亭, 富山 冬 温泉',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay/",
   },
   openGraph: {
-    title: '【11・12月宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ＆紅ズワイガニの宿5選',
+    title: '【冬の宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ',
     description: '北アルプス最深部を穿つ黒部川の清流と断崖絶壁に抱かれた名湯・宇奈月温泉。11月中旬の晩秋から12月の初雪へと移ろう初冬、日本一の透明度を誇る弱アルカリ性美肌泉と、富山湾の冬の王者「寒ブリ」＆獲れたて紅ズワイガニ会席を堪能する名宿ガイド。',
     url: 'https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay/',
     siteName: '日本全国・旅宿クラウド',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/9591/9591.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ＆紅ズワイガニの宿5選",
+        alt: "【冬の宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ",
       }
     ],
   },
@@ -65,7 +65,7 @@ export default function UnazukiWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay#article",
-        "headline": "【11・12月宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ＆紅ズワイガニの宿5選",
+        "headline": "【冬の宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ",
         "description": "北アルプス最深部を穿つ黒部川の清流と断崖絶壁に抱かれた名湯・宇奈月温泉。11月中旬の晩秋から12月の初雪へと移ろう初冬、日本一の透明度を誇る弱アルカリ性美肌泉と、富山湾の冬の王者「寒ブリ」＆獲れたて紅ズワイガニ会席を堪能する名宿ガイド。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/9591/9591.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -87,46 +87,8 @@ export default function UnazukiWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "宇奈月温泉の11月・12月の雪景色や寒さは？スタッドレスタイヤは必要？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "宇奈月温泉は標高約200mに位置し、北アルプスの麓に広がる山間部にあります。11月上旬から中旬は紅葉の終盤で晩秋の肌寒さですが、11月下旬になると山頂付近から雪が降り始め、12月に入ると温泉街でも本格的な降雪・積雪が見られます。12月中旬以降は雪見露天風呂の最盛期を迎えます。11月下旬以降にお車で訪れる場合は、北陸道および一般道ともに凍結や積雪の恐れがあるため、必ずスタッドレスタイヤを装着してお越しください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "黒部峡谷トロッコ電車は11月・12月も乗車できますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "黒部峡谷鉄道（トロッコ電車）の通常営業期間は、例年4月中旬から11月30日までとなっています。そのため11月いっぱいはトロッコ電車に乗って初冬の黒部峡谷のダイナミックな景観を楽しむことができます（11月は窓付きの密閉型客車が暖かくて快適です）。12月以降は冬季運休期間に入りますが、宇奈月温泉街の展望台や温泉旅館の露天風呂から、静寂に包まれた峡谷の雄大な雪景色を鑑賞することができます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "富山湾の『寒ブリ』と『紅ズワイガニ』の旬の時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "富山湾の紅ズワイガニは9月に漁が解禁され、水温が下がる11月から12月にかけて甘みと身の締まりが最高潮に達します。また、富山湾の冬の王者として名高い『寒ブリ（ひみ寒ぶり等）』は、初冬の日本海が荒れる『ブリ起こし』の雷鳴とともに南下し始め、11月中旬から翌年1月頃が最も脂の乗った極上の旬となります。宇奈月温泉の各旅館では、11・12月に寒ブリの刺身やしゃぶしゃぶ、カニ会席を堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "東京や関西から宇奈月温泉へのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "北陸新幹線の開通によりアクセスが飛躍的に向上しました。東京駅からは北陸新幹線「はくたか」で「黒部宇奈月温泉駅」まで約2時間15分〜2時間30分。駅直結の富山地方鉄道「新黒部駅」から本線に乗り換え、約25分で「宇奈月温泉駅」に到着します。関西方面からは特急サンダーバードで敦賀駅へ、北陸新幹線に乗り換えて黒部宇奈月温泉駅へ約3時間半です。宇奈月温泉駅からはほとんどの旅館へ徒歩3〜5分圏内と非常に便利です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay#hotels",
         "itemListElement": [
@@ -288,6 +250,13 @@ export default function UnazukiWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月宇奈月温泉の初冬黒部峡谷美と名湯】<br className="hidden sm:inline" />
             雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ＆紅ズワイガニの宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             北アルプス黒部川の清流が削り出した日本屈指の深山幽谷。日本一の透明度を誇る名湯・宇奈月温泉。11月中旬の晩秋から12月の白銀雪化粧へと移ろう峡谷美を望む露天風呂と、富山湾が誇る冬の二大王者「寒ブリ」＆「紅ズワイガニ」に心奪われる至福の湯旅。
           </p>
@@ -298,7 +267,7 @@ export default function UnazukiWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ＆紅ズワイガニの宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay/"} />
+        <ShareButtons title={"【冬の宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ"} url={"https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay/"} />
       </div>
 
       {/* Main Container */}
@@ -699,7 +668,17 @@ export default function UnazukiWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ＆紅ズワイガニの宿5選"} url={"https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay/"} />
+        <ShareButtons title={"【冬の宇奈月温泉の初冬黒部峡谷美と名湯】雪化粧の峡谷露天と日本一の透明度・富山湾寒ブリ"} url={"https://croud-travel.pages.dev/winter-toyama-unazuki-onsen-kurobe-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-toyama-unazuki-onsen-kurobe-snow-stay" />
 </div>

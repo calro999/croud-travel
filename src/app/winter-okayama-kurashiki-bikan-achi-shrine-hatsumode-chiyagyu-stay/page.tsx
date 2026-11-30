@@ -7,15 +7,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣・名物下津井タコ料理＆幻の千屋牛ステーキ厳選名宿5選',
-  description: '江戸情緒を色濃く残す白壁の蔵屋敷となまこ壁の町並み！11〜1月は柳並木の倉敷川沿いがしっとりとした静寂に包まれ。',
+  title: '【冬の岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣',
+  description: '江戸情緒を色濃く残す白壁の蔵屋敷となまこ壁の町並み！11〜1月は柳並木の倉敷川沿いがしっとりとした静寂に包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '倉敷美観地区 冬, 倉敷美観地区 ライトアップ, 阿智神社 初詣, 下津井タコ, 千屋牛 ステーキ, 倉敷アイビースクエア, ドーミーイン倉敷, ロイヤルパークホテル倉敷, 岡山ばら寿司, 倉敷 冬 旅行',
   alternates: {
     canonical: 'https://croud-travel.pages.dev/winter-okayama-kurashiki-bikan-achi-shrine-hatsumode-chiyagyu-stay/'
   },
   openGraph: {
-    title: '【11・12・1月岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣・名物下津井タコ料理＆幻の千屋牛ステーキ厳選名宿5選',
-    description: '江戸情緒を色濃く残す白壁の蔵屋敷となまこ壁の町並み！11〜1月は柳並木の倉敷川沿いがしっとりとした静寂に包まれ。',
+    title: '【冬の岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣',
+    description: '江戸情緒を色濃く残す白壁の蔵屋敷となまこ壁の町並み！11〜1月は柳並木の倉敷川沿いがしっとりとした静寂に包まれ。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-okayama-kurashiki-bikan-achi-shrine-hatsumode-chiyagyu-stay/',
     siteName: '旅宿クラウド',
     type: 'article',
@@ -39,7 +39,7 @@ export default function OkayamaKurashikiWinterFeaturePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣・名物下津井タコ料理＆幻の千屋牛ステーキ厳選名宿5選",
+    "headline": "【冬の岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣",
     "description": "江戸情緒を色濃く残す白壁の蔵屋敷となまこ壁の町並み！11〜1月は柳並木の倉敷川沿いがしっとりとした静寂に包まれ、冬の夕暮れ時には風情ある町家ライトアップが幻想的な陰影を描き出します。美観地区を見守る鶴形山山頂の「阿智神社」では宗像三女神への美と健康・新春初詣と能舞台の清浄な気配。瀬戸内海の激流で育った冬旬「下津井タコ」のしゃぶしゃぶや旨味濃厚な日本最古の蔓牛「千屋牛」会席を堪能し、倉敷アイビースクエアや倉敷美観地区至近の洗練名宿5選を徹底特集。",
     "image": "https://img.travel.rakuten.co.jp/share/HOTEL/8957/8957.jpg",
     "datePublished": "2026-10-25T06:00:00+09:00",
@@ -87,53 +87,7 @@ export default function OkayamaKurashikiWinterFeaturePage() {
     ]
   };
 
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "冬の「倉敷美観地区」の魅力と、夜間景観照明（ライトアップ）の点灯時間は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "倉敷美観地区は、江戸幕府の天領（直轄地）として栄えた物資集散の港町で、白壁土蔵やなまこ壁、格子戸の町家が美しく保存された重要伝統的建造物群保存地区です。冬（11〜1月）は観光客の喧騒が落ち着き、倉敷川沿いの柳並木が冬枯れて白壁の凛とした陰影が際立ちます。日没から21時（冬期）まで点灯される「倉敷美観地区 夜間景観照明」は、世界的照明デザイナー・石井幹子氏がプロデュース。温かみのある光がなまこ壁や今橋、倉敷館を照らし出し、川面に反射する光の揺らぎが息を呑む幻想的な美しさを創り出します。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "鶴形山山頂に鎮座する「阿智神社」の新春初詣の見どころと御利益は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "阿智神社（あちじんじゃ）は、倉敷美観地区の北側に聳える鶴形山山頂に鎮座する倉敷の総鎮守です。創祀は千数百年前と伝わり、御祭神は宗像三女神（多紀理毘売命・多岐都比売命・市寸島比売命）。古くより海上交通の守護神、そして現代では美容・健康・交通安全・厄除開運のパワースポットとして厚く信仰されています。新春の境内には清々しい空気が満ち、見事な総檜造りの能舞台や、境内から見渡す倉敷の白壁瓦屋根のパノラマビューが絶景です。また、境内に自生する樹齢約500年の県天然記念物「阿知の藤」も名高い巨樹です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "冬の瀬戸内名物「下津井タコ」の美味しさの秘密とおすすめ料理は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "倉敷市南端、鷲羽山を望む下津井（しもつい）港は、全国屈指の真蛸の水揚げを誇る港町です。瀬戸内海の激流で知られる下津井瀬戸で育つタコは、潮流に逆らって踏ん張るため足が太く短く、筋肉質で強烈な弾力と甘みを持ちます。特に11月から1月にかけての冬タコは、身が引き締まり最も味が濃厚になる旬の時期。薄切りにしたタコを出汁にさっとくぐらせる「タコしゃぶ」は、プリッとした歯ごたえと甘みが口いっぱいに弾けます。また、香ばしい「タコ飯」や「タコの天ぷら」も冬の倉敷グルメの定番です。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "日本最古の蔓牛の血統を引く幻の和牛「千屋牛」とは？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "千屋牛（ちやぎゅう）は、岡山県新見市千屋地区で育まれる黒毛和種で、日本のブランド和牛のルーツとされる「竹の谷蔓（たけのたにつる）」の血統を直系で受け継ぐ日本最古の蔓牛です。飼育頭数が少なく全国に出荷されることが稀なため「幻の和牛」と称されます。赤身と霜降りのバランスが極めて優れており、融点が低く甘みのある脂と、肉本来の芳醇な旨味が特徴。冬の美観地区の割烹やレストランで味わう千屋牛の鉄板ステーキやすき焼きは、一度食べたら忘れられない極上の味覚体験となります。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "倉敷美観地区の歴史的建築を活かしたヘリテージホテル「倉敷アイビースクエア」の魅力は？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "倉敷アイビースクエアは、明治22年（1889年）に建設された旧倉敷紡績本社工場を保存・改修して誕生した複合観光施設です。赤煉瓦の外壁、鋸屋根の工場建築、水路が巡る中庭など、明治の日本の近代化を象徴する意匠が随所に残され、国の「近代化産業遺産」に認定されています。冬はツタの葉が落ちて煉瓦本来の温かみある赤色が際立ち、冬晴れの青空とのコントラストが見事です。敷地内には大浴場や歴史資料館、倉敷民藝館、大原美術館も隣接し、美観地区の文化の深さを滞在を通じて体感できます。"
-        }
-      }
-    ]
-  };
-
+  
   const hotels = [
             {
               id: 1,
@@ -265,11 +219,6 @@ export default function OkayamaKurashikiWinterFeaturePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
       <article className="min-h-screen bg-stone-50 text-stone-800 antialiased selection:bg-indigo-600 selection:text-white">
         {/* Breadcrumb Bar */}
         <nav aria-label="パンくずリスト" className="bg-white border-b border-stone-200 text-xs text-stone-500 py-3 px-4 sm:px-8">
@@ -291,6 +240,13 @@ export default function OkayamaKurashikiWinterFeaturePage() {
               11月・12月・1月冬の晴れの国・倉敷探訪スペシャル
             </div>
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">「岡山・倉敷美観地区」<br className="hidden sm:inline" /> 白壁となまこ壁が雪景色に映える冬情景と町家ライトアップ！<br /> 倉敷総鎮守「阿智神社」新春初詣・極上下津井タコ＆千屋牛名宿</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
               江戸幕府の天領として栄えた白壁土蔵となまこ壁の蔵屋敷。11〜1月の冬シーズンは倉敷川沿いがしっとりとした静寂に包まれ、夜間景観照明が白壁を幻想的に照らし出します。鶴形山山頂に鎮座する倉敷総鎮守「阿智神社」で宗像三女神へ捧げる新春初詣。激流で鍛え抜かれた冬旬「下津井タコ」のしゃぶしゃぶと、幻の黒毛和牛「千屋牛」の極上ステーキ。赤煉瓦ヘリテージ「倉敷アイビースクエア」や美観地区至近の洗練名宿を巡る贅沢な冬旅をご案内します。
             </p>
@@ -308,7 +264,7 @@ export default function OkayamaKurashikiWinterFeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣・名物下津井タコ料理＆幻の千屋牛ステーキ厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-kurashiki-bikan-achi-shrine-hatsumode-chiyagyu-stay/"} />
+        <ShareButtons title={"【冬の岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣"} url={"https://croud-travel.pages.dev/winter-okayama-kurashiki-bikan-achi-shrine-hatsumode-chiyagyu-stay/"} />
       </div>
 
         {/* Main Content Area */}
@@ -328,7 +284,7 @@ export default function OkayamaKurashikiWinterFeaturePage() {
                 春や秋の観光シーズンは多くの人々で賑わいますが、11月から1月にかけての冬は、観光客の足が落ち着き、本来の天領の静寂と歴史情緒が色濃く蘇ります。葉を落とした柳並木のシルエットが白壁に映り、時折舞い散る粉雪が本瓦の屋根をうっすらと白く染める光景は、水墨画のような幽玄の美しさをたたえています。倉敷川のほとりに佇むギリシャ神殿風の堂々たる洋風建築「大原美術館」は、昭和5年（1930年）に倉敷の実業家・大原孫三郎が画家の親友・児島虎次郎の遺志を継いで創設した日本最初の私立西洋美術館。エル・グレコの『受胎告知』やクロード・モネの『睡蓮』など世界的名画が展示され、冬の静けさの中で美術鑑賞に没頭する贅沢な時間を過ごせます。
               </p>
               <p>
-                冬の倉敷散策で絶対に見逃せないのが、日没とともに始まる「夜間景観照明」。世界的照明デザイナー・石井幹子氏の手によって設計された照明は、単に明るく照らすのではなく、蔵屋敷の白壁となまこ壁の陰影を優しく際立たせます。今橋の袂から倉敷館を眺めると、柔らかな光が冷たい川面にゆらゆらと反射し、まるで江戸の昔へとタイムスリップしたかのような幻想的な散歩道が続きます。
+                冬の倉敷散策でぜひ見逃せないのが、日没とともに始まる「夜間景観照明」。世界的照明デザイナー・石井幹子氏の手によって設計された照明は、単に明るく照らすのではなく、蔵屋敷の白壁となまこ壁の陰影を優しく際立たせます。今橋の袂から倉敷館を眺めると、柔らかな光が冷たい川面にゆらゆらと反射し、まるで江戸の昔へとタイムスリップしたかのような幻想的な散歩道が続きます。
               </p>
             </div>
           </section>
@@ -580,7 +536,7 @@ export default function OkayamaKurashikiWinterFeaturePage() {
 
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣・名物下津井タコ料理＆幻の千屋牛ステーキ厳選名宿5選"} url={"https://croud-travel.pages.dev/winter-okayama-kurashiki-bikan-achi-shrine-hatsumode-chiyagyu-stay/"} />
+        <ShareButtons title={"【冬の岡山】白壁となまこ壁が雪景色に映える「倉敷美観地区」冬情景！倉敷総鎮守「阿智神社」新春初詣"} url={"https://croud-travel.pages.dev/winter-okayama-kurashiki-bikan-achi-shrine-hatsumode-chiyagyu-stay/"} />
       </div>
       </main>
       </article>

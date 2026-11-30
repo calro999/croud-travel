@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選',
-  description: '「西の富士、東の筑波」と称される関東の名峰・筑波山。冬は空気が冴え渡り、山頂や中腹から東京スカイツリーや富士山。',
+  title: '【冬の筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選',
+  description: '「西の富士、東の筑波」と称される関東の名峰・筑波山。冬は空気が冴え渡り、山頂や中腹から東京スカイツリーや富士山。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '筑波山 ホテル, 筑波山温泉 旅館, 筑波山神社 初詣, 筑波山 夜景, 筑波山江戸屋, 筑波山京成ホテル, 常陸牛, つくばうどん, 11月 12月 1月 筑波山 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay/"
   },
   openGraph: {
-    title: '【11・12・1月筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選',
-    description: '「西の富士、東の筑波」と称される関東の名峰・筑波山。冬は空気が冴え渡り、山頂や中腹から東京スカイツリーや富士山。',
+    title: '【冬の筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選',
+    description: '「西の富士、東の筑波」と称される関東の名峰・筑波山。冬は空気が冴え渡り、山頂や中腹から東京スカイツリーや富士山。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay/',
     type: 'article'
   }
@@ -165,14 +165,14 @@ export default function IbarakiTsukubasanWinterFeaturePage() {
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "【11・12・1月筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選",
+            "name": "【冬の筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選",
             "item": 'https://croud-travel.pages.dev/winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay/'
           }
         ]
       },
       {
         "@type": "Article",
-        "headline": "【11・12・1月筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選",
+        "headline": "【冬の筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選",
         "description": "「西の富士、東の筑波」と称される関東の名峰・筑波山。冬は空気が冴え渡り、山頂や中腹から東京スカイツリーや富士山、関東平野一面の煌めく夜景が一望できる最高の季節。三千年の歴史を誇る筑波山神社での新春開運初詣、肌を滑らかにするアルカリ性単純温泉「筑波山温泉」、茨城が誇る最高峰黒毛和牛「常陸牛」やすき焼き、奥久慈軍鶏鍋に舌鼓。楽天APIから最新取得した信頼の名宿5選を徹底特集します。",
         "author": {
           "@type": "Organization",
@@ -188,53 +188,7 @@ export default function IbarakiTsukubasanWinterFeaturePage() {
         },
         "datePublished": "2026-11-01",
         "dateModified": "2026-11-15"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "冬（11月〜1月）の筑波山で夜景や富士山を最も美しく鑑賞できる時間帯やスポットは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "筑波山は関東平野に独立してそびえるため、遮るものがなく360度の展望が広がります。特に冬期（例年10月〜2月頃の週末や年末年始）には「筑波山ロープウェイスターダストクルージング」が夜間運行され、山頂（女体山駅展望台）から見下ろす東京タワー、東京スカイツリー、東京湾の光の絨毯は日本夜景遺産にも認定された圧巻の美しさです。富士山を眺めるなら空気が澄み渡る午前中（朝8時〜10時頃）や、夕暮れ時に富士山のシルエットが茜色のグラデーションに浮かび上がるマジックアワーが最もおすすめです。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "三千年の歴史を持つ筑波山神社の新春初詣（1月）の見どころと参拝ルートは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "筑波山神社は男体山（標高871m）の「筑波男大神（伊弉諾尊・いざなぎのみこと）」と女体山（標高877m）の「筑波女大神（伊弉冊尊・いざなみのみこと）」を祀る全国屈指の霊峰神社で、夫婦和合・縁結び・家内安全・開運厄除けの神として信仰を集めています。拝殿で新春の祈祷を受けた後、ケーブルカー（宮脇駅から山頂駅まで約8分）を利用すれば、登山装備がなくても気軽に男体山・女体山山頂の本殿を参拝できます。三が日は参道や市営駐車場が大変混雑するため、朝8時前の早朝到着か、つくば駅からの直行シャトルバス利用が推奨されます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "筑波山温泉の泉質・効能と、冬の入浴での特徴は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "筑波山温泉は主に「アルカリ性単純温泉（低張性・アルカリ性・温泉）」で、pH値が9.0〜10.1と非常に高いのが大きな特徴です。アルカリ性の温泉は肌の古い角質を優しく落とし、湯上がりの肌をつるつる・すべすべにする「美肌の湯」として親しまれています。刺激が少ないため長湯しても湯あたりしにくく、冷え性、神経痛、筋肉痛、疲労回復に優れた効能があります。冬の冷え込みの中で露天風呂に浸かり、眼下に広がる広大な関東平野を眺める開放感は格別です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の筑波山旅行での防寒対策・登山道や道路の凍結注意点は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "筑波山麓の門前町は標高約200〜300mですが、山頂付近は標高約870mあり、平地と比べて気温が約5〜6℃低くなります。特に12月〜1月の山頂や夜間展望台は氷点下まで下がり、強い北風（筑波颪・つくばおろし）が吹くため、体感温度はさらに低くなります。ダウンコート、ニット帽、厚手の手袋、ネックウォーマーなどの厳重な防寒着が必要です。山頂付近の遊歩道は霜柱や残雪で凍結することがあるため、滑りにくいトレッキングシューズやスニーカーが必須です。マイカーの場合はスタッドレスタイヤの装着をおすすめします。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の筑波山・つくばエリアで味わうべきおすすめの郷土料理や名物グルメは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "茨城が全国に誇る極上銘柄牛「常陸牛（ひたちぎゅう）」のステーキやすき焼きは冬の贅沢の筆頭です。また、筑波山名物の「つくばうどん」は、筑波茜鶏の「つ」、黒根菜の「く」、名物福来みかん（ふくれみかん）七味入りのつくねの「ば」を合わせた具沢山なご当地うどんで、冬の参拝後に身体を芯から温めてくれます。さらに、奥久慈軍鶏の鍋料理、冬大根や里芋をたっぷり使った「けんちんそば」、筑波山の清流で醸された地酒「男女川（みなのがわ）」や「白菊」も外せない逸品です。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
 
@@ -253,6 +207,13 @@ export default function IbarakiTsukubasanWinterFeaturePage() {
             11月・12月・1月冬の特選旅｜茨城・筑波山＆つくば
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white mb-6">冬の筑波山神社新春初詣＆スターダスト夜景！<br className="hidden sm:inline" /> 名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-base sm:text-lg text-slate-200/90 leading-relaxed max-w-4xl mb-8">
             都心からつくばエクスプレスで最短45分。「西の富士、東の筑波」と称えられる霊峰・筑波山は、冬になると大気の透明度が極限まで高まり、関東平野一面を見渡す大パノラマと煌めくスターダスト夜景が広がります。三千年の由緒を誇る筑波山神社での新春開運初詣、肌を滑らかに包むアルカリ性単純温泉「美肌の湯」、茨城が誇る極上黒毛和牛「常陸牛」と名物つくばうどん。心洗われる絶景と温もりの冬旅へご案内します。
           </p>
@@ -264,7 +225,7 @@ export default function IbarakiTsukubasanWinterFeaturePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay/"} />
+        <ShareButtons title={"【冬の筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -591,7 +552,17 @@ export default function IbarakiTsukubasanWinterFeaturePage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay/"} />
+        <ShareButtons title={"【冬の筑波山】冬の筑波山神社新春初詣＆スターダスト夜景！名湯筑波山温泉と極上常陸牛に寛ぐ厳選宿5選"} url={"https://croud-travel.pages.dev/winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-ibaraki-tsukubasan-shrine-hatsumode-yakei-onsen-hitachigyu-stay" />
 </div>

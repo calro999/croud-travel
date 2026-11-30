@@ -7,12 +7,12 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/solo-luxury-club-lounge-reward-stay/" },
-  title: '一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル 厳選3選',
-  description: '日頃頑張る自分へ、最高の非日常と休息をプレゼントする「大人のご褒美ソロホテルステイ」。東京ベイエリアを望むアートな「メズム東京」、地上180mの天空に浮かぶ「ザ・プリンスギャラリー 東京紀尾井町」、広大な日本庭園と複数のクラブラウンジが楽しめる「グランドプリンスホテル新高輪」を徹底特集。フードプレゼンテーションとカクテルタイムを満喫する週末ステイケーション。',
+  title: '一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル',
+  description: '日頃頑張る自分へ、最高の非日常と休息をプレゼントする「大人のご褒美ソロホテルステイ」。東京ベイエリアを望むアートな「メズム東京」、地上180mの天空に浮かぶ「ザ・プリンスギャラリー 東京紀尾井町」、広大な日本庭園と複数のクラブラウンジが楽しめる「グランドプリンスホテル新高輪」を徹底特集。フードプレゼンテーショ…',
   keywords: '一人 ホテルステイ ご褒美,クラブラウンジ 一人旅,メズム東京 クラブラウンジ,プリンスギャラリー東京紀尾井町 一人,週末ステイケーション 東京 ラウンジ',
   openGraph: {
-    title: '一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル 厳選3選',
-    description: '日頃頑張る自分へ、最高の非日常と休息をプレゼントする「大人のご褒美ソロホテルステイ」。東京ベイエリアを望むアートな「メズム東京」、地上180mの天空に浮かぶ「ザ・プリンスギャラリー 東京紀尾井町」、広大な日本庭園と複数のクラブラウンジが楽しめる「グランドプリンスホテル新高輪」を徹底特集。フードプレゼンテーションとカクテルタイムを満喫する週末ステイケーション。',
+    title: '一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル',
+    description: '日頃頑張る自分へ、最高の非日常と休息をプレゼントする「大人のご褒美ソロホテルステイ」。東京ベイエリアを望むアートな「メズム東京」、地上180mの天空に浮かぶ「ザ・プリンスギャラリー 東京紀尾井町」、広大な日本庭園と複数のクラブラウンジが楽しめる「グランドプリンスホテル新高輪」を徹底特集。フードプレゼンテーショ…',
     url: 'https://croud-travel.pages.dev/solo-luxury-club-lounge-reward-stay/',
     siteName: 'トラベルガイド - 旅宿クラウド',
     locale: 'ja_JP',
@@ -24,8 +24,8 @@ export default function ArticlePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: '一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル 厳選3選',
-    description: '日頃頑張る自分へ、最高の非日常と休息をプレゼントする「大人のご褒美ソロホテルステイ」。東京ベイエリアを望むアートな「メズム東京」、地上180mの天空に浮かぶ「ザ・プリンスギャラリー 東京紀尾井町」、広大な日本庭園と複数のクラブラウンジが楽しめる「グランドプリンスホテル新高輪」を徹底特集。フードプレゼンテーションとカクテルタイムを満喫する週末ステイケーション。',
+    headline: '一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル',
+    description: '日頃頑張る自分へ、最高の非日常と休息をプレゼントする「大人のご褒美ソロホテルステイ」。東京ベイエリアを望むアートな「メズム東京」、地上180mの天空に浮かぶ「ザ・プリンスギャラリー 東京紀尾井町」、広大な日本庭園と複数のクラブラウンジが楽しめる「グランドプリンスホテル新高輪」を徹底特集。フードプレゼンテーショ…',
     author: {
       '@type': 'Organization',
       name: '旅宿クラウド ひとり旅・ホテル調査班',
@@ -49,7 +49,7 @@ export default function ArticlePage() {
     <main className="min-h-screen bg-stone-50 text-stone-800 antialiased font-sans pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「メズム東京、オートグラフ コレクション」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「メズム東京、オートグラフ コレクション」へは、JR山手線・京浜東北線/東京モノレール 浜松町駅から徒歩6分。最寄りの浜松町駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「メズム東京、オートグラフ コレクション」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「メズム東京、オートグラフ コレクション」は『マリオットブランドで「唯一無二」を体現するオートグラフ コレクション。全室デジタルピアノ設』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「メズム東京、オートグラフ コレクション」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「メズム東京、オートグラフ コレクション」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「メズム東京、オートグラフ コレクション」へは、JR山手線・京浜東北線/東京モノレール 浜松町駅から徒歩6分。最寄りの浜松町駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「メズム東京、オートグラフ コレクション」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「メズム東京、オートグラフ コレクション」は『マリオットブランドで「唯一無二」を体現するオートグラフ コレクション。全室デジタルピアノ設置も話題◎。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「メズム東京、オートグラフ コレクション」では季節ごとに異なる宿泊プランや料理プランが用意されています。ご旅行の人数や滞在スタイルに合わせて最適なプランをお選びいただけます。"}}]}) }}
       />
       <script
         type="application/ld+json"
@@ -76,12 +76,19 @@ export default function ArticlePage() {
           <span>自分へのご褒美・クラブラウンジ特集</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold font-serif text-stone-900 tracking-tight leading-snug">「一人ホテルステイ・ご褒美宿泊」クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル 厳選3選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
         <p className="text-stone-600 text-sm sm:text-base leading-relaxed pt-2">
           日頃頑張る自分へ、最高の非日常と休息をプレゼントする「大人のご褒美ソロホテルステイ」。東京ベイエリアを望むアートな「メズム東京」、地上180mの天空に浮かぶ「ザ・プリンスギャラリー 東京紀尾井町」、広大な日本庭園と複数のクラブラウンジが楽しめる「グランドプリンスホテル新高輪」を徹底特集。フードプレゼンテーションとカクテルタイムを満喫する週末ステイケーション。
         </p>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル 厳選3選"} url={"https://croud-travel.pages.dev/solo-luxury-club-lounge-reward-stay/"} />
+        <ShareButtons title={"一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル"} url={"https://croud-travel.pages.dev/solo-luxury-club-lounge-reward-stay/"} />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-12">
@@ -348,7 +355,7 @@ export default function ArticlePage() {
             <div className="bg-stone-800/80 p-4 rounded-2xl border border-stone-700/60 space-y-2">
               <h3 className="text-sm font-bold text-amber-300">21:00〜翌朝: 客室の深めのバスタブ＆極上ベッドで熟睡</h3>
               <p className="text-xs text-stone-300 leading-relaxed">
-                バスソルトを入れてゆったり入浴した後は、最高級マットレスに包まれて誰にも邪魔されない深い眠りへ。翌朝はラウンジの贅沢モーニングが待っています。
+                バスソルトを入れてゆったり入浴した後は、極上マットレスに包まれて誰にも邪魔されない深い眠りへ。翌朝はラウンジの贅沢モーニングが待っています。
               </p>
             </div>
             
@@ -357,7 +364,7 @@ export default function ArticlePage() {
 
         {/* よくある質問 FAQ */}
 
-        {/* 関連リンク・ナビゲーション */}
+        ,{/* 関連リンク・ナビゲーション */}
         <div className="text-center pt-8 border-t border-stone-200">
           <Link
             href="/"
@@ -438,7 +445,7 @@ export default function ArticlePage() {
 
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル 厳選3選"} url={"https://croud-travel.pages.dev/solo-luxury-club-lounge-reward-stay/"} />
+        <ShareButtons title={"一人ホテルステイ・ご褒美宿泊：クラブラウンジアクセス付き！東京＆横浜の高層ラグジュアリーホテル"} url={"https://croud-travel.pages.dev/solo-luxury-club-lounge-reward-stay/"} />
       </div>
       </main>
   );

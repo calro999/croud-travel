@@ -10,11 +10,11 @@ export const metadata: Metadata = {
     canonical: "https://croud-travel.pages.dev/winter-saga-kashima-hizenhamashuku-yutoku-inari-hatsumode-sagagyu-stay/",
   },
 
-  title: "肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島＆嬉野",
+  title: "肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島",
   description: '国の重伝建・白壁土蔵が連なる「肥前浜宿酒蔵通り」の冬新酒仕込み情緒と、日本三大稲荷「祐徳稲荷神社」新春開運初詣！有明海の初摘み極上海苔や冬の竹崎カニ、最高峰佐賀牛会席。日本三大美肌の湯・嬉野温泉や武雄温泉の名湯に浸かり、芳醇な佐賀の銘酒を味わう至福の冬厳選名宿5選。',
   keywords: ['鹿島・肥前浜宿・祐徳門前・嬉野', '佐賀県', '冬旅行', '温泉旅館', '楽天トラベル', 'ふるさと納税', 'ホテルおすすめ'],
   openGraph: {
-    title: "肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島＆嬉野",
+    title: "肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島",
     description: '国の重伝建・白壁土蔵が連なる「肥前浜宿酒蔵通り」の冬新酒仕込み情緒と、日本三大稲荷「祐徳稲荷神社」新春開運初詣！有明海の初摘み極上海苔や冬の竹崎カニ、最高峰佐賀牛会席。日本三大美肌の湯・嬉野温泉や武雄温泉の名湯に浸かり、芳醇な佐賀の銘酒を味わう至福の冬厳選名宿5選。',
     url: 'https://croud-travel.pages.dev/winter-saga-kashima-hizenhamashuku-yutoku-inari-hatsumode-sagagyu-stay/',
     siteName: '旅宿クラウド',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島＆嬉野",
+    title: "肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島",
     description: '国の重伝建・白壁土蔵が連なる「肥前浜宿酒蔵通り」の冬新酒仕込み情緒と、日本三大稲荷「祐徳稲荷神社」新春開運初詣！有明海の初摘み極上海苔や冬の竹崎カニ、最高峰佐賀牛会席。日本三大美肌の湯・嬉野温泉や武雄温泉の名湯に浸かり、芳醇な佐賀の銘酒を味わう至福の冬厳選名宿5選。',
   },
 };
@@ -149,6 +149,13 @@ export default function FeaturePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">「肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣」2026-2027年冬の佐賀・鹿島＆嬉野！冬の新酒仕込みと佐賀牛・有明海苔名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
               国の重伝建・白壁土蔵が連なる「肥前浜宿酒蔵通り」の冬新酒仕込み情緒と、日本三大稲荷「祐徳稲荷神社」新春開運初詣！有明海の初摘み極上海苔や冬の竹崎カニ、最高峰佐賀牛会席。日本三大美肌の湯・嬉野温泉や武雄温泉の名湯に浸かり、芳醇な佐賀の銘酒を味わう至福の冬厳選名宿5選。
@@ -171,7 +178,7 @@ export default function FeaturePage() {
           </div>
         </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島＆嬉野"} url={"https://croud-travel.pages.dev/winter-saga-kashima-hizenhamashuku-yutoku-inari-hatsumode-sagagyu-stay/"} />
+        <ShareButtons title={"肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島"} url={"https://croud-travel.pages.dev/winter-saga-kashima-hizenhamashuku-yutoku-inari-hatsumode-sagagyu-stay/"} />
       </div>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 space-y-16">
@@ -380,7 +387,7 @@ export default function FeaturePage() {
                       <li className="flex items-start gap-2 text-xs sm:text-sm text-stone-700 font-medium"><span className="text-cyan-700 font-bold shrink-0">✔</span><span>最高峰佐賀牛の鉄板焼きや伝統の温泉湯豆腐を堪能する極上美食ディナー</span></li>
                     </ul>
                     <p className="text-sm text-stone-600 leading-relaxed">
-                      嬉野温泉の中心に位置し、世界的な評価を受ける歴史ある老舗温泉旅館。広大な敷地内には足湯やブックカフェ、茶室が点在し、滞在そのものが上質な旅の体験となります。宿自慢の温泉は重曹を豊富に含み、湯上がりの肌がしっとりと潤う奇跡の美肌湯。夕食は最高級佐賀牛のステーキや旬の地魚、名物嬉野温泉湯豆腐を個室ダイニングで心ゆくまで味わえ、祐徳稲荷初詣の贅沢な宿泊先に最適です。
+                      嬉野温泉の中心に位置し、世界的な評価を受ける歴史ある老舗温泉旅館。広大な敷地内には足湯やブックカフェ、茶室が点在し、滞在そのものが上質な旅の体験となります。宿自慢の温泉は重曹を豊富に含み、湯上がりの肌がしっとりと潤う奇跡の美肌湯。夕食は極上佐賀牛のステーキや旬の地魚、名物嬉野温泉湯豆腐を個室ダイニングで心ゆくまで味わえ、祐徳稲荷初詣の贅沢な宿泊先に最適です。
                     </p>
 
                     <div className="bg-amber-50/70 border border-amber-200/60 rounded-lg p-3 text-xs text-stone-700 space-y-1">
@@ -751,7 +758,7 @@ export default function FeaturePage() {
         </div>
       
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島＆嬉野"} url={"https://croud-travel.pages.dev/winter-saga-kashima-hizenhamashuku-yutoku-inari-hatsumode-sagagyu-stay/"} />
+        <ShareButtons title={"肥前浜宿の酒蔵通り重伝建と日本三大稲荷・祐徳稲荷神社新春初詣：2026-2027年冬の佐賀・鹿島"} url={"https://croud-travel.pages.dev/winter-saga-kashima-hizenhamashuku-yutoku-inari-hatsumode-sagagyu-stay/"} />
       </div>
       </article>
     </>

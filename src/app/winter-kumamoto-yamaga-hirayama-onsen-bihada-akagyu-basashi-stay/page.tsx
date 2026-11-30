@@ -9,15 +9,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き＆極上霜降り馬刺しを堪能する名宿5選',
-  description: '11月中旬から12月の初冬を迎えた火の国・熊本の北部に位置する「山鹿温泉」と、その山懐に抱かれた秘湯「平山温泉」。',
+  title: '【冬の山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き',
+  description: '11月中旬から12月の初冬を迎えた火の国・熊本の北部に位置する「山鹿温泉」と、その山懐に抱かれた秘湯「平山温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '山鹿温泉 宿泊, 平山温泉 旅館, 熊本あか牛 溶岩焼き, 本場馬刺し 熊本, 八千代座 観光, さくら湯 元湯, 強アルカリ性 美肌ぬる湯, 11月 12月 熊本旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kumamoto-yamaga-hirayama-onsen-bihada-akagyu-basashi-stay/"
   },
   openGraph: {
-    title: '【11・12月山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き＆極上霜降り馬刺しを堪能する名宿5選',
-    description: '11月中旬から12月の初冬を迎えた火の国・熊本の北部に位置する「山鹿温泉」と、その山懐に抱かれた秘湯「平山温泉」。',
+    title: '【冬の山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き',
+    description: '11月中旬から12月の初冬を迎えた火の国・熊本の北部に位置する「山鹿温泉」と、その山懐に抱かれた秘湯「平山温泉」。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kumamoto-yamaga-hirayama-onsen-bihada-akagyu-basashi-stay/',
     siteName: '旅宿クラウド',
     locale: 'ja_JP',
@@ -52,7 +52,7 @@ export default function KumamotoYamagaHirayamaWinterPage() {
           "name": "旅宿クラウド",
           "url": "https://croud-travel.pages.dev/"
         },
-        "headline": "【11・12月山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き＆極上霜降り馬刺しを堪能する名宿5選",
+        "headline": "【冬の山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き",
         "description": "11月中旬から12月の初冬を迎えた火の国・熊本の北部に位置する「山鹿温泉」と、その山懐に抱かれた秘湯「平山温泉」。菊池川の水面から幻想的な川霧が立ち込めるこの季節、豊前街道沿いの白壁土蔵や国指定重要文化財の芝居小屋「八千代座」には凛とした初冬の静寂が広がり、旅情をそそる小江戸情緒に包まれます。平安時代の古書にも記された歴史を持つ山鹿温泉は、肌に吸い付くようにまろやかなアルカリ性単純温泉。そして車で約15分の平山温泉は、全国屈指のpH9.8を超える強アルカリ性硫黄泉で、まるで高級美容液に浸かっているかのようなトロトロの「ぬる湯」が自噴する奇跡の美肌湯治場です。湯上がりの肌は驚くほど滑らかになり、体の芯からポカポカとしたぬくもりが長く続きます。夕食の膳を彩るのは、初冬に旨味を凝縮させた熊本のブランド肉・食材の饗宴。赤身の力強い旨味と上質なサシが溶け合う「熊本あか牛」の溶岩焼きやすき焼き、本場ならではの鮮度を誇る極上霜降り「馬刺し」の食べ比べ、そして冬の根菜と小麦団子を煮込んだ温かい郷土料理「だご汁」。温泉街の元湯「さくら湯」の総檜風呂巡りとともに、心身を再生させる初冬の贅沢な滞在が叶う厳選宿5選を詳しく紹介します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -183,53 +183,7 @@ export default function KumamotoYamagaHirayamaWinterPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "山鹿温泉と平山温泉の違いは何ですか？両方をめぐることはできますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "山鹿温泉と平山温泉は車でわずか約15分（約8km）の距離にあり、1回の旅行で両方の名湯をめぐる湯めぐりが非常に人気です。山鹿温泉は菊池川沿いに栄えた歴史ある宿場町で、弱アルカリ性の単純温泉は「乙女の柔肌」と呼ばれるほど刺激が少なくまろやか。一方、山あいの里山に佇む平山温泉は、全国屈指のpH9.8を超える強アルカリ性硫黄温泉で、まるで化粧水やローションに浸かっているかのようなトロトロ感が特徴です。泉質と街の風情がまったく異なるため、双方をハシゴすることで極上の美肌湯比べが楽しめます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "11月・12月の山鹿温泉・平山温泉周辺の気候と気温、雪の心配はありますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "熊本県北部に位置する山鹿・平山エリアは内陸部のため、初冬の11月・12月は朝晩の冷え込みがやや強まりますが、南国九州の気候により日中は最高気温13〜17℃前後と比較的穏やかです。11月・12月に雪が積もることは極めて稀で、平野部・温泉街の幹線道路はノーマルタイヤで問題なくアクセス可能です。ただし、朝霧が深く立ち込める早朝や、山間部の橋梁部では路面凍結の可能性があるため、急発進・急ブレーキを避けた慎重な運転を心がけてください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "山鹿温泉のシンボル「八千代座（やちよざ）」と「さくら湯」の見どころは？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「八千代座」は明治43年（1910年）に旦那衆によって建てられた江戸歌舞伎劇場の様式を伝える芝居小屋で、国指定重要文化財です。枡席や廻り舞台、奈落（舞台裏地下）などをガイド付きで見学でき、当時の華やかな小江戸文化を体感できます。また「さくら湯」は江戸時代の細川藩主の御前湯をルーツとする歴史的公衆浴場で、重厚な唐破風の木造建築と総檜造りの大浴場が圧巻。市民や観光客に親しまれる山鹿温泉の元湯です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "熊本グルメの「あか牛」と「馬刺し」の特徴と美味しい食べ方は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "「熊本あか牛（褐毛和種）」は、阿蘇の広大な草原で放牧され健康的に育てられる和牛です。黒毛和牛に比べて赤身の割合が高く、タウリンや鉄分が豊富でヘルシー。肉本来の力強い旨味と上品な甘い脂が特徴で、溶岩焼きやステーキ、すき焼きに最適です。また熊本名物の「馬刺し」は、美しいサシの入った特上霜降りや赤身、コラーゲンたっぷりのタテガミ（コウネ）など部位ごとの食感の違いが魅力。甘口の九州醤油とおろし生姜、ニンニクでいただくのが本場の醍醐味です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "福岡空港や熊本駅、九州新幹線からのアクセス方法は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "九州新幹線を利用する場合、「新玉名駅」または「新大牟田駅」から路線バスまたはタクシーで約25〜30分です。熊本駅からは桜町バスターミナル経由の路線バスで約70分。福岡方面から車の場合は、九州自動車道「菊水IC」から山鹿温泉まで約15分、福岡市内から高速利用で約1時間15分と好アクセスです。平山温泉へは山鹿温泉街から県道経由で約10〜15分で到着します。"
-            }
-          }
-        ]
-      }
-    ]
+      }]
   };
 
   const faqListItems = [
@@ -369,6 +323,13 @@ export default function KumamotoYamagaHirayamaWinterPage() {
             11月・12月初冬の肥後名湯＆あか牛・馬刺し特集
           </div>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">{metadata.title as string}</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pt-2">
             菊池川の朝霧と八千代座の小江戸風情、pH9.8超を誇る奇跡のとろとろ美肌ぬる湯。
             口の中でとろける熊本あか牛の溶岩焼き、鮮度抜群の極上霜降り馬刺し、郷土だご汁に癒やされる初冬の休日。
@@ -376,7 +337,7 @@ export default function KumamotoYamagaHirayamaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き＆極上霜降り馬刺しを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-yamaga-hirayama-onsen-bihada-akagyu-basashi-stay/"} />
+        <ShareButtons title={"【冬の山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き"} url={"https://croud-travel.pages.dev/winter-kumamoto-yamaga-hirayama-onsen-bihada-akagyu-basashi-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -705,7 +666,7 @@ export default function KumamotoYamagaHirayamaWinterPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <Link
-              href="/winter-kumamoto-kurokawa-yuakari-illumination-stay/"
+              href="/winter-kumamoto-kurokawa-onsen-yuakari-stay/"
               className="bg-white p-4 rounded-2xl border border-stone-200 hover:border-red-500 hover:shadow-xs transition group space-y-2"
             >
               <span className="text-[11px] font-bold text-red-700 bg-red-50 px-2 py-0.5 rounded-md">熊本・黒川温泉</span>
@@ -753,7 +714,17 @@ export default function KumamotoYamagaHirayamaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き＆極上霜降り馬刺しを堪能する名宿5選"} url={"https://croud-travel.pages.dev/winter-kumamoto-yamaga-hirayama-onsen-bihada-akagyu-basashi-stay/"} />
+        <ShareButtons title={"【冬の山鹿温泉＆平山温泉】八千代座の小江戸情緒と極上とろとろ美肌ぬる湯・熊本あか牛溶岩焼き"} url={"https://croud-travel.pages.dev/winter-kumamoto-yamaga-hirayama-onsen-bihada-akagyu-basashi-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kumamoto-yamaga-hirayama-onsen-bihada-akagyu-basashi-stay" />
 </div>

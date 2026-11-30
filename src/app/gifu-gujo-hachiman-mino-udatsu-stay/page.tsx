@@ -52,6 +52,13 @@ export default function Page() {
             <span>GUJO HACHIMAN & MINO GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「岐阜・郡上八幡＆美濃・うだつの上がる町並み」宗祇水・郡上おどり＆美濃和紙宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             奥美濃の山あいに清らかな吉田川が流れ、街中に水路のせせらぎが響く「水の町・郡上八幡」。天空の城とも称される白亜の「郡上八幡城」と、名水百選第一号の「宗祇水」。夏には三十二夜にわたり踊り明かす日本三大盆踊り「郡上おどり」。長良川の下流に位置する「美濃」では、江戸時代の豪商たちが富を競い合った壮麗な「うだつの上がる町並み」と千三百年の伝統を誇る美濃和紙。清流の恵みと職人の技が息づく岐阜・奥美濃ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「料理旅館 備前屋」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「料理旅館 備前屋」へは、長良川鉄道 郡上八幡駅より岐阜バス「城下町プラザ」下車３分。最寄りの郡上八幡駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「料理旅館 備前屋」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「料理旅館 備前屋」は『一期一会の気持ちを込めて郡上の季節をお届けします。明治創業、日本庭園には四季の移り変わりが。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「料理旅館 備前屋」と「料理旅館 みずかみ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「料理旅館 備前屋」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「料理旅館 備前屋」へは、長良川鉄道 郡上八幡駅より岐阜バス「城下町プラザ」下車３分。最寄りの郡上八幡駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「料理旅館 備前屋」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「料理旅館 備前屋」は『一期一会の気持ちを込めて郡上の季節をお届けします。明治創業、日本庭園には四季の移り変わりが見られます。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「料理旅館 備前屋」と「料理旅館 みずかみ」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -785,7 +792,7 @@ export default function Page() {
             </a>
             <a href="/furusato-tax-hida-furukawa-okuhida-autumn-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の紅葉露天・最高級飛騨牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">飛騨古川の白壁土蔵街と新穂高ロープウェイ！奥飛騨温泉郷の紅葉露天・極上飛騨牛を味わう秋旅｜ふるさと納税で泊まれる名宿ガイド</span>
             </a>
             <a href="/furusato-tax-kiso-valley-magome-tsumago-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
@@ -831,6 +838,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"岐阜・郡上八幡＆美濃：郡上おどり・名水宗祇水＆美濃うだつの町並み・鮎宿 厳選ガイド"} url={"https://croud-travel.pages.dev/gifu-gujo-hachiman-mino-udatsu-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="gifu-gujo-hachiman-mino-udatsu-stay" />
 </div>

@@ -164,37 +164,7 @@ export default function Page() {
           }
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "冬の明通寺を拝観する際の注意点や拝観時間は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "明通寺の拝観時間は9:00〜17:00（冬期は降雪状況により16:30頃に繰り上がる場合があります）。積雪時は境内の石段や山道が滑りやすくなるため、長靴やスノーブーツでの参拝が推奨されます。堂内は暖房設備が限られるため、足元を温める厚手の靴下を着用して向かうのが快適です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "「若狭ふぐ」のシーズンとおすすめの食べ方は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "若狭ふぐの旬は10月下旬から3月上旬で、特に水温が最も下がる12月〜1月が身の締まり・脂の乗りともに最盛期を迎えます。刺身の「てっさ」はしっかりとした弾力があり噛むほどに甘みが広がり、「てっちり鍋」や「ふぐから揚げ」、「ひれ酒」で身体の芯から温まるのが醍醐味です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "小浜の名物「浜焼き鯖」とはどのような料理ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "浜焼き鯖は、丸ごと一匹の鯖の口から尾に向けて竹串を刺し、炭火や専用の焼き台でじっくりと素焼きにした小浜の伝統郷土料理です。余分な脂が落ちて皮が香ばしく、身はふっくらジューシー。生姜醤油やポン酢で味わうのが定番で、小浜市内の魚市場や商店街で焼き立てを購入できます。"
-          }
-        }
-      ]
-    }
-  ]
+    }]
 }),
         }}
       />
@@ -232,6 +202,13 @@ export default function Page() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-snug">「御食国の冬味覚・明通寺国宝本堂の静寂と若狭ふぐ」2026-2027年冬の福井・若狭小浜！名物若狭とらふぐフルコースと雪見温泉名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
             <p className="text-sm sm:text-base text-stone-200 leading-relaxed pt-2">
               国宝・明通寺本堂と三重塔が雪化粧をまとう冬の若狭小浜！朝廷に食を献上した御食国の至宝「若狭ふぐ（とらふぐコース）」や名物焼き鯖、若狭牛に舌鼓。若狭湾の絶景と柔らかな湯に心ほどける冬の福井・小浜厳選名宿5選。
@@ -255,7 +232,7 @@ export default function Page() {
           </section>
 
           {/* 訪れるべき3つの理由 */}
-          {/* 厳選名宿5選 */}
+          ,{/* 厳選名宿5選 */}
           <section className="space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
               <div>

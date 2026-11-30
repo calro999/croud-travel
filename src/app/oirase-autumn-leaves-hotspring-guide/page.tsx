@@ -145,6 +145,13 @@ export default function OiraseAutumnLeavesHotspringPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black font-serif tracking-tight text-white leading-snug">「奥入瀬渓流・十和田湖 紅葉2026厳選ガイド」 <span className="block mt-2 bg-gradient-to-r from-amber-300 via-emerald-200 to-amber-400 bg-clip-text text-transparent"> 見頃・散策モデルコース＆星野リゾート・秘湯酸ヶ湯ステイ </span></h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base text-emerald-100/90 max-w-3xl leading-relaxed">
             十和田八幡平国立公園が誇る原生の森と清流。千変万化の渓流美と、黄金色に輝くブナやトチノキの原生林が約14kmにわたって連なります。10月中旬〜下旬のベストシーズンに歩く黄金ルート、マイカー規制情報、十和田湖遊覧船リフレクション、そして名湯「星野リゾート」「蔦温泉」「酸ヶ湯温泉」を巡る至高の紅葉温泉旅へご案内します。
@@ -177,7 +184,7 @@ export default function OiraseAutumnLeavesHotspringPage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「見頃・散策モデルコース＆星野リゾート・秘湯酸ヶ湯ステイ」を効率よく巡るコツは？","acceptedAnswer":{"@type":"Answer","text":"奥入瀬渓流・十和田湖 紅葉2026厳選ガイド：見頃・散策モデルコース＆星野リゾート・秘湯酸ヶ湯ステイエリアでは、「奥入瀬渓流ホテル　ｂｙ　星野リゾート」（楽天評価★4.28・クチコミ1276件、所在地：青森県十和田市奥瀬栃久保231）をはじめとする宿を拠点にし、最寄り駅（八戸）やアクセス条件（東北新幹線　八戸駅／無料送迎バス（要予約）、青森駅／有料送迎バス（要予約）、ＪＲバス　十和田湖行き、奥入瀬渓流館下車）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。"}},{"@type":"Question","name":"事前準備や持ち物で注意すべきポイントは？","acceptedAnswer":{"@type":"Answer","text":"宿泊予約時は最安料金目安（例：「八甲田城ヶ倉温泉　ホテル城ヶ倉－ＨＯＴＥＬ　Ｊｏｇａｋｕｒａ－」は1名あたり¥5,200〜）や駐車場条件（有り　１００台　無料　先着順）を事前に確認しましょう。連休や紅葉・年末年始シーズンは早期に満室となるため、楽天トラベルの早期割引プランやクーポンの活用がおすすめです。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「見頃・散策モデルコース＆星野リゾート・秘湯酸ヶ湯ステイ」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 奥入瀬渓流・十和田湖 紅葉2026厳選ガイド：見頃・散策モデルコース＆星野リゾート・秘湯酸ヶ湯ステイでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* 🗺️ 奥入瀬渓流 散策タイムスケジュール・黄金モデルコース */}
         <section className="bg-stone-900/90 border border-emerald-800/40 rounded-3xl p-6 sm:p-10 space-y-8 shadow-xl">
@@ -281,7 +288,7 @@ export default function OiraseAutumnLeavesHotspringPage() {
                         写真準備中
                       </div>
                     )}
-                    {hotel.hotelMinCharge && hotel.hotelMinCharge > 0 && (
+                    ,{hotel.hotelMinCharge && hotel.hotelMinCharge > 0 && (
                       <span className="absolute bottom-2.5 right-2.5 bg-stone-950/90 text-amber-300 text-xs font-bold px-2.5 py-1 rounded border border-amber-900/40">
                         ¥{hotel.hotelMinCharge.toLocaleString()}〜 / 人
                       </span>
@@ -295,7 +302,7 @@ export default function OiraseAutumnLeavesHotspringPage() {
                           拠点駅: {hotel.nearestStation}
                         </span>
                       )}
-                      {hotel.reviewAverage && hotel.reviewAverage > 0 && (
+                      ,{hotel.reviewAverage && hotel.reviewAverage > 0 && (
                         <span className="text-amber-300 font-bold text-xs flex items-center gap-1">
                           ★ {hotel.reviewAverage.toFixed(1)}
                           <span className="text-stone-500 font-normal text-[10px]">({hotel.reviewCount}件)</span>
@@ -311,7 +318,7 @@ export default function OiraseAutumnLeavesHotspringPage() {
                       </p>
                     )}
 
-                    {(hotel.address1 || hotel.address2) && (
+                    ,{(hotel.address1 || hotel.address2) && (
                       <p className="text-[11px] text-stone-400 border-t border-emerald-900/50 pt-2">
                         📍 {hotel.address1}{hotel.address2}
                       </p>
@@ -447,7 +454,7 @@ export default function OiraseAutumnLeavesHotspringPage() {
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">青森・弘前城菊と紅葉まつり＆津軽の秋！岩木山麓温泉と津軽りんご収穫・極上大間まぐろ</span>
             </a>
-            <a href="/furusato-tax-three-great-beautiful-forests-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
+            <a href="/furusato-tax-three-great-beautiful-forests-wood-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
               <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">日本三大美林＆天然木アロマと森林浴・癒やしのリトリート温泉宿×ふるさと納税厳選ガイド青森ヒバ・秋田スギ・木曽ヒノキ</span>
             </a>
@@ -708,6 +715,16 @@ export default function OiraseAutumnLeavesHotspringPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"奥入瀬渓流・十和田湖 紅葉2026厳選ガイド：見頃・散策モデルコース＆星野リゾート・秘湯酸ヶ湯ステイ"} url={"https://croud-travel.pages.dev/oirase-autumn-leaves-hotspring-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="oirase-autumn-leaves-hotspring-guide" />
 </div>

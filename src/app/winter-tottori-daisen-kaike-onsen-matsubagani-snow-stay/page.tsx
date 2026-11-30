@@ -8,15 +8,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天＆冬旬の松葉ガニ名宿5選',
-  description: '中国地方最高峰・伯耆大山が白銀に輝く11〜1月。ブナの原生林を巡るスノーシューや大神山神社奥宮への雪の初詣。',
+  title: '【冬の鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天',
+  description: '中国地方最高峰・伯耆大山が白銀に輝く11〜1月。ブナの原生林を巡るスノーシューや大神山神社奥宮への雪の初詣。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: '伯耆大山 冬 観光, 皆生温泉 ホテル, 皆生温泉 旅館, 松葉ガニ 皆生温泉, 大神山神社 初詣, 大山 スノーシュー, 皆生游月, 華水亭, 鳥取和牛 オレイン55, 12月 1月 鳥取 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay/"
   },
   openGraph: {
-    title: '【11・12・1月鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天＆冬旬の松葉ガニ名宿5選',
-    description: '中国地方最高峰・伯耆大山が白銀に輝く11〜1月。ブナの原生林を巡るスノーシューや大神山神社奥宮への雪の初詣。',
+    title: '【冬の鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天',
+    description: '中国地方最高峰・伯耆大山が白銀に輝く11〜1月。ブナの原生林を巡るスノーシューや大神山神社奥宮への雪の初詣。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay/',
     siteName: '地域の宿探訪',
     locale: 'ja_JP',
@@ -90,7 +90,7 @@ export default function TottoriDaisenKaikeWinterPage() {
               roomTip: "海側スーペリア客室。ワイドな窓ガラス越しに美保湾の波打ち際と弓ヶ浜の弧を描く海岸線が一望でき、冬の朝日の美しさは圧巻。贅沢な広さでゆったり寛げます。",
               gourmetTip: "「松葉ガニづくし会席」。一杯まるごとの姿茹で松葉ガニに加え、鳥取県産黒毛和牛のフィレステーキも選べる豪華な冬の饗宴。",
               highlights: [
-                "自家源泉「宝生の泉」・波打ち際の絶景露天風呂と最高級松葉ガニづくし会席",
+                "自家源泉「宝生の泉」・波打ち際の絶景露天風呂と極上松葉ガニづくし会席",
                 "美保湾パノラマ・大山ドライブ拠点に最適な弓ヶ浜海岸沿いの特等席",
                 "千代むすびなど山陰の銘酒地酒ペアリング・ゆったり寛ぐ贅沢な客室"
               ]
@@ -168,7 +168,7 @@ export default function TottoriDaisenKaikeWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay/"
         },
-        "headline": "【11・12・1月鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天＆冬旬の松葉ガニ名宿5選",
+        "headline": "【冬の鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天",
         "description": "中国地方最高峰・伯耆大山が白銀に輝く11〜1月。ブナの原生林を巡るスノーシューや大神山神社奥宮への雪の初詣、そして日本海の海中から湧く美肌の「塩湯」皆生温泉。境港直送のブランドタグ付き松葉ガニのフルコースや鳥取和牛オレイン55、大山どりの極上グルメを堪能できる厳選名宿5選を徹底解説します。",
         "datePublished": "2026-10-18T00:00:00+09:00",
         "dateModified": "2026-10-18T00:00:00+09:00",
@@ -234,6 +234,13 @@ export default function TottoriDaisenKaikeWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-6">伯耆大山＆皆生温泉！<br className="hidden sm:inline" /> 白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天＆冬旬の松葉ガニ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl mb-8">
             中国地方最高峰（標高1,729m）を誇る霊峰・伯耆大山。厳冬期には純白の雪衣を纏い、別名「伯耆富士」と讃えられる荘厳な姿を現します。ブナの原生林を歩くスノートレッキングや、千三百年の歴史を誇る大神山神社奥宮への雪の初詣。そして麓の日本海から湧き出す名湯「皆生温泉」は、海由来のミネラル豊かな塩湯で体の芯までポカポカに。境港直送のブランド松葉ガニと鳥取和牛オレイン55を贅沢に味わう、冬の極上リトリートへご案内します。
@@ -260,7 +267,7 @@ export default function TottoriDaisenKaikeWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天＆冬旬の松葉ガニ名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay/"} />
+        <ShareButtons title={"【冬の鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天"} url={"https://croud-travel.pages.dev/winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -611,7 +618,17 @@ export default function TottoriDaisenKaikeWinterPage() {
       </footer>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天＆冬旬の松葉ガニ名宿5選"} url={"https://croud-travel.pages.dev/winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay/"} />
+        <ShareButtons title={"【冬の鳥取】伯耆大山＆皆生温泉！白銀の「伯耆富士」絶景と大神山神社初詣・日本海の塩湯露天"} url={"https://croud-travel.pages.dev/winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-tottori-daisen-kaike-onsen-matsubagani-snow-stay" />
 </div>

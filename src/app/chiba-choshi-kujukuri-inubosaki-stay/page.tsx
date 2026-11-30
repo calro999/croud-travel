@@ -61,7 +61,7 @@ export default function MicroTouristHubPage() {
     "key": "choshi_kinmedai_hamaguri_stay",
     "title": "3. 極上ブランド「銚子つりきんめ」＆九十九里大蛤（銚子港直送の脂が乗った深海魚）",
     "timing": "通年（冬〜春は特に脂が乗って絶品）",
-    "desc": "銚子沖の親潮と黒潮がぶつかる漁場で一本釣りされる最高級「銚子つりきんめ」。鮮やかな赤色と甘辛い煮付け、香ばしい炙り握り。九十九里名物の特大「焼きハマグリ」や伊勢海老の鬼殻焼き。海の幸尽くしの贅沢な夕食。",
+    "desc": "銚子沖の親潮と黒潮がぶつかる漁場で一本釣りされる極上「銚子つりきんめ」。鮮やかな赤色と甘辛い煮付け、香ばしい炙り握り。九十九里名物の特大「焼きハマグリ」や伊勢海老の鬼殻焼き。海の幸尽くしの贅沢な夕食。",
     "spots": "銚子つりきんめ指定料理旅館、銚子漁港第一〜第三卸売市場、九十九里浜焼き処",
     "access": "銚子・九十九里エリア。",
     "tip": "銚子つりきんめの姿煮は、濃厚な甘辛タレがふっくらした白身に染み込み、残ったタレをご飯にかけて食べるのが絶品です。"
@@ -101,6 +101,13 @@ export default function MicroTouristHubPage() {
             CHOSHI & KUJUKURI GUIDE
           </span>
           <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「千葉・銚子＆九十九里・犬吠埼」本州一早い日の出・犬吠埼灯台＆銚子電鉄・金目鯛宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-xs md:text-sm text-amber-100/90 leading-relaxed">
             山頂・離島を除き本州で一番早く朝日が昇る岬「犬吠埼」と、太平洋の白波が打ち寄せる「九十九里浜」。白亜の犬吠埼灯台と高さ50mの断崖「屏風ヶ浦」。銚子電鉄に揺られながら、黄金色に輝く「銚子つりきんめ」と天然温泉を味わう旅。
           </p>
@@ -182,7 +189,7 @@ export default function MicroTouristHubPage() {
                               {hotel.hotelName}
                             </div>
                           )}
-                          {hotel.hotelMinCharge > 0 && (
+                          ,{hotel.hotelMinCharge > 0 && (
                             <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
                               ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                             </span>
@@ -398,6 +405,16 @@ export default function MicroTouristHubPage() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"千葉・銚子＆九十九里・犬吠埼：本州一早い日の出・犬吠埼灯台＆銚子電鉄・金目鯛宿 厳選ガイド"} url={"https://croud-travel.pages.dev/chiba-choshi-kujukuri-inubosaki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="chiba-choshi-kujukuri-inubosaki-stay" />
 </div>

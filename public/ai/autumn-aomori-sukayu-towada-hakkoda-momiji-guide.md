@@ -1,5 +1,5 @@
 ---
-title: "青森 八甲田・酸ヶ湯温泉＆十和田湖雪景色名宿5選｜青森の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選"
+title: "青森 八甲田・酸ヶ湯温泉＆十和田湖雪景色名宿5選人気宿5選"
 url: "https://croud-travel.pages.dev/posts/autumn-aomori-sukayu-towada-hakkoda-momiji-guide/"
 hotel_name: "青森 八甲田・酸ヶ湯温泉＆十和田湖紅葉名宿5選"
 prefecture: "青森県"
@@ -10,7 +10,7 @@ review_count: 1577
 last_modified: "2026-10-21"
 ---
 
-# 青森 八甲田・酸ヶ湯温泉＆十和田湖雪景色名宿5選｜青森の旬を楽しむ旅！温泉と名物グルメを満喫する人気宿5選
+# 青森 八甲田・酸ヶ湯温泉＆十和田湖雪景色名宿5選人気宿5選
 
 - **URL**: https://croud-travel.pages.dev/posts/autumn-aomori-sukayu-towada-hakkoda-momiji-guide/
 - **宿泊施設・特集名**: 青森 八甲田・酸ヶ湯温泉＆十和田湖紅葉名宿5選

@@ -8,18 +8,18 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選',
+  title: '【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選',
   description: '冬の首都圏近郊で圧倒的な賑わいと幻想美を見せる埼玉・大宮＆さいたま新都心。2400年以上の歴史を誇る武蔵一宮「氷川神社」への新春200万人開。',
   keywords: '大宮 ホテル, さいたま新都心 ホテル, 氷川神社 初詣 ホテル, けやきひろば イルミネーション, パレスホテル大宮, ホテルメトロポリタンさいたま新都心, スーパーホテルPremierさいたま大宮, 武州和牛, 11月 12月 1月 埼玉 観光',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/"
   },
   openGraph: {
-    title: '【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選',
+    title: '【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選',
     description: '冬の首都圏近郊で圧倒的な賑わいと幻想美を見せる埼玉・大宮＆さいたま新都心。2400年以上の歴史を誇る武蔵一宮「氷川神社」への新春200万人開。',
     url: 'https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/',
     type: 'article',
-    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/13564/13564.jpg' , alt: "【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選"}]
+    images: [{ url: 'https://img.travel.rakuten.co.jp/share/HOTEL/13564/13564.jpg' , alt: "【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選"}]
   }
 };
 
@@ -54,7 +54,7 @@ export default function SaitamaOmiyaHikawaWinterPage() {
               access: "ＪＲさいたま新都心駅から徒歩にて約１分!  隣駅JR大宮駅より１駅電車で2分！",
               special: "さいたま新都心駅徒歩1分。さいたまスーパーアリーナ最寄ホテル。～ステイをもっと素敵に、スマートに。～",
               url: "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F161189%2F161189.html",
-              story: "JRさいたま新都心駅改札から屋根付きペデストリアンデッキ直結で徒歩わずか1分、「けやきひろば」とさいたまスーパーアリーナのすぐ目の前に位置する「ホテルメトロポリタンさいたま新都心」。冬の風物詩であるけやきひろばの光の森イルミネーションを、ホテル館内や客室から間近に眺められる最高のロケーションを誇ります。客室はシモンズ社製最高級ベッドと洗い場付きの広々としたバスルーム（一部客室除く）を備え、冬の冷えた体をゆったりとお湯に浸かって温められます。5階ロビーラウンジ「カフェクロスヤード」では、吹き抜けの開放的な空間で彩り豊かな朝食ビュッフェや冬限定スイーツを楽しめます。",
+              story: "JRさいたま新都心駅改札から屋根付きペデストリアンデッキ直結で徒歩わずか1分、「けやきひろば」とさいたまスーパーアリーナのすぐ目の前に位置する「ホテルメトロポリタンさいたま新都心」。冬の風物詩であるけやきひろばの光の森イルミネーションを、ホテル館内や客室から間近に眺められる最高のロケーションを誇ります。客室はシモンズ社製極上ベッドと洗い場付きの広々としたバスルーム（一部客室除く）を備え、冬の冷えた体をゆったりとお湯に浸かって温められます。5階ロビーラウンジ「カフェクロスヤード」では、吹き抜けの開放的な空間で彩り豊かな朝食ビュッフェや冬限定スイーツを楽しめます。",
               roomTip: "スーペリアツイン（27平米）。窓一面にけやきひろばのイルミネーションや新都心の近未来夜景が広がる。洗い場付きセパレートバス完備。",
               gourmetTip: "「カフェクロスヤード」の朝食ビュッフェ。シェフ特製フレンチトーストや、契約農家から届く新鮮野菜の温製スープが冷えた朝の体を優しく温める。",
               highlights: [
@@ -152,7 +152,7 @@ export default function SaitamaOmiyaHikawaWinterPage() {
         "@type": "WebPage",
         "@id": "https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay#webpage",
         "url": "https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/",
-        "name": "【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選",
+        "name": "【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選",
         "description": "冬の首都圏近郊で圧倒的な賑わいと幻想美を見せる埼玉・大宮＆さいたま新都心。2400年以上の歴史を誇る武蔵一宮「氷川神社」への新春200万人開運初詣と約2kmに及ぶ日本一長い氷川参道散策、さいたま新都心「けやきひろば」を15万球の青と白のLEDが包み込む光の森イルミネーション。深谷ねぎや極上の武州和牛、武蔵野うどんの熱々肉汁うどんに舌鼓を打ち、天然温泉や洗練のシティホテルで寛ぐ極上の冬旅。楽天APIから最新取得した大宮・新都心の特選宿5選を徹底特集します。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -214,7 +214,7 @@ export default function SaitamaOmiyaHikawaWinterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選",
+    "headline": "【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選",
     "description": "冬の首都圏近郊で圧倒的な賑わいと幻想美を見せる埼玉・大宮＆さいたま新都心。2400年以上の歴史を誇る武蔵一宮「氷川神社」への新春200万人開運初詣と約2kmに及ぶ日本一長い氷川参道散策、さいたま新都心「けやきひろば」を15万球の青と白のLEDが包み込む光の森イルミネーション。深谷ねぎや極上の武州和牛、武蔵野うどんの熱々肉汁うどんに舌鼓を打ち、天然温泉や洗練のシティホテルで寛ぐ極上の冬旅。楽天APIから最新取得した大宮・新都心の特選宿5選を徹底特集します。",
     "url": "https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/",
     "publisher": {
@@ -228,7 +228,7 @@ export default function SaitamaOmiyaHikawaWinterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選", "item": "https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選", "item": "https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/" }
     ]
   };
 
@@ -250,6 +250,13 @@ export default function SaitamaOmiyaHikawaWinterPage() {
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！<br className="hidden sm:inline" /> 武州和牛と天然温泉に寛ぐ名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="max-w-4xl text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed font-normal">
             澄み渡る冬晴れの空の下、首都圏屈指の熱気と幻想美が交錯する埼玉・大宮＆さいたま新都心。2400年以上の歴史を刻む武蔵一宮「氷川神社」への新春200万人開運厄除け初詣と日本一長い氷川参道散歩、さいたま新都心「けやきひろば」を15万球の青と白のLEDが包む光の森イルミネーション。深谷ねぎや極上の武州和牛、名物武蔵野うどんの肉汁うどんを味わい、温泉やシティホテルで寛ぐ極上の冬旅へ。
@@ -269,7 +276,7 @@ export default function SaitamaOmiyaHikawaWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/"} />
+        <ShareButtons title={"【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/"} />
       </div>
 
       {/* Navigation Breadcrumbs */}
@@ -613,7 +620,17 @@ export default function SaitamaOmiyaHikawaWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/"} />
+        <ShareButtons title={"【冬の埼玉】武蔵一宮氷川神社新春初詣＆けやきひろばイルミネーション！武州和牛と天然温泉に寛ぐ名宿5選"} url={"https://croud-travel.pages.dev/winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-saitama-omiya-hikawa-shrine-hatsumode-keyaki-stay" />
 </div>

@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12・1月宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」＆天岩戸神社初詣を巡る神話の冬名宿5選',
+  title: '【冬の宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」',
   description: '11月中旬から2月上旬、神話の里・宮崎県高千穂町では、国の重要無形民俗文化財に指定されている「高千穂の夜神楽（よかぐら）」が奉納される冬の神。',
   keywords: '高千穂 夜神楽 冬, 高千穂峡 真名井の滝, 高千穂牛 宿泊, 天岩戸神社 初詣, 天安河原, 旅館 神仙, 神隠れ 高千穂, ソレスト高千穂ホテル, ホテル高千穂, ホテル グレイトフル高千穂, 11月 12月 1月 宮崎旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-miyazaki-takachiho-night-kagura-beef-onsen-stay/"
   },
   openGraph: {
-    title: '【11・12・1月宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」＆天岩戸神社初詣を巡る神話の冬名宿5選',
+    title: '【冬の宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」',
     description: '11月中旬から2月上旬、神話の里・宮崎県高千穂町では、国の重要無形民俗文化財に指定されている「高千穂の夜神楽（よかぐら）」が奉納される冬の神。',
     url: 'https://croud-travel.pages.dev/winter-miyazaki-takachiho-night-kagura-beef-onsen-stay/',
     siteName: '旅宿クラウド',
@@ -155,7 +155,7 @@ export default function MiyazakiTakachihoNightKaguraWinterPage() {
               gourmetTip: "「最高峰高千穂牛極み懐石」。A5ランク高千穂牛の炭火焼きステーキを中心に、宮崎の旬の山海の恵みを彩り豊かに仕立てた至高の料理。",
               highlights: [
                 "数寄屋造りの贅を尽くした料亭旅館・全室日本庭園付き露天風呂と内閣総理大臣賞高千穂牛懐石",
-                "夜神楽観賞への専用送迎やおもてなしの極み・クチコミ4.8を誇る憧れの最高級旅館",
+                "夜神楽観賞への専用送迎やおもてなしの極み・クチコミ4.8を誇る憧れの極上旅館",
                 "記念日や人生の節目を彩る特別な滞在・五感が洗われる神話の里の最高峰ホスピタリティ"
               ]
             },
@@ -284,6 +284,13 @@ export default function MiyazakiTakachihoNightKaguraWinterPage() {
             11月・12月・1月 冬の神話の里・国の重要無形民俗文化財「高千穂の夜神楽」＆最高峰高千穂牛特集
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「11・12・1月宮崎」国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」＆天岩戸神社初詣を巡る神話の冬名宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-slate-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed">
             神々が降り立った「天孫降臨」の地として尊ばれる宮崎県高千穂町。冬の夜、集落の神楽宿や高千穂神社で夜を徹して奉納される国の重要無形民俗文化財「高千穂の夜神楽」は、笛と太鼓の音色とともに古代の神話を今に甦らせる魂の神事です。冬の水鏡がエメラルド色に輝く高千穂峡、天照大神がお隠れになった天岩戸神社と天安河原の冬の初詣、そして内閣総理大臣賞に輝く最高峰「高千穂牛」の美食。心身が研ぎ澄まされる冬の聖地巡礼の旅へご案内します。
           </p>
@@ -295,7 +302,7 @@ export default function MiyazakiTakachihoNightKaguraWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12・1月宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」＆天岩戸神社初詣を巡る神話の冬名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-takachiho-night-kagura-beef-onsen-stay/"} />
+        <ShareButtons title={"【冬の宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」"} url={"https://croud-travel.pages.dev/winter-miyazaki-takachiho-night-kagura-beef-onsen-stay/"} />
       </div>
 
       {/* Main Content Container */}
@@ -670,7 +677,17 @@ export default function MiyazakiTakachihoNightKaguraWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12・1月宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」＆天岩戸神社初詣を巡る神話の冬名宿5選"} url={"https://croud-travel.pages.dev/winter-miyazaki-takachiho-night-kagura-beef-onsen-stay/"} />
+        <ShareButtons title={"【冬の宮崎】国の重要無形民俗文化財・高千穂の「夜神楽」と神秘の高千穂峡・最高峰「高千穂牛」"} url={"https://croud-travel.pages.dev/winter-miyazaki-takachiho-night-kagura-beef-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-miyazaki-takachiho-night-kagura-beef-onsen-stay" />
 </div>

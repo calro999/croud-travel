@@ -10,15 +10,15 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '【11・12月ことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ＆本場手打ち讃岐うどん会席の宿5選',
-  description: '11月から12月にかけて香川県・琴平町は、空気が澄み渡り讃岐富士（飯野山）や讃岐平野の美しい冬景色が広がる。',
+  title: '【冬のことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ',
+  description: '11月から12月にかけて香川県・琴平町は、空気が澄み渡り讃岐富士（飯野山）や讃岐平野の美しい冬景色が広がる。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
   keywords: 'ことひら温泉 宿泊, 金刀比羅宮 11月 12月, こんぴら温泉 宿, 紅梅亭, 桜の抄, 敷島館, 湯元八千代, 琴参閣, 讃岐オリーブ牛, 讃岐うどん, 香川 温泉 旅行',
   alternates: {
     canonical: "https://croud-travel.pages.dev/winter-kagawa-kotohira-onsen-konpira-olive-beef-stay/",
   },
   openGraph: {
-    title: '【11・12月ことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ＆本場手打ち讃岐うどん会席の宿5選',
-    description: '11月から12月にかけて香川県・琴平町は、空気が澄み渡り讃岐富士（飯野山）や讃岐平野の美しい冬景色が広がる。',
+    title: '【冬のことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ',
+    description: '11月から12月にかけて香川県・琴平町は、空気が澄み渡り讃岐富士（飯野山）や讃岐平野の美しい冬景色が広がる。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
     url: 'https://croud-travel.pages.dev/winter-kagawa-kotohira-onsen-konpira-olive-beef-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: 'https://img.travel.rakuten.co.jp/share/HOTEL/5901/5901.jpg',
         width: 1200,
         height: 630,
-        alt: "【11・12月ことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ＆本場手打ち讃岐うどん会席の宿5選",
+        alt: "【冬のことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ",
       }
     ],
   },
@@ -55,7 +55,7 @@ const faqList = [
   },
   {
     "q": "本場の『讃岐うどん』を味わうポイントや伊吹島のいりこ出汁とは？",
-    "a": "讃岐うどんの美味しさの真髄は、小麦粉と塩水だけで打つ強いコシと喉越し、そして瀬戸内海の伊吹島（いぶきじま）で獲れる最高級の『白口煮干し（いりこ）』から丁寧にとる黄金色の澄んだ出汁にあります。冬の朝や参拝後には、熱々の出汁をかけた『かけうどん』や、茹でたてのうどんに生卵と生醤油を絡める『釜玉うどん』が格別です。旅館の会席料理でも、〆に職人が打つ本格讃岐うどんが提供されるのが定番です。"
+    "a": "讃岐うどんの美味しさの真髄は、小麦粉と塩水だけで打つ強いコシと喉越し、そして瀬戸内海の伊吹島（いぶきじま）で獲れる極上の『白口煮干し（いりこ）』から丁寧にとる黄金色の澄んだ出汁にあります。冬の朝や参拝後には、熱々の出汁をかけた『かけうどん』や、茹でたてのうどんに生卵と生醤油を絡める『釜玉うどん』が格別です。旅館の会席料理でも、〆に職人が打つ本格讃岐うどんが提供されるのが定番です。"
   },
   {
     "q": "高松空港やJR岡山駅・高松駅から琴平へのアクセス方法は？",
@@ -70,7 +70,7 @@ export default function KotohiraOnsenWinterPage() {
       {
         "@type": "Article",
         "@id": "https://croud-travel.pages.dev/winter-kagawa-kotohira-onsen-konpira-olive-beef-stay#article",
-        "headline": "【11・12月ことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ＆本場手打ち讃岐うどん会席の宿5選",
+        "headline": "【冬のことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ",
         "description": "11月から12月にかけて香川県・琴平町は、空気が澄み渡り讃岐富士（飯野山）や讃岐平野の美しい冬景色が広がる、年間で最も快適に金刀比羅宮の石段（御本宮785段・奥社1368段）を登れる参拝のベストシーズンを迎えます。参拝後にじんわりと足の疲れを癒やす門前町の天然温泉露天風呂、初冬の澄んだ夜空を仰ぐ展望露天、小豆島のオリーブ粕で育った香川最高峰の黒毛和牛「讃岐オリーブ牛」の鉄板焼きや陶板ステーキ、伊吹島産いりこ出汁が香る本場手打ち讃岐うどん、瀬戸内の冬真鯛を堪能する名宿5選を徹底解説。",
         "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5901/5901.jpg",
         "datePublished": "2026-10-18T00:00:00+09:00",
@@ -223,7 +223,14 @@ export default function KotohiraOnsenWinterPage() {
             <span>11月・12月 冬の香川・琴平 ことひら温泉郷特集</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">【11・12月ことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ＆本場手打ち讃岐うどん会席の宿5選</h1>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">【冬のことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed max-w-4xl">
             11月から12月にかけて香川県・琴平町は、空気が澄み渡り讃岐富士（飯野山）や讃岐平野の美しい冬景色が広がる、年間で最も快適に金刀比羅宮の石段（御本宮785段・奥社1368段）を登れる参拝のベストシーズンを迎えます。参拝後にじんわりと足の疲れを癒やす門前町の天然温泉露天風呂、初冬の澄んだ夜空を仰ぐ展望露天、小豆島のオリーブ粕で育った香川最高峰の黒毛和牛「讃岐オリーブ牛」の鉄板焼きや陶板ステーキ、伊吹島産いりこ出汁が香る本場手打ち讃岐うどん、瀬戸内の冬真鯛を堪能する名宿を厳選してご紹介します。
@@ -238,7 +245,7 @@ export default function KotohiraOnsenWinterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"【11・12月ことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ＆本場手打ち讃岐うどん会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-onsen-konpira-olive-beef-stay/"} />
+        <ShareButtons title={"【冬のことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-onsen-konpira-olive-beef-stay/"} />
       </div>
 
       {/* Main Content */}
@@ -267,7 +274,7 @@ export default function KotohiraOnsenWinterPage() {
               御本宮の拝殿横に設けられた展望台からは、初冬の澄み渡る空気の向こうに、優美な円錐形を描く「讃岐富士（飯野山）」や広大な讃岐平野、遠く瀬戸大橋や瀬戸内海の多島美までを一望できます。参拝を終えて門前町へ戻った後は、ことひら温泉郷の名湯が待っています。弱アルカリ性の柔らかな湯ざわりのお湯は、歩き疲れた足腰の筋肉を優しく包み込み、湯上がりには驚くほど身体が軽くなるのを感じられます。
             </p>
             <p>
-              さらに、美食の王国・香川ならではの冬の味覚も旅の大きな魅力です。オリーブオイルの搾り粕を飼料にして育てられた最高峰ブランド牛「讃岐オリーブ牛」は、オレイン酸を豊富に含み、脂のくどさが一切なく、口の中でとろけるような赤身の旨味が際立ちます。また、瀬戸内海の伊吹島産最高級いりこ（煮干し）からとった黄金色の澄んだ出汁と、職人が手打ちするコシの強い本場讃岐うどん、冬に脂が乗った瀬戸内の真鯛や鰆の会席料理など、五感を満たす至福の美味が揃います。
+              さらに、美食の王国・香川ならではの冬の味覚も旅の大きな魅力です。オリーブオイルの搾り粕を飼料にして育てられた最高峰ブランド牛「讃岐オリーブ牛」は、オレイン酸を豊富に含み、脂のくどさが一切なく、口の中でとろけるような赤身の旨味が際立ちます。また、瀬戸内海の伊吹島産極上いりこ（煮干し）からとった黄金色の澄んだ出汁と、職人が手打ちするコシの強い本場讃岐うどん、冬に脂が乗った瀬戸内の真鯛や鰆の会席料理など、五感を満たす至福の美味が揃います。
             </p>
           </div>
         </section>
@@ -298,7 +305,7 @@ export default function KotohiraOnsenWinterPage() {
               香川県が誇るプレミアム黒毛和牛「讃岐オリーブ牛」は、小豆島でオリーブオイルを搾った後の果実粕を独自の技術でじっくり乾燥・焙煎し、出荷前の肥育牛に一定期間給餌して育てられます。オリーブ果実に含まれる豊富なオレイン酸が牛の脂肪交雑（サシ）に移行することで、脂の融点が劇的に下がり、人肌程度の温度でさらりと溶ける極上の口どけを実現しています。抗酸化成分ポリフェノールも豊富で、脂っこさを感じさせない上品な後味が特徴です。
             </p>
             <p>
-              そして、香川のソウルフードである讃岐うどんの命が「出汁（ダシ）」です。瀬戸内海の西端に位置する伊吹島沖で獲れるカタクチイワシは、水揚げ後30分以内に島内の加工場で煮沸・乾燥されるため、酸化が一切進んでいない最高級の「白口いりこ」に仕上がります。このいりこを一晩水出しし、弱火で丁寧に煮出した黄金色の出汁は、旨味成分イノシン酸が爆発的に溶け込み、雑味のない澄み切った芳醇な香りを放ちます。職人が手打ちしたコシのあるうどんと合わさることで、五臓六腑に染み渡る究極の温もりを届けてくれます。
+              そして、香川のソウルフードである讃岐うどんの命が「出汁（ダシ）」です。瀬戸内海の西端に位置する伊吹島沖で獲れるカタクチイワシは、水揚げ後30分以内に島内の加工場で煮沸・乾燥されるため、酸化が一切進んでいない極上の「白口いりこ」に仕上がります。このいりこを一晩水出しし、弱火で丁寧に煮出した黄金色の出汁は、旨味成分イノシン酸が爆発的に溶け込み、雑味のない澄み切った芳醇な香りを放ちます。職人が手打ちしたコシのあるうどんと合わさることで、五臓六腑に染み渡る究極の温もりを届けてくれます。
             </p>
           </div>
         </section>
@@ -563,7 +570,17 @@ export default function KotohiraOnsenWinterPage() {
             </Link>
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"【11・12月ことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ＆本場手打ち讃岐うどん会席の宿5選"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-onsen-konpira-olive-beef-stay/"} />
+        <ShareButtons title={"【冬のことひら温泉郷のこんぴら参りと讃岐富士冬絶景】初冬の金刀比羅宮門前名湯・讃岐オリーブ牛ステーキ"} url={"https://croud-travel.pages.dev/winter-kagawa-kotohira-onsen-konpira-olive-beef-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-kagawa-kotohira-onsen-konpira-olive-beef-stay" />
 </div>

@@ -52,6 +52,13 @@ export default function Page() {
             <span>AKO & HINASE OYSTER GUIDE</span>
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-6 leading-tight">「兵庫・赤穂＆日生・相生」赤穂義士の城跡・播磨灘夕日露天＆極上坂越牡蠣宿 厳選ガイド</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="max-w-3xl mx-auto text-stone-300 text-sm sm:text-base md:text-lg leading-relaxed mb-8">
             元禄赤穂事件・忠臣蔵の義士たちが生きた歴史の城下町「播州赤穂」。美しく復元された本丸門と庭園が広がる「国史跡 赤穂城跡」。赤穂御崎の高台からは、瀬戸内海・播磨灘の多島美と黄金色に染まる夕日のパノラマ。海と湯船がひと続きになったような絶景インフィニティ露天風呂が自慢の「赤穂温泉」。そして波静かな坂越湾で育つ大粒で縮まない冬の極上「坂越かき」。歴史情緒と海の絶景・美食に満たされる赤穂ステイへご案内します。
           </p>
@@ -75,7 +82,7 @@ export default function Page() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「赤穂温泉 絶景露天風呂の宿 銀波荘」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「赤穂温泉 絶景露天風呂の宿 銀波荘」へは、JR山陽本線・播州赤穂駅より路線バス約20分「御崎バス停」より徒歩1分・無料送迎あり／山陽自動車道・赤穂ＩＣより約10分。最寄りの播州赤穂駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「赤穂温泉 絶景露天風呂の宿 銀波荘」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「赤穂温泉 絶景露天風呂の宿 銀波荘」は『ＴＶや雑誌でも多数掲載！海と温泉が一体になって全身を包みこむ体験を堪能できる絶景露天風呂が。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「赤穂温泉 絶景露天風呂の宿 銀波荘」と「赤穂温泉 料理旅館 呑海楼」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「赤穂温泉 絶景露天風呂の宿 銀波荘」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「赤穂温泉 絶景露天風呂の宿 銀波荘」へは、JR山陽本線・播州赤穂駅より路線バス約20分「御崎バス停」より徒歩1分・無料送迎あり／山陽自動車道・赤穂ＩＣより約10分。最寄りの播州赤穂駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「赤穂温泉 絶景露天風呂の宿 銀波荘」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「赤穂温泉 絶景露天風呂の宿 銀波荘」は『ＴＶや雑誌でも多数掲載！海と温泉が一体になって全身を包みこむ体験を堪能できる絶景露天風呂が自慢の宿。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「赤穂温泉 絶景露天風呂の宿 銀波荘」と「赤穂温泉 料理旅館 呑海楼」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
 
         {/* セクション 1 */}
@@ -875,6 +882,16 @@ export default function Page() {
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"兵庫・赤穂＆日生：赤穂城跡・播磨灘インフィニティ温泉＆坂越かき宿 厳選ガイド"} url={"https://croud-travel.pages.dev/hyogo-ako-hinase-oyster-castle-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="hyogo-ako-hinase-oyster-castle-stay" />
 </div>

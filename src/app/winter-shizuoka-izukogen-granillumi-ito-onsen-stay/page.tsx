@@ -68,46 +68,8 @@ export default function IzukogenWinterPage() {
           "@type": "WebPage",
           "@id": "https://croud-travel.pages.dev/winter-shizuoka-izukogen-granillumi-ito-onsen-stay/"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://croud-travel.pages.dev/winter-shizuoka-izukogen-granillumi-ito-onsen-stay#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "伊豆高原グランイルミの開催期間と点灯時間は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "伊豆高原グランイルミは例年11月中旬から翌年8月末頃まで長期開催されます。11月・12月の点灯時間は17:00〜21:30頃（日没時間や曜日により変動あり）。伊豆シャボテン動物公園の敷地内特設エリアで開催され、東京ドーム約2個分に及ぶ広大な敷地が数百〜数千万球のLEDで埋め尽くされます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "グランイルミが「体験型イルミネーション」と呼ばれる理由は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "ただ見て歩くだけでなく、往復400mのきらめくイルミネーションの上空を滑空する「ジップライン〜流星〜」や、イルミの中を滑り降りるロングスライダー、実物大の動く恐竜エリアを巡るゴーカート、光と音のレーザーショーなど、アトラクションに乗って光の世界を全身で体感できるためです。全国イルミネーションアワードでプロが選ぶ第1位を連続受賞しています。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "冬の伊豆名物「金目鯛」が一番美味しい時期はいつですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "相模湾・駿河湾の金目鯛（特に地キンメと呼ばれる日帰り一本釣りの金目鯛）は、産卵を終えて冬の寒さに備えて餌をたっぷり食べる11月から2月にかけてが最も脂が乗る旬のトップシーズンです。煮付けにすると黄金色の脂がタレに溶け出し、身はふっくら柔らかく濃厚な旨味が堪能できます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "グランイルミ観賞時の服装と寒さ対策は？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "伊豆高原は海沿いですが高原地帯のため、夜間は11月下旬で5℃前後、12月には0℃近くまで冷え込みます。風が吹くと体感温度がさらに下がるため、風を通さない厚手のダウンジャケットやコート、手袋、マフラーを着用してください。敷地内は坂道や階段が多いため、歩きやすいフラットなスニーカーが必須です。"
-            }
-          }
-        ]
-      },
-      {
+      }
+      ,{
         "@type": "ItemList",
         "@id": "https://croud-travel.pages.dev/winter-shizuoka-izukogen-granillumi-ito-onsen-stay#hotels",
         "itemListElement": [
@@ -269,6 +231,13 @@ export default function IzukogenWinterPage() {
           </div>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6 drop-shadow-md">【11・12月伊豆高原グランイルミ】<br className="hidden sm:inline" />
             日本一の体験型イルミと伊東温泉・金目鯛姿煮宿5選</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
           <p className="text-sm sm:text-base md:text-lg text-stone-200 max-w-2xl mx-auto leading-relaxed drop-shadow">
             全国第1位に輝く体験型イルミ「伊豆高原グランイルミ」の圧倒的な光の祭典！ジップラインで光の海を飛び、伊豆高原の美肌温泉露天風呂と冬が旬の脂の乗った金目鯛姿煮に癒やされる冬休み。
           </p>
@@ -552,7 +521,7 @@ export default function IzukogenWinterPage() {
             </div>
             <div>
               <span className="text-xs font-bold text-purple-800 uppercase tracking-widest">Local Delicacies</span>
-              <h2 className="text-xl sm:text-2xl font-bold text-stone-900">11月・12月の伊豆半島で絶対に味わいたい絶品名物4選</h2>
+              <h2 className="text-xl sm:text-2xl font-bold text-stone-900">11月・12月の伊豆半島でぜひ味わいたい絶品名物4選</h2>
             </div>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -691,6 +660,16 @@ export default function IzukogenWinterPage() {
           
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
         <ShareButtons title={"【11・12月伊豆高原グランイルミ】日本一の体験型イルミと伊東温泉・金目鯛姿煮宿5選"} url={"https://croud-travel.pages.dev/winter-shizuoka-izukogen-granillumi-ito-onsen-stay/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="winter-shizuoka-izukogen-granillumi-ito-onsen-stay" />
 </div>

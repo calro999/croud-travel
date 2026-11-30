@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/yamanashi-grape-bus-tour-daytrip-guide/" },
-  title: "山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー・温泉付き最安比較",
+  title: "山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー",
   description: "2026年秋の山梨シャインマスカット狩り日帰りバスツアー特集！高級シャインマスカット食べ放題、勝沼ワイナリー試飲、ハーブ庭園散策、ほったらかし温泉立ち寄りなど、人気ツアーの最安値予約ガイド。",
   keywords: ["山梨", "シャインマスカット狩り", "日帰りバスツアー2026", "巨峰食べ放題", "勝沼ワイナリー", "温泉付き最安比較", "温泉宿"],
   openGraph: {
-    title: "山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー・温泉付き最安比較",
+    title: "山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー",
     description: "2026年秋の山梨シャインマスカット狩り日帰りバスツアー特集！高級シャインマスカット食べ放題、勝沼ワイナリー試飲、ハーブ庭園散策、ほったらかし温泉立ち寄りなど、人気ツアーの最安値予約ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー・温泉付き最安比較",
+    title: "山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー",
     description: "2026年秋の山梨シャインマスカット狩り日帰りバスツアー特集！高級シャインマスカット食べ放題、勝沼ワイナリー試飲、ハーブ庭園散策、ほったらかし温泉立ち寄りなど、人気ツアーの最安値予約ガイド。",
   }
 };
@@ -142,6 +142,13 @@ export default function YamanashiGrapeBusTourPage() {
           </div>
 
           <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「山梨 シャインマスカット狩り 日帰りバスツアー2026」<br /> 巨峰食べ放題＆勝沼ワイナリー・温泉付き最安比較</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
 
           <p className="text-xs md:text-sm text-purple-100/90 leading-relaxed font-medium">
             秋の味覚狩りの主役といえば、大粒で甘い高級シャインマスカット！マイカーで行くと中央道の渋滞やワイナリーでの運転手飲酒NGが悩みどころですが、日帰り観光バスツアーなら都内から乗っているだけで楽々到着＆ワインの無料試飲も思いっきり満喫できます。2026年秋の最新人気プランを徹底比較！
@@ -165,7 +172,7 @@ export default function YamanashiGrapeBusTourPage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー・温泉付き最安比較"} url={"https://croud-travel.pages.dev/yamanashi-grape-bus-tour-daytrip-guide/"} />
+        <ShareButtons title={"山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー"} url={"https://croud-travel.pages.dev/yamanashi-grape-bus-tour-daytrip-guide/"} />
       </div>
       </section>
 
@@ -357,7 +364,7 @@ export default function YamanashiGrapeBusTourPage() {
                         {hotel.hotelName}
                       </div>
                     )}
-                    {typeof hotel.hotelMinCharge === "number" && hotel.hotelMinCharge > 0 && (
+                    ,{typeof hotel.hotelMinCharge === "number" && hotel.hotelMinCharge > 0 && (
                       <span className="absolute bottom-2 right-2 text-[10px] font-black bg-slate-900/90 text-fuchsia-300 px-2 py-0.5 rounded">
                         目安 ¥{Number(hotel.hotelMinCharge).toLocaleString()}〜
                       </span>
@@ -414,7 +421,17 @@ export default function YamanashiGrapeBusTourPage() {
       </section>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー・温泉付き最安比較"} url={"https://croud-travel.pages.dev/yamanashi-grape-bus-tour-daytrip-guide/"} />
+        <ShareButtons title={"山梨 シャインマスカット狩り 日帰りバスツアー2026：巨峰食べ放題＆勝沼ワイナリー"} url={"https://croud-travel.pages.dev/yamanashi-grape-bus-tour-daytrip-guide/"} />
+      </div>
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
       </div>
       <HubRelatedPosts currentSlug="yamanashi-grape-bus-tour-daytrip-guide" />
 </div>

@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手',
+  title: '世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税',
   description: '10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の冬の温泉情緒！月見坂を覆う冬景色のトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。',
   keywords: ["世界遺産", "平泉中尊寺の月見坂冬の温泉情緒", "花巻温泉郷の名湯！佳松園", "藤三旅館", "廣美亭×ふるさと納税", "2026年末・冬休み対応", "岩手"],
   alternates: {
-    canonical: "https://croud-travel.pages.dev/furusato-tax-iwate-hanamaki-tsunagi-autumn-stay/"
+    canonical: "https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/"
   },
   openGraph: {
-    title: '【12/31締切】世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手',
+    title: '世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税',
     description: '10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の冬の温泉情緒！月見坂を覆う冬景色のトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay/',
     siteName: '旅宿クラウド',
@@ -47,7 +47,7 @@ export default function FeatureArticlePage() {
     <main className="min-h-screen bg-stone-100/60 text-stone-900 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"「花巻温泉 佳松園」へのアクセスや移動方法について","acceptedAnswer":{"@type":"Answer","text":"「花巻温泉 佳松園」へは、花巻IC：右折後直進4km（5分）、JR新花巻駅・JR花巻駅：無料送迎バス20分（定時運行・完全予約制）。最寄りの新花巻駅からの経路案内も充実しています。"}},{"@type":"Question","name":"「花巻温泉 佳松園」の魅力や予約時のポイントは？","acceptedAnswer":{"@type":"Answer","text":"「花巻温泉 佳松園」は『とろとろの湯と心に残るおもてなし。特別な日を佳松園で過ごす愉しみ。花巻ICよりわずか5分の。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}},{"@type":"Question","name":"プラン選びや宿の比較で意識すべき点は？","acceptedAnswer":{"@type":"Answer","text":"「花巻温泉 佳松園」と「岩手 花巻温泉郷 鉛温泉 藤三旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「花巻温泉 佳松園」へのアクセスや移動方法について", "acceptedAnswer": {"@type": "Answer", "text": "A. 「花巻温泉 佳松園」へは、花巻IC：右折後直進4km（5分）、JR新花巻駅・JR花巻駅：無料送迎バス20分（定時運行・完全予約制）。最寄りの新花巻駅からの経路案内も充実しています。"}}, {"@type": "Question", "name": "Q. 「花巻温泉 佳松園」の魅力や予約時のポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「花巻温泉 佳松園」は『とろとろの湯と心に残るおもてなし。特別な日を佳松園で過ごす愉しみ。花巻ICよりわずか5分の別世界。』という点が旅行者から高く支持されています。連休や人気シーズンは予約が集中しやすいため、空室状況はお早めのチェックが安心です。"}}, {"@type": "Question", "name": "Q. プラン選びや宿の比較で意識すべき点は？", "acceptedAnswer": {"@type": "Answer", "text": "A. 「花巻温泉 佳松園」と「岩手 花巻温泉郷 鉛温泉 藤三旅館」はそれぞれ立地や施設設備に独自の魅力があります。湯巡り重視か、料理やお部屋の寛ぎ重視かなど、今回の旅の目的に合わせてお選びください。"}}]}) }}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
@@ -67,7 +67,14 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               平泉中尊寺冬の温泉情緒＆花巻温泉郷特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税厳選ガイド岩手</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">世界遺産・平泉中尊寺の月見坂冬景色と名湯＆花巻温泉郷の名湯！佳松園・藤三旅館・廣美亭×ふるさと納税</h1>
+        <div className="my-2 flex items-center justify-center gap-2">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
+            <span>PR</span>
+            <span>※本記事にはプロモーション（広告）が含まれています。</span>
+          </span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+        </div>
             <p className="text-stone-300 text-sm md:text-base max-w-3xl leading-relaxed">
               10月下旬〜11月上旬に見頃を迎える世界遺産・平泉「中尊寺」「毛越寺」の冬の温泉情緒！月見坂を覆う冬景色のトンネルと金色堂、宮沢賢治ゆかりの花巻温泉郷「佳松園」「鉛温泉 藤三旅館」「廣美亭」で白猿の湯や前沢牛会席を堪能。楽天ふるさと納税トラベルクーポンで実質2,000円で泊まる岩手秋旅ガイド。
             </p>
@@ -145,7 +152,7 @@ export default function FeatureArticlePage() {
             
             <div key="hanamaki_kashoen" className="bg-white rounded-3xl border border-stone-200/90 shadow-md overflow-hidden hover:shadow-xl transition duration-300">
               <div className="bg-gradient-to-r from-amber-700 to-amber-900 text-amber-50 px-6 py-3 text-xs md:text-sm font-bold flex justify-between items-center">
-                <span>南部赤松林に囲まれた花巻随一の最高級数寄屋造り旅館！とろとろの美肌湯と極上会席</span>
+                <span>南部赤松林に囲まれた花巻随一の極上数寄屋造り旅館！とろとろの美肌湯と極上会席</span>
                 <span className="bg-amber-500/30 text-amber-200 text-xs px-2.5 py-0.5 rounded-full border border-amber-400/40">厳選名宿 第1選</span>
               </div>
               <div className="p-6 md:p-8 space-y-6">
@@ -516,7 +523,7 @@ export default function FeatureArticlePage() {
       </div>
       
       {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表 */}
-      {/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
+      ,{/* 📊 【楽天トラベル公式連携】宿泊クーポン額面＆有効期限早見表（一般的仕組み） */}
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-3">
           <div className="border-b border-stone-800 pb-2">
@@ -569,6 +576,16 @@ export default function FeatureArticlePage() {
         </div>
       </section>
     
+      
+      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
+          <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
+        </h2>
+        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
+          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
+          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="furusato-tax-hiraizumi-chusonji-hanamaki-autumn-stay" />
 </div>
         </section>
