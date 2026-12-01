@@ -130,5 +130,127 @@ export const PREFECTURE_PROPER_NOUN_GUIDES: Record<string, PrefProperNounGuide> 
         "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D2880"
       }
     ]
+  },
+  "yamaguchi": {
+    "h2_1": "湯田温泉 西の雅常盤・長門湯本温泉の最新比較",
+    "intro": "山口県の温泉旅では、JR新山口駅から近く女将劇場でも知られる「湯田温泉 西の雅常盤」と、音信川沿いのそぞろ歩きが人気の「長門湯本温泉」が二大拠点です。アクセス利便性と温泉街の風情を実測データで比較しました。",
+    "h2_2": "新山口駅からの車なし移動と萩・長門のバス便",
+    "qa": "山口県は観光スポット（角島大橋・元乃隅神社・秋吉台・萩）が広範囲に点在しています。車なしで効率よく巡る場合は、新山口駅または湯田温泉を拠点に、防長バスやJR山陰本線・美祢線の接続時刻を事前に確認し、長門湯本温泉で1泊するルートが無理なく楽しめます。",
+    "hotels": [
+      {
+        "hotelNo": 15771,
+        "hotelName": "湯田温泉　西の雅　常盤",
+        "hotelMinCharge": 7370,
+        "reviewAverage": 3.93,
+        "reviewCount": 3719,
+        "nearestStation": "湯田温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15771"
+      },
+      {
+        "hotelNo": 5670,
+        "hotelName": "長門湯本温泉　山村別館",
+        "hotelMinCharge": 9700,
+        "reviewAverage": 4.22,
+        "reviewCount": 1061,
+        "nearestStation": "長門湯本",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5670"
+      },
+      {
+        "hotelNo": 14980,
+        "hotelName": "長門湯本温泉　楊貴妃浪漫の宿　玉仙閣",
+        "hotelMinCharge": 11000,
+        "reviewAverage": 4.38,
+        "reviewCount": 816,
+        "nearestStation": "長門湯本",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14980"
+      }
+    ]
+  },
+  "tottori": {
+    "h2_1": "皆生温泉 華水亭・三朝温泉 斉木別館の比較",
+    "intro": "鳥取県の代表的な温泉地として、日本海を望む米子市の「皆生温泉 華水亭」と、世界屈指のラドン泉を誇る「三朝温泉 斉木別館」があります。海沿いのリゾート感と山あいの名湯湯治の料金帯・評価を比較できます。",
+    "h2_2": "米子駅・倉吉駅からの鳥取砂丘アクセス注意点",
+    "qa": "鳥取砂丘（鳥取駅周辺）と皆生温泉（米子駅）・三朝温泉（倉吉駅）は東西に約50〜90km離れています。JR山陰本線の特急（スーパーまつかぜ等）は1〜2時間に1本程度のため、乗り遅れると待ち時間が長くなります。鉄道の時刻表に合わせて宿の送迎を予約しておくことが重要です。",
+    "hotels": [
+      {
+        "hotelNo": 2038,
+        "hotelName": "皆生温泉　華水亭",
+        "hotelMinCharge": 11000,
+        "reviewAverage": 4.57,
+        "reviewCount": 1004,
+        "nearestStation": "米子",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D2038"
+      },
+      {
+        "hotelNo": 4871,
+        "hotelName": "大江戸温泉物語Ｐｒｅｍｉｕｍ　斉木別館",
+        "hotelMinCharge": 11700,
+        "reviewAverage": 4.03,
+        "reviewCount": 1448,
+        "nearestStation": "倉吉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4871"
+      }
+    ]
+  },
+  "wakayama": {
+    "h2_1": "南紀白浜・勝浦温泉の代表宿と最新料金データ",
+    "intro": "和歌山県の海沿い温泉リゾートでは、パンダで知られる白浜エリアや、マグロと大洞窟風呂が名物の「南紀勝浦温泉（紀伊勝浦駅）」が高い人気を集めています。楽天トラベルの最新実測データから勝浦エリアの代表宿を整理しました。",
+    "h2_2": "JR白浜駅・紀伊勝浦駅への特急くろしお利用のコツ",
+    "qa": "新大阪・天王寺方面からJR特急くろしおで南紀エリアへ向かう場合、白浜駅まで約2時間20分、紀伊勝浦駅までは約3時間40分かかります。車内販売がない区間もあるため、乗車前に飲み物や軽食を用意し、海側の座席（A席側）を指定すると車窓の太平洋を満喫できます。",
+    "hotels": [
+      {
+        "hotelNo": 68247,
+        "hotelName": "南紀勝浦温泉　くつろぎの宿　料理旅館　万清楼",
+        "hotelMinCharge": 11550,
+        "reviewAverage": 4.39,
+        "reviewCount": 841,
+        "nearestStation": "紀伊勝浦",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D68247"
+      },
+      {
+        "hotelNo": 75227,
+        "hotelName": "勝浦温泉　休暇村　南紀勝浦",
+        "hotelMinCharge": 11000,
+        "reviewAverage": 4.38,
+        "reviewCount": 659,
+        "nearestStation": "宇久井",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D75227"
+      }
+    ]
+  },
+  "kagoshima": {
+    "h2_1": "城山ホテル鹿児島・霧島観光ホテルの最新比較",
+    "intro": "鹿児島県では、桜島を一望する高台に建つ「城山ホテル鹿児島（鹿児島中央駅）」と、霧島連山の自然の中で硫黄泉が楽しめる「霧島観光ホテル（霧島神宮駅）」が代表格です。市街地グルメ拠点と温泉リゾート拠点の比較に最適です。",
+    "h2_2": "鹿児島中央駅・鹿児島空港からの離島・温泉移動",
+    "qa": "桜島へは鹿児島本港から桜島フェリーが24時間運航（約15分）しており、車なしでも気軽に渡れます。一方、霧島温泉郷や指宿方面はバス・JRの本数が限られるため、空港連絡バスと宿の送迎時間を確認してからスケジュールを組むと安心です。",
+    "hotels": [
+      {
+        "hotelNo": 5305,
+        "hotelName": "ＳＨＩＲＯＹＡＭＡ　ＨＯＴＥＬ　ｋａｇｏｓｈｉｍａ（城山ホテル鹿児島）",
+        "hotelMinCharge": 13750,
+        "reviewAverage": 4.64,
+        "reviewCount": 4039,
+        "nearestStation": "鹿児島中央",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5305"
+      },
+      {
+        "hotelNo": 16708,
+        "hotelName": "霧島の森に佇むオーベルジュ　ＡＵＢＥＧＩＯ霧島観光ホテル",
+        "hotelMinCharge": 8800,
+        "reviewAverage": 4.41,
+        "reviewCount": 2895,
+        "nearestStation": "霧島神宮",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16708"
+      },
+      {
+        "hotelNo": 149083,
+        "hotelName": "愛犬と泊まれる宿　Ｄ＋ＫＩＲＩＳＨＩＭＡ",
+        "hotelMinCharge": 23670,
+        "reviewAverage": 4.72,
+        "reviewCount": 284,
+        "nearestStation": "霧島神宮",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D149083"
+      }
+    ]
   }
 };
