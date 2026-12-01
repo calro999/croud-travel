@@ -750,5 +750,494 @@ export const PREFECTURE_PROPER_NOUN_GUIDES: Record<string, PrefProperNounGuide> 
         "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1426"
       }
     ]
+  },
+  "iwate": {
+    "h2_1": "花巻温泉 佳松園・盛岡グランドホテルの比較",
+    "intro": "岩手県では、南部赤松林に囲まれた数寄屋造りの名宿「花巻温泉 佳松園」と、盛岡市街地を見渡す高台に建つ老舗「盛岡グランドホテル」が代表格です。温泉旅館ステイと盛岡グルメ拠点の料金・評価を比較しました。",
+    "h2_2": "新花巻駅・盛岡駅からの無料送迎と冬季移動",
+    "qa": "東北新幹線「新花巻駅」から花巻温泉郷へは無料送迎バスや路線バスが運行しています。盛岡市内から小岩井農場や八幡平方面へ足を延ばす場合は、冬期の積雪・凍結に備えて駅発着の定期観光バスや路線バスを利用すると安心です。",
+    "hotels": [
+      {
+        "hotelNo": 13482,
+        "hotelName": "花巻温泉　佳松園",
+        "hotelMinCharge": 18700,
+        "reviewAverage": 4.68,
+        "reviewCount": 1152,
+        "nearestStation": "新花巻",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13482"
+      },
+      {
+        "hotelNo": 5767,
+        "hotelName": "盛岡グランドホテルアネックス",
+        "hotelMinCharge": 2768,
+        "reviewAverage": 4.07,
+        "reviewCount": 2673,
+        "nearestStation": "盛岡",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5767"
+      }
+    ]
+  },
+  "kagawa": {
+    "h2_1": "高松国際ホテルと琴平・高松エリアの拠点比較",
+    "intro": "香川県では、栗林公園や高松港（直島・小豆島フェリー乗り場）へのアクセス拠点となる高松市内の「高松国際ホテル」や、こんぴらさん参拝の拠点となる琴平温泉エリアの宿が人気です。",
+    "h2_2": "高松駅・高松港からの離島フェリーと讃岐うどん巡り",
+    "qa": "直島や小豆島へ渡る場合は高松港からのフェリー時刻を軸に行程を組むのが基本です。讃岐うどんの名店は早朝から昼過ぎに閉まる店が多いため、高松市内のホテルに宿泊して朝一で巡るのが最も効率的です。",
+    "hotels": [
+      {
+        "hotelNo": 13730,
+        "hotelName": "高松国際ホテル",
+        "hotelMinCharge": 2900,
+        "reviewAverage": 4.37,
+        "reviewCount": 3358,
+        "nearestStation": "高松（香川）",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13730"
+      }
+    ]
+  },
+  "kanagawa": {
+    "h2_1": "箱根湯本温泉 天成園と県内主要エリアの比較",
+    "intro": "神奈川県を代表する温泉地・箱根湯本では、全長17mの天空大露天風呂が名物の「箱根湯本温泉 天成園」が高い人気を誇ります。都心からの日帰り・1泊2日旅行の拠点として最新料金と評価を整理しました。",
+    "h2_2": "箱根湯本駅からの徒歩ルートと週末の道路渋滞対策",
+    "qa": "週末の箱根エリアは国道1号線や箱根新道が激しく渋滞します。新宿駅から小田急ロマンスカーで箱根湯本駅へ入り、駅からは温泉街の散策を兼ねて徒歩または箱根登山鉄道・バスで移動するのが時間を読みやすく確実です。",
+    "hotels": [
+      {
+        "hotelNo": 84721,
+        "hotelName": "箱根湯本温泉　天成園",
+        "hotelMinCharge": 10769,
+        "reviewAverage": 4.28,
+        "reviewCount": 4992,
+        "nearestStation": "箱根湯本",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D84721"
+      }
+    ]
+  },
+  "kochi": {
+    "h2_1": "高知市・城西館と三翠園の最新料金・口コミ比較",
+    "intro": "高知県では、坂本龍馬ゆかりの老舗「城西館」と、天然温泉を敷地内に備える「三翠園」が高知城・ひろめ市場周辺の二大名宿です。最新の楽天トラベル実測データをもとに比較しました。",
+    "h2_2": "JR高知駅からの路面電車移動とひろめ市場の混雑",
+    "qa": "JR高知駅から城西館・三翠園方面へはとさでん交通の路面電車で数分と便利です。ひろめ市場は週末の夕方に席が埋まりやすいため、宿の夕食プランでカツオのたたきや皿鉢料理を予約しておくか、早めの時間帯に訪れるのがおすすめです。",
+    "hotels": [
+      {
+        "hotelNo": 8075,
+        "hotelName": "城西館（じょうせいかん）",
+        "hotelMinCharge": 10999,
+        "reviewAverage": 4.64,
+        "reviewCount": 3724,
+        "nearestStation": "高知",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8075"
+      },
+      {
+        "hotelNo": 17777,
+        "hotelName": "高知城下の天然温泉　三翠園（さんすいえん）",
+        "hotelMinCharge": 7700,
+        "reviewAverage": 4.29,
+        "reviewCount": 2655,
+        "nearestStation": "高知",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D17777"
+      }
+    ]
+  },
+  "kumamoto": {
+    "h2_1": "黒川温泉・熊本ホテルキャッスルの最新料金比較",
+    "intro": "熊本県では、入湯手形で湯めぐりが楽しめる阿蘇郡南小国町の「黒川温泉」と、熊本城の目の前に位置する伝統のシティホテル「熊本ホテルキャッスル」が目的別に選ばれています。",
+    "h2_2": "熊本駅・阿蘇くまもと空港からの黒川温泉バス移動",
+    "qa": "黒川温泉には鉄道が通っていないため、車なしの場合は熊本駅・熊本桜町バスターミナル・阿蘇くまもと空港から発着する九州横断バス（予約制）を利用します。山間部のため冬季は路面凍結に注意が必要です。",
+    "hotels": [
+      {
+        "hotelNo": 31796,
+        "hotelName": "黒川温泉　湯峡の響き　優彩",
+        "hotelMinCharge": 22990,
+        "reviewAverage": 4.29,
+        "reviewCount": 2201,
+        "nearestStation": "阿蘇",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31796"
+      },
+      {
+        "hotelNo": 67258,
+        "hotelName": "黒川温泉　旅館　美里",
+        "hotelMinCharge": 14300,
+        "reviewAverage": 4.63,
+        "reviewCount": 463,
+        "nearestStation": "阿蘇",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67258"
+      },
+      {
+        "hotelNo": 4725,
+        "hotelName": "黒川温泉　夢龍胆",
+        "hotelMinCharge": 15400,
+        "reviewAverage": 4.14,
+        "reviewCount": 427,
+        "nearestStation": "阿蘇",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4725"
+      },
+      {
+        "hotelNo": 841,
+        "hotelName": "熊本ホテルキャッスル",
+        "hotelMinCharge": 4800,
+        "reviewAverage": 4.42,
+        "reviewCount": 1937,
+        "nearestStation": "熊本",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D841"
+      }
+    ]
+  },
+  "kyoto": {
+    "h2_1": "嵐山温泉 花伝抄・京都センチュリーホテル比較",
+    "intro": "京都府では、阪急嵐山駅目の前で5つの貸切風呂が人気の「嵐山温泉 花伝抄」と、JR京都駅中央口から徒歩すぐの「京都センチュリーホテル」が観光スタイルに応じて選ばれています。",
+    "h2_2": "京都駅からの嵐山アクセスと朝観光のすすめ",
+    "qa": "嵐山・渡月橋周辺や清水寺は日中に大変混雑するため、JR嵯峨野線で早朝に嵐山へ入るか、花伝抄など嵐山エリアに宿泊して朝の静かな竹林の小径を散策するルートが快適です。",
+    "hotels": [
+      {
+        "hotelNo": 130702,
+        "hotelName": "京都　嵐山温泉　花伝抄（共立リゾート）（２０２６年５月１日リニューアルオープン）",
+        "hotelMinCharge": 31700,
+        "reviewAverage": 4.46,
+        "reviewCount": 2004,
+        "nearestStation": "嵐山（阪急）",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130702"
+      },
+      {
+        "hotelNo": 1369,
+        "hotelName": "京都センチュリーホテル",
+        "hotelMinCharge": 6750,
+        "reviewAverage": 4.47,
+        "reviewCount": 4857,
+        "nearestStation": "京都",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1369"
+      }
+    ]
+  },
+  "mie": {
+    "h2_1": "鳥羽国際ホテル・伊勢神泉の最新料金・評価比較",
+    "intro": "三重県では、鳥羽湾を一望するリゾート「鳥羽国際ホテル」と、伊勢市駅目の前で天然温泉露天風呂付き客室を備える「伊勢外宮参道 伊勢神泉」が伊勢志摩観光の定番拠点です。",
+    "h2_2": "近鉄伊勢市駅・鳥羽駅からの伊勢神宮参拝ルート",
+    "qa": "伊勢神宮は外宮から内宮の順に参拝するのが習わしです。伊勢神泉に宿泊すれば早朝に徒歩で外宮へ参拝でき、そのまま路線バスで内宮・おかげ横丁へ向かうことで駐車場待ちの渋滞を避けられます。",
+    "hotels": [
+      {
+        "hotelNo": 8529,
+        "hotelName": "鳥羽国際ホテル",
+        "hotelMinCharge": 12100,
+        "reviewAverage": 4.45,
+        "reviewCount": 1175,
+        "nearestStation": "鳥羽",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8529"
+      },
+      {
+        "hotelNo": 8528,
+        "hotelName": "鳥羽国際ホテル　潮路亭",
+        "hotelMinCharge": 12584,
+        "reviewAverage": 4.54,
+        "reviewCount": 1006,
+        "nearestStation": "鳥羽",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8528"
+      },
+      {
+        "hotelNo": 142619,
+        "hotelName": "伊勢外宮参道　伊勢神泉",
+        "hotelMinCharge": 22150,
+        "reviewAverage": 4.55,
+        "reviewCount": 1467,
+        "nearestStation": "伊勢市",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D142619"
+      }
+    ]
+  },
+  "miyagi": {
+    "h2_1": "秋保温泉 佐勘・メトロポリタン仙台の最新比較",
+    "intro": "宮城県では、伊達政宗公ゆかりの湯として知られる「秋保温泉 伝承千年の宿 佐勘」と、JR仙台駅直結の「ホテルメトロポリタン仙台」が温泉・市街地の代表的な宿泊先です。",
+    "h2_2": "JR仙台駅からの秋保温泉バス移動と松島観光",
+    "qa": "秋保温泉へはJR仙台駅西口バスプールから宮城交通バスまたは宿の無料送迎バス（要予約）で約30〜50分です。松島方面へはJR仙石線で松島海岸駅まで約40分と鉄道でスムーズにアクセスできます。",
+    "hotels": [
+      {
+        "hotelNo": 63615,
+        "hotelName": "伝承千年の宿　佐勘",
+        "hotelMinCharge": 16720,
+        "reviewAverage": 4.43,
+        "reviewCount": 2238,
+        "nearestStation": "仙台",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D63615"
+      },
+      {
+        "hotelNo": 187280,
+        "hotelName": "夜を彩る大人の宿　秋保風雅",
+        "hotelMinCharge": 9900,
+        "reviewAverage": 4.36,
+        "reviewCount": 846,
+        "nearestStation": "仙台",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D187280"
+      },
+      {
+        "hotelNo": 389,
+        "hotelName": "ホテルメトロポリタン仙台",
+        "hotelMinCharge": 6500,
+        "reviewAverage": 4.47,
+        "reviewCount": 4295,
+        "nearestStation": "仙台",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D389"
+      },
+      {
+        "hotelNo": 160731,
+        "hotelName": "ホテルメトロポリタン仙台イースト",
+        "hotelMinCharge": 9000,
+        "reviewAverage": 4.49,
+        "reviewCount": 1660,
+        "nearestStation": "仙台",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D160731"
+      },
+      {
+        "hotelNo": 197693,
+        "hotelName": "ホテルメトロポリタンベース仙台",
+        "hotelMinCharge": 6750,
+        "reviewAverage": 4.57,
+        "reviewCount": 161,
+        "nearestStation": "仙台",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D197693"
+      }
+    ]
+  },
+  "miyazaki": {
+    "h2_1": "ソレスト高千穂ホテルと宮崎県主要エリア比較",
+    "intro": "宮崎県北部の神話の里・高千穂エリアでは、高千穂バスセンターから徒歩圏内の「ソレスト高千穂ホテル」が観光拠点として人気です。宮崎市内のリゾートエリアと合わせて移動計画を立てるのがポイントです。",
+    "h2_2": "高千穂峡の貸しボート予約と車なしバス移動",
+    "qa": "高千穂峡の貸しボートは事前Web予約制となっており、当日現地での乗船は困難な場合があります。また鉄道がないため、車なしの場合は熊本駅・延岡駅・宮崎空港方面からの高速・路線バス時刻を事前に確認しておきましょう。",
+    "hotels": [
+      {
+        "hotelNo": 165619,
+        "hotelName": "ソレスト高千穂ホテル",
+        "hotelMinCharge": 12950,
+        "reviewAverage": 4.07,
+        "reviewCount": 333,
+        "nearestStation": "延岡",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D165619"
+      }
+    ]
+  },
+  "nagasaki": {
+    "h2_1": "雲仙温泉 九州ホテル・ホテルニュー長崎の比較",
+    "intro": "長崎県では、雲仙地獄の目の前に建つ「雲仙温泉 九州ホテル」と、JR長崎駅に隣接しグラバー園や出島観光に便利な「ホテルニュー長崎」が温泉と市街地それぞれの代表格です。",
+    "h2_2": "西九州新幹線 長崎駅からの雲仙・市内移動",
+    "qa": "長崎市内は路面電車が網羅されており車なしで快適に巡れます。雲仙温泉へはJR諫早駅から島鉄バスで約80分、または長崎駅前から直通路線バスが運行しているため、乗り継ぎ時刻を確認して向かいましょう。",
+    "hotels": [
+      {
+        "hotelNo": 4915,
+        "hotelName": "雲仙九州ホテル",
+        "hotelMinCharge": 37400,
+        "reviewAverage": 4.61,
+        "reviewCount": 794,
+        "nearestStation": "諫早",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4915"
+      },
+      {
+        "hotelNo": 4629,
+        "hotelName": "ホテルニュー長崎（ＨＯＴＥＬ　ＮＥＷ　ＮＡＧＡＳＡＫＩ）",
+        "hotelMinCharge": 4880,
+        "reviewAverage": 4.43,
+        "reviewCount": 1231,
+        "nearestStation": "長崎（長崎）",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4629"
+      }
+    ]
+  },
+  "nara": {
+    "h2_1": "奈良ホテル・リブマックス奈良駅前の最新比較",
+    "intro": "奈良県では、明治42年創業のクラシックホテル「奈良ホテル」と、JR奈良駅至近で機能的に泊まれる「ホテルリブマックス奈良駅前」が予算・目的に応じて選ばれています。",
+    "h2_2": "JR奈良駅・近鉄奈良駅からの東大寺・春日大社移動",
+    "qa": "奈良公園・東大寺・春日大社へは近鉄奈良駅の方が徒歩圏内で近く、JR奈良駅からは奈良交通バスまたは徒歩約15〜20分です。夜間は周辺飲食店の閉店が早いため、夕食場所を事前に決めておくと安心です。",
+    "hotels": [
+      {
+        "hotelNo": 1148,
+        "hotelName": "奈良ホテル",
+        "hotelMinCharge": 17800,
+        "reviewAverage": 4.68,
+        "reviewCount": 1761,
+        "nearestStation": "近鉄奈良",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1148"
+      },
+      {
+        "hotelNo": 198012,
+        "hotelName": "ホテルリブマックス奈良駅前",
+        "hotelMinCharge": 3400,
+        "reviewAverage": 3.5,
+        "reviewCount": 12,
+        "nearestStation": "近鉄奈良",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D198012"
+      }
+    ]
+  },
+  "niigata": {
+    "h2_1": "月岡温泉 華鳳・ホテルオークラ新潟の最新比較",
+    "intro": "新潟県では、エメラルドグリーンの硫黄泉と広大な庭園が魅力の「月岡温泉 白玉の湯 華鳳」と、信濃川萬代橋のたもとに建つ「ホテルオークラ新潟」が代表施設です。",
+    "h2_2": "JR新潟駅からの月岡温泉シャトルバスと冬期対策",
+    "qa": "月岡温泉へはJR白新線・羽越本線の豊栄駅からシャトルバスで約20分です。冬季は積雪があるため、新幹線の到着時刻に合わせた送迎・シャトルバスの利用をおすすめします。",
+    "hotels": [
+      {
+        "hotelNo": 136986,
+        "hotelName": "月岡温泉　白玉の湯華鳳　別邸越の里",
+        "hotelMinCharge": 44000,
+        "reviewAverage": 4.7,
+        "reviewCount": 226,
+        "nearestStation": "豊栄",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D136986"
+      },
+      {
+        "hotelNo": 32388,
+        "hotelName": "月岡温泉　白玉の湯　華鳳",
+        "hotelMinCharge": 23100,
+        "reviewAverage": 4.76,
+        "reviewCount": 1813,
+        "nearestStation": "豊栄",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D32388"
+      },
+      {
+        "hotelNo": 29709,
+        "hotelName": "月岡温泉　白玉の湯　泉慶",
+        "hotelMinCharge": 17600,
+        "reviewAverage": 4.75,
+        "reviewCount": 1904,
+        "nearestStation": "月岡（新潟）",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29709"
+      },
+      {
+        "hotelNo": 965,
+        "hotelName": "ホテルオークラ新潟",
+        "hotelMinCharge": 4200,
+        "reviewAverage": 4.17,
+        "reviewCount": 4235,
+        "nearestStation": "新潟",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D965"
+      }
+    ]
+  },
+  "oita": {
+    "h2_1": "別府 杉乃井ホテル・由布院温泉の最新料金比較",
+    "intro": "おんせん県・大分では、棚湯やアクアガーデンでファミリーにも人気の「別府温泉 杉乃井ホテル」と、金鱗湖や由布岳を望む「由布院温泉」の宿が二大温泉地として圧倒的な人気を誇ります。",
+    "h2_2": "JR別府駅・由布院駅からのシャトルバスと特急予約",
+    "qa": "博多駅から由布院・別府へはJR特急「ゆふいんの森」や「ソニック」が便利です。特に「ゆふいんの森」は全席指定で人気が高いため早めの予約が必須です。杉乃井ホテルへは別府駅西口から無料シャトルバスが運行しています。",
+    "hotels": [
+      {
+        "hotelNo": 5547,
+        "hotelName": "別府温泉　杉乃井ホテル（オリックスホテルズ＆リゾーツ）",
+        "hotelMinCharge": 22000,
+        "reviewAverage": 4.63,
+        "reviewCount": 13453,
+        "nearestStation": "別府（大分）",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5547"
+      },
+      {
+        "hotelNo": 20591,
+        "hotelName": "由布院温泉　由布院ことぶき　花の庄",
+        "hotelMinCharge": 13530,
+        "reviewAverage": 3.68,
+        "reviewCount": 467,
+        "nearestStation": "湯布院",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20591"
+      },
+      {
+        "hotelNo": 195540,
+        "hotelName": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　由布院温泉",
+        "hotelMinCharge": 10944,
+        "reviewAverage": 4.53,
+        "reviewCount": 230,
+        "nearestStation": "由布院",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D195540"
+      },
+      {
+        "hotelNo": 75289,
+        "hotelName": "由布院温泉　東匠庵",
+        "hotelMinCharge": 19360,
+        "reviewAverage": 4.43,
+        "reviewCount": 819,
+        "nearestStation": "由布院",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D75289"
+      }
+    ]
+  },
+  "okayama": {
+    "h2_1": "倉敷アイビースクエア・湯郷温泉の最新料金比較",
+    "intro": "岡山県では、倉敷美観地区の歴史的建造物を再生した「倉敷アイビースクエア」と、美作三湯のひとつ「湯郷温泉」の宿が、街歩きと温泉旅の代表的な拠点です。",
+    "h2_2": "JR岡山駅・倉敷駅からの美観地区・湯郷温泉移動",
+    "qa": "倉敷美観地区へはJR倉敷駅南口から徒歩約15分です。湯郷温泉へ車なしで向かう場合はJR岡山駅から宇野バスで約90分、またはJR林野駅からバス・タクシーを利用します。",
+    "hotels": [
+      {
+        "hotelNo": 8957,
+        "hotelName": "倉敷アイビースクエア",
+        "hotelMinCharge": 5600,
+        "reviewAverage": 4.56,
+        "reviewCount": 2804,
+        "nearestStation": "倉敷",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8957"
+      },
+      {
+        "hotelNo": 50788,
+        "hotelName": "吉井旅館",
+        "hotelMinCharge": 15950,
+        "reviewAverage": 4.5,
+        "reviewCount": 49,
+        "nearestStation": "倉敷",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D50788"
+      },
+      {
+        "hotelNo": 145007,
+        "hotelName": "あぶと倉敷館",
+        "hotelMinCharge": 11500,
+        "reviewAverage": 4.67,
+        "reviewCount": 55,
+        "nearestStation": "倉敷",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D145007"
+      },
+      {
+        "hotelNo": 10949,
+        "hotelName": "湯郷温泉　やさしさの宿　竹亭",
+        "hotelMinCharge": 7150,
+        "reviewAverage": 4.29,
+        "reviewCount": 2022,
+        "nearestStation": "岡山",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D10949"
+      },
+      {
+        "hotelNo": 67099,
+        "hotelName": "湯郷温泉　ホテル湯の杜（旧：ホテル湯の杜美春閣）",
+        "hotelMinCharge": 13500,
+        "reviewAverage": 4.62,
+        "reviewCount": 1424,
+        "nearestStation": "林野",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67099"
+      },
+      {
+        "hotelNo": 16611,
+        "hotelName": "湯郷温泉　和モダンな宿　かつらぎ",
+        "hotelMinCharge": 3500,
+        "reviewAverage": 3.81,
+        "reviewCount": 1101,
+        "nearestStation": "林野",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16611"
+      }
+    ]
+  },
+  "okinawa": {
+    "h2_1": "ハレクラニ沖縄・オリエンタルホテル沖縄の比較",
+    "intro": "沖縄県恩納村・名護エリアでは、全室オーシャンビューの最高級リゾート「ハレクラニ沖縄」と、やんばるの森と東シナ海を望む「オリエンタルホテル 沖縄リゾート＆スパ」が注目されています。",
+    "h2_2": "那覇空港からのリムジンバス移動とレンタカー対策",
+    "qa": "恩納村・名護エリアへは那覇空港から沖縄自動車道経由で約70〜90分かかります。レンタカーが混雑する時期は、那覇空港から主要リゾートホテルへ直行する空港リムジンバスを事前予約しておくと快適に移動できます。",
+    "hotels": [
+      {
+        "hotelNo": 172611,
+        "hotelName": "ハレクラニ沖縄",
+        "hotelMinCharge": 29095,
+        "reviewAverage": 4.84,
+        "reviewCount": 802,
+        "nearestStation": "那覇空港",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D172611"
+      },
+      {
+        "hotelNo": 182630,
+        "hotelName": "オリエンタルホテル　沖縄リゾート＆スパ",
+        "hotelMinCharge": 9246,
+        "reviewAverage": 4.51,
+        "reviewCount": 951,
+        "nearestStation": "那覇空港",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D182630"
+      }
+    ]
   }
 };
