@@ -1,0 +1,605 @@
+{
+  "cave-bath-geothermal-secret-onsen-hotels-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:33.457Z",
+      "keyword": "洞窟風呂 温泉",
+      "hotels": [
+        {
+          "hotelNo": 11228,
+          "hotelName": "洞窟風呂の宿　百楽荘",
+          "hotelMinCharge": 16874,
+          "reviewAverage": 4.72,
+          "reviewCount": 2727,
+          "address": "石川県鳳珠郡能登町越坂11-34",
+          "access": "金沢駅から車で2時間半　金沢駅バスで3時間半　能登空港からタクシーで30分／バス停「九十九湾」送迎有り（要予約）",
+          "nearestStation": "九十九湾小木",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D11228",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D11228%26f_flg%3DPLAN",
+          "hotelSpecial": "静けさと、どこか懐かしい風景に心休まる。緑と海に囲まれた岬の一軒宿。"
+        },
+        {
+          "hotelNo": 39234,
+          "hotelName": "昼神温泉　湯元ホテル　阿智川",
+          "hotelMinCharge": 8800,
+          "reviewAverage": 4.1,
+          "reviewCount": 1246,
+          "address": "長野県下伊那郡阿智村智里503-115",
+          "access": "ＪＲ飯田線　飯田駅下車より路線バスにて３０分／中央道　飯田ＩＣ／園原ＩＣ",
+          "nearestStation": "飯田（長野）",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D39234",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D39234%26f_flg%3DPLAN",
+          "hotelSpecial": "信玄ゆかりの湯として知られる名湯。南信州最大級の庭園露天風呂と洞窟風呂に大浴場で美人の湯を愉しむ"
+        },
+        {
+          "hotelNo": 31988,
+          "hotelName": "奥天竜不動温泉　佐和屋",
+          "hotelMinCharge": 9640,
+          "reviewAverage": 4.58,
+          "reviewCount": 127,
+          "address": "長野県飯田市千代2303-1",
+          "access": "ＪＲ飯田線　天竜峡駅／中央自動車道飯田ＩＣ・Ｒ１５１経由県道２３７号",
+          "nearestStation": "天竜峡",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31988",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D31988%26f_flg%3DPLAN",
+          "hotelSpecial": "「お客様の倖せを　千代に永遠に　お不動さんのお宿」奥天竜は千代【不動温泉】天竜峡に程近い山郷の一軒宿"
+        }
+      ]
+    },
+    {
+      "ok": false,
+      "fetchedAt": "2026-12-01T09:26:34.669Z",
+      "keyword": "忘帰亭",
+      "error": "not_found",
+      "hotels": []
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:27:11.615Z",
+      "keyword": "ホテル浦島",
+      "hotels": [
+        {
+          "hotelNo": 54556,
+          "hotelName": "南紀勝浦温泉　ホテル浦島",
+          "hotelMinCharge": 8250,
+          "reviewAverage": 4.25,
+          "reviewCount": 6710,
+          "address": "和歌山県東牟婁郡那智勝浦町勝浦1165-2",
+          "access": "ＪＲ紀勢線　紀伊勝浦駅から徒歩6分で桟橋へ。更に専用ボート又は、シャトルバスで５分　詳しくは交通案内ページをご覧ください",
+          "nearestStation": "紀伊勝浦",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D54556",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D54556%26f_flg%3DPLAN",
+          "hotelSpecial": "【楽天トラベルゴールドアワード受賞】圧倒的なスケールと開放感！天然洞窟温泉など湯巡りを楽しもう♪"
+        },
+        {
+          "hotelNo": 13768,
+          "hotelName": "日間賀島　アイランドホテル浦島",
+          "hotelMinCharge": 24200,
+          "reviewAverage": 4.63,
+          "reviewCount": 99,
+          "address": "愛知県知多郡南知多町日間賀島熊ノ前21",
+          "access": "名鉄電車 河和駅→河和港より高速船で約20分 / 南知多道路 豊丘IC→師崎より高速船で約１０分",
+          "nearestStation": "鳥羽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13768",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D13768%26f_flg%3DPLAN",
+          "hotelSpecial": "海に沈む夕日を臨む高台の宿で最高のおもてなしと料理人の技を堪能"
+        }
+      ]
+    }
+  ],
+  "ibusuki-vs-kirishima-kagoshima-onsen-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:35.946Z",
+      "keyword": "指宿白水館",
+      "hotels": [
+        {
+          "hotelNo": 12529,
+          "hotelName": "鹿児島　砂むし温泉　指宿白水館",
+          "hotelMinCharge": 14630,
+          "reviewAverage": 4.5,
+          "reviewCount": 2551,
+          "address": "鹿児島県指宿市東方12126-12",
+          "access": "ＪＲ指宿駅下車、タクシー７分、無料送迎バスあり。 空港直行バス（JR指宿駅下車）",
+          "nearestStation": "指宿",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12529",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D12529%26f_flg%3DPLAN",
+          "hotelSpecial": "地元食材の郷土料理と指宿温泉美肌の湯、砂むし風呂と岩盤浴で贅沢にデトックス！指宿駅まで無料送迎あり♪"
+        }
+      ]
+    },
+    {
+      "ok": false,
+      "fetchedAt": "2026-12-01T09:26:37.113Z",
+      "keyword": "霧島ホテル",
+      "error": "no_hotels",
+      "hotels": []
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:27:12.813Z",
+      "keyword": "霧島観光ホテル",
+      "hotels": [
+        {
+          "hotelNo": 16708,
+          "hotelName": "霧島の森に佇むオーベルジュ　ＡＵＢＥＧＩＯ霧島観光ホテル",
+          "hotelMinCharge": 8800,
+          "reviewAverage": 4.41,
+          "reviewCount": 2895,
+          "address": "鹿児島県霧島市牧園町高千穂3885",
+          "access": "霧島神宮駅よりバス約３０分。鹿児島空港からバス約３０分。塩湯温泉バス停より徒歩1分。霧島神宮まで車で約15分",
+          "nearestStation": "霧島神宮",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16708",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D16708%26f_flg%3DPLAN",
+          "hotelSpecial": "桜島を望む展望風呂など5種の趣異なる湯殿と職人の技が光る鹿児島の食の旨味を堪能。"
+        },
+        {
+          "hotelNo": 149083,
+          "hotelName": "愛犬と泊まれる宿　Ｄ＋ＫＩＲＩＳＨＩＭＡ",
+          "hotelMinCharge": 23670,
+          "reviewAverage": 4.72,
+          "reviewCount": 284,
+          "address": "鹿児島県霧島市牧園町高千穂3885",
+          "access": "鹿児島空港から霧島温泉までバス約30分。塩湯温泉バス停下車、徒歩1分。霧島神宮よりお車にて約15分",
+          "nearestStation": "霧島神宮",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D149083",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D149083%26f_flg%3DPLAN",
+          "hotelSpecial": "九州初！愛犬専用の会席と源泉掛流し露天風呂付き客室で愛犬と一緒に温泉旅行へ♪専用ドッグランも併設！"
+        }
+      ]
+    }
+  ],
+  "kochi-city-hirome-kochi-castle-hotels-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:38.314Z",
+      "keyword": "城西館 高知",
+      "hotels": [
+        {
+          "hotelNo": 8075,
+          "hotelName": "城西館（じょうせいかん）",
+          "hotelMinCharge": 10999,
+          "reviewAverage": 4.64,
+          "reviewCount": 3724,
+          "address": "高知県高知市上町2-5-34",
+          "access": "路面電車上町1丁目電停目の前。ＪＲ高知駅よりお車で７分、高知ＩＣよりお車で２０分",
+          "nearestStation": "高知",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8075",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D8075%26f_flg%3DPLAN",
+          "hotelSpecial": "２０１９年４月リニューアルオープン！明治７年創業の老舗宿。展望露天風呂と鰹の藁焼きタタキ工房が自慢♪"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:39.522Z",
+      "keyword": "リッチモンドホテル高知",
+      "hotels": [
+        {
+          "hotelNo": 67907,
+          "hotelName": "リッチモンドホテル高知",
+          "hotelMinCharge": 4740,
+          "reviewAverage": 4.29,
+          "reviewCount": 5866,
+          "address": "高知県高知市帯屋町1-9-4",
+          "access": "JR高知駅南口より徒歩約13分／空港連絡バス乗車約30分「北はりまや橋」下車徒歩4分",
+          "nearestStation": "高知",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67907",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D67907%26f_flg%3DPLAN",
+          "hotelSpecial": "シングル17平米／ツインルームにRefa製品常備／アーケード街に直結／提携駐車場1ヵ所で全宿泊者対応"
+        }
+      ]
+    }
+  ],
+  "yu-kiroro-hokkaido-luxury-stay-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:40.725Z",
+      "keyword": "Yu Kiroro",
+      "hotels": [
+        {
+          "hotelNo": 177508,
+          "hotelName": "Ｙｕ　Ｋｉｒｏｒｏ（ユキロロ）",
+          "hotelMinCharge": 23601,
+          "reviewAverage": 4.33,
+          "reviewCount": 26,
+          "address": "北海道余市郡赤井川村常盤128-9",
+          "access": "小樽から車で約40分｜JR小樽駅～Yu Kiroro無料送迎あり（夏期限定／要事前予約）",
+          "nearestStation": "小樽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D177508",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D177508%26f_flg%3DPLAN",
+          "hotelSpecial": "世界屈指のパウダースノーが目の前に☆スキーイン・スキーアウトのラグジュアリーコンドミニアムホテル"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:41.928Z",
+      "keyword": "キロロ",
+      "hotels": [
+        {
+          "hotelNo": 177508,
+          "hotelName": "Ｙｕ　Ｋｉｒｏｒｏ（ユキロロ）",
+          "hotelMinCharge": 23601,
+          "reviewAverage": 4.33,
+          "reviewCount": 26,
+          "address": "北海道余市郡赤井川村常盤128-9",
+          "access": "小樽から車で約40分｜JR小樽駅～Yu Kiroro無料送迎あり（夏期限定／要事前予約）",
+          "nearestStation": "小樽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D177508",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D177508%26f_flg%3DPLAN",
+          "hotelSpecial": "世界屈指のパウダースノーが目の前に☆スキーイン・スキーアウトのラグジュアリーコンドミニアムホテル"
+        },
+        {
+          "hotelNo": 189115,
+          "hotelName": "クラブメッド　キロロ・グランド",
+          "hotelMinCharge": null,
+          "reviewAverage": 4.17,
+          "reviewCount": 13,
+          "address": "北海道余市郡赤井川村字常盤128-1",
+          "access": "有料送迎あり。クラブメッド公式HP、各リゾートページの“アクセス”よりご出発の14日前までにお申し込みください。",
+          "nearestStation": "新千歳空港",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D189115",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D189115%26f_flg%3DPLAN",
+          "hotelSpecial": "美しい北海道を満喫出来るオールインクルーシブリゾート"
+        },
+        {
+          "hotelNo": 187353,
+          "hotelName": "クラブメッド　キロロ・ピーク",
+          "hotelMinCharge": null,
+          "reviewAverage": null,
+          "reviewCount": null,
+          "address": "北海道余市郡赤井川村常盤650",
+          "access": "新千歳空港よりお車にて約1時間30分",
+          "nearestStation": "新千歳空港",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D187353",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D187353%26f_flg%3DPLAN",
+          "hotelSpecial": "緑豊かな山岳リゾート。北海道ならではの美食や体験などホリデーを満喫できること間違いなしです。"
+        }
+      ]
+    }
+  ],
+  "otaru-furukawa-canal-view-retro-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:43.131Z",
+      "keyword": "おたる ふる川",
+      "hotels": [
+        {
+          "hotelNo": 1734,
+          "hotelName": "運河の宿　おたる　ふる川",
+          "hotelMinCharge": 10500,
+          "reviewAverage": 4.81,
+          "reviewCount": 1162,
+          "address": "北海道小樽市色内1-2-15",
+          "access": "ＪＲ小樽駅から徒歩約１３分（車で５分）",
+          "nearestStation": "小樽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1734",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D1734%26f_flg%3DPLAN",
+          "hotelSpecial": "天然温泉『小樽運河前の温泉宿』　明治時代の商家を再現。おもてなし溢れる空間で寛ぎの一日を。"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:44.317Z",
+      "keyword": "ホテルノルド小樽",
+      "hotels": [
+        {
+          "hotelNo": 3119,
+          "hotelName": "ホテルノルド小樽",
+          "hotelMinCharge": 3210,
+          "reviewAverage": 4.22,
+          "reviewCount": 1697,
+          "address": "北海道小樽市色内1-4-16",
+          "access": "小樽駅から徒歩7分◆LeTAO・オルゴール堂が人気の堺町通りまで徒歩圏内◆札幌駅から車で40分・電車で35分",
+          "nearestStation": "小樽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D3119",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D3119%26f_flg%3DPLAN",
+          "hotelSpecial": "ご宿泊者様限定で展望ラウンジの無料開放実施中。小樽の日の出をお楽しみ頂けます。"
+        },
+        {
+          "hotelNo": 5170,
+          "hotelName": "ホテルソニア小樽",
+          "hotelMinCharge": 3700,
+          "reviewAverage": 4.21,
+          "reviewCount": 2308,
+          "address": "北海道小樽市色内1-4-20",
+          "access": "「小樽運河」目の前。札幌駅から快速で32分のJR小樽駅より徒歩8分。高速小樽ICより5分。ニセコまでバスで1時間50分　",
+          "nearestStation": "小樽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5170",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D5170%26f_flg%3DPLAN",
+          "hotelSpecial": "-小樽運河前の天然温泉ホテル-朝食はビュッフェ　入浴時間15:00～24:00・6:00～10:00"
+        }
+      ]
+    }
+  ],
+  "takachiho-gorge-amanoiwayato-hotels-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:45.525Z",
+      "keyword": "ソレスト高千穂",
+      "hotels": [
+        {
+          "hotelNo": 165619,
+          "hotelName": "ソレスト高千穂ホテル",
+          "hotelMinCharge": 12950,
+          "reviewAverage": 4.07,
+          "reviewCount": 333,
+          "address": "宮崎県西臼杵郡高千穂町三田井1261-1",
+          "access": "■高千穂神社まで徒歩約5分。高千穂バスセンターより徒歩約8分。延岡駅よりお車にて約１時間",
+          "nearestStation": "延岡",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D165619",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D165619%26f_flg%3DPLAN",
+          "hotelSpecial": "高千穂の山々に囲まれた自然なエッセンスを取り入れお客様へ上質なくつろぎの空間をご提供致します。"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:46.712Z",
+      "keyword": "高千穂 神隠れ",
+      "hotels": [
+        {
+          "hotelNo": 146124,
+          "hotelName": "高千穂　離れの宿　神隠れ",
+          "hotelMinCharge": 28600,
+          "reviewAverage": 4.78,
+          "reviewCount": 242,
+          "address": "宮崎県西臼杵郡高千穂町三田井1120-5",
+          "access": "延岡駅より車にて約5０分",
+          "nearestStation": "延岡",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D146124",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D146124%26f_flg%3DPLAN",
+          "hotelSpecial": "【総合★4.8】華鳥風月を映した和モダン客室と、高千穂の旬食材を堪能できる特別な宿で心安らぐ時間を。"
+        }
+      ]
+    }
+  ],
+  "yunoko-onsen-matsubaraso-kumamoto-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:47.899Z",
+      "keyword": "湯の児温泉 松原荘",
+      "hotels": [
+        {
+          "hotelNo": 30938,
+          "hotelName": "湯の児温泉　松原荘＜熊本県＞",
+          "hotelMinCharge": null,
+          "reviewAverage": null,
+          "reviewCount": 5,
+          "address": "熊本県水俣市大迫1200-1",
+          "access": "博多駅～新水俣駅　新幹線利用で１１１分、熊本空港より車で１２０分、鹿児島空港より車で９０分、新水俣駅より車で１５分",
+          "nearestStation": "新水俣",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30938",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D30938%26f_flg%3DPLAN",
+          "hotelSpecial": "　　　　"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:49.088Z",
+      "keyword": "湯の児温泉",
+      "hotels": [
+        {
+          "hotelNo": 106017,
+          "hotelName": "湯の児温泉　昇陽館",
+          "hotelMinCharge": 7150,
+          "reviewAverage": 4.17,
+          "reviewCount": 289,
+          "address": "熊本県水俣市浜4098-40",
+          "access": "ＪＲ　新水俣駅よりお車にて１５分 ・高速　南九州自動車道水俣IC下車～12分",
+          "nearestStation": "新水俣",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D106017",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D106017%26f_flg%3DPLAN",
+          "hotelSpecial": "不知火海を臨みながら湯ったりと愉しむ露天風呂、心に染みいる瑞々しい海の幸、心を込めたおもてなし"
+        },
+        {
+          "hotelNo": 135552,
+          "hotelName": "湯の児温泉　海と夕やけ",
+          "hotelMinCharge": 26400,
+          "reviewAverage": 4.59,
+          "reviewCount": 303,
+          "address": "熊本県水俣市大迫1213",
+          "access": "新水俣駅よりお車にて１０分",
+          "nearestStation": "新水俣",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D135552",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D135552%26f_flg%3DPLAN",
+          "hotelSpecial": "◆新鮮な地元野菜と料理長厳選の魚介類が並ぶバイキングが人気◆全室オーシャンビュー×源泉かけ流しの宿"
+        },
+        {
+          "hotelNo": 30938,
+          "hotelName": "湯の児温泉　松原荘＜熊本県＞",
+          "hotelMinCharge": null,
+          "reviewAverage": null,
+          "reviewCount": 5,
+          "address": "熊本県水俣市大迫1200-1",
+          "access": "博多駅～新水俣駅　新幹線利用で１１１分、熊本空港より車で１２０分、鹿児島空港より車で９０分、新水俣駅より車で１５分",
+          "nearestStation": "新水俣",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30938",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D30938%26f_flg%3DPLAN",
+          "hotelSpecial": "　　　　"
+        }
+      ]
+    }
+  ],
+  "prefectures-shiga": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:50.463Z",
+      "keyword": "びわ湖花街道",
+      "hotels": [
+        {
+          "hotelNo": 8798,
+          "hotelName": "おごと温泉　びわ湖花街道",
+          "hotelMinCharge": 21780,
+          "reviewAverage": 4.59,
+          "reviewCount": 723,
+          "address": "滋賀県大津市雄琴1-1-3",
+          "access": "車：名神京都東ＩＣ～約20分　電車：京都駅よりJR湖西線で20分。おごと温泉駅～無料送迎あり。（要連絡）",
+          "nearestStation": "雄琴",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8798",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D8798%26f_flg%3DPLAN",
+          "hotelSpecial": "湖も碧、山の蒼。時を忘れ。そして心がほどける。湖国が織りなす季節に移ろいを感じて。"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:51.665Z",
+      "keyword": "彦根キャッスル",
+      "hotels": [
+        {
+          "hotelNo": 145042,
+          "hotelName": "彦根キャッスル　リゾート＆スパ",
+          "hotelMinCharge": 9750,
+          "reviewAverage": 4.53,
+          "reviewCount": 1500,
+          "address": "滋賀県彦根市佐和町1-8",
+          "access": "ＪＲ彦根駅西口より徒歩8分　彦根駅より無料送迎あり１４：００～２０：００随時　お車では彦根I.C.より彦根城方面へ約7分",
+          "nearestStation": "彦根",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D145042",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D145042%26f_flg%3DPLAN",
+          "hotelSpecial": "国宝彦根城に一番近く上質な寛ぎを演出するリゾートホテル／JR彦根より無料送迎／彦根限定クーポン配布中"
+        },
+        {
+          "hotelNo": 197102,
+          "hotelName": "ＨＡＴＡＧＯ　ＨＩＫＯＮＥ",
+          "hotelMinCharge": 3400,
+          "reviewAverage": 4.34,
+          "reviewCount": 47,
+          "address": "滋賀県彦根市本町2-4-23",
+          "access": "彦根駅 西口よりお車で約６分、名神高速道路 彦根ＩＣより約８分",
+          "nearestStation": "彦根",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D197102",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D197102%26f_flg%3DPLAN",
+          "hotelSpecial": "国宝彦根城まで徒歩１０分、夢京橋キャッスルロードにあるライフ型ホテル"
+        },
+        {
+          "hotelNo": 196787,
+          "hotelName": "ＨＡＴＡＧＯ　ＨＩＫＯＮＥ別邸",
+          "hotelMinCharge": 5100,
+          "reviewAverage": 4.49,
+          "reviewCount": 68,
+          "address": "滋賀県彦根市本町2-1-3",
+          "access": "最寄駅　ＪＲ彦根駅よりお車で約６分　高速道路　名神彦根インターより約８分",
+          "nearestStation": "彦根",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D196787",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D196787%26f_flg%3DPLAN",
+          "hotelSpecial": "８月下旬ＯＰＥＮ！国宝彦根城近くにある夢京橋キャッスルロードに新たなベーグル店併設宿泊施設を開業！！"
+        }
+      ]
+    }
+  ],
+  "prefectures-tochigi": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:52.916Z",
+      "keyword": "鬼怒川温泉 あさや",
+      "hotels": [
+        {
+          "hotelNo": 8643,
+          "hotelName": "鬼怒川温泉　あさや",
+          "hotelMinCharge": 23100,
+          "reviewAverage": 4.62,
+          "reviewCount": 5904,
+          "address": "栃木県日光市鬼怒川温泉滝813",
+          "access": "東武浅草駅より特急で約2時間。鬼怒川温泉駅下車。東北道宇都宮I.C～日光宇都宮道今市I.C、鬼怒川方面。",
+          "nearestStation": "鬼怒川温泉",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8643",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D8643%26f_flg%3DPLAN",
+          "hotelSpecial": "それぞれの旅行スタイルに合せて選べる部屋と食事。新しい温泉リゾートの提案です。"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:54.107Z",
+      "keyword": "日光金谷ホテル",
+      "hotels": [
+        {
+          "hotelNo": 28760,
+          "hotelName": "日光金谷ホテル",
+          "hotelMinCharge": 9800,
+          "reviewAverage": 4.45,
+          "reviewCount": 937,
+          "address": "栃木県日光市上鉢石町1300",
+          "access": "東武・ＪＲ日光駅よりバス約５分、神橋バス停下車／日光－宇都宮有料道路日光ＩＣより神橋交差点近く　日光東照宮より徒歩15分",
+          "nearestStation": "東武日光",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28760",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D28760%26f_flg%3DPLAN",
+          "hotelSpecial": "創業明治６年、日本最古のクラシックリゾートホテル。明治の薫り漂う館内で時間旅行をご堪能下さい。"
+        }
+      ]
+    }
+  ],
+  "prefectures-nagano": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:55.298Z",
+      "keyword": "軽井沢プリンスホテル",
+      "hotels": [
+        {
+          "hotelNo": 29249,
+          "hotelName": "軽井沢プリンスホテル　ウエスト",
+          "hotelMinCharge": 6755,
+          "reviewAverage": 4.4,
+          "reviewCount": 3043,
+          "address": "長野県北佐久郡軽井沢町大字軽井沢1016-87",
+          "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行。",
+          "nearestStation": "軽井沢",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29249",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D29249%26f_flg%3DPLAN",
+          "hotelSpecial": "四季を通じ多彩なスタイルで親子三代が楽しめる一大リゾートエリア"
+        },
+        {
+          "hotelNo": 181343,
+          "hotelName": "軽井沢プリンスホテル　イースト",
+          "hotelMinCharge": 14294,
+          "reviewAverage": 4.4,
+          "reviewCount": 247,
+          "address": "長野県北佐久郡軽井沢町大字軽井沢1016-75",
+          "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行☆",
+          "nearestStation": "軽井沢",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D181343",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D181343%26f_flg%3DPLAN",
+          "hotelSpecial": "「森の中、物語を見つけに。」温泉、スポーツ、ショッピングなど自由な滞在を楽しむ高原リゾート"
+        },
+        {
+          "hotelNo": 147593,
+          "hotelName": "ザ・プリンス　ヴィラ軽井沢",
+          "hotelMinCharge": 24147,
+          "reviewAverage": 4,
+          "reviewCount": 10,
+          "address": "長野県北佐久郡軽井沢町大字軽井沢1016-85",
+          "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行。",
+          "nearestStation": "軽井沢",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147593",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D147593%26f_flg%3DPLAN",
+          "hotelSpecial": "別荘機能とホテルサービスを融合した、ザ・プリンス ヴィラ軽井沢"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-01T09:26:56.516Z",
+      "keyword": "上諏訪温泉 紅や",
+      "hotels": [
+        {
+          "hotelNo": 2880,
+          "hotelName": "上諏訪温泉　ホテル紅や",
+          "hotelMinCharge": 9400,
+          "reviewAverage": 4.34,
+          "reviewCount": 2108,
+          "address": "長野県諏訪市湖岸通り２－７－２１",
+          "access": "【電車】上諏訪駅下車徒歩10分（予約制無料送迎）【お車】諏訪ICから車で15分または諏訪湖スマートICから車で10分",
+          "nearestStation": "上諏訪",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D2880",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2F3VTwt%2F%3Ff_no%3D2880%26f_flg%3DPLAN",
+          "hotelSpecial": "温泉展望浴場や岩盤浴など施設充実の温泉リゾート。和室・洋室選べるお部屋プランも多彩。"
+        }
+      ]
+    }
+  ]
+}

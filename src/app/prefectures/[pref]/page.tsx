@@ -12,6 +12,7 @@ import { getTransitGuidesForPrefecture } from "@/data/transitGuidesData";
 import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
 import ShareButtons from "@/app/components/ShareButtons";
+import { PREFECTURE_PROPER_NOUN_GUIDES } from "@/data/prefectureProperNounGuides";
 
 interface Post {
   id: string;
@@ -354,6 +355,58 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           </div>
         </div>
       </section>
+
+      {PREFECTURE_PROPER_NOUN_GUIDES[prefInfo.slug] && (() => {
+        const pn = PREFECTURE_PROPER_NOUN_GUIDES[prefInfo.slug];
+        return (
+          <section className="my-10 p-6 md:p-8 rounded-3xl bg-white border border-stone-200 shadow-sm space-y-6">
+            <div>
+              <h2 className="text-xl md:text-2xl font-black font-journal-serif text-emerald-950 border-b border-emerald-100 pb-3 mb-4">
+                {pn.h2_1}
+              </h2>
+              <p className="text-sm text-stone-700 leading-relaxed mb-6">{pn.intro}</p>
+              <div className="overflow-x-auto border border-stone-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs md:text-sm">
+                  <thead>
+                    <tr className="bg-stone-100 border-b border-stone-200 text-stone-700">
+                      <th className="p-3 font-bold">宿泊施設名</th>
+                      <th className="p-3 font-bold">最安料金目安</th>
+                      <th className="p-3 font-bold">口コミ評価・件数</th>
+                      <th className="p-3 font-bold">最寄り駅</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {pn.hotels.map((h) => (
+                      <tr key={h.hotelNo} className="border-b border-stone-100 hover:bg-stone-50/60">
+                        <td className="p-3 font-bold text-teal-800">
+                          <a href={h.url} target="_blank" rel="sponsored noopener noreferrer" className="underline hover:text-teal-600">
+                            {h.hotelName}
+                          </a>
+                        </td>
+                        <td className="p-3 font-bold text-amber-700 whitespace-nowrap">
+                          {h.hotelMinCharge ? `¥${h.hotelMinCharge.toLocaleString()}〜` : "プラン参照"}
+                        </td>
+                        <td className="p-3 text-stone-700 whitespace-nowrap">
+                          {h.reviewAverage ? `★${h.reviewAverage} (${h.reviewCount ?? 0}件)` : "集計中"}
+                        </td>
+                        <td className="p-3 text-stone-600">{h.nearestStation || "公式サイト確認"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div className="pt-2">
+              <h2 className="text-lg md:text-xl font-black font-journal-serif text-emerald-950 mb-3">
+                {pn.h2_2}
+              </h2>
+              <p className="text-sm text-stone-700 leading-relaxed bg-stone-50 p-4 rounded-xl border border-stone-200/70">
+                {pn.qa}
+              </p>
+            </div>
+          </section>
+        );
+      })()}
 
       <ShareButtons
         url={`https://croud-travel.pages.dev/prefectures/${prefInfo.slug}/`}
@@ -1313,6 +1366,58 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           </Link>
         </div>
       </section>
+
+      {PREFECTURE_PROPER_NOUN_GUIDES[prefInfo.slug] && (() => {
+        const pn = PREFECTURE_PROPER_NOUN_GUIDES[prefInfo.slug];
+        return (
+          <section className="my-10 p-6 md:p-8 rounded-3xl bg-white border border-stone-200 shadow-sm space-y-6">
+            <div>
+              <h2 className="text-xl md:text-2xl font-black font-journal-serif text-emerald-950 border-b border-emerald-100 pb-3 mb-4">
+                {pn.h2_1}
+              </h2>
+              <p className="text-sm text-stone-700 leading-relaxed mb-6">{pn.intro}</p>
+              <div className="overflow-x-auto border border-stone-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs md:text-sm">
+                  <thead>
+                    <tr className="bg-stone-100 border-b border-stone-200 text-stone-700">
+                      <th className="p-3 font-bold">宿泊施設名</th>
+                      <th className="p-3 font-bold">最安料金目安</th>
+                      <th className="p-3 font-bold">口コミ評価・件数</th>
+                      <th className="p-3 font-bold">最寄り駅</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {pn.hotels.map((h) => (
+                      <tr key={h.hotelNo} className="border-b border-stone-100 hover:bg-stone-50/60">
+                        <td className="p-3 font-bold text-teal-800">
+                          <a href={h.url} target="_blank" rel="sponsored noopener noreferrer" className="underline hover:text-teal-600">
+                            {h.hotelName}
+                          </a>
+                        </td>
+                        <td className="p-3 font-bold text-amber-700 whitespace-nowrap">
+                          {h.hotelMinCharge ? `¥${h.hotelMinCharge.toLocaleString()}〜` : "プラン参照"}
+                        </td>
+                        <td className="p-3 text-stone-700 whitespace-nowrap">
+                          {h.reviewAverage ? `★${h.reviewAverage} (${h.reviewCount ?? 0}件)` : "集計中"}
+                        </td>
+                        <td className="p-3 text-stone-600">{h.nearestStation || "公式サイト確認"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div className="pt-2">
+              <h2 className="text-lg md:text-xl font-black font-journal-serif text-emerald-950 mb-3">
+                {pn.h2_2}
+              </h2>
+              <p className="text-sm text-stone-700 leading-relaxed bg-stone-50 p-4 rounded-xl border border-stone-200/70">
+                {pn.qa}
+              </p>
+            </div>
+          </section>
+        );
+      })()}
 
       <ShareButtons
         url={`https://croud-travel.pages.dev/prefectures/${prefInfo.slug}/`}
