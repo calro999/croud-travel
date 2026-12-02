@@ -695,6 +695,8 @@ def fetch_rakuten_hotels(query, max_hits=8):
                 b = item["hotel"][0]["hotelBasicInfo"]
                 rating_raw = b.get("reviewAverage")
                 rating = float(rating_raw) if rating_raw and str(rating_raw).replace('.', '', 1).isdigit() else 0.0
+                review_count_raw = b.get("reviewCount")
+                review_count = int(review_count_raw) if review_count_raw and str(review_count_raw).isdigit() else 0
                 
                 # 画像URLの確保
                 img = b.get("hotelImageUrl") or b.get("hotelThumbnailUrl") or ""
@@ -704,9 +706,10 @@ def fetch_rakuten_hotels(query, max_hits=8):
                 min_charge = b.get("hotelMinCharge")
                 
                 hotels.append({
-                    "hotelNo": b.get("hotelNo"),
+                    "hotelNo": str(b.get("hotelNo")) if b.get("hotelNo") is not None else "",
                     "hotelName": b.get("hotelName"),
                     "rating": rating,
+                    "reviewCount": review_count,
                     "minCharge": int(min_charge) if min_charge else None,
                     "address": f"{b.get('address1', '')} {b.get('address2', '')}".strip(),
                     "hotelImageUrl": img,
@@ -880,16 +883,32 @@ def main():
     for theme in data["themes"]:
         theme_slug = theme["slug"]
         theme_title = theme["title"]
-        existing_hotels = {h["hotelNo"]: h for h in theme.get("hotels", [])}
+        existing_hotels = {str(h["hotelNo"]): h for h in theme.get("hotels", []) if h.get("hotelNo") is not None}
         print(f"\n--- 特集: {theme_title} (現在: {len(existing_hotels)}軒) ---")
+
+        # 安全弁: 200件以上またはテーマJSONが500KB超の場合は追加を停止
+        theme_bytes = len(json.dumps(theme, ensure_ascii=False).encode("utf-8"))
+        if len(existing_hotels) >= 200 or theme_bytes > 500 * 1024:
+            print(f"🛑 安全弁発動: {theme_slug} (件数={len(existing_hotels)}, サイズ={theme_bytes} bytes) のため追加を停止します。")
+            continue
+
+        # ガード3: タイトルに「○選」表記がある場合はガイド型へ正規化
+        if re.search(r'\d+選', theme_title):
+            theme["title"] = re.sub(r'\d+選', '厳選ガイド', theme_title)
+            theme_title = theme["title"]
 
         # 各テーマの検索クエリから宿を取得
         candidate_hotels = []
         for query in theme.get("searchQueries", []):
             fetched = fetch_rakuten_hotels(query, max_hits=8)
             for h in fetched:
-                if h["hotelNo"] not in existing_hotels and h["rating"] > 0:
-                    candidate_hotels.append(h)
+                hno = str(h.get("hotelNo") or "")
+                if not hno or hno in existing_hotels:
+                    continue
+                # ガード2: 選定条件（評価3.5以上かつレビュー5件以上）
+                if h.get("rating", 0) < 3.5 or h.get("reviewCount", 0) < 5:
+                    continue
+                candidate_hotels.append(h)
             time.sleep(0.3)
 
         # 重複除外＆選定ロジック（テーマ一致、完全性、ネガティブ排除、高評価スコア優先）
