@@ -3158,7 +3158,7 @@ export default function FurusatoPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {MONTHLY_RECOMMENDATIONS.map((item, idx) => (
+          {MONTHLY_RECOMMENDATIONS.slice(0, 4).map((item, idx) => (
             <div key={idx} className="bg-white rounded-2xl p-6 border border-emerald-950/10 shadow-sm space-y-4 flex flex-col justify-between">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
@@ -3283,7 +3283,7 @@ export default function FurusatoPage() {
             <span>人気温泉地別ふるさと納税宿泊ガイド（12選）</span>
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {furusatoCatalog.onsen.slice(0, 15).map((item) => (
+            {furusatoCatalog.onsen.slice(0, 5).map((item) => (
               <Link
                 key={item.slug}
                 href={`/${item.slug}/`}
@@ -3312,7 +3312,7 @@ export default function FurusatoPage() {
             <span>高級宿・客室露天風呂・記念日特集（7選）</span>
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {furusatoCatalog.luxury.slice(0, 15).map((item) => (
+            {furusatoCatalog.luxury.slice(0, 5).map((item) => (
               <Link
                 key={item.slug}
                 href={`/${item.slug}/`}
@@ -3341,7 +3341,7 @@ export default function FurusatoPage() {
             <span>ファミリー・子連れ・大型リゾート特集（4選）</span>
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {furusatoCatalog.family.slice(0, 15).map((item) => (
+            {furusatoCatalog.family.slice(0, 5).map((item) => (
               <Link
                 key={item.slug}
                 href={`/${item.slug}/`}
@@ -3370,7 +3370,7 @@ export default function FurusatoPage() {
             <span>極上グルメ・カニ・ブランド牛特集（5選）</span>
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {furusatoCatalog.gourmet.slice(0, 15).map((item) => (
+            {furusatoCatalog.gourmet.slice(0, 5).map((item) => (
               <Link
                 key={item.slug}
                 href={`/${item.slug}/`}
@@ -3399,7 +3399,7 @@ export default function FurusatoPage() {
             <span>季節の絶景・雪見・紅葉特集（6選）</span>
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {furusatoCatalog.seasonal.slice(0, 15).map((item) => (
+            {furusatoCatalog.seasonal.slice(0, 5).map((item) => (
               <Link
                 key={item.slug}
                 href={`/${item.slug}/`}
