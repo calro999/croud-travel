@@ -1239,5 +1239,472 @@ export const PREFECTURE_PROPER_NOUN_GUIDES: Record<string, PrefProperNounGuide> 
         "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D182630"
       }
     ]
+  },
+  "osaka": {
+    "h2_1": "帝国ホテル大阪・リーガロイヤルホテル大阪の比較",
+    "intro": "大阪府のラグジュアリーステイでは、大川沿いの桜ノ宮エリアに建つ「帝国ホテル 大阪」と、中之島エリアで伝統を誇る「リーガロイヤルホテル大阪」が代表格です。USJや梅田・難波へのアクセス拠点として料金・評価を比較しました。",
+    "h2_2": "新大阪駅・梅田駅からのシャトルバスと市内移動",
+    "qa": "帝国ホテル大阪へはJR大阪駅（桜橋口）から、リーガロイヤルホテル大阪へはJR大阪駅・京阪中之島駅からそれぞれ無料シャトルバスが運行しています。大きな荷物があっても乗り換えなしでホテル玄関まで移動できます。",
+    "hotels": [
+      {
+        "hotelNo": 28654,
+        "hotelName": "帝国ホテル大阪",
+        "hotelMinCharge": 16900,
+        "reviewAverage": 4.68,
+        "reviewCount": 1354,
+        "nearestStation": "桜ノ宮",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28654"
+      },
+      {
+        "hotelNo": 16032,
+        "hotelName": "大阪帝国ホテル",
+        "hotelMinCharge": 4100,
+        "reviewAverage": 4.25,
+        "reviewCount": 2173,
+        "nearestStation": "なんば",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16032"
+      },
+      {
+        "hotelNo": 103,
+        "hotelName": "リーガロイヤルホテル大阪　ヴィニェット　コレクション　ｂｙ　ＩＨＧ",
+        "hotelMinCharge": 7900,
+        "reviewAverage": 4.42,
+        "reviewCount": 14185,
+        "nearestStation": "大阪",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D103"
+      }
+    ]
+  },
+  "saga": {
+    "h2_1": "嬉野温泉 大正屋・武雄温泉の最新料金比較",
+    "intro": "佐賀県が誇る二大美肌の湯では、日本三大美肌の湯として知られる「嬉野温泉 大正屋」と、1300年の歴史と楼門がシンボルの「武雄温泉」が人気です。西九州新幹線開業によりアクセスも向上しています。",
+    "h2_2": "西九州新幹線 嬉野温泉駅・武雄温泉駅からの移動",
+    "qa": "博多駅から特急リレーかもめ＋西九州新幹線を利用すれば武雄温泉駅・嬉野温泉駅まで約50〜60分で到着します。嬉野温泉の宿では駅からの送迎を行っている施設が多いため、乗車前に到着時刻を伝えておくとスムーズです。",
+    "hotels": [
+      {
+        "hotelNo": 19923,
+        "hotelName": "嬉野温泉　大正屋",
+        "hotelMinCharge": 15125,
+        "reviewAverage": 4.46,
+        "reviewCount": 1309,
+        "nearestStation": "武雄温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D19923"
+      },
+      {
+        "hotelNo": 40293,
+        "hotelName": "嬉野温泉　大正屋　椎葉山荘",
+        "hotelMinCharge": 14850,
+        "reviewAverage": 4.5,
+        "reviewCount": 566,
+        "nearestStation": "武雄温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D40293"
+      },
+      {
+        "hotelNo": 5552,
+        "hotelName": "武雄温泉　大正浪漫の宿　京都屋",
+        "hotelMinCharge": 6080,
+        "reviewAverage": 4.35,
+        "reviewCount": 558,
+        "nearestStation": "武雄温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5552"
+      },
+      {
+        "hotelNo": 9074,
+        "hotelName": "セントラルホテル武雄温泉駅前",
+        "hotelMinCharge": 5050,
+        "reviewAverage": 4.15,
+        "reviewCount": 2730,
+        "nearestStation": "武雄温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9074"
+      },
+      {
+        "hotelNo": 19713,
+        "hotelName": "武雄温泉　ホテル春慶屋",
+        "hotelMinCharge": 10450,
+        "reviewAverage": 4.55,
+        "reviewCount": 427,
+        "nearestStation": "武雄温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D19713"
+      }
+    ]
+  },
+  "saitama": {
+    "h2_1": "秩父温泉・パレスホテル大宮の最新料金比較",
+    "intro": "埼玉県では、荒川沿いの温泉や三峯神社参拝の拠点となる「秩父温泉エリア」と、新幹線・JR各線が乗り入れる「大宮エリア（パレスホテル大宮）」で目的に応じた宿泊先を選べます。",
+    "h2_2": "西武秩父駅・JR大宮駅からの日帰り・宿泊判断",
+    "qa": "池袋駅から西武鉄道の特急ラビューを使えば西武秩父駅まで最短約77分です。長瀞ライン下りや三峯神社（西武秩父駅からバス約75分）を両方巡る場合は、秩父市内の温泉宿に1泊するとゆとりある行程が組めます。",
+    "hotels": [
+      {
+        "hotelNo": 9706,
+        "hotelName": "秩父温泉郷　囲炉裏の宿　小鹿荘",
+        "hotelMinCharge": 13900,
+        "reviewAverage": 4.57,
+        "reviewCount": 525,
+        "nearestStation": "西武秩父",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9706"
+      },
+      {
+        "hotelNo": 56841,
+        "hotelName": "秩父湯元　武甲温泉　武甲の湯　別館",
+        "hotelMinCharge": 4980,
+        "reviewAverage": 3.19,
+        "reviewCount": 335,
+        "nearestStation": "横瀬",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D56841"
+      },
+      {
+        "hotelNo": 187585,
+        "hotelName": "天然温泉「旅人の湯」ホテルルートインＧｒａｎｄ秩父",
+        "hotelMinCharge": 8900,
+        "reviewAverage": 4.54,
+        "reviewCount": 678,
+        "nearestStation": "秩父",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D187585"
+      },
+      {
+        "hotelNo": 13564,
+        "hotelName": "パレスホテル大宮",
+        "hotelMinCharge": 6320,
+        "reviewAverage": 4.25,
+        "reviewCount": 3163,
+        "nearestStation": "大宮（埼玉）",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13564"
+      }
+    ]
+  },
+  "shimane": {
+    "h2_1": "玉造温泉 佳翠苑皆美・松江しんじ湖温泉の比較",
+    "intro": "島根県では、美肌の湯として全国的に有名な「玉造温泉 佳翠苑 皆美」と、宍道湖の夕日を望む「松江しんじ湖温泉」が代表格です。出雲大社や松江城観光の拠点として最新実測データを比較しました。",
+    "h2_2": "JR松江駅・玉造温泉駅からの出雲大社アクセス",
+    "qa": "松江しんじ湖温泉駅からは一畑電車（ばたでん）に乗って宍道湖沿いを走り、出雲大社前駅へ直通・乗り換えで向かえます。玉造温泉へはJR玉造温泉駅から宿の送迎またはタクシーで約10分です。",
+    "hotels": [
+      {
+        "hotelNo": 7798,
+        "hotelName": "玉造温泉　佳翠苑　皆美",
+        "hotelMinCharge": 20900,
+        "reviewAverage": 4.67,
+        "reviewCount": 1561,
+        "nearestStation": "玉造温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7798"
+      },
+      {
+        "hotelNo": 163067,
+        "hotelName": "温泉ゲストハウス翠鳩の巣",
+        "hotelMinCharge": 3850,
+        "reviewAverage": 4.46,
+        "reviewCount": 317,
+        "nearestStation": "玉造温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D163067"
+      },
+      {
+        "hotelNo": 5005,
+        "hotelName": "松江しんじ湖温泉　ニューアーバンホテル本館・別館",
+        "hotelMinCharge": 4000,
+        "reviewAverage": 4.25,
+        "reviewCount": 4666,
+        "nearestStation": "松江",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5005"
+      },
+      {
+        "hotelNo": 38817,
+        "hotelName": "松江しんじ湖温泉　大橋館",
+        "hotelMinCharge": 6600,
+        "reviewAverage": 4.6,
+        "reviewCount": 657,
+        "nearestStation": "松江",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D38817"
+      },
+      {
+        "hotelNo": 28281,
+        "hotelName": "松江しんじ湖温泉　松平閣",
+        "hotelMinCharge": 15730,
+        "reviewAverage": 4.48,
+        "reviewCount": 529,
+        "nearestStation": "松江",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28281"
+      }
+    ]
+  },
+  "shizuoka": {
+    "h2_1": "熱海温泉・修善寺温泉の代表宿と最新料金比較",
+    "intro": "静岡県伊豆エリアでは、新幹線で東京から約45分の「熱海温泉」と、竹林の小径や桂川の風情が魅力の「修善寺温泉」が定番です。海沿いのリゾート感と静かな温泉街の違いを比較しました。",
+    "h2_2": "JR熱海駅・修善寺駅からの車なしアクセスと坂道注意",
+    "qa": "熱海市内は海から山側に向かって急な坂道が多いため、徒歩移動の場合は熱海駅からの送迎バスや路線バスを積極的に利用しましょう。修善寺温泉へはJR三島駅から伊豆箱根鉄道駿豆線で約35分、修善寺駅からバスで約8分です。",
+    "hotels": [
+      {
+        "hotelNo": 15680,
+        "hotelName": "熱海温泉　ホテル　サンミ倶楽部",
+        "hotelMinCharge": 6352,
+        "reviewAverage": 3.93,
+        "reviewCount": 1031,
+        "nearestStation": "熱海",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15680"
+      },
+      {
+        "hotelNo": 109030,
+        "hotelName": "伊豆・修善寺温泉　ホテル滝亭",
+        "hotelMinCharge": 4850,
+        "reviewAverage": 3.66,
+        "reviewCount": 511,
+        "nearestStation": "修善寺",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D109030"
+      },
+      {
+        "hotelNo": 130639,
+        "hotelName": "修善寺温泉　五葉館",
+        "hotelMinCharge": 20740,
+        "reviewAverage": 4.52,
+        "reviewCount": 130,
+        "nearestStation": "修善寺",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130639"
+      },
+      {
+        "hotelNo": 29806,
+        "hotelName": "修善寺温泉　瑞の里　〇久（まるきゅう）旅館",
+        "hotelMinCharge": 20350,
+        "reviewAverage": 4.44,
+        "reviewCount": 684,
+        "nearestStation": "修善寺",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29806"
+      }
+    ]
+  },
+  "tokushima": {
+    "h2_1": "大歩危温泉・祖谷温泉の秘境宿と最新料金比較",
+    "intro": "徳島県の秘境・祖谷渓（いやけい）と大歩危峡では、吉野川の渓谷美を望む「大歩危温泉」や、ケーブルカーで谷底の源泉へ降りる「祖谷温泉」が全国から温泉ファンを惹きつけています。",
+    "h2_2": "JR大歩危駅からの路線バス・送迎と山道対策",
+    "qa": "大歩危・祖谷エリアは山間部の狭隘な道が多いため、運転に不安がある場合はJR土讃線の特急「南風」で大歩危駅へ入り、宿の無料送迎（要事前予約）や四国交通の路線バスを利用してかずら橋・祖谷渓を巡るのが安全です。",
+    "hotels": [
+      {
+        "hotelNo": 54677,
+        "hotelName": "大歩危温泉　サンリバー大歩危",
+        "hotelMinCharge": 5500,
+        "reviewAverage": 4.13,
+        "reviewCount": 1278,
+        "nearestStation": "大歩危",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D54677"
+      },
+      {
+        "hotelNo": 53066,
+        "hotelName": "峡谷の湯宿　大歩危峡まんなか",
+        "hotelMinCharge": 7500,
+        "reviewAverage": 4.6,
+        "reviewCount": 1957,
+        "nearestStation": "大歩危",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D53066"
+      },
+      {
+        "hotelNo": 182768,
+        "hotelName": "スーパーホテル徳島・小松島天然温泉",
+        "hotelMinCharge": 3550,
+        "reviewAverage": 4.29,
+        "reviewCount": 454,
+        "nearestStation": "南小松島",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D182768"
+      },
+      {
+        "hotelNo": 13663,
+        "hotelName": "和の宿　ホテル祖谷温泉",
+        "hotelMinCharge": 20900,
+        "reviewAverage": 4.67,
+        "reviewCount": 572,
+        "nearestStation": "阿波池田",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13663"
+      },
+      {
+        "hotelNo": 20228,
+        "hotelName": "新祖谷温泉　ホテルかずら橋",
+        "hotelMinCharge": 19250,
+        "reviewAverage": 4.69,
+        "reviewCount": 1006,
+        "nearestStation": "大歩危",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20228"
+      },
+      {
+        "hotelNo": 52860,
+        "hotelName": "祖谷渓温泉　ホテル秘境の湯",
+        "hotelMinCharge": 6600,
+        "reviewAverage": 4.11,
+        "reviewCount": 574,
+        "nearestStation": "大歩危",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D52860"
+      }
+    ]
+  },
+  "tokyo": {
+    "h2_1": "帝国ホテル東京・ホテル椿山荘東京の最新比較",
+    "intro": "東京都心のラグジュアリーホテルでは、日比谷公園を望む日本の迎賓館「帝国ホテル 東京」と、広大な日本庭園と雲海演出で知られる「ホテル椿山荘東京」が伝統と格式を誇ります。",
+    "h2_2": "東京駅・羽田空港からの都内移動と荷物預け",
+    "qa": "都内観光ではJR山手線・東京メトロ各線が網羅されていますが、チェックイン前後に身軽に動くため駅ロッカーの空き待ちを避けたい場合は、ホテルのベルデスクでの荷物預かりサービスを活用するのが確実です。",
+    "hotels": [
+      {
+        "hotelNo": 28576,
+        "hotelName": "帝国ホテル東京",
+        "hotelMinCharge": 30643,
+        "reviewAverage": 4.71,
+        "reviewCount": 2916,
+        "nearestStation": "有楽町",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28576"
+      },
+      {
+        "hotelNo": 28448,
+        "hotelName": "ホテル椿山荘東京",
+        "hotelMinCharge": 21379,
+        "reviewAverage": 4.75,
+        "reviewCount": 1371,
+        "nearestStation": "江戸川橋",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28448"
+      }
+    ]
+  },
+  "toyama": {
+    "h2_1": "宇奈月温泉 延楽・ANAクラウンプラザ富山の比較",
+    "intro": "富山県では、黒部峡谷の玄関口で全室渓谷美を望む「宇奈月温泉 延楽」と、富山城址公園の目の前に建つ「ANAクラウンプラザホテル富山」が温泉と市街地それぞれの代表拠点です。",
+    "h2_2": "北陸新幹線 富山駅・黒部宇奈月温泉駅からの移動",
+    "qa": "黒部峡谷トロッコ電車を利用する場合は、北陸新幹線「黒部宇奈月温泉駅」で富山地方鉄道（新黒部駅）に乗り換えて宇奈月温泉駅へ向かいます。冬季はトロッコ電車が運休となるため、温泉と富山の寒ブリグルメを中心に計画しましょう。",
+    "hotels": [
+      {
+        "hotelNo": 10719,
+        "hotelName": "宇奈月温泉　延楽",
+        "hotelMinCharge": 34100,
+        "reviewAverage": 4.53,
+        "reviewCount": 577,
+        "nearestStation": "宇奈月温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D10719"
+      },
+      {
+        "hotelNo": 5293,
+        "hotelName": "ＡＮＡクラウンプラザホテル富山　ｂｙ　ＩＨＧ",
+        "hotelMinCharge": 5417,
+        "reviewAverage": 4.37,
+        "reviewCount": 2354,
+        "nearestStation": "富山",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5293"
+      }
+    ]
+  },
+  "yamagata": {
+    "h2_1": "銀山温泉・蔵王温泉の最新料金・口コミ比較",
+    "intro": "山形県の冬の風物詩として圧倒的人気を誇る「銀山温泉」の大正ロマン木造旅館群と、強酸性の硫黄泉・樹氷で知られる「蔵王温泉」の最新データを比較しました。",
+    "h2_2": "JR大石田駅・山形駅からの冬期雪道と予約時期",
+    "qa": "銀山温泉は客室数が少ないため数ヶ月前から満室になりやすく、JR大石田駅からの路線バス・送迎も事前確認が必須です。蔵王温泉へはJR山形駅から山交バスで約40分でアクセスでき、雪道運転のリスクを避けられます。",
+    "hotels": [
+      {
+        "hotelNo": 137447,
+        "hotelName": "銀山温泉　伝統の宿　古山閣",
+        "hotelMinCharge": 23100,
+        "reviewAverage": 4.54,
+        "reviewCount": 330,
+        "nearestStation": "大石田",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D137447"
+      },
+      {
+        "hotelNo": 111235,
+        "hotelName": "銀山温泉　古勢起屋別館",
+        "hotelMinCharge": 26180,
+        "reviewAverage": 4.25,
+        "reviewCount": 315,
+        "nearestStation": "大石田",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D111235"
+      },
+      {
+        "hotelNo": 135388,
+        "hotelName": "銀山温泉　滝と蕎麦の宿　瀧見舘",
+        "hotelMinCharge": null,
+        "reviewAverage": 4.67,
+        "reviewCount": 116,
+        "nearestStation": "大石田",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D135388"
+      },
+      {
+        "hotelNo": 40164,
+        "hotelName": "蔵王温泉　ＫＫＲ蔵王　白銀荘（国家公務員共済組合連合会蔵王保養所）",
+        "hotelMinCharge": 5350,
+        "reviewAverage": 4.02,
+        "reviewCount": 111,
+        "nearestStation": "山形",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D40164"
+      },
+      {
+        "hotelNo": 12587,
+        "hotelName": "蔵王温泉　蔵王・和歌（うた）の宿　わかまつや",
+        "hotelMinCharge": 17050,
+        "reviewAverage": 4.76,
+        "reviewCount": 840,
+        "nearestStation": "山形",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12587"
+      },
+      {
+        "hotelNo": 8084,
+        "hotelName": "蔵王温泉　最上高湯　善七乃湯（旧：蔵王温泉　大平ホテル）",
+        "hotelMinCharge": 15500,
+        "reviewAverage": 4.48,
+        "reviewCount": 702,
+        "nearestStation": "山形",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8084"
+      }
+    ]
+  },
+  "yamanashi": {
+    "h2_1": "河口湖温泉・石和温泉の代表宿と最新料金比較",
+    "intro": "山梨県では、富士山を正面に望む富士五湖エリアの「河口湖温泉」と、甲府盆地でワインやフルーツ狩りの拠点となる「石和温泉」が二大温泉地として人気です。",
+    "h2_2": "新宿からの富士回遊・特急あずさ利用の注意点",
+    "qa": "新宿駅から河口湖駅へ直通するJR特急「富士回遊」は全席指定で本数も限られるため、週末は早期に満席になります。高速バス（バスタ新宿発）も併用して予約を検討するとスムーズです。",
+    "hotels": [
+      {
+        "hotelNo": 7298,
+        "hotelName": "河口湖温泉　富士レークホテル",
+        "hotelMinCharge": 17600,
+        "reviewAverage": 4.56,
+        "reviewCount": 1360,
+        "nearestStation": "河口湖",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7298"
+      },
+      {
+        "hotelNo": 41095,
+        "hotelName": "富士河口湖温泉　河口湖パークホテル",
+        "hotelMinCharge": 8000,
+        "reviewAverage": 4.36,
+        "reviewCount": 282,
+        "nearestStation": "河口湖",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D41095"
+      },
+      {
+        "hotelNo": 16268,
+        "hotelName": "富士河口湖温泉　湖風の宿　あさふじ",
+        "hotelMinCharge": null,
+        "reviewAverage": 5,
+        "reviewCount": 448,
+        "nearestStation": "河口湖",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16268"
+      },
+      {
+        "hotelNo": 72719,
+        "hotelName": "石和温泉　ホテル平安",
+        "hotelMinCharge": 6600,
+        "reviewAverage": 3.55,
+        "reviewCount": 225,
+        "nearestStation": "石和温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72719"
+      },
+      {
+        "hotelNo": 67842,
+        "hotelName": "石和温泉郷　ホテル石風",
+        "hotelMinCharge": 7000,
+        "reviewAverage": 4.05,
+        "reviewCount": 953,
+        "nearestStation": "石和温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67842"
+      },
+      {
+        "hotelNo": 39460,
+        "hotelName": "石和温泉　石和びゅーほてる",
+        "hotelMinCharge": 6050,
+        "reviewAverage": 4.01,
+        "reviewCount": 1891,
+        "nearestStation": "石和温泉",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D39460"
+      }
+    ]
   }
 };
