@@ -1,0 +1,151 @@
+[
+  {
+    "ok": true,
+    "fetchedAt": "2026-12-02T15:57:56.005Z",
+    "keyword": "浄土ヶ浜パークホテル",
+    "hotels": [
+      {
+        "hotelNo": 64789,
+        "hotelName": "浄土ヶ浜パークホテル",
+        "hotelMinCharge": 10340,
+        "reviewAverage": 4.46,
+        "reviewCount": 1710,
+        "address": "岩手県宮古市日立浜町32-4",
+        "access": "ＪＲ山田線　宮古駅から奥浄土ヶ浜行きバスにて１５分、浄土ヶ浜ビジターセンター下車後、徒歩５分。【ペットと宿泊可※小型犬】",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D64789"
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "fetchedAt": "2026-12-02T15:57:57.272Z",
+    "keyword": "宮古 ホテル",
+    "hotels": [
+      {
+        "hotelNo": 44853,
+        "hotelName": "備長炭の湯　ホテル宮古ヒルズ　ステーション店（ＢＢＨホテルグループ）",
+        "hotelMinCharge": 3550,
+        "reviewAverage": 3.83,
+        "reviewCount": 1782,
+        "address": "岩手県宮古市和見町5-1",
+        "access": "ＪＲ宮古駅より徒歩5分♪　宮古中央ICから車で約12分",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44853"
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "fetchedAt": "2026-12-02T15:57:58.446Z",
+    "keyword": "宮古駅",
+    "hotels": [
+      {
+        "hotelNo": 31842,
+        "hotelName": "宮古ホテル沢田屋",
+        "hotelMinCharge": 6600,
+        "reviewAverage": 3.98,
+        "reviewCount": 193,
+        "address": "岩手県宮古市新町4-1",
+        "access": "宮古駅より徒歩10分、宮古南IC＆宮古港フェリーターミナルからは車で15分圏内",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31842"
+      },
+      {
+        "hotelNo": 64789,
+        "hotelName": "浄土ヶ浜パークホテル",
+        "hotelMinCharge": 10340,
+        "reviewAverage": 4.46,
+        "reviewCount": 1710,
+        "address": "岩手県宮古市日立浜町32-4",
+        "access": "ＪＲ山田線　宮古駅から奥浄土ヶ浜行きバスにて１５分、浄土ヶ浜ビジターセンター下車後、徒歩５分。【ペットと宿泊可※小型犬】",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D64789"
+      },
+      {
+        "hotelNo": 44853,
+        "hotelName": "備長炭の湯　ホテル宮古ヒルズ　ステーション店（ＢＢＨホテルグループ）",
+        "hotelMinCharge": 3550,
+        "reviewAverage": 3.83,
+        "reviewCount": 1782,
+        "address": "岩手県宮古市和見町5-1",
+        "access": "ＪＲ宮古駅より徒歩5分♪　宮古中央ICから車で約12分",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44853"
+      },
+      {
+        "hotelNo": 135513,
+        "hotelName": "グリーンピア三陸みやこ",
+        "hotelMinCharge": 5500,
+        "reviewAverage": 4.28,
+        "reviewCount": 910,
+        "address": "岩手県宮古市田老向新田148",
+        "access": "新田老駅よりお車にて10分",
+        "nearestStation": "田老",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D135513"
+      },
+      {
+        "hotelNo": 177724,
+        "hotelName": "ゲストハウス３７１０",
+        "hotelMinCharge": 4680,
+        "reviewAverage": 4.67,
+        "reviewCount": 26,
+        "address": "岩手県宮古市末広町4-6",
+        "access": "宮古駅より徒歩にて約３分",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D177724"
+      }
+    ]
+  },
+  {
+    "ok": true,
+    "fetchedAt": "2026-12-02T15:57:59.728Z",
+    "keyword": "岩手 三陸 宮古",
+    "hotels": [
+      {
+        "hotelNo": 135513,
+        "hotelName": "グリーンピア三陸みやこ",
+        "hotelMinCharge": 5500,
+        "reviewAverage": 4.28,
+        "reviewCount": 910,
+        "address": "岩手県宮古市田老向新田148",
+        "access": "新田老駅よりお車にて10分",
+        "nearestStation": "田老",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D135513"
+      },
+      {
+        "hotelNo": 8594,
+        "hotelName": "休暇村　陸中宮古",
+        "hotelMinCharge": 9500,
+        "reviewAverage": 4.25,
+        "reviewCount": 808,
+        "address": "岩手県宮古市崎鍬ヶ崎18-25-3",
+        "access": "JRと三陸鉄道の宮古駅より休暇村行き県北バスにて25分（宮古駅から送迎バスあり要予約）、車は盛岡南ＩＣより約90分",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8594"
+      },
+      {
+        "hotelNo": 31842,
+        "hotelName": "宮古ホテル沢田屋",
+        "hotelMinCharge": 6600,
+        "reviewAverage": 3.98,
+        "reviewCount": 193,
+        "address": "岩手県宮古市新町4-1",
+        "access": "宮古駅より徒歩10分、宮古南IC＆宮古港フェリーターミナルからは車で15分圏内",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31842"
+      },
+      {
+        "hotelNo": 145293,
+        "hotelName": "ホテル　ルートイン宮古",
+        "hotelMinCharge": 5075,
+        "reviewAverage": 4.17,
+        "reviewCount": 991,
+        "address": "岩手県宮古市藤の川15-38",
+        "access": "ＪＲ三陸鉄道　宮古駅よりお車にて約１0分、三陸自動車道 宮古南IC・宮古港ICより 車で約5分",
+        "nearestStation": "宮古",
+        "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D145293"
+      }
+    ]
+  }
+]
