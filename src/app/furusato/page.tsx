@@ -3158,7 +3158,7 @@ export default function FurusatoPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {MONTHLY_RECOMMENDATIONS.slice(0, 4).map((item, idx) => (
+          {MONTHLY_RECOMMENDATIONS.slice(0, 3).map((item, idx) => (
             <div key={idx} className="bg-white rounded-2xl p-6 border border-emerald-950/10 shadow-sm space-y-4 flex flex-col justify-between">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
