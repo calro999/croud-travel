@@ -32,6 +32,15 @@ const LATEST_POSTS = [
   { href: "/posts/disney-hotels-api-guide/", title: "舞浜オフィシャルホテル比較" },
 ];
 
+const AREA_LINKS = [
+  { region: "北海道・東北", prefs: [{ slug: "hokkaido", name: "北海道" }, { slug: "miyagi", name: "宮城" }, { slug: "yamagata", name: "山形" }] },
+  { region: "関東", prefs: [{ slug: "tokyo", name: "東京" }, { slug: "kanagawa", name: "神奈川" }, { slug: "gunma", name: "群馬" }, { slug: "tochigi", name: "栃木" }] },
+  { region: "中部・北陸", prefs: [{ slug: "nagano", name: "長野" }, { slug: "shizuoka", name: "静岡" }, { slug: "ishikawa", name: "石川" }] },
+  { region: "関西", prefs: [{ slug: "kyoto", name: "京都" }, { slug: "osaka", name: "大阪" }, { slug: "hyogo", name: "兵庫" }, { slug: "wakayama", name: "和歌山" }] },
+  { region: "中国・四国", prefs: [{ slug: "hiroshima", name: "広島" }, { slug: "tottori", name: "鳥取" }, { slug: "ehime", name: "愛媛" }, { slug: "kochi", name: "高知" }] },
+  { region: "九州・沖縄", prefs: [{ slug: "fukuoka", name: "福岡" }, { slug: "oita", name: "大分" }, { slug: "kumamoto", name: "熊本" }, { slug: "okinawa", name: "沖縄" }] },
+];
+
 export default function DynamicSidebar({ side }: DynamicSidebarProps) {
   if (side === "mobile-stack") {
     return (
@@ -54,6 +63,26 @@ export default function DynamicSidebar({ side }: DynamicSidebarProps) {
               </Link>
             ))}
           </nav>
+        </div>
+
+        <div className="bg-white border border-emerald-900/10 rounded-2xl p-4 shadow-sm space-y-2.5">
+          <div className="text-xs font-black text-emerald-950 border-b border-emerald-900/10 pb-2">
+            🗺️ エリアから探す
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            {AREA_LINKS.map((group) => (
+              <div key={group.region} className="space-y-1">
+                <div className="text-[11px] font-bold text-stone-500">{group.region}</div>
+                <div className="flex flex-wrap gap-1.5">
+                  {group.prefs.map((p) => (
+                    <Link key={p.slug} href={`/prefectures/${p.slug}/`} className="text-xs font-medium text-teal-800 hover:underline bg-teal-50/70 px-2 py-0.5 rounded">
+                      {p.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
 
         <div className="bg-white border border-emerald-900/10 rounded-2xl p-4 shadow-sm space-y-2.5">
@@ -116,6 +145,26 @@ export default function DynamicSidebar({ side }: DynamicSidebarProps) {
               </Link>
             ))}
           </nav>
+        </div>
+
+        <div className="bg-white border border-emerald-900/10 rounded-2xl p-4 shadow-sm space-y-2.5">
+          <div className="text-xs font-black text-emerald-950 border-b border-emerald-900/10 pb-2">
+            🗺️ エリアから探す
+          </div>
+          <div className="space-y-2">
+            {AREA_LINKS.map((group) => (
+              <div key={group.region} className="space-y-1">
+                <div className="text-[10px] font-bold text-stone-500">{group.region}</div>
+                <div className="flex flex-wrap gap-1">
+                  {group.prefs.map((p) => (
+                    <Link key={p.slug} href={`/prefectures/${p.slug}/`} className="text-[11px] font-medium text-teal-800 hover:underline bg-teal-50/70 px-1.5 py-0.5 rounded">
+                      {p.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </aside>
     );

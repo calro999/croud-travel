@@ -1,3 +1,4 @@
+import OrphanRescueDirectory from "@/app/components/OrphanRescueDirectory";
 import { Metadata } from "next";
 import Link from "next/link";
 import { REGIONS_MAP, PREFECTURES_DATA, getPrefectureByName } from "@/data/prefecturesData";
@@ -223,6 +224,7 @@ export default function PrefecturesIndexPage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+      <OrphanRescueDirectory />
     </div>
   );
 }

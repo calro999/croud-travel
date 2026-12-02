@@ -1178,9 +1178,10 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
       ,{/* 🏨 【全件完全インデックス】この都道府県の宿泊ルポ・特集記事一覧（孤立ページ完全解消） */}
       ,{(() => {
         const cleanPref = prefInfo.name.replace(/(県|府|東京都)$/, "");
-        const prefPosts = allPosts.filter(
-          p => p.prefecture === prefInfo.name || p.prefecture.includes(cleanPref)
-        );
+        const prefPosts = allPosts
+          .filter(p => p.prefecture === prefInfo.name || p.prefecture.includes(cleanPref))
+          .sort((a, b) => Number(b.rating || 0) - Number(a.rating || 0))
+          .slice(0, 60);
         if (prefPosts.length === 0) return null;
 
         // 全国キラー記事（全県共通の最重要トラフィックハブ）

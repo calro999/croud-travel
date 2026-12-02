@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { PREFECTURES_DATA } from "@/data/prefecturesData";
 import PostListClient from "./components/PostListClient";
+import featuredCurations from "@/data/featuredCurations.json";
 import TransitNavigationSection from "./components/TransitNavigationSection";
 import FeaturedThemesNav from "./components/FeaturedThemesNav";
 import NicheExperienceSection from "./components/NicheExperienceSection";
@@ -194,6 +195,52 @@ export default function Home() {
       </section>
 
             {/* 🔥 2026-2027年最重要メガヒット特集（全国キラー決定版ガイドTOP7） */}
+      {/* B1 & B2: 今の目玉キュレーション枠（JSON差し替え方式）＆目的別ハブ導線 */}
+      <section className="space-y-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <Link href="/furusato/" className="flex items-center justify-between p-4 rounded-2xl bg-amber-50 border border-amber-200 hover:bg-amber-100/70 transition shadow-xs">
+            <div>
+              <div className="text-xs font-black text-amber-800">🎁 ふるさと納税で泊まる</div>
+              <div className="text-[11px] text-stone-600 mt-0.5">実質2,000円負担・最大30%OFFクーポン</div>
+            </div>
+            <span className="text-amber-700 font-black">→</span>
+          </Link>
+          <Link href="/ranking/" className="flex items-center justify-between p-4 rounded-2xl bg-teal-50 border border-teal-200 hover:bg-teal-100/70 transition shadow-xs">
+            <div>
+              <div className="text-xs font-black text-teal-900">🏆 温泉・名宿ランキング</div>
+              <div className="text-[11px] text-stone-600 mt-0.5">楽天トラベル口コミ評価順の厳選宿</div>
+            </div>
+            <span className="text-teal-800 font-black">→</span>
+          </Link>
+          <Link href="/prefectures/" className="flex items-center justify-between p-4 rounded-2xl bg-emerald-50 border border-emerald-200 hover:bg-emerald-100/70 transition shadow-xs">
+            <div>
+              <div className="text-xs font-black text-emerald-950">🗾 エリアから探す（47都道府県）</div>
+              <div className="text-[11px] text-stone-600 mt-0.5">全国の温泉地・ご当地グルメ・宿泊ガイド</div>
+            </div>
+            <span className="text-emerald-800 font-black">→</span>
+          </Link>
+        </div>
+
+        <div className="bg-white border border-emerald-950/10 rounded-3xl p-6 md:p-8 shadow-sm space-y-4">
+          <div className="flex items-center justify-between border-b border-emerald-950/10 pb-3">
+            <h2 className="text-lg md:text-xl font-black font-journal-serif text-emerald-950">🔥 今の目玉特集・ピックアップ</h2>
+            <span className="text-[11px] font-bold text-teal-800 bg-teal-50 px-2.5 py-1 rounded-full">編集部厳選</span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {featuredCurations.map((item) => (
+              <Link key={item.href} href={item.href} className="group flex flex-col justify-between p-4 rounded-2xl bg-stone-50/80 border border-stone-200/80 hover:border-teal-600/40 hover:bg-teal-50/30 transition space-y-2">
+                <div className="space-y-1.5">
+                  <span className="inline-block text-[10px] font-black text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full">{item.badge}</span>
+                  <h3 className="text-sm font-black text-emerald-950 group-hover:text-teal-800 leading-snug">{item.title}</h3>
+                  <p className="text-xs text-stone-600 leading-relaxed line-clamp-2">{item.description}</p>
+                </div>
+                <span className="text-xs font-bold text-teal-800 pt-1">詳しく見る →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="p-6 md:p-10 rounded-3xl bg-gradient-to-r from-stone-950 via-teal-950 to-stone-900 text-white shadow-2xl border-2 border-amber-500/30 space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
           <div>

@@ -1,0 +1,26 @@
+[
+  {
+    "badge": "ふるさと納税・主力ハブ",
+    "title": "楽天トラベル ふるさと納税クーポン完全ガイド",
+    "description": "寄付額の30%分クーポンで宿泊費を大幅節約。手続きから予約適用まで徹底解説。",
+    "href": "/furusato/"
+  },
+  {
+    "badge": "年末駆け込み特集",
+    "title": "12月・年末までに間に合う！ふるさと納税おすすめ温泉宿",
+    "description": "寄付から利用開始（原則翌々日）までのスケジュールと人気温泉地を厳選。",
+    "href": "/posts/furusato-tax-yearend-rush-rakuten-travel-coupon-guide/"
+  },
+  {
+    "badge": "あとから割引",
+    "title": "予約済みでも使える！ふるさと納税クーポンあとから適用ガイド",
+    "description": "すでに楽天トラベルで予約した宿泊にも後からクーポンを適用する手順。",
+    "href": "/furusato-tax-travel-after-booking-discount-guide/"
+  },
+  {
+    "badge": "冬旅・季節特集",
+    "title": "冬旅・年末年始の穴場温泉宿＆カニ・雪見露天特集",
+    "description": "冬ならではの味覚と絶景雪見風呂を楽しめる全国の名旅館を厳選紹介。",
+    "href": "/posts/winter-newyear-countdown-anaba-onsen-hotels-guide/"
+  }
+]

@@ -39,7 +39,7 @@ function getPosts(): PostItem[] {
     const dataPath = path.join(process.cwd(), "public", "data", "posts.json");
     if (fs.existsSync(dataPath)) {
       const fileContents = fs.readFileSync(dataPath, "utf8");
-      return JSON.parse(fileContents);
+      return JSON.parse(fileContents).slice(0, 60);
     }
   } catch (error) {
     console.error("Error reading posts.json for sitemap page:", error);
@@ -274,7 +274,7 @@ export default function SitemapPage() {
             絶景温泉、記念日スイート、ご当地グルメ、サウナ、ワーケーション、新幹線・空港直行など、旅行の目的に合わせた専用特集ページです。
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
-            {featureHubs.map((hub) => (
+            {featureHubs.slice(0, 40).map((hub) => (
               <Link
                 key={hub.slug}
                 href={hub.href || `/${hub.slug}`}
