@@ -4,7 +4,7 @@ url: "https://croud-travel.pages.dev/posts/theme-all-inclusive-drink-unlimited-o
 hotel_name: "ＴＡＯＹＡ志摩"
 prefecture: "三重県"
 area: "志摩・鳥羽"
-price_from: 36000
+price_from: 16400
 rating: 4.26
 review_count: 1565
 last_modified: "2026-08-07"
@@ -15,7 +15,7 @@ last_modified: "2026-08-07"
 - **URL**: https://croud-travel.pages.dev/posts/theme-all-inclusive-drink-unlimited-onsen-guide/
 - **宿泊施設・特集名**: ＴＡＯＹＡ志摩
 - **所在地**: 三重県（志摩・鳥羽）
-- **参考最安料金**: ¥36,000〜
+- **参考最安料金**: ¥16,400〜
 - **楽天トラベル評価**: ★4.26（口コミ 1,565件）
 - **最終更新日**: 2026-08-07
 - **編集部メモ**: 【編集部アドバイス】オールインクルーシブ 飲み放題 温泉ホテルは三重県の旅行拠点として絶好のロケーションです。

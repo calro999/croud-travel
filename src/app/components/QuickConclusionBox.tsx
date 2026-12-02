@@ -157,7 +157,7 @@ export default function QuickConclusionBox({
             )}
             {price && (
               <span className="font-bold text-stone-700">
-                1泊目安: ¥{Number(price).toLocaleString()}〜
+                1泊目安: {Number.isFinite(Number(price)) && Number(price) > 0 ? (Number.isFinite(Number(price)) && Number(price) > 0 ? `¥${Number(price).toLocaleString()}〜` : "料金は要確認") : "料金は要確認"}
               </span>
             )}
             {recommendedFor && recommendedFor.length > 0 && (

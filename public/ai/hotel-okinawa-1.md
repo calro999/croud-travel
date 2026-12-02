@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/hotel-okinawa-1/"
 hotel_name: "ハレクラニ沖縄"
 prefecture: "沖縄県"
 area: "本島・恩納村"
-price_from: 31625
-rating: 4.83
+price_from: 29095
+rating: 4.84
 review_count: 754
 last_modified: "2026-05-15"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-05-15"
 - **URL**: https://croud-travel.pages.dev/posts/hotel-okinawa-1/
 - **宿泊施設・特集名**: ハレクラニ沖縄
 - **所在地**: 沖縄県（本島・恩納村）
-- **参考最安料金**: ¥31,625〜
-- **楽天トラベル評価**: ★4.83（口コミ 754件）
+- **参考最安料金**: ¥29,095〜
+- **楽天トラベル評価**: ★4.84（口コミ 754件）
 - **最終更新日**: 2026-05-15
 - **おすすめ層**: カップル、ファミリー、女子旅、一人旅
 - **周辺観光名所**: 美ら海水族館、首里城、国際通り

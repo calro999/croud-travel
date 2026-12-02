@@ -266,7 +266,7 @@ export default async function SpotDetailPage({ params }: { params: Promise<{ spo
                   </span>
                   {post.price && (
                     <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
-                      目安: ¥{Number(post.price).toLocaleString()}〜
+                      目安: {Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? `¥${Number(post.price).toLocaleString()}〜` : "要確認"}
                     </span>
                   )}
                 </div>
@@ -338,7 +338,7 @@ export default async function SpotDetailPage({ params }: { params: Promise<{ spo
                     <tr key={post.id} className="hover:bg-emerald-50/40 transition">
                       <td className="p-3 font-bold text-emerald-950">{post.hotel_name}</td>
                       <td className="p-3 text-stone-700">{post.area || spot.cityName} {post.rating ? `（★${post.rating}）` : ""}</td>
-                      <td className="p-3 font-bold text-amber-700">{post.price ? `¥${Number(post.price).toLocaleString()}〜` : "プラン参照"}</td>
+                      <td className="p-3 font-bold text-amber-700">{Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? `¥${Number(post.price).toLocaleString()}〜` : "要確認"}</td>
                       <td className="p-3 text-stone-600">{post.hot_spring_info || post.editor_tip || post.description?.slice(0, 60)} {post.parking_info ? `／駐車場: ${post.parking_info}` : ""}</td>
                       <td className="p-3">
                         <Link href={`/posts/${post.id}/`} className="text-teal-800 font-bold underline">詳細ルポ</Link>

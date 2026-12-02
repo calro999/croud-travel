@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/hakuba-tokyu-hotel-guide/"
 hotel_name: "白馬東急ホテル"
 prefecture: "長野県"
 area: "白馬・小谷"
-price_from: 13590
-rating: 4.65
+price_from: 13950
+rating: 4.58
 review_count: 478
 last_modified: "2026-02-01"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-02-01"
 - **URL**: https://croud-travel.pages.dev/posts/hakuba-tokyu-hotel-guide/
 - **宿泊施設・特集名**: 白馬東急ホテル
 - **所在地**: 長野県（白馬・小谷）
-- **参考最安料金**: ¥13,590〜
-- **楽天トラベル評価**: ★4.65（口コミ 478件）
+- **参考最安料金**: ¥13,950〜
+- **楽天トラベル評価**: ★4.58（口コミ 478件）
 - **最終更新日**: 2026-02-01
 - **温泉・大浴場**: 清潔な客室バスルーム完備。快適なアメニティを取り揃えています。
 - **駐車場**: 有り 約70台無料。EV充電器2台分ございます。

@@ -4,7 +4,7 @@ url: "https://croud-travel.pages.dev/posts/toba-kokusai-hotel-guide/"
 hotel_name: "鳥羽国際ホテル"
 prefecture: "三重県"
 area: "伊勢・志摩・鳥羽"
-price_from: 14399
+price_from: 12100
 rating: 4.45
 review_count: 1134
 last_modified: "2026-07-06"
@@ -15,7 +15,7 @@ last_modified: "2026-07-06"
 - **URL**: https://croud-travel.pages.dev/posts/toba-kokusai-hotel-guide/
 - **宿泊施設・特集名**: 鳥羽国際ホテル
 - **所在地**: 三重県（伊勢・志摩・鳥羽）
-- **参考最安料金**: ¥14,399〜
+- **参考最安料金**: ¥12,100〜
 - **楽天トラベル評価**: ★4.45（口コミ 1,134件）
 - **最終更新日**: 2026-07-06
 - **温泉・大浴場**: 隣接する姉妹館「潮路亭」のパールオーシャン温泉大浴場（ミキモトコスメティックスのパール風呂）利用可。

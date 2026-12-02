@@ -478,7 +478,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                       </span>
                       {h.price && (
                         <span className="absolute bottom-2 right-2 text-[10px] font-black bg-stone-950/90 text-amber-300 px-2.5 py-0.5 rounded-md">
-                          目安 ¥{Number(h.price).toLocaleString()}〜
+                          目安 {Number.isFinite(Number(h.price)) && Number(h.price) > 0 ? (Number.isFinite(Number(h.price)) && Number(h.price) > 0 ? `¥${Number(h.price).toLocaleString()}〜` : "料金は要確認") : "料金は要確認"}
                         </span>
                       )}
                     </div>
@@ -838,7 +838,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                           </span>
                           {post.price && (
                             <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
-                              ¥{Number(post.price).toLocaleString()}〜
+                              {Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? (Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? `¥${Number(post.price).toLocaleString()}〜` : "料金は要確認") : "料金は要確認"}
                             </span>
                           )}
                         </div>

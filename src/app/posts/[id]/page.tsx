@@ -301,7 +301,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
         "reviewCount": validReviewCount
       }
     } : {}),
-    ...(post.price ? { "priceRange": `¥${Number(post.price).toLocaleString()}〜` } : {}),
+    ...(post.price ? { "priceRange": (Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? `¥${Number(post.price).toLocaleString()}〜` : "料金は要確認") } : {}),
     ...(post.nearby_tourist_spots && post.nearby_tourist_spots.length > 0 ? {
       "amenityFeature": post.nearby_tourist_spots.map(spot => ({ "@type": "LocationFeatureSpecification", "name": spot, "value": true }))
     } : {}),
@@ -445,12 +445,12 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
 
       {/* Breadcrumb パンくずリスト */}
-      <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center flex-wrap gap-2">
-        <Link href="/" className="hover:text-teal-800 transition">ホーム</Link>
+      <nav aria-label="Breadcrumb" className="text-xs font-bold text-teal-900/60 flex items-center flex-wrap gap-2 px-1">
+        <Link href="/" className="hover:text-teal-800 transition shrink-0">ホーム</Link>
         <span>/</span>
-        <Link href={prefPath} className="text-teal-950 font-bold hover:text-teal-700 transition">{post.area && post.area !== post.prefecture ? `${post.prefecture}（${post.area}）` : post.prefecture}</Link>
+        <Link href={prefPath} className="text-teal-950 font-bold hover:text-teal-700 transition shrink-0">{post.prefecture}</Link>
         <span>/</span>
-        <span className="text-emerald-950/40">{post.hotel_name}</span>
+        <span className="text-emerald-950/50 truncate max-w-[200px] sm:max-w-[340px]">{post.hotel_name}</span>
       </nav>
 
       {/* メイン詳細パネル - 雑誌仕立てのレイアウト */}
@@ -498,30 +498,18 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
         </div>
 
         {/* 施設アイキャッチ大画像（Google Discover max-image-preview:large 対応） */}
-        <div className="relative aspect-[1004/670] w-full rounded-2xl overflow-hidden border border-emerald-950/5 shadow-md bg-emerald-950/5 flex items-center justify-center">
+        <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-emerald-950/5 shadow-md bg-white flex items-center justify-center">
           {post.image ? (
-            <>
-              {/* 背景の雰囲気を満たすブラーバックグラウンド */}
-              <img
-                src={post.image}
-                alt={`${post.hotel_name} 背景イメージ`}
-                className="absolute inset-0 w-full h-full object-cover blur-md opacity-30 scale-105 pointer-events-none"
-                aria-hidden="true"
-                loading="eager" fetchPriority="high"
-                decoding="async"
-              />
-              {/* 全体が見切れないメイン画像 */}
-              <img
-                src={post.image}
-                alt={`${post.hotel_name}（${post.prefecture}・${post.area}）の外観・客室・温泉イメージ`}
-                width={1200}
-                height={800}
-                className="relative z-10 max-w-full max-h-full w-auto h-auto object-contain"
-                loading="eager"
-                fetchPriority="high"
-                decoding="async"
-              />
-            </>
+            <img
+              src={post.image}
+              alt={`${post.hotel_name}（${post.prefecture}・${post.area}）の外観・客室・温泉イメージ`}
+              width={1200}
+              height={750}
+              className="w-full h-full object-cover"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
           ) : (
             <div className="w-full h-full bg-emerald-50 flex items-center justify-center text-emerald-950/30 text-xs font-semibold">
               No Image
@@ -638,7 +626,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
                       <tr>
                         <th scope="row" className="py-3 px-4 font-extrabold text-teal-950 bg-teal-50/50 whitespace-nowrap">参考最安料金</th>
                         <td className="py-3 px-4 font-black text-amber-700">
-                          消費税込 ¥{Number(post.price).toLocaleString()}〜 / 人
+                          消費税込 {Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? (Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? `¥${Number(post.price).toLocaleString()}〜` : "料金は要確認") : "料金は要確認"} / 人
                           <span className="text-[10px] text-emerald-950/50 font-normal ml-2">※日程・人数により変動</span>
                         </td>
                       </tr>

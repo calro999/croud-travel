@@ -156,6 +156,9 @@ export default function RootLayout({
           <DynamicSidebar side="right" />
         </div>
 
+        {/* 2xl未満（タブレット・モバイル）では本文の後・フッターの前に縦積み表示 */}
+        <DynamicSidebar side="mobile-stack" />
+
         {/* 旅行雑誌の奥付をイメージしたフッター（47都道府県リンク＆キャンペーン導線網） */}
         <footer className="border-t border-emerald-950/10 bg-white py-12 text-xs text-emerald-950/70 shadow-inner">
           <div className="max-w-6xl mx-auto px-4 space-y-10">

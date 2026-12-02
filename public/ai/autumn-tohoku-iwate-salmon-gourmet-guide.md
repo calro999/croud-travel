@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/autumn-tohoku-iwate-salmon-gourmet-gu
 hotel_name: "浄土ヶ浜パークホテル"
 prefecture: "岩手県"
 area: "宮古・浄土ヶ浜"
-price_from: 35000
-rating: 4.44
+price_from: 10340
+rating: 4.46
 review_count: 1627
 last_modified: "2026-02-08"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-02-08"
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tohoku-iwate-salmon-gourmet-guide/
 - **宿泊施設・特集名**: 浄土ヶ浜パークホテル
 - **所在地**: 岩手県（宮古・浄土ヶ浜）
-- **参考最安料金**: ¥35,000〜
-- **楽天トラベル評価**: ★4.44（口コミ 1,627件）
+- **参考最安料金**: ¥10,340〜
+- **楽天トラベル評価**: ★4.46（口コミ 1,627件）
 - **最終更新日**: 2026-02-08
 - **編集部メモ**: 【編集部アドバイス】東北 岩手 三陸 宮古 秋鮭 こぼれいくら 海鮮丼 温泉宿は岩手県の秋旅行拠点として絶好のロケーションです。
 

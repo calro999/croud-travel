@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/theme-propose-nightpool-luxury-resort
 hotel_name: "ハレクラニ沖縄"
 prefecture: "沖縄県"
 area: "恩納村・名護"
-price_from: 33870
-rating: 4.82
+price_from: 29095
+rating: 4.84
 review_count: 754
 last_modified: "2026-10-19"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-10-19"
 - **URL**: https://croud-travel.pages.dev/posts/theme-propose-nightpool-luxury-resort-guide/
 - **宿泊施設・特集名**: ハレクラニ沖縄
 - **所在地**: 沖縄県（恩納村・名護）
-- **参考最安料金**: ¥33,870〜
-- **楽天トラベル評価**: ★4.82（口コミ 754件）
+- **参考最安料金**: ¥29,095〜
+- **楽天トラベル評価**: ★4.84（口コミ 754件）
 - **最終更新日**: 2026-10-19
 - **編集部メモ**: 【編集部アドバイス】プロポーズ ナイトプール 高級リゾートは沖縄県の旅行拠点として絶好のロケーションです。
 

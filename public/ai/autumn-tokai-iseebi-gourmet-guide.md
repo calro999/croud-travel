@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/autumn-tokai-iseebi-gourmet-guide/"
 hotel_name: "鳥羽国際ホテル"
 prefecture: "三重県"
 area: "伊勢・志摩・鳥羽"
-price_from: 13552
-rating: 4.48
+price_from: 12100
+rating: 4.45
 review_count: 1134
 last_modified: "2026-06-18"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-06-18"
 - **URL**: https://croud-travel.pages.dev/posts/autumn-tokai-iseebi-gourmet-guide/
 - **宿泊施設・特集名**: 鳥羽国際ホテル
 - **所在地**: 三重県（伊勢・志摩・鳥羽）
-- **参考最安料金**: ¥13,552〜
-- **楽天トラベル評価**: ★4.48（口コミ 1,134件）
+- **参考最安料金**: ¥12,100〜
+- **楽天トラベル評価**: ★4.45（口コミ 1,134件）
 - **最終更新日**: 2026-06-18
 - **編集部メモ**: 【編集部アドバイス】東海 伊勢海老 トラフグ 温泉旅館は三重県の秋旅行拠点として絶好のロケーションです。
 

@@ -236,7 +236,7 @@ export default function HubRelatedPosts({ currentSlug, prefecture, variant = 'fu
               </div>
               {post.price && (
                 <span className="absolute bottom-2 right-2 text-[9px] font-black bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded">
-                  目安: ¥{Number(post.price).toLocaleString()}〜
+                  目安: {Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? (Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? `¥${Number(post.price).toLocaleString()}〜` : "料金は要確認") : "料金は要確認"}
                 </span>
               )}
             </div>

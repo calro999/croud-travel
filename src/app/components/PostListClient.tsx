@@ -209,7 +209,7 @@ function PostListInner({ initialPosts }: { initialPosts: Post[] }) {
                 </div>
                 {post.price && (
                   <span className="absolute bottom-4 right-4 text-[10px] font-black bg-slate-900/90 text-amber-300 px-3 py-1 rounded-lg">
-                    目安: ¥{Number(post.price).toLocaleString()}〜
+                    目安: {Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? (Number.isFinite(Number(post.price)) && Number(post.price) > 0 ? `¥${Number(post.price).toLocaleString()}〜` : "料金は要確認") : "料金は要確認"}
                   </span>
                 )}
               </div>

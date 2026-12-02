@@ -80,7 +80,7 @@ export default function HotelBlogReviewSection({
           <div className="bg-white rounded-2xl p-3 border border-stone-200 shadow-2xs">
             <div className="text-[11px] font-bold text-stone-500">参考最安料金</div>
             <div className="text-lg md:text-xl font-black text-teal-950 mt-0.5">
-              ¥{Number(price).toLocaleString()}〜
+              {Number.isFinite(Number(price)) && Number(price) > 0 ? (Number.isFinite(Number(price)) && Number(price) > 0 ? `¥${Number(price).toLocaleString()}〜` : "料金は要確認") : "料金は要確認"}
             </div>
             <div className="text-[10px] text-stone-400">1名あたり目安</div>
           </div>

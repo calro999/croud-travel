@@ -69,7 +69,7 @@ export default function AreaTopicClusterCard({
               </span>
               <h4 className="text-xs font-bold text-teal-950 group-hover:text-teal-700 transition">{np.hotel_name || np.title}</h4>
               <p className="text-[10px] text-stone-500">
-                {np.rating ? `⭐ ${np.rating}` : ""} {np.price ? `・¥${Number(np.price).toLocaleString()}〜` : ""}
+                {np.rating ? `⭐ ${np.rating}` : ""} {Number.isFinite(Number(np.price)) && Number(np.price) > 0 ? `・¥${Number(np.price).toLocaleString()}〜` : ""}
               </p>
             </div>
           </Link>

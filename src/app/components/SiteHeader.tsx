@@ -8,9 +8,9 @@ export default function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="border-b border-emerald-950/10 glass-header sticky top-0 z-50 shadow-xs">
+    <header className="border-b border-emerald-950/10 bg-white/95 backdrop-blur-md sticky top-0 z-50 shadow-xs">
       {/* メインヘッダー行（PC・スマホともに美しい1行均整レイアウト） */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-3">
+      <div className="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-3">
         {/* ロゴ & ブランドバッジ */}
         <div className="flex items-center gap-2 shrink-0">
           <Link href="/" className="flex items-center gap-2 group">

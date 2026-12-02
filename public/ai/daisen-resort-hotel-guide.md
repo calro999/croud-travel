@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/daisen-resort-hotel-guide/"
 hotel_name: "メルキュール鳥取大山リゾート＆スパ"
 prefecture: "鳥取県"
 area: "米子・大山"
-price_from: 18000
-rating: 4.15
+price_from: 5400
+rating: 4.08
 review_count: 2806
 last_modified: "2026-05-05"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-05-05"
 - **URL**: https://croud-travel.pages.dev/posts/daisen-resort-hotel-guide/
 - **宿泊施設・特集名**: メルキュール鳥取大山リゾート＆スパ
 - **所在地**: 鳥取県（米子・大山）
-- **参考最安料金**: ¥18,000〜
-- **楽天トラベル評価**: ★4.15（口コミ 2,806件）
+- **参考最安料金**: ¥5,400〜
+- **楽天トラベル評価**: ★4.08（口コミ 2,806件）
 - **最終更新日**: 2026-05-05
 - **編集部メモ**: 【編集部アドバイス】大山 リゾート ホテルは鳥取県の観光・旅行の拠点として絶好のロケーションです。目的やお好みのスタイルに合わせてぴったりのプランを選んで素晴らしい旅を満喫してください。
 

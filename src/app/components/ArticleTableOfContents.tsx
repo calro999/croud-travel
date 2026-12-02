@@ -19,8 +19,8 @@ export default function ArticleTableOfContents({
   wordCount = 1200,
   customSections,
 }: ArticleTableOfContentsProps) {
-  // 1分あたり約400文字想定
-  const readingMinutes = Math.max(1, Math.ceil(wordCount / 400));
+  // 1分あたり約800文字想定・上限15分
+  const readingMinutes = Math.min(15, Math.max(1, Math.ceil(wordCount / 800)));
 
   const items: { href: string; label: string; highlight?: boolean }[] = [];
 

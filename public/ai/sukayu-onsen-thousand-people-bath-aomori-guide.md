@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/sukayu-onsen-thousand-people-bath-aom
 hotel_name: "酸ヶ湯温泉旅館"
 prefecture: "青森県"
 area: "八甲田・酸ヶ湯温泉・青森市奥座敷"
-price_from: 14300
-rating: 4.4
+price_from: 12100
+rating: 4.41
 review_count: 1560
 last_modified: "2026-05-12"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-05-12"
 - **URL**: https://croud-travel.pages.dev/posts/sukayu-onsen-thousand-people-bath-aomori-guide/
 - **宿泊施設・特集名**: 酸ヶ湯温泉旅館
 - **所在地**: 青森県（八甲田・酸ヶ湯温泉・青森市奥座敷）
-- **参考最安料金**: ¥14,300〜
-- **楽天トラベル評価**: ★4.4（口コミ 1,560件）
+- **参考最安料金**: ¥12,100〜
+- **楽天トラベル評価**: ★4.41（口コミ 1,560件）
 - **最終更新日**: 2026-05-12
 
 ## 要約（TL;DR）

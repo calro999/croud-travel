@@ -4,8 +4,8 @@ url: "https://croud-travel.pages.dev/posts/biwako-resort-hotel-guide/"
 hotel_name: "グランドメルキュール琵琶湖リゾート＆スパ"
 prefecture: "滋賀県"
 area: "大津・琵琶湖"
-price_from: 18000
-rating: 4.06
+price_from: 4945
+rating: 4.04
 review_count: 5705
 last_modified: "2026-06-10"
 ---
@@ -15,8 +15,8 @@ last_modified: "2026-06-10"
 - **URL**: https://croud-travel.pages.dev/posts/biwako-resort-hotel-guide/
 - **宿泊施設・特集名**: グランドメルキュール琵琶湖リゾート＆スパ
 - **所在地**: 滋賀県（大津・琵琶湖）
-- **参考最安料金**: ¥18,000〜
-- **楽天トラベル評価**: ★4.06（口コミ 5,705件）
+- **参考最安料金**: ¥4,945〜
+- **楽天トラベル評価**: ★4.04（口コミ 5,705件）
 - **最終更新日**: 2026-06-10
 - **編集部メモ**: 【編集部アドバイス】琵琶湖 リゾート ホテルは滋賀県の観光・旅行の拠点として絶好のロケーションです。目的やお好みのスタイルに合わせてぴったりのプランを選んで素晴らしい旅を満喫してください。
 
