@@ -1,0 +1,844 @@
+{
+  "resort-oita-yufuin-bungogyu-asagiri-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:50.123Z",
+      "keyword": "ゆふいん花由",
+      "regionFilter": "大分県",
+      "hotels": [
+        {
+          "hotelNo": 76377,
+          "hotelName": "由布院温泉　朝霧のみえる宿　ゆふいん花由",
+          "hotelMinCharge": 28160,
+          "reviewAverage": 4.68,
+          "reviewCount": 1112,
+          "address": "大分県由布市湯布院町川北913-11",
+          "access": "■湯布院ＩＣから車1分■由布院駅から車で７分程でございます。■無料送迎もございます（電話にて要予約）",
+          "nearestStation": "由布院",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D76377"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:51.341Z",
+      "keyword": "由布院温泉",
+      "regionFilter": "大分県",
+      "hotels": [
+        {
+          "hotelNo": 20591,
+          "hotelName": "由布院温泉　由布院ことぶき　花の庄",
+          "hotelMinCharge": 13530,
+          "reviewAverage": 3.68,
+          "reviewCount": 467,
+          "address": "大分県由布市湯布院町川上2900-5",
+          "access": "ＪＲ由布院駅からは歩いて５分、車でお越しの場合は大分道由布院ＩＣより８分です。福岡、大分各空港よりは高速バスもあります。",
+          "nearestStation": "湯布院",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20591"
+        },
+        {
+          "hotelNo": 195540,
+          "hotelName": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　由布院温泉",
+          "hotelMinCharge": 11376,
+          "reviewAverage": 4.53,
+          "reviewCount": 230,
+          "address": "大分県由布市湯布院町川北899-35",
+          "access": "大分自動車道 湯布院ICより車約３分／JR由布院駅より車約７分／大分空港より車約４５分",
+          "nearestStation": "由布院",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D195540"
+        },
+        {
+          "hotelNo": 75289,
+          "hotelName": "由布院温泉　東匠庵",
+          "hotelMinCharge": 19360,
+          "reviewAverage": 4.43,
+          "reviewCount": 819,
+          "address": "大分県由布市湯布院町川南1044-1",
+          "access": "湯布院ＩＣから6分　大分空港から高速バスで55分",
+          "nearestStation": "由布院",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D75289"
+        }
+      ]
+    }
+  ],
+  "autumn-hokuriku-toyama-himi-buri-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:52.529Z",
+      "keyword": "氷見温泉 うみあかり",
+      "regionFilter": "富山県",
+      "hotels": [
+        {
+          "hotelNo": 20589,
+          "hotelName": "氷見温泉郷　くつろぎの宿　うみあかり",
+          "hotelMinCharge": 24200,
+          "reviewAverage": 4.35,
+          "reviewCount": 2059,
+          "address": "富山県氷見市宇波10-1",
+          "access": "ＪＲ氷見駅よりお車で約１５分／灘浦ＩＣより約3分／小杉ＩＣより約５０分",
+          "nearestStation": "氷見",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20589"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:53.747Z",
+      "keyword": "氷見温泉",
+      "regionFilter": "富山県",
+      "hotels": [
+        {
+          "hotelNo": 40912,
+          "hotelName": "民宿　與市郎",
+          "hotelMinCharge": 6500,
+          "reviewAverage": 3.32,
+          "reviewCount": 43,
+          "address": "富山県氷見市窪2557-2",
+          "access": "ＪＲ　氷見駅より徒歩１５分、車で５分／高岡北ＩＣより車で２０分",
+          "nearestStation": "氷見",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D40912"
+        },
+        {
+          "hotelNo": 141093,
+          "hotelName": "氷見温泉郷　民宿いけもり",
+          "hotelMinCharge": 9050,
+          "reviewAverage": 3.98,
+          "reviewCount": 93,
+          "address": "富山県氷見市指崎1632　　　　　　　　　　　　　　　　　　　　　　　　　　",
+          "access": "氷見駅よりお車にて約２０分（６.０ｋｍ）/【車】北陸（東海北陸）自動車道⇒能越自動車道　氷見北ＩＣより５分",
+          "nearestStation": "氷見",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D141093"
+        },
+        {
+          "hotelNo": 108622,
+          "hotelName": "氷見温泉郷　民宿すがた",
+          "hotelMinCharge": 7200,
+          "reviewAverage": 4.6,
+          "reviewCount": 44,
+          "address": "富山県氷見市阿尾653",
+          "access": "氷見駅よりお車で５分",
+          "nearestStation": "氷見",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D108622"
+        }
+      ]
+    }
+  ],
+  "silverweek-sameday-lastminute-vacancy-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:54.993Z",
+      "keyword": "軽井沢プリンスホテル",
+      "regionFilter": "長野県",
+      "hotels": [
+        {
+          "hotelNo": 181343,
+          "hotelName": "軽井沢プリンスホテル　イースト",
+          "hotelMinCharge": 14294,
+          "reviewAverage": 4.4,
+          "reviewCount": 247,
+          "address": "長野県北佐久郡軽井沢町大字軽井沢1016-75",
+          "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行☆",
+          "nearestStation": "軽井沢",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D181343"
+        },
+        {
+          "hotelNo": 29249,
+          "hotelName": "軽井沢プリンスホテル　ウエスト",
+          "hotelMinCharge": 6755,
+          "reviewAverage": 4.4,
+          "reviewCount": 3043,
+          "address": "長野県北佐久郡軽井沢町大字軽井沢1016-87",
+          "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行。",
+          "nearestStation": "軽井沢",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29249"
+        },
+        {
+          "hotelNo": 147593,
+          "hotelName": "ザ・プリンス　ヴィラ軽井沢",
+          "hotelMinCharge": 24147,
+          "reviewAverage": 4,
+          "reviewCount": 10,
+          "address": "長野県北佐久郡軽井沢町大字軽井沢1016-85",
+          "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行。",
+          "nearestStation": "軽井沢",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147593"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:56.187Z",
+      "keyword": "上諏訪温泉",
+      "regionFilter": "長野県",
+      "hotels": [
+        {
+          "hotelNo": 181515,
+          "hotelName": "上諏訪温泉　ネオステーションホテル上諏訪",
+          "hotelMinCharge": 5940,
+          "reviewAverage": 3.97,
+          "reviewCount": 321,
+          "address": "長野県諏訪市大手2丁目17-12（1・2階）",
+          "access": "●JR上諏訪駅より徒歩6分　●中央自動車道 諏訪ICより車11分　●無料駐車場あり（確保不可）",
+          "nearestStation": "上諏訪",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D181515"
+        },
+        {
+          "hotelNo": 130095,
+          "hotelName": "上諏訪温泉　しんゆ（親湯）",
+          "hotelMinCharge": 9000,
+          "reviewAverage": 4.51,
+          "reviewCount": 2199,
+          "address": "長野県諏訪市湖岸通り2-6-30",
+          "access": "JR上諏訪駅より徒歩10分(送迎バス有。最終17時)、中央道諏訪ICより車10分。諏訪湖目の前。",
+          "nearestStation": "上諏訪",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130095"
+        },
+        {
+          "hotelNo": 52948,
+          "hotelName": "信州上諏訪温泉　諏訪別邸　朱白（旧　双泉の宿　朱白）",
+          "hotelMinCharge": 11550,
+          "reviewAverage": 4.5,
+          "reviewCount": 1512,
+          "address": "長野県諏訪市湖岸通り3-2-2",
+          "access": "ＪＲ上諏訪駅より徒歩８分、諏訪I.C.より車で15分",
+          "nearestStation": "上諏訪",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D52948"
+        }
+      ]
+    }
+  ],
+  "daisen-resort-hotel-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:57.378Z",
+      "keyword": "メルキュール鳥取大山",
+      "regionFilter": "鳥取県",
+      "hotels": [
+        {
+          "hotelNo": 9219,
+          "hotelName": "メルキュール鳥取大山リゾート＆スパ",
+          "hotelMinCharge": 5400,
+          "reviewAverage": 4.08,
+          "reviewCount": 2983,
+          "address": "鳥取県西伯郡伯耆町丸山1647-13",
+          "access": "米子道『溝口IC』より車で約15分/JR山陰本線・伯備線『米子駅』より無料送迎シャトルバス・車で約30分",
+          "nearestStation": "米子",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9219"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:58.590Z",
+      "keyword": "皆生温泉",
+      "regionFilter": "鳥取県",
+      "hotels": [
+        {
+          "hotelNo": 5020,
+          "hotelName": "皆生温泉　皆生シーサイドホテル　海の四季",
+          "hotelMinCharge": 5940,
+          "reviewAverage": 4.43,
+          "reviewCount": 5266,
+          "address": "鳥取県米子市皆生温泉3-4-3",
+          "access": "米子自動車道・米子ＩＣより車で約10分、ＪＲ米子駅よりタクシー又はバスで約15分、米子空港よりタクシー又はバスで約20分",
+          "nearestStation": "米子",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5020"
+        },
+        {
+          "hotelNo": 12537,
+          "hotelName": "皆生温泉　皆生つるや　四季を奏でるさらさの宿",
+          "hotelMinCharge": 7260,
+          "reviewAverage": 4.42,
+          "reviewCount": 1233,
+          "address": "鳥取県米子市皆生温泉2-5-1",
+          "access": "ICより431号直進15分、空港から車、タクシー20分。米子駅から車で15分、バス25分。勝田神社まで車15分",
+          "nearestStation": "米子",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12537"
+        },
+        {
+          "hotelNo": 12677,
+          "hotelName": "皆生温泉　皆生菊乃家",
+          "hotelMinCharge": 6600,
+          "reviewAverage": 4.43,
+          "reviewCount": 1487,
+          "address": "鳥取県米子市皆生温泉4-29-10",
+          "access": "ＪＲ米子駅よりタクシーで約15分/米子ＩＣ下車、境港方面へ５ｋｍ/米子空港よりタクシーで約20分",
+          "nearestStation": "米子",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12677"
+        }
+      ]
+    }
+  ],
+  "theme-all-inclusive-drink-unlimited-onsen-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:22:59.780Z",
+      "keyword": "TAOYA志摩",
+      "regionFilter": "三重県",
+      "hotels": [
+        {
+          "hotelNo": 136972,
+          "hotelName": "ＴＡＯＹＡ志摩",
+          "hotelMinCharge": 16400,
+          "reviewAverage": 4.26,
+          "reviewCount": 1656,
+          "address": "三重県鳥羽市浦村町1826-1",
+          "access": "鳥羽駅よりシャトルバス約25分(事前予約制)又はタクシー約20分、路線バス45分",
+          "nearestStation": "鳥羽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D136972"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:00.986Z",
+      "keyword": "鳥羽国際ホテル",
+      "regionFilter": "三重県",
+      "hotels": [
+        {
+          "hotelNo": 8529,
+          "hotelName": "鳥羽国際ホテル",
+          "hotelMinCharge": 12100,
+          "reviewAverage": 4.45,
+          "reviewCount": 1175,
+          "address": "三重県鳥羽市鳥羽1-23-1",
+          "access": "ＪＲ及び近鉄「鳥羽駅」より車で3分。近鉄鳥羽駅から無料シャトルバス有。（12:30～18:00の間毎時0分・30分）",
+          "nearestStation": "鳥羽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8529"
+        },
+        {
+          "hotelNo": 8528,
+          "hotelName": "鳥羽国際ホテル　潮路亭",
+          "hotelMinCharge": 12584,
+          "reviewAverage": 4.54,
+          "reviewCount": 1006,
+          "address": "三重県鳥羽市鳥羽1-23-1",
+          "access": "ＪＲ及び近鉄「鳥羽駅」より車で3分。近鉄鳥羽駅１番出口から無料シャトルバス有。（12時半～18時の間毎時0分・30分発）",
+          "nearestStation": "鳥羽",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8528"
+        }
+      ]
+    }
+  ],
+  "autumn-kyushu-amakuza-kurumaebi-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:02.192Z",
+      "keyword": "松島温泉 ホテル竜宮",
+      "regionFilter": "熊本県",
+      "hotels": [
+        {
+          "hotelNo": 16615,
+          "hotelName": "松島温泉　海のやすらぎ　ホテル竜宮",
+          "hotelMinCharge": 20570,
+          "reviewAverage": 4.56,
+          "reviewCount": 1558,
+          "address": "熊本県上天草市松島町合津6136-20",
+          "access": "三角（１号橋）より20分／九州自動車道松橋ＩＣより天草方面に約60分。JR三角駅より定期船で15分。熊本駅よりバス90分",
+          "nearestStation": "三角",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16615"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:03.434Z",
+      "keyword": "天草 温泉",
+      "regionFilter": "熊本県",
+      "hotels": [
+        {
+          "hotelNo": 67290,
+          "hotelName": "天草温泉　ホテルアレグリアガーデンズ天草",
+          "hotelMinCharge": 9000,
+          "reviewAverage": 4.5,
+          "reviewCount": 807,
+          "address": "熊本県天草市本渡町広瀬996",
+          "access": "ＪＲ熊本駅から車で１５０分／本渡バスセンターから車で１０分／天草空港から車で１５分",
+          "nearestStation": "天草空港",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67290"
+        },
+        {
+          "hotelNo": 173017,
+          "hotelName": "大江戸温泉物語　天草ホテル亀屋",
+          "hotelMinCharge": 10300,
+          "reviewAverage": 3.96,
+          "reviewCount": 852,
+          "address": "熊本県上天草市大矢野町中4463-2",
+          "access": "ＪＲ三角駅より＞車で約２０分　熊本空港より＞車で約９０分　熊本新港より＞車で約６０分",
+          "nearestStation": "三角",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D173017"
+        },
+        {
+          "hotelNo": 13996,
+          "hotelName": "天草下田温泉　望洋閣",
+          "hotelMinCharge": 7500,
+          "reviewAverage": 4.42,
+          "reviewCount": 649,
+          "address": "熊本県天草市天草町下田北1201",
+          "access": "『松橋IC』より約110分／天草空港より車で約40分／鬼池港より車で40分",
+          "nearestStation": "熊本",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13996"
+        }
+      ]
+    }
+  ],
+  "hakone-onsen-rotenburo-room-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:04.662Z",
+      "keyword": "箱根小涌園 天悠",
+      "regionFilter": "神奈川県",
+      "hotels": [
+        {
+          "hotelNo": 158501,
+          "hotelName": "箱根小涌園　天悠（藤田観光リゾート）",
+          "hotelMinCharge": 38500,
+          "reviewAverage": 4.69,
+          "reviewCount": 915,
+          "address": "神奈川県足柄下郡箱根町二ノ平1297",
+          "access": "「天悠」バス停　徒歩すぐ（伊豆箱根バスor観光施設めぐりバス）／箱根登山鉄道「強羅」からシャトルバス有",
+          "nearestStation": "箱根湯本",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D158501"
+        },
+        {
+          "hotelNo": 181128,
+          "hotelName": "箱根小涌園　三河屋旅館",
+          "hotelMinCharge": 18800,
+          "reviewAverage": 4.2,
+          "reviewCount": 63,
+          "address": "神奈川県足柄下郡箱根町小涌谷503",
+          "access": "箱根湯本駅よりお車にて約２０分",
+          "nearestStation": "箱根湯本",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D181128"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:05.856Z",
+      "keyword": "箱根湯本温泉 天成園",
+      "regionFilter": "神奈川県",
+      "hotels": [
+        {
+          "hotelNo": 84721,
+          "hotelName": "箱根湯本温泉　天成園",
+          "hotelMinCharge": 10769,
+          "reviewAverage": 4.28,
+          "reviewCount": 4992,
+          "address": "神奈川県足柄下郡箱根町湯本682",
+          "access": "箱根湯本駅から徒歩で15分。または旅館協同組合の送迎バス（有料200円）Aコース『滝通り行き』にて5分。",
+          "nearestStation": "箱根湯本",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D84721"
+        }
+      ]
+    }
+  ],
+  "biwako-matsunoura-bettei-pet-luxury-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:07.052Z",
+      "keyword": "びわ湖松の浦別邸",
+      "regionFilter": "滋賀県",
+      "hotels": [
+        {
+          "hotelNo": 179199,
+          "hotelName": "愛犬と泊まる湖畔の温泉リゾート　びわ湖松の浦別邸",
+          "hotelMinCharge": null,
+          "reviewAverage": null,
+          "reviewCount": 19,
+          "address": "滋賀県大津市荒川711-1",
+          "access": "ＪＲ　志賀駅よりお車にて約５分（送迎有）",
+          "nearestStation": "志賀",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D179199"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:08.249Z",
+      "keyword": "おごと温泉",
+      "regionFilter": "滋賀県",
+      "hotels": [
+        {
+          "hotelNo": 8165,
+          "hotelName": "おごと温泉　暖灯館　きくのや",
+          "hotelMinCharge": 13440,
+          "reviewAverage": 4.64,
+          "reviewCount": 2895,
+          "address": "滋賀県大津市雄琴6-1-29",
+          "access": "京都駅より20分、JR湖西線おごと温泉駅下車、車5分＜送迎有＞。京都東ICより湖西道路経由20分558号線沿い",
+          "nearestStation": "雄琴",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8165"
+        },
+        {
+          "hotelNo": 137820,
+          "hotelName": "おごと温泉　湯の宿木もれび",
+          "hotelMinCharge": 8300,
+          "reviewAverage": 4.23,
+          "reviewCount": 499,
+          "address": "滋賀県大津市苗鹿2-30-1",
+          "access": "おごと温泉駅よりお車にて５分（送迎有・要連絡）　19時以降はタクシー(お客様負担)でお越しください。",
+          "nearestStation": "",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D137820"
+        },
+        {
+          "hotelNo": 3165,
+          "hotelName": "おごと温泉　びわこ緑水亭",
+          "hotelMinCharge": 23000,
+          "reviewAverage": 4.66,
+          "reviewCount": 2626,
+          "address": "滋賀県大津市雄琴6-1-6",
+          "access": "名神京都東Ｉ．Ｃから湖西道路経由で20分。ＪＲおごと温泉駅から送迎あり（要電話）",
+          "nearestStation": "雄琴",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D3165"
+        }
+      ]
+    }
+  ],
+  "kusatsu-onsen-rotenburo-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:09.458Z",
+      "keyword": "草津温泉 ぬ志勇旅館",
+      "regionFilter": "群馬県",
+      "hotels": [
+        {
+          "hotelNo": 108587,
+          "hotelName": "草津温泉　湯畑展望露天の宿　ぬ志勇旅館（ぬしゆうりょかん）",
+          "hotelMinCharge": 10000,
+          "reviewAverage": 4.41,
+          "reviewCount": 589,
+          "address": "群馬県吾妻郡草津町446",
+          "access": "長野原草津口駅から草津温泉行きバスで約２０分",
+          "nearestStation": "長野原草津口",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D108587"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:10.671Z",
+      "keyword": "草津温泉 望雲",
+      "regionFilter": "群馬県",
+      "hotels": [
+        {
+          "hotelNo": 4904,
+          "hotelName": "草津温泉　望雲",
+          "hotelMinCharge": 17600,
+          "reviewAverage": 4.64,
+          "reviewCount": 1415,
+          "address": "群馬県吾妻郡草津町433-1",
+          "access": "ＪＲ吾妻線長野原草津口駅から車で２０分。",
+          "nearestStation": "長野原草津口",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4904"
+        }
+      ]
+    }
+  ],
+  "autumn-kyushu-kagoshima-kurobuta-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:11.869Z",
+      "keyword": "指宿白水館",
+      "regionFilter": "鹿児島県",
+      "hotels": [
+        {
+          "hotelNo": 12529,
+          "hotelName": "鹿児島　砂むし温泉　指宿白水館",
+          "hotelMinCharge": 14630,
+          "reviewAverage": 4.5,
+          "reviewCount": 2551,
+          "address": "鹿児島県指宿市東方12126-12",
+          "access": "ＪＲ指宿駅下車、タクシー７分、無料送迎バスあり。 空港直行バス（JR指宿駅下車）",
+          "nearestStation": "指宿",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12529"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:13.059Z",
+      "keyword": "城山ホテル鹿児島",
+      "regionFilter": "鹿児島県",
+      "hotels": [
+        {
+          "hotelNo": 5305,
+          "hotelName": "ＳＨＩＲＯＹＡＭＡ　ＨＯＴＥＬ　ｋａｇｏｓｈｉｍａ（城山ホテル鹿児島）",
+          "hotelMinCharge": 13750,
+          "reviewAverage": 4.64,
+          "reviewCount": 4039,
+          "address": "鹿児島県鹿児島市新照院町41-1",
+          "access": "鹿児島中央からタクシー約１０分　　鹿児島中央駅や天文館等を経由する無料のシャトルバスを30分間隔で運行",
+          "nearestStation": "鹿児島中央",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5305"
+        }
+      ]
+    }
+  ],
+  "ryokan-room-dining-private-meal-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:14.238Z",
+      "keyword": "有馬温泉 兵衛向陽閣",
+      "regionFilter": "兵庫県",
+      "hotels": [
+        {
+          "hotelNo": 8636,
+          "hotelName": "有馬温泉　兵衛向陽閣",
+          "hotelMinCharge": 17600,
+          "reviewAverage": 4.59,
+          "reviewCount": 2714,
+          "address": "兵庫県神戸市北区有馬町1904",
+          "access": "神戸より電車で約３０分／神戸電鉄有馬温泉駅・バス有馬温泉駅より徒歩約６分／阪神高速道路北神戸線有馬口出口より約５分",
+          "nearestStation": "有馬温泉",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8636"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:15.441Z",
+      "keyword": "城崎温泉 西村屋",
+      "regionFilter": "兵庫県",
+      "hotels": [
+        {
+          "hotelNo": 14007,
+          "hotelName": "城崎温泉　西村屋ホテル招月庭",
+          "hotelMinCharge": 41800,
+          "reviewAverage": 4.74,
+          "reviewCount": 1200,
+          "address": "兵庫県豊岡市城崎町湯島1016-2",
+          "access": "【電車】JR城崎温泉駅から旅館組合無料乗合バスで5～15分【車】北近畿豊岡自動車道・豊岡出石ICから約18分",
+          "nearestStation": "城崎",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14007"
+        },
+        {
+          "hotelNo": 75399,
+          "hotelName": "城崎温泉　西村屋本館",
+          "hotelMinCharge": null,
+          "reviewAverage": 5,
+          "reviewCount": 338,
+          "address": "兵庫県豊岡市城崎町湯島469",
+          "access": "【車】北近畿豊岡自動車道　豊岡出石ICより約18分　【電車】城崎温泉駅より徒歩15分（旅館組合無料バス有）",
+          "nearestStation": "",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D75399"
+        }
+      ]
+    }
+  ],
+  "autumn-hokuriku-wajima-noto-beef-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:16.625Z",
+      "keyword": "和倉温泉 花ごよみ",
+      "regionFilter": "石川県",
+      "hotels": [
+        {
+          "hotelNo": 7182,
+          "hotelName": "和倉温泉　花ごよみ",
+          "hotelMinCharge": 9900,
+          "reviewAverage": 3.97,
+          "reviewCount": 528,
+          "address": "石川県七尾市和倉町カ部１３番地",
+          "access": "JR和倉温泉駅下車、バスにて5分　総湯まで徒歩1、2分★",
+          "nearestStation": "和倉温泉",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7182"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:17.831Z",
+      "keyword": "和倉温泉",
+      "regionFilter": "石川県",
+      "hotels": [
+        {
+          "hotelNo": 7182,
+          "hotelName": "和倉温泉　花ごよみ",
+          "hotelMinCharge": 9900,
+          "reviewAverage": 3.97,
+          "reviewCount": 528,
+          "address": "石川県七尾市和倉町カ部１３番地",
+          "access": "JR和倉温泉駅下車、バスにて5分　総湯まで徒歩1、2分★",
+          "nearestStation": "和倉温泉",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7182"
+        },
+        {
+          "hotelNo": 11144,
+          "hotelName": "和倉温泉　ゆけむりの宿美湾荘",
+          "hotelMinCharge": 3850,
+          "reviewAverage": 4.49,
+          "reviewCount": 2800,
+          "address": "石川県七尾市和倉町和歌崎3-1",
+          "access": "北陸自動車道金沢森本ICよりのと里山海道経由約60分間◆駐車場無料◆JR和倉温泉駅無料送迎あり（要予約）",
+          "nearestStation": "和倉温泉",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D11144"
+        },
+        {
+          "hotelNo": 146888,
+          "hotelName": "和倉温泉はまづる",
+          "hotelMinCharge": 16500,
+          "reviewAverage": 4.1,
+          "reviewCount": 170,
+          "address": "石川県七尾市和倉町ル部2-2",
+          "access": "和倉温泉駅よりお車で約５分",
+          "nearestStation": "和倉温泉",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D146888"
+        }
+      ]
+    }
+  ],
+  "spring-vacation-family-pool-onsen-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:19.083Z",
+      "keyword": "龍宮城スパ ホテル三日月",
+      "regionFilter": "千葉県",
+      "hotels": [
+        {
+          "hotelNo": 153269,
+          "hotelName": "龍宮城スパ・ホテル三日月　富士見亭",
+          "hotelMinCharge": 29040,
+          "reviewAverage": 4.39,
+          "reviewCount": 1700,
+          "address": "千葉県木更津市北浜町1",
+          "access": "アクアライン木更津金田ＩＣ下車約５分　ＪＲ木更津駅　高速金田バスターミナル　より無料送迎バス",
+          "nearestStation": "木更津",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D153269"
+        },
+        {
+          "hotelNo": 38740,
+          "hotelName": "龍宮城スパ・ホテル三日月　龍宮亭",
+          "hotelMinCharge": 15180,
+          "reviewAverage": 4.26,
+          "reviewCount": 4272,
+          "address": "千葉県木更津市北浜町1",
+          "access": "アクアライン木更津金田ＩＣ下車約５分　ＪＲ木更津駅　高速金田バスターミナル　より無料送迎バス",
+          "nearestStation": "木更津",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D38740"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:20.274Z",
+      "keyword": "鴨川館",
+      "regionFilter": "千葉県",
+      "hotels": [
+        {
+          "hotelNo": 51733,
+          "hotelName": "鴨川館",
+          "hotelMinCharge": 12650,
+          "reviewAverage": 4.59,
+          "reviewCount": 1542,
+          "address": "千葉県鴨川市西町1179",
+          "access": "ＪＲ外房線　安房鴨川駅よりお車にて約５分（送迎あり、要予約）",
+          "nearestStation": "安房鴨川",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D51733"
+        },
+        {
+          "hotelNo": 181114,
+          "hotelName": "ＬＡ　ＳＨＯＲＯ　－ラ・松廬－",
+          "hotelMinCharge": 33550,
+          "reviewAverage": null,
+          "reviewCount": null,
+          "address": "千葉県鴨川市西町1179",
+          "access": "ＪＲ外房線　安房鴨川駅よりお車にて約５分(送迎あり・要予約)",
+          "nearestStation": "安房鴨川",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D181114"
+        },
+        {
+          "hotelNo": 149290,
+          "hotelName": "Ｄｏｇサバトリーのある宿　ご・遊庭",
+          "hotelMinCharge": 25300,
+          "reviewAverage": 4.81,
+          "reviewCount": 87,
+          "address": "千葉県鴨川市西町1179",
+          "access": "JR外房線 安房鴨川駅よりお車にて約5分（送迎あり：要予約）",
+          "nearestStation": "安房鴨川",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D149290"
+        }
+      ]
+    }
+  ],
+  "ikaho-onsen-stone-steps-golden-bath-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:21.481Z",
+      "keyword": "伊香保温泉 森秋旅館",
+      "regionFilter": "群馬県",
+      "hotels": [
+        {
+          "hotelNo": 17741,
+          "hotelName": "伊香保温泉　森秋旅館",
+          "hotelMinCharge": 14100,
+          "reviewAverage": 4.26,
+          "reviewCount": 2439,
+          "address": "群馬県渋川市伊香保町伊香保60",
+          "access": "ＪＲ渋川駅下車バスで25分！新宿から高速バスで2時間半！伊香保の名物石段街から徒歩３分と好立地♪散策に抜群の好立地",
+          "nearestStation": "渋川",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D17741"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:22.729Z",
+      "keyword": "伊香保温泉 ホテル木暮",
+      "regionFilter": "群馬県",
+      "hotels": [
+        {
+          "hotelNo": 6266,
+          "hotelName": "伊香保温泉　ホテル木暮",
+          "hotelMinCharge": 19800,
+          "reviewAverage": 4.73,
+          "reviewCount": 2091,
+          "address": "群馬県渋川市伊香保町伊香保135",
+          "access": "【伊香保石段街】徒歩約７分の伊香保中心街に位置するお宿【電車】JR渋川駅から伊香保行きバス乗車25分　※バス停まで送迎可",
+          "nearestStation": "渋川",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D6266"
+        }
+      ]
+    }
+  ],
+  "disney-hotels-api-guide": [
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:23.919Z",
+      "keyword": "東京ベイ舞浜ホテル",
+      "regionFilter": "千葉県",
+      "hotels": [
+        {
+          "hotelNo": 27929,
+          "hotelName": "東京ベイ舞浜ホテル　ファーストリゾート",
+          "hotelMinCharge": 7236,
+          "reviewAverage": 4.32,
+          "reviewCount": 14854,
+          "address": "千葉県浦安市舞浜1-6",
+          "access": "ＪＲ舞浜駅より無料送迎バス約１０分、ＪＲ舞浜駅からディズニーリゾートラインでベイサイドステーション下車　送迎バスで約5分",
+          "nearestStation": "舞浜",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27929"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "fetchedAt": "2026-12-02T15:23:25.133Z",
+      "keyword": "シェラトン・グランデ・トーキョーベイ",
+      "regionFilter": "千葉県",
+      "hotels": [
+        {
+          "hotelNo": 27896,
+          "hotelName": "シェラトン・グランデ・トーキョーベイ・ホテル",
+          "hotelMinCharge": 8550,
+          "reviewAverage": 4.4,
+          "reviewCount": 16408,
+          "address": "千葉県浦安市舞浜1-9",
+          "access": "ＪＲ京葉線 舞浜駅→ディズニーリゾートライン「ベイサイドステーション」下車徒歩１分 ※舞浜駅からの無料送迎バスも有り",
+          "nearestStation": "舞浜",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27896"
+        }
+      ]
+    }
+  ]
+}
