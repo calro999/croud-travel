@@ -24,8 +24,8 @@ ENGAGEMENT_HISTORY_FILE = "bluesky_engagement_history.txt"
 SITE_BASE_URL = "https://croud-travel.pages.dev"
 
 # アカウント情報
-BLUESKY_HANDLE = os.environ.get("BLUESKY_HANDLE", "travel-cloud.bsky.social")
-APP_PASSWORD = os.environ.get("BLUESKY_APP_PASSWORD", "mxll-k37n-tgyx-usol")
+BLUESKY_HANDLE = os.environ.get("BLUESKY_HANDLE", "")
+APP_PASSWORD = os.environ.get("BLUESKY_APP_PASSWORD", "")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
 # 利用可能・最新Gemini対応モデル一覧（Gemini 1.5系は完全廃止済みのため除外）

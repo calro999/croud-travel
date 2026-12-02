@@ -23,9 +23,9 @@ GEMINI_MODELS = [
 ]
 
 DATA_FILE = "src/data/monthly/monthly_features.json"
-RAKUTEN_APP_ID = os.environ.get("RAKUTEN_APPLICATION_ID", "1a3cdfd9-2aec-4b42-8290-1c53603b0012")
-RAKUTEN_ACCESS_KEY = os.environ.get("RAKUTEN_ACCESS_KEY", "pk_XkZ5h9MDKSsuVr6T5CnLnlVNvFg3hiR5vMDGrQ75cU5")
-RAKUTEN_AFFILIATE_ID = os.environ.get("RAKUTEN_AFFILIATE_ID", "54d2a438.4bc4abc2.54d2a439.aa1be583")
+RAKUTEN_APP_ID = os.environ.get("RAKUTEN_APPLICATION_ID", "")
+RAKUTEN_ACCESS_KEY = os.environ.get("RAKUTEN_ACCESS_KEY", "")
+RAKUTEN_AFFILIATE_ID = os.environ.get("RAKUTEN_AFFILIATE_ID", "")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
 # ネガティブレビュー排除用NGキーワード辞書（食事・衛生・接客・設備への不満や苦情、クレーム）

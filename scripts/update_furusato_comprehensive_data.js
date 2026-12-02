@@ -3,9 +3,9 @@ const fs = require('fs');
 const path = require('path');
 require('dotenv').config();
 
-const appId = process.env.RAKUTEN_APPLICATION_ID || "1a3cdfd9-2aec-4b42-8290-1c53603b0012";
-const accessKey = process.env.RAKUTEN_ACCESS_KEY || "pk_XkZ5h9MDKSsuVr6T5CnLnlVNvFg3hiR5vMDGrQ75cU5";
-const affId = process.env.RAKUTEN_AFFILIATE_ID || "54d2a438.4bc4abc2.54d2a439.aa1be583";
+const appId = process.env.RAKUTEN_APPLICATION_ID || "";
+const accessKey = process.env.RAKUTEN_ACCESS_KEY || "";
+const affId = process.env.RAKUTEN_AFFILIATE_ID || "";
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 

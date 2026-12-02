@@ -3,9 +3,9 @@ import json
 import time
 import os
 
-app_id = os.environ.get("RAKUTEN_APPLICATION_ID", "1a3cdfd9-2aec-4b42-8290-1c53603b0012")
-access_key = os.environ.get("RAKUTEN_ACCESS_KEY", "pk_XkZ5h9MDKSsuVr6T5CnLnlVNvFg3hiR5vMDGrQ75cU5")
-aff_id = os.environ.get("RAKUTEN_AFFILIATE_ID", "54d2a438.4bc4abc2.54d2a439.aa1be583")
+app_id = os.environ.get("RAKUTEN_APPLICATION_ID", "")
+access_key = os.environ.get("RAKUTEN_ACCESS_KEY", "")
+aff_id = os.environ.get("RAKUTEN_AFFILIATE_ID", "")
 
 # 主要20自治体（既存専用記事の温泉地・人気観光地優先）
 TARGET_MUNICIPALITIES = [
