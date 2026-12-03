@@ -25,7 +25,7 @@
         "ふるさと納税 温泉 家族旅行 冬休み",
         "楽天ふるさと納税 トラベル クーポン 使い方"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "hotels": [
         {
           "hotelNo": 108154,
@@ -332,7 +332,7 @@
         "にごり湯 温泉 露天風呂",
         "電車で行ける 雪見温泉 おすすめ"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "hotels": [
         {
           "hotelNo": 32482,
@@ -442,6 +442,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "19512",
+          "hotelName": "ホテルモントレ仙台",
+          "rating": 4.41,
+          "minCharge": 8000,
+          "address": "宮城県 仙台市青葉区中央4-1-8",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19512/19512.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19512/19512_b.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D19512",
+          "catchCopy": "中欧プラハの古城が杜の都に現れ天然温泉で温もる冬の夜",
+          "specialHighlight": "アメニティ充実のレディースフロアを新設♪プラハをモチーフとした館内。最上階には天然温泉スパをご用意。",
+          "expertReview": "重厚な石造りの外観をくぐれば、そこは中世ヨーロッパの気品香るプラハの世界。宮殿を思わせる緻密な装飾が旅人の心を解きほぐす。一歩外の冷涼な空気と対比するように、最上階の天然温泉が身体の芯からじんわりと温めてくれる。細やかな気配りに満ちた空間で、静かに雪景色を眺める贅沢な冬の時間が流れていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 00:17"
         },
         {
           "hotelNo": 32030,
@@ -639,7 +657,7 @@
         "冬休み ラグジュアリーホテル カップル",
         "クラブラウンジ 高級ホテル"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "hotels": [
         {
           "hotelNo": 177985,
@@ -1066,7 +1084,7 @@
         "寒ブリ 温泉 旅館",
         "冬休み 温泉 グルメ 食べ放題"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "hotels": [
         {
           "hotelNo": 183569,
