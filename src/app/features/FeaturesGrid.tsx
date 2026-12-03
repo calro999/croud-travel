@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 
 export interface FeaturePost {
@@ -34,13 +34,29 @@ const PREFECTURES = [
 const PAGE_SIZE = 24;
 
 export default function FeaturesGrid({ initialPosts }: { initialPosts: FeaturePost[] }) {
+  const [allPosts, setAllPosts] = useState<FeaturePost[]>(initialPosts);
   const [selectedTheme, setSelectedTheme] = useState<string>("all");
   const [selectedPref, setSelectedPref] = useState<string>("全国");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [displayCount, setDisplayCount] = useState<number>(PAGE_SIZE);
 
+  useEffect(() => {
+    let active = true;
+    fetch("/data/posts-list.json")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (active && Array.isArray(data) && data.length > 0) {
+          setAllPosts(data);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
   const filteredPosts = useMemo(() => {
-    return initialPosts.filter((post) => {
+    return allPosts.filter((post) => {
       // 1. Theme Match
       if (selectedTheme !== "all") {
         const theme = THEME_CATEGORIES.find((t) => t.key === selectedTheme);
@@ -69,7 +85,7 @@ export default function FeaturesGrid({ initialPosts }: { initialPosts: FeaturePo
 
       return true;
     });
-  }, [initialPosts, selectedTheme, selectedPref, searchQuery]);
+  }, [allPosts, selectedTheme, selectedPref, searchQuery]);
 
   const visiblePosts = filteredPosts.slice(0, displayCount);
 

@@ -87,10 +87,10 @@ export default function RelatedPosts({
 
   const rotatedDiffPref = rotateArray(diffPrefPosts, seed * 7);
 
-  // 同都道府県から関連度上位6件、他エリアから3件、合計最大9件の内部リンクを配備
+  // 同都道府県を最優先で最大9件配備し、不足する場合のみ他エリアから補完
   const selectedPosts = [
-    ...sortedSamePref.slice(0, 6),
-    ...rotatedDiffPref.slice(0, Math.max(0, 9 - Math.min(sortedSamePref.length, 6)))
+    ...sortedSamePref.slice(0, 9),
+    ...rotatedDiffPref.slice(0, Math.max(0, 9 - sortedSamePref.length))
   ].slice(0, 9);
 
   // 都道府県ページへのリンク用slug

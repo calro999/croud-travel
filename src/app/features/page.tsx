@@ -432,8 +432,23 @@ export default async function FeaturesPage() {
 
 <FeatureTrendsSection />
 
-      {/* 特集記事グリッド（クライアントコンポーネント） */}
-      <FeaturesGrid initialPosts={posts} />
+      {/* 構造化データ BreadcrumbList */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "ホーム", item: "https://croud-travel.pages.dev/" },
+              { "@type": "ListItem", position: 2, name: "特集記事一覧", item: "https://croud-travel.pages.dev/features/" },
+            ],
+          }),
+        }}
+      />
+
+      {/* 特集記事グリッド（クライアントコンポーネント：初期24件のみSSR渡し） */}
+      <FeaturesGrid initialPosts={posts.slice(0, 24)} />
 
       <ShareButtons
         url="https://croud-travel.pages.dev/features/"
