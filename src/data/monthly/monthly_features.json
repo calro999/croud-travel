@@ -533,6 +533,23 @@
           "addedAt": "2026-12-03 12:17"
         },
         {
+          "hotelNo": "70916",
+          "hotelName": "穂高荘　山のホテル",
+          "rating": 4.28,
+          "minCharge": 13200,
+          "address": "岐阜県 高山市奥飛騨温泉郷神坂577-13",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70916/70916.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70916/70916_tw.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70916",
+          "catchCopy": "純白の槍ヶ岳を仰ぎ見る清流沿いの雪見露天で心まで温まる冬ごもり",
+          "specialHighlight": "奥飛騨最大級！絶景槍ヶ岳を望む清流沿いの混浴大野天風呂で非日常の休日を♪",
+          "expertReview": "北アルプスの厳しくも美しい冬景色に包まれる奥飛騨の隠れ家。名物の野天風呂へ向かうユニークな湯めぐり鉄道に揺られれば、雪化粧した木々の間から雄大な槍ヶ岳がその姿を現します。湯面に舞い散る粉雪を眺めながら源泉に身を委ね、心からほどける贅沢な休日をご堪能ください。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 15:17"
+        },
+        {
           "hotelNo": 149193,
           "hotelName": "山宿　戸隠小舎",
           "rating": 4.2,
@@ -819,6 +836,23 @@
             "オーシャンビュー"
           ],
           "addedAt": "2026-12-03 12:17"
+        },
+        {
+          "hotelNo": "147805",
+          "hotelName": "ザ　パーク　フロント　ホテル　アット　ユニバーサル・スタジオ・ジャパン",
+          "rating": 4.58,
+          "minCharge": 7000,
+          "address": "大阪府 大阪市此花区島屋6-2-52",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147805/147805.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147805/147805_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147805",
+          "catchCopy": "パークの熱気から一歩踏み出せば、きらめく聖夜の特等席が広がる。",
+          "specialHighlight": "パークに1番近いオフィシャルホテル☆ユニバーサルシティ駅から徒歩1分の好立地！",
+          "expertReview": "ユニバーサルシティ駅から歩いてわずか一分。胸を高鳴らせた魔法の余韻をそのままに、きらめくパークの景色を窓いっぱいに独占できる。ゆったりとした広さの客室と足先まで伸ばせるバスタブは、冷えた身体を優しく包み込み、時間を忘れて二人だけの甘美な聖夜を深めていく。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 15:17"
         },
         {
           "hotelNo": 1648,
@@ -1302,6 +1336,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "67099",
+          "hotelName": "湯郷温泉　ホテル湯の杜（旧：ホテル湯の杜美春閣）",
+          "rating": 4.62,
+          "minCharge": 13500,
+          "address": "岡山県 美作市中山1144",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67099/67099.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67099/67099_kr.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67099",
+          "catchCopy": "美作の日本庭園を望む湯の杜で、心身を解きほぐす極上の美食と名湯のひととき。",
+          "specialHighlight": "様々な旅の目的にお応えできる本格和風旅館",
+          "expertReview": "今年すでに三度足を運ぶリピーターの心を掴んで離さない理由が、この宿には満ちている。手入れの行き届いた美しい日本庭園を眺めながら浸かる湯郷の温泉は、冷えた体を芯から温めてくれる。館内を包む静謐な空気感と温もりのあるおもてなしが、一年の締めくくり旅をより一層深いものにしてくれる。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 15:17"
         },
         {
           "hotelNo": 53097,
