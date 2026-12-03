@@ -1011,6 +1011,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "56634",
+          "hotelName": "ホテルメトロポリタン丸の内",
+          "rating": 4.44,
+          "minCharge": 17900,
+          "address": "東京都 千代田区丸の内1-7-12 サピアタワー27階～34階",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56634/56634.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56634/56634_ro.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D56634",
+          "catchCopy": "地上百メートルの特等席で煌めく東京の夜景をふたり占めにする聖夜",
+          "specialHighlight": "JR「東京駅」日本橋口直結　～東京駅上空で上質なホテルステイを～",
+          "expertReview": "東京駅日本橋口に降り立てば、冷たい冬の空気のなかエレベーターは一気に雲上の世界へと誘う。地上二十七階以上のロビーから見下ろす街並みは、聖夜のイルミネーションに彩られて宝石を散りばめたような美しさ。夜更けまで語り明かしたあとも、駅直結の安心感がドラマチックな余韻をそっと包み込んでくれる。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 21:17"
+        },
+        {
           "hotelNo": 111,
           "hotelName": "リーガロイヤルホテル小倉",
           "rating": 4.39,
