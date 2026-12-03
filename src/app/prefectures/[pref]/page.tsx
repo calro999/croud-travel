@@ -553,6 +553,50 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           );
         })()}
 
+        ,{/* 先行3県：観光地単位のジャンプリンク */}
+        {(() => {
+          const pilotJumpSpots: Record<string, { name: string; id: string }[]> = {
+            tokyo: [
+              { name: "浅草寺・雷門", id: "sensoji-kaminarimon" },
+              { name: "東京タワー", id: "tokyo-tower" },
+              { name: "東京スカイツリー", id: "tokyo-skytree" },
+              { name: "明治神宮", id: "meiji-jingu" },
+            ],
+            kyoto: [
+              { name: "清水寺", id: "kiyomizu-dera" },
+              { name: "金閣寺（鹿苑寺）", id: "kinkaku-ji" },
+              { name: "伏見稲荷大社", id: "fushimi-inari" },
+              { name: "嵐山 竹林の小径", id: "arashiyama-bamboo-grove" },
+              { name: "天橋立", id: "amanohashidate" },
+            ],
+            hokkaido: [
+              { name: "函館山（夜景）", id: "mount-hakodate" },
+              { name: "富良野 ファーム富田", id: "farm-tomita" },
+              { name: "小樽運河", id: "otaru-canal" },
+              { name: "旭川市旭山動物園", id: "asahiyama-zoo" },
+              { name: "知床国立公園", id: "shiretoko-national-park" },
+            ],
+          };
+          const jumpList = pilotJumpSpots[prefInfo.slug];
+          if (!jumpList) return null;
+          return (
+            <div className="space-y-2 pt-2 border-t border-emerald-950/5">
+              <span className="text-[10px] font-bold text-rose-900 block">【有名観光スポットへ直接ジャンプ】</span>
+              <div className="flex flex-wrap gap-2">
+                {jumpList.map((sp) => (
+                  <a
+                    key={sp.id}
+                    href={`#${sp.id}`}
+                    className="px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-900 border border-rose-200 text-xs font-bold transition"
+                  >
+                    📍 {sp.name}
+                  </a>
+                ))}
+              </div>
+            </div>
+          );
+        })()}
+
         ,{/* 市町村別サブハブリンク */}
         ,{getCitiesByPrefectures(prefInfo.slug).length > 0 && (
           <div className="space-y-2 pt-2 border-t border-emerald-950/5">
@@ -638,27 +682,90 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {prefInfo.famousSpots.map((spot, i) => (
+            {prefInfo.famousSpots.map((spot, i) => {
+              const pilotSpotConfigs: Record<string, Record<string, { id: string; spotSlug?: string; keywords: string[] }>> = {
+                tokyo: {
+                  "浅草寺・雷門": { id: "sensoji-kaminarimon", keywords: ["浅草", "雷門"] },
+                  "東京タワー": { id: "tokyo-tower", keywords: ["東京タワー", "芝公園", "浜松町", "六本木", "港区", "赤坂", "新橋"] },
+                  "東京スカイツリー": { id: "tokyo-skytree", keywords: ["スカイツリー", "押上", "錦糸町"] },
+                  "明治神宮": { id: "meiji-jingu", keywords: ["明治神宮", "原宿", "表参道", "渋谷"] },
+                },
+                kyoto: {
+                  "清水寺": { id: "kiyomizu-dera", spotSlug: "kiyomizu-dera", keywords: ["清水寺", "東山", "祇園"] },
+                  "金閣寺（鹿苑寺）": { id: "kinkaku-ji", keywords: ["金閣寺", "北野", "京都駅"] },
+                  "伏見稲荷大社": { id: "fushimi-inari", keywords: ["伏見稲荷", "伏見"] },
+                  "嵐山 竹林の小径": { id: "arashiyama-bamboo-grove", keywords: ["嵐山", "嵯峨野"] },
+                  "天橋立（日本三景）": { id: "amanohashidate", keywords: ["天橋立", "宮津", "舞鶴"] },
+                },
+                hokkaido: {
+                  "函館山（夜景）": { id: "mount-hakodate", keywords: ["函館山", "函館"] },
+                  "富良野 ファーム富田": { id: "farm-tomita", keywords: ["富良野", "ファーム富田", "美瑛"] },
+                  "小樽運河": { id: "otaru-canal", keywords: ["小樽運河", "小樽"] },
+                  "旭川市旭山動物園": { id: "asahiyama-zoo", keywords: ["旭山動物園", "旭川"] },
+                  "知床国立公園": { id: "shiretoko-national-park", keywords: ["知床", "ウトロ"] },
+                },
+              };
+              const spotMeta = pilotSpotConfigs[prefInfo.slug]?.[spot.name];
+              const relatedSpotPosts = spotMeta
+                ? allPrefPosts
+                    .filter((p) => {
+                      const txt = `${p.title || ""} ${p.area || ""} ${p.hotel_name || ""}`;
+                      return spotMeta.keywords.some((kw) => txt.includes(kw));
+                    })
+                    .slice(0, 3)
+                : [];
+
+              return (
               <div key={i} className="bg-white p-6 rounded-2xl border border-rose-200/60 shadow-sm space-y-3 flex flex-col justify-between hover:shadow-md transition">
                 <div className="space-y-2">
                   <div className="flex items-center gap-2">
                     <span className="w-6 h-6 rounded-full bg-rose-700 text-white text-xs font-black flex items-center justify-center">
                       {i + 1}
                     </span>
-                    <h3 className="text-lg font-black font-journal-serif text-rose-950">{spot.name}</h3>
+                    <h3 id={spotMeta?.id} className={`text-lg font-black font-journal-serif text-rose-950${spotMeta ? " scroll-mt-24" : ""}`}>{spot.name}</h3>
                   </div>
                   <p className="text-xs text-stone-700 leading-relaxed font-medium">
                     {spot.description}
                   </p>
                 </div>
-                <div className="pt-3 border-t border-rose-100 flex items-center justify-between text-[11px] font-bold text-rose-900">
-                  <span className="bg-rose-50 border border-rose-200 px-2.5 py-0.5 rounded-md text-rose-800 font-bold">
-                    📍 {prefInfo.name}の有名スポット
-                  </span>
-                  <span className="text-rose-700">★ 王道おすすめ名所</span>
-                </div>
+                {spotMeta ? (
+                  <div className="pt-3 border-t border-rose-100 space-y-2 text-xs">
+                    {spotMeta.spotSlug && (
+                      <div>
+                        <Link
+                          href={`/spots/${spotMeta.spotSlug}/`}
+                          className="inline-flex items-center gap-1 font-bold text-rose-800 hover:text-rose-950 underline"
+                        >
+                          📍 {spot.name}の観光・周辺宿ガイドを見る →
+                        </Link>
+                      </div>
+                    )}
+                    {relatedSpotPosts.length > 0 && (
+                      <ul className="space-y-1">
+                        {relatedSpotPosts.map((rp) => (
+                          <li key={rp.id}>
+                            <Link
+                              href={`/posts/${rp.id}/`}
+                              className="text-teal-800 hover:text-teal-950 font-medium underline line-clamp-1"
+                            >
+                              {rp.title}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ) : (
+                  <div className="pt-3 border-t border-rose-100 flex items-center justify-between text-[11px] font-bold text-rose-900">
+                    <span className="bg-rose-50 border border-rose-200 px-2.5 py-0.5 rounded-md text-rose-800 font-bold">
+                      📍 {prefInfo.name}の有名スポット
+                    </span>
+                    <span className="text-rose-700">★ 王道おすすめ名所</span>
+                  </div>
+                )}
               </div>
-            ))}
+              );
+            })}
           </div>
         </section>
       )}
