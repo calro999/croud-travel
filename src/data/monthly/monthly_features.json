@@ -515,6 +515,24 @@
           "addedAt": "2026-12-03 09:17"
         },
         {
+          "hotelNo": "158515",
+          "hotelName": "箱根強羅温泉　瑞の香り",
+          "rating": 4.28,
+          "minCharge": 13650,
+          "address": "神奈川県 足柄下郡箱根町強羅1321-395",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/158515/158515.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/158515/158515_kan1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D158515",
+          "catchCopy": "蒼穹と緑に抱かれた強羅の静寂で、心まで溶かす温泉泥セラピーの冬時間。",
+          "specialHighlight": "箱根の蒼い空、緑の山々に囲まれた静かな温泉宿。イタリア由来の温泉泥セラピーで現代版湯治を楽しめます。",
+          "expertReview": "凛とした冬の空気が強羅の山々を包み込む頃、箱根強羅温泉 瑞の香りは深い静寂のなかに佇む。窓の外には雪化粧をまとった木々が広がり、湯煙が白銀の世界へと立ち昇る。イタリア由来の温泉泥セラピーに身を委ねれば、芯から温まった身体がじんわりとほどけていく。鳥のさえずりと冷涼な風が心地よい、大人のための贅沢な冬ごもりがここにある。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 12:17"
+        },
+        {
           "hotelNo": 149193,
           "hotelName": "山宿　戸隠小舎",
           "rating": 4.2,
@@ -783,6 +801,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-03 09:17"
+        },
+        {
+          "hotelNo": "141596",
+          "hotelName": "ホテルモントレ沖縄　スパ＆リゾート",
+          "rating": 4.66,
+          "minCharge": 9800,
+          "address": "沖縄県 国頭郡恩納村字冨着1550-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/141596/141596.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/141596/141596_kya1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D141596",
+          "catchCopy": "冬の恩納村に広がる欧風リゾート、波音と星空が彩る聖夜の特等席。",
+          "specialHighlight": "沖縄・恩納村ビーチ直結欧風リゾート。全室オーシャンビュー。天然温泉・プール・子連れ設備充実。",
+          "expertReview": "西海岸の美しい海を望む全室オーシャンビューの客室へ足を踏み入れれば、潮風が聖夜の幕開けを優しく告げる。温かな天然温泉に身を委ねる贅沢なひとときと、スタッフ一人ひとりの心温まる笑顔が、特別な二人だけの冬の記憶をドラマチックに紡ぎ出す。",
+          "planHighlights": [
+            "天然温泉",
+            "オーシャンビュー"
+          ],
+          "addedAt": "2026-12-03 12:17"
         },
         {
           "hotelNo": 1648,
@@ -1211,6 +1247,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "153452",
+          "hotelName": "金沢湯涌温泉　百楽荘",
+          "rating": 4.65,
+          "minCharge": 16874,
+          "address": "石川県 金沢市湯涌荒屋町92-3",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/153452/153452.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/153452/153452_kan1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D153452",
+          "catchCopy": "金沢の奥座敷で出逢う、冬の味覚と名湯の温もり",
+          "specialHighlight": "2022楽天ゴールドアワード＆日本の宿47☆ダブル受賞",
+          "expertReview": "白銀の湯涌温泉に身を委ねれば、芯から冷えた身体がほどけていく。お上品に仕立てられた冬の美味に舌鼓を打ち、静寂のなかで湯煙の匂いを感じる夜。慌ただしい一年の終わりに、自分へ贈りたい至福の時間がここに流れている。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 12:17"
         },
         {
           "hotelNo": 167575,

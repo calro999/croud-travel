@@ -387,3 +387,4 @@ showcase_kyoto
 monthly-hotel-november-starry-sky-infinity-onsen-70818
 showcase_yamanashi
 monthly-feature-furusato-tax-december-yearend-rush-luxury-stay
+showcase_chiba
