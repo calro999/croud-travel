@@ -498,6 +498,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "68067",
+          "hotelName": "北天の丘あばしり湖鶴雅リゾート",
+          "rating": 4.3,
+          "minCharge": 18392,
+          "address": "北海道 網走市呼人159",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/68067/68067.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/68067/68067_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D68067",
+          "catchCopy": "白銀に染まる網走湖畔で、いにしえのロマンと温もりの湯に浸かる冬の休日。",
+          "specialHighlight": "いにしえの文化を五感で感じる北天の休日をお楽しみ下さい。",
+          "expertReview": "どこまでも続くオホーツクの雪原を眺めながら湯けむりに身を委ねる、贅沢な冬ごもりの時間が流れます。館内には心地よい暖炉の炎が揺らめき、旅人の心を深く解きほぐします。北の大地の恵みが詰まった温かな料理とスタッフの細やかな心遣いに包まれ、忘れられない冬の記憶が静かに刻まれていきます。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 09:17"
+        },
+        {
           "hotelNo": 149193,
           "hotelName": "山宿　戸隠小舎",
           "rating": 4.2,
@@ -749,6 +766,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "7769",
+          "hotelName": "リゾートホテル　モアナコースト",
+          "rating": 4.68,
+          "minCharge": 17380,
+          "address": "徳島県 鳴門市鳴門町土佐泊浦字高砂186-16",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7769/7769.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7769/7769_room1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7769",
+          "catchCopy": "瀬戸内の潮風香るメゾネットで二人きりの聖夜を仕立てる",
+          "specialHighlight": "メゾネットスタイルのリゾートホテル。本格イタリア家庭料理と、客室専用ジャグジーで鳴門リゾートを満喫♪",
+          "expertReview": "鳴門の海風がそっと木々を揺らす丘に、プライベートな隠れ家が静かに息づいている。全室メゾネットの開放的な空間では、客室専用のジャグジーやサウナで時間を忘れた寛ぎが手に入る。夜のとばりが下りれば、地元の恵みを活かした本格イタリア家庭料理の香ばしい湯気がテーブルを囲む二人を温め、満天の星の下でドラマチックな祝祭の夜が深く満ちていく。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 09:17"
         },
         {
           "hotelNo": 1648,
@@ -1141,6 +1175,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-02 23:25"
+        },
+        {
+          "hotelNo": "13915",
+          "hotelName": "天橋立温泉　料理旅館　鳥喜",
+          "rating": 4.68,
+          "minCharge": 18700,
+          "address": "京都府 宮津市文珠463-5",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13915/13915.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13915/13915_syo.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13915",
+          "catchCopy": "日本海の冬味覚と名湯が誘う、天橋立の贅を尽くした美食滞在",
+          "specialHighlight": "「一度食べたら本物だとわかる」天然にこだわる四季折々の旨いもんを堪能する天橋立の料理旅館",
+          "expertReview": "日本海が冬の荒波を迎え、身をぎゅっと引き締めた寒ブリや極上のふぐが最も輝く季節。天橋立の松林近くに佇む料理旅館鳥喜では、天然の素材そのものが持つ底力を知る至福の献立が待っています。心まで温まる貸切露天風呂で湯煙に包まれたあとは、板前の技が光る逸品に舌鼓を打つ、極上の年末が過ごせます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-03 09:17"
         },
         {
           "hotelNo": 25128,
