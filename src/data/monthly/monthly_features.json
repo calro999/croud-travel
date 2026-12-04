@@ -657,6 +657,24 @@
           "addedAt": "2026-12-03 18:17"
         },
         {
+          "hotelNo": "20547",
+          "hotelName": "北湯沢温泉郷　湯元　ホロホロ山荘",
+          "rating": 3.94,
+          "minCharge": 8882,
+          "address": "北海道 伊達市大滝区北湯沢温泉町34",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20547/20547.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20547/20547_r.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20547",
+          "catchCopy": "静寂の森に湯煙が立ち昇り、昭和の面影と美食に満たされる雪深い山荘時間。",
+          "specialHighlight": "人里離れた山荘でのほほんと、昭和を感じながら何もしない一日を",
+          "expertReview": "大滝の豊かな自然に包まれたホロホロ山荘では、窓の外に広がる純白の雪景色を眺めながら、幾重にも連なる広大な露天風呂で心身をときほぐすことができます。湯上がりには、バイキングに並ぶ多彩なご馳走の温かな湯気が旅の夜を彩り、飾らない昭和の温もりの中で、ただただ何もしない贅沢なひとときを深く味わうことができます。",
+          "planHighlights": [
+            "天然温泉",
+            "離れの隠れ宿"
+          ],
+          "addedAt": "2026-12-04 09:50"
+        },
+        {
           "hotelNo": "37465",
           "hotelName": "戸倉上山田温泉　リバーサイド上田館（伊東園ホテルズ）",
           "rating": 3.93,
@@ -1605,6 +1623,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "12537",
+          "hotelName": "皆生温泉　皆生つるや　四季を奏でるさらさの宿",
+          "rating": 4.42,
+          "minCharge": 7260,
+          "address": "鳥取県 米子市皆生温泉2-5-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12537/12537.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12537/12537_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12537",
+          "catchCopy": "日本海の潮風と名湯に癒やされる、山陰皆生の冬景色",
+          "specialHighlight": "大山と日本海を遠望できる東館、庭園を眺める風情ある南館など多彩な客室を有する、料理自慢の温泉宿。",
+          "expertReview": "白砂青松の海岸線を抱く皆生温泉にて、日本海の荒波がもたらす冬の味覚と湯量豊富な名湯が出迎える。大山の雪景色を遠望しながら、心地よい塩の湯に身を委ねれば、旅の疲れがじんわりとほどけていく。プライベート感あふれる個室で味わう旬の美食が、一年の締めくくりを優しく彩る贅沢なひととき。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-04 09:50"
         },
         {
           "hotelNo": 68487,
