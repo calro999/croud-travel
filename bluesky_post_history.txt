@@ -391,3 +391,4 @@ showcase_chiba
 monthly-feature-december-christmas-luxury-anniversary-hotel
 showcase_okinawa
 winter-yukimi-onsen-illumination-guide
+showcase_tottori

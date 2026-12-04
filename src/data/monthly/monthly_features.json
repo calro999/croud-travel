@@ -25,7 +25,7 @@
         "ふるさと納税 温泉 家族旅行 冬休み",
         "楽天ふるさと納税 トラベル クーポン 使い方"
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "hotels": [
         {
           "hotelNo": 108154,
@@ -332,7 +332,7 @@
         "にごり湯 温泉 露天風呂",
         "電車で行ける 雪見温泉 おすすめ"
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "hotels": [
         {
           "hotelNo": 32482,
@@ -727,7 +727,7 @@
         "冬休み ラグジュアリーホテル カップル",
         "クラブラウンジ 高級ホテル"
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "hotels": [
         {
           "hotelNo": 177985,
@@ -1082,6 +1082,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "27929",
+          "hotelName": "東京ベイ舞浜ホテル　ファーストリゾート",
+          "rating": 4.32,
+          "minCharge": 7236,
+          "address": "千葉県 浦安市舞浜1-6",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/27929/27929.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27929",
+          "catchCopy": "ディズニーの魔法とイルミネーションに包まれる聖夜",
+          "specialHighlight": "【舞浜】東京ディズニーリゾート(R)オフィシャルホテル",
+          "expertReview": "東京湾からの潮風が頬を撫でる舞浜の特等席。窓の外にはきらめくパークの余韻が広がり、高揚感に満ちた二人の夜をドラマチックに演出します。アクセスの軽快さも相まって、聖夜のロマンティックなひとときを余すところなく満喫できるリゾートステイがここにあります。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-04 00:17"
+        },
+        {
           "hotelNo": 4932,
           "hotelName": "プレミアホテル－ＣＡＢＩＮ　ＰＲＥＳＩＤＥＮＴ－函館",
           "rating": 4.26,
@@ -1240,7 +1257,7 @@
         "寒ブリ 温泉 旅館",
         "冬休み 温泉 グルメ 食べ放題"
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "hotels": [
         {
           "hotelNo": 183569,
