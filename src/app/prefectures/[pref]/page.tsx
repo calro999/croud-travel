@@ -758,6 +758,42 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               { name: "法隆寺", id: "horyuji" },
               { name: "吉野山（千本桜）", id: "yoshinoyama" },
             ],
+            aomori: [
+              { name: "弘前公園（弘前城）", id: "hirosaki-park" },
+              { name: "奥入瀬渓流", id: "oirase" },
+              { name: "ねぶたの家 ワ・ラッセ", id: "nebuta-warasse" },
+              { name: "仏ヶ浦（ほとけがうら）", id: "hotokegaura" },
+            ],
+            akita: [
+              { name: "乳頭温泉郷", id: "nyuto-onsen" },
+              { name: "角館の武家屋敷通り", id: "kakunodate" },
+              { name: "田沢湖", id: "tazawako" },
+              { name: "男鹿半島・入道崎", id: "oga-nyudozaki" },
+            ],
+            toyama: [
+              { name: "立山黒部アルペンルート（雪の大谷）", id: "tateyama-kurobe" },
+              { name: "黒部ダム", id: "kurobe-dam" },
+              { name: "雨晴海岸（あまはらしかいがん）", id: "amaharashi" },
+              { name: "五箇山 合掌造り集落", id: "gokayama" },
+            ],
+            iwate: [
+              { name: "中尊寺金色堂（平泉）", id: "chusonji" },
+              { name: "浄土ヶ浜", id: "jodogahama" },
+              { name: "龍泉洞", id: "ryusendo" },
+              { name: "小岩井農場", id: "koiwai" },
+            ],
+            yamagata: [
+              { name: "宝珠山 立石寺（山寺）", id: "yamadera" },
+              { name: "銀山温泉", id: "ginzan-onsen" },
+              { name: "蔵王の樹氷", id: "zao-juhyo" },
+              { name: "羽黒山 三重塔", id: "hagurosan" },
+            ],
+            fukui: [
+              { name: "福井県立恐竜博物館", id: "dino-museum" },
+              { name: "東尋坊", id: "tojinbo" },
+              { name: "大本山 永平寺", id: "eiheiji" },
+              { name: "三方五湖（レインボーライン）", id: "mikatagoko" },
+            ],
           };
           const jumpList = pilotJumpSpots[prefInfo.slug];
           if (!jumpList) return null;
@@ -1067,6 +1103,42 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   "奈良公園（鹿）": { id: "nara-park", keywords: ["奈良公園", "奈良"] },
                   "法隆寺": { id: "horyuji", keywords: ["法隆寺", "斑鳩"] },
                   "吉野山（千本桜）": { id: "yoshinoyama", keywords: ["吉野"] },
+                },
+                aomori: {
+                  "弘前公園（弘前城）": { id: "hirosaki-park", keywords: ["弘前"] },
+                  "奥入瀬渓流": { id: "oirase", keywords: ["奥入瀬", "十和田"] },
+                  "ねぶたの家 ワ・ラッセ": { id: "nebuta-warasse", keywords: ["ねぶた", "青森"] },
+                  "仏ヶ浦（ほとけがうら）": { id: "hotokegaura", keywords: ["仏ヶ浦", "下北"] },
+                },
+                akita: {
+                  "乳頭温泉郷": { id: "nyuto-onsen", keywords: ["乳頭"] },
+                  "角館の武家屋敷通り": { id: "kakunodate", keywords: ["角館"] },
+                  "田沢湖": { id: "tazawako", keywords: ["田沢湖"] },
+                  "男鹿半島・入道崎": { id: "oga-nyudozaki", keywords: ["男鹿", "入道崎"] },
+                },
+                toyama: {
+                  "立山黒部アルペンルート（雪の大谷）": { id: "tateyama-kurobe", keywords: ["立山", "アルペンルート"] },
+                  "黒部ダム": { id: "kurobe-dam", keywords: ["黒部ダム", "黒部"] },
+                  "雨晴海岸（あまはらしかいがん）": { id: "amaharashi", keywords: ["雨晴", "氷見"] },
+                  "五箇山 合掌造り集落": { id: "gokayama", keywords: ["五箇山", "合掌"] },
+                },
+                iwate: {
+                  "中尊寺金色堂（平泉）": { id: "chusonji", keywords: ["中尊寺", "平泉"] },
+                  "浄土ヶ浜": { id: "jodogahama", keywords: ["浄土ヶ浜", "宮古"] },
+                  "龍泉洞": { id: "ryusendo", keywords: ["龍泉洞", "岩泉"] },
+                  "小岩井農場": { id: "koiwai", keywords: ["小岩井"] },
+                },
+                yamagata: {
+                  "宝珠山 立石寺（山寺）": { id: "yamadera", keywords: ["山寺", "立石寺"] },
+                  "銀山温泉": { id: "ginzan-onsen", keywords: ["銀山温泉", "尾花沢"] },
+                  "蔵王の樹氷": { id: "zao-juhyo", keywords: ["蔵王", "樹氷"] },
+                  "羽黒山 三重塔": { id: "hagurosan", keywords: ["羽黒山", "鶴岡"] },
+                },
+                fukui: {
+                  "福井県立恐竜博物館": { id: "dino-museum", keywords: ["恐竜博物館", "勝山"] },
+                  "東尋坊": { id: "tojinbo", keywords: ["東尋坊", "三国"] },
+                  "大本山 永平寺": { id: "eiheiji", keywords: ["永平寺"] },
+                  "三方五湖（レインボーライン）": { id: "mikatagoko", keywords: ["三方五湖", "若狭"] },
                 },
               };
               const spotMeta = pilotSpotConfigs[prefInfo.slug]?.[spot.name];
