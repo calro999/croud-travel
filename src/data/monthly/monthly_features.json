@@ -2094,6 +2094,24 @@
           "addedAt": "2026-12-05 01:53"
         },
         {
+          "hotelNo": "13484",
+          "hotelName": "花巻温泉　ホテル千秋閣",
+          "rating": 4.23,
+          "minCharge": 7980,
+          "address": "岩手県 花巻市湯本第1地割125",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13484/13484.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13484/13484_w.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13484",
+          "catchCopy": "湯煙が包む北国の名湯と豪快な美食に酔いしれる贅沢な夜",
+          "specialHighlight": "【10種のかに料理と出来立て牛ステーキ＆串揚げフェア開催中】一人旅からグループまであらゆるニーズに◎",
+          "expertReview": "岩手の豊かな自然に抱かれた花巻温泉 ホテル千秋閣では、趣向を凝らした三つの館の湯巡りが旅の疲れを優しく解きほぐします。香ばしい湯気が立ち上る大浴場から上がれば、心身ともに深い安らぎに包まれるひとときが訪れます。職人の技が光る多彩な料理の数々と温もりに満ちた空間が、一年を締めくくる特別な夜を鮮やかに彩ります。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-05 09:17"
+        },
+        {
           "hotelNo": 10637,
           "hotelName": "筑波山温泉　筑波山江戸屋",
           "rating": 4.16,
