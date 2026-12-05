@@ -1192,7 +1192,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   "桂浜（坂本龍馬像）": { id: "katsurahama", keywords: ["桂浜", "龍馬"] },
                   "高知城": { id: "kochi-castle", keywords: ["高知城", "高知市"] },
                   "四万十川（沈下橋）": { id: "shimanto", keywords: ["四万十", "沈下橋"] },
-                  "柏島（かしわじま）": { id: "kashiwajima", keywords: ["柏島", "大月"] },
+                  "柏島（かしわじま）": { id: "kashiwajima", keywords: ["柏島", "宿毛", "土佐清水"] },
                 },
                 shiga: {
                   "琵琶湖（白髭神社・竹生島）": { id: "biwako", keywords: ["琵琶湖", "白髭", "竹生島"] },
