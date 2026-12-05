@@ -1,4 +1,5 @@
 import fs from "fs";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import path from "path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ spotSlug:
   }
 
   return {
-    title: `${spot.titleHook || spot.name} ｜ 日本全国・旅宿クラウド`,
+    title: `${spot.titleHook || spot.name}`,
     description: `${spot.name}（${spot.prefName}${spot.cityName}）の見どころ、アクセス、所要時間、実際の魅力、周辺の徒歩圏内のおすすめホテル・温泉宿、合わせて巡りたい観光地を詳しく解説。`,
     keywords: [spot.name, spot.cityName, spot.prefName, "どんなところ", "見どころ", "アクセス", "近くの宿", "周辺ホテル", "観光ガイド"],
     alternates: {
@@ -58,6 +59,8 @@ export async function generateMetadata({ params }: { params: Promise<{ spotSlug:
       description: spot.description,
       url: `${baseUrl}/spots/${spot.slug}/`,
       siteName: "日本全国・旅宿クラウド",
+      type: "website",
+      images: OG_DEFAULT_IMAGES,
     },
   };
 }

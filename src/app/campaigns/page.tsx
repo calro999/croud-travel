@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import Link from "next/link";
 import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
 import ShareButtons from "@/app/components/ShareButtons";
@@ -11,6 +12,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "最新：楽天トラベルお得キャンペーン・クーポン・セール一覧",
     description: "楽天トラベルの最新割引クーポン、5と0のつく日高級宿セール、ふるさと納税宿泊クーポンなどの超お得な最新セール情報を一挙ご紹介！",
+    type: "website",
+    url: "https://croud-travel.pages.dev/campaigns/",
+    images: OG_DEFAULT_IMAGES,
   }
 };
 

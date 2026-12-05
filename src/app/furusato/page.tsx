@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import Link from "next/link";
 import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
 import ShareButtons from "@/app/components/ShareButtons";
@@ -28,7 +29,8 @@ export const metadata: Metadata = {
     description: "年内寄付12月31日締切直前でも間に合う！楽天トラベルふるさと納税宿泊クーポンの賢い使い方を徹底解説。実質2,000円負担で最大30%相当のクーポンを獲得。ワンストップ特例申請は翌年1月10日必着です。",
     url: `${baseUrl}/furusato/`,
     siteName: "旅宿クラウド",
-    type: "article",
+    type: "website",
+    images: OG_DEFAULT_IMAGES,
   },
 };
 

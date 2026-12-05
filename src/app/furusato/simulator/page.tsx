@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import Link from "next/link";
 import SimulatorClient from "./SimulatorClient";
 
@@ -22,7 +23,8 @@ export const metadata: Metadata = {
     description: "年収と家族構成から控除上限目安を即座に算出！12月31日締切の残り枠を使い切る旅行クーポン組み合わせ例をご提案。ワンストップ特例申請は翌年1月10日必着対応。",
     url: `${baseUrl}/furusato/simulator/`,
     siteName: "旅宿クラウド",
-    type: "article",
+    type: "website",
+    images: OG_DEFAULT_IMAGES,
   },
 };
 

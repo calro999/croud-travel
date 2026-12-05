@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import Link from "next/link";
 import { ShieldCheck, UserCheck, HeartHandshake, Compass, Building, Award } from "lucide-react";
 
@@ -9,7 +10,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "運営者情報・編集方針・E-E-A-Tガイドライン",
     description: "「日本全国・旅宿クラウド」の運営者情報、コンテンツ編集方針、情報収集・検証ポリシー、および提携サービス（楽天トラベル等）に関する透明性ガイドライン。",
-    type: "article",
+    type: "website",
+    url: "https://croud-travel.pages.dev/about/",
+    images: OG_DEFAULT_IMAGES,
   },
   twitter: {
     card: "summary_large_image",

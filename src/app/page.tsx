@@ -1,4 +1,5 @@
 import fs from "fs";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import path from "path";
 import Link from "next/link";
 import { Metadata } from "next";
@@ -45,6 +46,7 @@ export const metadata: Metadata = {
     url: baseUrl,
     siteName: "旅宿クラウド",
     type: "website",
+    images: OG_DEFAULT_IMAGES,
   },
 };
 

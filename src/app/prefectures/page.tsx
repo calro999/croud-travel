@@ -1,4 +1,5 @@
 import OrphanRescueDirectory from "@/app/components/OrphanRescueDirectory";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import { Metadata } from "next";
 import Link from "next/link";
 import { REGIONS_MAP, PREFECTURES_DATA, getPrefectureByName } from "@/data/prefecturesData";
@@ -12,7 +13,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "全国47都道府県の観光ガイド＆厳選宿ハブ（名所・グルメ・地酒・お土産）",
     description: "国内最大級の旅行ポータル！北海道から沖縄まで全47都道府県を細分化エリア（例: 金沢城・兼六園、ひがし茶屋街、能登・千枚田、和倉温泉など）に分け、観光名所・絶景カフェ・トレンドお土産・地酒日本酒・厳選ホテルルポをご案内。",
-    type: "article",
+    type: "website",
+    url: "https://croud-travel.pages.dev/prefectures/",
+    images: OG_DEFAULT_IMAGES,
   },
   twitter: {
     card: "summary_large_image",

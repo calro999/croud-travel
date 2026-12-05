@@ -1,4 +1,5 @@
 import OrphanRescueDirectory from "@/app/components/OrphanRescueDirectory";
+import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import FeatureTrendsSection from "./FeatureTrendsSection";
 import fs from "fs";
 import path from "path";
@@ -17,6 +18,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "厳選！特集・まとめ記事一覧",
     description: "人気の高級宿、絶景リゾート、温泉旅館、カップル旅行、ファミリー向けホテルなどを旅の目的別にまとめた特設ページです。",
+    type: "website",
+    url: "https://croud-travel.pages.dev/features/",
+    images: OG_DEFAULT_IMAGES,
   }
 };
 

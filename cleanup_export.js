@@ -91,7 +91,6 @@ if (fs.existsSync(publicHeaders)) {
 const criticalFiles = [
   'robots.txt',
   'sitemap.xml',
-  'sitemap-all.xml',
   'sitemap-main.xml',
   'sitemap-features.xml',
   'sitemap-prefectures.xml',
