@@ -824,3 +824,7 @@
 /winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide/ /posts/winter-kanagawa-sagamiko-illumillion-kanto-three-great-lightup-hotels-guide/ 301
 /winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide /posts/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ 301
 /winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ /posts/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ 301
+
+# --- 2026-12-06: legacy numeric posts returning 404 (impressions in GSC but no content) ---
+/posts/981/ / 301
+/posts/158865/ / 301
