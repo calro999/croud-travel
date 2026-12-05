@@ -6,7 +6,7 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
 
 export const metadata: Metadata = {
-  title: "【年収別早見表】ふるさと納税控除上限額シミュレーター＆残り枠使い切り計算",
+  title: "楽天ふるさと納税シミュレーション｜年収別の控除上限額を計算【早見表つき】",
   description: "年収・家族構成別のふるさと納税控除上限額早見表とシミュレーター！12月31日締切の残り枠を実質自己負担2,000円で賢く使い切る楽天トラベル宿泊クーポンの組み合わせ方、計算手順、注意点、ワンストップ申請（翌年1月10日必着）まで徹底解説。",
   keywords: [
     "ふるさと納税 シミュレーター",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${baseUrl}/furusato/simulator/` },
   openGraph: {
-    title: "【年収別早見表】ふるさと納税控除上限額シミュレーター＆残り枠使い切り計算",
+    title: "楽天ふるさと納税シミュレーション｜年収別の控除上限額を計算【早見表つき】",
     description: "年収と家族構成から控除上限目安を即座に算出！12月31日締切の残り枠を使い切る旅行クーポン組み合わせ例をご提案。ワンストップ特例申請は翌年1月10日必着対応。",
     url: `${baseUrl}/furusato/simulator/`,
     siteName: "旅宿クラウド",
