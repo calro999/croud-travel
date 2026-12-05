@@ -2148,6 +2148,25 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "106217",
+          "hotelName": "久美の浜温泉郷　リゾーピア久美浜",
+          "rating": 4.14,
+          "minCharge": 6120,
+          "address": "京都府 京丹後市久美浜町湊宮1302-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/106217/106217.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D106217",
+          "catchCopy": "鏡のような久美浜湾を望み、旬の海の恵みと名湯に心までほどける美食の隠れ家。",
+          "specialHighlight": "食事高評価。久美浜湾を眺め、蟹三昧・会席料理をどちらも贅沢に楽しめる美食宿。",
+          "expertReview": "静まり返った冬の久美浜湾。窓一面に広がる水面のきらめきを眺めながら、しっとりと肌を包み込む温泉に身を委ねる。香ばしい海の幸の余韻に浸る夜は、旅の終わりを惜しむかのように穏やかな時間が流れていく。",
+          "planHighlights": [
+            "天然温泉",
+            "本場蟹会席",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-05 10:52"
+        },
+        {
           "hotelNo": 75215,
           "hotelName": "臼杵湯の里",
           "rating": 4.12,
