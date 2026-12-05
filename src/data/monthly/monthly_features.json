@@ -25,7 +25,7 @@
         "ふるさと納税 温泉 家族旅行 冬休み",
         "楽天ふるさと納税 トラベル クーポン 使い方"
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "hotels": [
         {
           "hotelNo": 108154,
@@ -332,7 +332,7 @@
         "にごり湯 温泉 露天風呂",
         "電車で行ける 雪見温泉 おすすめ"
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "hotels": [
         {
           "hotelNo": 32482,
@@ -780,6 +780,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-04 21:17"
+        },
+        {
+          "hotelNo": "72750",
+          "hotelName": "越後大湯温泉　ホテル湯元（伊東園ホテルズ）",
+          "rating": 3.7,
+          "minCharge": 6798,
+          "address": "新潟県 魚沼市上折立460",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72750/72750.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72750/72750_wa.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72750",
+          "catchCopy": "大岩を抱く湯煙の向こうに、しんしんと降る魚沼の雪景色が広がる。",
+          "specialHighlight": "源泉かけ流しと大岩石を用いた風情ある大浴場・露天風呂の宿。夕食はアルコールを含めた飲み放題が無料。",
+          "expertReview": "豪雪地帯・魚沼の静寂に包まれた奥湯の宿。圧倒的な存在感を放つ大岩をしつらえた露天風呂では、頭上に舞う雪を眺めながら、湧き出る源泉がじんわりと身体の芯まで染み入る至福の湯あみを堪能できます。湯上がりには、地元の温もりに包まれる寛ぎのひとときが待っています。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-05 00:17"
         }
       ],
       "comparisonHighlights": [
@@ -852,7 +870,7 @@
         "冬休み ラグジュアリーホテル カップル",
         "クラブラウンジ 高級ホテル"
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "hotels": [
         {
           "hotelNo": 177985,
@@ -1400,7 +1418,7 @@
         "寒ブリ 温泉 旅館",
         "冬休み 温泉 グルメ 食べ放題"
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "hotels": [
         {
           "hotelNo": 183569,
@@ -1966,6 +1984,24 @@
             "オーシャンビュー"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "30836",
+          "hotelName": "旅館　大西",
+          "rating": 4.29,
+          "minCharge": 7700,
+          "address": "福井県 丹生郡越前町米ノ62-52-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30836/30836.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30836/30836_ro.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30836",
+          "catchCopy": "冬荒波を望む全室オーシャンビューの特等席で味わう越前浜焼き会席",
+          "specialHighlight": "全室海一望！鮮度抜群の海の幸をどうぞ♪越前浜焼き会席が人気の宿",
+          "expertReview": "日本海の荒波が窓ガラスを打つ越前町米ノの崖上に、塩の香りをまとう「旅館 大西」が静かに佇む。冬の冷たい潮風を浴びて引き締まった寒ブリをはじめとする極上の海の幸を、香ばしい浜焼き会席として心ゆくまで堪能できる。窓一面に広がる冬の日本海を眺めながら湯に浸かり、満たされた夜を過ごす贅沢な年末の休日。",
+          "planHighlights": [
+            "季節の会席料理",
+            "オーシャンビュー"
+          ],
+          "addedAt": "2026-12-05 00:17"
         },
         {
           "hotelNo": 13871,
