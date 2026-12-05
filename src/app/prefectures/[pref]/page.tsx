@@ -830,6 +830,18 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               { name: "大山（伯耆富士）", id: "daisen" },
               { name: "浦富海岸（うらどみかいがん）", id: "uradome" },
             ],
+            saga: [
+              { name: "吉野ヶ里歴史公園", id: "yoshinogari" },
+              { name: "御船山楽園（武雄温泉）", id: "mifuneyama" },
+              { name: "呼子の朝市・七ツ釜", id: "yobuko" },
+              { name: "有田ポーセリンパーク", id: "arita" },
+            ],
+            miyazaki: [
+              { name: "高千穂峡（真名井の滝）", id: "takachiho" },
+              { name: "サンメッセ日南（モアイ像）", id: "sunmesse" },
+              { name: "青島神社・鬼の洗濯板", id: "aoshima" },
+              { name: "鵜戸神宮（うどじんぐう）", id: "udo-jingu" },
+            ],
           };
           const jumpList = pilotJumpSpots[prefInfo.slug];
           if (!jumpList) return null;
@@ -1211,6 +1223,18 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   "水木しげるロード（境港）": { id: "mizuki-road", keywords: ["水木しげる", "境港"] },
                   "大山（伯耆富士）": { id: "daisen", keywords: ["大山", "伯耆"] },
                   "浦富海岸（うらどみかいがん）": { id: "uradome", keywords: ["浦富海岸", "岩美"] },
+                },
+                saga: {
+                  "吉野ヶ里歴史公園": { id: "yoshinogari", keywords: ["吉野ヶ里"] },
+                  "御船山楽園（武雄温泉）": { id: "mifuneyama", keywords: ["御船山", "武雄"] },
+                  "呼子の朝市・七ツ釜": { id: "yobuko", keywords: ["呼子", "七ツ釜"] },
+                  "有田ポーセリンパーク": { id: "arita", keywords: ["有田"] },
+                },
+                miyazaki: {
+                  "高千穂峡（真名井の滝）": { id: "takachiho", keywords: ["高千穂"] },
+                  "サンメッセ日南（モアイ像）": { id: "sunmesse", keywords: ["サンメッセ", "日南"] },
+                  "青島神社・鬼の洗濯板": { id: "aoshima", keywords: ["青島"] },
+                  "鵜戸神宮（うどじんぐう）": { id: "udo-jingu", keywords: ["鵜戸"] },
                 },
               };
               const spotMeta = pilotSpotConfigs[prefInfo.slug]?.[spot.name];
