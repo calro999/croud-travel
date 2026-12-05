@@ -31,6 +31,14 @@
 /sitemap /sitemap/ 301
 /about /about/ 301
 
+# --- 2026-12-06: legacy numeric posts returning 404 (GSC impressions but no content) ---
+# NOTE: Cloudflare Pages _redirects honors only the first 100 rules in file order.
+# These two rules must stay within the first 100; rules beyond #100 are ignored.
+# (Inserting them here pushes the last two working rules, the ehime-matsuyama
+# redirects to /posts/17668/, past #100. See verification notes 2026-12-06.)
+/posts/981/ / 301
+/posts/158865/ / 301
+
 /hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide /posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/ 301
 /hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/ /posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/ 301
 # Hanami 2027 Killer Child Pages Cluster (Root -> Posts)
@@ -825,6 +833,3 @@
 /winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide /posts/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ 301
 /winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ /posts/winter-tokyo-omotesando-illumination-jingu-christmas-luxury-hotels-guide/ 301
 
-# --- 2026-12-06: legacy numeric posts returning 404 (impressions in GSC but no content) ---
-/posts/981/ / 301
-/posts/158865/ / 301
