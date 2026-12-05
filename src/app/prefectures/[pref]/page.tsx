@@ -812,6 +812,24 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               { name: "四万十川（沈下橋）", id: "shimanto" },
               { name: "柏島（かしわじま）", id: "kashiwajima" },
             ],
+            shiga: [
+              { name: "琵琶湖（白髭神社・竹生島）", id: "biwako" },
+              { name: "国宝 彦根城", id: "hikone-castle" },
+              { name: "比叡山 延暦寺", id: "enryakuji" },
+              { name: "近江八幡の水郷めぐり", id: "omihachiman" },
+            ],
+            wakayama: [
+              { name: "高野山（奥の院・壇上伽藍）", id: "koyasan" },
+              { name: "熊野那智大社・那智の滝", id: "nachi" },
+              { name: "南紀白浜・千畳敷・三段壁", id: "shirahama" },
+              { name: "和歌山城", id: "wakayama-castle" },
+            ],
+            tottori: [
+              { name: "鳥取砂丘", id: "tottori-sakyu" },
+              { name: "水木しげるロード（境港）", id: "mizuki-road" },
+              { name: "大山（伯耆富士）", id: "daisen" },
+              { name: "浦富海岸（うらどみかいがん）", id: "uradome" },
+            ],
           };
           const jumpList = pilotJumpSpots[prefInfo.slug];
           if (!jumpList) return null;
@@ -1175,6 +1193,24 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   "高知城": { id: "kochi-castle", keywords: ["高知城", "高知市"] },
                   "四万十川（沈下橋）": { id: "shimanto", keywords: ["四万十", "沈下橋"] },
                   "柏島（かしわじま）": { id: "kashiwajima", keywords: ["柏島", "大月"] },
+                },
+                shiga: {
+                  "琵琶湖（白髭神社・竹生島）": { id: "biwako", keywords: ["琵琶湖", "白髭", "竹生島"] },
+                  "国宝 彦根城": { id: "hikone-castle", keywords: ["彦根城", "彦根"] },
+                  "比叡山 延暦寺": { id: "enryakuji", keywords: ["延暦寺", "比叡山"] },
+                  "近江八幡の水郷めぐり": { id: "omihachiman", keywords: ["近江八幡", "水郷"] },
+                },
+                wakayama: {
+                  "高野山（奥の院・壇上伽藍）": { id: "koyasan", keywords: ["高野山", "奥の院"] },
+                  "熊野那智大社・那智の滝": { id: "nachi", keywords: ["那智", "熊野"] },
+                  "南紀白浜・千畳敷・三段壁": { id: "shirahama", keywords: ["白浜", "千畳敷", "三段壁"] },
+                  "和歌山城": { id: "wakayama-castle", keywords: ["和歌山城", "和歌山市"] },
+                },
+                tottori: {
+                  "鳥取砂丘": { id: "tottori-sakyu", keywords: ["鳥取砂丘", "砂丘"] },
+                  "水木しげるロード（境港）": { id: "mizuki-road", keywords: ["水木しげる", "境港"] },
+                  "大山（伯耆富士）": { id: "daisen", keywords: ["大山", "伯耆"] },
+                  "浦富海岸（うらどみかいがん）": { id: "uradome", keywords: ["浦富海岸", "岩美"] },
                 },
               };
               const spotMeta = pilotSpotConfigs[prefInfo.slug]?.[spot.name];
