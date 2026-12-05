@@ -794,6 +794,24 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               { name: "大本山 永平寺", id: "eiheiji" },
               { name: "三方五湖（レインボーライン）", id: "mikatagoko" },
             ],
+            yamaguchi: [
+              { name: "角島大橋（つのしまおおはし）", id: "tsunoshima" },
+              { name: "元乃隅神社（もとのすみじんじゃ）", id: "motonosumi" },
+              { name: "秋吉台・秋芳洞（あきよしだい・あきよしどう）", id: "akiyoshidai" },
+              { name: "錦帯橋（きんたいきょう）", id: "kintaikyo" },
+            ],
+            tokushima: [
+              { name: "鳴門の渦潮（大鳴門橋）", id: "naruto-uzushio" },
+              { name: "祖谷のかずら橋（秘境・祖谷）", id: "kazurabashi" },
+              { name: "大塚国際美術館", id: "otsuka-museum" },
+              { name: "眉山（びざん）", id: "bizan" },
+            ],
+            kochi: [
+              { name: "桂浜（坂本龍馬像）", id: "katsurahama" },
+              { name: "高知城", id: "kochi-castle" },
+              { name: "四万十川（沈下橋）", id: "shimanto" },
+              { name: "柏島（かしわじま）", id: "kashiwajima" },
+            ],
           };
           const jumpList = pilotJumpSpots[prefInfo.slug];
           if (!jumpList) return null;
@@ -1139,6 +1157,24 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   "東尋坊": { id: "tojinbo", keywords: ["東尋坊", "三国"] },
                   "大本山 永平寺": { id: "eiheiji", keywords: ["永平寺"] },
                   "三方五湖（レインボーライン）": { id: "mikatagoko", keywords: ["三方五湖", "若狭"] },
+                },
+                yamaguchi: {
+                  "角島大橋（つのしまおおはし）": { id: "tsunoshima", keywords: ["角島", "下関"] },
+                  "元乃隅神社（もとのすみじんじゃ）": { id: "motonosumi", keywords: ["元乃隅", "長門"] },
+                  "秋吉台・秋芳洞（あきよしだい・あきよしどう）": { id: "akiyoshidai", keywords: ["秋吉台", "秋芳洞", "美祢"] },
+                  "錦帯橋（きんたいきょう）": { id: "kintaikyo", keywords: ["錦帯橋", "岩国"] },
+                },
+                tokushima: {
+                  "鳴門の渦潮（大鳴門橋）": { id: "naruto-uzushio", keywords: ["鳴門", "渦潮"] },
+                  "祖谷のかずら橋（秘境・祖谷）": { id: "kazurabashi", keywords: ["かずら橋", "祖谷"] },
+                  "大塚国際美術館": { id: "otsuka-museum", keywords: ["大塚国際美術館", "鳴門"] },
+                  "眉山（びざん）": { id: "bizan", keywords: ["眉山", "徳島市"] },
+                },
+                kochi: {
+                  "桂浜（坂本龍馬像）": { id: "katsurahama", keywords: ["桂浜", "龍馬"] },
+                  "高知城": { id: "kochi-castle", keywords: ["高知城", "高知市"] },
+                  "四万十川（沈下橋）": { id: "shimanto", keywords: ["四万十", "沈下橋"] },
+                  "柏島（かしわじま）": { id: "kashiwajima", keywords: ["柏島", "大月"] },
                 },
               };
               const spotMeta = pilotSpotConfigs[prefInfo.slug]?.[spot.name];
