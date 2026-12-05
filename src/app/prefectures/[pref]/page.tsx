@@ -1120,13 +1120,13 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   "道後温泉本館": { id: "dogo-onsen", keywords: ["道後"] },
                   "松山城": { id: "matsuyama-castle", keywords: ["松山"] },
                   "しまなみ海道（来島海峡大橋）": { id: "shimanami-kaido", keywords: ["しまなみ", "今治"] },
-                  "佐田岬（さだみさき）": { id: "sadamisaki", keywords: ["佐田岬", "伊方"] },
+                  "佐田岬（さだみさき）": { id: "sadamisaki", keywords: ["佐田岬", "伊方", "八幡浜"] },
                 },
                 nagasaki: {
                   "ハウステンボス": { id: "huis-ten-bosch", keywords: ["ハウステンボス", "佐世保"] },
                   "長崎原爆資料館・平和公園": { id: "nagasaki-genbaku", keywords: ["原爆", "平和公園", "長崎市"] },
                   "グラバー園・大浦天主堂": { id: "glover-garden", keywords: ["グラバー", "大浦天主堂", "長崎市"] },
-                  "軍艦島（端島）": { id: "gunkanjima", keywords: ["軍艦島", "端島"] },
+                  "軍艦島（端島）": { id: "gunkanjima", keywords: ["軍艦島", "端島", "伊王島"] },
                 },
                 fukushima: {
                   "大内宿": { id: "ouchijuku", keywords: ["大内宿", "下郷"] },
@@ -1173,7 +1173,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 iwate: {
                   "中尊寺金色堂（平泉）": { id: "chusonji", keywords: ["中尊寺", "平泉"] },
                   "浄土ヶ浜": { id: "jodogahama", keywords: ["浄土ヶ浜", "宮古"] },
-                  "龍泉洞": { id: "ryusendo", keywords: ["龍泉洞", "岩泉"] },
+                  "龍泉洞": { id: "ryusendo", keywords: ["龍泉洞", "岩泉", "宮古"] },
                   "小岩井農場": { id: "koiwai", keywords: ["小岩井"] },
                 },
                 yamagata: {
