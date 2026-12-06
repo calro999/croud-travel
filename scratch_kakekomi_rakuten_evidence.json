@@ -1,0 +1,107 @@
+{
+  "keyword": "ふるさと納税 温泉",
+  "fetchedAt": "2026-12-06T19:56:50.319Z",
+  "count": 10,
+  "hotels": [
+    {
+      "hotelNo": 9104,
+      "hotelName": "洲本温泉　淡路インターナショナルホテル　ザ・サンプラザ　＜淡路島＞",
+      "address1": "兵庫県",
+      "address2": "洲本市小路谷1279-13",
+      "hotelMinCharge": 17050,
+      "reviewAverage": 4.46,
+      "reviewCount": 3238,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9104"
+    },
+    {
+      "hotelNo": 111192,
+      "hotelName": "石和温泉　みなもと旅館",
+      "address1": "山梨県",
+      "address2": "笛吹市石和町八田26-3",
+      "hotelMinCharge": 6000,
+      "reviewAverage": 4.14,
+      "reviewCount": 93,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D111192"
+    },
+    {
+      "hotelNo": 866,
+      "hotelName": "磐梯猪苗代はやま温泉　ヴィラ　イナワシロ",
+      "address1": "福島県",
+      "address2": "耶麻郡猪苗代町磐梯はやま温泉",
+      "hotelMinCharge": 6435,
+      "reviewAverage": 3.9,
+      "reviewCount": 251,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D866"
+    },
+    {
+      "hotelNo": 108154,
+      "hotelName": "鷹ノ巣温泉　四季の郷　喜久屋",
+      "address1": "新潟県",
+      "address2": "岩船郡関川村湯沢1076-1",
+      "hotelMinCharge": 19800,
+      "reviewAverage": 4.9,
+      "reviewCount": 169,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D108154"
+    },
+    {
+      "hotelNo": 31754,
+      "hotelName": "伊豆今井浜温泉　今井荘",
+      "address1": "静岡県",
+      "address2": "賀茂郡河津町見高127",
+      "hotelMinCharge": 26950,
+      "reviewAverage": 4.69,
+      "reviewCount": 816,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31754"
+    },
+    {
+      "hotelNo": 1675,
+      "hotelName": "淡路島洲本温泉　海月舘",
+      "address1": "兵庫県",
+      "address2": "洲本市海岸通1-3-11",
+      "hotelMinCharge": 6600,
+      "reviewAverage": 4.34,
+      "reviewCount": 4724,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1675"
+    },
+    {
+      "hotelNo": 142601,
+      "hotelName": "全室オーシャンフロントの宿　河津温泉郷　海遊亭",
+      "address1": "静岡県",
+      "address2": "賀茂郡河津町浜64-1-1",
+      "hotelMinCharge": 10972,
+      "reviewAverage": 4.52,
+      "reviewCount": 355,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D142601"
+    },
+    {
+      "hotelNo": 52877,
+      "hotelName": "土出温泉　尾瀬岩鞍リゾートホテル",
+      "address1": "群馬県",
+      "address2": "利根郡片品村土出2609",
+      "hotelMinCharge": 13400,
+      "reviewAverage": 4.34,
+      "reviewCount": 134,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D52877"
+    },
+    {
+      "hotelNo": 40312,
+      "hotelName": "山中温泉　白鷺湯たわらや",
+      "address1": "石川県",
+      "address2": "加賀市山中温泉東町２丁目ヘ-1",
+      "hotelMinCharge": 8800,
+      "reviewAverage": 4.54,
+      "reviewCount": 1050,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D40312"
+    },
+    {
+      "hotelNo": 183377,
+      "hotelName": "小豆温泉　北日光花木の宿",
+      "address1": "福島県",
+      "address2": "南会津郡南会津町大桃字平沢山1041-1",
+      "hotelMinCharge": 39600,
+      "reviewAverage": 4.8,
+      "reviewCount": 42,
+      "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D183377"
+    }
+  ]
+}
