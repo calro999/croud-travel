@@ -1,0 +1,320 @@
+{
+  "checked_at": "2026-12-07",
+  "total_hotels": 25,
+  "areas": {
+    "箱根": {
+      "checkinDate": "2026-12-29",
+      "checkoutDate": "2026-12-30",
+      "count": 5,
+      "hotels": [
+        {
+          "hotelNo": 149477,
+          "hotelName": "月の宿　紗ら（共立リゾート）",
+          "hotelMinCharge": 21120,
+          "reviewAverage": 4.44,
+          "reviewCount": 1088,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町湯本588-1",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D149477",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D149477%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 29488,
+          "hotelName": "箱根温泉　鶴井の宿　紫雲荘",
+          "hotelMinCharge": 19710,
+          "reviewAverage": 4.48,
+          "reviewCount": 1186,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町塔之沢92",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D29488",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D29488%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 70712,
+          "hotelName": "箱根湯本温泉　ホテル仙景",
+          "hotelMinCharge": 13350,
+          "reviewAverage": 4.39,
+          "reviewCount": 410,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町湯本592",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D70712",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D70712%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 165731,
+          "hotelName": "箱根湯本温泉　離れ山家荘",
+          "hotelMinCharge": 25450,
+          "reviewAverage": 4.43,
+          "reviewCount": 54,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町湯本592",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D165731",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D165731%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 189214,
+          "hotelName": "ＳＭＡＲＴ　ＶＩＬＬＡ　箱根須雲川　Ｒｉｖｅｒｓｉｄｅ",
+          "hotelMinCharge": 5550,
+          "reviewAverage": 5.0,
+          "reviewCount": 5,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町須雲川102",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D189214",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D189214%26f_flg%3DPLAN"
+        }
+      ]
+    },
+    "草津": {
+      "checkinDate": "2026-12-29",
+      "checkoutDate": "2026-12-30",
+      "count": 5,
+      "hotels": [
+        {
+          "hotelNo": 56137,
+          "hotelName": "草津温泉　ホテル櫻井",
+          "hotelMinCharge": 14300,
+          "reviewAverage": 4.53,
+          "reviewCount": 5359,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町大字草津465-4",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D56137",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D56137%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 9598,
+          "hotelName": "草津温泉　草津ナウリゾートホテル",
+          "hotelMinCharge": 17800,
+          "reviewAverage": 4.43,
+          "reviewCount": 3505,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町草津白根750",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D9598",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D9598%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 5270,
+          "hotelName": "草津温泉　ホテルヴィレッジ",
+          "hotelMinCharge": 9900,
+          "reviewAverage": 4.32,
+          "reviewCount": 5183,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町大字草津618番地",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D5270",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D5270%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 16110,
+          "hotelName": "亀の井ホテル　草津リゾート（旧：草津温泉ホテルリゾート）",
+          "hotelMinCharge": 5166,
+          "reviewAverage": 4.27,
+          "reviewCount": 1409,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町草津15-8",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D16110",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D16110%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 107756,
+          "hotelName": "湯宿　季の庭（共立リゾート）",
+          "hotelMinCharge": 28922,
+          "reviewAverage": 4.44,
+          "reviewCount": 1856,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町草津464-214",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D107756",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D107756%26f_flg%3DPLAN"
+        }
+      ]
+    },
+    "別府": {
+      "checkinDate": "2026-12-29",
+      "checkoutDate": "2026-12-30",
+      "count": 5,
+      "hotels": [
+        {
+          "hotelNo": 108176,
+          "hotelName": "別府温泉　美湯の宿　両築別邸",
+          "hotelMinCharge": 8160,
+          "reviewAverage": 4.33,
+          "reviewCount": 1863,
+          "address1": "大分県",
+          "address2": "別府市観海寺町3番12号",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D108176",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D108176%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 158807,
+          "hotelName": "大江戸温泉物語　別府清風",
+          "hotelMinCharge": 9000,
+          "reviewAverage": 3.73,
+          "reviewCount": 1968,
+          "address1": "大分県",
+          "address2": "別府市北浜2-12-21",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D158807",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D158807%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 135400,
+          "hotelName": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
+          "hotelMinCharge": 9500,
+          "reviewAverage": 4.49,
+          "reviewCount": 802,
+          "address1": "大分県",
+          "address2": "別府市小倉町40番8号",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D135400",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D135400%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 54697,
+          "hotelName": "別府温泉　悠彩の宿　望海",
+          "hotelMinCharge": 8800,
+          "reviewAverage": 4.51,
+          "reviewCount": 710,
+          "address1": "大分県",
+          "address2": "別府市北浜3-8-7",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D54697",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D54697%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 4765,
+          "hotelName": "別府温泉　ホテル好楽",
+          "hotelMinCharge": 5400,
+          "reviewAverage": 3.84,
+          "reviewCount": 779,
+          "address1": "大分県",
+          "address2": "別府市北浜3-13-21",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D4765",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D4765%26f_flg%3DPLAN"
+        }
+      ]
+    },
+    "由布院": {
+      "checkinDate": "2026-12-29",
+      "checkoutDate": "2026-12-30",
+      "count": 5,
+      "hotels": [
+        {
+          "hotelNo": 41834,
+          "hotelName": "由布院温泉　旅館　ほたるの宿　仙洞",
+          "hotelMinCharge": 10500,
+          "reviewAverage": 4.32,
+          "reviewCount": 946,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川上2634-1",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D41834",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D41834%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 184560,
+          "hotelName": "由布院倶楽部",
+          "hotelMinCharge": 9000,
+          "reviewAverage": 4.05,
+          "reviewCount": 377,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川上2952-1",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D184560",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D184560%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 28141,
+          "hotelName": "由布院温泉　ゆふいんホテル秀峰館",
+          "hotelMinCharge": 10710,
+          "reviewAverage": 4.24,
+          "reviewCount": 332,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川上2415-2",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D28141",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D28141%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 41835,
+          "hotelName": "由布院温泉　和の宿　狭霧亭",
+          "hotelMinCharge": 17600,
+          "reviewAverage": 4.2,
+          "reviewCount": 486,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川上811-1",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D41835",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D41835%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 198983,
+          "hotelName": "エンゼルグランヴィラ由布院（旧ときリゾート由布院別邸）",
+          "hotelMinCharge": 13942,
+          "reviewAverage": 4.68,
+          "reviewCount": 40,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川北桃木1615-1",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D198983",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D198983%26f_flg%3DPLAN"
+        }
+      ]
+    },
+    "登別": {
+      "error": "HTTP Error 429: Too Many Requests",
+      "hotels": []
+    },
+    "城崎": {
+      "checkinDate": "2026-12-29",
+      "checkoutDate": "2026-12-30",
+      "count": 5,
+      "hotels": [
+        {
+          "hotelNo": 147569,
+          "hotelName": "城崎温泉　風月魚匠（ふうげつぎょしょう）",
+          "hotelMinCharge": 27500,
+          "reviewAverage": 4.63,
+          "reviewCount": 841,
+          "address1": "兵庫県",
+          "address2": "豊岡市城崎町湯島636-1",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D147569",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D147569%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 130498,
+          "hotelName": "大江戸温泉物語Ｐｒｅｍｉｕｍ　きのさき",
+          "hotelMinCharge": 17300,
+          "reviewAverage": 4.1,
+          "reviewCount": 2674,
+          "address1": "兵庫県",
+          "address2": "豊岡市城崎町桃島1232",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D130498",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D130498%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 14074,
+          "hotelName": "城崎温泉　お宿　白山　花まんだら　【湯亭　花のれん】",
+          "hotelMinCharge": 24000,
+          "reviewAverage": 4.42,
+          "reviewCount": 1035,
+          "address1": "兵庫県",
+          "address2": "豊岡市城崎町湯島564",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D14074",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D14074%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 50571,
+          "hotelName": "城崎温泉　富士見屋",
+          "hotelMinCharge": 17600,
+          "reviewAverage": 4.61,
+          "reviewCount": 98,
+          "address1": "兵庫県",
+          "address2": "豊岡市城崎町湯島730",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D50571",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D50571%26f_flg%3DPLAN"
+        },
+        {
+          "hotelNo": 135948,
+          "hotelName": "民宿よしおか",
+          "hotelMinCharge": 11000,
+          "reviewAverage": 5.0,
+          "reviewCount": 11,
+          "address1": "兵庫県",
+          "address2": "豊岡市気比3308-2",
+          "hotelInformationUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FpvonD%2F%3Ff_no%3D135948",
+          "planListUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fre%2FvFumt%2F%3Ff_no%3D135948%26f_flg%3DPLAN"
+        }
+      ]
+    }
+  }
+}
