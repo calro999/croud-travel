@@ -415,3 +415,4 @@ showcase_okayama
 autumn-gunma-kusatsu-single-10selection
 showcase_fukushima
 monthly-feature-december-year-end-gourmet-hotpot-ryokan
+showcase_gunma

@@ -25,7 +25,7 @@
         "ふるさと納税 温泉 家族旅行 冬休み",
         "楽天ふるさと納税 トラベル クーポン 使い方"
       ],
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "hotels": [
         {
           "hotelNo": 108154,
@@ -332,7 +332,7 @@
         "にごり湯 温泉 露天風呂",
         "電車で行ける 雪見温泉 おすすめ"
       ],
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "hotels": [
         {
           "hotelNo": 32482,
@@ -906,7 +906,7 @@
         "冬休み ラグジュアリーホテル カップル",
         "クラブラウンジ 高級ホテル"
       ],
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "hotels": [
         {
           "hotelNo": 177985,
@@ -1119,6 +1119,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "197683",
+          "hotelName": "Ｐｒｅｍｉｕｍ　ｈｏｔｅｌ　ＭＯＮｄａｙ　舞浜ビューⅠ",
+          "rating": 4.54,
+          "minCharge": 5115,
+          "address": "東京都 江戸川区南葛西6-2-22",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/197683/197683.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D197683",
+          "catchCopy": "舞浜の魔法が解けたあとも続く、二人だけの温かな聖夜の続きをここに。",
+          "specialHighlight": "大浴場完備☆舞浜のテーマパークへのアクセス良好！ファミリーやグループ旅行におすすめの部屋タイプ多数♪",
+          "expertReview": "パークの歓声が遠ざかる頃、水面を渡る潮風が静かに夜を冷やしていく。江戸川のほとりに佇むここは、高揚感の余韻を優しく包み込む隠れ家のような場所だ。館内に足を踏み入れれば、洗練されたモダンな空間が二人を迎え、旅の疲れを解きほぐす大浴場の湯煙が心地よい。テーマパークへの無料シャトルバスという粋な計らいも、ドラマチックな一日の演出にひと役買う。窓の向こうにきらめく夜景を見つめながら、シャンパンのグラスを傾ける聖夜が始まる。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-07 00:17"
         },
         {
           "hotelNo": 52982,
@@ -1471,7 +1488,7 @@
         "寒ブリ 温泉 旅館",
         "冬休み 温泉 グルメ 食べ放題"
       ],
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "hotels": [
         {
           "hotelNo": 183569,
@@ -2219,6 +2236,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-05 10:52"
+        },
+        {
+          "hotelNo": "78200",
+          "hotelName": "うきは温泉　桑之屋",
+          "rating": 4.13,
+          "minCharge": 7150,
+          "address": "福岡県 うきは市浮羽町古川1099-10",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78200/78200.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78200/78200_k.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D78200",
+          "catchCopy": "筑後川のほとりで源泉かけ流しの湯と極上の冬美食を味わう",
+          "specialHighlight": "≪源泉かけ流し100％天然温泉≫美肌効果抜群の新鮮な天然温泉を、現代の名工が腕を振るう料理を個室食で",
+          "expertReview": "木々が冬の気配を帯びる筑後川のほとり、桑之屋の暖簾をくぐれば、とろりとした湯ざわりの100％天然温泉が旅人の体を芯から解きほぐします。湯上がりには、現代の名工が腕を振るう旬の美味が待っています。個室の静寂に満ちた空間で、心まで温まる贅沢な年末の夜をご堪能ください。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-07 00:17"
         },
         {
           "hotelNo": 75215,
