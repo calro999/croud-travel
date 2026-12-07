@@ -1,4 +1,34 @@
-# 全国・複数県の宿泊・観光記事（358件）
+# 全国・複数県の宿泊・観光記事（361件）
+
+## ふるさと納税は12/31まで｜駆け込み寄付の完全ガイド【2026年版】間に合う手続きと失敗しない選び方
+- 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
+- 宿泊施設名: ふるさと納税 駆け込み寄付ガイド
+- エリア: 全国
+- 参考価格: ¥10,000〜
+- 評価: 4.8
+
+2026年12月31日のふるさと納税締切に向けた駆け込み完全ガイド。ワンストップ特例（2027年1月10日必着）や確定申告の手順、まだ選べる5つの返礼品カテゴリ、旅行クーポンの活用法、よくある失敗回避策を解説。
+
+## ふるさと納税で泊まれる温泉宿【全国網羅ガイド】クーポンの仕組みと人気エリア別おすすめ
+- 記事: https://croud-travel.pages.dev/posts/furusato-onsen-hotels-complete-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-onsen-hotels-complete-guide.md
+- 宿泊施設名: ふるさと納税で泊まれる温泉宿 全国網羅ガイド
+- エリア: 全国
+- 参考価格: ¥10,000〜
+- 評価: 4.6
+
+ふるさと納税の旅行クーポンで泊まれる全国13温泉地・51軒の温泉宿実例を網羅。クーポンの仕組み、寄付額別早見表、シミュレーターへの導線、よくある質問まで完全解説。
+
+## 年末年始の温泉宿はまだ間に合う｜空室の探し方とおすすめ宿【2026-2027年版】
+- 記事: https://croud-travel.pages.dev/posts/yearend-newyear-onsen-vacancy-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/yearend-newyear-onsen-vacancy-guide.md
+- 宿泊施設名: 年末年始の温泉宿 空室ガイド
+- エリア: 全国
+- 参考価格: ¥5,166〜
+- 評価: 4.5
+
+2026年12月28日〜2027年1月3日の年末年始にまだ間に合う温泉宿の探し方と、2026年12月7日確認時点で予約受付中の宿実例（箱根・草津・別府・由布院・城崎）を紹介。
 
 ## 【春休み小学生家族旅行】アスレチック＆温水プール完備の体験型温泉リゾート5選
 - 記事: https://croud-travel.pages.dev/posts/spring-vacation-elementary-nature-camp-onsen-guide/

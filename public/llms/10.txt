@@ -1,4 +1,14 @@
-# 群馬県の宿泊・観光記事（99件）
+# 群馬県の宿泊・観光記事（100件）
+
+## 【2026-2027】ふるさと納税クーポンで泊まれる年末年始の温泉宿12選｜12/31締切・残り枠でお得に泊まる
+- 記事: https://croud-travel.pages.dev/posts/furusato-coupon-newyear-onsen-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-coupon-newyear-onsen-hotels-guide.md
+- 宿泊施設名: ふるさと納税クーポンで泊まる年末年始の温泉宿12選｜草津・箱根・別府・由布院
+- エリア: 関東
+- 参考価格: ¥6,710円〜〜
+- 評価: 4.69
+
+12月31日のふるさと納税締切までに残り枠を使い切りたい方へ！楽天トラベルで年末年始の宿泊に使える温泉宿クーポンと、草津・箱根・別府・由布院のおすすめ宿12選を評価・料金目安付きで徹底解説します。
 
 ## 【群馬の直前予約・空室速報】週末連休・年末年始に今すぐ泊まれるおすすめ人気ホテル＆温泉宿
 - 記事: https://croud-travel.pages.dev/posts/obon-gunma-lastminute-guide/

@@ -319,6 +319,10 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [ふるさと納税は12/31まで｜駆け込み寄付の完全ガイド【2026年版】間に合う手続きと失敗しない選び方](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 駆け込み寄付ガイド（全国）
+- [ふるさと納税で泊まれる温泉宿【全国網羅ガイド】クーポンの仕組みと人気エリア別おすすめ](https://croud-travel.pages.dev/posts/furusato-onsen-hotels-complete-guide/): ふるさと納税で泊まれる温泉宿 全国網羅ガイド（全国）
+- [年末年始の温泉宿はまだ間に合う｜空室の探し方とおすすめ宿【2026-2027年版】](https://croud-travel.pages.dev/posts/yearend-newyear-onsen-vacancy-guide/): 年末年始の温泉宿 空室ガイド（全国）
+- [【2026-2027】ふるさと納税クーポンで泊まれる年末年始の温泉宿12選｜12/31締切・残り枠でお得に泊まる](https://croud-travel.pages.dev/posts/furusato-coupon-newyear-onsen-hotels-guide/): ふるさと納税クーポンで泊まる年末年始の温泉宿12選｜草津・箱根・別府・由布院（群馬県）
 - [【大学生の春休み】沖縄・石垣・宮古島！レンタカーで巡る絶景リゾート5選](https://croud-travel.pages.dev/posts/spring-vacation-college-students-early-summer-island-trip-guide/): ホテル日航アリビラ・東急バケーションズ宮古島＜宮古島＞・石垣シーサイドホテル　＜石垣島＞・フサキビーチリゾート　ホテル＆ヴィラズ　＜石垣島＞・ＡＮＡインターコンチネンタル石垣リゾート　ｂｙ　ＩＨＧ　＜石垣島＞（沖縄県）
 - [【春休み小学生家族旅行】アスレチック＆温水プール完備の体験型温泉リゾート5選](https://croud-travel.pages.dev/posts/spring-vacation-elementary-nature-camp-onsen-guide/): ホテルグリーンプラザ東条湖・スパリゾートハワイアンズ　ホテルハワイアンズ・グランドメルキュール那須高原リゾート＆スパ・つま恋リゾート　彩の郷・那須温泉　ホテルエピナール那須（兵庫県・福島県・栃木県・静岡県）
 - [【春休みの女子旅】色浴衣で街歩き＆美肌温泉！金沢・京都・熱海の名宿5選](https://croud-travel.pages.dev/posts/spring-vacation-girls-art-hotspring-trip-guide/): 雨庵金沢・ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）・京都　嵐山温泉　花伝抄（共立リゾート）（２０２６年５月１日リニューアルオープン）・倉敷アイビースクエア・道後温泉　茶玻瑠（石川県・静岡県・京都府・岡山県）
@@ -375,7 +379,3 @@
 - [【12月】湯沢高原おすすめ温泉宿10選｜雪景色・温泉と冬の味覚プラン](https://croud-travel.pages.dev/posts/december-niigata-yuzawa-10selection/): 越後湯沢おすすめ温泉宿10選（新潟県）
 - [伊東・伊豆高原おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-shizuka-ito-10selection/): 伊東・伊豆高原おすすめ温泉宿10選（静岡県）
 - [熱海温泉【12月】おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-shizuoka-atami-10selection/): 熱海温泉おすすめ温泉宿10選（静岡県）
-- [銀座・有楽町おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-tokyo-ginza-10selection/): 銀座・有楽町おすすめ温泉宿10選（東京都）
-- [六本木・赤坂おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-tokyo-roppongi-10selection/): 六本木・赤坂おすすめ温泉宿10選（東京都）
-- [三朝温泉おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-tottori-misasa-10selection/): 三朝温泉おすすめ温泉宿10選（鳥取県）
-- [鳥取砂丘・吉岡温泉おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-tottori-tottori-10selection/): 鳥取砂丘・吉岡温泉おすすめ温泉宿10選（鳥取県）
