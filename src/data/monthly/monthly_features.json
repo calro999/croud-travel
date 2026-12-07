@@ -1258,6 +1258,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "901",
+          "hotelName": "ホテルエミシア札幌",
+          "rating": 4.37,
+          "minCharge": 4185,
+          "address": "北海道 札幌市厚別区厚別中央2条5丁目5-25",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/901/901.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/901/901_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D901",
+          "catchCopy": "地上百十五メートルの天空から札幌のきらめく夜景を見渡す聖夜の特等席",
+          "specialHighlight": "ＪＲ「新札幌駅」より徒歩３分！駐車場完備！地上１１５mの高さを誇る朝食会場からの絶景がお勧め",
+          "expertReview": "新札幌の駅から歩みを進めると、冬の澄んだ空にそびえ立つ高層の灯りが温かく二人を迎えてくれます。地上百十五メートルの天空に広がる朝食会場からは、雪化粧した街並みとどこまでも続く青空が織りなす圧倒的なパノラマビューが広がります。スタッフの細やかな心遣いが息づく空間で、心に残るドラマチックな冬の休日をお過ごしください。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-07 09:02"
+        },
+        {
           "hotelNo": 151233,
           "hotelName": "オーベルジュ　フォンテーヌ・ブロー熱海",
           "rating": 4.35,
@@ -2346,6 +2363,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-05 12:17"
+        },
+        {
+          "hotelNo": "37465",
+          "hotelName": "戸倉上山田温泉　リバーサイド上田館（伊東園ホテルズ）",
+          "rating": 3.93,
+          "minCharge": 6748,
+          "address": "長野県 千曲市戸倉温泉3055",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/37465/37465.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/37465/37465_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D37465",
+          "catchCopy": "千曲川のせせらぎを聞きながら、温かな湯と絶品鍋に心を解きほぐす冬の夜。",
+          "specialHighlight": "美人の湯に癒され、千曲川の自然に包まれる宿。",
+          "expertReview": "窓を開ければ、きらめく水面を映す千曲川の雄大な絶景が目に飛び込んでくる。冷えた空気を肌で感じたあとは、とろりとした肌触りの美人の湯へ。湯煙の向こうに広がる山並みを眺めながら体の芯まで温まったら、待望の夕食時間。香ばしい湯気を立ち上らせる鳥とキノコの鍋が、旅の夜をじんわりと満たしてくれる。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-07 09:02"
         },
         {
           "hotelNo": "72750",
