@@ -566,6 +566,155 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 📝 北海道ページ限定 編集層（選び方＋実データTOP10） */}
+      {prefInfo.slug === "hokkaido" && (
+        <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+                HOKKAIDO HOTEL SELECTION GUIDE
+              </span>
+              <span className="text-xs font-bold text-slate-500">2026年12月7日更新</span>
+            </div>
+            <h2 className="text-xl md:text-2xl font-black text-slate-900">
+              北海道で失敗しない宿の選び方（エリア別・目的別の向き不向き）
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              広大な北海道では、移動時間や冬の路面状況も踏まえて拠点エリアを決めることが重要です。都市観光・温泉療養・海鮮グルメなど、旅の目的に合わせてエリアを選びましょう。
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">① 札幌駅・大通・すすきのエリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                新千歳空港からのJRアクセスが良く、ビジネス出張や道内周遊の拠点に最適です。地下歩行空間で駅直結のホテルも多く、雪の日でも快適に移動できます。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">② 函館・湯の川・小樽エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                海鮮朝食が人気のホテルや異国情緒あふれる街並みを楽しみたい方に向いています。函館では湯の川温泉と市街地観光の両立も可能です。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">③ 登別・定山渓・洞爺湖エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                豊富な泉質と大型温泉旅館を満喫する温泉目的の旅行に最適です。札幌や新千歳空港からの送迎バスを運行する宿も多く、冬場の移動も安心です。
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+              <h3 className="text-lg md:text-xl font-black text-slate-900">
+                北海道内の人気ホテル・温泉宿 口コミ件数TOP10（2026年12月7日更新）
+              </h3>
+              <span className="text-xs text-slate-500">※北海道所在・評価ありの楽天トラベル実データより集計</span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[640px]">
+                <thead>
+                  <tr className="bg-slate-100 text-slate-800 font-bold">
+                    <th className="border border-slate-200 p-3 w-14 text-center">順位</th>
+                    <th className="border border-slate-200 p-3">ホテル・宿名・所在地</th>
+                    <th className="border border-slate-200 p-3 w-28">主な特徴</th>
+                    <th className="border border-slate-200 p-3 w-24 text-center">評価</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">口コミ件数</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">料金目安</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">1位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルグレイスリー札幌</span><br/><span className="text-[11px] text-slate-500">北海道札幌市中央区北4条西4丁目</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">札幌駅直結</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.36</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">5,383件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥6,450〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">2位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">リッチモンドホテル札幌駅前</span><br/><span className="text-[11px] text-slate-500">北海道札幌市中央区北3西1丁目1-7</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">札幌駅前</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.32</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">4,788件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥6,150〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">3位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルルートイン 札幌駅前北口</span><br/><span className="text-[11px] text-slate-500">北海道札幌市北区北7条西4-2-2</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">札幌駅・大浴場</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.05</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">3,969件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥8,250〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">4位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">登別温泉 第一滝本館</span><br/><span className="text-[11px] text-slate-500">北海道登別市登別温泉町55</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">登別・名湯</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.56</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">3,787件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥13,000〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">5位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテル京阪 札幌</span><br/><span className="text-[11px] text-slate-500">北海道札幌市北区北6条西6丁目1-9</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">札幌駅・大浴場</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.38</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">3,638件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥6,000〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">6位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">天然温泉 空沼の湯 スーパーホテル札幌・すすきの</span><br/><span className="text-[11px] text-slate-500">北海道札幌市中央区南6条西2丁目8-1</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">すすきの・温泉</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.15</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">3,225件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,670〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">7位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">イマジンホテル＆リゾート函館</span><br/><span className="text-[11px] text-slate-500">北海道函館市湯川町3-1-17</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">函館・湯の川</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.44</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">2,336件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,259〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">8位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">プレミアホテル－ＴＳＵＢＡＫＩ－札幌</span><br/><span className="text-[11px] text-slate-500">北海道札幌市豊平区豊平4条1丁目1-1</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">札幌・高級感</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.47</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">2,151件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,400〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">9位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルリソル函館</span><br/><span className="text-[11px] text-slate-500">北海道函館市若松町6-3</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">函館駅前</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.1</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">2,030件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,000〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">10位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ＦＯＲＺＡ ホテルフォルツァ札幌駅前</span><br/><span className="text-[11px] text-slate-500">北海道札幌市中央区北三条西2丁目1-1</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">札幌駅前</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.45</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">1,029件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥6,460〜</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-[11px] text-slate-500">
+              ※上記は2026年12月7日更新時点の楽天トラベル登録データ（北海道所在・評価ありの楽天トラベル実データより集計）です。料金は1名あたりの目安であり、宿泊日やプランにより変動します。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
