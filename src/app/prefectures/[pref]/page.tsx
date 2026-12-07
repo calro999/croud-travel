@@ -85,6 +85,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
       canonical: `${baseUrl}/prefectures/${prefInfo.slug}/`,
     },
     openGraph: {
+      type: "website",
       title: `【${cleanName}の有名なもの＆観光名所】${spotHook}・${gourmetHook}・人気温泉ホテル完全ガイド`,
       description: prefInfo.description,
       url: `${baseUrl}/prefectures/${prefInfo.slug}/`,
@@ -415,6 +416,155 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
 
       {/* 🎁 楽天トラベル公式 5と0のつく日＆ふるさと納税限定クーポン特大バナー */}
       <SpecialCouponBanner />
+
+      {/* 📝 東京ページ限定 編集層（選び方＋実データTOP10） */}
+      {prefInfo.slug === "東京都" && (
+        <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+                TOKYO HOTEL SELECTION GUIDE
+              </span>
+              <span className="text-xs font-bold text-slate-500">2026年12月7日更新</span>
+            </div>
+            <h2 className="text-xl md:text-2xl font-black text-slate-900">
+              東京で失敗しない宿の選び方（エリア別・目的別の向き不向き）
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              東京の宿泊施設はエリアごとに街の雰囲気や交通の便が大きく異なります。出張・観光・記念日など、旅の目的に合わせて拠点を選ぶのが満足度を高める近道です。
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">① 東京駅・銀座・浜松町エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                新幹線や羽田空港からのアクセスに優れ、ビジネス出張や荷物の多い旅行に向いています。落ち着いた雰囲気のホテルが多く、銀座での食事や皇居周辺の散策にも便利です。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">② 新宿・渋谷・都心副都心エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                JR・私鉄・地下鉄が集中し、都内各所への移動やショッピング、グルメ重視の観光に最適です。駅直結や駅徒歩圏内のホテルを選べば、雨の日や深夜の移動も快適です。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">③ お台場・有明・浅草エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                高層階からの夜景やイベント会場（東京ビッグサイト等）へのアクセスを重視するなら湾岸エリア、下町情緒や和の雰囲気を楽しみたいなら浅草エリアが適しています。
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+              <h3 className="text-lg md:text-xl font-black text-slate-900">
+                東京都内の人気ホテル 口コミ件数TOP10（2026年12月7日更新）
+              </h3>
+              <span className="text-xs text-slate-500">※東京都所在・評価ありの楽天トラベル実データより集計</span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[640px]">
+                <thead>
+                  <tr className="bg-slate-100 text-slate-800 font-bold">
+                    <th className="border border-slate-200 p-3 w-14 text-center">順位</th>
+                    <th className="border border-slate-200 p-3">ホテル名・所在地</th>
+                    <th className="border border-slate-200 p-3 w-28">主な特徴</th>
+                    <th className="border border-slate-200 p-3 w-24 text-center">評価</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">口コミ件数</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">料金目安</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">1位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">東京ベイ有明ワシントンホテル</span><br/><span className="text-[11px] text-slate-500">東京都江東区有明3-7-11</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">湾岸・夜景</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.22</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">11,708件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,750〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">2位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルイースト２１東京（オークラホテルズ＆リゾーツ）</span><br/><span className="text-[11px] text-slate-500">東京都江東区東陽6-3-3</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">高層階・夜景</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.42</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">4,943件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,088〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">3位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">高濃度炭酸泉 八重桜の湯 スーパーホテルPremier東京駅八重洲中央口</span><br/><span className="text-[11px] text-slate-500">東京都中央区八重洲2-2-7</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">東京駅・大浴場</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.45</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">4,176件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥9,230〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">4位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ＪＲ東日本ホテルメッツ渋谷</span><br/><span className="text-[11px] text-slate-500">東京都渋谷区渋谷3-29-17</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">渋谷駅・観光拠点</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.34</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">3,812件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥7,700〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">5位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">渋谷エクセルホテル東急</span><br/><span className="text-[11px] text-slate-500">東京都渋谷区道玄坂1-12-2（渋谷マークシティ内）</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">渋谷直結・眺望</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.26</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">1,684件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥16,640〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">6位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">渋谷東急ＲＥＩホテル</span><br/><span className="text-[11px] text-slate-500">東京都渋谷区渋谷1-24-10</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">渋谷・ビジネス</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.07</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">1,396件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥11,300〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">7位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">変なホテル東京 浜松町</span><br/><span className="text-[11px] text-slate-500">東京都港区浜松町1-24-11</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">浜松町・空港アクセス</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.07</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">1,222件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,880〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">8位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">変なホテルプレミア東京 浅草田原町</span><br/><span className="text-[11px] text-slate-500">東京都台東区寿3-19-8</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">浅草・観光拠点</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.32</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">564件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,920〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">9位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルリソル秋葉原</span><br/><span className="text-[11px] text-slate-500">東京都千代田区神田須田町2-25-12</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">秋葉原・東京駅圏</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.41</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">369件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥7,300〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">10位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ＴＨＥ ＧＡＴＥ ＨＯＴＥＬ（ザ・ゲートホテル）東京 by HULIC</span><br/><span className="text-[11px] text-slate-500">東京都千代田区有楽町2-2-3</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">有楽町・銀座</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★3.63</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">325件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥19,998〜</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-[11px] text-slate-500">
+              ※上記は2026年12月7日更新時点の楽天トラベル登録データ（東京都所在・評価および口コミ件数あり）に基づく集計です。料金は1名あたりの目安であり、宿泊日やプランにより変動します。
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
