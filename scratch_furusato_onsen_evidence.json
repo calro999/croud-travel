@@ -1,0 +1,583 @@
+{
+  "checked_at": "2026-12-07",
+  "total_areas": 13,
+  "total_hotels": 51,
+  "areas": [
+    {
+      "region": "北海道",
+      "area": "登別温泉",
+      "municipality": "北海道登別市",
+      "coupon_info": "寄付10,000円〜100,000円（クーポン3,000円〜30,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 30109,
+          "hotelName": "登別温泉　第一滝本館",
+          "hotelMinCharge": 20200,
+          "reviewAverage": 4.56,
+          "reviewCount": 4260,
+          "address1": "北海道",
+          "address2": "登別市登別温泉町55"
+        },
+        {
+          "hotelNo": 39175,
+          "hotelName": "登別温泉　登別グランドホテル",
+          "hotelMinCharge": 13750,
+          "reviewAverage": 4.29,
+          "reviewCount": 3443,
+          "address1": "北海道",
+          "address2": "登別市登別温泉町154"
+        },
+        {
+          "hotelNo": 28637,
+          "hotelName": "登別温泉　登別万世閣",
+          "hotelMinCharge": 12423,
+          "reviewAverage": 3.99,
+          "reviewCount": 1305,
+          "address1": "北海道",
+          "address2": "登別市登別温泉町21"
+        },
+        {
+          "hotelNo": 12568,
+          "hotelName": "登別温泉　ホテル　まほろば",
+          "hotelMinCharge": 11870,
+          "reviewAverage": 4.3,
+          "reviewCount": 3147,
+          "address1": "北海道",
+          "address2": "登別市登別温泉町65"
+        }
+      ]
+    },
+    {
+      "region": "北海道",
+      "area": "函館湯の川温泉",
+      "municipality": "北海道函館市",
+      "coupon_info": "寄付10,000円〜100,000円（クーポン3,000円〜30,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 67479,
+          "hotelName": "Ｔａｂｉｓｔ　竹葉新葉亭　函館　湯の川温泉",
+          "hotelMinCharge": 3500,
+          "reviewAverage": 4.28,
+          "reviewCount": 376,
+          "address1": "北海道",
+          "address2": "函館市湯川町2-6-22"
+        },
+        {
+          "hotelNo": 151068,
+          "hotelName": "函館・湯の川温泉　ホテル万惣（オリックスホテルズ＆リゾーツ）",
+          "hotelMinCharge": 9273,
+          "reviewAverage": 4.38,
+          "reviewCount": 1401,
+          "address1": "北海道",
+          "address2": "函館市湯川町1-15-3"
+        },
+        {
+          "hotelNo": 182148,
+          "hotelName": "函館湯の川温泉　海と灯／ヒューイットリゾート",
+          "hotelMinCharge": 11645,
+          "reviewAverage": 4.46,
+          "reviewCount": 2944,
+          "address1": "北海道",
+          "address2": "函館市湯川町3-9-20"
+        },
+        {
+          "hotelNo": 40365,
+          "hotelName": "函館・湯の川温泉　ＫＫＲはこだて（国家公務員共済組合連合会湯の川保養所）",
+          "hotelMinCharge": 7300,
+          "reviewAverage": 4.16,
+          "reviewCount": 335,
+          "address1": "北海道",
+          "address2": "函館市湯川町2-8-14"
+        }
+      ]
+    },
+    {
+      "region": "東北",
+      "area": "秋保温泉",
+      "municipality": "宮城県仙台市",
+      "coupon_info": "寄付10,000円〜100,000円（クーポン3,000円〜30,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 9295,
+          "hotelName": "奥州秋保温泉　蘭亭",
+          "hotelMinCharge": 6500,
+          "reviewAverage": 4.12,
+          "reviewCount": 1643,
+          "address1": "宮城県",
+          "address2": "仙台市太白区秋保町湯元木戸保7-1"
+        },
+        {
+          "hotelNo": 5770,
+          "hotelName": "秋保温泉　心和む名湯の宿　曽良一",
+          "hotelMinCharge": 9900,
+          "reviewAverage": 4.02,
+          "reviewCount": 1541,
+          "address1": "宮城県",
+          "address2": "仙台市太白区秋保町湯元字薬師108"
+        },
+        {
+          "hotelNo": 142560,
+          "hotelName": "仙台　秋保温泉　【簾～ｒｅｎ～】",
+          "hotelMinCharge": 11520,
+          "reviewAverage": 3.97,
+          "reviewCount": 214,
+          "address1": "宮城県",
+          "address2": "仙台市太白区秋保町湯元除33-1"
+        },
+        {
+          "hotelNo": 38345,
+          "hotelName": "秋保温泉　茶寮宗園",
+          "hotelMinCharge": 49500,
+          "reviewAverage": 4.82,
+          "reviewCount": 92,
+          "address1": "宮城県",
+          "address2": "仙台市太白区秋保町湯元釜土東1"
+        }
+      ]
+    },
+    {
+      "region": "関東",
+      "area": "草津温泉",
+      "municipality": "群馬県草津町",
+      "coupon_info": "寄付10,000円〜100,000円（クーポン3,000円〜30,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 7166,
+          "hotelName": "草津温泉　５種貸切風呂の宿　湯宿　きんだい",
+          "hotelMinCharge": 13000,
+          "reviewAverage": 4.34,
+          "reviewCount": 553,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町草津542-5"
+        },
+        {
+          "hotelNo": 108634,
+          "hotelName": "草津温泉　源泉かけ流しの宿　ひのき亭　牧水",
+          "hotelMinCharge": 10500,
+          "reviewAverage": 4.38,
+          "reviewCount": 200,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町草津19-9"
+        },
+        {
+          "hotelNo": 31228,
+          "hotelName": "草津温泉　ＨＡＮＡＹＡＤＯ　ＢＡＥＬＺ（ハナヤド　ベルツ）",
+          "hotelMinCharge": 10450,
+          "reviewAverage": 4.41,
+          "reviewCount": 291,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町529"
+        },
+        {
+          "hotelNo": 29510,
+          "hotelName": "草津温泉　ペンション　ベルクラント",
+          "hotelMinCharge": 6222,
+          "reviewAverage": 4.52,
+          "reviewCount": 54,
+          "address1": "群馬県",
+          "address2": "吾妻郡草津町草津464-1075"
+        }
+      ]
+    },
+    {
+      "region": "関東",
+      "area": "箱根湯本温泉",
+      "municipality": "神奈川県箱根町",
+      "coupon_info": "寄付20,000円〜300,000円（クーポン6,000円〜90,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 9669,
+          "hotelName": "箱根湯本温泉　箱根パークス吉野",
+          "hotelMinCharge": 6220,
+          "reviewAverage": 4.29,
+          "reviewCount": 1589,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町湯本茶屋139-5"
+        },
+        {
+          "hotelNo": 30888,
+          "hotelName": "箱根湯本温泉　ホテル南風荘",
+          "hotelMinCharge": 9900,
+          "reviewAverage": 4.42,
+          "reviewCount": 1911,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町湯本茶屋179番地"
+        },
+        {
+          "hotelNo": 84721,
+          "hotelName": "箱根湯本温泉　天成園",
+          "hotelMinCharge": 10769,
+          "reviewAverage": 4.29,
+          "reviewCount": 5020,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町湯本682"
+        },
+        {
+          "hotelNo": 19684,
+          "hotelName": "箱根湯本温泉　ホテル　おかだ",
+          "hotelMinCharge": 11700,
+          "reviewAverage": 4.39,
+          "reviewCount": 1929,
+          "address1": "神奈川県",
+          "address2": "足柄下郡箱根町湯本茶屋191"
+        }
+      ]
+    },
+    {
+      "region": "関東",
+      "area": "鬼怒川温泉",
+      "municipality": "栃木県日光市",
+      "coupon_info": "寄付10,000円〜100,000円（クーポン3,000円〜30,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 31366,
+          "hotelName": "鬼怒川温泉　鬼怒川グランドホテル　夢の季（ゆめのとき）",
+          "hotelMinCharge": 14300,
+          "reviewAverage": 4.51,
+          "reviewCount": 819,
+          "address1": "栃木県",
+          "address2": "日光市鬼怒川温泉大原1021"
+        },
+        {
+          "hotelNo": 39167,
+          "hotelName": "鬼怒川温泉　山楽",
+          "hotelMinCharge": 26180,
+          "reviewAverage": 4.3,
+          "reviewCount": 676,
+          "address1": "栃木県",
+          "address2": "日光市鬼怒川温泉大原1060-399"
+        },
+        {
+          "hotelNo": 2984,
+          "hotelName": "鬼怒川温泉　鬼怒川パークホテルズ",
+          "hotelMinCharge": 4950,
+          "reviewAverage": 3.93,
+          "reviewCount": 646,
+          "address1": "栃木県",
+          "address2": "日光市鬼怒川温泉大原1409"
+        },
+        {
+          "hotelNo": 106224,
+          "hotelName": "鬼怒川温泉　伊東園ホテルニューさくら",
+          "hotelMinCharge": 5698,
+          "reviewAverage": 3.71,
+          "reviewCount": 2328,
+          "address1": "栃木県",
+          "address2": "日光市鬼怒川温泉大原1060"
+        }
+      ]
+    },
+    {
+      "region": "甲信越",
+      "area": "軽井沢",
+      "municipality": "長野県軽井沢町",
+      "coupon_info": "寄付30,000円〜200,000円（クーポン9,000円〜60,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 191694,
+          "hotelName": "コンフォートイン軽井沢",
+          "hotelMinCharge": 3500,
+          "reviewAverage": 4.02,
+          "reviewCount": 365,
+          "address1": "長野県",
+          "address2": "北佐久郡軽井沢町長倉6-47"
+        },
+        {
+          "hotelNo": 109519,
+          "hotelName": "アパホテル〈軽井沢駅前〉軽井沢荘　（２０２６年５月リニューアル）",
+          "hotelMinCharge": 6390,
+          "reviewAverage": 3.94,
+          "reviewCount": 1496,
+          "address1": "長野県",
+          "address2": "北佐久郡軽井沢町軽井沢1178-1135"
+        },
+        {
+          "hotelNo": 50619,
+          "hotelName": "旧軽井沢　ホテル音羽ノ森",
+          "hotelMinCharge": 6930,
+          "reviewAverage": 4.43,
+          "reviewCount": 427,
+          "address1": "長野県",
+          "address2": "北佐久郡軽井沢町軽井沢1323-980"
+        },
+        {
+          "hotelNo": 3086,
+          "hotelName": "ホテルルートインコート軽井沢",
+          "hotelMinCharge": 6650,
+          "reviewAverage": 4.14,
+          "reviewCount": 368,
+          "address1": "長野県",
+          "address2": "北佐久郡御代田町御代田2037"
+        }
+      ]
+    },
+    {
+      "region": "東海",
+      "area": "熱海温泉",
+      "municipality": "静岡県熱海市",
+      "coupon_info": "寄付10,000円〜150,000円（クーポン3,000円〜45,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 27936,
+          "hotelName": "磐梯熱海温泉　四季彩　一力",
+          "hotelMinCharge": 10890,
+          "reviewAverage": 4.34,
+          "reviewCount": 1101,
+          "address1": "福島県",
+          "address2": "郡山市熱海町熱海4-161"
+        },
+        {
+          "hotelNo": 15680,
+          "hotelName": "熱海温泉　ホテル　サンミ倶楽部",
+          "hotelMinCharge": 6352,
+          "reviewAverage": 3.93,
+          "reviewCount": 1035,
+          "address1": "静岡県",
+          "address2": "熱海市和田浜南町5-8"
+        },
+        {
+          "hotelNo": 72849,
+          "hotelName": "磐梯熱海温泉　万葉の宿　八景園",
+          "hotelMinCharge": 6600,
+          "reviewAverage": 3.84,
+          "reviewCount": 388,
+          "address1": "福島県",
+          "address2": "郡山市熱海町安子島眞弓山4-8"
+        },
+        {
+          "hotelNo": 38267,
+          "hotelName": "熱海温泉　三平荘",
+          "hotelMinCharge": 17000,
+          "reviewAverage": 4.35,
+          "reviewCount": 174,
+          "address1": "静岡県",
+          "address2": "熱海市水口町1-7"
+        }
+      ]
+    },
+    {
+      "region": "東海",
+      "area": "下呂温泉",
+      "municipality": "岐阜県下呂市",
+      "coupon_info": "寄付10,000円〜100,000円（クーポン3,000円〜30,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 56778,
+          "hotelName": "下呂温泉　ホテルくさかべアルメリア",
+          "hotelMinCharge": 7920,
+          "reviewAverage": 4.21,
+          "reviewCount": 5069,
+          "address1": "岐阜県",
+          "address2": "下呂市幸田1811"
+        },
+        {
+          "hotelNo": 181693,
+          "hotelName": "桜　Ｒｉｖｅｒ　Ｓｉｄｅ　Ｓｔａｙ　下呂温泉",
+          "hotelMinCharge": 5700,
+          "reviewAverage": 3.6,
+          "reviewCount": 111,
+          "address1": "岐阜県",
+          "address2": "下呂市湯之島868-1"
+        },
+        {
+          "hotelNo": 16163,
+          "hotelName": "下呂温泉　ゆらぎの里　ひだ山荘",
+          "hotelMinCharge": 8200,
+          "reviewAverage": 4.37,
+          "reviewCount": 395,
+          "address1": "岐阜県",
+          "address2": "下呂市湯之島683-1"
+        },
+        {
+          "hotelNo": 38938,
+          "hotelName": "オテル・ド・マロニエ　下呂温泉",
+          "hotelMinCharge": 8650,
+          "reviewAverage": 3.98,
+          "reviewCount": 451,
+          "address1": "岐阜県",
+          "address2": "下呂市萩原町西上田2259-9"
+        }
+      ]
+    },
+    {
+      "region": "関西",
+      "area": "有馬温泉",
+      "municipality": "兵庫県神戸市",
+      "coupon_info": "寄付20,000円〜200,000円（クーポン6,000円〜60,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 41797,
+          "hotelName": "有馬温泉　メープル有馬",
+          "hotelMinCharge": 10500,
+          "reviewAverage": 4.36,
+          "reviewCount": 1070,
+          "address1": "兵庫県",
+          "address2": "神戸市北区有馬町406-3"
+        },
+        {
+          "hotelNo": 25128,
+          "hotelName": "有馬温泉　有馬グランドホテル",
+          "hotelMinCharge": 17050,
+          "reviewAverage": 4.67,
+          "reviewCount": 1878,
+          "address1": "兵庫県",
+          "address2": "神戸市北区有馬町1304-1"
+        },
+        {
+          "hotelNo": 80573,
+          "hotelName": "神戸有馬温泉　元湯龍泉閣～赤ちゃんも楽しめるお部屋食の宿～",
+          "hotelMinCharge": 14520,
+          "reviewAverage": 4.57,
+          "reviewCount": 695,
+          "address1": "兵庫県",
+          "address2": "神戸市北区有馬町ウツギ谷1663"
+        },
+        {
+          "hotelNo": 9576,
+          "hotelName": "有馬温泉　御幸荘　花結び",
+          "hotelMinCharge": 26620,
+          "reviewAverage": 4.27,
+          "reviewCount": 2681,
+          "address1": "兵庫県",
+          "address2": "神戸市北区有馬町351"
+        }
+      ]
+    },
+    {
+      "region": "関西",
+      "area": "城崎温泉",
+      "municipality": "兵庫県豊岡市",
+      "coupon_info": "寄付10,000円〜150,000円（クーポン3,000円〜45,000円分）",
+      "count": 3,
+      "hotels": [
+        {
+          "hotelNo": 5595,
+          "hotelName": "城崎温泉　しののめ荘",
+          "hotelMinCharge": 12900,
+          "reviewAverage": 3.85,
+          "reviewCount": 139,
+          "address1": "兵庫県",
+          "address2": "豊岡市城崎町湯島757番地"
+        },
+        {
+          "hotelNo": 14007,
+          "hotelName": "城崎温泉　西村屋ホテル招月庭",
+          "hotelMinCharge": 41800,
+          "reviewAverage": 4.74,
+          "reviewCount": 1201,
+          "address1": "兵庫県",
+          "address2": "豊岡市城崎町湯島1016-2"
+        },
+        {
+          "hotelNo": 28079,
+          "hotelName": "城崎温泉　ときわ別館",
+          "hotelMinCharge": 27500,
+          "reviewAverage": 4.58,
+          "reviewCount": 214,
+          "address1": "兵庫県",
+          "address2": "豊岡市城崎町湯島1013番地"
+        }
+      ]
+    },
+    {
+      "region": "九州",
+      "area": "別府温泉",
+      "municipality": "大分県別府市",
+      "coupon_info": "寄付10,000円〜150,000円（クーポン3,000円〜45,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 4765,
+          "hotelName": "別府温泉　ホテル好楽",
+          "hotelMinCharge": 5400,
+          "reviewAverage": 3.84,
+          "reviewCount": 779,
+          "address1": "大分県",
+          "address2": "別府市北浜3-13-21"
+        },
+        {
+          "hotelNo": 202517,
+          "hotelName": "リブマックスリゾート別府温泉　ＡＮＮＥＸ",
+          "hotelMinCharge": 5900,
+          "reviewAverage": 2.6,
+          "reviewCount": 5,
+          "address1": "大分県",
+          "address2": "別府市野田114-1"
+        },
+        {
+          "hotelNo": 108176,
+          "hotelName": "別府温泉　美湯の宿　両築別邸",
+          "hotelMinCharge": 8160,
+          "reviewAverage": 4.33,
+          "reviewCount": 1863,
+          "address1": "大分県",
+          "address2": "別府市観海寺町3番12号"
+        },
+        {
+          "hotelNo": 202516,
+          "hotelName": "リブマックスリゾート別府温泉",
+          "hotelMinCharge": 3000,
+          "reviewAverage": 3,
+          "reviewCount": 24,
+          "address1": "大分県",
+          "address2": "別府市大字野田22"
+        }
+      ]
+    },
+    {
+      "region": "九州",
+      "area": "由布院温泉",
+      "municipality": "大分県由布市",
+      "coupon_info": "寄付10,000円〜150,000円（クーポン3,000円〜45,000円分）",
+      "count": 4,
+      "hotels": [
+        {
+          "hotelNo": 20591,
+          "hotelName": "由布院温泉　由布院ことぶき　花の庄",
+          "hotelMinCharge": 13530,
+          "reviewAverage": 3.79,
+          "reviewCount": 468,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川上2900-5"
+        },
+        {
+          "hotelNo": 195540,
+          "hotelName": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　由布院温泉",
+          "hotelMinCharge": 12240,
+          "reviewAverage": 4.54,
+          "reviewCount": 234,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川北899-35"
+        },
+        {
+          "hotelNo": 75289,
+          "hotelName": "由布院温泉　東匠庵",
+          "hotelMinCharge": 19360,
+          "reviewAverage": 4.47,
+          "reviewCount": 821,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川南1044-1"
+        },
+        {
+          "hotelNo": 38971,
+          "hotelName": "由布院温泉　ペンション　ゆふいん",
+          "hotelMinCharge": 7150,
+          "reviewAverage": 4.41,
+          "reviewCount": 99,
+          "address1": "大分県",
+          "address2": "由布市湯布院町川南138-1"
+        }
+      ]
+    }
+  ]
+}
