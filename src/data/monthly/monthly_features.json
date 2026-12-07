@@ -2383,6 +2383,25 @@
           "addedAt": "2026-12-07 09:02"
         },
         {
+          "hotelNo": "5503",
+          "hotelName": "湯の川温泉　湯元啄木亭",
+          "rating": 3.75,
+          "minCharge": 10000,
+          "address": "北海道 函館市湯川町1-18-15",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5503/5503.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5503/5503_war.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5503",
+          "catchCopy": "最上階の湯煙の向こうに函館の空を舞う飛行機を眺める冬の休日",
+          "specialHighlight": "『60分無料飲み放題』に地元の紅ズワイ蟹と一人ジンギスカン♪自家源泉が魅力の最上階大浴場",
+          "expertReview": "函館の奥座敷、湯の川温泉の湯元啄木亭で迎えるご褒美の夜。最上階の大浴場から見上げる冬晴れの空には、時折滑走路へと降り立つ飛行機の姿が小さく浮かび上がります。芯から温まる自家源泉の湯浴みを満喫した後は、紅ズワイ蟹の甘みや香ばしい一人ジンギスカンに心が躍るひととき。笑顔あふれる心地よいもてなしに包まれながら、北の大地の美味と極上の湯に酔いしれる豊かな年末がここにあります。",
+          "planHighlights": [
+            "天然温泉",
+            "本場蟹会席",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-07 09:17"
+        },
+        {
           "hotelNo": "72750",
           "hotelName": "越後大湯温泉　ホテル湯元（伊東園ホテルズ）",
           "rating": 3.7,
