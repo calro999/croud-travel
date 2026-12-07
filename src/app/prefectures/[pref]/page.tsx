@@ -715,6 +715,155 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 📝 京都ページ限定 編集層（選び方＋実データTOP10） */}
+      {prefInfo.slug === "kyoto" && (
+        <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+                KYOTO HOTEL SELECTION GUIDE
+              </span>
+              <span className="text-xs font-bold text-slate-500">2026年12月7日更新</span>
+            </div>
+            <h2 className="text-xl md:text-2xl font-black text-slate-900">
+              京都で失敗しない宿の選び方（エリア別・目的別の向き不向き）
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              京都は市街地の観光名所から日本海側の温泉地までエリアが広く、目的に応じて宿泊エリアを選ぶことで移動の負担を大きく減らせます。
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">① 京都駅・梅小路・伏見エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                新幹線やJR在来線の拠点として移動効率が高く、ビジネス出張や家族連れ・寺社巡りのベースキャンプに最適です。伏見稲荷大社方面へのアクセスも良好です。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">② 四条河原町・祇園・山科エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                飲食店や百貨店が集まる繁華街に近く、夜の食事や東山・祇園の散策を楽しみたい方に向いています。大浴場付きのシティホテルも充実しています。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">③ 嵐山・天橋立・伊根エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                景勝地でのんびり過ごしたい方や温泉旅館・オーベルジュでの滞在を重視する方に最適です。海の京都（天橋立・伊根）では客室露天風呂付きの宿も人気です。
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+              <h3 className="text-lg md:text-xl font-black text-slate-900">
+                京都府内の人気ホテル・温泉宿 口コミ件数TOP10（2026年12月7日更新）
+              </h3>
+              <span className="text-xs text-slate-500">※京都府所在・評価ありの実データより集計</span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[640px]">
+                <thead>
+                  <tr className="bg-slate-100 text-slate-800 font-bold">
+                    <th className="border border-slate-200 p-3 w-14 text-center">順位</th>
+                    <th className="border border-slate-200 p-3">ホテル・宿名・所在地</th>
+                    <th className="border border-slate-200 p-3 w-28">主な特徴</th>
+                    <th className="border border-slate-200 p-3 w-24 text-center">評価</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">口コミ件数</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">料金目安</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">1位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">アーバンホテル京都</span><br/><span className="text-[11px] text-slate-500">京都府京都市伏見区深草西浦町4-59</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伏見・観光拠点</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★3.99</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">4,621件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,356〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">2位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">天然温泉 御所の湯 スーパーホテル京都・四条河原町</span><br/><span className="text-[11px] text-slate-500">京都府京都市中京区裏寺町通四条上る中之町538-1</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">四条河原町・温泉</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.34</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">3,951件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥6,230〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">3位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">天橋立温泉 天橋立ホテル</span><br/><span className="text-[11px] text-slate-500">京都府宮津市文珠310</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">天橋立・温泉</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.3</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">1,123件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥11,550〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">4位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテル ビナリオ嵯峨嵐山</span><br/><span className="text-[11px] text-slate-500">京都府京都市右京区嵯峨天龍寺広道町3-4</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">嵐山・駅前</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.26</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">932件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥3,840〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">5位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">京都山科 ホテル山楽</span><br/><span className="text-[11px] text-slate-500">京都府京都市山科区安朱桟敷町23</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">山科・京都駅1駅</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.51</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">794件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,500〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">6位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">オーベルジュ天橋立</span><br/><span className="text-[11px] text-slate-500">京都府宮津市文珠191-1</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">天橋立・美食</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★3.84</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">767件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,265〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">7位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">奥伊根温泉 油屋本館</span><br/><span className="text-[11px] text-slate-500">京都府与謝郡伊根町津母570</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伊根・温泉旅館</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.67</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">664件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥31,460〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">8位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルエミオン京都</span><br/><span className="text-[11px] text-slate-500">京都府京都市下京区朱雀堂ノ口町20-4</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">梅小路・大浴場</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.68</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">661件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,200〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">9位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">客室露天風呂の宿 奥伊根温泉 油屋別館 和亭</span><br/><span className="text-[11px] text-slate-500">京都府与謝郡伊根町津母570</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伊根・客室露天</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.67</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">646件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥46,200〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">10位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ザ ロイヤルパークホテル 京都梅小路</span><br/><span className="text-[11px] text-slate-500">京都府京都市下京区観喜寺町9-3</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">梅小路・駅直結</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.57</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">598件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,000〜</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-[11px] text-slate-500">
+              ※上記は2026年12月7日更新時点の京都府所在・評価ありの実データより集計しています。料金は1名あたりの目安であり、宿泊日やプランにより変動します。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
