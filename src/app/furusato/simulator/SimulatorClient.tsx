@@ -385,7 +385,7 @@ export default function SimulatorClient() {
               </div>
             )}
 
-            <div className="pt-3">
+            <div className="pt-3 space-y-2.5">
               <a
                 href={AFFILIATE_FURUSATO_URL}
                 target="_blank"
@@ -394,6 +394,17 @@ export default function SimulatorClient() {
               >
                 👉 楽天ふるさと納税で対象宿を探す ↗
               </a>
+              <div className="p-3 bg-emerald-50/80 border border-emerald-200 rounded-xl space-y-1.5">
+                <p className="text-[11px] font-bold text-emerald-950">🏨 この金額で泊まれる宿を探す・駆け込み手続きガイド</p>
+                <div className="flex flex-col gap-1 text-xs">
+                  <Link href="/posts/furusato-coupon-newyear-onsen-hotels-guide/" className="text-emerald-800 hover:text-emerald-950 underline underline-offset-2 font-semibold">
+                    → ふるさと納税クーポンで泊まれる年末年始の温泉宿12選を見る
+                  </Link>
+                  <Link href="/posts/furusato-kakekomi-2026-guide/" className="text-emerald-800 hover:text-emerald-950 underline underline-offset-2 font-semibold">
+                    → 12/31締切・駆け込み寄付の完全ガイド（手続き・返礼品実例）を見る
+                  </Link>
+                </div>
+              </div>
             </div>
           </div>
         </div>

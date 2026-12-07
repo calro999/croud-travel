@@ -100,7 +100,7 @@ export default function SimulatorPage() {
             【年収別・家族構成別】ふるさと納税 控除上限額早見表（目安一覧）
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed">
-            給与所得者（会社員・公務員）が自己負担2,000円で寄付できる年間控除上限額の目安一覧です。総務省の試算データに基づき、独身・夫婦・子どもの年齢別に整理しています。
+            給与所得者（会社員・公務員）が自己負担2,000円で寄付できる年間控除上限額の目安一覧です。総務省の試算データに基づき、独身・夫婦・子どもの年齢別に整理しています。正確な金額は上のふるさと納税シミュレーター（シュミレータ）でご確認ください。
           </p>
         </div>
 
@@ -507,6 +507,102 @@ export default function SimulatorPage() {
             <li>地方税法第37条の2（寄附金税額控除）および所得税法第78条（寄附金控除）に基づく計算式</li>
             <li>※個人住民税所得割額の20%を特例控除限度額として算出した概算値です。各自治体の条例や個別の控除状況により数千円程度の差異が生じる場合があります。</li>
           </ul>
+        </div>
+      </section>
+
+      {/* 計算式の解説セクション */}
+      <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-4">
+        <h2 className="text-xl md:text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">
+          ふるさと納税の控除上限額はどう決まる？計算式の仕組みを解説
+        </h2>
+        <p className="text-sm text-slate-700 leading-relaxed">
+          ふるさと納税で自己負担2,000円を除いた全額が所得税・住民税から控除される上限額は、主に<strong>「個人住民税所得割額の20%」</strong>を基準に決まります。一般的な計算式の目安は次のとおりです。
+        </p>
+        <div className="p-4 bg-slate-50 border border-slate-200 rounded-2xl text-sm font-bold text-slate-800">
+          控除上限額の目安 ＝ 個人住民税所得割額 × 20% ÷（100% − 住民税基本分10% − 所得税率 × 1.021）＋ 2,000円
+        </div>
+        <p className="text-sm text-slate-700 leading-relaxed">
+          住民税所得割額は「課税所得 × 10%」で算出されるため、年収が高いほど上限額は大きくなります。一方で、配偶者控除・扶養控除・住宅ローン控除・医療費控除・iDeCo（個人型確定拠出年金）などを利用している場合は課税所得や税額が減るため、ふるさと納税の控除上限額も下がる点に注意が必要です。
+        </p>
+      </section>
+
+      {/* FAQセクション + FAQPage構造化データ */}
+      <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-5">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: [
+                {
+                  "@type": "Question",
+                  name: "控除上限額を超えて寄付した場合、どうなりますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "上限額を超えた分については所得税・住民税の控除対象にならず、純粋な自己負担となります。返礼品自体は受け取れますが、実質2,000円負担のメリットは薄れるため、シミュレーターで余裕を持った金額に収めることをおすすめします。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  name: "ワンストップ特例制度と確定申告の違いは何ですか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "会社員などで年間の寄付先が5自治体以内であれば、確定申告不要の「ワンストップ特例制度」（翌年1月10日必着）を利用できます。6自治体以上に寄付した場合や、医療費控除・住宅ローン控除（初年度）などで確定申告を行う場合は、すべての寄付分をまとめて確定申告する必要があります。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  name: "医療費控除や住宅ローン控除と併用できますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "はい、併用可能です。ただし医療費控除や住宅ローン控除を受けると課税所得や住民税所得割額が減少するため、ふるさと納税の控除上限額も下がります。併用する場合は通常より余裕を持った金額で寄付してください。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  name: "2026年分のふるさと納税はいつまでに寄付すれば間に合いますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "2026年12月31日23時59分までに決済（入金）が完了している分が2026年分の控除対象です。銀行振込やコンビニ払いは着金が年明けになる恐れがあるため、年末直前はクレジットカード等の即時決済が確実です。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  name: "中学生以下の子どもがいる場合、控除上限額は変わりますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "いいえ、15歳以下（中学生以下）の子どもは税制上の扶養控除の対象外であるため、控除上限額には影響しません。16歳以上（高校生・大学生等）の扶養親族がいる場合に上限額が変わります。"
+                  }
+                }
+              ]
+            })
+          }}
+        />
+        <h2 className="text-xl md:text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">
+          ふるさと納税シミュレーションに関するよくある質問（FAQ）
+        </h2>
+        <div className="space-y-4">
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 控除上限額を超えて寄付した場合、どうなりますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 上限額を超えた分については所得税・住民税の控除対象にならず、純粋な自己負担となります。返礼品自体は受け取れますが、実質2,000円負担のメリットは薄れるため、シミュレーターで余裕を持った金額に収めることをおすすめします。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. ワンストップ特例制度と確定申告の違いは何ですか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 会社員などで年間の寄付先が5自治体以内であれば、確定申告不要の「ワンストップ特例制度」（翌年1月10日必着）を利用できます。6自治体以上に寄付した場合や、医療費控除・住宅ローン控除（初年度）などで確定申告を行う場合は、すべての寄付分をまとめて確定申告する必要があります。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 医療費控除や住宅ローン控除と併用できますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. はい、併用可能です。ただし医療費控除や住宅ローン控除を受けると課税所得や住民税所得割額が減少するため、ふるさと納税の控除上限額も下がります。併用する場合は通常より余裕を持った金額で寄付してください。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 2026年分のふるさと納税はいつまでに寄付すれば間に合いますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 2026年12月31日23時59分までに決済（入金）が完了している分が2026年分の控除対象です。銀行振込やコンビニ払いは着金が年明けになる恐れがあるため、年末直前はクレジットカード等の即時決済が確実です。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 中学生以下の子どもがいる場合、控除上限額は変わりますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. いいえ、15歳以下（中学生以下）の子どもは税制上の扶養控除の対象外であるため、控除上限額には影響しません。16歳以上（高校生・大学生等）の扶養親族がいる場合に上限額が変わります。</p>
+          </div>
         </div>
       </section>
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
