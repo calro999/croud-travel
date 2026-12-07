@@ -423,3 +423,4 @@ showcase_tokushima
 autumn-hokkaido-hakodate-10selection
 showcase_tokushima
 autumn-oita-yufuin-10selection
+showcase_fukuoka
