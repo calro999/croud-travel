@@ -421,3 +421,4 @@ showcase_shiga
 autumn-november-nabananosato-huistenbosch-hakodate-ashikaga-illumination-guide
 showcase_tokushima
 autumn-hokkaido-hakodate-10selection
+showcase_tokushima
