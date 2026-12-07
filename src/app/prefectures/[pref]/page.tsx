@@ -418,7 +418,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
       <SpecialCouponBanner />
 
       {/* 📝 東京ページ限定 編集層（選び方＋実データTOP10） */}
-      {prefInfo.slug === "東京都" && (
+      {prefInfo.slug === "tokyo" && (
         <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
           <div className="space-y-2 border-b border-slate-100 pb-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
