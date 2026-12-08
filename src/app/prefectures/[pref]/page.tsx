@@ -2399,6 +2399,218 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* ♨️ 静岡「熱海 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "shizuoka" && (
+        <section id="atami-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              ATAMI AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              熱海 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              東京から新幹線で約40分。駅前商店街の食べ歩き・海鮮丼・サンビーチ・温泉宿までをまとめたタイムテーブル型エリアガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="熱海エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 熱海ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#atami-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#atami-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 駅前商店街の食べ歩き</a>
+                <a href="#atami-kaisendon" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 海鮮丼・海鮮料理</a>
+                <a href="#atami-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 熱海の宿</a>
+                <a href="#atami-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 周辺スポット一覧</a>
+                <a href="#atami-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="atami-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 熱海の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>11:30</strong> 熱海駅に到着</li>
+                    <li><strong>12:00</strong> 駅前商店街で食べ歩きと海鮮丼の昼食</li>
+                    <li><strong>14:00</strong> サンビーチを散歩</li>
+                    <li><strong>15:30</strong> <a href="#atami-hotels" className="text-teal-800 underline font-bold">熱海の宿</a>にチェックインして温泉</li>
+                    <li><strong>夜</strong> 夕食は宿で金目鯛を</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🌊 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:30</strong> 熱海駅</li>
+                    <li><strong>11:00</strong> 商店街で温泉まんじゅうとプリンの食べ歩き</li>
+                    <li><strong>12:30</strong> 海鮮丼の昼食</li>
+                    <li><strong>14:00</strong> MOA美術館</li>
+                    <li><strong>16:00</strong> 来宮神社で大楠を参拝</li>
+                    <li><strong>17:30</strong> 日帰り温泉に入って帰路</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 駅前商店街の食べ歩き */}
+            <div id="atami-tabearuki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 駅前商店街の食べ歩き（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">亀山社中</h4>
+                  <p className="text-xs text-stone-600">串に刺さったミニサイズの温泉まんじゅうが食べ歩きの定番。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ38件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%80%E5%B1%B1%E7%A4%BE%E4%B8%AD+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">磯揚げまる天 熱海店</h4>
+                  <p className="text-xs text-stone-600">たこ棒400円。揚げたての磯揚げが串で楽しめる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%A3%AF%E6%8F%9A%E3%81%92%E3%81%BE%E3%82%8B%E5%A4%A9+%E7%86%B1%E6%B5%B7%E5%BA%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">熱海プリン</h4>
+                  <p className="text-xs text-stone-600">レトロな瓶に入ったなめらかプリン。熱海の新しい名物スイーツ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E3%83%97%E3%83%AA%E3%83%B3+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">魚とや</h4>
+                  <p className="text-xs text-stone-600">自家製干物の店。買った干物をプラス100円でその場で焼いてもらえる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%A8%E3%82%84+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 海鮮丼・海鮮料理 */}
+            <div id="atami-kaisendon" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 海鮮丼・海鮮料理（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">海鮮丼専門 五鉄 熱海店</h4>
+                  <p className="text-xs text-stone-600">熱海銀座の海鮮丼専門店。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ310件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E4%B8%BC%E5%B0%82%E9%96%80+%E4%BA%94%E9%89%84+%E7%86%B1%E6%B5%B7%E5%BA%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">どろめ</h4>
+                  <p className="text-xs text-stone-600">駅前の海鮮料理店。地魚の料理が中心。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ312件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%8D%E3%82%81+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 熱海の宿 */}
+            <div id="atami-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 熱海の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1656%2F1656.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 熱海後楽園ホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ3,312件）／ ¥12,320〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7666%2F7666.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 秀花園湯の花膳 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.59（口コミ1,494件）／ ¥8,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16668%2F16668.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 古屋旅館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.84（口コミ577件）／ ¥39,930〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7616%2F7616.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 味と湯の宿 ニューとみよし ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.58（口コミ2,338件）／ ¥30,800〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 周辺スポット一覧 */}
+            <div id="atami-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海駅・平和通り商店街</p>
+                  <p className="text-stone-600">駅前に広がる屋根付きの食べ歩き・土産商店街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E5%92%8C%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海サンビーチ</p>
+                  <p className="text-stone-600">ヤシ並木が続く開放的な海辺の散策スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E3%82%B5%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">MOA美術館</p>
+                  <p className="text-stone-600">相模灘を一望できる高台に建つ美術館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=MOA%E7%BE%8E%E8%A1%93%E9%A4%A8+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">来宮神社</p>
+                  <p className="text-stone-600">樹齢2,000年超の大楠で知られるパワースポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">起雲閣</p>
+                  <p className="text-stone-600">大正・昭和の文豪にも愛された歴史的建造物と庭園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%B5%B7%E9%9B%B2%E9%96%A3+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海城</p>
+                  <p className="text-stone-600">錦ヶ浦の山頂から熱海市街と海を見渡す展望スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E5%9F%8E+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海梅園</p>
+                  <p className="text-stone-600">早咲きの梅や秋の紅葉で知られる自然公園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E6%A2%85%E5%9C%92+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 6. 移動の選択肢ブロック */}
+            <div id="atami-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                6. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                東京からは<strong>東海道新幹線で熱海まで約40分</strong>で到着し、駅から商店街と海までは徒歩圏内です。熱海は坂の町なので、歩くルートは「上って下る」より<strong>「バスで上がって歩いて下る」</strong>組み立てが楽です。市内の移動に車は不要で、レンタカーは使いません。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
