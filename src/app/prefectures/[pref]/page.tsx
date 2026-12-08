@@ -577,7 +577,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               浅草 徹底観光ガイド
             </h2>
             <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              雷門・仲見世・浅草寺・ホッピー通り周辺で完結する観光・食べ歩き・老舗グルメ・宿のタイムテーブル型ガイドです。
+              浅草で有名なものといえば、仲見世の揚げまんじゅう・大学いもと江戸前天丼。下町の名物グルメを実データとともに紹介します。
             </p>
           </div>
 
@@ -733,7 +733,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             {/* 6. 浅草・田原町周辺の宿 */}
             <div id="asakusa-hotels" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 浅草・田原町周辺の宿（4軒）
+                6. 浅草・田原町周辺の宿（4軒／朝食プランのある宿で朝の浅草散策も快適）
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
@@ -789,7 +789,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E5%AF%BA+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
                 </li>
                 <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">浅草文化観光センター</p>
+                  <p className="font-bold text-stone-900">浅草文化観光センター（8階展望テラスは雷門を見下ろす穴場ビュー）</p>
                   <p className="text-stone-600">雷門向かい。8階展望テラスから浅草を一望。</p>
                   <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E6%96%87%E5%8C%96%E8%A6%B3%E5%85%89%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
                 </li>
@@ -987,2088 +987,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
-      {/* 🦀 北海道「札幌・大通／すすきの 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "hokkaido" && (
-        <section id="sapporo-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              SAPPORO AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              札幌・大通／すすきの 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              札幌駅・大通・すすきの周辺で完結する観光・グルメ・〆パフェ・宿のタイムテーブル型ガイドです。
-            </p>
-          </div>
 
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="札幌エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 札幌・大通／すすきのガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#sapporo-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#sapporo-kaisen" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 二条市場の海鮮丼</a>
-                <a href="#sapporo-jingisukan" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. すすきののジンギスカン</a>
-                <a href="#sapporo-ramen-curry" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 札幌ラーメン・スープカレー</a>
-                <a href="#sapporo-kissaten" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 大通の喫茶</a>
-                <a href="#sapporo-shimeparfait" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 夜の〆パフェ</a>
-                <a href="#sapporo-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 札幌駅・大通・すすきの宿</a>
-                <a href="#sapporo-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 周辺スポット一覧</a>
-                <a href="#sapporo-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">9. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="sapporo-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 札幌中心部の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン（札幌駅・大通・すすきの完結）</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>9:00</strong> 二条市場で海鮮丼の朝ごはん</li>
-                    <li><strong>10:30</strong> 時計台と旧道庁（赤れんが庁舎）</li>
-                    <li><strong>12:00</strong> 大通公園・さっぽろテレビ塔</li>
-                    <li><strong>13:00</strong> スープカレーで昼食</li>
-                    <li><strong>15:00</strong> 狸小路商店街で買い物</li>
-                    <li><strong>17:30</strong> すすきのでジンギスカン</li>
-                    <li><strong>20:00</strong> 〆パフェで締め</li>
-                    <li><strong>夜</strong> <a href="#sapporo-hotels" className="text-teal-800 underline font-bold">札幌駅・大通・すすきの周辺の宿</a>へ</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">❄️ 地元デートパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>14:00</strong> 大通で買い物</li>
-                    <li><strong>15:30</strong> 喫茶店でお茶</li>
-                    <li><strong>17:00</strong> 冬の大通公園を散策</li>
-                    <li><strong>18:30</strong> ジンギスカン</li>
-                    <li><strong>20:30</strong> 〆パフェで締め</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. 二条市場の海鮮丼 */}
-            <div id="sapporo-kaisen" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. 二条市場の海鮮丼（3軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">大磯</h4>
-                  <p className="text-xs text-stone-600">二条市場の海鮮丼の代表店。うにへのこだわりで知られる。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.1（口コミ1,740件）</p>
-                  <div className="flex flex-wrap gap-3 text-xs">
-                    <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A3%AF+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                    <a href="https://ohiso.jp/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
-                  </div>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">どんぶり茶屋 二条市場店</h4>
-                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ1,424件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E8%8C%B6%E5%B1%8B+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">小熊商店</h4>
-                  <p className="text-xs text-stone-600">海鮮丼とあら汁。夕張メロンソフトもある。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ645件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%86%8A%E5%95%86%E5%BA%97+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 3. すすきののジンギスカン */}
-            <div id="sapporo-jingisukan" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. すすきののジンギスカン（3軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">成吉思汗だるま 本店</h4>
-                  <p className="text-xs text-stone-600">南5条西4。1954年（昭和29年）創業の老舗。一度も冷凍しない生マトンと秘伝のタレ。予算の目安4,000円〜4,999円。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.0（口コミ3,214件）</p>
-                  <div className="flex flex-wrap gap-3 text-xs">
-                    <a href="https://www.google.com/maps/search/?api=1&query=%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E3%81%A0%E3%82%8B%E3%81%BE+%E6%9C%AC%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%975%E6%9D%A1%E8%A5%BF4" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                    <a href="https://sapporo-jingisukan.info/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
-                  </div>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">北海道ジンギスカン MASAJIN すすきの本店</h4>
-                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ3,343件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+MASAJIN+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E6%9C%AC%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">旭川成吉思汗 大黒屋 札幌店</h4>
-                  <p className="text-xs font-bold text-amber-700">★4.7（口コミ1,149件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%97%AD%E5%B7%9D%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97+%E5%A4%A7%E9%BB%92%E5%B1%8B+%E6%9C%AD%E5%B9%8C%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 4. 札幌ラーメンとスープカレー */}
-            <div id="sapporo-ramen-curry" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 札幌ラーメンとスープカレー（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">Sapporo Ramen Haruka</h4>
-                  <p className="text-xs text-stone-600">元祖さっぽろラーメン横丁。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ4,411件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=Sapporo+Ramen+Haruka+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">らーめん空 札幌すすきの店</h4>
-                  <p className="text-xs text-stone-600">味噌ラーメン。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.5（口コミ1,735件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%E7%A9%BA+%E6%9C%AD%E5%B9%8C%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">スープカレー奥芝商店 奥&apos;clock</h4>
-                  <p className="text-xs text-stone-600">札幌時計台ビル地下。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ388件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%BC%E3%83%97%E3%82%AB%E3%83%AC%E3%83%BC%E5%A5%A5%E8%8A%9D%E5%95%86%E5%BA%97+%E5%A5%A5%27clock+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">スープカレーGARAKU sitatte sapporo店</h4>
-                  <p className="text-xs text-stone-600">やわらかチキンレッグと野菜が定番。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ416件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%BC%E3%83%97%E3%82%AB%E3%83%AC%E3%83%BCGARAKU+sitatte+sapporo%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 5. 大通の喫茶 */}
-            <div id="sapporo-kissaten" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 大通の喫茶（1軒）
-              </h3>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">珈琲とサンドイッチの店 さえら</h4>
-                <p className="text-xs text-stone-600">大通西2丁目・都心ビル地下3階。1975年創業の老舗。名物はタラバガニサンドとフルーツサンド。</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E3%81%A8%E3%82%B5%E3%83%B3%E3%83%89%E3%82%A4%E3%83%83%E3%83%81%E3%81%AE%E5%BA%97+%E3%81%95%E3%81%88%E3%82%89+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E9%80%9A%E8%A5%BF2%E4%B8%81%E7%9B%AE" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 6. 夜の〆パフェ */}
-            <div id="sapporo-shimeparfait" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 夜の〆パフェ（2軒）
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                札幌では、お酒や食事を楽しんだ後の1日の終わりにパフェを食べる「シメパフェ」が夜の食文化として定着しています。
-              </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">パフェ、珈琲、酒、佐藤</h4>
-                  <p className="text-xs text-stone-600">南2条西1丁目。2016年オープンでシメパフェブームの火付け役。看板は「塩キャラメルとピスタチオ」。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%95%E3%82%A7%E3%80%81%E7%8F%88%E7%90%B2%E3%80%81%E9%85%92%E3%80%81%E4%BD%90%E8%97%A4+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF1%E4%B8%81%E7%9B%AE" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">パフェ、珈琲、酒、佐々木</h4>
-                  <p className="text-xs text-stone-600">佐藤の姉妹店。大通駅から徒歩2分。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%95%E3%82%A7%E3%80%81%E7%8F%88%E7%90%B2%E3%80%81%E9%85%92%E3%80%81%E4%BD%90%E3%80%85%E6%9C%A8+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 7. 札幌駅・大通・すすきの周辺の宿 */}
-            <div id="sapporo-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                7. 札幌駅・大通・すすきの周辺の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">ホテルグレイスリー札幌</h4>
-                  <p className="text-xs text-stone-600">札幌駅前。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.36（口コミ5,383件）／ ¥6,450〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">ホテル京阪 札幌</h4>
-                  <p className="text-xs font-bold text-amber-700">★4.38（口コミ3,638件）／ ¥6,000〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">プレミアホテル－TSUBAKI－札幌</h4>
-                  <p className="text-xs font-bold text-amber-700">★4.47（口コミ2,151件）／ ¥4,400〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">天然温泉 空沼の湯 スーパーホテル札幌・すすきの</h4>
-                  <p className="text-xs text-stone-600">すすきの。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.15（口コミ3,225件）／ ¥4,670〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 8. 周辺スポット一覧 */}
-            <div id="sapporo-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                8. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">札幌駅</p>
-                  <p className="text-stone-600">道内各地・新千歳空港を結ぶ交通と商業の中心。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">札幌市時計台</p>
-                  <p className="text-stone-600">札幌の象徴的な歴史的木造建築。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">旧北海道庁赤れんが庁舎</p>
-                  <p className="text-stone-600">明治時代のネオ・バロック様式を伝える名所。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E5%BA%81%E8%88%8E+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">大通公園</p>
-                  <p className="text-stone-600">東西に伸びる都心のオアシス・季節イベントの会場。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">さっぽろテレビ塔</p>
-                  <p className="text-stone-600">大通公園を一望できる展望スポット。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">狸小路商店街</p>
-                  <p className="text-stone-600">全天候型アーケードで土産店や飲食店が並ぶ商店街。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">すすきの交差点</p>
-                  <p className="text-stone-600">北海道最大の繁華街のランドマーク。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E4%BA%A4%E5%B7%AE%E7%82%B9+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">二条市場</p>
-                  <p className="text-stone-600">海鮮丼や海産物の買い物を楽しめる市民の市場。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">中島公園</p>
-                  <p className="text-stone-600">すすきの南側に広がる水と緑の都市公園。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 9. 移動の選択肢ブロック */}
-            <div id="sapporo-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                9. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                札幌中心部の観光は<strong>地下鉄・徒歩が基本</strong>です。冬は路面が凍結するため、滑りにくい靴と時間の余裕を持って移動することをおすすめします。なお、支笏湖・洞爺湖・富良野方面へ足を延ばす場合は、レンタカーがあると動きやすいです（ただし冬の雪道運転に慣れていない場合は無理をしないでください）。
-              </p>
-              <p className="text-xs">
-                <a
-                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
-                  target="_blank"
-                  rel="sponsored noopener noreferrer"
-                  className="text-amber-800 underline font-bold"
-                >
-                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
-                </a>
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* 📝 京都ページ限定 編集層（選び方＋実データTOP10） */}
-      {prefInfo.slug === "kyoto" && (
-        <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-                KYOTO HOTEL SELECTION GUIDE
-              </span>
-              <span className="text-xs font-bold text-slate-500">2026年12月7日更新</span>
-            </div>
-            <h2 className="text-xl md:text-2xl font-black text-slate-900">
-              京都で失敗しない宿の選び方（エリア別・目的別の向き不向き）
-            </h2>
-            <p className="text-sm text-slate-600 leading-relaxed">
-              京都は市街地の観光名所から日本海側の温泉地までエリアが広く、目的に応じて宿泊エリアを選ぶことで移動の負担を大きく減らせます。
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-              <h3 className="font-bold text-slate-900 text-sm md:text-base">① 京都駅・梅小路・伏見エリア</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                新幹線やJR在来線の拠点として移動効率が高く、ビジネス出張や家族連れ・寺社巡りのベースキャンプに最適です。伏見稲荷大社方面へのアクセスも良好です。
-              </p>
-            </div>
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-              <h3 className="font-bold text-slate-900 text-sm md:text-base">② 四条河原町・祇園・山科エリア</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                飲食店や百貨店が集まる繁華街に近く、夜の食事や東山・祇園の散策を楽しみたい方に向いています。大浴場付きのシティホテルも充実しています。
-              </p>
-            </div>
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-              <h3 className="font-bold text-slate-900 text-sm md:text-base">③ 嵐山・天橋立・伊根エリア</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                景勝地でのんびり過ごしたい方や温泉旅館・オーベルジュでの滞在を重視する方に最適です。海の京都（天橋立・伊根）では客室露天風呂付きの宿も人気です。
-              </p>
-            </div>
-          </div>
-
-          <div className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
-              <h3 className="text-lg md:text-xl font-black text-slate-900">
-                京都府内の人気ホテル・温泉宿 口コミ件数TOP10（2026年12月7日更新）
-              </h3>
-              <span className="text-xs text-slate-500">※京都府所在・評価ありの実データより集計</span>
-            </div>
-            <div className="overflow-x-auto">
-              <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[640px]">
-                <thead>
-                  <tr className="bg-slate-100 text-slate-800 font-bold">
-                    <th className="border border-slate-200 p-3 w-14 text-center">順位</th>
-                    <th className="border border-slate-200 p-3">ホテル・宿名・所在地</th>
-                    <th className="border border-slate-200 p-3 w-28">主な特徴</th>
-                    <th className="border border-slate-200 p-3 w-24 text-center">評価</th>
-                    <th className="border border-slate-200 p-3 w-28 text-right">口コミ件数</th>
-                    <th className="border border-slate-200 p-3 w-28 text-right">料金目安</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  <tr>
-                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">1位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">アーバンホテル京都</span><br/><span className="text-[11px] text-slate-500">京都府京都市伏見区深草西浦町4-59</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伏見・観光拠点</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★3.99</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">4,621件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,356〜</td>
-                  </tr>
-                  <tr className="bg-slate-50/50">
-                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">2位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">天然温泉 御所の湯 スーパーホテル京都・四条河原町</span><br/><span className="text-[11px] text-slate-500">京都府京都市中京区裏寺町通四条上る中之町538-1</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">四条河原町・温泉</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.34</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">3,951件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥6,230〜</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">3位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">天橋立温泉 天橋立ホテル</span><br/><span className="text-[11px] text-slate-500">京都府宮津市文珠310</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">天橋立・温泉</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.3</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">1,123件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥11,550〜</td>
-                  </tr>
-                  <tr className="bg-slate-50/50">
-                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">4位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテル ビナリオ嵯峨嵐山</span><br/><span className="text-[11px] text-slate-500">京都府京都市右京区嵯峨天龍寺広道町3-4</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">嵐山・駅前</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.26</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">932件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥3,840〜</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">5位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">京都山科 ホテル山楽</span><br/><span className="text-[11px] text-slate-500">京都府京都市山科区安朱桟敷町23</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">山科・京都駅1駅</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.51</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">794件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,500〜</td>
-                  </tr>
-                  <tr className="bg-slate-50/50">
-                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">6位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">オーベルジュ天橋立</span><br/><span className="text-[11px] text-slate-500">京都府宮津市文珠191-1</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">天橋立・美食</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★3.84</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">767件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,265〜</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">7位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">奥伊根温泉 油屋本館</span><br/><span className="text-[11px] text-slate-500">京都府与謝郡伊根町津母570</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伊根・温泉旅館</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.67</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">664件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥31,460〜</td>
-                  </tr>
-                  <tr className="bg-slate-50/50">
-                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">8位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルエミオン京都</span><br/><span className="text-[11px] text-slate-500">京都府京都市下京区朱雀堂ノ口町20-4</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">梅小路・大浴場</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.68</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">661件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,200〜</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">9位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">客室露天風呂の宿 奥伊根温泉 油屋別館 和亭</span><br/><span className="text-[11px] text-slate-500">京都府与謝郡伊根町津母570</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伊根・客室露天</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.67</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">646件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥46,200〜</td>
-                  </tr>
-                  <tr className="bg-slate-50/50">
-                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">10位</td>
-                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ザ ロイヤルパークホテル 京都梅小路</span><br/><span className="text-[11px] text-slate-500">京都府京都市下京区観喜寺町9-3</span></td>
-                    <td className="border border-slate-200 p-3 text-xs text-slate-600">梅小路・駅直結</td>
-                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.57</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">598件</td>
-                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,000〜</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="text-[11px] text-slate-500">
-              ※上記は2026年12月7日更新時点の京都府所在・評価ありの実データより集計しています。料金は1名あたりの目安であり、宿泊日やプランにより変動します。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* 🎋 京都「嵐山・嵯峨野 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "kyoto" && (
-        <section id="arashiyama-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              ARASHIYAMA AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              嵐山・嵯峨野 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              竹林の小径・渡月橋・天龍寺周辺で完結する観光・湯豆腐・カフェ・豆腐懐石・宿のタイムテーブル型ガイドです。
-            </p>
-          </div>
-
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="嵐山エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 嵐山・嵯峨野ガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#arashiyama-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#arashiyama-yudofu" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 嵐山の湯豆腐と食事</a>
-                <a href="#arashiyama-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 嵐山のカフェ・甘味</a>
-                <a href="#arashiyama-kaiseki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 夕食の豆腐懐石</a>
-                <a href="#arashiyama-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 嵐山周辺の宿</a>
-                <a href="#arashiyama-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
-                <a href="#arashiyama-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="arashiyama-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 嵐山の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>8:30</strong> 竹林の小径（朝は人が少なく歩きやすい）</li>
-                    <li><strong>9:15</strong> 世界遺産・天龍寺</li>
-                    <li><strong>11:00</strong> 湯豆腐の昼食</li>
-                    <li><strong>13:00</strong> 大河内山荘庭園</li>
-                    <li><strong>14:30</strong> 嵯峨野トロッコ列車か桂川沿いの散策</li>
-                    <li><strong>16:00</strong> カフェで抹茶スイーツ</li>
-                    <li><strong>17:30</strong> 渡月橋の夕景</li>
-                    <li><strong>夜</strong> 夕食か <a href="#arashiyama-hotels" className="text-teal-800 underline font-bold">嵐山周辺の宿</a>へ</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">🎋 地元デートパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>10:00</strong> 嵐電・嵐山駅（キモノフォレストと駅の足湯）</li>
-                    <li><strong>11:30</strong> 湯豆腐ランチ</li>
-                    <li><strong>13:30</strong> 竹林の小径と野宮神社</li>
-                    <li><strong>15:00</strong> 古民家カフェでお茶</li>
-                    <li><strong>17:00</strong> 渡月橋を散歩</li>
-                    <li><strong>18:30</strong> 豆腐懐石で夕食</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. 嵐山の湯豆腐と食事 */}
-            <div id="arashiyama-yudofu" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. 嵐山の湯豆腐と食事（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">湯豆腐 嵯峨野</h4>
-                  <p className="text-xs text-stone-600">竹林の中の純日本建築。メニューは湯豆腐定食が中心。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ1,238件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E8%B1%86%E8%85%90+%E5%B5%AF%E5%B3%A8%E9%87%8E+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">湯豆腐 竹村</h4>
-                  <p className="text-xs font-bold text-amber-700">★4.1（口コミ610件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E8%B1%86%E8%85%90+%E7%AB%B9%E6%9D%91+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">嵯峨とうふ 稲 北店</h4>
-                  <p className="text-xs text-stone-600">自家製の嵯峨とうふと湯葉の店。</p>
-                  <p className="text-xs font-bold text-amber-700">★3.9（口コミ813件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%AF%E5%B3%A8%E3%81%A8%E3%81%86%E3%81%B5+%E7%A8%B2+%E5%8C%97%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">嵐山よしむら</h4>
-                  <p className="text-xs text-stone-600">渡月橋と嵐山を店内から望める蕎麦店。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E3%82%88%E3%81%97%E3%82%80%E3%82%89+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 3. 嵐山のカフェ・甘味 */}
-            <div id="arashiyama-cafe" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 嵐山のカフェ・甘味（3軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">よーじやカフェ 嵯峨野嵐山店</h4>
-                  <p className="text-xs text-stone-600">あぶらとり紙で知られる「よーじや」のカフェ。顔のラテアートのカプチーノと抹茶ロールケーキ。野宮神社の近く。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%88%E3%83%BC%E3%81%98%E3%82%84%E3%82%AB%E3%83%95%E3%82%A7+%E5%B5%AF%E5%B3%A8%E9%87%8E%E5%B5%90%E5%B1%B1%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">パンとエスプレッソと嵐山庭園</h4>
-                  <p className="text-xs text-stone-600">茅葺き屋根の古民家を改装したベーカリーカフェ。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%81%A8%E3%82%A8%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%82%BD%E3%81%A8%E5%B5%90%E5%B1%B1%E5%BA%AD%E5%9C%92+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">京豆庵 京都嵯峨嵐山店</h4>
-                  <p className="text-xs text-stone-600">逆さにしても落ちないお豆腐ソフトクリームで知られる。嵐山店限定の黒ごまきな粉豆腐ソフト。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E8%B1%86%E5%BA%B5+%E4%BA%AC%E9%83%BD%E5%B5%AF%E5%B3%A8%E5%B5%90%E5%B1%B1%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 4. 夕食の豆腐懐石 */}
-            <div id="arashiyama-kaiseki" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 夕食の豆腐懐石（1軒）
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                嵐山の夜は静かで、飲食店も早く閉まる所が多いため、夕食は事前に候補を決めておくと安心です。
-              </p>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">松籟庵</h4>
-                <p className="text-xs text-stone-600">渡月橋の上流、近衛文麿の別邸と伝わる建物でいただく豆腐懐石。昼の豆腐懐石コースは4,104円〜（要予約の枠がある）。</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E7%B1%9F%E5%BA%B5+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 5. 嵐山周辺の宿 */}
-            <div id="arashiyama-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 嵐山周辺の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8838%2F8838.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      京都 嵐山温泉 渡月亭 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.15（口コミ256件）／ ¥23,400〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F130702%2F130702.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      京都 嵐山温泉 花伝抄（共立リゾート） ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.45（口コミ1,999件）／ ¥25,900〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F158466%2F158466.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      翠嵐ラグジュアリーコレクションホテル京都 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.71（口コミ31件）／ ¥60,088〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F168472%2F168472.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      ホーム・ステイ・椛 嵐山 京都 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ18件）／ ¥7,442〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 6. 周辺スポット一覧 */}
-            <div id="arashiyama-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">渡月橋</p>
-                  <p className="text-stone-600">桂川に架かる嵐山の象徴的な木造欄干の橋。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B8%A1%E6%9C%88%E6%A9%8B+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">竹林の小径</p>
-                  <p className="text-stone-600">天龍寺北側から大河内山荘へ続く人気の散策路。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E6%9E%97%E3%81%AE%E5%B0%8F%E5%BE%84+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">天龍寺</p>
-                  <p className="text-stone-600">曹源池庭園で知られる世界遺産の禅寺。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E9%BE%8D%E5%AF%BA+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">野宮神社</p>
-                  <p className="text-stone-600">竹林の中に鎮座する縁結び・学業成就の神社。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">嵐電嵐山駅</p>
-                  <p className="text-stone-600">キモノフォレストや駅の足湯がある観光拠点駅。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E9%9B%BB%E5%B5%90%E5%B1%B1%E9%A7%85+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">大河内山荘庭園</p>
-                  <p className="text-stone-600">京都盆地や嵐山を望む回遊式庭園。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B2%B3%E5%86%85%E5%B1%B1%E8%8D%98%E5%BA%AD%E5%9C%92+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">常寂光寺</p>
-                  <p className="text-stone-600">小倉山の中腹に佇む静かな古刹。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B8%B8%E5%AF%82%E5%85%89%E5%AF%BA+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">嵯峨野トロッコ列車（トロッコ嵯峨駅）</p>
-                  <p className="text-stone-600">保津川沿いの渓谷美を走る観光列車の発着駅。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AD%E3%83%83%E3%82%B3%E5%B5%AF%E5%B3%A8%E9%A7%85+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">保津川下り</p>
-                  <p className="text-stone-600">亀岡から嵐山・渡月橋付近まで下る伝統の舟下り。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BF%9D%E6%B4%A5%E5%B7%9D%E4%B8%8B%E3%82%8A+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 7. 移動の選択肢ブロック */}
-            <div id="arashiyama-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                7. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                京都駅からは<strong>JR嵯峨野線で嵯峨嵐山駅</strong>、四条・河原町方面からは<strong>嵐電</strong>が便利です。嵐山は道が狭く駐車場も少ないため、車より<strong>電車が正解</strong>で、レンタカーは不要です。なお、竹林の小径と渡月橋は午前中が空いていて歩きやすいので早めの出発がおすすめです。
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* 🦀 兵庫「城崎温泉 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "hyogo" && (
-        <section id="kinosaki-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              KINOSAKI ONSEN AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              城崎温泉 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              外湯めぐりと冬の松葉ガニで楽しむ、城崎温泉完結のタイムテーブル型エリアガイドです。
-            </p>
-          </div>
-
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="城崎温泉エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 城崎温泉ガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#kinosaki-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#kinosaki-kani" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 城崎のカニ料理</a>
-                <a href="#kinosaki-sotoyu" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 外湯めぐりの歩き方</a>
-                <a href="#kinosaki-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. カフェ・甘味</a>
-                <a href="#kinosaki-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 城崎温泉の宿</a>
-                <a href="#kinosaki-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
-                <a href="#kinosaki-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="kinosaki-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 城崎温泉の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>14:00</strong> 城崎温泉駅に到着、<a href="#kinosaki-hotels" className="text-teal-800 underline font-bold">城崎温泉の宿</a>にチェックイン</li>
-                    <li><strong>15:00</strong> 浴衣に着替えて外湯めぐり1湯目</li>
-                    <li><strong>16:30</strong> カフェでひと息</li>
-                    <li><strong>18:00</strong> 宿でカニ尽くしの夕食</li>
-                    <li><strong>20:30</strong> 夜の外湯と大谿川の柳並木を散歩</li>
-                    <li><strong>翌朝</strong> 朝風呂と温泉街の散策</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">🦀 日帰りパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>11:00</strong> 城崎温泉駅に到着</li>
-                    <li><strong>11:30</strong> 海鮮の店でカニの昼食</li>
-                    <li><strong>13:00</strong> 外湯を2湯めぐる</li>
-                    <li><strong>15:00</strong> 足湯カフェでジェラート</li>
-                    <li><strong>16:00</strong> 玄武洞へ足を延ばす</li>
-                    <li><strong>17:30</strong> 駅から帰路</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. 城崎のカニ料理 */}
-            <div id="kinosaki-kani" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. 城崎のカニ料理（5軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">さんぽう西村屋 本店</h4>
-                  <p className="text-xs text-stone-600">老舗旅館・西村屋の食事処。ランチ限定の特撰活松葉蟹コース「初花」38,500円。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%82%93%E3%81%BD%E3%81%86%E8%A5%BF%E6%9D%91%E5%B1%8B+%E6%9C%AC%E5%BA%97+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">湯楽（Yuraku Kinosaki Spa＆Gardens）</h4>
-                  <p className="text-xs text-stone-600">カニ尽くしコース28,980円。日帰りでも内湯入浴つきで利用できる。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%A5%BD+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">かど家</h4>
-                  <p className="text-xs text-stone-600">カニ鍋5,500円〜、冷凍カニのフルコース15,000円と予算に合わせやすい。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A9%E5%AE%B6+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">てら川</h4>
-                  <p className="text-xs text-stone-600">津居山港産タグ付き松葉ガニ専門。鮮魚店「鮮魚てらかわ」直営で、駅から徒歩2分。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A6%E3%82%89%E5%B7%9D+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">おけしょう鮮魚の海中苑</h4>
-                  <p className="text-xs text-stone-600">1階の鮮魚店で選んだ魚介を2階の食事処で調理してもらえる。かに刺しとかに・えび丼。駅から徒歩3分。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%91%E3%81%97%E3%82%87%E3%81%86%E9%AE%AE%E9%AD%9A%E3%81%AE%E6%B5%B7%E4%B8%AD%E8%8B%91+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 3. 外湯めぐりの歩き方 */}
-            <div id="kinosaki-sotoyu" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 外湯めぐりの歩き方
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                城崎温泉では、7つの外湯（一の湯・里湯・地蔵湯・柳湯・鴻の湯・まんだら湯・御所の湯）を浴衣と下駄でめぐるのが昔からの流儀です。外湯ごとに造りや湯船の趣が異なり、それぞれ異なる個性を楽しめます。温泉街に宿泊すると外湯めぐりのパス（ゆめぱ）等を利用しやすく、夜や早朝も含めてゆったりと湯巡りしやすくなります。
-              </p>
-            </div>
-
-            {/* 4. 外湯めぐりの合間のカフェ・甘味 */}
-            <div id="kinosaki-cafe" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 外湯めぐりの合間のカフェ・甘味（2軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">短編喫茶Un</h4>
-                  <p className="text-xs text-stone-600">駅から徒歩2分のブックカフェ。約3,000冊の短編小説が並び、生バターどら焼きが名物。</p>
-                  <div className="flex flex-wrap gap-3 text-xs">
-                    <a href="https://www.google.com/maps/search/?api=1&query=%E7%9F%AD%E7%B7%A8%E5%96%AB%E8%8C%B6Un+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                    <a href="https://www.kinosaki-un.com/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
-                  </div>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">城崎ジェラートカフェChaya</h4>
-                  <p className="text-xs text-stone-600">元湯のそばで足湯につかりながら、手作りの城崎ジェラートと「ぷるぷる温泉たまご」が楽しめる。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88%E3%82%AB%E3%83%95%E3%82%A7Chaya+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 5. 城崎温泉の宿 */}
-            <div id="kinosaki-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 城崎温泉の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18819%2F18819.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      城崎温泉 旅館 お宿 白山 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.26（口コミ2,734件）／ ¥15,400〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8766%2F8766.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      城崎温泉 つちや旅館 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.61（口コミ255件）／ ¥17,600〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8509%2F8509.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      城崎温泉 小林屋 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.92（口コミ145件）／ ¥52,800〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F41857%2F41857.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      城崎温泉 みつわ旅館 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.82（口コミ215件）／ ¥10,200〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 6. 周辺スポット一覧 */}
-            <div id="kinosaki-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">城崎温泉駅</p>
-                  <p className="text-stone-600">特急列車が発着する温泉街の玄関口。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E9%A7%85+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">大谿川・柳並木</p>
-                  <p className="text-stone-600">太鼓橋と柳並木が続く城崎温泉の代表的な景観。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%B0%BF%E5%B7%9D+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">温泉寺・城崎温泉ロープウェイ</p>
-                  <p className="text-stone-600">大師山山頂から温泉街と日本海を望む名所。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">木屋町小路</p>
-                  <p className="text-stone-600">風情ある木造の軒先に土産店や甘味処が並ぶ小路。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E5%B1%8B%E7%94%BA%E5%B0%8F%E8%B7%AF+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">玄武洞</p>
-                  <p className="text-stone-600">柱状節理の絶壁が見られる山陰海岸ジオパークの名所。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%8E%84%E6%AD%A6%E6%B4%9E+%E8%B1%8A%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">城崎マリンワールド</p>
-                  <p className="text-stone-600">日本海に面した体験型の水族館。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89+%E8%B1%8A%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 7. 移動の選択肢ブロック */}
-            <div id="kinosaki-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                7. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                大阪・神戸からは<strong>特急列車が基本</strong>で、温泉街の中は浴衣で歩ける距離に全てまとまっています。なお、玄武洞・城崎マリンワールド・竹野浜など周辺へ足を延ばす場合は車があると動きやすいです。
-              </p>
-              <p className="text-xs">
-                <a
-                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
-                  target="_blank"
-                  rel="sponsored noopener noreferrer"
-                  className="text-amber-800 underline font-bold"
-                >
-                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
-                </a>
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月8日。カニの価格は城崎温泉観光協会の公開情報に基づきます。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* ♨️ 神奈川「箱根湯本 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "kanagawa" && (
-        <section id="hakone-yumoto-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              HAKONE YUMOTO AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              箱根湯本 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              箱根湯本駅を起点に、温泉街の食べ歩き・自然薯そば・登山鉄道での周遊・宿までをまとめたタイムテーブル型エリアガイドです。
-            </p>
-          </div>
-
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="箱根湯本エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 箱根湯本ガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#hakone-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#hakone-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 箱根湯本の食べ歩き</a>
-                <a href="#hakone-lunch" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 箱根湯本の昼食</a>
-                <a href="#hakone-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 甘味喫茶</a>
-                <a href="#hakone-night" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 夜と夕食について</a>
-                <a href="#hakone-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 箱根湯本周辺の宿</a>
-                <a href="#hakone-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
-                <a href="#hakone-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="hakone-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 箱根湯本の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>11:00</strong> 箱根湯本駅に到着、温泉街の商店街で食べ歩き</li>
-                    <li><strong>12:30</strong> 自然薯そばの昼食</li>
-                    <li><strong>14:00</strong> 箱根登山鉄道で強羅・大涌谷方面へ</li>
-                    <li><strong>17:00</strong> <a href="#hakone-hotels" className="text-teal-800 underline font-bold">箱根湯本周辺の宿</a>にチェックインして温泉</li>
-                    <li><strong>夜</strong> 夕食は宿でゆっくり</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">🚃 日帰りデートパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>10:30</strong> 箱根湯本駅</li>
-                    <li><strong>11:00</strong> 商店街で温泉まんじゅうの食べ比べ</li>
-                    <li><strong>12:30</strong> そばの昼食</li>
-                    <li><strong>13:30</strong> 登山鉄道で宮ノ下・強羅を散策</li>
-                    <li><strong>15:00</strong> 甘味喫茶で休憩</li>
-                    <li><strong>16:30</strong> 芦ノ湖で遊覧船</li>
-                    <li><strong>18:00</strong> 湯本で日帰り温泉に入ってから帰路</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. 箱根湯本の食べ歩き */}
-            <div id="hakone-tabearuki" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. 箱根湯本の食べ歩き（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">まんじゅう屋・菜の花</h4>
-                  <p className="text-xs text-stone-600">波照間産黒糖の皮で包んだ「箱根のお月さま。」が看板。蒸したてを1個120円から。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ171件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%E5%B1%8B%E3%83%BB%E8%8F%9C%E3%81%AE%E8%8A%B1+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">湯もち本舗 ちもと</h4>
-                  <p className="text-xs text-stone-600">求肥で包んだ「湯もち」で知られる和菓子の老舗。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ977件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E3%82%82%E3%81%A1%E6%9C%AC%E8%88%97+%E3%81%A1%E3%82%82%E3%81%A8+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">丸嶋本店</h4>
-                  <p className="text-xs text-stone-600">創業120年、変わらない味の「元祖箱根温泉饅頭」。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.0（口コミ125件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E5%B6%8B%E6%9C%AC%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">菊川商店</h4>
-                  <p className="text-xs text-stone-600">店頭の機械で焼き上げるカステラ焼の箱根まんじゅう。駅から徒歩2分。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8F%8A%E5%B7%9D%E5%95%86%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 3. 箱根湯本の昼食 */}
-            <div id="hakone-lunch" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 箱根湯本の昼食（1軒）
-              </h3>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">はつ花そば 本店</h4>
-                <p className="text-xs text-stone-600">昭和9年創業。水を使わず卵と自然薯で打つ自然薯そばが名物。</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%AF%E3%81%A4%E8%8A%B1%E3%81%9D%E3%81%B0+%E6%9C%AC%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 4. 甘味喫茶 */}
-            <div id="hakone-cafe" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 甘味喫茶（1軒）
-              </h3>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">甘味喫茶 萩</h4>
-                <p className="text-xs text-stone-600">湯本の甘味処。</p>
-                <p className="text-xs font-bold text-amber-700">★4.5（口コミ37件）</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E7%94%98%E5%91%B3%E5%96%AB%E8%8C%B6+%E8%90%A9+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 5. 夜と夕食について */}
-            <div id="hakone-night" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 夜と夕食について
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                箱根湯本の夜は静かで、夕食は宿の会席料理を楽しむのが基本です。日帰りの場合は、夕方までに湯本の日帰り温泉に入ってから帰路につく流れがおすすめです。
-              </p>
-            </div>
-
-            {/* 6. 箱根湯本周辺の宿 */}
-            <div id="hakone-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 箱根湯本周辺の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F84721%2F84721.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      箱根湯本温泉 天成園 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.28（口コミ4,926件）／ ¥10,769〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F70712%2F70712.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      箱根湯本温泉 ホテル仙景 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.5（口コミ408件）／ ¥14,450〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F187989%2F187989.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      箱根湯本 温泉旅館「大和館」 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.76（口コミ26件）／ ¥9,800〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F19985%2F19985.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      箱根湯本温泉 箱根 花紋 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.73（口コミ852件）／ ¥31,900〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 7. 周辺スポット一覧 */}
-            <div id="hakone-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                7. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">箱根湯本駅</p>
-                  <p className="text-stone-600">ロマンスカーと登山鉄道が接続する箱根の玄関口。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E6%B9%AF%E6%9C%AC%E9%A7%85+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">あじさい橋・早川</p>
-                  <p className="text-stone-600">湯本駅前から温泉街へ渡るシンボル的な橋と清流。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%98%E3%81%95%E3%81%84%E6%A9%8B+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">箱根登山鉄道</p>
-                  <p className="text-stone-600">急勾配をスイッチバックで登る山岳鉄道。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E7%99%BB%E5%B1%B1%E9%89%84%E9%81%93+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">強羅公園</p>
-                  <p className="text-stone-600">日本初のフランス式整型庭園。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%BC%B7%E7%BE%85%E5%85%AC%E5%9C%92+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">大涌谷</p>
-                  <p className="text-stone-600">噴煙が立ち上る箱根火山の景勝地。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B6%8C%E8%B0%B7+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">芦ノ湖・箱根海賊船</p>
-                  <p className="text-stone-600">桃源台と元箱根・箱根町を結ぶ遊覧船。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8A%A6%E3%83%8E%E6%B9%96+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">箱根神社</p>
-                  <p className="text-stone-600">芦ノ湖畔に平和の鳥居が立つ古社。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E7%A5%9E%E7%A4%BE+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">彫刻の森美術館</p>
-                  <p className="text-stone-600">自然の中で彫刻作品を鑑賞できる野外美術館。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%BD%AB%E5%88%BB%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 8. 移動の選択肢ブロック */}
-            <div id="hakone-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                8. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                新宿からは<strong>小田急ロマンスカーで箱根湯本まで乗り換えなし</strong>でアクセスできます。箱根の中は登山鉄道・ケーブルカー・ロープウェイ・バスの周遊が基本です。週末の湯本周辺は道路渋滞が激しいため、車より<strong>電車が正解</strong>で、レンタカーは不要です。
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* 🍜 福岡「博多・中洲 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "fukuoka" && (
-        <section id="hakata-nakasu-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              HAKATA &amp; NAKASU AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              博多・中洲 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              博多ラーメン・もつ鍋・中洲の屋台まで、夜が主役の街・博多と中洲を楽しむタイムテーブル型エリアガイドです。
-            </p>
-          </div>
-
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="博多・中洲エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 博多・中洲ガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#hakata-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#hakata-ramen" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 博多ラーメン総本店</a>
-                <a href="#hakata-motsunabe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. もつ鍋</a>
-                <a href="#hakata-yatai" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 中洲の屋台</a>
-                <a href="#hakata-mentaiko" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 明太子とお土産</a>
-                <a href="#hakata-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 博多・中洲周辺の宿</a>
-                <a href="#hakata-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
-                <a href="#hakata-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="hakata-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 博多・中洲の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">🚶 宿泊・観光パターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>12:00</strong> 博多駅に到着、櫛田神社へ</li>
-                    <li><strong>13:00</strong> 博多ラーメンの昼食</li>
-                    <li><strong>15:00</strong> 天神・大名で買い物</li>
-                    <li><strong>18:30</strong> もつ鍋の夕食</li>
-                    <li><strong>20:30</strong> 中洲の屋台で〆の一杯</li>
-                    <li><strong>夜</strong> <a href="#hakata-hotels" className="text-teal-800 underline font-bold">博多・中洲周辺の宿</a>へ</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">🏮 地元デートパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>16:00</strong> 天神で合流、カフェと買い物</li>
-                    <li><strong>18:00</strong> 大名でラーメンか早めの夕食</li>
-                    <li><strong>19:30</strong> 那珂川沿いを散歩</li>
-                    <li><strong>20:00</strong> 中洲の屋台で一杯</li>
-                    <li><strong>21:30</strong> 解散</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. 博多ラーメンの総本店めぐり */}
-            <div id="hakata-ramen" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. 博多ラーメンの総本店めぐり（3軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">一蘭 本社総本店</h4>
-                  <p className="text-xs text-stone-600">中洲5-3-2。「天然とんこつラーメン」専門店の総本山で、味集中カウンターで知られる。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD+%E6%9C%AC%E7%A4%BE%E7%B7%8F%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-3-2" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">一風堂 大名本店</h4>
-                  <p className="text-xs text-stone-600">大名1-13-14。1985年に大名で生まれた一風堂の本店。「白丸元味」「赤丸新味」が看板。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E9%A2%A8%E5%A0%82+%E5%A4%A7%E5%90%8D%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1-13-14" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">博多らーめん ShinShin 天神本店</h4>
-                  <p className="text-xs text-stone-600">天神3-2-19。屋台出身の店主が作る、あっさり系の博多ラーメンで地元の支持が厚い。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93+ShinShin+%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E3-2-19" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 3. もつ鍋 */}
-            <div id="hakata-motsunabe" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. もつ鍋（2軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">博多もつ鍋 もつ雄</h4>
-                  <p className="text-xs text-stone-600">中洲の人気店。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ566件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%82%E3%81%A4%E9%8D%8B+%E3%82%82%E3%81%A4%E9%9B%84+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B2" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">博多もつ鍋 おおやま</h4>
-                  <p className="text-xs text-stone-600">福岡発のもつ鍋専門店。味噌味が看板。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%82%E3%81%A4%E9%8D%8B+%E3%81%8A%E3%81%8A%E3%82%84%E3%81%BE+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 4. 中洲の屋台 */}
-            <div id="hakata-yatai" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 中洲の屋台（3軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">博多屋台 中洲 十番</h4>
-                  <p className="text-xs text-stone-600">清流公園そばの屋台。</p>
-                  <p className="text-xs font-bold text-amber-700">★3.6（口コミ287件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%B1%8B%E5%8F%B0+%E4%B8%AD%E6%B4%B2+%E5%8D%81%E7%95%AA+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">小島商店</h4>
-                  <p className="text-xs text-stone-600">キャナルシティ博多の近く。明太オムレツ700円が人気。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%B3%B6%E5%95%86%E5%BA%97+%E5%B1%8B%E5%8F%B0+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">とん吉</h4>
-                  <p className="text-xs text-stone-600">中洲中島町の屋台。昭和50年創業で、母娘で切り盛りするアットホームな店。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E5%90%89+%E4%B8%AD%E6%B4%B2%E4%B8%AD%E5%B3%B6%E7%94%BA+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
-                ※屋台の歩き方：現金を用意しておき、席数が限られるため長居しすぎないのがマナーです。また、雨天や悪天候の日は休みになることがあります。
-              </p>
-            </div>
-
-            {/* 5. 明太子とお土産 */}
-            <div id="hakata-mentaiko" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 明太子とお土産（1軒）
-              </h3>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">味の明太子 ふくや 中洲本店</h4>
-                <p className="text-xs text-stone-600">昭和24年に日本で初めて明太子を製造販売したとされる老舗。本店では試食もできる。</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E3%81%AE%E6%98%8E%E5%A4%AA%E5%AD%90+%E3%81%B5%E3%81%8F%E3%82%84+%E4%B8%AD%E6%B4%B2%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 6. 博多・中洲周辺の宿 */}
-            <div id="hakata-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 博多・中洲周辺の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1017%2F1017.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      ホテルニューオータニ博多 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.42（口コミ3,765件）／ ¥10,000〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F65439%2F65439.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      博多天然温泉「旅人の湯」ホテルルートイン博多駅前 －博多口－ ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★3.97（口コミ3,340件）／ ¥9,950〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F163065%2F163065.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      スーパーホテルＰｒｅｍｉｅｒ博多駅・筑紫口天然温泉 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.29（口コミ2,383件）／ ¥6,700〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F172310%2F172310.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      都ホテル博多 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.62（口コミ1,234件）／ ¥18,400〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 7. 周辺スポット一覧 */}
-            <div id="hakata-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                7. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">博多駅</p>
-                  <p className="text-stone-600">新幹線・空港地下鉄が集まる九州最大のターミナル。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%A7%85+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">櫛田神社</p>
-                  <p className="text-stone-600">博多の総鎮守。飾り山笠が一年中展示されている。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">キャナルシティ博多</p>
-                  <p className="text-stone-600">運河が流れる大型複合商業施設・ラーメンスタジアム。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">天神・大名</p>
-                  <p className="text-stone-600">百貨店やセレクトショップ・カフェが集まる繁華街。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E+%E5%A4%A7%E5%90%8D+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">中洲・那珂川</p>
-                  <p className="text-stone-600">屋台とネオンが川面に映える福岡の夜の名所。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2+%E9%82%A3%E7%8F%82%E5%B7%9D+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">大濠公園</p>
-                  <p className="text-stone-600">大きな池を囲む都心のオアシス・散歩スポット。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">福岡タワー</p>
-                  <p className="text-stone-600">博多湾を一望できる海浜タワー。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">太宰府天満宮</p>
-                  <p className="text-stone-600">学問の神様として知られる全国天満宮の総本宮。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE+%E7%A6%8F%E5%B2%A1%E7%9C%8C" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 8. 移動の選択肢ブロック */}
-            <div id="hakata-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                8. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                福岡空港から博多駅は<strong>地下鉄で約5分、天神まで約11分</strong>とアクセス抜群で、博多・天神・中洲の移動は地下鉄と徒歩で完結します。太宰府へは西鉄電車が便利です。市内の移動に車は不要で、レンタカーは使いません。
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください（屋台は天候により休業する場合があります）。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* ♨️ 静岡「熱海 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "shizuoka" && (
-        <section id="atami-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              ATAMI AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              熱海 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              東京から新幹線で約40分。駅前商店街の食べ歩き・海鮮丼・サンビーチ・温泉宿までをまとめたタイムテーブル型エリアガイドです。
-            </p>
-          </div>
-
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="熱海エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 熱海ガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#atami-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#atami-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 駅前商店街の食べ歩き</a>
-                <a href="#atami-kaisendon" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 海鮮丼・海鮮料理</a>
-                <a href="#atami-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 熱海の宿</a>
-                <a href="#atami-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 周辺スポット一覧</a>
-                <a href="#atami-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="atami-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 熱海の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>11:30</strong> 熱海駅に到着</li>
-                    <li><strong>12:00</strong> 駅前商店街で食べ歩きと海鮮丼の昼食</li>
-                    <li><strong>14:00</strong> サンビーチを散歩</li>
-                    <li><strong>15:30</strong> <a href="#atami-hotels" className="text-teal-800 underline font-bold">熱海の宿</a>にチェックインして温泉</li>
-                    <li><strong>夜</strong> 夕食は宿で金目鯛を</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">🌊 日帰りデートパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>10:30</strong> 熱海駅</li>
-                    <li><strong>11:00</strong> 商店街で温泉まんじゅうとプリンの食べ歩き</li>
-                    <li><strong>12:30</strong> 海鮮丼の昼食</li>
-                    <li><strong>14:00</strong> MOA美術館</li>
-                    <li><strong>16:00</strong> 来宮神社で大楠を参拝</li>
-                    <li><strong>17:30</strong> 日帰り温泉に入って帰路</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. 駅前商店街の食べ歩き */}
-            <div id="atami-tabearuki" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. 駅前商店街の食べ歩き（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">亀山社中</h4>
-                  <p className="text-xs text-stone-600">串に刺さったミニサイズの温泉まんじゅうが食べ歩きの定番。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ38件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%80%E5%B1%B1%E7%A4%BE%E4%B8%AD+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">磯揚げまる天 熱海店</h4>
-                  <p className="text-xs text-stone-600">たこ棒400円。揚げたての磯揚げが串で楽しめる。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%A3%AF%E6%8F%9A%E3%81%92%E3%81%BE%E3%82%8B%E5%A4%A9+%E7%86%B1%E6%B5%B7%E5%BA%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">熱海プリン</h4>
-                  <p className="text-xs text-stone-600">レトロな瓶に入ったなめらかプリン。熱海の新しい名物スイーツ。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E3%83%97%E3%83%AA%E3%83%B3+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">魚とや</h4>
-                  <p className="text-xs text-stone-600">自家製干物の店。買った干物をプラス100円でその場で焼いてもらえる。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%A8%E3%82%84+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 3. 海鮮丼・海鮮料理 */}
-            <div id="atami-kaisendon" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 海鮮丼・海鮮料理（2軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">海鮮丼専門 五鉄 熱海店</h4>
-                  <p className="text-xs text-stone-600">熱海銀座の海鮮丼専門店。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ310件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E4%B8%BC%E5%B0%82%E9%96%80+%E4%BA%94%E9%89%84+%E7%86%B1%E6%B5%B7%E5%BA%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">どろめ</h4>
-                  <p className="text-xs text-stone-600">駅前の海鮮料理店。地魚の料理が中心。</p>
-                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ312件）</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%8D%E3%82%81+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 4. 熱海の宿 */}
-            <div id="atami-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 熱海の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1656%2F1656.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      熱海温泉 熱海後楽園ホテル ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ3,312件）／ ¥12,320〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7666%2F7666.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      熱海温泉 秀花園湯の花膳 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.59（口コミ1,494件）／ ¥8,000〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16668%2F16668.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      熱海温泉 古屋旅館 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.84（口コミ577件）／ ¥39,930〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7616%2F7616.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      熱海温泉 味と湯の宿 ニューとみよし ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.58（口コミ2,338件）／ ¥30,800〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 5. 周辺スポット一覧 */}
-            <div id="atami-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">熱海駅・平和通り商店街</p>
-                  <p className="text-stone-600">駅前に広がる屋根付きの食べ歩き・土産商店街。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E5%92%8C%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">熱海サンビーチ</p>
-                  <p className="text-stone-600">ヤシ並木が続く開放的な海辺の散策スポット。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E3%82%B5%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">MOA美術館</p>
-                  <p className="text-stone-600">相模灘を一望できる高台に建つ美術館。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=MOA%E7%BE%8E%E8%A1%93%E9%A4%A8+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">来宮神社</p>
-                  <p className="text-stone-600">樹齢2,000年超の大楠で知られるパワースポット。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">起雲閣</p>
-                  <p className="text-stone-600">大正・昭和の文豪にも愛された歴史的建造物と庭園。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%B5%B7%E9%9B%B2%E9%96%A3+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">熱海城</p>
-                  <p className="text-stone-600">錦ヶ浦の山頂から熱海市街と海を見渡す展望スポット。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E5%9F%8E+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">熱海梅園</p>
-                  <p className="text-stone-600">早咲きの梅や秋の紅葉で知られる自然公園。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E6%A2%85%E5%9C%92+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 6. 移動の選択肢ブロック */}
-            <div id="atami-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                6. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                東京からは<strong>東海道新幹線で熱海まで約40分</strong>で到着し、駅から商店街と海までは徒歩圏内です。熱海は坂の町なので、歩くルートは「上って下る」より<strong>「バスで上がって歩いて下る」</strong>組み立てが楽です。市内の移動に車は不要で、レンタカーは使いません。
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* ⛩️ 広島「宮島 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "hiroshima" && (
-        <section id="miyajima-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              MIYAJIMA AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              宮島 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              世界遺産・厳島神社と大鳥居、あなごめし・焼き牡蠣・揚げもみじ、宮島島内＆宮島口の宿までをまとめたタイムテーブル型エリアガイドです。
-            </p>
-          </div>
-
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="宮島エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 宮島ガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#miyajima-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#miyajima-anago" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. あなごめし</a>
-                <a href="#miyajima-kaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 牡蠣</a>
-                <a href="#miyajima-momiji" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. もみじ饅頭・食べ歩き</a>
-                <a href="#miyajima-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 宮島の宿</a>
-                <a href="#miyajima-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
-                <a href="#miyajima-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="miyajima-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 宮島の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">⛩️ 島に泊まるパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>14:00</strong> フェリーで宮島へ、<a href="#miyajima-hotels" className="text-teal-800 underline font-bold">宮島の宿</a>に荷物を預ける</li>
-                    <li><strong>15:00</strong> 表参道商店街で焼き牡蠣ともみじ饅頭</li>
-                    <li><strong>16:00</strong> 厳島神社を参拝</li>
-                    <li><strong>夕方</strong> 日帰り客が引けた境内で大鳥居をゆっくり</li>
-                    <li><strong>夜</strong> 夕食は宿で、食後は夜の静かな宮島を散歩</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">⛴️ 日帰りデートパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>10:30</strong> 宮島口で「あなごめし うえの」の早めの昼食</li>
-                    <li><strong>11:30</strong> フェリーで宮島へ</li>
-                    <li><strong>12:00</strong> 厳島神社と大鳥居（干潮なら鳥居の近くまで歩ける）</li>
-                    <li><strong>13:30</strong> 商店街で食べ歩き</li>
-                    <li><strong>15:00</strong> ロープウェイで弥山へ</li>
-                    <li><strong>17:00</strong> フェリーで宮島口へ戻る</li>
-                  </ul>
-                </div>
-              </div>
-              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
-                ※大鳥居の景観は潮の満ち引きで大きく変わるため、干潮・満潮の時刻によって散策の組み立てが変わります。
-              </p>
-            </div>
-
-            {/* 2. あなごめし */}
-            <div id="miyajima-anago" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. あなごめし（1軒）
-              </h3>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">あなごめし うえの</h4>
-                <p className="text-xs text-stone-600">宮島口の老舗。明治34年創業とされ、穴子の骨で取った出汁で炊くご飯と蒲焼きが看板。宮島に渡る前後の昼食の定番。</p>
-                <p className="text-xs font-bold text-amber-700">★4.3（口コミ509件）</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%AA%E3%81%94%E3%82%81%E3%81%97+%E3%81%86%E3%81%88%E3%81%AE+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E5%8F%A3" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 3. 牡蠣 */}
-            <div id="miyajima-kaki" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 牡蠣（2軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">牡蠣屋</h4>
-                  <p className="text-xs text-stone-600">宮島の牡蠣専門店。焼き牡蠣から牡蠣フライまで牡蠣づくしの定食が名物。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%89%A1%E8%A0%A3%E5%B1%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">焼がきのはやし</h4>
-                  <p className="text-xs text-stone-600">表参道商店街の牡蠣料理の老舗。目の前で焼き上げる焼がきが看板。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8C%E3%81%8D%E3%81%AE%E3%81%AF%E3%82%84%E3%81%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 4. もみじ饅頭と食べ歩き */}
-            <div id="miyajima-momiji" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. もみじ饅頭と食べ歩き（2軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">紅葉堂本店</h4>
-                  <p className="text-xs text-stone-600">サクサクの「揚げもみじ」で知られる店。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%91%89%E5%A0%82%E6%9C%AC%E5%BA%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">やまだ屋</h4>
-                  <p className="text-xs text-stone-600">もみじ饅頭の老舗。手焼き体験ができる店舗もある。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%BE%E3%81%A0%E5%B1%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
-                ※島内のマナー：島の鹿には食べ物を与えないでください。また、食べ歩きのゴミは各自で持ち帰るようご協力ください。
-              </p>
-            </div>
-
-            {/* 5. 宮島の宿 */}
-            <div id="miyajima-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 宮島の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F6271%2F6271.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      宮島潮湯温泉 錦水館 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.7（口コミ1,066件）／ ¥29,700〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7754%2F7754.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      安芸グランドホテル ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★3.97（口コミ2,131件）／ ¥11,000〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F6030%2F6030.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      宮浜温泉 旅館 かんざき ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.54（口コミ285件）／ ¥8,250〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18848%2F18848.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      宮島グランドホテル 有もと ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.59（口コミ1,315件）／ ¥14,200〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 6. 周辺スポット一覧 */}
-            <div id="miyajima-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">厳島神社・大鳥居</p>
-                  <p className="text-stone-600">海上に建つ社殿と大鳥居で知られる世界遺産。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">宮島表参道商店街</p>
-                  <p className="text-stone-600">焼き牡蠣やもみじ饅頭、土産店が並ぶメイン通り。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E8%A1%A8%E5%8F%82%E9%81%93%E5%95%86%E5%BA%97%E8%A1%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">弥山・宮島ロープウェイ</p>
-                  <p className="text-stone-600">瀬戸内海の多島美を一望できる宮島の最高峰。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">五重塔・千畳閣</p>
-                  <p className="text-stone-600">厳島神社を見下ろす高台に建つ歴史的建造物。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E7%95%B3%E9%96%A3+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">大聖院</p>
-                  <p className="text-stone-600">宮島最古の寺院。弥山登山の起点にも近い。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E9%99%A2+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">宮島水族館</p>
-                  <p className="text-stone-600">瀬戸内海の生き物を展示する体験型水族館。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E6%B0%B4%E6%97%8F%E9%A4%A8+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">宮島桟橋・宮島口</p>
-                  <p className="text-stone-600">JR・広電とフェリーが接続する宮島観光の玄関口。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E6%A1%9F%E6%A9%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 7. 移動の選択肢ブロック */}
-            <div id="miyajima-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                7. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                広島駅からは<strong>JR山陽本線で宮島口まで約30分、そこからフェリーで約10分</strong>で到着します（路面電車・広電でもアクセス可能）。島内は徒歩が基本で、車は宮島口に置いて渡るのが正解のため、島内でのレンタカーは不要です。
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。また、潮の満ち引きで大鳥居の見え方が変わるため、干潮・満潮の時刻は事前にご確認ください。
-            </p>
-          </div>
-        </section>
-      )}
-
-      {/* 🏯 愛知「名古屋 徹底観光ガイド」新設セクション */}
-      {prefInfo.slug === "aichi" && (
-        <section id="nagoya-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
-          <div className="space-y-2 border-b border-slate-100 pb-4">
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
-              NAGOYA AREA GUIDE
-            </span>
-            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
-              名古屋 徹底観光ガイド
-            </h2>
-            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              名古屋城・熱田神宮・大須商店街の観光から、ひつまぶし・味噌カツ・手羽先・モーニングの名古屋めし、名古屋駅＆栄の宿までをまとめたタイムテーブル型エリアガイドです。
-            </p>
-          </div>
-
-          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
-            {/* セクション内目次 */}
-            <nav aria-label="名古屋エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <p className="text-xs font-black text-emerald-950">📌 名古屋ガイド目次（ページ内ジャンプ）</p>
-              <div className="flex flex-wrap gap-2 text-xs">
-                <a href="#nagoya-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
-                <a href="#nagoya-hitsumabushi" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. ひつまぶし</a>
-                <a href="#nagoya-miso" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 味噌カツ・味噌煮込み</a>
-                <a href="#nagoya-tebasaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 手羽先・夜の名古屋めし</a>
-                <a href="#nagoya-morning" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. モーニング</a>
-                <a href="#nagoya-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 名古屋の宿</a>
-                <a href="#nagoya-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
-                <a href="#nagoya-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
-              </div>
-            </nav>
-
-            {/* 1. 観光タイムテーブル */}
-            <div id="nagoya-timetable" className="space-y-4">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                1. 名古屋の観光タイムテーブル（時刻は目安）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-teal-900">🏯 観光・宿泊パターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>10:00</strong> 名古屋駅着、荷物を<a href="#nagoya-hotels" className="text-teal-800 underline font-bold">名古屋の宿</a>へ</li>
-                    <li><strong>10:30</strong> 名古屋城と本丸御殿</li>
-                    <li><strong>13:00</strong> 矢場とんで味噌カツ</li>
-                    <li><strong>15:00</strong> 大須商店街をぶらぶら</li>
-                    <li><strong>18:00</strong> 世界の山ちゃんで手羽先とビール</li>
-                    <li><strong>夜</strong> 栄の夜景で締め</li>
-                  </ul>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-                  <h4 className="font-bold text-sm text-amber-900">☕ 日帰りデートパターン</h4>
-                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                    <li><strong>9:00</strong> 喫茶店でモーニング</li>
-                    <li><strong>10:30</strong> 熱田神宮を参拝</li>
-                    <li><strong>12:00</strong> あつた蓬莱軒でひつまぶし</li>
-                    <li><strong>14:30</strong> 大須商店街</li>
-                    <li><strong>17:00</strong> 味仙の台湾ラーメンで締め</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. ひつまぶし */}
-            <div id="nagoya-hitsumabushi" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. ひつまぶし（1軒）
-              </h3>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">あつた蓬莱軒 本店</h4>
-                <p className="text-xs text-stone-600">1873年創業の老舗うなぎ店。「ひつまぶし」の名付け親とされ、そのまま・薬味・出汁茶漬けの3通りの食べ方が定番。熱田神宮の近く。</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%A4%E3%81%9F%E8%93%AC%E8%8E%B1%E8%BB%92+%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 3. 味噌カツと味噌煮込み */}
-            <div id="nagoya-miso" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 味噌カツと味噌煮込み（2軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">矢場とん 矢場町本店</h4>
-                  <p className="text-xs text-stone-600">1947年創業のみそかつの老舗。わらじとんかつ定食2,000円。味噌ダレは1年半熟成させた豆味噌がベース。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%9F%A2%E5%A0%B4%E3%81%A8%E3%82%93+%E7%9F%A2%E5%A0%B4%E7%94%BA%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">山本屋総本家</h4>
-                  <p className="text-xs text-stone-600">味噌煮込みうどんの老舗。土鍋でぐつぐつ煮えたうどんが看板。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%9C%AC%E5%B1%8B%E7%B7%8F%E6%9C%AC%E5%AE%B6+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 4. 手羽先と夜の名古屋めし */}
-            <div id="nagoya-tebasaki" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 手羽先と夜の名古屋めし（3軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">世界の山ちゃん 本店</h4>
-                  <p className="text-xs text-stone-600">「幻の手羽先」で知られる居酒屋。コショウの効いた秘伝のタレと二度揚げが特徴。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%96%E7%95%8C%E3%81%AE%E5%B1%B1%E3%81%A1%E3%82%83%E3%82%93+%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">風来坊</h4>
-                  <p className="text-xs text-stone-600">手羽先唐揚の元祖とされる店。甘辛ダレとゴマの風味。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%9D%A5%E5%9D%8A+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                  <h4 className="font-bold text-sm text-stone-900">味仙</h4>
-                  <p className="text-xs text-stone-600">台湾ラーメンの発祥とされる店。唐辛子とニンニクの効いた辛口ミンチが看板。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E4%BB%99+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </div>
-              </div>
-            </div>
-
-            {/* 5. モーニング */}
-            <div id="nagoya-morning" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. モーニング（1軒）
-              </h3>
-              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
-                <h4 className="font-bold text-sm text-stone-900">コンパル</h4>
-                <p className="text-xs text-stone-600">名古屋の老舗喫茶チェーン。ドリンク代だけでトースト等が付くモーニングと、エビフライサンドで知られる。</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%B3%E3%83%91%E3%83%AB+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
-              </div>
-            </div>
-
-            {/* 6. 名古屋の宿 */}
-            <div id="nagoya-hotels" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                6. 名古屋の宿（4軒）
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F2046%2F2046.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      名古屋観光ホテル ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.55（口コミ4,490件）／ ¥8,550〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F12543%2F12543.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      名古屋マリオットアソシアホテル ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.63（口コミ5,032件）／ ¥16,500〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F158556%2F158556.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      名古屋ＪＲゲートタワーホテル ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.48（口コミ1,381件）／ ¥12,370〜</p>
-                </div>
-                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
-                  <h4 className="font-bold text-sm text-stone-900">
-                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1410%2F1410.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
-                      ヒルトン名古屋 ↗（PR）
-                    </a>
-                  </h4>
-                  <p className="text-xs font-bold text-amber-700">★4.42（口コミ1,944件）／ ¥10,706〜</p>
-                </div>
-              </div>
-            </div>
-
-            {/* 7. 周辺スポット一覧 */}
-            <div id="nagoya-spots" className="space-y-3">
-              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                7. 周辺スポット一覧
-              </h3>
-              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">名古屋駅</p>
-                  <p className="text-stone-600">新幹線・私鉄・地下鉄が集まる東海地方の拠点駅。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">名古屋城・本丸御殿</p>
-                  <p className="text-stone-600">金の鯱鉾と復元された豪華絢爛な本丸御殿が見どころ。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">熱田神宮</p>
-                  <p className="text-stone-600">三種の神器のひとつ草薙神剣を祀る由緒ある神社。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">大須商店街</p>
-                  <p className="text-stone-600">食べ歩き・古着・サブカルチャーが混在する商店街。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%A0%88%E5%95%86%E5%BA%97%E8%A1%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">栄・オアシス21と中部電力 MIRAI TOWER</p>
-                  <p className="text-stone-600">水の宇宙船とテレビ塔の夜景が楽しめる栄のランドマーク。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B921+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">トヨタ産業技術記念館</p>
-                  <p className="text-stone-600">繊維機械と自動車のものづくりの歴史を学べる博物館。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                  <p className="font-bold text-stone-900">名古屋港水族館</p>
-                  <p className="text-stone-600">シャチやイルカのパフォーマンスが人気の大型水族館。</p>
-                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
-                </li>
-              </ul>
-            </div>
-
-            {/* 8. 移動の選択肢ブロック */}
-            <div id="nagoya-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
-              <h3 className="text-base font-black text-emerald-950">
-                8. 移動の選択肢
-              </h3>
-              <p className="text-xs text-stone-700 leading-relaxed">
-                市内は名古屋駅を拠点に<strong>地下鉄と徒歩で完結</strong>します（名古屋城・大須・栄・熱田神宮は全て地下鉄圏内）。一方、知多半島（南知多温泉など）へ足を延ばす日帰りドライブには車が便利です。
-              </p>
-              <p className="text-xs">
-                <a
-                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
-                  target="_blank"
-                  rel="sponsored noopener noreferrer"
-                  className="text-amber-800 underline font-bold"
-                >
-                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
-                </a>
-              </p>
-            </div>
-
-            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
-              ※情報の確認日：2026年12月9日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
-            </p>
-          </div>
-        </section>
-      )}
 
       {/* 🌺 沖縄「那覇・国際通り 徹底観光ガイド」新設セクション */}
       {prefInfo.slug === "okinawa" && (
@@ -3081,7 +1000,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               那覇・国際通り 徹底観光ガイド
             </h2>
             <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
-              首里城・第一牧志公設市場・瀬長島ウミカジテラスの観光から、ステーキ・沖縄そば・国際通りの宿とレンタカー活用までをまとめたタイムテーブル型エリアガイドです。
+              那覇・国際通りで有名なものといえば、老舗ステーキ・沖縄そば・第一牧志公設市場。沖縄らしい名物グルメと宿を紹介します。
             </p>
           </div>
 
@@ -3123,7 +1042,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                     <li><strong>11:00</strong> 県庁前駅でブルーシールのアイス</li>
                     <li><strong>11:30</strong> 国際通りをぶらぶら</li>
                     <li><strong>12:30</strong> 沖縄そばの昼食</li>
-                    <li><strong>15:00</strong> 壺屋やちむん通り</li>
+                    <li><strong>15:00</strong> 壺屋やちむん通り（国際通りから一歩入った静かな穴場散策路）</li>
                     <li><strong>18:00</strong> ステーキハウス88で夕食</li>
                     <li><strong>夜</strong> 夜の国際通りを散歩して<a href="#naha-hotels" className="text-teal-800 underline font-bold">那覇の宿</a>へ</li>
                   </ul>
@@ -3201,7 +1120,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             {/* 5. 那覇の宿 */}
             <div id="naha-hotels" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 那覇の宿（4軒）
+                5. 那覇の宿（4軒／朝食プランのある宿や公設市場周辺での朝ごはんもおすすめ）
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
@@ -3449,6 +1368,17 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             </div>
           );
         })()}
+
+        {prefInfo.slug === "okinawa" && (
+          <div className="flex flex-wrap gap-2 pt-1">
+            <a
+              href="#naha-guide"
+              className="px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950 text-xs font-bold hover:bg-emerald-100 transition"
+            >
+              🌺 那覇・国際通り 徹底観光ガイドへ ↓
+            </a>
+          </div>
+        )}
 
         ,{/* 先行3県：観光地単位のジャンプリンク */}
         {(() => {
@@ -4277,6 +2207,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               {prefInfo.slug === "ishikawa" && subArea.areaName === "金沢・ひがし茶屋街・兼六園周辺" && (
                 <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
                   {/* セクション内目次 */}
+                  <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">金沢で有名なものといえば、近江町市場の海鮮と加賀料理。この周辺で評価の高い名物グルメを、口コミ件数つきで紹介します。</p>
                   <nav aria-label="金沢エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
                     <p className="text-xs font-black text-emerald-950">📌 このエリアガイドの目次（ページ内ジャンプ）</p>
                     <div className="flex flex-wrap gap-2 text-xs">
@@ -4300,7 +2231,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                         <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン（徒歩とバス）</h4>
                         <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
                           <li><strong>10:00</strong> 金沢駅（鼓門）集合・スタート</li>
-                          <li><strong>10:30</strong> 近江町市場で海鮮の早めランチ（昼は行列のため早めがおすすめ）</li>
+                          <li><strong>10:30</strong> 近江町市場で海鮮の早めランチ（市場の朝ごはん・朝食代わりにもぴったり。昼は行列のため早めがおすすめ）</li>
                           <li><strong>12:30</strong> 香林坊・大和／金沢フォーラスで買い物</li>
                           <li><strong>14:00</strong> 兼六園を散策</li>
                           <li><strong>15:30</strong> 金沢城公園を見学</li>
@@ -4445,7 +2376,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                         <a href="https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E6%9E%97%E5%9D%8A+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
                       </li>
                       <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                        <p className="font-bold text-stone-900">大和 香林坊店</p>
+                        <p className="font-bold text-stone-900">大和 香林坊店（地元客に親しまれる穴場のデパ地下グルメも充実）</p>
                         <p className="text-stone-600">北陸土産やデパ地下グルメが充実する老舗百貨店。</p>
                         <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%92%8C+%E9%A6%99%E6%9E%97%E5%9D%8A%E5%BA%97+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
                       </li>
@@ -4534,6 +2465,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               {prefInfo.slug === "osaka" && subArea.areaName === "難波・梅田・ベイエリア" && (
                 <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
                   {/* セクション内目次 */}
+                  <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">大阪ミナミで有名なものといえば、たこ焼き・お好み焼きの粉もん名物。道頓堀周辺で人気の名物店を実データとともに紹介します。</p>
                   <nav aria-label="ミナミエリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
                     <p className="text-xs font-black text-emerald-950">📌 道頓堀・なんば（ミナミ）エリアガイド目次（ページ内ジャンプ）</p>
                     <div className="flex flex-wrap gap-2 text-xs">
@@ -4557,7 +2489,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                       <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
                         <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン（ミナミ完結・電車と徒歩）</h4>
                         <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
-                          <li><strong>11:00</strong> なんば着 → 黒門市場で食べ歩き</li>
+                          <li><strong>11:00</strong> なんば着 → 黒門市場で朝ごはん・朝食代わりの食べ歩き</li>
                           <li><strong>12:30</strong> 道頓堀でたこ焼き・お好み焼きの食べ比べ</li>
                           <li><strong>14:00</strong> 心斎橋筋商店街・アメリカ村で買い物</li>
                           <li><strong>16:00</strong> 法善寺横丁を散策しカフェ休憩</li>
@@ -4773,7 +2705,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                         <a href="https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
                       </li>
                       <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
-                        <p className="font-bold text-stone-900">千日前道具屋筋商店街</p>
+                        <p className="font-bold text-stone-900">千日前道具屋筋商店街（料理好きに人気の穴場スポット）</p>
                         <p className="text-stone-600">たこ焼き器や調理器具・食品サンプルが並ぶ専門商店街。</p>
                         <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E6%97%A5%E5%89%8D%E9%81%93%E5%85%B7%E5%B1%8B%E7%AD%8B%E5%95%86%E5%BA%97%E8%A1%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
                       </li>
@@ -4981,6 +2913,2092 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           );
         })}
       </div>
+
+      {/* 🦀 北海道「札幌・大通／すすきの 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "hokkaido" && (
+        <section id="sapporo-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              SAPPORO AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              札幌・大通／すすきの 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              札幌で有名なものといえば、二条市場の海鮮丼とすすきののジンギスカン・味噌ラーメン。定番の名物グルメをまとめて紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="札幌エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 札幌・大通／すすきのガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#sapporo-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#sapporo-kaisen" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 二条市場の海鮮丼</a>
+                <a href="#sapporo-jingisukan" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. すすきののジンギスカン</a>
+                <a href="#sapporo-ramen-curry" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 札幌ラーメン・スープカレー</a>
+                <a href="#sapporo-kissaten" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 大通の喫茶</a>
+                <a href="#sapporo-shimeparfait" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 夜の〆パフェ</a>
+                <a href="#sapporo-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 札幌駅・大通・すすきの宿</a>
+                <a href="#sapporo-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 周辺スポット一覧</a>
+                <a href="#sapporo-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">9. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="sapporo-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 札幌中心部の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン（札幌駅・大通・すすきの完結）</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>9:00</strong> 二条市場で海鮮丼の朝ごはん（札幌らしい贅沢な朝食タイム）</li>
+                    <li><strong>10:30</strong> 時計台と旧道庁（赤れんが庁舎）</li>
+                    <li><strong>12:00</strong> 大通公園・さっぽろテレビ塔</li>
+                    <li><strong>13:00</strong> スープカレーで昼食</li>
+                    <li><strong>15:00</strong> 狸小路商店街で買い物</li>
+                    <li><strong>17:30</strong> すすきのでジンギスカン</li>
+                    <li><strong>20:00</strong> 〆パフェで締め</li>
+                    <li><strong>夜</strong> <a href="#sapporo-hotels" className="text-teal-800 underline font-bold">札幌駅・大通・すすきの周辺の宿</a>へ</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">❄️ 地元デートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>14:00</strong> 大通で買い物</li>
+                    <li><strong>15:30</strong> 喫茶店でお茶</li>
+                    <li><strong>17:00</strong> 冬の大通公園を散策</li>
+                    <li><strong>18:30</strong> ジンギスカン</li>
+                    <li><strong>20:30</strong> 〆パフェで締め</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 二条市場の海鮮丼 */}
+            <div id="sapporo-kaisen" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 二条市場の海鮮丼（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">大磯</h4>
+                  <p className="text-xs text-stone-600">二条市場の海鮮丼の代表店。うにへのこだわりで知られる。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.1（口コミ1,740件）</p>
+                  <div className="flex flex-wrap gap-3 text-xs">
+                    <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A3%AF+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                    <a href="https://ohiso.jp/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                  </div>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">どんぶり茶屋 二条市場店</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ1,424件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E8%8C%B6%E5%B1%8B+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">小熊商店</h4>
+                  <p className="text-xs text-stone-600">海鮮丼とあら汁。夕張メロンソフトもある。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ645件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%86%8A%E5%95%86%E5%BA%97+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. すすきののジンギスカン */}
+            <div id="sapporo-jingisukan" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. すすきののジンギスカン（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">成吉思汗だるま 本店</h4>
+                  <p className="text-xs text-stone-600">南5条西4。1954年（昭和29年）創業の老舗。一度も冷凍しない生マトンと秘伝のタレ。予算の目安4,000円〜4,999円。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.0（口コミ3,214件）</p>
+                  <div className="flex flex-wrap gap-3 text-xs">
+                    <a href="https://www.google.com/maps/search/?api=1&query=%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E3%81%A0%E3%82%8B%E3%81%BE+%E6%9C%AC%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%975%E6%9D%A1%E8%A5%BF4" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                    <a href="https://sapporo-jingisukan.info/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                  </div>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">北海道ジンギスカン MASAJIN すすきの本店</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ3,343件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+MASAJIN+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E6%9C%AC%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">旭川成吉思汗 大黒屋 札幌店</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.7（口コミ1,149件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%97%AD%E5%B7%9D%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97+%E5%A4%A7%E9%BB%92%E5%B1%8B+%E6%9C%AD%E5%B9%8C%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 札幌ラーメンとスープカレー */}
+            <div id="sapporo-ramen-curry" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 札幌ラーメンとスープカレー（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">Sapporo Ramen Haruka</h4>
+                  <p className="text-xs text-stone-600">元祖さっぽろラーメン横丁。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ4,411件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Sapporo+Ramen+Haruka+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">らーめん空 札幌すすきの店</h4>
+                  <p className="text-xs text-stone-600">味噌ラーメン。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.5（口コミ1,735件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%E7%A9%BA+%E6%9C%AD%E5%B9%8C%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">スープカレー奥芝商店 奥&apos;clock</h4>
+                  <p className="text-xs text-stone-600">札幌時計台ビル地下。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ388件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%BC%E3%83%97%E3%82%AB%E3%83%AC%E3%83%BC%E5%A5%A5%E8%8A%9D%E5%95%86%E5%BA%97+%E5%A5%A5%27clock+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">スープカレーGARAKU sitatte sapporo店</h4>
+                  <p className="text-xs text-stone-600">やわらかチキンレッグと野菜が定番。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ416件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%BC%E3%83%97%E3%82%AB%E3%83%AC%E3%83%BCGARAKU+sitatte+sapporo%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 大通の喫茶 */}
+            <div id="sapporo-kissaten" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 大通の喫茶（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">珈琲とサンドイッチの店 さえら</h4>
+                <p className="text-xs text-stone-600">大通西2丁目・都心ビル地下3階。1975年創業の老舗。名物はタラバガニサンドとフルーツサンド。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E3%81%A8%E3%82%B5%E3%83%B3%E3%83%89%E3%82%A4%E3%83%83%E3%83%81%E3%81%AE%E5%BA%97+%E3%81%95%E3%81%88%E3%82%89+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E9%80%9A%E8%A5%BF2%E4%B8%81%E7%9B%AE" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 6. 夜の〆パフェ */}
+            <div id="sapporo-shimeparfait" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 夜の〆パフェ（2軒）
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                札幌では、お酒や食事を楽しんだ後の1日の終わりにパフェを食べる「シメパフェ」が夜の食文化として定着しています。
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">パフェ、珈琲、酒、佐藤</h4>
+                  <p className="text-xs text-stone-600">南2条西1丁目。2016年オープンでシメパフェブームの火付け役。看板は「塩キャラメルとピスタチオ」。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%95%E3%82%A7%E3%80%81%E7%8F%88%E7%90%B2%E3%80%81%E9%85%92%E3%80%81%E4%BD%90%E8%97%A4+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF1%E4%B8%81%E7%9B%AE" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">パフェ、珈琲、酒、佐々木</h4>
+                  <p className="text-xs text-stone-600">佐藤の姉妹店。大通駅から徒歩2分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%95%E3%82%A7%E3%80%81%E7%8F%88%E7%90%B2%E3%80%81%E9%85%92%E3%80%81%E4%BD%90%E3%80%85%E6%9C%A8+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 札幌駅・大通・すすきの周辺の宿 */}
+            <div id="sapporo-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 札幌駅・大通・すすきの周辺の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">ホテルグレイスリー札幌</h4>
+                  <p className="text-xs text-stone-600">札幌駅前。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.36（口コミ5,383件）／ ¥6,450〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">ホテル京阪 札幌</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.38（口コミ3,638件）／ ¥6,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">プレミアホテル－TSUBAKI－札幌</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.47（口コミ2,151件）／ ¥4,400〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">天然温泉 空沼の湯 スーパーホテル札幌・すすきの</h4>
+                  <p className="text-xs text-stone-600">すすきの。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.15（口コミ3,225件）／ ¥4,670〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 8. 周辺スポット一覧 */}
+            <div id="sapporo-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                8. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">札幌駅</p>
+                  <p className="text-stone-600">道内各地・新千歳空港を結ぶ交通と商業の中心。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">札幌市時計台</p>
+                  <p className="text-stone-600">札幌の象徴的な歴史的木造建築。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">旧北海道庁赤れんが庁舎</p>
+                  <p className="text-stone-600">明治時代のネオ・バロック様式を伝える名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E5%BA%81%E8%88%8E+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大通公園</p>
+                  <p className="text-stone-600">東西に伸びる都心のオアシス・季節イベントの会場。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">さっぽろテレビ塔</p>
+                  <p className="text-stone-600">大通公園を一望できる展望スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">狸小路商店街</p>
+                  <p className="text-stone-600">全天候型アーケードで土産店や飲食店が並ぶ商店街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">すすきの交差点</p>
+                  <p className="text-stone-600">北海道最大の繁華街のランドマーク。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E4%BA%A4%E5%B7%AE%E7%82%B9+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">二条市場</p>
+                  <p className="text-stone-600">海鮮丼や海産物の買い物を楽しめる市民の市場。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">中島公園（すすきの南側の静かな穴場散歩スポット）</p>
+                  <p className="text-stone-600">すすきの南側に広がる水と緑の都市公園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 9. 移動の選択肢ブロック */}
+            <div id="sapporo-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                9. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                札幌中心部の観光は<strong>地下鉄・徒歩が基本</strong>です。冬は路面が凍結するため、滑りにくい靴と時間の余裕を持って移動することをおすすめします。なお、支笏湖・洞爺湖・富良野方面へ足を延ばす場合は、レンタカーがあると動きやすいです（ただし冬の雪道運転に慣れていない場合は無理をしないでください）。
+              </p>
+              <p className="text-xs">
+                <a
+                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  className="text-amber-800 underline font-bold"
+                >
+                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                </a>
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* 📝 京都ページ限定 編集層（選び方＋実データTOP10） */}
+      {prefInfo.slug === "kyoto" && (
+        <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+                KYOTO HOTEL SELECTION GUIDE
+              </span>
+              <span className="text-xs font-bold text-slate-500">2026年12月7日更新</span>
+            </div>
+            <h2 className="text-xl md:text-2xl font-black text-slate-900">
+              京都で失敗しない宿の選び方（エリア別・目的別の向き不向き）
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              京都は市街地の観光名所から日本海側の温泉地までエリアが広く、目的に応じて宿泊エリアを選ぶことで移動の負担を大きく減らせます。
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">① 京都駅・梅小路・伏見エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                新幹線やJR在来線の拠点として移動効率が高く、ビジネス出張や家族連れ・寺社巡りのベースキャンプに最適です。伏見稲荷大社方面へのアクセスも良好です。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">② 四条河原町・祇園・山科エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                飲食店や百貨店が集まる繁華街に近く、夜の食事や東山・祇園の散策を楽しみたい方に向いています。大浴場付きのシティホテルも充実しています。
+              </p>
+            </div>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-sm md:text-base">③ 嵐山・天橋立・伊根エリア</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                景勝地でのんびり過ごしたい方や温泉旅館・オーベルジュでの滞在を重視する方に最適です。海の京都（天橋立・伊根）では客室露天風呂付きの宿も人気です。
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+              <h3 className="text-lg md:text-xl font-black text-slate-900">
+                京都府内の人気ホテル・温泉宿 口コミ件数TOP10（2026年12月7日更新）
+              </h3>
+              <span className="text-xs text-slate-500">※京都府所在・評価ありの実データより集計</span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs md:text-sm text-left border-collapse border border-slate-200 min-w-[640px]">
+                <thead>
+                  <tr className="bg-slate-100 text-slate-800 font-bold">
+                    <th className="border border-slate-200 p-3 w-14 text-center">順位</th>
+                    <th className="border border-slate-200 p-3">ホテル・宿名・所在地</th>
+                    <th className="border border-slate-200 p-3 w-28">主な特徴</th>
+                    <th className="border border-slate-200 p-3 w-24 text-center">評価</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">口コミ件数</th>
+                    <th className="border border-slate-200 p-3 w-28 text-right">料金目安</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">1位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">アーバンホテル京都</span><br/><span className="text-[11px] text-slate-500">京都府京都市伏見区深草西浦町4-59</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伏見・観光拠点</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★3.99</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">4,621件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,356〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">2位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">天然温泉 御所の湯 スーパーホテル京都・四条河原町</span><br/><span className="text-[11px] text-slate-500">京都府京都市中京区裏寺町通四条上る中之町538-1</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">四条河原町・温泉</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.34</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">3,951件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥6,230〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-black text-emerald-800">3位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">天橋立温泉 天橋立ホテル</span><br/><span className="text-[11px] text-slate-500">京都府宮津市文珠310</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">天橋立・温泉</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.3</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">1,123件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥11,550〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">4位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテル ビナリオ嵯峨嵐山</span><br/><span className="text-[11px] text-slate-500">京都府京都市右京区嵯峨天龍寺広道町3-4</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">嵐山・駅前</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.26</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">932件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥3,840〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">5位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">京都山科 ホテル山楽</span><br/><span className="text-[11px] text-slate-500">京都府京都市山科区安朱桟敷町23</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">山科・京都駅1駅</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.51</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">794件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,500〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">6位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">オーベルジュ天橋立</span><br/><span className="text-[11px] text-slate-500">京都府宮津市文珠191-1</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">天橋立・美食</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★3.84</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">767件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,265〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">7位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">奥伊根温泉 油屋本館</span><br/><span className="text-[11px] text-slate-500">京都府与謝郡伊根町津母570</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伊根・温泉旅館</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.67</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">664件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥31,460〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">8位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ホテルエミオン京都</span><br/><span className="text-[11px] text-slate-500">京都府京都市下京区朱雀堂ノ口町20-4</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">梅小路・大浴場</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.68</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">661件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥4,200〜</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">9位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">客室露天風呂の宿 奥伊根温泉 油屋別館 和亭</span><br/><span className="text-[11px] text-slate-500">京都府与謝郡伊根町津母570</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">伊根・客室露天</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.67</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">646件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥46,200〜</td>
+                  </tr>
+                  <tr className="bg-slate-50/50">
+                    <td className="border border-slate-200 p-3 text-center font-bold text-slate-700">10位</td>
+                    <td className="border border-slate-200 p-3"><span className="font-bold text-slate-900">ザ ロイヤルパークホテル 京都梅小路</span><br/><span className="text-[11px] text-slate-500">京都府京都市下京区観喜寺町9-3</span></td>
+                    <td className="border border-slate-200 p-3 text-xs text-slate-600">梅小路・駅直結</td>
+                    <td className="border border-slate-200 p-3 text-center font-bold text-amber-700">★4.57</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">598件</td>
+                    <td className="border border-slate-200 p-3 text-right font-mono">¥5,000〜</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-[11px] text-slate-500">
+              ※上記は2026年12月7日更新時点の京都府所在・評価ありの実データより集計しています。料金は1名あたりの目安であり、宿泊日やプランにより変動します。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* 🎋 京都「嵐山・嵯峨野 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "kyoto" && (
+        <section id="arashiyama-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              ARASHIYAMA AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              嵐山・嵯峨野 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              嵐山で有名なものといえば、竹林の小径の景観と名物の湯豆腐・豆腐懐石。散策とあわせて楽しめる実力店を紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="嵐山エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 嵐山・嵯峨野ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#arashiyama-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#arashiyama-yudofu" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 嵐山の湯豆腐と食事</a>
+                <a href="#arashiyama-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 嵐山のカフェ・甘味</a>
+                <a href="#arashiyama-kaiseki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 夕食の豆腐懐石</a>
+                <a href="#arashiyama-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 嵐山周辺の宿</a>
+                <a href="#arashiyama-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#arashiyama-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="arashiyama-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 嵐山の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>8:30</strong> 竹林の小径（朝は人が少なく歩きやすい）</li>
+                    <li><strong>9:15</strong> 世界遺産・天龍寺</li>
+                    <li><strong>11:00</strong> 湯豆腐の昼食</li>
+                    <li><strong>13:00</strong> 大河内山荘庭園</li>
+                    <li><strong>14:30</strong> 嵯峨野トロッコ列車か桂川沿いの散策</li>
+                    <li><strong>16:00</strong> カフェで抹茶スイーツ</li>
+                    <li><strong>17:30</strong> 渡月橋の夕景</li>
+                    <li><strong>夜</strong> 夕食か <a href="#arashiyama-hotels" className="text-teal-800 underline font-bold">嵐山周辺の宿</a>へ</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🎋 地元デートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:00</strong> 嵐電・嵐山駅（キモノフォレストと駅の足湯）</li>
+                    <li><strong>11:30</strong> 湯豆腐ランチ</li>
+                    <li><strong>13:30</strong> 竹林の小径と野宮神社</li>
+                    <li><strong>15:00</strong> 古民家カフェでお茶</li>
+                    <li><strong>17:00</strong> 渡月橋を散歩</li>
+                    <li><strong>18:30</strong> 豆腐懐石で夕食</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 嵐山の湯豆腐と食事 */}
+            <div id="arashiyama-yudofu" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 嵐山の湯豆腐と食事（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯豆腐 嵯峨野</h4>
+                  <p className="text-xs text-stone-600">竹林の中の純日本建築。メニューは湯豆腐定食が中心。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ1,238件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E8%B1%86%E8%85%90+%E5%B5%AF%E5%B3%A8%E9%87%8E+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯豆腐 竹村</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.1（口コミ610件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E8%B1%86%E8%85%90+%E7%AB%B9%E6%9D%91+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">嵯峨とうふ 稲 北店</h4>
+                  <p className="text-xs text-stone-600">自家製の嵯峨とうふと湯葉の店。</p>
+                  <p className="text-xs font-bold text-amber-700">★3.9（口コミ813件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%AF%E5%B3%A8%E3%81%A8%E3%81%86%E3%81%B5+%E7%A8%B2+%E5%8C%97%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">嵐山よしむら</h4>
+                  <p className="text-xs text-stone-600">渡月橋と嵐山を店内から望める蕎麦店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E3%82%88%E3%81%97%E3%82%80%E3%82%89+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 嵐山のカフェ・甘味 */}
+            <div id="arashiyama-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 嵐山のカフェ・甘味（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">よーじやカフェ 嵯峨野嵐山店</h4>
+                  <p className="text-xs text-stone-600">あぶらとり紙で知られる「よーじや」のカフェ。顔のラテアートのカプチーノと抹茶ロールケーキ。野宮神社の近く。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%88%E3%83%BC%E3%81%98%E3%82%84%E3%82%AB%E3%83%95%E3%82%A7+%E5%B5%AF%E5%B3%A8%E9%87%8E%E5%B5%90%E5%B1%B1%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">パンとエスプレッソと嵐山庭園</h4>
+                  <p className="text-xs text-stone-600">茅葺き屋根の古民家を改装したベーカリーカフェ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%81%A8%E3%82%A8%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%82%BD%E3%81%A8%E5%B5%90%E5%B1%B1%E5%BA%AD%E5%9C%92+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">京豆庵 京都嵯峨嵐山店</h4>
+                  <p className="text-xs text-stone-600">逆さにしても落ちないお豆腐ソフトクリームで知られる。嵐山店限定の黒ごまきな粉豆腐ソフト。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E8%B1%86%E5%BA%B5+%E4%BA%AC%E9%83%BD%E5%B5%AF%E5%B3%A8%E5%B5%90%E5%B1%B1%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 夕食の豆腐懐石 */}
+            <div id="arashiyama-kaiseki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 夕食の豆腐懐石（1軒）
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                嵐山の夜は静かで、飲食店も早く閉まる所が多いため、夕食は事前に候補を決めておくと安心です。
+              </p>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">松籟庵</h4>
+                <p className="text-xs text-stone-600">渡月橋の上流、近衛文麿の別邸と伝わる建物でいただく豆腐懐石。昼の豆腐懐石コースは4,104円〜（要予約の枠がある）。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E7%B1%9F%E5%BA%B5+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 5. 嵐山周辺の宿 */}
+            <div id="arashiyama-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 嵐山周辺の宿（4軒／朝の静かな竹林散策には朝食付き宿泊が便利）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8838%2F8838.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      京都 嵐山温泉 渡月亭 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.15（口コミ256件）／ ¥23,400〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F130702%2F130702.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      京都 嵐山温泉 花伝抄（共立リゾート） ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.45（口コミ1,999件）／ ¥25,900〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F158466%2F158466.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      翠嵐ラグジュアリーコレクションホテル京都 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.71（口コミ31件）／ ¥60,088〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F168472%2F168472.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ホーム・ステイ・椛 嵐山 京都 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ18件）／ ¥7,442〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 周辺スポット一覧 */}
+            <div id="arashiyama-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">渡月橋</p>
+                  <p className="text-stone-600">桂川に架かる嵐山の象徴的な木造欄干の橋。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B8%A1%E6%9C%88%E6%A9%8B+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">竹林の小径</p>
+                  <p className="text-stone-600">天龍寺北側から大河内山荘へ続く人気の散策路。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E6%9E%97%E3%81%AE%E5%B0%8F%E5%BE%84+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">天龍寺</p>
+                  <p className="text-stone-600">曹源池庭園で知られる世界遺産の禅寺。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E9%BE%8D%E5%AF%BA+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">野宮神社</p>
+                  <p className="text-stone-600">竹林の中に鎮座する縁結び・学業成就の神社。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">嵐電嵐山駅</p>
+                  <p className="text-stone-600">キモノフォレストや駅の足湯がある観光拠点駅。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E9%9B%BB%E5%B5%90%E5%B1%B1%E9%A7%85+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大河内山荘庭園</p>
+                  <p className="text-stone-600">京都盆地や嵐山を望む回遊式庭園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B2%B3%E5%86%85%E5%B1%B1%E8%8D%98%E5%BA%AD%E5%9C%92+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">常寂光寺（人混みを避けて静かに歩ける嵯峨野の穴場古刹）</p>
+                  <p className="text-stone-600">小倉山の中腹に佇む静かな古刹。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B8%B8%E5%AF%82%E5%85%89%E5%AF%BA+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">嵯峨野トロッコ列車（トロッコ嵯峨駅）</p>
+                  <p className="text-stone-600">保津川沿いの渓谷美を走る観光列車の発着駅。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AD%E3%83%83%E3%82%B3%E5%B5%AF%E5%B3%A8%E9%A7%85+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">保津川下り</p>
+                  <p className="text-stone-600">亀岡から嵐山・渡月橋付近まで下る伝統の舟下り。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BF%9D%E6%B4%A5%E5%B7%9D%E4%B8%8B%E3%82%8A+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 7. 移動の選択肢ブロック */}
+            <div id="arashiyama-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                7. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                京都駅からは<strong>JR嵯峨野線で嵯峨嵐山駅</strong>、四条・河原町方面からは<strong>嵐電</strong>が便利です。嵐山は道が狭く駐車場も少ないため、車より<strong>電車が正解</strong>で、レンタカーは不要です。なお、竹林の小径と渡月橋は午前中が空いていて歩きやすいので早めの出発がおすすめです。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* 🦀 兵庫「城崎温泉 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "hyogo" && (
+        <section id="kinosaki-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              KINOSAKI ONSEN AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              城崎温泉 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              城崎温泉で有名なものといえば、7つの外湯めぐりと冬の名物・松葉ガニ。温泉街の歩き方とカニ料理店を紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="城崎温泉エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 城崎温泉ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#kinosaki-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#kinosaki-kani" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 城崎のカニ料理</a>
+                <a href="#kinosaki-sotoyu" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 外湯めぐりの歩き方</a>
+                <a href="#kinosaki-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. カフェ・甘味</a>
+                <a href="#kinosaki-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 城崎温泉の宿</a>
+                <a href="#kinosaki-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#kinosaki-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="kinosaki-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 城崎温泉の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>14:00</strong> 城崎温泉駅に到着、<a href="#kinosaki-hotels" className="text-teal-800 underline font-bold">城崎温泉の宿</a>にチェックイン</li>
+                    <li><strong>15:00</strong> 浴衣に着替えて外湯めぐり1湯目</li>
+                    <li><strong>16:30</strong> カフェでひと息</li>
+                    <li><strong>18:00</strong> 宿でカニ尽くしの夕食</li>
+                    <li><strong>20:30</strong> 夜の外湯と大谿川の柳並木を散歩</li>
+                    <li><strong>翌朝</strong> 朝風呂と温泉街の散策</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🦀 日帰りパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>11:00</strong> 城崎温泉駅に到着</li>
+                    <li><strong>11:30</strong> 海鮮の店でカニの昼食</li>
+                    <li><strong>13:00</strong> 外湯を2湯めぐる</li>
+                    <li><strong>15:00</strong> 足湯カフェでジェラート</li>
+                    <li><strong>16:00</strong> 玄武洞へ足を延ばす（※時間が押した場合は玄武洞を省略しても問題ありません）</li>
+                    <li><strong>17:30</strong> 駅から帰路</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 城崎のカニ料理 */}
+            <div id="kinosaki-kani" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 城崎のカニ料理（5軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">さんぽう西村屋 本店</h4>
+                  <p className="text-xs text-stone-600">老舗旅館・西村屋の食事処。ランチ限定の特撰活松葉蟹コース「初花」38,500円。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%82%93%E3%81%BD%E3%81%86%E8%A5%BF%E6%9D%91%E5%B1%8B+%E6%9C%AC%E5%BA%97+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯楽（Yuraku Kinosaki Spa＆Gardens）</h4>
+                  <p className="text-xs text-stone-600">カニ尽くしコース28,980円。日帰りでも内湯入浴つきで利用できる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%A5%BD+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">かど家</h4>
+                  <p className="text-xs text-stone-600">カニ鍋5,500円〜、冷凍カニのフルコース15,000円と予算に合わせやすい。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A9%E5%AE%B6+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">てら川</h4>
+                  <p className="text-xs text-stone-600">津居山港産タグ付き松葉ガニ専門。鮮魚店「鮮魚てらかわ」直営で、駅から徒歩2分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A6%E3%82%89%E5%B7%9D+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">おけしょう鮮魚の海中苑</h4>
+                  <p className="text-xs text-stone-600">1階の鮮魚店で選んだ魚介を2階の食事処で調理してもらえる。かに刺しとかに・えび丼。駅から徒歩3分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%91%E3%81%97%E3%82%87%E3%81%86%E9%AE%AE%E9%AD%9A%E3%81%AE%E6%B5%B7%E4%B8%AD%E8%8B%91+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 外湯めぐりの歩き方 */}
+            <div id="kinosaki-sotoyu" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 外湯めぐりの歩き方
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                城崎温泉では、7つの外湯（一の湯・里湯・地蔵湯・柳湯・鴻の湯・まんだら湯・御所の湯）を浴衣と下駄でめぐるのが昔からの流儀です。外湯ごとに造りや湯船の趣が異なり、それぞれ異なる個性を楽しめます。温泉街に宿泊すると外湯めぐりのパス（ゆめぱ）等を利用しやすく、夜や早朝も含めてゆったりと湯巡りしやすくなります。
+              </p>
+            </div>
+
+            {/* 4. 外湯めぐりの合間のカフェ・甘味 */}
+            <div id="kinosaki-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 外湯めぐりの合間のカフェ・甘味（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">短編喫茶Un</h4>
+                  <p className="text-xs text-stone-600">駅から徒歩2分のブックカフェ。約3,000冊の短編小説が並び、生バターどら焼きが名物。</p>
+                  <div className="flex flex-wrap gap-3 text-xs">
+                    <a href="https://www.google.com/maps/search/?api=1&query=%E7%9F%AD%E7%B7%A8%E5%96%AB%E8%8C%B6Un+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                    <a href="https://www.kinosaki-un.com/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                  </div>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">城崎ジェラートカフェChaya</h4>
+                  <p className="text-xs text-stone-600">元湯のそばで足湯につかりながら、手作りの城崎ジェラートと「ぷるぷる温泉たまご」が楽しめる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88%E3%82%AB%E3%83%95%E3%82%A7Chaya+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 城崎温泉の宿 */}
+            <div id="kinosaki-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 城崎温泉の宿（4軒／朝風呂と宿の朝食を楽しんでから外湯へ）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18819%2F18819.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 旅館 お宿 白山 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.26（口コミ2,734件）／ ¥15,400〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8766%2F8766.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 つちや旅館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.61（口コミ255件）／ ¥17,600〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8509%2F8509.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 小林屋 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.92（口コミ145件）／ ¥52,800〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F41857%2F41857.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 みつわ旅館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.82（口コミ215件）／ ¥10,200〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 周辺スポット一覧 */}
+            <div id="kinosaki-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">城崎温泉駅</p>
+                  <p className="text-stone-600">特急列車が発着する温泉街の玄関口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E9%A7%85+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大谿川・柳並木</p>
+                  <p className="text-stone-600">太鼓橋と柳並木が続く城崎温泉の代表的な景観。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%B0%BF%E5%B7%9D+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">温泉寺・城崎温泉ロープウェイ</p>
+                  <p className="text-stone-600">大師山山頂から温泉街と日本海を望む名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">木屋町小路（大谿川沿いの散策で立ち寄りたい風情ある穴場小路）</p>
+                  <p className="text-stone-600">風情ある木造の軒先に土産店や甘味処が並ぶ小路。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E5%B1%8B%E7%94%BA%E5%B0%8F%E8%B7%AF+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">玄武洞</p>
+                  <p className="text-stone-600">柱状節理の絶壁が見られる山陰海岸ジオパークの名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%8E%84%E6%AD%A6%E6%B4%9E+%E8%B1%8A%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">城崎マリンワールド</p>
+                  <p className="text-stone-600">日本海に面した体験型の水族館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89+%E8%B1%8A%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 7. 移動の選択肢ブロック */}
+            <div id="kinosaki-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                7. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                大阪・神戸からは<strong>特急列車が基本</strong>で、温泉街の中は浴衣で歩ける距離に全てまとまっています。なお、玄武洞・城崎マリンワールド・竹野浜など周辺へ足を延ばす場合は車があると動きやすいです。
+              </p>
+              <p className="text-xs">
+                <a
+                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  className="text-amber-800 underline font-bold"
+                >
+                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                </a>
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。カニの価格は城崎温泉観光協会の公開情報に基づきます。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* ♨️ 神奈川「箱根湯本 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "kanagawa" && (
+        <section id="hakone-yumoto-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              HAKONE YUMOTO AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              箱根湯本 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              箱根湯本で有名なものといえば、温泉まんじゅうの食べ歩きと名物の自然薯そば。駅周辺から芦ノ湖までの周遊ルートを紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="箱根湯本エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 箱根湯本ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#hakone-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#hakone-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 箱根湯本の食べ歩き</a>
+                <a href="#hakone-lunch" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 箱根湯本の昼食</a>
+                <a href="#hakone-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 甘味喫茶</a>
+                <a href="#hakone-night" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 夜と夕食について</a>
+                <a href="#hakone-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 箱根湯本周辺の宿</a>
+                <a href="#hakone-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                <a href="#hakone-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="hakone-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 箱根湯本の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>11:00</strong> 箱根湯本駅に到着、温泉街の商店街で食べ歩き</li>
+                    <li><strong>12:30</strong> 自然薯そばの昼食</li>
+                    <li><strong>14:00</strong> 箱根登山鉄道で強羅・大涌谷方面へ</li>
+                    <li><strong>17:00</strong> <a href="#hakone-hotels" className="text-teal-800 underline font-bold">箱根湯本周辺の宿</a>にチェックインして温泉</li>
+                    <li><strong>夜</strong> 夕食は宿でゆっくり</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🚃 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:30</strong> 箱根湯本駅</li>
+                    <li><strong>11:00</strong> 商店街で温泉まんじゅうの食べ比べ</li>
+                    <li><strong>12:00</strong> 自然薯そばの昼食</li>
+                    <li><strong>13:00</strong> 箱根登山鉄道で強羅・大涌谷方面へ</li>
+                    <li><strong>15:00</strong> ロープウェイで桃源台へ、芦ノ湖で遊覧船</li>
+                    <li><strong>16:30</strong> 元箱根からバスで湯本へ戻る</li>
+                    <li><strong>17:30</strong> 湯本で甘味喫茶か日帰り温泉で締め → 帰路</li>
+                  </ul>
+                  <p className="text-[11px] text-amber-900 bg-amber-50 border border-amber-200 rounded-lg p-2">
+                    ※遊覧船とロープウェイは最終便の時刻を事前にご確認ください。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 箱根湯本の食べ歩き */}
+            <div id="hakone-tabearuki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 箱根湯本の食べ歩き（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">まんじゅう屋・菜の花</h4>
+                  <p className="text-xs text-stone-600">波照間産黒糖の皮で包んだ「箱根のお月さま。」が看板。蒸したてを1個120円から。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ171件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%E5%B1%8B%E3%83%BB%E8%8F%9C%E3%81%AE%E8%8A%B1+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯もち本舗 ちもと</h4>
+                  <p className="text-xs text-stone-600">求肥で包んだ「湯もち」で知られる和菓子の老舗。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ977件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E3%82%82%E3%81%A1%E6%9C%AC%E8%88%97+%E3%81%A1%E3%82%82%E3%81%A8+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">丸嶋本店</h4>
+                  <p className="text-xs text-stone-600">創業120年、変わらない味の「元祖箱根温泉饅頭」。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.0（口コミ125件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E5%B6%8B%E6%9C%AC%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">菊川商店</h4>
+                  <p className="text-xs text-stone-600">店頭の機械で焼き上げるカステラ焼の箱根まんじゅう。駅から徒歩2分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8F%8A%E5%B7%9D%E5%95%86%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 箱根湯本の昼食 */}
+            <div id="hakone-lunch" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 箱根湯本の昼食（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">はつ花そば 本店</h4>
+                <p className="text-xs text-stone-600">昭和9年創業。水を使わず卵と自然薯で打つ自然薯そばが名物。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%AF%E3%81%A4%E8%8A%B1%E3%81%9D%E3%81%B0+%E6%9C%AC%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 4. 甘味喫茶 */}
+            <div id="hakone-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 甘味喫茶（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">甘味喫茶 萩</h4>
+                <p className="text-xs text-stone-600">湯本の甘味処。</p>
+                <p className="text-xs font-bold text-amber-700">★4.5（口コミ37件）</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E7%94%98%E5%91%B3%E5%96%AB%E8%8C%B6+%E8%90%A9+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 5. 夜と夕食について */}
+            <div id="hakone-night" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 夜と夕食について
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                箱根湯本の夜は静かで、夕食は宿の会席料理を楽しむのが基本です。日帰りの場合は、夕方までに湯本の日帰り温泉に入ってから帰路につく流れがおすすめです。
+              </p>
+            </div>
+
+            {/* 6. 箱根湯本周辺の宿 */}
+            <div id="hakone-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 箱根湯本周辺の宿（4軒／朝食プランのある宿でゆったり朝の温泉を）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F84721%2F84721.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本温泉 天成園 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.28（口コミ4,926件）／ ¥10,769〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F70712%2F70712.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本温泉 ホテル仙景 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.5（口コミ408件）／ ¥14,450〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F187989%2F187989.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本 温泉旅館「大和館」 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.76（口コミ26件）／ ¥9,800〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F19985%2F19985.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本温泉 箱根 花紋 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.73（口コミ852件）／ ¥31,900〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 周辺スポット一覧 */}
+            <div id="hakone-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">箱根湯本駅</p>
+                  <p className="text-stone-600">ロマンスカーと登山鉄道が接続する箱根の玄関口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E6%B9%AF%E6%9C%AC%E9%A7%85+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">あじさい橋・早川</p>
+                  <p className="text-stone-600">湯本駅前から温泉街へ渡るシンボル的な橋と清流。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%98%E3%81%95%E3%81%84%E6%A9%8B+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">箱根登山鉄道</p>
+                  <p className="text-stone-600">急勾配をスイッチバックで登る山岳鉄道。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E7%99%BB%E5%B1%B1%E9%89%84%E9%81%93+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">強羅公園（登山鉄道の終点近くにある落ち着いた穴場庭園）</p>
+                  <p className="text-stone-600">日本初のフランス式整型庭園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%BC%B7%E7%BE%85%E5%85%AC%E5%9C%92+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大涌谷</p>
+                  <p className="text-stone-600">噴煙が立ち上る箱根火山の景勝地。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B6%8C%E8%B0%B7+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">芦ノ湖・箱根海賊船</p>
+                  <p className="text-stone-600">桃源台と元箱根・箱根町を結ぶ遊覧船。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8A%A6%E3%83%8E%E6%B9%96+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">箱根神社</p>
+                  <p className="text-stone-600">芦ノ湖畔に平和の鳥居が立つ古社。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E7%A5%9E%E7%A4%BE+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">彫刻の森美術館</p>
+                  <p className="text-stone-600">自然の中で彫刻作品を鑑賞できる野外美術館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%BD%AB%E5%88%BB%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 8. 移動の選択肢ブロック */}
+            <div id="hakone-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                8. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                新宿からは<strong>小田急ロマンスカーで箱根湯本まで乗り換えなし</strong>でアクセスできます。箱根の中は登山鉄道・ケーブルカー・ロープウェイ・バスの周遊が基本です。週末の湯本周辺は道路渋滞が激しいため、車より<strong>電車が正解</strong>で、レンタカーは不要です。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* 🍜 福岡「博多・中洲 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "fukuoka" && (
+        <section id="hakata-nakasu-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              HAKATA &amp; NAKASU AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              博多・中洲 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              博多・中洲で有名なものといえば、とんこつラーメン・もつ鍋・中洲の屋台。名物グルメを昼から夜まで網羅して紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="博多・中洲エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 博多・中洲ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#hakata-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#hakata-ramen" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 博多ラーメン総本店</a>
+                <a href="#hakata-motsunabe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. もつ鍋</a>
+                <a href="#hakata-yatai" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 中洲の屋台</a>
+                <a href="#hakata-mentaiko" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 明太子とお土産</a>
+                <a href="#hakata-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 博多・中洲周辺の宿</a>
+                <a href="#hakata-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                <a href="#hakata-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="hakata-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 博多・中洲の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚶 宿泊・観光パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>12:00</strong> 博多駅に到着、櫛田神社へ</li>
+                    <li><strong>13:00</strong> 博多ラーメンの昼食</li>
+                    <li><strong>15:00</strong> 天神・大名で買い物</li>
+                    <li><strong>18:30</strong> もつ鍋の夕食</li>
+                    <li><strong>20:30</strong> 中洲の屋台で〆の一杯</li>
+                    <li><strong>夜</strong> <a href="#hakata-hotels" className="text-teal-800 underline font-bold">博多・中洲周辺の宿</a>へ</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🏮 地元デートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>16:00</strong> 天神で合流、カフェと買い物</li>
+                    <li><strong>18:00</strong> 大名でラーメンか早めの夕食</li>
+                    <li><strong>19:30</strong> 那珂川沿いを散歩</li>
+                    <li><strong>20:00</strong> 中洲の屋台で一杯</li>
+                    <li><strong>21:30</strong> 解散</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 博多ラーメンの総本店めぐり */}
+            <div id="hakata-ramen" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 博多ラーメンの総本店めぐり（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">一蘭 本社総本店</h4>
+                  <p className="text-xs text-stone-600">中洲5-3-2。「天然とんこつラーメン」専門店の総本山で、味集中カウンターで知られる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD+%E6%9C%AC%E7%A4%BE%E7%B7%8F%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-3-2" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">一風堂 大名本店</h4>
+                  <p className="text-xs text-stone-600">大名1-13-14。1985年に大名で生まれた一風堂の本店。「白丸元味」「赤丸新味」が看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E9%A2%A8%E5%A0%82+%E5%A4%A7%E5%90%8D%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1-13-14" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多らーめん ShinShin 天神本店</h4>
+                  <p className="text-xs text-stone-600">天神3-2-19。屋台出身の店主が作る、あっさり系の博多ラーメンで地元の支持が厚い。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93+ShinShin+%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E3-2-19" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. もつ鍋 */}
+            <div id="hakata-motsunabe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. もつ鍋（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多もつ鍋 もつ雄</h4>
+                  <p className="text-xs text-stone-600">中洲の人気店。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ566件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%82%E3%81%A4%E9%8D%8B+%E3%82%82%E3%81%A4%E9%9B%84+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B2" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多もつ鍋 おおやま</h4>
+                  <p className="text-xs text-stone-600">福岡発のもつ鍋専門店。味噌味が看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%82%E3%81%A4%E9%8D%8B+%E3%81%8A%E3%81%8A%E3%82%84%E3%81%BE+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 中洲の屋台 */}
+            <div id="hakata-yatai" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 中洲の屋台（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多屋台 中洲 十番</h4>
+                  <p className="text-xs text-stone-600">清流公園そばの屋台。</p>
+                  <p className="text-xs font-bold text-amber-700">★3.6（口コミ287件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%B1%8B%E5%8F%B0+%E4%B8%AD%E6%B4%B2+%E5%8D%81%E7%95%AA+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">小島商店</h4>
+                  <p className="text-xs text-stone-600">キャナルシティ博多の近く。明太オムレツ700円が人気。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%B3%B6%E5%95%86%E5%BA%97+%E5%B1%8B%E5%8F%B0+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">とん吉</h4>
+                  <p className="text-xs text-stone-600">中洲中島町の屋台。昭和50年創業で、母娘で切り盛りするアットホームな店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E5%90%89+%E4%B8%AD%E6%B4%B2%E4%B8%AD%E5%B3%B6%E7%94%BA+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
+                ※屋台の歩き方：現金を用意しておき、席数が限られるため長居しすぎないのがマナーです。また、雨天や悪天候の日は休みになることがあります。
+              </p>
+            </div>
+
+            {/* 5. 明太子とお土産 */}
+            <div id="hakata-mentaiko" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 明太子とお土産（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">味の明太子 ふくや 中洲本店</h4>
+                <p className="text-xs text-stone-600">昭和24年に日本で初めて明太子を製造販売したとされる老舗。本店では試食もできる。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E3%81%AE%E6%98%8E%E5%A4%AA%E5%AD%90+%E3%81%B5%E3%81%8F%E3%82%84+%E4%B8%AD%E6%B4%B2%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 6. 博多・中洲周辺の宿 */}
+            <div id="hakata-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 博多・中洲周辺の宿（4軒／博多駅周辺は朝食付きプランも豊富）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1017%2F1017.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ホテルニューオータニ博多 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.42（口コミ3,765件）／ ¥10,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F65439%2F65439.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      博多天然温泉「旅人の湯」ホテルルートイン博多駅前 －博多口－ ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★3.97（口コミ3,340件）／ ¥9,950〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F163065%2F163065.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      スーパーホテルＰｒｅｍｉｅｒ博多駅・筑紫口天然温泉 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.29（口コミ2,383件）／ ¥6,700〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F172310%2F172310.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      都ホテル博多 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.62（口コミ1,234件）／ ¥18,400〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 周辺スポット一覧 */}
+            <div id="hakata-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">博多駅</p>
+                  <p className="text-stone-600">新幹線・空港地下鉄が集まる九州最大のターミナル。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%A7%85+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">櫛田神社</p>
+                  <p className="text-stone-600">博多の総鎮守。飾り山笠が一年中展示されている。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">キャナルシティ博多</p>
+                  <p className="text-stone-600">運河が流れる大型複合商業施設・ラーメンスタジアム。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">天神・大名</p>
+                  <p className="text-stone-600">百貨店やセレクトショップ・カフェが集まる繁華街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E+%E5%A4%A7%E5%90%8D+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">中洲・那珂川</p>
+                  <p className="text-stone-600">屋台とネオンが川面に映える福岡の夜の名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2+%E9%82%A3%E7%8F%82%E5%B7%9D+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大濠公園（都心からすぐの開放的な穴場散歩スポット）</p>
+                  <p className="text-stone-600">大きな池を囲む都心のオアシス・散歩スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">福岡タワー</p>
+                  <p className="text-stone-600">博多湾を一望できる海浜タワー。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">太宰府天満宮</p>
+                  <p className="text-stone-600">学問の神様として知られる全国天満宮の総本宮。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE+%E7%A6%8F%E5%B2%A1%E7%9C%8C" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 8. 移動の選択肢ブロック */}
+            <div id="hakata-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                8. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                福岡空港から博多駅は<strong>地下鉄で約5分、天神まで約11分</strong>とアクセス抜群で、博多・天神・中洲の移動は地下鉄と徒歩で完結します。太宰府へは西鉄電車が便利です。市内の移動に車は不要で、レンタカーは使いません。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください（屋台は天候により休業する場合があります）。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* ♨️ 静岡「熱海 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "shizuoka" && (
+        <section id="atami-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              ATAMI AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              熱海 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              熱海で有名なものといえば、駅前商店街の温泉まんじゅう・熱海プリンと新鮮な海鮮丼。名物グルメと温泉宿を紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="熱海エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 熱海ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#atami-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#atami-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 駅前商店街の食べ歩き</a>
+                <a href="#atami-kaisendon" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 海鮮丼・海鮮料理</a>
+                <a href="#atami-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 熱海の宿</a>
+                <a href="#atami-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 周辺スポット一覧</a>
+                <a href="#atami-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="atami-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 熱海の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>11:30</strong> 熱海駅に到着</li>
+                    <li><strong>12:00</strong> 駅前商店街で食べ歩きと海鮮丼の昼食</li>
+                    <li><strong>14:00</strong> サンビーチを散歩</li>
+                    <li><strong>15:30</strong> <a href="#atami-hotels" className="text-teal-800 underline font-bold">熱海の宿</a>にチェックインして温泉</li>
+                    <li><strong>夜</strong> 夕食は宿で金目鯛を</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🌊 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:30</strong> 熱海駅</li>
+                    <li><strong>11:00</strong> 商店街で温泉まんじゅうとプリンの食べ歩き</li>
+                    <li><strong>12:30</strong> 海鮮丼の昼食</li>
+                    <li><strong>14:00</strong> MOA美術館</li>
+                    <li><strong>16:00</strong> 来宮神社で大楠を参拝</li>
+                    <li><strong>17:30</strong> 日帰り温泉に入って帰路</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 駅前商店街の食べ歩き */}
+            <div id="atami-tabearuki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 駅前商店街の食べ歩き（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">亀山社中</h4>
+                  <p className="text-xs text-stone-600">串に刺さったミニサイズの温泉まんじゅうが食べ歩きの定番。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ38件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%80%E5%B1%B1%E7%A4%BE%E4%B8%AD+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">磯揚げまる天 熱海店</h4>
+                  <p className="text-xs text-stone-600">たこ棒400円。揚げたての磯揚げが串で楽しめる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%A3%AF%E6%8F%9A%E3%81%92%E3%81%BE%E3%82%8B%E5%A4%A9+%E7%86%B1%E6%B5%B7%E5%BA%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">熱海プリン</h4>
+                  <p className="text-xs text-stone-600">レトロな瓶に入ったなめらかプリン。熱海の新しい名物スイーツ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E3%83%97%E3%83%AA%E3%83%B3+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">魚とや</h4>
+                  <p className="text-xs text-stone-600">自家製干物の店。買った干物をプラス100円でその場で焼いてもらえる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%A8%E3%82%84+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 海鮮丼・海鮮料理 */}
+            <div id="atami-kaisendon" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 海鮮丼・海鮮料理（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">海鮮丼専門 五鉄 熱海店</h4>
+                  <p className="text-xs text-stone-600">熱海銀座の海鮮丼専門店。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ310件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E4%B8%BC%E5%B0%82%E9%96%80+%E4%BA%94%E9%89%84+%E7%86%B1%E6%B5%B7%E5%BA%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">どろめ</h4>
+                  <p className="text-xs text-stone-600">駅前の海鮮料理店。地魚の料理が中心。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ312件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%8D%E3%82%81+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 熱海の宿 */}
+            <div id="atami-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 熱海の宿（4軒／海を望む温泉と朝食プランのある宿が人気）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1656%2F1656.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 熱海後楽園ホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ3,312件）／ ¥12,320〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7666%2F7666.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 秀花園湯の花膳 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.59（口コミ1,494件）／ ¥8,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16668%2F16668.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 古屋旅館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.84（口コミ577件）／ ¥39,930〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7616%2F7616.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      熱海温泉 味と湯の宿 ニューとみよし ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.58（口コミ2,338件）／ ¥30,800〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 周辺スポット一覧 */}
+            <div id="atami-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海駅・平和通り商店街</p>
+                  <p className="text-stone-600">駅前に広がる屋根付きの食べ歩き・土産商店街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E5%92%8C%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海サンビーチ</p>
+                  <p className="text-stone-600">ヤシ並木が続く開放的な海辺の散策スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E3%82%B5%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">MOA美術館</p>
+                  <p className="text-stone-600">相模灘を一望できる高台に建つ美術館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=MOA%E7%BE%8E%E8%A1%93%E9%A4%A8+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">来宮神社</p>
+                  <p className="text-stone-600">樹齢2,000年超の大楠で知られるパワースポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">起雲閣（文豪ゆかりの庭園を静かに鑑賞できる熱海の穴場名所）</p>
+                  <p className="text-stone-600">大正・昭和の文豪にも愛された歴史的建造物と庭園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%B5%B7%E9%9B%B2%E9%96%A3+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海城</p>
+                  <p className="text-stone-600">錦ヶ浦の山頂から熱海市街と海を見渡す展望スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E5%9F%8E+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱海梅園</p>
+                  <p className="text-stone-600">早咲きの梅や秋の紅葉で知られる自然公園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E6%A2%85%E5%9C%92+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 6. 移動の選択肢ブロック */}
+            <div id="atami-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                6. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                東京からは<strong>東海道新幹線で熱海まで約40分</strong>で到着し、駅から商店街と海までは徒歩圏内です。熱海は坂の町なので、歩くルートは「上って下る」より<strong>「バスで上がって歩いて下る」</strong>組み立てが楽です。市内の移動に車は不要で、レンタカーは使いません。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* ⛩️ 広島「宮島 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "hiroshima" && (
+        <section id="miyajima-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              MIYAJIMA AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              宮島 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              宮島で有名なものといえば、厳島神社の大鳥居と名物のあなごめし・焼き牡蠣・もみじ饅頭。島内完結のガイドを紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="宮島エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 宮島ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#miyajima-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#miyajima-anago" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. あなごめし</a>
+                <a href="#miyajima-kaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 牡蠣</a>
+                <a href="#miyajima-momiji" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. もみじ饅頭・食べ歩き</a>
+                <a href="#miyajima-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 宮島の宿</a>
+                <a href="#miyajima-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#miyajima-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="miyajima-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 宮島の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">⛩️ 島に泊まるパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>14:00</strong> フェリーで宮島へ、<a href="#miyajima-hotels" className="text-teal-800 underline font-bold">宮島の宿</a>に荷物を預ける</li>
+                    <li><strong>15:00</strong> 表参道商店街で焼き牡蠣ともみじ饅頭</li>
+                    <li><strong>16:00</strong> 厳島神社を参拝</li>
+                    <li><strong>夕方</strong> 日帰り客が引けた境内で大鳥居をゆっくり</li>
+                    <li><strong>夜</strong> 夕食は宿で、食後は夜の静かな宮島を散歩</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">⛴️ 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:30</strong> 宮島口で「あなごめし うえの」の早めの昼食</li>
+                    <li><strong>11:30</strong> フェリーで宮島へ</li>
+                    <li><strong>12:00</strong> 厳島神社と大鳥居（干潮なら鳥居の近くまで歩ける）</li>
+                    <li><strong>13:30</strong> 商店街で食べ歩き</li>
+                    <li><strong>15:00</strong> ロープウェイで弥山へ</li>
+                    <li><strong>17:00</strong> フェリーで宮島口へ戻る</li>
+                  </ul>
+                </div>
+              </div>
+              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
+                ※大鳥居の景観は潮の満ち引きで大きく変わるため、干潮・満潮の時刻によって散策の組み立てが変わります。あわせて、弥山へ上がるロープウェイの最終時刻も事前にご確認ください。
+              </p>
+            </div>
+
+            {/* 2. あなごめし */}
+            <div id="miyajima-anago" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. あなごめし（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">あなごめし うえの</h4>
+                <p className="text-xs text-stone-600">宮島口の老舗。明治34年創業とされ、穴子の骨で取った出汁で炊くご飯と蒲焼きが看板。宮島に渡る前後の昼食の定番。</p>
+                <p className="text-xs font-bold text-amber-700">★4.3（口コミ509件）</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%AA%E3%81%94%E3%82%81%E3%81%97+%E3%81%86%E3%81%88%E3%81%AE+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E5%8F%A3" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 3. 牡蠣 */}
+            <div id="miyajima-kaki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 牡蠣（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">牡蠣屋</h4>
+                  <p className="text-xs text-stone-600">宮島の牡蠣専門店。焼き牡蠣から牡蠣フライまで牡蠣づくしの定食が名物。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%89%A1%E8%A0%A3%E5%B1%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">焼がきのはやし</h4>
+                  <p className="text-xs text-stone-600">表参道商店街の牡蠣料理の老舗。目の前で焼き上げる焼がきが看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8C%E3%81%8D%E3%81%AE%E3%81%AF%E3%82%84%E3%81%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. もみじ饅頭と食べ歩き */}
+            <div id="miyajima-momiji" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. もみじ饅頭と食べ歩き（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">紅葉堂本店</h4>
+                  <p className="text-xs text-stone-600">サクサクの「揚げもみじ」で知られる店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%91%89%E5%A0%82%E6%9C%AC%E5%BA%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">やまだ屋</h4>
+                  <p className="text-xs text-stone-600">もみじ饅頭の老舗。手焼き体験ができる店舗もある。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%BE%E3%81%A0%E5%B1%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
+                ※島内のマナー：島の鹿には食べ物を与えないでください。また、食べ歩きのゴミは各自で持ち帰るようご協力ください。
+              </p>
+            </div>
+
+            {/* 5. 宮島の宿 */}
+            <div id="miyajima-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 宮島の宿（4軒／島内に泊まれば朝の静かな参拝と宿の朝食が楽しめる）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F6271%2F6271.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      宮島潮湯温泉 錦水館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.7（口コミ1,066件）／ ¥29,700〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7754%2F7754.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      安芸グランドホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★3.97（口コミ2,131件）／ ¥11,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F6030%2F6030.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      宮浜温泉 旅館 かんざき ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.54（口コミ285件）／ ¥8,250〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18848%2F18848.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      宮島グランドホテル 有もと ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.59（口コミ1,315件）／ ¥14,200〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 周辺スポット一覧 */}
+            <div id="miyajima-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">厳島神社・大鳥居</p>
+                  <p className="text-stone-600">海上に建つ社殿と大鳥居で知られる世界遺産。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">宮島表参道商店街</p>
+                  <p className="text-stone-600">焼き牡蠣やもみじ饅頭、土産店が並ぶメイン通り。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E8%A1%A8%E5%8F%82%E9%81%93%E5%95%86%E5%BA%97%E8%A1%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">弥山・宮島ロープウェイ</p>
+                  <p className="text-stone-600">瀬戸内海の多島美を一望できる宮島の最高峰。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">五重塔・千畳閣</p>
+                  <p className="text-stone-600">厳島神社を見下ろす高台に建つ歴史的建造物。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E7%95%B3%E9%96%A3+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大聖院（厳島神社の奥に佇む静かな穴場寺院）</p>
+                  <p className="text-stone-600">宮島最古の寺院。弥山登山の起点にも近い。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E9%99%A2+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">宮島水族館</p>
+                  <p className="text-stone-600">瀬戸内海の生き物を展示する体験型水族館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E6%B0%B4%E6%97%8F%E9%A4%A8+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">宮島桟橋・宮島口</p>
+                  <p className="text-stone-600">JR・広電とフェリーが接続する宮島観光の玄関口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E6%A1%9F%E6%A9%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 7. 移動の選択肢ブロック */}
+            <div id="miyajima-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                7. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                広島駅からは<strong>JR山陽本線で宮島口まで約30分、そこからフェリーで約10分</strong>で到着します（路面電車・広電でもアクセス可能）。島内は徒歩が基本で、車は宮島口に置いて渡るのが正解のため、島内でのレンタカーは不要です。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。また、潮の満ち引きで大鳥居の見え方が変わるため、干潮・満潮の時刻は事前にご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* 🏯 愛知「名古屋 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "aichi" && (
+        <section id="nagoya-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              NAGOYA AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              名古屋 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              名古屋で有名なものといえば、ひつまぶし・味噌カツ・手羽先・モーニングなどの名古屋めし。定番の名物店をまとめて紹介します。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="名古屋エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 名古屋ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#nagoya-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#nagoya-hitsumabushi" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. ひつまぶし</a>
+                <a href="#nagoya-miso" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 味噌カツ・味噌煮込み</a>
+                <a href="#nagoya-tebasaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 手羽先・夜の名古屋めし</a>
+                <a href="#nagoya-morning" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. モーニング</a>
+                <a href="#nagoya-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 名古屋の宿</a>
+                <a href="#nagoya-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                <a href="#nagoya-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="nagoya-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 名古屋の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🏯 観光・宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:00</strong> 名古屋駅着、荷物を<a href="#nagoya-hotels" className="text-teal-800 underline font-bold">名古屋の宿</a>へ</li>
+                    <li><strong>10:30</strong> 名古屋城と本丸御殿</li>
+                    <li><strong>13:00</strong> 矢場とんで味噌カツ</li>
+                    <li><strong>15:00</strong> 大須商店街をぶらぶら</li>
+                    <li><strong>18:00</strong> 世界の山ちゃんで手羽先とビール</li>
+                    <li><strong>夜</strong> 栄の夜景で締め</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">☕ 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>9:00</strong> 喫茶店でモーニング（名古屋ならではの朝食文化を体験）</li>
+                    <li><strong>10:30</strong> 熱田神宮を参拝</li>
+                    <li><strong>12:00</strong> あつた蓬莱軒でひつまぶし</li>
+                    <li><strong>14:30</strong> 大須商店街</li>
+                    <li><strong>17:00</strong> 味仙の台湾ラーメンで締め</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. ひつまぶし */}
+            <div id="nagoya-hitsumabushi" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. ひつまぶし（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">あつた蓬莱軒 本店</h4>
+                <p className="text-xs text-stone-600">1873年創業の老舗うなぎ店。「ひつまぶし」の名付け親とされ、そのまま・薬味・出汁茶漬けの3通りの食べ方が定番。熱田神宮の近く。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%A4%E3%81%9F%E8%93%AC%E8%8E%B1%E8%BB%92+%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 3. 味噌カツと味噌煮込み */}
+            <div id="nagoya-miso" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 味噌カツと味噌煮込み（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">矢場とん 矢場町本店</h4>
+                  <p className="text-xs text-stone-600">1947年創業のみそかつの老舗。わらじとんかつ定食2,000円。味噌ダレは1年半熟成させた豆味噌がベース。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%9F%A2%E5%A0%B4%E3%81%A8%E3%82%93+%E7%9F%A2%E5%A0%B4%E7%94%BA%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">山本屋総本家</h4>
+                  <p className="text-xs text-stone-600">味噌煮込みうどんの老舗。土鍋でぐつぐつ煮えたうどんが看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%9C%AC%E5%B1%8B%E7%B7%8F%E6%9C%AC%E5%AE%B6+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 手羽先と夜の名古屋めし */}
+            <div id="nagoya-tebasaki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 手羽先と夜の名古屋めし（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">世界の山ちゃん 本店</h4>
+                  <p className="text-xs text-stone-600">「幻の手羽先」で知られる居酒屋。コショウの効いた秘伝のタレと二度揚げが特徴。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%96%E7%95%8C%E3%81%AE%E5%B1%B1%E3%81%A1%E3%82%83%E3%82%93+%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">風来坊</h4>
+                  <p className="text-xs text-stone-600">手羽先唐揚の元祖とされる店。甘辛ダレとゴマの風味。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%9D%A5%E5%9D%8A+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">味仙</h4>
+                  <p className="text-xs text-stone-600">台湾ラーメンの発祥とされる店。唐辛子とニンニクの効いた辛口ミンチが看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E4%BB%99+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. モーニング */}
+            <div id="nagoya-morning" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. モーニング（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">コンパル</h4>
+                <p className="text-xs text-stone-600">名古屋の老舗喫茶チェーン。ドリンク代だけでトースト等が付くモーニングと、エビフライサンドで知られる。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%B3%E3%83%91%E3%83%AB+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 6. 名古屋の宿 */}
+            <div id="nagoya-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 名古屋の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F2046%2F2046.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      名古屋観光ホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.55（口コミ4,490件）／ ¥8,550〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F12543%2F12543.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      名古屋マリオットアソシアホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.63（口コミ5,032件）／ ¥16,500〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F158556%2F158556.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      名古屋ＪＲゲートタワーホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.48（口コミ1,381件）／ ¥12,370〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1410%2F1410.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ヒルトン名古屋 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.42（口コミ1,944件）／ ¥10,706〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 周辺スポット一覧 */}
+            <div id="nagoya-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">名古屋駅</p>
+                  <p className="text-stone-600">新幹線・私鉄・地下鉄が集まる東海地方の拠点駅。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">名古屋城・本丸御殿</p>
+                  <p className="text-stone-600">金の鯱鉾と復元された豪華絢爛な本丸御殿が見どころ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱田神宮</p>
+                  <p className="text-stone-600">三種の神器のひとつ草薙神剣を祀る由緒ある神社。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大須商店街</p>
+                  <p className="text-stone-600">食べ歩き・古着・サブカルチャーが混在する商店街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%A0%88%E5%95%86%E5%BA%97%E8%A1%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">栄・オアシス21と中部電力 MIRAI TOWER</p>
+                  <p className="text-stone-600">水の宇宙船とテレビ塔の夜景が楽しめる栄のランドマーク。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B921+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">トヨタ産業技術記念館（見応え十分の穴場博物館スポット）</p>
+                  <p className="text-stone-600">繊維機械と自動車のものづくりの歴史を学べる博物館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">名古屋港水族館</p>
+                  <p className="text-stone-600">シャチやイルカのパフォーマンスが人気の大型水族館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 8. 移動の選択肢ブロック */}
+            <div id="nagoya-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                8. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                市内は名古屋駅を拠点に<strong>地下鉄と徒歩で完結</strong>します（名古屋城・大須・栄・熱田神宮は全て地下鉄圏内）。一方、知多半島（南知多温泉など）へ足を延ばす日帰りドライブには車が便利です。
+              </p>
+              <p className="text-xs">
+                <a
+                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  className="text-amber-800 underline font-bold"
+                >
+                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                </a>
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月9日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* 2. ☕ オススメ絶景＆レトロカフェ・スイーツ特集セクション */}
       ,{prefInfo.cafes && prefInfo.cafes.length > 0 && (
