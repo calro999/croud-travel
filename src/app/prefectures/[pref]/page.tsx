@@ -566,6 +566,278 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 🏮 東京「浅草 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "tokyo" && (
+        <section id="asakusa-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              ASAKUSA AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              浅草 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              雷門・仲見世・浅草寺・ホッピー通り周辺で完結する観光・食べ歩き・老舗グルメ・宿のタイムテーブル型ガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="浅草エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 浅草エリアガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#asakusa-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#asakusa-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 仲見世・浅草の食べ歩き</a>
+                <a href="#asakusa-lunch" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 浅草の老舗で昼食</a>
+                <a href="#asakusa-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 浅草の喫茶・甘味</a>
+                <a href="#asakusa-hoppy" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 夜はホッピー通り</a>
+                <a href="#asakusa-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 浅草・田原町周辺の宿</a>
+                <a href="#asakusa-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                <a href="#asakusa-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="asakusa-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 浅草の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>9:00</strong> 雷門から仲見世通りへ</li>
+                    <li><strong>9:30</strong> 浅草寺にお参り</li>
+                    <li><strong>10:30</strong> 仲見世で名物を食べ比べ</li>
+                    <li><strong>12:00</strong> 老舗の天丼で昼食</li>
+                    <li><strong>14:00</strong> かっぱ橋道具街</li>
+                    <li><strong>15:30</strong> フルーツパーラーでパフェ</li>
+                    <li><strong>17:00</strong> 隅田川沿いから東京スカイツリーの夕景</li>
+                    <li><strong>18:30</strong> ホッピー通りで煮込みと一杯</li>
+                    <li><strong>夜</strong> <a href="#asakusa-hotels" className="text-teal-800 underline font-bold">浅草・田原町周辺の宿</a>へ</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🏮 地元デートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>13:00</strong> 浅草集合</li>
+                    <li><strong>14:00</strong> 仲見世と新仲見世をぶらぶら</li>
+                    <li><strong>15:00</strong> フルーツパーラーでお茶</li>
+                    <li><strong>16:30</strong> 隅田川沿いを散歩</li>
+                    <li><strong>18:00</strong> ホッピー通りではしご酒、締めに牛めし</li>
+                  </ul>
+                </div>
+              </div>
+              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
+                ※仲見世通りのマナーとして、食べ物は歩きながら食べず、買った店の前で食べるようにしてください。
+              </p>
+            </div>
+
+            {/* 2. 仲見世・浅草の食べ歩き名物 */}
+            <div id="asakusa-tabearuki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 仲見世・浅草の食べ歩き名物（5軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">大学いも千葉屋</h4>
+                  <p className="text-xs text-stone-600">花やしき裏手・言問通り。昭和25年創業。蜜たっぷりの大学いもと切り揚げ。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.5（口コミ1,045件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%AD%A6%E3%81%84%E3%82%82%E5%8D%83%E8%91%89%E5%B1%8B+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">杵屋 仲見世本店</h4>
+                  <p className="text-xs text-stone-600">揚げおかきが看板。週末は店頭で揚げたても。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ102件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B5%E5%B1%8B+%E4%BB%B2%E8%A6%8B%E4%B8%96%E6%9C%AC%E5%BA%97+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">木村家人形焼本舗</h4>
+                  <p className="text-xs text-stone-600">人形焼の老舗。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ145件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E6%9D%91%E5%AE%B6%E4%BA%BA%E5%BD%A2%E7%84%BC%E6%9C%AC%E8%88%97+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">浅草九重</h4>
+                  <p className="text-xs text-stone-600">最高級のごま油でその場で揚げるあげまんじゅう。1個200円〜、味は13種類。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E4%B9%9D%E9%87%8D+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">おいもやさん興伸 浅草仲見世店</h4>
+                  <p className="text-xs text-stone-600">大学いも200g 740円〜。スイートポテト1個370円。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%84%E3%82%82%E3%82%84%E3%81%95%E3%82%93%E8%88%88%E4%BC%B8+%E6%B5%85%E8%8D%89%E4%BB%B2%E8%A6%8B%E4%B8%96%E5%BA%97+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 浅草の老舗で昼食 */}
+            <div id="asakusa-lunch" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 浅草の老舗で昼食（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">大黒家天麩羅 本店</h4>
+                  <p className="text-xs text-stone-600">明治20年創業。ごま油だけで揚げ、濃い甘辛ダレにくぐらせる江戸前天丼が名物。予算の目安2,000円〜。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%BB%92%E5%AE%B6%E5%A4%A9%E9%BA%A9%E7%BE%85+%E6%9C%AC%E5%BA%97+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">雷門 三定</h4>
+                  <p className="text-xs text-stone-600">天保8年（1837年）創業。現存する日本最古の天ぷら屋として知られる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%9B%B7%E9%96%80+%E4%B8%89%E5%AE%9A+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 浅草の喫茶・甘味 */}
+            <div id="asakusa-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 浅草の喫茶・甘味（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">フルーツパーラーゴトー</h4>
+                  <p className="text-xs text-stone-600">昭和21年創業。季節の果物のパフェとフルーツサンド。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B4%E3%83%88%E3%83%BC+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">パンのペリカン</h4>
+                  <p className="text-xs text-stone-600">昭和17年創業。食パンとロールパンだけを焼き続けるパン店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%81%AE%E3%83%9A%E3%83%AA%E3%82%AB%E3%83%B3+%E5%8F%B0%E6%9D%B1%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 夜はホッピー通り */}
+            <div id="asakusa-hoppy" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 夜はホッピー通り（2軒）
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                浅草寺の西側に大衆酒場が並ぶ通りで、牛すじ煮込みとホッピー（焼酎を割るビールテイスト飲料）が名物です。「煮込み通り」の別名があり、昼から店先の席で飲めるのも魅力です。
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">正ちゃん</h4>
+                  <p className="text-xs text-stone-600">1951年（昭和26年）創業。創業時から継ぎ足す牛煮込みが看板で、ご飯にかけた「牛めし」も名物。住所：台東区浅草2-7-13。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%AD%A3%E3%81%A1%E3%82%83%E3%82%93+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%892-7-13" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">鈴芳</h4>
+                  <p className="text-xs text-stone-600">韓国風のピリ辛牛すじ煮込み。正ちゃんの甘辛と食べ比べるはしごが定番。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%88%B4%E8%8A%B3+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 浅草・田原町周辺の宿 */}
+            <div id="asakusa-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 浅草・田原町周辺の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">変なホテルプレミア東京 浅草田原町</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.32（口コミ564件）／ ¥4,920〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F176643%2F176643.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      天然温泉 凌雲の湯 御宿 野乃浅草（ドーミーイン・御宿野乃 ホテルズグループ） ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.47（口コミ950件）／ ¥13,280〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F179075%2F179075.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      浅草東武ホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.21（口コミ481件）／ ¥11,890〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F819%2F819.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      展望大浴場あさひ湯 ドーミーインＥＸＰＲＥＳＳ浅草（ドーミーイン・御宿野乃 ホテルズグループ） ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.18（口コミ3,991件）／ ¥8,222〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 周辺スポット一覧 */}
+            <div id="asakusa-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">雷門</p>
+                  <p className="text-stone-600">大提灯で知られる浅草の象徴的な入口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%9B%B7%E9%96%80+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">仲見世通り</p>
+                  <p className="text-stone-600">雷門から浅草寺へ続く日本有数の門前商店街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BB%B2%E8%A6%8B%E4%B8%96%E9%80%9A%E3%82%8A+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">浅草寺・宝蔵門</p>
+                  <p className="text-stone-600">都内最古の寺院・本堂と大わらじの宝蔵門。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E5%AF%BA+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">浅草文化観光センター</p>
+                  <p className="text-stone-600">雷門向かい。8階展望テラスから浅草を一望。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E6%96%87%E5%8C%96%E8%A6%B3%E5%85%89%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">浅草花やしき</p>
+                  <p className="text-stone-600">日本最古の遊園地。レトロなアトラクションが人気。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E8%8A%B1%E3%82%84%E3%81%97%E3%81%8D+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">隅田川・吾妻橋</p>
+                  <p className="text-stone-600">スカイツリーと川沿いの夕景を望む散策スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%BE%E5%A6%BB%E6%A9%8B+%E5%8F%B0%E6%9D%B1%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">東京スカイツリー</p>
+                  <p className="text-stone-600">浅草から徒歩や東武線でアクセスできる展望塔。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%84%E3%83%AA%E3%83%BC" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">かっぱ橋道具街</p>
+                  <p className="text-stone-600">調理器具や食器、食品サンプルが揃う問屋街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A3%E3%81%B1%E6%A9%8B%E9%81%93%E5%85%B7%E8%A1%97+%E5%8F%B0%E6%9D%B1%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">ホッピー通り</p>
+                  <p className="text-stone-600">牛すじ煮込みとホッピーで賑わう大衆酒場街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%83%E3%83%94%E3%83%BC%E9%80%9A%E3%82%8A+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 8. 移動の選択肢ブロック */}
+            <div id="asakusa-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                8. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                浅草周辺は<strong>電車（銀座線・都営浅草線・東武スカイツリーライン・つくばエクスプレス）と徒歩が基本</strong>で、レンタカーは不要です。なお、浅草寺の早朝は人が少なく、仲見世の店が開く前の静かな参拝ができます。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 📝 北海道ページ限定 編集層（選び方＋実データTOP10） */}
       {prefInfo.slug === "hokkaido" && (
         <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
