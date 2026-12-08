@@ -2081,6 +2081,292 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 </div>
               )}
 
+              {/* 🐙 大阪府「道頓堀・なんば（ミナミ）」タイムテーブル型エリアガイド */}
+              {prefInfo.slug === "osaka" && subArea.areaName === "難波・梅田・ベイエリア" && (
+                <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+                  {/* セクション内目次 */}
+                  <nav aria-label="ミナミエリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                    <p className="text-xs font-black text-emerald-950">📌 道頓堀・なんば（ミナミ）エリアガイド目次（ページ内ジャンプ）</p>
+                    <div className="flex flex-wrap gap-2 text-xs">
+                      <a href="#minami-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                      <a href="#minami-takoyaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 道頓堀のたこ焼き</a>
+                      <a href="#minami-okonomiyaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. お好み焼き</a>
+                      <a href="#minami-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 道頓堀・心斎橋カフェ</a>
+                      <a href="#minami-izakaya" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 夜は法善寺横丁・道頓堀</a>
+                      <a href="#minami-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. なんば・道頓堀徒歩圏の宿</a>
+                      <a href="#minami-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                      <a href="#minami-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+                    </div>
+                  </nav>
+
+                  {/* 1. 観光タイムテーブル */}
+                  <div id="minami-timetable" className="space-y-4">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      1. 道頓堀・なんばの観光タイムテーブル（時刻は目安）
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                        <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン（ミナミ完結・電車と徒歩）</h4>
+                        <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                          <li><strong>11:00</strong> なんば着 → 黒門市場で食べ歩き</li>
+                          <li><strong>12:30</strong> 道頓堀でたこ焼き・お好み焼きの食べ比べ</li>
+                          <li><strong>14:00</strong> 心斎橋筋商店街・アメリカ村で買い物</li>
+                          <li><strong>16:00</strong> 法善寺横丁を散策しカフェ休憩</li>
+                          <li><strong>18:00</strong> 道頓堀川沿いで夕食</li>
+                          <li><strong>20:00</strong> 夜の道頓堀（グリコサインと川沿いの夜景）</li>
+                          <li><strong>夜</strong> <a href="#minami-hotels" className="text-teal-800 underline font-bold">なんばの宿（徒歩圏）</a>へ</li>
+                        </ul>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                        <h4 className="font-bold text-sm text-amber-900">🎭 地元デートパターン</h4>
+                        <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                          <li><strong>13:00</strong> なんばグランド花月で笑う</li>
+                          <li><strong>15:30</strong> 心斎橋・アメリカ村で買い物とカフェ</li>
+                          <li><strong>17:30</strong> 法善寺横丁を歩く</li>
+                          <li><strong>18:30</strong> 法善寺の割烹で少し良いディナー</li>
+                          <li><strong>20:30</strong> 道頓堀の夜景で締め</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 2. 道頓堀のたこ焼き */}
+                  <div id="minami-takoyaki" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      2. 道頓堀のたこ焼き（5軒）
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">たこ焼き道楽 わなか 道頓堀店</h4>
+                        <p className="text-xs font-bold text-amber-700">★4.2（口コミ1,687件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D%E9%81%93%E6%A5%BD+%E3%82%8F%E3%81%AA%E3%81%8B+%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">たこ焼十八番 道頓堀店</h4>
+                        <p className="text-xs font-bold text-amber-700">★4.1（口コミ2,114件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%93%E7%84%BC%E5%8D%81%E5%85%AB%E7%95%AA+%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">あっちち本舗 道頓堀本店</h4>
+                        <p className="text-xs font-bold text-amber-700">★3.9（口コミ2,762件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%A3%E3%81%A1%E3%81%A1%E6%9C%AC%E8%88%97+%E9%81%93%E9%A0%93%E5%A0%80%E6%9C%AC%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">本家大たこ 道頓堀本店</h4>
+                        <p className="text-xs font-bold text-amber-700">★3.9（口コミ1,449件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E5%AE%B6%E5%A4%A7%E3%81%9F%E3%81%93+%E9%81%93%E9%A0%93%E5%A0%80%E6%9C%AC%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">踊りだこ</h4>
+                        <p className="text-xs text-stone-600">イイダコが丸ごと入る。</p>
+                        <p className="text-xs font-bold text-amber-700">★3.8（口コミ369件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E8%B8%8A%E3%82%8A%E3%81%A0%E3%81%93+%E9%81%93%E9%A0%93%E5%A0%80+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 3. お好み焼き */}
+                  <div id="minami-okonomiyaki" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      3. 道頓堀・なんばのお好み焼き（5軒）
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">美津の</h4>
+                        <p className="text-xs text-stone-600">道頓堀1-4-15。昭和20年創業、ミシュラン ビブグルマン掲載。名物「山芋焼」（小麦粉を使わない生地）。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E6%B4%A5%E3%81%AE+%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%81%93%E9%A0%93%E5%A0%801-4-15" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">味乃家 本店</h4>
+                        <p className="text-xs text-stone-600">難波1-7-16。なんばの老舗。豚お好み焼き1,100円。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E4%B9%83%E5%AE%B6+%E6%9C%AC%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%9B%A3%E6%B3%A21-7-16" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">千房 道頓堀ビル店</h4>
+                        <p className="text-xs text-stone-600">名物「道頓堀焼」。全国区の知名度で入りやすい。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E6%88%BF+%E9%81%93%E9%A0%93%E5%A0%80%E3%83%93%E3%83%AB%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">福太郎 本店</h4>
+                        <p className="text-xs text-stone-600">千日前。ねぎ焼きと豚玉で有名。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%A4%AA%E9%83%8E+%E6%9C%AC%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">おかる</h4>
+                        <p className="text-xs text-stone-600">千日前1-9-19。豚玉1,000円。マヨネーズアートで有名。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%8B%E3%82%8B+%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%83%E6%97%A5%E5%89%8D1-9-19" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 4. カフェ */}
+                  <div id="minami-cafe" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      4. 道頓堀・心斎橋のカフェ（2軒）
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">Pivot BASE Cafe &amp; Bar @Dotonbori</h4>
+                        <p className="text-xs text-stone-600">道頓堀川沿い。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.6（口コミ1,407件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Pivot+BASE+Cafe+%26+Bar+%40Dotonbori+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">STREAMER COFFEE COMPANY 心斎橋店</h4>
+                        <p className="text-xs text-stone-600">アメリカ村。ラテアートの世界チャンピオンが創業した店。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=STREAMER+COFFEE+COMPANY+%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 5. 夜は法善寺横丁・道頓堀で */}
+                  <div id="minami-izakaya" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      5. 夜は法善寺横丁・道頓堀で（4軒）
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">道頓堀酒場 くれおーる</h4>
+                        <p className="text-xs text-stone-600">粉もんも食べられる居酒屋。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.7（口コミ1,210件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%81%93%E9%A0%93%E5%A0%80%E9%85%92%E5%A0%B4+%E3%81%8F%E3%82%8C%E3%81%8A%E3%83%BC%E3%82%8B+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">かに源 法善寺店</h4>
+                        <p className="text-xs text-stone-600">カニ料理。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.7（口コミ548件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%AB%E6%BA%90+%E6%B3%95%E5%96%84%E5%AF%BA%E5%BA%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">現代割烹 法善寺 momo</h4>
+                        <p className="text-xs text-stone-600">法善寺横丁の割烹。コース7,000円〜。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.4（口コミ86件）</p>
+                        <div className="flex flex-wrap gap-3 text-xs">
+                          <a href="https://www.google.com/maps/search/?api=1&query=%E7%8F%BE%E4%BB%A3%E5%89%B2%E7%83%B9+%E6%B3%95%E5%96%84%E5%AF%BA+momo+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                          <a href="https://houzenji-momo.owst.jp/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                        </div>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">法善寺 浅草</h4>
+                        <p className="text-xs text-stone-600">横丁で80年余りのてっちり（ふぐ）の老舗。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.6（口コミ156件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E6%B3%95%E5%96%84%E5%AF%BA+%E6%B5%85%E8%8D%89+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 6. なんば・道頓堀から徒歩圏の宿 */}
+                  <div id="minami-hotels" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      6. なんば・道頓堀から徒歩圏の宿（4軒）
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                        <h4 className="font-bold text-sm text-stone-900">スイスホテル南海大阪</h4>
+                        <p className="text-xs text-stone-600">なんば駅直結。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.6 ／ ¥17,100〜</p>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                        <h4 className="font-bold text-sm text-stone-900">ホテルロイヤルクラシック大阪</h4>
+                        <p className="text-xs font-bold text-amber-700">★4.65 ／ ¥15,200〜</p>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                        <h4 className="font-bold text-sm text-stone-900">ホテル日航大阪</h4>
+                        <p className="text-xs text-stone-600">心斎橋。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.51 ／ ¥5,525〜</p>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                        <h4 className="font-bold text-sm text-stone-900">KOKO HOTEL 大阪心斎橋</h4>
+                        <p className="text-xs font-bold text-amber-700">★4.4 ／ ¥3,300〜</p>
+                      </div>
+                    </div>
+                    <p className="text-xs pt-1">
+                      <Link href="/posts/autumn-osaka-minami-10selection/" className="text-teal-800 underline font-bold">
+                        → ミナミ・なんば周辺のおすすめ宿10選特集を見る
+                      </Link>
+                    </p>
+                  </div>
+
+                  {/* 7. 周辺スポット一覧 */}
+                  <div id="minami-spots" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      7. 周辺スポット一覧
+                    </h3>
+                    <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">道頓堀・戎橋（グリコサイン）</p>
+                        <p className="text-stone-600">ミナミの象徴的な撮影スポット・川沿い散策エリア。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%81%93%E9%A0%93%E5%A0%80+%E6%88%8E%E6%A9%8B+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">心斎橋筋商店街</p>
+                        <p className="text-stone-600">雨でも歩ける大型アーケード商店街。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B%E5%95%86%E5%BA%97%E8%A1%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">アメリカ村</p>
+                        <p className="text-stone-600">古着・カフェ・カルチャーが集まる若者の街。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%9D%91+%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">なんばグランド花月</p>
+                        <p className="text-stone-600">吉本新喜劇や漫才を毎日楽しめるお笑いの殿堂。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%AA%E3%82%93%E3%81%B0%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E8%8A%B1%E6%9C%88+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">法善寺・法善寺横丁</p>
+                        <p className="text-stone-600">水掛不動尊と石畳の老舗飲食店が並ぶ風情ある横丁。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E6%B3%95%E5%96%84%E5%AF%BA%E6%A8%AA%E4%B8%81+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">黒門市場</p>
+                        <p className="text-stone-600">鮮魚・果物・食べ歩きグルメが揃う大阪の台所。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">千日前道具屋筋商店街</p>
+                        <p className="text-stone-600">たこ焼き器や調理器具・食品サンプルが並ぶ専門商店街。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E6%97%A5%E5%89%8D%E9%81%93%E5%85%B7%E5%B1%8B%E7%AD%8B%E5%95%86%E5%BA%97%E8%A1%97+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">なんばパークス</p>
+                        <p className="text-stone-600">南海なんば駅直結の複合商業施設・屋上庭園。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">大阪高島屋</p>
+                        <p className="text-stone-600">なんば駅直上の老舗百貨店・お土産購入に便利。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E9%AB%98%E5%B3%B6%E5%B1%8B+%E5%A4%A7%E9%98%AA%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  {/* 8. 移動の選択肢ブロック */}
+                  <div id="minami-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                    <h3 className="text-base font-black text-emerald-950">
+                      8. 移動の選択肢
+                    </h3>
+                    <p className="text-xs text-stone-700 leading-relaxed">
+                      ミナミの市内観光は、駐車場が高く数も少ないため<strong>電車・徒歩が基本</strong>です。一方、箕面・奈良・神戸方面へ日帰りドライブに出かける場合は、レンタカーがあると足を延ばしやすくなります。
+                    </p>
+                    <p className="text-xs">
+                      <a
+                        href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                        target="_blank"
+                        rel="sponsored noopener noreferrer"
+                        className="text-amber-800 underline font-bold"
+                      >
+                        楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                      </a>
+                    </p>
+                  </div>
+
+                  <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+                    ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+                  </p>
+                </div>
+              )}
+
               {/* 🗺️ エリア徹底解説＆アクセス・所要時間比較ガイド */}
               <div className="space-y-4">
                 <h3 className="text-base font-bold font-journal-serif text-emerald-950 flex items-center gap-2"><span>{subArea.areaName}の絶対外せない観光名所＆みどころ</span></h3>
