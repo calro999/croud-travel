@@ -4602,7 +4602,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             {/* 6. 周辺スポット一覧 */}
             <div id="atami-spots" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                5. 周辺スポット一覧
+                6. 周辺スポット一覧
               </h3>
               <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
                 <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
@@ -4646,7 +4646,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             {/* 7. 移動の選択肢ブロック */}
             <div id="atami-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
               <h3 className="text-base font-black text-emerald-950">
-                6. 移動の選択肢
+                7. 移動の選択肢
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed">
                 東京からは<strong>東海道新幹線で熱海まで約40分</strong>で到着し、駅から商店街と海までは徒歩圏内です。熱海は坂の町なので、歩くルートは「上って下る」より<strong>「バスで上がって歩いて下る」</strong>組み立てが楽です。市内の移動に車は不要で、レンタカーは使いません。
