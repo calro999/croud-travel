@@ -1432,6 +1432,251 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 🎋 京都「嵐山・嵯峨野 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "kyoto" && (
+        <section id="arashiyama-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              ARASHIYAMA AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              嵐山・嵯峨野 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              竹林の小径・渡月橋・天龍寺周辺で完結する観光・湯豆腐・カフェ・豆腐懐石・宿のタイムテーブル型ガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="嵐山エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 嵐山・嵯峨野ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#arashiyama-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#arashiyama-yudofu" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 嵐山の湯豆腐と食事</a>
+                <a href="#arashiyama-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 嵐山のカフェ・甘味</a>
+                <a href="#arashiyama-kaiseki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 夕食の豆腐懐石</a>
+                <a href="#arashiyama-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 嵐山周辺の宿</a>
+                <a href="#arashiyama-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#arashiyama-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="arashiyama-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 嵐山の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>8:30</strong> 竹林の小径（朝は人が少なく歩きやすい）</li>
+                    <li><strong>9:15</strong> 世界遺産・天龍寺</li>
+                    <li><strong>11:00</strong> 湯豆腐の昼食</li>
+                    <li><strong>13:00</strong> 大河内山荘庭園</li>
+                    <li><strong>14:30</strong> 嵯峨野トロッコ列車か桂川沿いの散策</li>
+                    <li><strong>16:00</strong> カフェで抹茶スイーツ</li>
+                    <li><strong>17:30</strong> 渡月橋の夕景</li>
+                    <li><strong>夜</strong> 夕食か <a href="#arashiyama-hotels" className="text-teal-800 underline font-bold">嵐山周辺の宿</a>へ</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🎋 地元デートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:00</strong> 嵐電・嵐山駅（キモノフォレストと駅の足湯）</li>
+                    <li><strong>11:30</strong> 湯豆腐ランチ</li>
+                    <li><strong>13:30</strong> 竹林の小径と野宮神社</li>
+                    <li><strong>15:00</strong> 古民家カフェでお茶</li>
+                    <li><strong>17:00</strong> 渡月橋を散歩</li>
+                    <li><strong>18:30</strong> 豆腐懐石で夕食</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 嵐山の湯豆腐と食事 */}
+            <div id="arashiyama-yudofu" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 嵐山の湯豆腐と食事（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯豆腐 嵯峨野</h4>
+                  <p className="text-xs text-stone-600">竹林の中の純日本建築。メニューは湯豆腐定食が中心。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ1,238件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E8%B1%86%E8%85%90+%E5%B5%AF%E5%B3%A8%E9%87%8E+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯豆腐 竹村</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.1（口コミ610件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E8%B1%86%E8%85%90+%E7%AB%B9%E6%9D%91+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">嵯峨とうふ 稲 北店</h4>
+                  <p className="text-xs text-stone-600">自家製の嵯峨とうふと湯葉の店。</p>
+                  <p className="text-xs font-bold text-amber-700">★3.9（口コミ813件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%AF%E5%B3%A8%E3%81%A8%E3%81%86%E3%81%B5+%E7%A8%B2+%E5%8C%97%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">嵐山よしむら</h4>
+                  <p className="text-xs text-stone-600">渡月橋と嵐山を店内から望める蕎麦店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E3%82%88%E3%81%97%E3%82%80%E3%82%89+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 嵐山のカフェ・甘味 */}
+            <div id="arashiyama-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 嵐山のカフェ・甘味（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">よーじやカフェ 嵯峨野嵐山店</h4>
+                  <p className="text-xs text-stone-600">あぶらとり紙で知られる「よーじや」のカフェ。顔のラテアートのカプチーノと抹茶ロールケーキ。野宮神社の近く。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%88%E3%83%BC%E3%81%98%E3%82%84%E3%82%AB%E3%83%95%E3%82%A7+%E5%B5%AF%E5%B3%A8%E9%87%8E%E5%B5%90%E5%B1%B1%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">パンとエスプレッソと嵐山庭園</h4>
+                  <p className="text-xs text-stone-600">茅葺き屋根の古民家を改装したベーカリーカフェ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%81%A8%E3%82%A8%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%82%BD%E3%81%A8%E5%B5%90%E5%B1%B1%E5%BA%AD%E5%9C%92+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">京豆庵 京都嵯峨嵐山店</h4>
+                  <p className="text-xs text-stone-600">逆さにしても落ちないお豆腐ソフトクリームで知られる。嵐山店限定の黒ごまきな粉豆腐ソフト。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E8%B1%86%E5%BA%B5+%E4%BA%AC%E9%83%BD%E5%B5%AF%E5%B3%A8%E5%B5%90%E5%B1%B1%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 夕食の豆腐懐石 */}
+            <div id="arashiyama-kaiseki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 夕食の豆腐懐石（1軒）
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                嵐山の夜は静かで、飲食店も早く閉まる所が多いため、夕食は事前に候補を決めておくと安心です。
+              </p>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">松籟庵</h4>
+                <p className="text-xs text-stone-600">渡月橋の上流、近衛文麿の別邸と伝わる建物でいただく豆腐懐石。昼の豆腐懐石コースは4,104円〜（要予約の枠がある）。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E7%B1%9F%E5%BA%B5+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 5. 嵐山周辺の宿 */}
+            <div id="arashiyama-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 嵐山周辺の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8838%2F8838.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      京都 嵐山温泉 渡月亭 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.15（口コミ256件）／ ¥23,400〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F130702%2F130702.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      京都 嵐山温泉 花伝抄（共立リゾート） ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.45（口コミ1,999件）／ ¥25,900〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F158466%2F158466.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      翠嵐ラグジュアリーコレクションホテル京都 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.71（口コミ31件）／ ¥60,088〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F168472%2F168472.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ホーム・ステイ・椛 嵐山 京都 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ18件）／ ¥7,442〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 周辺スポット一覧 */}
+            <div id="arashiyama-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">渡月橋</p>
+                  <p className="text-stone-600">桂川に架かる嵐山の象徴的な木造欄干の橋。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B8%A1%E6%9C%88%E6%A9%8B+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">竹林の小径</p>
+                  <p className="text-stone-600">天龍寺北側から大河内山荘へ続く人気の散策路。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E6%9E%97%E3%81%AE%E5%B0%8F%E5%BE%84+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">天龍寺</p>
+                  <p className="text-stone-600">曹源池庭園で知られる世界遺産の禅寺。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E9%BE%8D%E5%AF%BA+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">野宮神社</p>
+                  <p className="text-stone-600">竹林の中に鎮座する縁結び・学業成就の神社。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">嵐電嵐山駅</p>
+                  <p className="text-stone-600">キモノフォレストや駅の足湯がある観光拠点駅。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E9%9B%BB%E5%B5%90%E5%B1%B1%E9%A7%85+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大河内山荘庭園</p>
+                  <p className="text-stone-600">京都盆地や嵐山を望む回遊式庭園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B2%B3%E5%86%85%E5%B1%B1%E8%8D%98%E5%BA%AD%E5%9C%92+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">常寂光寺</p>
+                  <p className="text-stone-600">小倉山の中腹に佇む静かな古刹。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B8%B8%E5%AF%82%E5%85%89%E5%AF%BA+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">嵯峨野トロッコ列車（トロッコ嵯峨駅）</p>
+                  <p className="text-stone-600">保津川沿いの渓谷美を走る観光列車の発着駅。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AD%E3%83%83%E3%82%B3%E5%B5%AF%E5%B3%A8%E9%A7%85+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">保津川下り</p>
+                  <p className="text-stone-600">亀岡から嵐山・渡月橋付近まで下る伝統の舟下り。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BF%9D%E6%B4%A5%E5%B7%9D%E4%B8%8B%E3%82%8A+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 7. 移動の選択肢ブロック */}
+            <div id="arashiyama-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                7. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                京都駅からは<strong>JR嵯峨野線で嵯峨嵐山駅</strong>、四条・河原町方面からは<strong>嵐電</strong>が便利です。嵐山は道が狭く駐車場も少ないため、車より<strong>電車が正解</strong>で、レンタカーは不要です。なお、竹林の小径と渡月橋は午前中が空いていて歩きやすいので早めの出発がおすすめです。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
