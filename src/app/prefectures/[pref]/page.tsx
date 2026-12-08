@@ -2147,6 +2147,258 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 🍜 福岡「博多・中洲 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "fukuoka" && (
+        <section id="hakata-nakasu-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              HAKATA &amp; NAKASU AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              博多・中洲 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              博多ラーメン・もつ鍋・中洲の屋台まで、夜が主役の街・博多と中洲を楽しむタイムテーブル型エリアガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="博多・中洲エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 博多・中洲ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#hakata-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#hakata-ramen" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 博多ラーメン総本店</a>
+                <a href="#hakata-motsunabe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. もつ鍋</a>
+                <a href="#hakata-yatai" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 中洲の屋台</a>
+                <a href="#hakata-mentaiko" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 明太子とお土産</a>
+                <a href="#hakata-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 博多・中洲周辺の宿</a>
+                <a href="#hakata-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                <a href="#hakata-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="hakata-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 博多・中洲の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚶 宿泊・観光パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>12:00</strong> 博多駅に到着、櫛田神社へ</li>
+                    <li><strong>13:00</strong> 博多ラーメンの昼食</li>
+                    <li><strong>15:00</strong> 天神・大名で買い物</li>
+                    <li><strong>18:30</strong> もつ鍋の夕食</li>
+                    <li><strong>20:30</strong> 中洲の屋台で〆の一杯</li>
+                    <li><strong>夜</strong> <a href="#hakata-hotels" className="text-teal-800 underline font-bold">博多・中洲周辺の宿</a>へ</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🏮 地元デートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>16:00</strong> 天神で合流、カフェと買い物</li>
+                    <li><strong>18:00</strong> 大名でラーメンか早めの夕食</li>
+                    <li><strong>19:30</strong> 那珂川沿いを散歩</li>
+                    <li><strong>20:00</strong> 中洲の屋台で一杯</li>
+                    <li><strong>21:30</strong> 解散</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 博多ラーメンの総本店めぐり */}
+            <div id="hakata-ramen" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 博多ラーメンの総本店めぐり（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">一蘭 本社総本店</h4>
+                  <p className="text-xs text-stone-600">中洲5-3-2。「天然とんこつラーメン」専門店の総本山で、味集中カウンターで知られる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD+%E6%9C%AC%E7%A4%BE%E7%B7%8F%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-3-2" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">一風堂 大名本店</h4>
+                  <p className="text-xs text-stone-600">大名1-13-14。1985年に大名で生まれた一風堂の本店。「白丸元味」「赤丸新味」が看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E9%A2%A8%E5%A0%82+%E5%A4%A7%E5%90%8D%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1-13-14" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多らーめん ShinShin 天神本店</h4>
+                  <p className="text-xs text-stone-600">天神3-2-19。屋台出身の店主が作る、あっさり系の博多ラーメンで地元の支持が厚い。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93+ShinShin+%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E3-2-19" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. もつ鍋 */}
+            <div id="hakata-motsunabe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. もつ鍋（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多もつ鍋 もつ雄</h4>
+                  <p className="text-xs text-stone-600">中洲の人気店。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ566件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%82%E3%81%A4%E9%8D%8B+%E3%82%82%E3%81%A4%E9%9B%84+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B2" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多もつ鍋 おおやま</h4>
+                  <p className="text-xs text-stone-600">福岡発のもつ鍋専門店。味噌味が看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%82%E3%81%A4%E9%8D%8B+%E3%81%8A%E3%81%8A%E3%82%84%E3%81%BE+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 中洲の屋台 */}
+            <div id="hakata-yatai" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 中洲の屋台（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">博多屋台 中洲 十番</h4>
+                  <p className="text-xs text-stone-600">清流公園そばの屋台。</p>
+                  <p className="text-xs font-bold text-amber-700">★3.6（口コミ287件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%B1%8B%E5%8F%B0+%E4%B8%AD%E6%B4%B2+%E5%8D%81%E7%95%AA+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">小島商店</h4>
+                  <p className="text-xs text-stone-600">キャナルシティ博多の近く。明太オムレツ700円が人気。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%B3%B6%E5%95%86%E5%BA%97+%E5%B1%8B%E5%8F%B0+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">とん吉</h4>
+                  <p className="text-xs text-stone-600">中洲中島町の屋台。昭和50年創業で、母娘で切り盛りするアットホームな店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E5%90%89+%E4%B8%AD%E6%B4%B2%E4%B8%AD%E5%B3%B6%E7%94%BA+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
+                ※屋台の歩き方：現金を用意しておき、席数が限られるため長居しすぎないのがマナーです。また、雨天や悪天候の日は休みになることがあります。
+              </p>
+            </div>
+
+            {/* 5. 明太子とお土産 */}
+            <div id="hakata-mentaiko" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 明太子とお土産（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">味の明太子 ふくや 中洲本店</h4>
+                <p className="text-xs text-stone-600">昭和24年に日本で初めて明太子を製造販売したとされる老舗。本店では試食もできる。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E3%81%AE%E6%98%8E%E5%A4%AA%E5%AD%90+%E3%81%B5%E3%81%8F%E3%82%84+%E4%B8%AD%E6%B4%B2%E6%9C%AC%E5%BA%97+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 6. 博多・中洲周辺の宿 */}
+            <div id="hakata-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 博多・中洲周辺の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1017%2F1017.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ホテルニューオータニ博多 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.42（口コミ3,765件）／ ¥10,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F65439%2F65439.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      博多天然温泉「旅人の湯」ホテルルートイン博多駅前 －博多口－ ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★3.97（口コミ3,340件）／ ¥9,950〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F163065%2F163065.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      スーパーホテルＰｒｅｍｉｅｒ博多駅・筑紫口天然温泉 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.29（口コミ2,383件）／ ¥6,700〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F172310%2F172310.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      都ホテル博多 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.62（口コミ1,234件）／ ¥18,400〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 周辺スポット一覧 */}
+            <div id="hakata-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">博多駅</p>
+                  <p className="text-stone-600">新幹線・空港地下鉄が集まる九州最大のターミナル。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%A7%85+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">櫛田神社</p>
+                  <p className="text-stone-600">博多の総鎮守。飾り山笠が一年中展示されている。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">キャナルシティ博多</p>
+                  <p className="text-stone-600">運河が流れる大型複合商業施設・ラーメンスタジアム。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">天神・大名</p>
+                  <p className="text-stone-600">百貨店やセレクトショップ・カフェが集まる繁華街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E+%E5%A4%A7%E5%90%8D+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">中洲・那珂川</p>
+                  <p className="text-stone-600">屋台とネオンが川面に映える福岡の夜の名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2+%E9%82%A3%E7%8F%82%E5%B7%9D+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大濠公園</p>
+                  <p className="text-stone-600">大きな池を囲む都心のオアシス・散歩スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">福岡タワー</p>
+                  <p className="text-stone-600">博多湾を一望できる海浜タワー。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC+%E7%A6%8F%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">太宰府天満宮</p>
+                  <p className="text-stone-600">学問の神様として知られる全国天満宮の総本宮。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE+%E7%A6%8F%E5%B2%A1%E7%9C%8C" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 8. 移動の選択肢ブロック */}
+            <div id="hakata-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                8. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                福岡空港から博多駅は<strong>地下鉄で約5分、天神まで約11分</strong>とアクセス抜群で、博多・天神・中洲の移動は地下鉄と徒歩で完結します。太宰府へは西鉄電車が便利です。市内の移動に車は不要で、レンタカーは使いません。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください（屋台は天候により休業する場合があります）。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
