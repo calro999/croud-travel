@@ -1677,6 +1677,240 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 🦀 兵庫「城崎温泉 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "hyogo" && (
+        <section id="kinosaki-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              KINOSAKI ONSEN AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              城崎温泉 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              外湯めぐりと冬の松葉ガニで楽しむ、城崎温泉完結のタイムテーブル型エリアガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="城崎温泉エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 城崎温泉ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#kinosaki-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#kinosaki-kani" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 城崎のカニ料理</a>
+                <a href="#kinosaki-sotoyu" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 外湯めぐりの歩き方</a>
+                <a href="#kinosaki-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. カフェ・甘味</a>
+                <a href="#kinosaki-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 城崎温泉の宿</a>
+                <a href="#kinosaki-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#kinosaki-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="kinosaki-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 城崎温泉の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>14:00</strong> 城崎温泉駅に到着、<a href="#kinosaki-hotels" className="text-teal-800 underline font-bold">城崎温泉の宿</a>にチェックイン</li>
+                    <li><strong>15:00</strong> 浴衣に着替えて外湯めぐり1湯目</li>
+                    <li><strong>16:30</strong> カフェでひと息</li>
+                    <li><strong>18:00</strong> 宿でカニ尽くしの夕食</li>
+                    <li><strong>20:30</strong> 夜の外湯と大谿川の柳並木を散歩</li>
+                    <li><strong>翌朝</strong> 朝風呂と温泉街の散策</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🦀 日帰りパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>11:00</strong> 城崎温泉駅に到着</li>
+                    <li><strong>11:30</strong> 海鮮の店でカニの昼食</li>
+                    <li><strong>13:00</strong> 外湯を2湯めぐる</li>
+                    <li><strong>15:00</strong> 足湯カフェでジェラート</li>
+                    <li><strong>16:00</strong> 玄武洞へ足を延ばす</li>
+                    <li><strong>17:30</strong> 駅から帰路</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 城崎のカニ料理 */}
+            <div id="kinosaki-kani" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 城崎のカニ料理（5軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">さんぽう西村屋 本店</h4>
+                  <p className="text-xs text-stone-600">老舗旅館・西村屋の食事処。ランチ限定の特撰活松葉蟹コース「初花」38,500円。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%82%93%E3%81%BD%E3%81%86%E8%A5%BF%E6%9D%91%E5%B1%8B+%E6%9C%AC%E5%BA%97+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯楽（Yuraku Kinosaki Spa＆Gardens）</h4>
+                  <p className="text-xs text-stone-600">カニ尽くしコース28,980円。日帰りでも内湯入浴つきで利用できる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%A5%BD+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">かど家</h4>
+                  <p className="text-xs text-stone-600">カニ鍋5,500円〜、冷凍カニのフルコース15,000円と予算に合わせやすい。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A9%E5%AE%B6+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">てら川</h4>
+                  <p className="text-xs text-stone-600">津居山港産タグ付き松葉ガニ専門。鮮魚店「鮮魚てらかわ」直営で、駅から徒歩2分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A6%E3%82%89%E5%B7%9D+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">おけしょう鮮魚の海中苑</h4>
+                  <p className="text-xs text-stone-600">1階の鮮魚店で選んだ魚介を2階の食事処で調理してもらえる。かに刺しとかに・えび丼。駅から徒歩3分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%91%E3%81%97%E3%82%87%E3%81%86%E9%AE%AE%E9%AD%9A%E3%81%AE%E6%B5%B7%E4%B8%AD%E8%8B%91+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 外湯めぐりの歩き方 */}
+            <div id="kinosaki-sotoyu" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 外湯めぐりの歩き方
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                城崎温泉では、7つの外湯（一の湯・里湯・地蔵湯・柳湯・鴻の湯・まんだら湯・御所の湯）を浴衣と下駄でめぐるのが昔からの流儀です。外湯ごとに造りや湯船の趣が異なり、それぞれ異なる個性を楽しめます。温泉街に宿泊すると外湯めぐりのパス（ゆめぱ）等を利用しやすく、夜や早朝も含めてゆったりと湯巡りしやすくなります。
+              </p>
+            </div>
+
+            {/* 4. 外湯めぐりの合間のカフェ・甘味 */}
+            <div id="kinosaki-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 外湯めぐりの合間のカフェ・甘味（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">短編喫茶Un</h4>
+                  <p className="text-xs text-stone-600">駅から徒歩2分のブックカフェ。約3,000冊の短編小説が並び、生バターどら焼きが名物。</p>
+                  <div className="flex flex-wrap gap-3 text-xs">
+                    <a href="https://www.google.com/maps/search/?api=1&query=%E7%9F%AD%E7%B7%A8%E5%96%AB%E8%8C%B6Un+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                    <a href="https://www.kinosaki-un.com/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                  </div>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">城崎ジェラートカフェChaya</h4>
+                  <p className="text-xs text-stone-600">元湯のそばで足湯につかりながら、手作りの城崎ジェラートと「ぷるぷる温泉たまご」が楽しめる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88%E3%82%AB%E3%83%95%E3%82%A7Chaya+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 城崎温泉の宿 */}
+            <div id="kinosaki-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 城崎温泉の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18819%2F18819.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 旅館 お宿 白山 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.26（口コミ2,734件）／ ¥15,400〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8766%2F8766.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 つちや旅館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.61（口コミ255件）／ ¥17,600〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F8509%2F8509.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 小林屋 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.92（口コミ145件）／ ¥52,800〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F41857%2F41857.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      城崎温泉 みつわ旅館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.82（口コミ215件）／ ¥10,200〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 周辺スポット一覧 */}
+            <div id="kinosaki-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">城崎温泉駅</p>
+                  <p className="text-stone-600">特急列車が発着する温泉街の玄関口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E9%A7%85+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大谿川・柳並木</p>
+                  <p className="text-stone-600">太鼓橋と柳並木が続く城崎温泉の代表的な景観。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%B0%BF%E5%B7%9D+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">温泉寺・城崎温泉ロープウェイ</p>
+                  <p className="text-stone-600">大師山山頂から温泉街と日本海を望む名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">木屋町小路</p>
+                  <p className="text-stone-600">風情ある木造の軒先に土産店や甘味処が並ぶ小路。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E5%B1%8B%E7%94%BA%E5%B0%8F%E8%B7%AF+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">玄武洞</p>
+                  <p className="text-stone-600">柱状節理の絶壁が見られる山陰海岸ジオパークの名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%8E%84%E6%AD%A6%E6%B4%9E+%E8%B1%8A%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">城崎マリンワールド</p>
+                  <p className="text-stone-600">日本海に面した体験型の水族館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89+%E8%B1%8A%E5%B2%A1%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 7. 移動の選択肢ブロック */}
+            <div id="kinosaki-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                7. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                大阪・神戸からは<strong>特急列車が基本</strong>で、温泉街の中は浴衣で歩ける距離に全てまとまっています。なお、玄武洞・城崎マリンワールド・竹野浜など周辺へ足を延ばす場合は車があると動きやすいです。
+              </p>
+              <p className="text-xs">
+                <a
+                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  className="text-amber-800 underline font-bold"
+                >
+                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                </a>
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。カニの価格は城崎温泉観光協会の公開情報に基づきます。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
