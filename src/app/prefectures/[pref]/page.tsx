@@ -1824,6 +1824,263 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 </p>
               </div>
 
+              {/* 🌸 石川県「金沢・ひがし茶屋街・兼六園周辺」タイムテーブル型エリアガイド */}
+              {prefInfo.slug === "ishikawa" && subArea.areaName === "金沢・ひがし茶屋街・兼六園周辺" && (
+                <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+                  {/* セクション内目次 */}
+                  <nav aria-label="金沢エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                    <p className="text-xs font-black text-emerald-950">📌 このエリアガイドの目次（ページ内ジャンプ）</p>
+                    <div className="flex flex-wrap gap-2 text-xs">
+                      <a href="#kanazawa-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                      <a href="#kanazawa-gourmet" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 近江町市場・金沢グルメ</a>
+                      <a href="#kanazawa-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. ひがし茶屋街・兼六園カフェ</a>
+                      <a href="#kanazawa-izakaya" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 片町・香林坊の居酒屋</a>
+                      <a href="#kanazawa-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 周辺スポット一覧</a>
+                      <a href="#kanazawa-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 移動の選択肢・レンタカー</a>
+                      <a href="#chirihama" className="px-2.5 py-1 bg-amber-50 text-amber-900 rounded-lg hover:bg-amber-100 font-bold">7. 千里浜なぎさドライブウェイ</a>
+                    </div>
+                  </nav>
+
+                  {/* 1. 観光タイムテーブル */}
+                  <div id="kanazawa-timetable" className="space-y-4">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      1. 兼六園・金沢中心部の観光タイムテーブル（時刻は目安）
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                        <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン（徒歩とバス）</h4>
+                        <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                          <li><strong>10:00</strong> 金沢駅（鼓門）集合・スタート</li>
+                          <li><strong>10:30</strong> 近江町市場で海鮮の早めランチ（昼は行列のため早めがおすすめ）</li>
+                          <li><strong>12:30</strong> 香林坊・大和／金沢フォーラスで買い物</li>
+                          <li><strong>14:00</strong> 兼六園を散策</li>
+                          <li><strong>15:30</strong> 金沢城公園を見学</li>
+                          <li><strong>16:30</strong> ひがし茶屋街の街並み散策とカフェ休憩</li>
+                          <li><strong>18:30</strong> 片町・香林坊の居酒屋で加賀料理と地酒</li>
+                          <li><strong>夜</strong> <a href="#subarea-hotels" className="text-teal-800 underline font-bold">観光拠点にぴったりのおすすめ宿</a>（徒歩圏）へチェックイン</li>
+                        </ul>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                        <h4 className="font-bold text-sm text-amber-900">🚗 地元デートパターン（日帰り・車が基本）</h4>
+                        <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                          <li><strong>11:00</strong> 車で兼六園へ</li>
+                          <li><strong>12:30</strong> 近江町市場で海鮮ランチ</li>
+                          <li><strong>14:00</strong> 金沢21世紀美術館を鑑賞</li>
+                          <li><strong>15:30</strong> ひがし茶屋街のカフェで休憩</li>
+                          <li><strong>17:00</strong> 香林坊・フォーラスで買い物</li>
+                          <li><strong>18:30</strong> 片町の居酒屋でディナー</li>
+                        </ul>
+                        <p className="text-[11px] text-amber-900 bg-amber-50 border border-amber-200 rounded-lg p-2.5 leading-relaxed">
+                          <strong>週末ドライブ版：</strong>午後早めに切り上げて車で千里浜へ。夕日のなぎさドライブウェイ（車で約40分・目安）。→ <a href="#chirihama" className="underline font-bold">千里浜とは？</a>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 2. 金沢グルメ */}
+                  <div id="kanazawa-gourmet" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      2. 近江町市場・兼六園周辺で食べたい金沢グルメ
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">森もり寿司 近江町店</h4>
+                        <p className="text-xs text-stone-600">回転寿司の人気店。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.0（口コミ2,943件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E6%A3%AE%E3%82%82%E3%82%8A%E5%AF%BF%E5%8F%B8+%E8%BF%91%E6%B1%9F%E7%94%BA%E5%BA%97+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">地物屋</h4>
+                        <p className="text-xs text-stone-600">近江町市場内の地物海鮮の店。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.3（口コミ588件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E7%89%A9%E5%B1%8B+%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">口福</h4>
+                        <p className="text-xs text-stone-600">かにづくしコース17,380円〜（予算目安）。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.0（口コミ702件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%8F%A3%E7%A6%8F+%E8%BF%91%E6%B1%9F%E7%94%BA+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">ゆたか水産</h4>
+                        <p className="text-xs text-stone-600">魚屋直営の海鮮丼。「近江町ゆたか最強丼」が看板。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%86%E3%81%9F%E3%81%8B%E6%B0%B4%E7%94%A3+%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 3. カフェ */}
+                  <div id="kanazawa-cafe" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      3. ひがし茶屋街・兼六園周辺のカフェ
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">Cafe 多聞</h4>
+                        <p className="text-xs text-stone-600">町家の米粉パンケーキ。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.1（口コミ1,251件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Cafe+%E5%A4%9A%E8%81%9E+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">茶房 一笑</h4>
+                        <p className="text-xs text-stone-600">お茶屋の並びの茶房。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.7（口コミ189件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E6%88%BF+%E4%B8%80%E7%AC%91+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">Nonstop Coffee Stand &amp; Roastery</h4>
+                        <p className="text-xs font-bold text-amber-700">★4.8（口コミ327件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Nonstop+Coffee+Stand+%26+Roastery+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">見城亭カフェ</h4>
+                        <p className="text-xs text-stone-600">兼六園・桂坂口そば。抹茶パフェ。</p>
+                        <div className="flex flex-wrap gap-3 text-xs">
+                          <a href="https://www.google.com/maps/search/?api=1&query=%E8%A6%8B%E5%9F%8E%E4%BA%AD%E3%82%AB%E3%83%95%E3%82%A7+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                          <a href="https://kenrokuen.jp/cafe/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 4. 居酒屋 */}
+                  <div id="kanazawa-izakaya" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      4. 夜は片町・香林坊の居酒屋で
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">いたる 香林坊店</h4>
+                        <p className="text-xs text-stone-600">のどぐろ・加賀野菜・地酒の代表的居酒屋。夜の予算5,000円〜。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.2（口コミ64件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%9F%E3%82%8B+%E9%A6%99%E6%9E%97%E5%9D%8A%E5%BA%97+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">金沢居酒屋 かかし 片町店</h4>
+                        <p className="text-xs font-bold text-amber-700">★4.3（口コミ525件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E5%B1%85%E9%85%92%E5%B1%8B+%E3%81%8B%E3%81%8B%E3%81%97+%E7%89%87%E7%94%BA%E5%BA%97+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">片町居酒屋まごころ</h4>
+                        <p className="text-xs text-stone-600">金沢おでんと北陸の海鮮。</p>
+                        <p className="text-xs font-bold text-amber-700">★4.3（口コミ471件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E7%89%87%E7%94%BA%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%BE%E3%81%94%E3%81%93%E3%82%8D+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                      <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                        <h4 className="font-bold text-sm text-stone-900">地酒 金沢旬菜 なごみや</h4>
+                        <p className="text-xs font-bold text-amber-700">★4.4（口コミ82件）</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%85%92+%E9%87%91%E6%B2%A2%E6%97%AC%E8%8F%9C+%E3%81%AA%E3%81%94%E3%81%BF%E3%82%84+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップで見る ↗</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* 5. 周辺スポット一覧 */}
+                  <div id="kanazawa-spots" className="space-y-3">
+                    <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                      5. 周辺スポット一覧
+                    </h3>
+                    <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">金沢駅（鼓門）</p>
+                        <p className="text-stone-600">北陸新幹線の玄関口。待ち合わせやバス移動の起点。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E9%A7%85+%E9%BC%93%E9%96%80+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">近江町市場</p>
+                        <p className="text-stone-600">鮮魚・海鮮丼・食べ歩きが揃う金沢市民の台所。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">香林坊</p>
+                        <p className="text-stone-600">ショッピングと夜の飲食が集まる金沢の中心繁華街。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E6%9E%97%E5%9D%8A+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">大和 香林坊店</p>
+                        <p className="text-stone-600">北陸土産やデパ地下グルメが充実する老舗百貨店。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%92%8C+%E9%A6%99%E6%9E%97%E5%9D%8A%E5%BA%97+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">金沢フォーラス</p>
+                        <p className="text-stone-600">金沢駅直結の商業施設。買い物や映画・食事に便利。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%82%B9+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">兼六園</p>
+                        <p className="text-stone-600">日本三名園のひとつ。四季の景観を楽しめる名所。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E5%85%BC%E5%85%AD%E5%9C%92+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">金沢城公園</p>
+                        <p className="text-stone-600">兼六園に隣接し、菱櫓や広大な城址を散策できる公園。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E5%9F%8E%E5%85%AC%E5%9C%92+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">金沢21世紀美術館</p>
+                        <p className="text-stone-600">現代アートを体験できる人気美術館。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A221%E4%B8%96%E7%B4%80%E7%BE%8E%E8%A1%93%E9%A4%A8+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                      <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                        <p className="font-bold text-stone-900">ひがし茶屋街</p>
+                        <p className="text-stone-600">出格子の町家が並ぶ伝統的な茶屋街・カフェエリア。</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%8C%E3%81%97%E8%8C%B6%E5%B1%8B%E8%A1%97+%E9%87%91%E6%B2%A2%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  {/* 6. 移動の選択肢ブロック */}
+                  <div id="kanazawa-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                    <h3 className="text-base font-black text-emerald-950">
+                      6. 移動の選択肢（市内は車基本・バス徒歩も可／郊外はレンタカー推奨）
+                    </h3>
+                    <p className="text-xs text-stone-700 leading-relaxed">
+                      地元目線では金沢中心部の移動は車が基本ですが、主要観光スポットが半径数km圏内にまとまっているため、路線バスや徒歩でも十分に周遊可能です。一方、千里浜・能登・白川郷など郊外へ足を延ばす場合は、レンタカーがあると移動時間を大きく節約できます。
+                    </p>
+                    <div className="flex flex-wrap items-center gap-3 pt-1">
+                      <a
+                        href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                        target="_blank"
+                        rel="sponsored noopener noreferrer"
+                        className="px-3.5 py-2 bg-amber-700 text-white text-xs font-bold rounded-lg hover:bg-amber-800 transition"
+                      >
+                        楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                      </a>
+                      <Link href="/posts/rakuten-cars-coupon/" className="text-xs text-teal-800 underline font-bold">
+                        → 楽天レンタカークーポンの使い方ガイドを見る
+                      </Link>
+                    </div>
+                  </div>
+
+                  {/* 7. 千里浜スポットブロック */}
+                  <div id="chirihama" className="bg-amber-50/70 border border-amber-200 rounded-xl p-4 space-y-2">
+                    <h3 className="text-base font-black text-amber-950">
+                      7. 千里浜なぎさドライブウェイ（能登・羽咋エリア）
+                    </h3>
+                    <p className="text-xs text-stone-700 leading-relaxed">
+                      国内唯一、世界でも珍しい「波打ち際を車で走れる砂浜」で、全長は約8km（宝達志水町今浜〜羽咋市千里浜）におよびます。砂が細かく水を吸って締め固まるため、普通車・ノーマルタイヤでも走行でき、通行料無料・原則24時間通行可能です。夕日の時間帯は特に絶景で、金沢中心部から車で約40分（目安）でアクセスできます。
+                    </p>
+                    <p className="text-xs text-amber-900 font-semibold leading-relaxed">
+                      ※波が高い日や荒天時は通行規制がかかるため、出発前に「石川みち情報ネット」での確認が必要です。
+                    </p>
+                    <div className="flex flex-wrap items-center gap-3 text-xs pt-1">
+                      <a href="https://www.pref.ishikawa.lg.jp/nakanotopublic/chirihama/driveway_info.html" target="_blank" rel="noopener noreferrer" className="text-amber-950 underline font-bold">
+                        石川県 通行規制情報ページ（石川みち情報ネット） ↗
+                      </a>
+                      <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E9%87%8C%E6%B5%9C%E3%81%AA%E3%81%8E%E3%81%95%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A6%E3%82%A7%E3%82%A4+%E7%9F%B3%E5%B7%9D%E7%9C%8C" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-bold">
+                        Googleマップで見る ↗
+                      </a>
+                      <Link href="/posts/noto-hotels-selection-guide/" className="text-teal-800 underline font-bold">
+                        → 能登エリアのおすすめ宿ガイドを見る
+                      </Link>
+                    </div>
+                  </div>
+
+                  <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+                    ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+                  </p>
+                </div>
+              )}
+
               {/* 🗺️ エリア徹底解説＆アクセス・所要時間比較ガイド */}
               <div className="space-y-4">
                 <h3 className="text-base font-bold font-journal-serif text-emerald-950 flex items-center gap-2"><span>{subArea.areaName}の絶対外せない観光名所＆みどころ</span></h3>
@@ -1886,7 +2143,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <div className="space-y-6 pt-4 border-t border-emerald-950/10">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h3 className="text-base md:text-lg font-bold font-journal-serif text-emerald-950 flex items-center gap-2"><span>{subArea.areaName}の観光拠点にぴったりのおすすめ宿</span></h3>
+                    <h3 id="subarea-hotels" className="text-base md:text-lg font-bold font-journal-serif text-emerald-950 flex items-center gap-2"><span>{subArea.areaName}の観光拠点にぴったりのおすすめ宿</span></h3>
                     <p className="text-[11px] text-emerald-950/60 font-medium">
                       名所への移動効率、クチコミ評価、温泉・朝食の評判を考慮して厳選
                     </p>
