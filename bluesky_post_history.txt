@@ -425,3 +425,4 @@ showcase_tokushima
 autumn-oita-yufuin-10selection
 showcase_fukuoka
 autumn-kyoto-momiji-lightup-eikando-kiyomizu-hotels-guide
+showcase_fukuoka
