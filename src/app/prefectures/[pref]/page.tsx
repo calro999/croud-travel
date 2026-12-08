@@ -1691,6 +1691,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   </div>
 
                   {/* 5. 周辺スポット一覧 */}
+                  <p className="text-xs text-stone-600 leading-relaxed bg-white border border-stone-200 rounded-xl p-4">
+                    金沢の和風旅館や町家宿では客室ドライヤーの風量が控えめなこともあるため、ヘアケアにこだわる方は事前に<a href="/posts/ryokan-hair-dryer-iron-rental-guide/" className="text-teal-800 underline font-semibold">旅館のドライヤー・ヘアアイロン貸出ガイド</a>を確認しておくと安心です。
+                  </p>
                   <div id="kanazawa-spots" className="space-y-3">
                     <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                       5. 周辺スポット一覧
@@ -1977,6 +1980,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                     <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                       6. なんば・道頓堀から徒歩圏の宿（4軒）
                     </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                大阪・難波周辺の都市型ホテルはリファやダイソンなど高機能ドライヤーを導入する宿も増えているため、宿選びの際は<a href="/posts/hotel-dryer-power-refa-dyson-hotels-guide/" className="text-teal-800 underline font-semibold">ホテルのドライヤー出力・リファ／ダイソン導入ガイド</a>も参考にしてみてください。
+              </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                       <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                         <h4 className="font-bold text-sm text-stone-900">スイスホテル南海大阪</h4>
@@ -2419,6 +2425,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 6. 浅草・田原町周辺の宿（4軒／朝食プランのある宿で朝の浅草散策も快適）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                浅草周辺の新しいホテルでは美容家電を揃えた客室も多いため、ドライヤーの風量やブランドが気になる方は<a href="/posts/hotel-dryer-power-refa-dyson-hotels-guide/" className="text-teal-800 underline font-semibold">ホテルのドライヤー出力・リファ／ダイソン導入ガイド</a>をあわせてご覧ください。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">変なホテルプレミア東京 浅草田原町</h4>
@@ -2806,6 +2815,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 5. 那覇の宿（4軒／朝食プランのある宿や公設市場周辺での朝ごはんもおすすめ）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                那覇・国際通り周辺のリゾートやシティホテルでは海風や湿気対策としてドライヤーの性能が重要になるため、<a href="/posts/hotel-dryer-power-refa-dyson-hotels-guide/" className="text-teal-800 underline font-semibold">ホテルのドライヤー出力・リファ／ダイソン導入ガイド</a>もチェックしてみてください。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
@@ -3109,6 +3121,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 7. 札幌駅・大通・すすきの周辺の宿（4軒）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                冬の札幌・小樽ステイでは湯冷めを防ぐためにも速乾性の高いドライヤーが重宝します。客室設備の目安は<a href="/posts/hotel-dryer-power-refa-dyson-hotels-guide/" className="text-teal-800 underline font-semibold">ホテルのドライヤー出力・リファ／ダイソン導入ガイド</a>でチェックできます。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">ホテルグレイスリー札幌</h4>
@@ -3427,7 +3442,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             {/* 2. 嵐山の湯豆腐と食事 */}
             <div id="arashiyama-yudofu" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                2. 嵐山の湯豆腐と食事（4軒）
+                2. 嵐山の湯豆腐と食事（5軒）
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
@@ -3438,6 +3453,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 </div>
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
                   <h4 className="font-bold text-sm text-stone-900">湯豆腐 竹村</h4>
+                  <p className="text-xs text-stone-600">昭和37年創業の老舗湯豆腐店。嵯峨の名店「森嘉」の豆腐を使い、胡麻豆腐や柚子釜などが付く湯豆腐コースを味わえます。</p>
                   <p className="text-xs font-bold text-amber-700">★4.1（口コミ610件）</p>
                   <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E8%B1%86%E8%85%90+%E7%AB%B9%E6%9D%91+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
                 </div>
@@ -3449,8 +3465,13 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 </div>
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
                   <h4 className="font-bold text-sm text-stone-900">嵐山よしむら</h4>
-                  <p className="text-xs text-stone-600">渡月橋と嵐山を店内から望める蕎麦店。</p>
+                  <p className="text-xs text-stone-600">渡月橋と桂川を店内から望める蕎麦店。国産の玄蕎麦を石臼挽きして打つ手打ち蕎麦と、観光の中心にありながら落ち着いた和の空間が魅力です。</p>
                   <a href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E3%82%88%E3%81%97%E3%82%80%E3%82%89+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">うなぎ屋 廣川</h4>
+                  <p className="text-xs text-stone-600">蒸してから紀州備長炭で焼き上げる江戸焼うなぎの名店。ふっくらとした食感と秘伝のタレが特徴で、事前予約して訪れるのが確実です。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%AA%E3%81%8E%E5%B1%8B+%E5%BB%A3%E5%B7%9D+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
                 </div>
               </div>
             </div>
@@ -3458,7 +3479,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             {/* 3. 嵐山のカフェ・甘味 */}
             <div id="arashiyama-cafe" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 嵐山のカフェ・甘味（3軒）
+                3. 嵐山のカフェ・甘味（4軒）
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
@@ -3476,6 +3497,11 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   <p className="text-xs text-stone-600">逆さにしても落ちないお豆腐ソフトクリームで知られる。嵐山店限定の黒ごまきな粉豆腐ソフト。</p>
                   <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E8%B1%86%E5%BA%B5+%E4%BA%AC%E9%83%BD%E5%B5%AF%E5%B3%A8%E5%B5%90%E5%B1%B1%E5%BA%97+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8F%B3%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
                 </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">eX cafe（イクスカフェ）京都嵐山本店</h4>
+                  <p className="text-xs text-stone-600">昭和初期の旧邸宅をリノベーションした和モダンカフェ。日本庭園を眺めながらミニ七輪で自分で焼く「ほくほく、お団子セット」が人気です。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=eX+cafe+%E4%BA%AC%E9%83%BD%E5%B5%90%E5%B1%B1%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
               </div>
             </div>
 
@@ -3485,7 +3511,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 4. 夕食の豆腐懐石（1軒）
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed">
-                嵐山の夜は静かで、飲食店も早く閉まる所が多いため、夕食は事前に候補を決めておくと安心です。
+                嵐山の夜は静かで、飲食店も早く閉まる所が多いため、夕食は事前に候補を決めておくと安心です。特に渡月橋周辺は17時以降に閉店する土産店や茶屋が増えるため、ランチを少し遅めに取るか、宿泊先の夕食付きプランと組み合わせて動線を組むと無理なく過ごせます。また、嵯峨野トロッコ列車や保津川下りを利用する場合は、季節や天候によって運行本数や最終便が変わるため、午前中のうちに竹林の小径と天龍寺を回り、午後に乗り物やカフェを配置するのが混雑を避けるコツです。阪急嵐山駅・JR嵯峨嵐山駅・嵐電嵐山駅はそれぞれ徒歩10〜15分ほど離れているため、帰りの路線に合わせて最後の立ち寄りスポットを決めておくと移動がスムーズになります。
               </p>
               <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
                 <h4 className="font-bold text-sm text-stone-900">松籟庵</h4>
@@ -3499,6 +3525,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 5. 嵐山周辺の宿（4軒／朝の静かな竹林散策には朝食付き宿泊が便利）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                嵐山の温泉旅館では大浴場と客室でドライヤーの機種が異なる場合があるため、貸出備品の確認ポイントは<a href="/posts/ryokan-hair-dryer-iron-rental-guide/" className="text-teal-800 underline font-semibold">旅館のドライヤー・ヘアアイロン貸出ガイド</a>にまとめています。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
@@ -3602,6 +3631,13 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
               ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
             </p>
+
+            <div className="bg-emerald-50/60 border border-emerald-200 rounded-xl p-4 space-y-1.5">
+              <h4 className="font-bold text-xs text-emerald-950">嵐山・嵯峨野を快適に回るための季節・服装メモ</h4>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                嵐山・嵯峨野エリアは竹林の小径や天龍寺の庭園、渡月橋周辺など屋外を歩く時間が長いため、歩きやすいスニーカーやローヒールの靴が適しています。春（桜）と秋（紅葉）のピークシーズンは午前10時頃から歩道や橋の上が混み合うため、早朝に到着して竹林から先に巡ると写真を撮りやすく快適です。夏場は川沿いの日差しが強く、冬場は桂川からの風が冷え込むため、季節に応じた羽織ものや日除けを用意しておくと安心です。また、店舗の営業時間や定休日は季節により変動するため、訪問前にGoogleマップ等で最新情報をご確認ください。
+              </p>
+            </div>
           </div>
         </section>
       )}
@@ -3707,14 +3743,26 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 3. 外湯めぐりの歩き方
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed">
-                城崎温泉では、7つの外湯（一の湯・里湯・地蔵湯・柳湯・鴻の湯・まんだら湯・御所の湯）を浴衣と下駄でめぐるのが昔からの流儀です。外湯ごとに造りや湯船の趣が異なり、それぞれ異なる個性を楽しめます。温泉街に宿泊すると外湯めぐりのパス（ゆめぱ）等を利用しやすく、夜や早朝も含めてゆったりと湯巡りしやすくなります。
+                城崎温泉では、7つの外湯を浴衣と下駄でめぐるのが昔からの流儀です。温泉街に宿泊すると外湯めぐりのパス（ゆめぱ）等を利用しやすく、夜や早朝も含めてゆったりと湯巡りできます。
+              </p>
+              <ul className="text-xs text-stone-700 space-y-1 leading-relaxed list-disc pl-5">
+                <li><strong>一の湯</strong>：天然の岩盤をくり抜いた「洞窟風呂」が名物で、温泉街の中心に佇む象徴的な外湯です。</li>
+                <li><strong>御所の湯</strong>：京都御所を思わせる優美な建築と、滝を望む開放的な露天風呂が特徴です。</li>
+                <li><strong>鴻の湯</strong>：城崎最古の湯と伝わり、落ち着いた庭園露天風呂で静かに温まれます。</li>
+                <li><strong>まんだら湯</strong>：道智上人の伝説が残る唐破風造りの外観で、木桶の露天風呂が魅力です。</li>
+                <li><strong>地蔵湯</strong>：和風灯籠をモチーフにしたモダンな外観と、広々とした内湯が親しまれています。</li>
+                <li><strong>柳湯</strong>：大谿川の柳並木沿いにあり、こぢんまりとした深めの湯船が通好みの外湯です。</li>
+                <li><strong>駅舎温泉 さとの湯</strong>：JR城崎温泉駅の隣に位置し、展望露天風呂を備えます（※営業状況は事前確認推奨）。</li>
+              </ul>
+              <p className="text-xs text-stone-700 leading-relaxed pt-1">
+                7つの外湯はそれぞれ定休日（週1日程度）が設定されているため、お目当ての湯がある場合は事前に営業日を確認しておくと安心です。夕方はチェックイン直後の宿泊客で賑わいやすいため、夕食後の夜時間帯や翌朝の開湯直後を狙うと比較的落ち着いて入浴できます。冬場の松葉ガニシーズンは駅周辺から大谿川沿いにかけて混み合うため、ランチや土産選びは少し早めの時間帯に動くと快適です。
               </p>
             </div>
 
             {/* 4. 外湯めぐりの合間のカフェ・甘味 */}
             <div id="kinosaki-cafe" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 外湯めぐりの合間のカフェ・甘味（2軒）
+                4. 外湯めぐりの合間のカフェ・甘味・土産（4軒）
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
@@ -3730,6 +3778,17 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   <p className="text-xs text-stone-600">元湯のそばで足湯につかりながら、手作りの城崎ジェラートと「ぷるぷる温泉たまご」が楽しめる。</p>
                   <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88%E3%82%AB%E3%83%95%E3%82%A7Chaya+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
                 </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">OFF. KINOSAKI</h4>
+                  <p className="text-xs text-stone-600">木屋町通りの閑静な場所にあるおしゃれなカフェ・バー。こだわりのコーヒーやケーキを味わいながら静かな大人の時間を過ごせます。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=OFF.+KINOSAKI+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">城崎温泉みなとや</h4>
+                  <p className="text-xs text-stone-600">豊岡市城崎町湯島416にある老舗菓子・土産店。銘菓「綾たちばな」や「かに最中」、城崎伝統の麦わら細工など手土産選びに重宝します。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.84（口コミ49件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E3%81%BF%E3%81%AA%E3%81%A8%E3%82%84+%E8%B1%8A%E5%B2%A1%E5%B8%82%E5%9F%8E%E5%B4%8E%E7%94%BA%E6%B9%AF%E5%B3%B6416" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
               </div>
             </div>
 
@@ -3738,6 +3797,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 5. 城崎温泉の宿（4軒／朝風呂と宿の朝食を楽しんでから外湯へ）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                城崎温泉で外湯めぐりや朝風呂を繰り返す日は髪を乾かす回数も増えるため、宿のドライヤー事情は<a href="/posts/ryokan-hair-dryer-iron-rental-guide/" className="text-teal-800 underline font-semibold">旅館のドライヤー・ヘアアイロン貸出ガイド</a>で事前に把握しておくと便利です。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
@@ -3836,6 +3898,13 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
               ※情報の確認日：2026年12月8日。カニの価格は城崎温泉観光協会の公開情報に基づきます。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
             </p>
+
+            <div className="bg-emerald-50/60 border border-emerald-200 rounded-xl p-4 space-y-1.5">
+              <h4 className="font-bold text-xs text-emerald-950">城崎温泉の外湯めぐり・持ち物と湯冷め対策</h4>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                外湯めぐりでは宿で貸し出される湯かごにフェイスタオルと小銭を入れて持ち歩くのが基本です。温泉街は道が平坦で歩きやすいものの、湯上がり後に大谿川沿いを歩くと冬場や夜は湯冷めしやすいため、宿の羽織やマフラーを活用してください。日帰り利用の場合は、各外湯でタオルを購入できるほか、1日入り放題のパス「ゆめぱ」を利用すると複数の外湯を効率よく巡れます。
+              </p>
+            </div>
           </div>
         </section>
       )}
@@ -3977,6 +4046,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 6. 箱根湯本周辺の宿（4軒／朝食プランのある宿でゆったり朝の温泉を）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                箱根の温泉宿では脱衣所のアメニティやヘアアイロン貸出の有無が宿ごとに異なるため、準備の際は<a href="/posts/ryokan-hair-dryer-iron-rental-guide/" className="text-teal-800 underline font-semibold">旅館のドライヤー・ヘアアイロン貸出ガイド</a>が役立ちます。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
@@ -4229,6 +4301,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 6. 博多・中洲周辺の宿（4軒／博多駅周辺は朝食付きプランも豊富）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                博多・天神のビジネスホテルやシティホテルを拠点にする際は、客室ドライヤーの出力や導入機種の見分け方を<a href="/posts/hotel-dryer-power-refa-dyson-hotels-guide/" className="text-teal-800 underline font-semibold">ホテルのドライヤー出力・リファ／ダイソン導入ガイド</a>で確認しておくと快適です。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
@@ -4354,9 +4429,10 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                 <a href="#atami-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
                 <a href="#atami-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 駅前商店街の食べ歩き</a>
                 <a href="#atami-kaisendon" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 海鮮丼・海鮮料理</a>
-                <a href="#atami-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 熱海の宿</a>
-                <a href="#atami-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 周辺スポット一覧</a>
-                <a href="#atami-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 移動の選択肢</a>
+                <a href="#atami-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. カフェ・甘味</a>
+                <a href="#atami-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 熱海の宿</a>
+                <a href="#atami-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#atami-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
               </div>
             </nav>
 
@@ -4371,7 +4447,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
                     <li><strong>11:30</strong> 熱海駅に到着</li>
                     <li><strong>12:00</strong> 駅前商店街で食べ歩きと海鮮丼の昼食</li>
-                    <li><strong>14:00</strong> サンビーチを散歩</li>
+                    <li><strong>14:00</strong> サンビーチを散歩し、起雲閣（または熱海城）を見学</li>
                     <li><strong>15:30</strong> <a href="#atami-hotels" className="text-teal-800 underline font-bold">熱海の宿</a>にチェックインして温泉</li>
                     <li><strong>夜</strong> 夕食は宿で金目鯛を</li>
                   </ul>
@@ -4384,7 +4460,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                     <li><strong>12:30</strong> 海鮮丼の昼食</li>
                     <li><strong>14:00</strong> MOA美術館</li>
                     <li><strong>16:00</strong> 来宮神社で大楠を参拝</li>
-                    <li><strong>17:30</strong> 日帰り温泉に入って帰路</li>
+                    <li><strong>17:00</strong> 熱海駅前で土産選びと甘味でひと息</li>
+                    <li><strong>17:45</strong> 日帰り温泉に入って帰路</li>
                   </ul>
                 </div>
               </div>
@@ -4423,7 +4500,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             {/* 3. 海鮮丼・海鮮料理 */}
             <div id="atami-kaisendon" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                3. 海鮮丼・海鮮料理（2軒）
+                3. 海鮮丼・海鮮料理（4軒）
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
@@ -4438,14 +4515,54 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
                   <p className="text-xs font-bold text-amber-700">★4.2（口コミ312件）</p>
                   <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%8D%E3%82%81+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
                 </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">熱海銀座 おさかな食堂</h4>
+                  <p className="text-xs text-stone-600">熱海銀座商店街にある活気あふれる海鮮食堂。地魚をふんだんに使った海鮮丼や定食が揃い、ランチタイムは行列ができる人気店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E6%B5%B7%E9%8A%80%E5%BA%A7+%E3%81%8A%E3%81%95%E3%81%8B%E3%81%AA%E9%A3%9F%E5%A0%82+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">和食処 こばやし</h4>
+                  <p className="text-xs text-stone-600">熱海駅から徒歩約1分の老舗和食処。店頭のいけすが目印で、数量限定の「夢ちらし寿司」や「特製生しらす丼」など落ち着いた雰囲気で味わえる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E9%A3%9F%E5%87%A6+%E3%81%93%E3%81%B0%E3%82%84%E3%81%97+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. カフェ・甘味 */}
+            <div id="atami-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. カフェ・甘味（3軒）
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                商店街の食べ歩きとは別に、店内でゆっくり腰を落ち着けて和菓子やコーヒーを楽しめる熱海の甘味処・カフェをまとめました。熱海駅前の平和通り商店街・仲見世商店街は午前10時頃から賑わい始め、昼前後には海鮮丼店や人気スイーツ店に行列ができやすくなります。効率よく回るなら、到着後すぐに商店街で食べ歩きや昼食を済ませ、午後はサンビーチや起雲閣、MOA美術館、来宮神社といった海側・山側の観光スポットへ移動するのがおすすめです。熱海は坂道が多いため、駅から離れたエリアへは路線バス（湯〜遊〜バスなど）やタクシーを組み合わせると体力を温存できます。帰りの新幹線や在来線に乗る前は、駅ビル「ラスカ熱海」や駅前商店街で干物・温泉まんじゅうなどの土産をまとめて購入できるため、発車30分前には駅周辺へ戻っておくと安心です。
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">常盤木羊羹店 茶房 陣</h4>
+                  <p className="text-xs text-stone-600">熱海銀座にある老舗羊羹店の奥に併設された和カフェ。看板の鶴吉羊羹と抹茶のセットで静かな休憩時間を過ごせます。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B8%B8%E7%9B%A4%E6%9C%A8%E7%BE%8A%E7%BE%B9%E5%BA%97+%E8%8C%B6%E6%88%BF+%E9%99%A3+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">菓子舗 間瀬 熱海咲見町店（間瀬CAFE）</h4>
+                  <p className="text-xs text-stone-600">老舗和菓子店が手がけるカフェ。あんみつや季節の和スイーツのほか、土産選びにも立ち寄りやすい一軒です。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8F%93%E5%AD%90%E8%88%97+%E9%96%93%E7%80%AC+%E7%86%B1%E6%B5%B7%E5%92%B2%E8%A6%8B%E7%94%BA%E5%BA%97" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">CAFE KICHI</h4>
+                  <p className="text-xs text-stone-600">熱海駅近くの路地にある古民家風カフェ。自家製シフォンケーキやサイフォンコーヒーなど、散策の合間に落ち着ける空間です。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=CAFE+KICHI+%E7%86%B1%E6%B5%B7%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
               </div>
             </div>
 
             {/* 4. 熱海の宿 */}
             <div id="atami-hotels" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
-                4. 熱海の宿（4軒／海を望む温泉と朝食プランのある宿が人気）
+                5. 熱海の宿（4軒／海を望む温泉と朝食プランのある宿が人気）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                熱海の温泉旅館や海沿いホテルでは大浴場上がりのヘアケア設備も宿選びのポイントになるため、<a href="/posts/ryokan-hair-dryer-iron-rental-guide/" className="text-teal-800 underline font-semibold">旅館のドライヤー・ヘアアイロン貸出ガイド</a>もぜひご覧ください。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
@@ -4539,6 +4656,13 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
               ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
             </p>
+
+            <div className="bg-emerald-50/60 border border-emerald-200 rounded-xl p-4 space-y-1.5">
+              <h4 className="font-bold text-xs text-emerald-950">熱海観光の季節ごとの楽しみ方と移動のコツ</h4>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                熱海は年間を通じて開催される海上花火大会や、冬の早咲き「あたみ桜」、初夏のジャカランダなど季節ごとの見どころが豊富です。駅前からサンビーチ方面へは下り坂で徒歩約15分ほどですが、帰りは上り坂になるため、歩き疲れた場合は路線バスやタクシーを利用すると無理なく駅へ戻れます。週末や連休は駅前周辺道路が渋滞しやすいため、電車でのアクセスが時間を読みやすくおすすめです。各店舗の営業時間や定休日は時期によって変更される場合があるため、お出かけ前にGoogleマップで最新情報を確認しておくと安心です。また、人気店は昼前後に整理券対応や行列になることがあるため、少し時間をずらして訪れると、待ち時間を抑えて食事を楽しめます。
+              </p>
+            </div>
           </div>
         </section>
       )}
@@ -4665,6 +4789,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 5. 宮島の宿（4軒／島内に泊まれば朝の静かな参拝と宿の朝食が楽しめる）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                宮島の旅館に宿泊する際は、客室や大浴場のドライヤー・ヘアアイロン貸出状況について<a href="/posts/ryokan-hair-dryer-iron-rental-guide/" className="text-teal-800 underline font-semibold">旅館のドライヤー・ヘアアイロン貸出ガイド</a>で事前確認のコツを押さえておくと安心です。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
@@ -4895,6 +5022,9 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 6. 名古屋の宿（4軒）
               </h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                名古屋駅・栄周辺のホテルは設備が充実した宿が多い一方、ドライヤーの風量に差があることもあるため、<a href="/posts/hotel-dryer-power-refa-dyson-hotels-guide/" className="text-teal-800 underline font-semibold">ホテルのドライヤー出力・リファ／ダイソン導入ガイド</a>を宿探しの参考にしてください。
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
                   <h4 className="font-bold text-sm text-stone-900">
