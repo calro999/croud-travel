@@ -715,6 +715,302 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 🦀 北海道「札幌・大通／すすきの 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "hokkaido" && (
+        <section id="sapporo-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              SAPPORO AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              札幌・大通／すすきの 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              札幌駅・大通・すすきの周辺で完結する観光・グルメ・〆パフェ・宿のタイムテーブル型ガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="札幌エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 札幌・大通／すすきのガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#sapporo-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#sapporo-kaisen" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 二条市場の海鮮丼</a>
+                <a href="#sapporo-jingisukan" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. すすきののジンギスカン</a>
+                <a href="#sapporo-ramen-curry" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 札幌ラーメン・スープカレー</a>
+                <a href="#sapporo-kissaten" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 大通の喫茶</a>
+                <a href="#sapporo-shimeparfait" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 夜の〆パフェ</a>
+                <a href="#sapporo-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 札幌駅・大通・すすきの宿</a>
+                <a href="#sapporo-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 周辺スポット一覧</a>
+                <a href="#sapporo-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">9. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="sapporo-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 札幌中心部の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚶 観光客パターン（札幌駅・大通・すすきの完結）</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>9:00</strong> 二条市場で海鮮丼の朝ごはん</li>
+                    <li><strong>10:30</strong> 時計台と旧道庁（赤れんが庁舎）</li>
+                    <li><strong>12:00</strong> 大通公園・さっぽろテレビ塔</li>
+                    <li><strong>13:00</strong> スープカレーで昼食</li>
+                    <li><strong>15:00</strong> 狸小路商店街で買い物</li>
+                    <li><strong>17:30</strong> すすきのでジンギスカン</li>
+                    <li><strong>20:00</strong> 〆パフェで締め</li>
+                    <li><strong>夜</strong> <a href="#sapporo-hotels" className="text-teal-800 underline font-bold">札幌駅・大通・すすきの周辺の宿</a>へ</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">❄️ 地元デートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>14:00</strong> 大通で買い物</li>
+                    <li><strong>15:30</strong> 喫茶店でお茶</li>
+                    <li><strong>17:00</strong> 冬の大通公園を散策</li>
+                    <li><strong>18:30</strong> ジンギスカン</li>
+                    <li><strong>20:30</strong> 〆パフェで締め</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 二条市場の海鮮丼 */}
+            <div id="sapporo-kaisen" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 二条市場の海鮮丼（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">大磯</h4>
+                  <p className="text-xs text-stone-600">二条市場の海鮮丼の代表店。うにへのこだわりで知られる。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.1（口コミ1,740件）</p>
+                  <div className="flex flex-wrap gap-3 text-xs">
+                    <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A3%AF+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                    <a href="https://ohiso.jp/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                  </div>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">どんぶり茶屋 二条市場店</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ1,424件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E8%8C%B6%E5%B1%8B+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">小熊商店</h4>
+                  <p className="text-xs text-stone-600">海鮮丼とあら汁。夕張メロンソフトもある。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.4（口コミ645件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%86%8A%E5%95%86%E5%BA%97+%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. すすきののジンギスカン */}
+            <div id="sapporo-jingisukan" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. すすきののジンギスカン（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">成吉思汗だるま 本店</h4>
+                  <p className="text-xs text-stone-600">南5条西4。1954年（昭和29年）創業の老舗。一度も冷凍しない生マトンと秘伝のタレ。予算の目安4,000円〜4,999円。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.0（口コミ3,214件）</p>
+                  <div className="flex flex-wrap gap-3 text-xs">
+                    <a href="https://www.google.com/maps/search/?api=1&query=%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E3%81%A0%E3%82%8B%E3%81%BE+%E6%9C%AC%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%975%E6%9D%A1%E8%A5%BF4" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                    <a href="https://sapporo-jingisukan.info/" target="_blank" rel="noopener noreferrer" className="text-stone-700 underline font-semibold">公式サイト ↗</a>
+                  </div>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">北海道ジンギスカン MASAJIN すすきの本店</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ3,343件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3+MASAJIN+%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E6%9C%AC%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">旭川成吉思汗 大黒屋 札幌店</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.7（口コミ1,149件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%97%AD%E5%B7%9D%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97+%E5%A4%A7%E9%BB%92%E5%B1%8B+%E6%9C%AD%E5%B9%8C%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 札幌ラーメンとスープカレー */}
+            <div id="sapporo-ramen-curry" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 札幌ラーメンとスープカレー（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">Sapporo Ramen Haruka</h4>
+                  <p className="text-xs text-stone-600">元祖さっぽろラーメン横丁。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ4,411件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Sapporo+Ramen+Haruka+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">らーめん空 札幌すすきの店</h4>
+                  <p className="text-xs text-stone-600">味噌ラーメン。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.5（口コミ1,735件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%E7%A9%BA+%E6%9C%AD%E5%B9%8C%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">スープカレー奥芝商店 奥&apos;clock</h4>
+                  <p className="text-xs text-stone-600">札幌時計台ビル地下。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.8（口コミ388件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%BC%E3%83%97%E3%82%AB%E3%83%AC%E3%83%BC%E5%A5%A5%E8%8A%9D%E5%95%86%E5%BA%97+%E5%A5%A5%27clock+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">スープカレーGARAKU sitatte sapporo店</h4>
+                  <p className="text-xs text-stone-600">やわらかチキンレッグと野菜が定番。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.3（口コミ416件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%BC%E3%83%97%E3%82%AB%E3%83%AC%E3%83%BCGARAKU+sitatte+sapporo%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 大通の喫茶 */}
+            <div id="sapporo-kissaten" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 大通の喫茶（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">珈琲とサンドイッチの店 さえら</h4>
+                <p className="text-xs text-stone-600">大通西2丁目・都心ビル地下3階。1975年創業の老舗。名物はタラバガニサンドとフルーツサンド。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E3%81%A8%E3%82%B5%E3%83%B3%E3%83%89%E3%82%A4%E3%83%83%E3%83%81%E3%81%AE%E5%BA%97+%E3%81%95%E3%81%88%E3%82%89+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E9%80%9A%E8%A5%BF2%E4%B8%81%E7%9B%AE" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 6. 夜の〆パフェ */}
+            <div id="sapporo-shimeparfait" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 夜の〆パフェ（2軒）
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                札幌では、お酒や食事を楽しんだ後の1日の終わりにパフェを食べる「シメパフェ」が夜の食文化として定着しています。
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">パフェ、珈琲、酒、佐藤</h4>
+                  <p className="text-xs text-stone-600">南2条西1丁目。2016年オープンでシメパフェブームの火付け役。看板は「塩キャラメルとピスタチオ」。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%95%E3%82%A7%E3%80%81%E7%8F%88%E7%90%B2%E3%80%81%E9%85%92%E3%80%81%E4%BD%90%E8%97%A4+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF1%E4%B8%81%E7%9B%AE" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">パフェ、珈琲、酒、佐々木</h4>
+                  <p className="text-xs text-stone-600">佐藤の姉妹店。大通駅から徒歩2分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%95%E3%82%A7%E3%80%81%E7%8F%88%E7%90%B2%E3%80%81%E9%85%92%E3%80%81%E4%BD%90%E3%80%85%E6%9C%A8+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 札幌駅・大通・すすきの周辺の宿 */}
+            <div id="sapporo-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 札幌駅・大通・すすきの周辺の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">ホテルグレイスリー札幌</h4>
+                  <p className="text-xs text-stone-600">札幌駅前。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.36（口コミ5,383件）／ ¥6,450〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">ホテル京阪 札幌</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.38（口コミ3,638件）／ ¥6,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">プレミアホテル－TSUBAKI－札幌</h4>
+                  <p className="text-xs font-bold text-amber-700">★4.47（口コミ2,151件）／ ¥4,400〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">天然温泉 空沼の湯 スーパーホテル札幌・すすきの</h4>
+                  <p className="text-xs text-stone-600">すすきの。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.15（口コミ3,225件）／ ¥4,670〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 8. 周辺スポット一覧 */}
+            <div id="sapporo-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                8. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">札幌駅</p>
+                  <p className="text-stone-600">道内各地・新千歳空港を結ぶ交通と商業の中心。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E9%A7%85+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">札幌市時計台</p>
+                  <p className="text-stone-600">札幌の象徴的な歴史的木造建築。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%99%82%E8%A8%88%E5%8F%B0+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">旧北海道庁赤れんが庁舎</p>
+                  <p className="text-stone-600">明治時代のネオ・バロック様式を伝える名所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E5%BA%81%E8%88%8E+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大通公園</p>
+                  <p className="text-stone-600">東西に伸びる都心のオアシス・季節イベントの会場。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">さっぽろテレビ塔</p>
+                  <p className="text-stone-600">大通公園を一望できる展望スポット。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">狸小路商店街</p>
+                  <p className="text-stone-600">全天候型アーケードで土産店や飲食店が並ぶ商店街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">すすきの交差点</p>
+                  <p className="text-stone-600">北海道最大の繁華街のランドマーク。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E4%BA%A4%E5%B7%AE%E7%82%B9+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">二条市場</p>
+                  <p className="text-stone-600">海鮮丼や海産物の買い物を楽しめる市民の市場。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">中島公園</p>
+                  <p className="text-stone-600">すすきの南側に広がる水と緑の都市公園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92+%E6%9C%AD%E5%B9%8C%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 9. 移動の選択肢ブロック */}
+            <div id="sapporo-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                9. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                札幌中心部の観光は<strong>地下鉄・徒歩が基本</strong>です。冬は路面が凍結するため、滑りにくい靴と時間の余裕を持って移動することをおすすめします。なお、支笏湖・洞爺湖・富良野方面へ足を延ばす場合は、レンタカーがあると動きやすいです（ただし冬の雪道運転に慣れていない場合は無理をしないでください）。
+              </p>
+              <p className="text-xs">
+                <a
+                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  className="text-amber-800 underline font-bold"
+                >
+                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                </a>
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 📝 京都ページ限定 編集層（選び方＋実データTOP10） */}
       {prefInfo.slug === "kyoto" && (
         <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
