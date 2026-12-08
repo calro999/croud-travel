@@ -2830,6 +2830,246 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 🏯 愛知「名古屋 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "aichi" && (
+        <section id="nagoya-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              NAGOYA AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              名古屋 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              名古屋城・熱田神宮・大須商店街の観光から、ひつまぶし・味噌カツ・手羽先・モーニングの名古屋めし、名古屋駅＆栄の宿までをまとめたタイムテーブル型エリアガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="名古屋エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 名古屋ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#nagoya-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#nagoya-hitsumabushi" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. ひつまぶし</a>
+                <a href="#nagoya-miso" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 味噌カツ・味噌煮込み</a>
+                <a href="#nagoya-tebasaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 手羽先・夜の名古屋めし</a>
+                <a href="#nagoya-morning" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. モーニング</a>
+                <a href="#nagoya-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 名古屋の宿</a>
+                <a href="#nagoya-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                <a href="#nagoya-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="nagoya-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 名古屋の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🏯 観光・宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:00</strong> 名古屋駅着、荷物を<a href="#nagoya-hotels" className="text-teal-800 underline font-bold">名古屋の宿</a>へ</li>
+                    <li><strong>10:30</strong> 名古屋城と本丸御殿</li>
+                    <li><strong>13:00</strong> 矢場とんで味噌カツ</li>
+                    <li><strong>15:00</strong> 大須商店街をぶらぶら</li>
+                    <li><strong>18:00</strong> 世界の山ちゃんで手羽先とビール</li>
+                    <li><strong>夜</strong> 栄の夜景で締め</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">☕ 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>9:00</strong> 喫茶店でモーニング</li>
+                    <li><strong>10:30</strong> 熱田神宮を参拝</li>
+                    <li><strong>12:00</strong> あつた蓬莱軒でひつまぶし</li>
+                    <li><strong>14:30</strong> 大須商店街</li>
+                    <li><strong>17:00</strong> 味仙の台湾ラーメンで締め</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. ひつまぶし */}
+            <div id="nagoya-hitsumabushi" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. ひつまぶし（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">あつた蓬莱軒 本店</h4>
+                <p className="text-xs text-stone-600">1873年創業の老舗うなぎ店。「ひつまぶし」の名付け親とされ、そのまま・薬味・出汁茶漬けの3通りの食べ方が定番。熱田神宮の近く。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%A4%E3%81%9F%E8%93%AC%E8%8E%B1%E8%BB%92+%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 3. 味噌カツと味噌煮込み */}
+            <div id="nagoya-miso" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 味噌カツと味噌煮込み（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">矢場とん 矢場町本店</h4>
+                  <p className="text-xs text-stone-600">1947年創業のみそかつの老舗。わらじとんかつ定食2,000円。味噌ダレは1年半熟成させた豆味噌がベース。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%9F%A2%E5%A0%B4%E3%81%A8%E3%82%93+%E7%9F%A2%E5%A0%B4%E7%94%BA%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">山本屋総本家</h4>
+                  <p className="text-xs text-stone-600">味噌煮込みうどんの老舗。土鍋でぐつぐつ煮えたうどんが看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E6%9C%AC%E5%B1%8B%E7%B7%8F%E6%9C%AC%E5%AE%B6+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 手羽先と夜の名古屋めし */}
+            <div id="nagoya-tebasaki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 手羽先と夜の名古屋めし（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">世界の山ちゃん 本店</h4>
+                  <p className="text-xs text-stone-600">「幻の手羽先」で知られる居酒屋。コショウの効いた秘伝のタレと二度揚げが特徴。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%96%E7%95%8C%E3%81%AE%E5%B1%B1%E3%81%A1%E3%82%83%E3%82%93+%E6%9C%AC%E5%BA%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">風来坊</h4>
+                  <p className="text-xs text-stone-600">手羽先唐揚の元祖とされる店。甘辛ダレとゴマの風味。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%9D%A5%E5%9D%8A+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">味仙</h4>
+                  <p className="text-xs text-stone-600">台湾ラーメンの発祥とされる店。唐辛子とニンニクの効いた辛口ミンチが看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E4%BB%99+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. モーニング */}
+            <div id="nagoya-morning" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. モーニング（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">コンパル</h4>
+                <p className="text-xs text-stone-600">名古屋の老舗喫茶チェーン。ドリンク代だけでトースト等が付くモーニングと、エビフライサンドで知られる。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%B3%E3%83%91%E3%83%AB+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 6. 名古屋の宿 */}
+            <div id="nagoya-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 名古屋の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F2046%2F2046.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      名古屋観光ホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.55（口コミ4,490件）／ ¥8,550〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F12543%2F12543.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      名古屋マリオットアソシアホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.63（口コミ5,032件）／ ¥16,500〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F158556%2F158556.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      名古屋ＪＲゲートタワーホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.48（口コミ1,381件）／ ¥12,370〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F1410%2F1410.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ヒルトン名古屋 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.42（口コミ1,944件）／ ¥10,706〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 周辺スポット一覧 */}
+            <div id="nagoya-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">名古屋駅</p>
+                  <p className="text-stone-600">新幹線・私鉄・地下鉄が集まる東海地方の拠点駅。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">名古屋城・本丸御殿</p>
+                  <p className="text-stone-600">金の鯱鉾と復元された豪華絢爛な本丸御殿が見どころ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">熱田神宮</p>
+                  <p className="text-stone-600">三種の神器のひとつ草薙神剣を祀る由緒ある神社。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大須商店街</p>
+                  <p className="text-stone-600">食べ歩き・古着・サブカルチャーが混在する商店街。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%A0%88%E5%95%86%E5%BA%97%E8%A1%97+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">栄・オアシス21と中部電力 MIRAI TOWER</p>
+                  <p className="text-stone-600">水の宇宙船とテレビ塔の夜景が楽しめる栄のランドマーク。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B921+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">トヨタ産業技術記念館</p>
+                  <p className="text-stone-600">繊維機械と自動車のものづくりの歴史を学べる博物館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">名古屋港水族館</p>
+                  <p className="text-stone-600">シャチやイルカのパフォーマンスが人気の大型水族館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 8. 移動の選択肢ブロック */}
+            <div id="nagoya-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                8. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                市内は名古屋駅を拠点に<strong>地下鉄と徒歩で完結</strong>します（名古屋城・大須・栄・熱田神宮は全て地下鉄圏内）。一方、知多半島（南知多温泉など）へ足を延ばす日帰りドライブには車が便利です。
+              </p>
+              <p className="text-xs">
+                <a
+                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  className="text-amber-800 underline font-bold"
+                >
+                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                </a>
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月9日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
