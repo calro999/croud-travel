@@ -1911,6 +1911,242 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* ♨️ 神奈川「箱根湯本 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "kanagawa" && (
+        <section id="hakone-yumoto-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              HAKONE YUMOTO AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              箱根湯本 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              箱根湯本駅を起点に、温泉街の食べ歩き・自然薯そば・登山鉄道での周遊・宿までをまとめたタイムテーブル型エリアガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="箱根湯本エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 箱根湯本ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#hakone-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#hakone-tabearuki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. 箱根湯本の食べ歩き</a>
+                <a href="#hakone-lunch" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 箱根湯本の昼食</a>
+                <a href="#hakone-cafe" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 甘味喫茶</a>
+                <a href="#hakone-night" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 夜と夕食について</a>
+                <a href="#hakone-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 箱根湯本周辺の宿</a>
+                <a href="#hakone-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 周辺スポット一覧</a>
+                <a href="#hakone-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">8. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="hakone-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 箱根湯本の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">♨️ 宿泊パターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>11:00</strong> 箱根湯本駅に到着、温泉街の商店街で食べ歩き</li>
+                    <li><strong>12:30</strong> 自然薯そばの昼食</li>
+                    <li><strong>14:00</strong> 箱根登山鉄道で強羅・大涌谷方面へ</li>
+                    <li><strong>17:00</strong> <a href="#hakone-hotels" className="text-teal-800 underline font-bold">箱根湯本周辺の宿</a>にチェックインして温泉</li>
+                    <li><strong>夜</strong> 夕食は宿でゆっくり</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🚃 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:30</strong> 箱根湯本駅</li>
+                    <li><strong>11:00</strong> 商店街で温泉まんじゅうの食べ比べ</li>
+                    <li><strong>12:30</strong> そばの昼食</li>
+                    <li><strong>13:30</strong> 登山鉄道で宮ノ下・強羅を散策</li>
+                    <li><strong>15:00</strong> 甘味喫茶で休憩</li>
+                    <li><strong>16:30</strong> 芦ノ湖で遊覧船</li>
+                    <li><strong>18:00</strong> 湯本で日帰り温泉に入ってから帰路</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. 箱根湯本の食べ歩き */}
+            <div id="hakone-tabearuki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. 箱根湯本の食べ歩き（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">まんじゅう屋・菜の花</h4>
+                  <p className="text-xs text-stone-600">波照間産黒糖の皮で包んだ「箱根のお月さま。」が看板。蒸したてを1個120円から。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ171件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%E5%B1%8B%E3%83%BB%E8%8F%9C%E3%81%AE%E8%8A%B1+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">湯もち本舗 ちもと</h4>
+                  <p className="text-xs text-stone-600">求肥で包んだ「湯もち」で知られる和菓子の老舗。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.2（口コミ977件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E3%82%82%E3%81%A1%E6%9C%AC%E8%88%97+%E3%81%A1%E3%82%82%E3%81%A8+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">丸嶋本店</h4>
+                  <p className="text-xs text-stone-600">創業120年、変わらない味の「元祖箱根温泉饅頭」。</p>
+                  <p className="text-xs font-bold text-amber-700">★4.0（口コミ125件）</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E5%B6%8B%E6%9C%AC%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">菊川商店</h4>
+                  <p className="text-xs text-stone-600">店頭の機械で焼き上げるカステラ焼の箱根まんじゅう。駅から徒歩2分。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8F%8A%E5%B7%9D%E5%95%86%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 箱根湯本の昼食 */}
+            <div id="hakone-lunch" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 箱根湯本の昼食（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">はつ花そば 本店</h4>
+                <p className="text-xs text-stone-600">昭和9年創業。水を使わず卵と自然薯で打つ自然薯そばが名物。</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%AF%E3%81%A4%E8%8A%B1%E3%81%9D%E3%81%B0+%E6%9C%AC%E5%BA%97+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 4. 甘味喫茶 */}
+            <div id="hakone-cafe" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 甘味喫茶（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">甘味喫茶 萩</h4>
+                <p className="text-xs text-stone-600">湯本の甘味処。</p>
+                <p className="text-xs font-bold text-amber-700">★4.5（口コミ37件）</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E7%94%98%E5%91%B3%E5%96%AB%E8%8C%B6+%E8%90%A9+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 5. 夜と夕食について */}
+            <div id="hakone-night" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 夜と夕食について
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                箱根湯本の夜は静かで、夕食は宿の会席料理を楽しむのが基本です。日帰りの場合は、夕方までに湯本の日帰り温泉に入ってから帰路につく流れがおすすめです。
+              </p>
+            </div>
+
+            {/* 6. 箱根湯本周辺の宿 */}
+            <div id="hakone-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 箱根湯本周辺の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F84721%2F84721.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本温泉 天成園 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.28（口コミ4,926件）／ ¥10,769〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F70712%2F70712.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本温泉 ホテル仙景 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.5（口コミ408件）／ ¥14,450〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F187989%2F187989.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本 温泉旅館「大和館」 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.76（口コミ26件）／ ¥9,800〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F19985%2F19985.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      箱根湯本温泉 箱根 花紋 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.73（口コミ852件）／ ¥31,900〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 7. 周辺スポット一覧 */}
+            <div id="hakone-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                7. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">箱根湯本駅</p>
+                  <p className="text-stone-600">ロマンスカーと登山鉄道が接続する箱根の玄関口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E6%B9%AF%E6%9C%AC%E9%A7%85+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">あじさい橋・早川</p>
+                  <p className="text-stone-600">湯本駅前から温泉街へ渡るシンボル的な橋と清流。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%98%E3%81%95%E3%81%84%E6%A9%8B+%E7%AE%B1%E6%A0%B9%E7%94%BA%E6%B9%AF%E6%9C%AC" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">箱根登山鉄道</p>
+                  <p className="text-stone-600">急勾配をスイッチバックで登る山岳鉄道。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E7%99%BB%E5%B1%B1%E9%89%84%E9%81%93+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">強羅公園</p>
+                  <p className="text-stone-600">日本初のフランス式整型庭園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%BC%B7%E7%BE%85%E5%85%AC%E5%9C%92+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大涌谷</p>
+                  <p className="text-stone-600">噴煙が立ち上る箱根火山の景勝地。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B6%8C%E8%B0%B7+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">芦ノ湖・箱根海賊船</p>
+                  <p className="text-stone-600">桃源台と元箱根・箱根町を結ぶ遊覧船。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8A%A6%E3%83%8E%E6%B9%96+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">箱根神社</p>
+                  <p className="text-stone-600">芦ノ湖畔に平和の鳥居が立つ古社。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E7%A5%9E%E7%A4%BE+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">彫刻の森美術館</p>
+                  <p className="text-stone-600">自然の中で彫刻作品を鑑賞できる野外美術館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%BD%AB%E5%88%BB%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8+%E7%AE%B1%E6%A0%B9%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 8. 移動の選択肢ブロック */}
+            <div id="hakone-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                8. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                新宿からは<strong>小田急ロマンスカーで箱根湯本まで乗り換えなし</strong>でアクセスできます。箱根の中は登山鉄道・ケーブルカー・ロープウェイ・バスの周遊が基本です。週末の湯本周辺は道路渋滞が激しいため、車より<strong>電車が正解</strong>で、レンタカーは不要です。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
