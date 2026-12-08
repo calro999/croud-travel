@@ -4599,7 +4599,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               </div>
             </div>
 
-            {/* 5. 周辺スポット一覧 */}
+            {/* 6. 周辺スポット一覧 */}
             <div id="atami-spots" className="space-y-3">
               <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
                 5. 周辺スポット一覧
@@ -4643,7 +4643,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
               </ul>
             </div>
 
-            {/* 6. 移動の選択肢ブロック */}
+            {/* 7. 移動の選択肢ブロック */}
             <div id="atami-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
               <h3 className="text-base font-black text-emerald-950">
                 6. 移動の選択肢
