@@ -3070,6 +3070,249 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* 🌺 沖縄「那覇・国際通り 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "okinawa" && (
+        <section id="naha-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              NAHA &amp; KOKUSAI-DORI AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              那覇・国際通り 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              首里城・第一牧志公設市場・瀬長島ウミカジテラスの観光から、ステーキ・沖縄そば・国際通りの宿とレンタカー活用までをまとめたタイムテーブル型エリアガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="那覇・国際通りエリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 那覇・国際通りガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#naha-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#naha-steak" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. ステーキ</a>
+                <a href="#naha-soba" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 沖縄そばと食堂</a>
+                <a href="#naha-market" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. 市場の味と食べ歩き</a>
+                <a href="#naha-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 那覇の宿</a>
+                <a href="#naha-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#naha-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="naha-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 那覇・国際通りの観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">🚗 レンタカーで回るパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>9:00</strong> 那覇空港でレンタカーを受け取る</li>
+                    <li><strong>10:00</strong> 首里城公園</li>
+                    <li><strong>12:00</strong> 牧志そばで昼食（車は近隣のコインパーキングへ）</li>
+                    <li><strong>13:30</strong> 第一牧志公設市場と国際通り</li>
+                    <li><strong>16:00</strong> 瀬長島ウミカジテラスへドライブ</li>
+                    <li><strong>18:30</strong> 那覇市内に戻ってジャッキーステーキハウスで夕食</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">🚝 ゆいレール・デートパターン（車なし）</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>11:00</strong> 県庁前駅でブルーシールのアイス</li>
+                    <li><strong>11:30</strong> 国際通りをぶらぶら</li>
+                    <li><strong>12:30</strong> 沖縄そばの昼食</li>
+                    <li><strong>15:00</strong> 壺屋やちむん通り</li>
+                    <li><strong>18:00</strong> ステーキハウス88で夕食</li>
+                    <li><strong>夜</strong> 夜の国際通りを散歩して<a href="#naha-hotels" className="text-teal-800 underline font-bold">那覇の宿</a>へ</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. ステーキ */}
+            <div id="naha-steak" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. ステーキ（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">ジャッキーステーキハウス</h4>
+                  <p className="text-xs text-stone-600">那覇市西で1953年から続く老舗。テンダーロインが看板で、戦後の沖縄に根づいたステーキ文化の原点とされる店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AD%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%83%8F%E3%82%A6%E3%82%B9+%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">ステーキハウス88 国際通り店</h4>
+                  <p className="text-xs text-stone-600">国際通りにある老舗ステーキチェーンの店。部位と量を選べる。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%83%8F%E3%82%A6%E3%82%B988+%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A%E5%BA%97+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. 沖縄そばと食堂 */}
+            <div id="naha-soba" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 沖縄そばと食堂（3軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">牧志そば</h4>
+                  <p className="text-xs text-stone-600">国際通りの裏路地の沖縄そば店。名物のソーキそば700円、ネギそば500円と手頃で、セルフサービス。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%89%A7%E5%BF%97%E3%81%9D%E3%81%B0+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">そば街角</h4>
+                  <p className="text-xs text-stone-600">昭和36年創業とされる沖縄そばの店。大きな三枚肉の三枚肉そばと、ゴーヤチャンプルー等の沖縄料理。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%9D%E3%81%B0%E8%A1%97%E8%A7%92+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">花笠食堂</h4>
+                  <p className="text-xs text-stone-600">牧志の沖縄料理の食堂。地元の人も通う定食の店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E7%AC%A0%E9%A3%9F%E5%A0%82+%E9%82%A3%E8%A6%87%E5%B8%82%E7%89%A7%E5%BF%97" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. 市場の味と食べ歩き */}
+            <div id="naha-market" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. 市場の味と食べ歩き（市場＋2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">第一牧志公設市場</h4>
+                  <p className="text-xs text-stone-600">1階で買った魚介を2階の食堂で調理してもらえる「持ち上げ」が名物。市場そのものが見どころ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AC%AC%E4%B8%80%E7%89%A7%E5%BF%97%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">ポーたま 牧志市場店</h4>
+                  <p className="text-xs text-stone-600">ポークたまごおにぎりの専門店。注文を受けてから作るできたてが看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9D%E3%83%BC%E3%81%9F%E3%81%BE+%E7%89%A7%E5%BF%97%E5%B8%82%E5%A0%B4%E5%BA%97+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">ブルーシール パレットくもじ店</h4>
+                  <p className="text-xs text-stone-600">県庁前駅すぐ、国際通りの入り口。紅イモやシークヮーサーなど沖縄らしいフレーバーがそろう。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%AB+%E3%83%91%E3%83%AC%E3%83%83%E3%83%88%E3%81%8F%E3%82%82%E3%81%98%E5%BA%97+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 5. 那覇の宿 */}
+            <div id="naha-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 那覇の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F166949%2F166949.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ワイズキャビン＆ホテル那覇国際通り ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.28（口コミ738件）／ ¥2,975〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F2906%2F2906.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      琉球オリオンホテル 那覇国際通り（旧：オリオンホテル那覇） ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.21（口コミ837件）／ ¥5,400〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F50220%2F50220.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ホテルＪＡＬシティ那覇（国際通り） ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.27（口コミ1,503件）／ ¥7,863〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F52511%2F52511.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      ホテル サン・クイーン（那覇／国際通り沿い） ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★3.9（口コミ597件）／ ¥2,800〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 周辺スポット一覧 */}
+            <div id="naha-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">那覇空港</p>
+                  <p className="text-stone-600">ゆいレールとレンタカー各社が接続する沖縄の玄関口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%82%A3%E8%A6%87%E7%A9%BA%E6%B8%AF+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">国際通り</p>
+                  <p className="text-stone-600">土産店や飲食店が約1.6kmにわたって並ぶ那覇のメインストリート。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">第一牧志公設市場</p>
+                  <p className="text-stone-600">沖縄の鮮魚・精肉・島野菜が揃う那覇の台所。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%AC%AC%E4%B8%80%E7%89%A7%E5%BF%97%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">首里城</p>
+                  <p className="text-stone-600">琉球王国の歴史を伝える世界遺産の城跡公園。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E9%A6%96%E9%87%8C%E5%9F%8E+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">壺屋やちむん通り</p>
+                  <p className="text-stone-600">琉球焼（やちむん）の窯元や器店が並ぶ石畳の通り。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A3%BA%E5%B1%8B%E3%82%84%E3%81%A1%E3%82%80%E3%82%93%E9%80%9A%E3%82%8A+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">瀬長島ウミカジテラス</p>
+                  <p className="text-stone-600">那覇空港近く、海と飛行機の離着陸を望むリゾート商業施設。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%80%AC%E9%95%B7%E5%B3%B6%E3%82%A6%E3%83%9F%E3%82%AB%E3%82%B8%E3%83%86%E3%83%A9%E3%82%B9+%E8%B1%8A%E8%A6%8B%E5%9F%8E%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">波の上ビーチ</p>
+                  <p className="text-stone-600">那覇市街から徒歩圏でアクセスできる都市型ビーチ。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%B3%A2%E3%81%AE%E4%B8%8A%E3%83%93%E3%83%BC%E3%83%81+%E9%82%A3%E8%A6%87%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 7. 移動の選択肢ブロック */}
+            <div id="naha-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                7. 移動の選択肢（沖縄はレンタカーが基本＋市内はゆいレール）
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                沖縄本島の観光は<strong>レンタカーが基本</strong>で、那覇空港で借りるのが標準の動線です。ただし国際通りの周辺は駐車場が少なく道も混むため、市内観光の日は<strong>ゆいレールと徒歩に切り替え</strong>、郊外（美ら海水族館・古宇利島・瀬長島など）へ行く日に車を使う組み立てが正解です。なお、泡盛を飲む夜は車を使わないようにしてください。
+              </p>
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <a
+                  href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2Fcoupon%2F%3Fscid%3Dwi_trv_CouponTOP_cars_coupon"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  className="px-3.5 py-2 bg-amber-700 text-white text-xs font-bold rounded-lg hover:bg-amber-800 transition"
+                >
+                  楽天トラベル レンタカー割引クーポンを見る ↗（PR）
+                </a>
+                <Link href="/posts/rakuten-cars-coupon/" className="text-xs text-teal-800 underline font-bold">
+                  → 楽天レンタカークーポンの使い方ガイドを見る
+                </Link>
+              </div>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月9日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
