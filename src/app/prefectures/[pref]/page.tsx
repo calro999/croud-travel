@@ -2611,6 +2611,225 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {/* ⛩️ 広島「宮島 徹底観光ガイド」新設セクション */}
+      {prefInfo.slug === "hiroshima" && (
+        <section id="miyajima-guide" className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-8">
+          <div className="space-y-2 border-b border-slate-100 pb-4">
+            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded inline-block">
+              MIYAJIMA AREA GUIDE
+            </span>
+            <h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">
+              宮島 徹底観光ガイド
+            </h2>
+            <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium">
+              世界遺産・厳島神社と大鳥居、あなごめし・焼き牡蠣・揚げもみじ、宮島島内＆宮島口の宿までをまとめたタイムテーブル型エリアガイドです。
+            </p>
+          </div>
+
+          <div className="space-y-8 bg-stone-50/70 border border-stone-200 rounded-2xl p-5 md:p-6">
+            {/* セクション内目次 */}
+            <nav aria-label="宮島エリアガイド目次" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <p className="text-xs font-black text-emerald-950">📌 宮島ガイド目次（ページ内ジャンプ）</p>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <a href="#miyajima-timetable" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">1. 観光タイムテーブル</a>
+                <a href="#miyajima-anago" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">2. あなごめし</a>
+                <a href="#miyajima-kaki" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">3. 牡蠣</a>
+                <a href="#miyajima-momiji" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">4. もみじ饅頭・食べ歩き</a>
+                <a href="#miyajima-hotels" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">5. 宮島の宿</a>
+                <a href="#miyajima-spots" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">6. 周辺スポット一覧</a>
+                <a href="#miyajima-transport" className="px-2.5 py-1 bg-emerald-50 text-emerald-900 rounded-lg hover:bg-emerald-100 font-bold">7. 移動の選択肢</a>
+              </div>
+            </nav>
+
+            {/* 1. 観光タイムテーブル */}
+            <div id="miyajima-timetable" className="space-y-4">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                1. 宮島の観光タイムテーブル（時刻は目安）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-teal-900">⛩️ 島に泊まるパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>14:00</strong> フェリーで宮島へ、<a href="#miyajima-hotels" className="text-teal-800 underline font-bold">宮島の宿</a>に荷物を預ける</li>
+                    <li><strong>15:00</strong> 表参道商店街で焼き牡蠣ともみじ饅頭</li>
+                    <li><strong>16:00</strong> 厳島神社を参拝</li>
+                    <li><strong>夕方</strong> 日帰り客が引けた境内で大鳥居をゆっくり</li>
+                    <li><strong>夜</strong> 夕食は宿で、食後は夜の静かな宮島を散歩</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+                  <h4 className="font-bold text-sm text-amber-900">⛴️ 日帰りデートパターン</h4>
+                  <ul className="text-xs text-stone-700 space-y-1.5 leading-relaxed">
+                    <li><strong>10:30</strong> 宮島口で「あなごめし うえの」の早めの昼食</li>
+                    <li><strong>11:30</strong> フェリーで宮島へ</li>
+                    <li><strong>12:00</strong> 厳島神社と大鳥居（干潮なら鳥居の近くまで歩ける）</li>
+                    <li><strong>13:30</strong> 商店街で食べ歩き</li>
+                    <li><strong>15:00</strong> ロープウェイで弥山へ</li>
+                    <li><strong>17:00</strong> フェリーで宮島口へ戻る</li>
+                  </ul>
+                </div>
+              </div>
+              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
+                ※大鳥居の景観は潮の満ち引きで大きく変わるため、干潮・満潮の時刻によって散策の組み立てが変わります。
+              </p>
+            </div>
+
+            {/* 2. あなごめし */}
+            <div id="miyajima-anago" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                2. あなごめし（1軒）
+              </h3>
+              <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                <h4 className="font-bold text-sm text-stone-900">あなごめし うえの</h4>
+                <p className="text-xs text-stone-600">宮島口の老舗。明治34年創業とされ、穴子の骨で取った出汁で炊くご飯と蒲焼きが看板。宮島に渡る前後の昼食の定番。</p>
+                <p className="text-xs font-bold text-amber-700">★4.3（口コミ509件）</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%AA%E3%81%94%E3%82%81%E3%81%97+%E3%81%86%E3%81%88%E3%81%AE+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E5%8F%A3" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+              </div>
+            </div>
+
+            {/* 3. 牡蠣 */}
+            <div id="miyajima-kaki" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                3. 牡蠣（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">牡蠣屋</h4>
+                  <p className="text-xs text-stone-600">宮島の牡蠣専門店。焼き牡蠣から牡蠣フライまで牡蠣づくしの定食が名物。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%89%A1%E8%A0%A3%E5%B1%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">焼がきのはやし</h4>
+                  <p className="text-xs text-stone-600">表参道商店街の牡蠣料理の老舗。目の前で焼き上げる焼がきが看板。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8C%E3%81%8D%E3%81%AE%E3%81%AF%E3%82%84%E3%81%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+            </div>
+
+            {/* 4. もみじ饅頭と食べ歩き */}
+            <div id="miyajima-momiji" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                4. もみじ饅頭と食べ歩き（2軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">紅葉堂本店</h4>
+                  <p className="text-xs text-stone-600">サクサクの「揚げもみじ」で知られる店。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%91%89%E5%A0%82%E6%9C%AC%E5%BA%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+                  <h4 className="font-bold text-sm text-stone-900">やまだ屋</h4>
+                  <p className="text-xs text-stone-600">もみじ饅頭の老舗。手焼き体験ができる店舗もある。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%BE%E3%81%A0%E5%B1%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </div>
+              </div>
+              <p className="text-xs text-stone-600 bg-white border border-stone-200 rounded-lg p-3">
+                ※島内のマナー：島の鹿には食べ物を与えないでください。また、食べ歩きのゴミは各自で持ち帰るようご協力ください。
+              </p>
+            </div>
+
+            {/* 5. 宮島の宿 */}
+            <div id="miyajima-hotels" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                5. 宮島の宿（4軒）
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F6271%2F6271.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      宮島潮湯温泉 錦水館 ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.7（口コミ1,066件）／ ¥29,700〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F7754%2F7754.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      安芸グランドホテル ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★3.97（口コミ2,131件）／ ¥11,000〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F6030%2F6030.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      宮浜温泉 旅館 かんざき ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.54（口コミ285件）／ ¥8,250〜</p>
+                </div>
+                <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1">
+                  <h4 className="font-bold text-sm text-stone-900">
+                    <a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F18848%2F18848.html" target="_blank" rel="sponsored noopener noreferrer" className="text-teal-900 underline hover:text-teal-700">
+                      宮島グランドホテル 有もと ↗（PR）
+                    </a>
+                  </h4>
+                  <p className="text-xs font-bold text-amber-700">★4.59（口コミ1,315件）／ ¥14,200〜</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 6. 周辺スポット一覧 */}
+            <div id="miyajima-spots" className="space-y-3">
+              <h3 className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">
+                6. 周辺スポット一覧
+              </h3>
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">厳島神社・大鳥居</p>
+                  <p className="text-stone-600">海上に建つ社殿と大鳥居で知られる世界遺産。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">宮島表参道商店街</p>
+                  <p className="text-stone-600">焼き牡蠣やもみじ饅頭、土産店が並ぶメイン通り。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E8%A1%A8%E5%8F%82%E9%81%93%E5%95%86%E5%BA%97%E8%A1%97+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">弥山・宮島ロープウェイ</p>
+                  <p className="text-stone-600">瀬戸内海の多島美を一望できる宮島の最高峰。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">五重塔・千畳閣</p>
+                  <p className="text-stone-600">厳島神社を見下ろす高台に建つ歴史的建造物。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E7%95%B3%E9%96%A3+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">大聖院</p>
+                  <p className="text-stone-600">宮島最古の寺院。弥山登山の起点にも近い。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%81%96%E9%99%A2+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">宮島水族館</p>
+                  <p className="text-stone-600">瀬戸内海の生き物を展示する体験型水族館。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E6%B0%B4%E6%97%8F%E9%A4%A8+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82%E5%AE%AE%E5%B3%B6%E7%94%BA" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+                <li className="bg-white border border-stone-200 rounded-xl p-3 space-y-1">
+                  <p className="font-bold text-stone-900">宮島桟橋・宮島口</p>
+                  <p className="text-stone-600">JR・広電とフェリーが接続する宮島観光の玄関口。</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E6%A1%9F%E6%A9%8B+%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82" target="_blank" rel="noopener noreferrer" className="text-teal-800 underline font-semibold">Googleマップ ↗</a>
+                </li>
+              </ul>
+            </div>
+
+            {/* 7. 移動の選択肢ブロック */}
+            <div id="miyajima-transport" className="bg-white border border-stone-200 rounded-xl p-4 space-y-2">
+              <h3 className="text-base font-black text-emerald-950">
+                7. 移動の選択肢
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed">
+                広島駅からは<strong>JR山陽本線で宮島口まで約30分、そこからフェリーで約10分</strong>で到着します（路面電車・広電でもアクセス可能）。島内は徒歩が基本で、車は宮島口に置いて渡るのが正解のため、島内でのレンタカーは不要です。
+              </p>
+            </div>
+
+            <p className="text-[11px] text-stone-500 border-t border-stone-200 pt-3">
+              ※情報の確認日：2026年12月8日。価格・営業時間は変更される場合があります。最新の営業時間はGoogleマップでご確認ください。また、潮の満ち引きで大鳥居の見え方が変わるため、干潮・満潮の時刻は事前にご確認ください。
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* 🏆 ファーストビュー直下：楽天トラベル公式データによる都道府県トップ3名宿＆3大特集ピラー導線 */}
       ,{prefInfo.subAreas && prefInfo.subAreas.length > 0 && (() => {
         const topHeroes = getRealPostsForSubArea(prefInfo.subAreas[0], allPosts, prefInfo.name, prefInfo.slug);
