@@ -94,9 +94,11 @@ function buildOptimizedPageTitle(post: Post): string {
 function buildOptimizedDescription(post: Post, pageTitle: string): string {
   // 記事固有のdescriptionが存在する場合はそれを最優先で使用
   if (post.description && post.description.length >= 40) {
-    let desc = post.description.replace(/＜.*?＞/g, "").replace(/\s+/g, " ").trim();
-    if (desc.length > 135) {
-      desc = desc.slice(0, 132) + "...";
+    le desc = post.description.replace(/＜.*?＞/g, "").replace(/[（(]ID:[^）)]*[）)]/g, "").replace(/\s+/g, " ").trim();
+    if (desc.length > 160) {
+            const cutArea = desc.slice(0, 160);
+            const lastPeriod = cutArea.lastIndexOf("。");
+            desc = lastPeriod >= 60 ? cutArea.slice(0, lastPeriod + 1) : cutArea;
     }
     return desc;
   }
