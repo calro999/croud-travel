@@ -437,3 +437,4 @@ showcase_gifu
 winter-family-shimane-izumo-tamatsukuri-magatama-guide
 showcase_oita
 monthly-hotel-december-snow-view-onsen-retreat-5726
+showcase_kumamoto
