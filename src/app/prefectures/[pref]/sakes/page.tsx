@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
 
   return {
     title: `【2026年最新】${prefInfo.name}の銘酒・地酒・日本酒＆名醸蔵おすすめ比較ランキング | 旅宿クラウド`,
-    description: `${prefInfo.name}が誇る最高峰の地酒・純米大吟醸・名醸蔵の日本酒を徹底比較。蔵元のこだわり、味わいの特徴（淡麗辛口・芳醇）、ペアリングに最適な名物料理、温泉宿で楽しめる晩酌情報までプロが徹底解説！`,
+    description: `${prefInfo.name}が誇る地酒・純米大吟醸・名醸蔵の日本酒を徹底比較。${prefInfo.sakes.slice(0, 3).map((s) => s.name).join("、")}など蔵元のこだわりや味わいの特徴、名物料理とのペアリング、温泉宿で楽しめる晩酌情報までプロが徹底解説します。`,
     keywords: [prefInfo.name, "地酒", "日本酒", "銘酒", "蔵元", "純米大吟醸", "ランキング", "観光", "楽天トラベル"],
     alternates: {
       canonical: `${baseUrl}/prefectures/${prefInfo.slug}/sakes/`,
