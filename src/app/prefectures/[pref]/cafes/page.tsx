@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
 
   return {
     title: `【2026年最新】${prefInfo.name}のおすすめ絶景＆レトロカフェ・スイーツ比較ランキング | 旅宿クラウド`,
-    description: `${prefInfo.name}の本当に訪れるべき絶景カフェ、町家・歴史レトロ喫茶、話題のスイーツ名店を徹底網羅。混雑回避テクニックや看板メニュー、周辺ホテル情報までプロが比較検証して紹介！`,
+    description: `${prefInfo.name}の絶景カフェ・レトロ喫茶・スイーツ名店を徹底網羅。${prefInfo.cafes.slice(0, 3).map((c) => c.name).join("、")}など人気店の看板メニュー、混雑回避テクニック、周辺ホテル情報までプロが比較検証して紹介します。`,
     keywords: [prefInfo.name, "カフェ", "スイーツ", "レトロ喫茶", "絶景カフェ", "ランキング", "観光", "楽天トラベル"],
     alternates: {
       canonical: `${baseUrl}/prefectures/${prefInfo.slug}/cafes/`,
