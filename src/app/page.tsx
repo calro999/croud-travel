@@ -646,6 +646,10 @@ export default function Home() {
             <span className="text-sky-200 font-bold block text-sm">🔄 あとから適用テクニック</span>
             <span className="text-slate-300 text-[11px] block">予約済みホテルに割引を適用する裏ワザ</span>
           </Link>
+          <Link href="/furusato/simulator/" className="bg-white/10 hover:bg-white/15 border border-white/15 p-4 rounded-2xl transition space-y-1 block">
+            <span className="text-rose-200 font-bold block text-sm">🧮 控除上限額シミュレーター</span>
+            <span className="text-slate-300 text-[11px] block">年収と家族構成から残り枠を計算して宿を探す</span>
+          </Link>
         </div>
       </section>
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

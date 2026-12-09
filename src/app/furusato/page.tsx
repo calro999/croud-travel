@@ -296,6 +296,15 @@ export default function FurusatoPage() {
             <span className="text-base font-black text-rose-700">12月31日 23:59</span>
           </div>
         </div>
+        <div className="pt-1">
+          <a
+            href="/furusato/simulator/"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shadow-xs transition"
+          >
+            <span>🧮</span>
+            <span>年内控除締切（12月31日）前に、年収と家族構成から控除上限額を計算して残り枠で泊まれる宿を探す →</span>
+          </a>
+        </div>
       </div>
 
 
