@@ -856,6 +856,7 @@ Sitemap: ${BASE_URL}/sitemap-posts.xml
   // RSS（更新日の新しい順に100件）および Pinterest用カタログ
   const escXml = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const toRfc822 = (d) => { const t = new Date(String(d).replace(' ', 'T') + (String(d).length <= 19 ? '+09:00' : '')); return isNaN(t) ? new Date().toUTCString() : t.toUTCString(); };
+  const absImgUrl = (u) => { const s = String(u || '').trim(); return s.startsWith('/') ? BASE_URL + s : s; };
   const getMimeType = (url) => {
     const clean = String(url || '').split('?')[0].toLowerCase();
     if (clean.endsWith('.png')) return 'image/png';
@@ -868,7 +869,7 @@ Sitemap: ${BASE_URL}/sitemap-posts.xml
   // 1. feed.xml 生成 (xmlns:media="http://search.yahoo.com/mrss/" 対応 & enclosure/media:content 完備)
   let rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">\n<channel>\n<title>旅宿クラウド</title>\n<link>${BASE_URL}/</link>\n<description>日本全国の温泉宿・ホテルを紹介する旅行マガジン</description>\n<language>ja</language>\n<atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml"/>\n`;
   recent.forEach(p => {
-    const imgUrl = (p.image || (p.other_images && p.other_images[0]) || '').trim();
+    const imgUrl = absImgUrl(p.image || (p.other_images && p.other_images[0]) || '');
     let imgTags = '';
     if (imgUrl) {
       const mime = getMimeType(imgUrl);
@@ -883,7 +884,7 @@ Sitemap: ${BASE_URL}/sitemap-posts.xml
   // 2. pinterest_catalog.xml 生成 (Pinterest RSS自動投稿専用カタログ)
   let pinterestRss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">\n<channel>\n<title>旅宿クラウド</title>\n<link>${BASE_URL}/</link>\n<description>日本全国の温泉宿・ホテルを紹介する旅行マガジン</description>\n<language>ja</language>\n<atom:link href="${BASE_URL}/pinterest_catalog.xml" rel="self" type="application/rss+xml"/>\n`;
   recent.forEach(p => {
-    const imgUrl = (p.image || (p.other_images && p.other_images[0]) || '').trim();
+    const imgUrl = absImgUrl(p.image || (p.other_images && p.other_images[0]) || '');
     let imgTags = '';
     if (imgUrl) {
       const mime = getMimeType(imgUrl);
