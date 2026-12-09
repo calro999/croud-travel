@@ -100,6 +100,11 @@ function buildOptimizedDescription(post: Post, pageTitle: string): string {
             const lastPeriod = cutArea.lastIndexOf("。");
             desc = lastPeriod >= 60 ? cutArea.slice(0, lastPeriod + 1) : cutArea;
     }
+        if (desc.endsWith("...") || desc.endsWith("…")) {
+                const bodyText = desc.replace(/(\.\.\.|…)+$/, "");
+                const lastP = bodyText.lastIndexOf("。");
+                desc = lastP >= 60 ? bodyText.slice(0, lastP + 1) : bodyText;
+        }
     return desc;
   }
 
