@@ -61,9 +61,30 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
   const spotHook = spotNames.length > 0 ? spotNames.join("・") : subAreaNames;
   const gourmetHook = (prefInfo.gourmet || []).slice(0, 2).join("・");
   const souvenirHook = (prefInfo.souvenirs || []).slice(0, 2).map(s => s.name.split("（")[0]).join("・");
+  const TITLE_OVERRIDES: Record<string, string> = {
+    tokyo: "東京都の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    kyoto: "京都府の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    hokkaido: "北海道の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    niigata: "新潟県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    tochigi: "栃木県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    mie: "三重県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    shiga: "滋賀県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    kanagawa: "神奈川県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    gunma: "群馬県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    fukuoka: "福岡県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    hyogo: "兵庫県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    ehime: "愛媛県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    nagasaki: "長崎県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    gifu: "岐阜県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    nagano: "長野県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    hiroshima: "広島県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    kagoshima: "鹿児島県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    yamaguchi: "山口県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+    wakayama: "和歌山県の人気ホテル・温泉旅館ガイド｜口コミ件数TOP10・エリア別の選び方",
+  };
 
   return {
-    title: `【${cleanName}観光名所＆名物】${spotHook}・人気温泉ホテルガイド`,
+    title: TITLE_OVERRIDES[pref] ?? `【${cleanName}観光名所＆名物】${spotHook}・人気温泉ホテルガイド`,
     description: `「${prefInfo.name}で有名なものは何？」${spotHook}などの王道名所や名物グルメ（${gourmetHook}）、定番お土産（${souvenirHook}）、人気温泉宿・ホテルまで網羅！2026年秋冬の紅葉・冬味覚・年末年始旅行ガイド。`,
     keywords: [
       prefInfo.name,
@@ -320,7 +341,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: 2026年11月30日</span>
+          <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: {(() => { const d = (prefInfo.lastUpdated || "2026-11-30").split("-"); return `${d[0]}年${Number(d[1])}月${Number(d[2])}日`; })()}</span>
         </div>
 
         <p className="text-emerald-100/90 text-xs md:text-sm max-w-3xl leading-relaxed font-medium">
