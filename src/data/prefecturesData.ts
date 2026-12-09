@@ -47,6 +47,7 @@ export interface SakeInfo {
 
 export interface PrefectureInfo {
   slug: string;
+  lastUpdated?: string;
   famousSpots?: SpotInfo[];
   name: string;
   region: string;
@@ -75,6 +76,7 @@ export const REGIONS_MAP: Record<string, string[]> = {
 export const PREFECTURES_DATA: PrefectureInfo[] = [
   {
     slug: "hokkaido",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "函館山（夜景）",
@@ -199,6 +201,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "aomori",
+    lastUpdated: "2026-11-30",
     famousSpots: [
         {
                 "name": "弘前公園（弘前城）",
@@ -319,6 +322,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "iwate",
+    lastUpdated: "2026-11-30",
     famousSpots: [
         {
                 "name": "中尊寺金色堂（平泉）",
@@ -439,6 +443,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "miyagi",
+    lastUpdated: "2026-11-30",
     famousSpots: [
         {
                 "name": "松島（日本三景）",
@@ -559,6 +564,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "akita",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "乳頭温泉郷",
@@ -679,6 +685,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "yamagata",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "宝珠山 立石寺（山寺）",
@@ -799,6 +806,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "fukushima",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "大内宿",
@@ -919,6 +927,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "ibaraki",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "国営ひたち海浜公園",
@@ -1039,6 +1048,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "tochigi",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "日光東照宮",
@@ -1159,6 +1169,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "gunma",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "草津温泉（湯畑）",
@@ -1279,6 +1290,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "saitama",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "川越 小江戸（時の鐘）",
@@ -1399,6 +1411,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "chiba",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "東京ディズニーリゾート",
@@ -1519,6 +1532,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "tokyo",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "浅草寺・雷門",
@@ -1639,6 +1653,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "kanagawa",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "横浜みなとみらい21",
@@ -1759,6 +1774,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "niigata",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "清津峡渓谷トンネル（Tunnel of Light）",
@@ -1879,6 +1895,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "toyama",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "立山黒部アルペンルート（雪の大谷）",
@@ -1999,6 +2016,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "ishikawa",
+    lastUpdated: "2026-12-09",
     famousSpots: [
         {
                 "name": "兼六園",
@@ -2121,6 +2139,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "fukui",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "福井県立恐竜博物館",
@@ -2241,6 +2260,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "yamanashi",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "富士山（吉田ルート/五合目）",
@@ -2361,6 +2381,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "nagano",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "上高地（河童橋）",
@@ -2481,6 +2502,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "gifu",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "白川郷 合掌造り集落",
@@ -2601,6 +2623,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "shizuoka",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "三島スカイウォーク",
@@ -2721,6 +2744,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "aichi",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "名古屋城",
@@ -2841,6 +2865,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "mie",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "伊勢神宮（内宮・外宮）",
@@ -2961,6 +2986,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "shiga",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "琵琶湖（白髭神社・竹生島）",
@@ -3081,6 +3107,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "kyoto",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "清水寺",
@@ -3205,6 +3232,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "osaka",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "大阪城公園（大阪城天守閣）",
@@ -3325,6 +3353,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "hyogo",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "国宝 姫路城（白鷺城）",
@@ -3445,6 +3474,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "nara",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "東大寺（大仏殿）",
@@ -3565,6 +3595,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "wakayama",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "高野山（奥の院・壇上伽藍）",
@@ -3685,6 +3716,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "tottori",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "鳥取砂丘",
@@ -3805,6 +3837,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "shimane",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "出雲大社（いづもたいしゃ）",
@@ -3929,6 +3962,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "okayama",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "倉敷美観地区",
@@ -4049,6 +4083,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "hiroshima",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "厳島神社（宮島）",
@@ -4169,6 +4204,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "yamaguchi",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "角島大橋（つのしまおおはし）",
@@ -4289,6 +4325,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "tokushima",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "鳴門の渦潮（大鳴門橋）",
@@ -4409,6 +4446,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "kagawa",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "栗林公園（りつりんこうえん）",
@@ -4529,6 +4567,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "ehime",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "道後温泉本館",
@@ -4649,6 +4688,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "kochi",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "桂浜（坂本龍馬像）",
@@ -4769,6 +4809,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "fukuoka",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "太宰府天満宮",
@@ -4889,6 +4930,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "saga",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "吉野ヶ里歴史公園",
@@ -5009,6 +5051,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "nagasaki",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "ハウステンボス",
@@ -5129,6 +5172,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "kumamoto",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "日本三名城 熊本城",
@@ -5249,6 +5293,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "oita",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "別府地獄めぐり",
@@ -5369,6 +5414,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "miyazaki",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "高千穂峡（真名井の滝）",
@@ -5489,6 +5535,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "kagoshima",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "桜島（有村溶岩展望所）",
@@ -5609,6 +5656,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "okinawa",
+    lastUpdated: "2026-12-09",
     famousSpots: [
         {
                 "name": "沖縄美ら海水族館",
