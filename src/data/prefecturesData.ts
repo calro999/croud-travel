@@ -201,7 +201,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "aomori",
-    lastUpdated: "2026-11-30",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "弘前公園（弘前城）",
@@ -322,7 +322,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "iwate",
-    lastUpdated: "2026-11-30",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "中尊寺金色堂（平泉）",
@@ -443,7 +443,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "miyagi",
-    lastUpdated: "2026-11-30",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "松島（日本三景）",
@@ -2016,7 +2016,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "ishikawa",
-    lastUpdated: "2026-12-09",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "兼六園",
@@ -5656,7 +5656,7 @@ export const PREFECTURES_DATA: PrefectureInfo[] = [
   },
   {
     slug: "okinawa",
-    lastUpdated: "2026-12-09",
+    lastUpdated: "2026-12-10",
     famousSpots: [
         {
                 "name": "沖縄美ら海水族館",
