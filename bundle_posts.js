@@ -317,16 +317,31 @@ function main() {
   fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap-features.xml'), xmlFeatures, 'utf8');
 
   // C. sitemap-prefectures.xml (47都道府県 ＆ 主要市町村サブハブ)
+  // 都道府県の最終更新日は prefecturesData.ts の lastUpdated を単一の出所とする
+  const PREF_LASTMOD = (() => {
+    try {
+      const tsText = fs.readFileSync(path.join(__dirname, 'src/data/prefecturesData.ts'), 'utf8');
+      const map = {};
+      let curSlug = null;
+      tsText.split('\n').forEach((line) => {
+        const sm = line.match(/"?slug"?:\s*"([a-z]+)"/);
+        if (sm) curSlug = sm[1];
+        const lm = line.match(/"?lastUpdated"?:\s*"([0-9-]+)"/);
+        if (lm && curSlug && !map[curSlug]) map[curSlug] = lm[1];
+      });
+      return map;
+    } catch (e) { return {}; }
+  })();
   let xmlPref = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
   PREFECTURE_SLUGS.forEach(slug => {
-    const prefMod = getDistributedLastMod(slug, 30);
+    const prefMod = PREF_LASTMOD[slug] || todayStr;
     xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${slug}/</loc>\n    <lastmod>${prefMod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
-    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${slug}/cafes/</loc>\n    <lastmod>${todayStr}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
-    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${slug}/souvenirs/</loc>\n    <lastmod>${todayStr}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
-    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${slug}/sakes/</loc>\n    <lastmod>${todayStr}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${slug}/cafes/</loc>\n    <lastmod>${prefMod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${slug}/souvenirs/</loc>\n    <lastmod>${prefMod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${slug}/sakes/</loc>\n    <lastmod>${prefMod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
   });
   citySubHubs.forEach(cPath => {
-    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${cPath}/</loc>\n    <lastmod>${todayStr}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.85</priority>\n  </url>\n`;
+    xmlPref += `  <url>\n    <loc>${BASE_URL}/prefectures/${cPath}/</loc>\n    <lastmod>${PREF_LASTMOD[cPath.split('/')[0]] || todayStr}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.85</priority>\n  </url>\n`;
   });
   xmlPref += `</urlset>\n`;
   fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap-prefectures.xml'), xmlPref, 'utf8');
