@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
 
   return {
     title: `【2026年最新】${prefInfo.name}の人気お土産・銘菓・名物おすすめ比較ランキング | 旅宿クラウド`,
-    description: `${prefInfo.name}で絶対買いたい人気お土産、伝統の有名銘菓、話題の最新おしゃれ手土産、絶品ご当地グルメ・特産品を徹底比較。買える場所や日持ち、おすすめシーンまでプロが解説！`,
+    description: `${prefInfo.name}で絶対買いたい人気お土産・有名銘菓・ご当地グルメを徹底比較。${prefInfo.souvenirs.slice(0, 3).map((s) => s.name).join("、")}など定番から話題の手土産まで、買える場所や日持ち、おすすめシーンをプロが解説します。`,
     keywords: [prefInfo.name, "お土産", "銘菓", "特産品", "手土産", "名物", "ランキング", "観光", "楽天トラベル"],
     alternates: {
       canonical: `${baseUrl}/prefectures/${prefInfo.slug}/souvenirs/`,
