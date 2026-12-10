@@ -275,7 +275,13 @@ function main() {
   }
 
   // 主要静的ページ（メイン固定ハブ）
+  const questCombsPath = path.join(__dirname, 'src/data/quest-combinations.json');
+  const questResultPages = fs.existsSync(questCombsPath)
+    ? JSON.parse(fs.readFileSync(questCombsPath, 'utf8')).map(c => `/quest/result/${c.slug}/`)
+    : [];
   const staticPages = [
+    '/quest/',
+    ...questResultPages,
     { url: `${BASE_URL}/`, priority: '1.0', changefreq: 'daily' },
     { url: `${BASE_URL}/posts/`, priority: '0.9', changefreq: 'daily' },
     { url: `${BASE_URL}/features/`, priority: '0.9', changefreq: 'daily' },
