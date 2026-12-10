@@ -73,7 +73,8 @@ const COURSES = {
 };
 
 function detectPrefecture(post) {
-  const hay = `${post.id || ""} ${post.title || ""} ${post.area || ""} ${post.category || ""}`.toLowerCase();
+  const revHead = (post.review || "").replace(/<[^>]+>/g, " ").slice(0, 800);
+  const hay = `${post.id || ""} ${post.title || ""} ${post.area || ""} ${post.municipality || ""} ${post.category || ""} ${revHead}`.toLowerCase();
   for (const p of PREFECTURES) {
     const shortName = p.name.replace(/[都府県]$/, "");
     if (hay.includes(p.slug) || hay.includes(p.name) || hay.includes(shortName)) {
@@ -84,7 +85,7 @@ function detectPrefecture(post) {
 }
 
 function detectCourses(post) {
-  const revHead = (post.review || "").replace(/<[^>]+>/g, " ").slice(0, 600);
+  const revHead = (post.review || "").replace(/<[^>]+>/g, " ");
   const hay = `${post.id || ""} ${post.title || ""} ${post.category || ""} ${(post.tags || []).join(" ")} ${revHead}`.toLowerCase();
   const matched = [];
   if (hay.includes("furusato") || hay.includes("ふるさと納税") || hay.includes("トラベルクーポン")) matched.push("furusato");
@@ -230,9 +231,17 @@ async function main() {
   fs.writeFileSync(path.join(OUT_DATA_DIR, "gacha-index.json"), gachaStr);
   console.log(`Gacha index: ${gachaIndex.length} items, ${(zlib.gzipSync(gachaStr).length / 1024).toFixed(1)} KB (gzip)`);
 
-  // 宿データスナップショット
-  const hotelsByPref = extractHotelsByPref();
-  fs.writeFileSync(path.join(OUT_DATA_DIR, "hotels-by-pref.json"), JSON.stringify(hotelsByPref));
+  // 宿データスナップショット（楽天API取得済みファイルがあれば優先利用）
+  const hotelsJsonPath = path.join(OUT_DATA_DIR, "hotels-by-pref.json");
+  let hotelsByPref;
+  if (fs.existsSync(hotelsJsonPath)) {
+    const existing = JSON.parse(fs.readFileSync(hotelsJsonPath, "utf-8"));
+    const nonEmptyCount = Object.values(existing).filter((v) => Array.isArray(v) && v.length > 0).length;
+    hotelsByPref = nonEmptyCount >= 40 ? existing : extractHotelsByPref();
+  } else {
+    hotelsByPref = extractHotelsByPref();
+    fs.writeFileSync(hotelsJsonPath, JSON.stringify(hotelsByPref));
+  }
 
   // コース × 都道府県で3件以上の組み合わせを抽出
   const combinations = [];

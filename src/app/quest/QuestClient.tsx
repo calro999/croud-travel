@@ -151,35 +151,46 @@ export default function QuestClient() {
 
   // Matching with fallback (no dead-end)
   const matchedResults = useMemo(() => {
-    if (articles.length === 0) return { items: [], resolvedPref: "tokyo", resolvedPrefName: "全国" };
-    let pool = articles;
+    if (articles.length === 0) return { items: [], resolvedPref: "tokyo", resolvedPrefName: "全国", displayArea: "全国" };
+    const pool = articles;
     const targetPref = prefSlug && prefSlug !== "all" ? prefSlug : null;
 
     // 1. Exact: course + theme + pref
     let exact = pool.filter(
       (a) => (!theme || a.th.includes(theme)) && (!targetPref || a.p === targetPref)
     );
+    let scope: "pref" | "region" | "all" = targetPref ? "pref" : region && region !== "おまかせ" ? "region" : "all";
+
     // 2. Fallback: drop theme, keep pref
     if (exact.length === 0 && targetPref) {
       exact = pool.filter((a) => a.p === targetPref);
+      scope = "pref";
     }
     // 3. Fallback: expand to region
     if (exact.length === 0 && region && region !== "おまかせ") {
       exact = pool.filter((a) => a.r === region);
+      scope = "region";
     }
     // 4. Fallback: all in course
     if (exact.length === 0) {
       exact = pool;
+      scope = "all";
     }
 
     const firstValidPref = exact.find((a) => a.p !== "all");
-    const resolvedPref = targetPref || firstValidPref?.p || "tokyo";
+    const resolvedPref = (scope === "pref" && targetPref) ? targetPref : (firstValidPref?.p || "tokyo");
     const resolvedPrefName =
       REGIONS.flatMap((r) => r.prefs).find((p) => p.slug === resolvedPref)?.name ||
       firstValidPref?.pn ||
       "全国";
+    const displayArea =
+      scope === "pref"
+        ? resolvedPrefName
+        : scope === "region" && region && region !== "おまかせ"
+        ? `${region}エリア（${resolvedPrefName}ほか）`
+        : `全国（${resolvedPrefName}ほか）`;
 
-    return { items: exact, resolvedPref, resolvedPrefName };
+    return { items: exact, resolvedPref, resolvedPrefName, displayArea };
   }, [articles, theme, prefSlug, region]);
 
   const topArticles = matchedResults.items.slice(0, 3);
@@ -344,14 +355,11 @@ export default function QuestClient() {
 
         {/* ダイアログ風案内役ウィンドウ */}
         <div className="my-4 flex flex-col sm:flex-row items-center gap-4 bg-slate-950/80 border border-amber-300/40 rounded-2xl p-4">
-          {step > 0 && (
-            <img
-              src={`/quest-assets/char-${charPose}.webp`}
-              alt="旅宿クエスト案内役"
-              loading="lazy"
-              className="w-20 h-20 rounded-xl object-cover border border-amber-300/50 shrink-0"
-            />
-          )}
+          <img
+            src={`/quest-assets/char-${charPose}.webp`}
+            alt="旅宿クエスト案内役"
+            className="w-20 h-20 rounded-xl object-cover border border-amber-300/50 shrink-0"
+          />
           <div className="space-y-1 flex-1">
             <p className="text-[11px] font-black text-amber-300">案内人・宿仙人</p>
             <p className="text-sm md:text-base font-bold leading-relaxed text-white min-h-[3rem]">
@@ -480,7 +488,7 @@ export default function QuestClient() {
                     「{selectedThemeObj?.title || "旅の達人"}」
                   </h2>
                   <p className="text-xs text-emerald-200">
-                    おすすめエリア：{matchedResults.resolvedPrefName}（{selectedCourseObj?.label}）
+                    おすすめエリア：{matchedResults.displayArea}（{selectedCourseObj?.label}）
                   </p>
                 </div>
               </div>
