@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import QuestBanner from "@/components/QuestBanner";
 import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import Link from "next/link";
 import SimulatorClient from "./SimulatorClient";
@@ -577,6 +578,7 @@ export default function SimulatorPage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+      <QuestBanner href="/quest/" title="上限額がわかったら旅宿クエストで宿を探そう" description="「ふるさと納税でお得」コースから、あなたの予算と好みに合う宿を提案します。" />
     </div>
   );
 }

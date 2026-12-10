@@ -1,4 +1,5 @@
 import fs from "fs";
+import QuestBanner from "@/components/QuestBanner";
 import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import path from "path";
 import Link from "next/link";
@@ -195,6 +196,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <QuestBanner />
+      </div>
 
             {/* 🔥 2026-2027年最重要メガヒット特集（全国キラー決定版ガイドTOP7） */}
       {/* B1 & B2: 今の目玉キュレーション枠（JSON差し替え方式）＆目的別ハブ導線 */}

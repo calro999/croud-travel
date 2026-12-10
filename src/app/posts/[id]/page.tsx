@@ -1,4 +1,5 @@
 import fs from "fs";
+import QuestBanner from "@/components/QuestBanner";
 import path from "path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -927,6 +928,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
         price={post.price}
         isSpecialFeature={Boolean(post.is_special_feature)}
       />
+      <QuestBanner title="旅宿クエストで次の旅先を決める" />
     </div>
   );
 }

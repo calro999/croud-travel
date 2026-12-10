@@ -1,4 +1,5 @@
 import fs from "fs";
+import QuestBanner from "@/components/QuestBanner";
 import path from "path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5718,6 +5719,7 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+      <QuestBanner href={`/quest/result/onsen-${prefInfo.slug}/`} title={`${prefInfo.name}の旅を旅宿クエストで診断`} ctaLabel={`⚔️ ${prefInfo.name}の結果を見る`} />
     </div>
   );
 }

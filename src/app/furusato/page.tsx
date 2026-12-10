@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import QuestBanner from "@/components/QuestBanner";
 import { OG_DEFAULT_IMAGES } from "@/lib/ogDefaults";
 import Link from "next/link";
 import FloatingMobileCTA from "@/app/components/FloatingMobileCTA";
@@ -1164,6 +1165,7 @@ export default function FurusatoPage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+      <QuestBanner href="/quest/" title="ふるさと納税×旅宿クエストで次の旅先を決める" description="ふるさと納税コースを選んで、控除枠に合うおすすめの温泉宿・旅館を診断できます。" />
     </div>
   );
 }

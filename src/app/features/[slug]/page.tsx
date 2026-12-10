@@ -1,4 +1,5 @@
 import fs from "fs";
+import QuestBanner from "@/components/QuestBanner";
 import path from "path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -855,6 +856,7 @@ export default async function MonthlyFeaturePage({
         hotelName={theme.title}
         isSpecialFeature={true}
       />
+          <QuestBanner />
     </main>
   );
 }
