@@ -7,18 +7,18 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tokyo-kyoto-bus-vs-shinkansen-guide/" },
-  title: "東京から京都 安く行く方法：新幹線 vs 夜行バス比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
-  description: "東京から京都へ安く行くには？新幹線のぞみ（約14,170円）と夜行高速バス（約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
+  title: "東京から京都 安く行く方法：最安3,000円〜の夜行バス vs 新幹線を比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
+  description: "東京から京都へ安く行くには？新幹線のぞみ（約2時間15分・約14,170円）と夜行高速バス（約7時間〜8時間30分・約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
   keywords: ["東京から京都", "安く行く方法", "新幹線", "vs", "嵐山1泊2日モデルコース", "温泉宿", "宿泊予約"],
   openGraph: {
-    title: "東京から京都 安く行く方法：新幹線 vs 夜行バス比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
-    description: "東京から京都へ安く行くには？新幹線のぞみ（約14,170円）と夜行高速バス（約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
+    title: "東京から京都 安く行く方法：最安3,000円〜の夜行バス vs 新幹線を比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
+    description: "東京から京都へ安く行くには？新幹線のぞみ（約2時間15分・約14,170円）と夜行高速バス（約7時間〜8時間30分・約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京から京都 安く行く方法：新幹線 vs 夜行バス比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
-    description: "東京から京都へ安く行くには？新幹線のぞみ（約14,170円）と夜行高速バス（約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
+    title: "東京から京都 安く行く方法：最安3,000円〜の夜行バス vs 新幹線を比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
+    description: "東京から京都へ安く行くには？新幹線のぞみ（約2時間15分・約14,170円）と夜行高速バス（約7時間〜8時間30分・約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
   }
 };
 
@@ -133,7 +133,7 @@ export default function HighwayBusArticlePage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【東京から京都 安く行く方法】新幹線 vs 夜行バス比較！早朝6時着で清水寺・嵐山1泊2日モデルコース ｜ 日本全国・旅宿クラウド",
-    "description": "東京から京都へ安く行くには？新幹線のぞみ（約14,170円）と夜行高速バス（約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
+    "description": "東京から京都へ安く行くには？新幹線のぞみ（約2時間15分・約14,170円）と夜行高速バス（約7時間〜8時間30分・約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
     "url": "https://croud-travel.pages.dev/tokyo-kyoto-bus-vs-shinkansen-guide/",
     "publisher": {
       "@type": "Organization",
@@ -179,7 +179,7 @@ export default function HighwayBusArticlePage() {
         </div>
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"東京から京都 安く行く方法：新幹線 vs 夜行バス比較！早朝6時着で清水寺・嵐山1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-kyoto-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"東京から京都 安く行く方法：最安3,000円〜の夜行バス vs 新幹線を比較！早朝6時着で清水寺・嵐山1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-kyoto-bus-vs-shinkansen-guide/"} />
       </div>
 
       {/* 📊 交通手段・料金・所要時間の徹底比較テーブル */}
@@ -444,7 +444,7 @@ export default function HighwayBusArticlePage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"東京から京都 安く行く方法：新幹線 vs 夜行バス比較！早朝6時着で清水寺・嵐山1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-kyoto-bus-vs-shinkansen-guide/"} />
+        <ShareButtons title={"東京から京都 安く行く方法：最安3,000円〜の夜行バス vs 新幹線を比較！早朝6時着で清水寺・嵐山1泊2日モデルコース"} url={"https://croud-travel.pages.dev/tokyo-kyoto-bus-vs-shinkansen-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
