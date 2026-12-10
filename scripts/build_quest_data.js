@@ -73,11 +73,18 @@ const COURSES = {
 };
 
 function detectPrefecture(post) {
-  const revHead = (post.review || "").replace(/<[^>]+>/g, " ").slice(0, 800);
-  const hay = `${post.id || ""} ${post.title || ""} ${post.area || ""} ${post.municipality || ""} ${post.category || ""} ${revHead}`.toLowerCase();
+  const slugAndArea = `${post.id || ""} ${post.area || ""} ${post.municipality || ""}`.toLowerCase();
+  const titleStr = (post.title || "").toLowerCase();
+  // 1. まずスラッグ・area・municipality・titleのフルネームまたはslugで厳密一致
+  for (const p of PREFECTURES) {
+    if (slugAndArea.includes(p.slug) || titleStr.includes(p.name) || slugAndArea.includes(p.name)) {
+      return p;
+    }
+  }
+  // 2. 次にtitle内の都道府県短縮名（例: 【東京】、福岡、沖縄）で一致
   for (const p of PREFECTURES) {
     const shortName = p.name.replace(/[都府県]$/, "");
-    if (hay.includes(p.slug) || hay.includes(p.name) || hay.includes(shortName)) {
+    if (titleStr.includes(shortName)) {
       return p;
     }
   }

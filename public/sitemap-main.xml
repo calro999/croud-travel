@@ -19,31 +19,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-iwate/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-miyagi/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-fukushima/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://croud-travel.pages.dev/quest/result/furusato-tochigi/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-gunma/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -67,37 +43,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-shiga/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-kyoto/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-nara/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-wakayama/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://croud-travel.pages.dev/quest/result/furusato-saga/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/furusato-miyazaki/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -542,12 +488,6 @@
   </url>
   <url>
     <loc>https://croud-travel.pages.dev/quest/result/solo-osaka/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/quest/result/solo-hyogo/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
