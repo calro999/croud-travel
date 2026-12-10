@@ -1,4 +1,39 @@
-# 全国・複数県の宿泊・観光記事（361件）
+# 全国・複数県の宿泊・観光記事（365件）
+
+## ADDress（アドレス）とは？月額9,800円からの多拠点居住サブスク【料金・使い方・向いている人】
+- 記事: https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/address-multi-home-subscription-guide.md
+- 宿泊施設名: ADDress（アドレス）
+- エリア: 全国
+- 参考価格: ¥9800〜
+
+全国47都道府県・数百か所の家に月額定額で泊まれる住まいのサブスク「ADDress（アドレス）」を解説。チケット制の料金プラン、月額に含まれる費用、使い方の流れ、向いている人・向いていない人、ホテルや賃貸との違いまで、申し込む前に知っておきたいポイントをまとめました。
+
+## 二拠点生活の費用はいくら？賃貸・マンスリー・ホテル・ADDressを月額比較
+- 記事: https://croud-travel.pages.dev/posts/dual-living-cost-simulation-comparison-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/dual-living-cost-simulation-comparison-guide.md
+- 宿泊施設名: 二拠点生活費用比較
+- エリア: 全国
+- 参考価格: ¥9800〜
+
+二拠点生活（デュアルライフ）にかかる毎月の費用を4つの滞在スタイルで比較。賃貸2拠点の初期費用や光熱費の二重払い、マンスリーマンション、ホテルサブスク、ADDressの現行チケット制（月額9,800円〜）まで具体的に解説します。
+
+## じゃらんvs楽天トラベルどっちが安い？レートパリティ・クーポン・ポイント還元を徹底比較
+- 記事: https://croud-travel.pages.dev/posts/jalan-vs-rakuten-travel-cheapest-comparison-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/jalan-vs-rakuten-travel-cheapest-comparison-guide.md
+- 宿泊施設名: じゃらんnet・楽天トラベル比較
+- エリア: 全国
+
+じゃらんnetと楽天トラベルは結局どっちが安いのかを徹底比較。基本料金が同じになるレートパリティの仕組みから、じゃらんクーポンフェスや楽天5と0のつく日、Ponta・楽天SPUの還元率、失敗しない使い分けの結論までわかりやすく解説します。
+
+## ワーケーション長期滞在を安く抑える方法｜1週間・2週間・1ヶ月の宿泊費を比較
+- 記事: https://croud-travel.pages.dev/posts/workation-long-stay-cheap-comparison-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/workation-long-stay-cheap-comparison-guide.md
+- 宿泊施設名: ワーケーション長期滞在比較
+- エリア: 全国
+- 参考価格: ¥19800〜
+
+ワーケーションの長期滞在を安く抑えるための宿泊先選びを解説。ゲストハウス長期割・マンスリーマンション・ホテル連泊プラン・ADDressのチケット制を、1週間・2週間・1ヶ月の滞在日数別に目安料金で比較します。
 
 ## ふるさと納税は12/31まで｜駆け込み寄付の完全ガイド【2026年版】間に合う手続きと失敗しない選び方
 - 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/

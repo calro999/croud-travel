@@ -319,6 +319,10 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [ADDress（アドレス）とは？月額9,800円からの多拠点居住サブスク【料金・使い方・向いている人】](https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/): ADDress（アドレス）（全国）
+- [二拠点生活の費用はいくら？賃貸・マンスリー・ホテル・ADDressを月額比較](https://croud-travel.pages.dev/posts/dual-living-cost-simulation-comparison-guide/): 二拠点生活費用比較（全国）
+- [じゃらんvs楽天トラベルどっちが安い？レートパリティ・クーポン・ポイント還元を徹底比較](https://croud-travel.pages.dev/posts/jalan-vs-rakuten-travel-cheapest-comparison-guide/): じゃらんnet・楽天トラベル比較（全国）
+- [ワーケーション長期滞在を安く抑える方法｜1週間・2週間・1ヶ月の宿泊費を比較](https://croud-travel.pages.dev/posts/workation-long-stay-cheap-comparison-guide/): ワーケーション長期滞在比較（全国）
 - [ふるさと納税は12/31まで｜駆け込み寄付の完全ガイド【2026年版】間に合う手続きと失敗しない選び方](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 駆け込み寄付ガイド（全国）
 - [ふるさと納税で泊まれる温泉宿【全国網羅ガイド】クーポンの仕組みと人気エリア別おすすめ](https://croud-travel.pages.dev/posts/furusato-onsen-hotels-complete-guide/): ふるさと納税で泊まれる温泉宿 全国網羅ガイド（全国）
 - [年末年始の温泉宿はまだ間に合う｜空室の探し方とおすすめ宿【2026-2027年版】](https://croud-travel.pages.dev/posts/yearend-newyear-onsen-vacancy-guide/): 年末年始の温泉宿 空室ガイド（全国）
@@ -375,7 +379,3 @@
 - [天橋立・宮津おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-kyoto-amanohashidate-10selection/): 天橋立・宮津おすすめ温泉宿10選（京都府）
 - [【12月】嵐山・嵯峨野おすすめ温泉宿10選｜嵐山・嵯峨野おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-kyoto-arashiyama-10selection/): 嵐山・嵯峨野おすすめ温泉宿10選（京都府）
 - [湯田中・渋温泉郷おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-nagano-yudanaka-10selection/): 湯田中・渋温泉郷おすすめ温泉宿10選（長野県）
-- [【12月】越後湯沢おすすめ温泉宿10選｜駅近露天風呂と越後美味プラン](https://croud-travel.pages.dev/posts/december-niigata-echigoyuzawa-10selection/): 越後湯沢おすすめ温泉宿10選（新潟県）
-- [【12月】湯沢高原おすすめ温泉宿10選｜雪景色・温泉と冬の味覚プラン](https://croud-travel.pages.dev/posts/december-niigata-yuzawa-10selection/): 越後湯沢おすすめ温泉宿10選（新潟県）
-- [伊東・伊豆高原おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-shizuka-ito-10selection/): 伊東・伊豆高原おすすめ温泉宿10選（静岡県）
-- [熱海温泉【12月】おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-shizuoka-atami-10selection/): 熱海温泉おすすめ温泉宿10選（静岡県）
