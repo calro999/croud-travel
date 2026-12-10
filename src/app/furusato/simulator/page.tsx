@@ -256,80 +256,6 @@ export default function SimulatorPage() {
         </div>
       </section>
 
-      {/* よくある質問 FAQ（6問） */}
-      <section className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xs space-y-6">
-        <div className="space-y-2 border-b border-slate-100 pb-4">
-          <span className="text-[11px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2.5 py-1 rounded inline-block">
-            FREQUENTLY ASKED QUESTIONS
-          </span>
-          <h2 className="text-xl md:text-2xl font-black text-slate-900">
-            ふるさと納税シミュレーション＆限度額計算のよくある質問
-          </h2>
-        </div>
-
-        <div className="space-y-4">
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-            <h3 className="font-bold text-slate-900 text-sm md:text-base flex items-center gap-2">
-              <span className="text-teal-800 font-black">Q.</span>
-              控除上限額を超えて寄付してしまった場合はどうなりますか？
-            </h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              上限額を超えた寄付分は全額が自己負担（純粋な寄付）となり、翌年の税金控除を受けられなくなります。本シミュレーターの早見表や各ポータルサイトの詳細シミュレーターで上限額を事前にしっかり確認し、ギリギリを攻めずに余裕を持った金額で寄付を行いましょう。
-            </p>
-          </div>
-
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-            <h3 className="font-bold text-slate-900 text-sm md:text-base flex items-center gap-2">
-              <span className="text-teal-800 font-black">Q.</span>
-              ワンストップ特例制度の「5自治体」とは寄付回数のことですか？
-            </h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              寄付回数ではなく「自治体の数」です。同じ1つの自治体に年5回寄付しても自治体数は「1」とカウントされます。年間で寄付した自治体が5自治体以内であれば、確定申告不要のワンストップ特例制度を利用できます。
-            </p>
-          </div>
-
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-            <h3 className="font-bold text-slate-900 text-sm md:text-base flex items-center gap-2">
-              <span className="text-teal-800 font-black">Q.</span>
-              楽天トラベルのふるさと納税クーポンはいつ届きますか？
-            </h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。
-            </p>
-          </div>
-
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-            <h3 className="font-bold text-slate-900 text-sm md:text-base flex items-center gap-2">
-              <span className="text-teal-800 font-black">Q.</span>
-              医療費控除や住宅ローン控除を併用する場合の上限額はどう変わりますか？
-            </h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              住宅ローン控除や医療費控除、iDeCo等を利用している場合、住民税や所得税の課税額が変わるため、ふるさと納税の控除上限額が下がることがあります。特に住宅ローン控除で所得税から引ききれず住民税からも控除を受けている方は、上限額の試算にご注意ください。
-            </p>
-          </div>
-
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-            <h3 className="font-bold text-slate-900 text-sm md:text-base flex items-center gap-2">
-              <span className="text-teal-800 font-black">Q.</span>
-              12月31日の何時までに寄付を完了すれば今年分の控除に間に合いますか？
-            </h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              12月31日 23:59までにクレジットカード等の決済処理が完了した寄付が当年の対象です。銀行振込やコンビニ決済は入金確認に日数がかかるため、年末は即時決済可能なクレジットカードやキャッシュレス決済を選択してください。
-            </p>
-          </div>
-
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-            <h3 className="font-bold text-slate-900 text-sm md:text-base flex items-center gap-2">
-              <span className="text-teal-800 font-black">Q.</span>
-              夫婦それぞれでふるさと納税をする場合、上限額はどうなりますか？
-            </h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed pl-6">
-              共働きで夫婦ともに収入がある場合、それぞれが独立して控除上限枠を持ちます。名義ごとに個別の楽天アカウントから寄付を行う必要があります。合算して一括寄付することはできませんのでご注意ください。
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* R2-2 増補セクション: 給与明細・源泉徴収票の見方と控除併用の完全シミュレーション解説 */}
       <section className="mt-16 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-10 text-slate-800">
         <div>
@@ -548,7 +474,7 @@ export default function SimulatorPage() {
                   name: "ワンストップ特例制度と確定申告の違いは何ですか？",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "会社員などで年間の寄付先が5自治体以内であれば、確定申告不要の「ワンストップ特例制度」（翌年1月10日必着）を利用できます。6自治体以上に寄付した場合や、医療費控除・住宅ローン控除（初年度）などで確定申告を行う場合は、すべての寄付分をまとめて確定申告する必要があります。"
+                    text: "会社員などで年間の寄付先が5自治体以内であれば、確定申告不要の「ワンストップ特例制度」（翌年1月10日必着）を利用できます。6自治体以上に寄付した場合や、医療費控除・住宅ローン控除（初年度）などで確定申告を行う場合は、すべての寄付分をまとめて確定申告する必要があります。なお、特例の対象は寄付先の自治体が5つ以内であり、同じ自治体への寄付回数ではありません。"
                   }
                 },
                 {
@@ -574,6 +500,30 @@ export default function SimulatorPage() {
                     "@type": "Answer",
                     text: "いいえ、15歳以下（中学生以下）の子どもは税制上の扶養控除の対象外であるため、控除上限額には影響しません。16歳以上（高校生・大学生等）の扶養親族がいる場合に上限額が変わります。"
                   }
+                },
+                {
+                  "@type": "Question",
+                  name: "楽天トラベルのふるさと納税クーポンはいつ届きますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  name: "夫婦それぞれでふるさと納税をする場合、上限額はどうなりますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "共働きで夫婦ともに収入がある場合、それぞれが独立して控除上限枠を持ちます。名義ごとに個別の楽天アカウントから寄付を行う必要があります。合算して一括寄付することはできませんのでご注意ください。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  name: "楽天ふるさと納税の控除上限額はどう計算しますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "手順は3つです。まず源泉徴収票の「支払金額」で額面年収を確認し、次に本ページの年収別・家族構成別の早見表で上限額の目安を把握します。最後にシミュレーターへ年収と家族構成を入力すると控除上限額が確認できます。住宅ローン控除や医療費控除、iDeCoを併用している場合は上限額が下がるため、余裕を持った金額で寄付してください。"
+                  }
                 }
               ]
             })
@@ -589,7 +539,7 @@ export default function SimulatorPage() {
           </div>
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. ワンストップ特例制度と確定申告の違いは何ですか？</h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 会社員などで年間の寄付先が5自治体以内であれば、確定申告不要の「ワンストップ特例制度」（翌年1月10日必着）を利用できます。6自治体以上に寄付した場合や、医療費控除・住宅ローン控除（初年度）などで確定申告を行う場合は、すべての寄付分をまとめて確定申告する必要があります。</p>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 会社員などで年間の寄付先が5自治体以内であれば、確定申告不要の「ワンストップ特例制度」（翌年1月10日必着）を利用できます。6自治体以上に寄付した場合や、医療費控除・住宅ローン控除（初年度）などで確定申告を行う場合は、すべての寄付分をまとめて確定申告する必要があります。なお、特例の対象は寄付先の自治体が5つ以内であり、同じ自治体への寄付回数ではありません。</p>
           </div>
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 医療費控除や住宅ローン控除と併用できますか？</h3>
@@ -603,7 +553,20 @@ export default function SimulatorPage() {
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 中学生以下の子どもがいる場合、控除上限額は変わりますか？</h3>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. いいえ、15歳以下（中学生以下）の子どもは税制上の扶養控除の対象外であるため、控除上限額には影響しません。16歳以上（高校生・大学生等）の扶養親族がいる場合に上限額が変わります。</p>
           </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 楽天トラベルのふるさと納税クーポンはいつ届きますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 夫婦それぞれでふるさと納税をする場合、上限額はどうなりますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 共働きで夫婦ともに収入がある場合、それぞれが独立して控除上限枠を持ちます。名義ごとに個別の楽天アカウントから寄付を行う必要があります。合算して一括寄付することはできませんのでご注意ください。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 楽天ふるさと納税の控除上限額はどう計算しますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 手順は3つです。まず源泉徴収票の「支払金額」で額面年収を確認し、次に本ページの年収別・家族構成別の早見表で上限額の目安を把握します。最後にシミュレーターへ年収と家族構成を入力すると控除上限額が確認できます。住宅ローン控除や医療費控除、iDeCoを併用している場合は上限額が下がるため、余裕を持った金額で寄付してください。</p>
+          </div>
         </div>
+        <p className="text-xs md:text-sm text-slate-500 leading-relaxed">※「シュミレーション」と検索される方も多いですが、本ページのシミュレーターで控除上限額をそのまま計算できます。</p>
       </section>
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
