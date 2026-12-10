@@ -443,3 +443,4 @@ showcase_chiba
 kamakura-snow-hut-lantern-snow-view-onsen-hotels-guide
 showcase_hyogo
 autumn-yamagata-zao-10selection
+showcase_kagoshima
