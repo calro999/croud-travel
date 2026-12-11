@@ -468,6 +468,23 @@ export default function HighwayBusArticlePage() {
           </a>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京〜草津温泉 高速バスのよくある質問（FAQ）</h2>
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 東京から草津温泉まで高速バスでどのくらいかかりますか？</h3>
+            <p className="text-xs text-stone-600">A. バスタ新宿などから直通バスで約3時間半〜4時間程度が目安です（道路状況や季節により変動します）。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 冬の雪道でも高速バスは運行していますか？</h3>
+            <p className="text-xs text-stone-600">A. 冬用タイヤやチェーン装備で通常運行されますが、大雪時は遅延や運休の可能性があるため、出発前に運行情報を確認してください。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 草津温泉の宿泊費をお得に抑える方法はありますか？</h3>
+            <p className="text-xs text-stone-600">A. <a href="/furusato/simulator/" className="text-teal-700 underline font-bold">ふるさと納税 控除上限額シミュレーター</a>や<a href="/rakuten-travel-sale-coupon/" className="text-teal-700 underline font-bold">楽天トラベル セール・クーポン</a>の活用に加え、<a href="/posts/newyear-onsen-reservation-crowd-avoidance-guide/" className="text-teal-700 underline font-bold">年末年始の温泉宿予約と混雑回避ガイド</a>も参考にしてみてください。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="tokyo-kusatsu-onsen-highway-bus-guide" />
 </div>
   );

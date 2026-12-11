@@ -506,6 +506,23 @@ export default function AutumnLeavesOnsenPage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">紅葉・秋旅のよくある質問（FAQ）</h2>
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 紅葉シーズンの温泉宿はいつ頃予約するのがおすすめですか？</h3>
+            <p className="text-xs text-stone-600">A. 見頃時期の週末は2〜3ヶ月前から埋まりやすいため、早めの予約が安心です。平日にずらすと比較的予約が取りやすくなります。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 車なし（電車・バス）で回れる紅葉の名所はありますか？</h3>
+            <p className="text-xs text-stone-600">A. 箱根・嵐山・日光・草津温泉などは鉄道や高速バスでアクセスしやすく、車なしでも紅葉と温泉を両立できます。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 紅葉旅行の宿泊費を抑えるコツはありますか？</h3>
+            <p className="text-xs text-stone-600">A. <a href="/furusato/simulator/" className="text-teal-700 underline font-bold">ふるさと納税 控除上限額シミュレーター</a>で枠を確認してトラベルクーポンを活用するか、<a href="/rakuten-travel-sale-coupon/" className="text-teal-700 underline font-bold">楽天トラベル セール・クーポン</a>・<a href="/noto-offers-coupon/" className="text-teal-700 underline font-bold">能登・北陸応援クーポン</a>を併用するのがおすすめです。<a href="/posts/japan-onsen-ranking-best-hotels-guide/" className="text-teal-700 underline font-bold">温泉地 人気ランキング2026</a>もあわせてご覧ください。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="autumn-leaves" />
 </div>
   );
