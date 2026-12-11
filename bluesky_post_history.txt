@@ -449,3 +449,4 @@ showcase_shimane
 yamanashi-onsen-ranking-hotels-guide
 showcase_tokushima
 autumn-miyagi-naruko-10selection
+showcase_yamagata
