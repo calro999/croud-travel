@@ -8,19 +8,19 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/" },
-  title: "1日3組限定 最高峰ラグジュアリーグランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉",
+  title: "1日3組限定 高級グランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉",
   description:
-    "一般のドームテントとは一線を画す完全独立型の一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
+    "高級グランピングとして人気の完全独立型一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
   keywords: ["1日3組限定", "客室温泉", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "1日3組限定 最高峰ラグジュアリーグランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉",
-    description: "一般のドームテントとは一線を画す完全独立型の一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
+    title: "1日3組限定 高級グランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉",
+    description: "高級グランピングとして人気の完全独立型一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "1日3組限定 最高峰ラグジュアリーグランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉",
-    description: "一般のドームテントとは一線を画す完全独立型の一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
+    title: "1日3組限定 高級グランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉",
+    description: "高級グランピングとして人気の完全独立型一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
   }
 };
 
@@ -149,8 +149,8 @@ export default function SilverWeekGlampingLuxurySuiteVillaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【1日3組限定 最高峰ラグジュアリーグランピングヴィラ】誰にも会わない完全プライベート空間＆客室温泉 ｜ 日本全国・旅宿クラウド",
-    "description": "一般のドームテントとは一線を画す完全独立型の一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
+    "headline": "【1日3組限定 高級グランピングヴィラ】誰にも会わない完全プライベート空間＆客室温泉 ｜ 日本全国・旅宿クラウド",
+    "description": "高級グランピングとして人気の完全独立型一棟貸しヴィラ！プライベート温泉プール、専用露天風呂、専属シェフが出張調理する極上フレンチBBQ、大人の隠れ家ラグジュアリーステイ。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/",
     "publisher": {
       "@type": "Organization",
@@ -163,7 +163,7 @@ export default function SilverWeekGlampingLuxurySuiteVillaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【1日3組限定 最高峰ラグジュアリーグランピングヴィラ】誰にも会わない完全プライベート空間＆客室温泉 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【1日3組限定 高級グランピングヴィラ】誰にも会わない完全プライベート空間＆客室温泉 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/" }
     ]
   };
 
@@ -189,7 +189,7 @@ export default function SilverWeekGlampingLuxurySuiteVillaPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「1日3組限定 最高峰ラグジュアリーグランピングヴィラ」誰にも会わない完全プライベート空間＆客室温泉</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「1日3組限定 高級グランピングヴィラ」誰にも会わない完全プライベート空間＆客室温泉</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -210,7 +210,7 @@ export default function SilverWeekGlampingLuxurySuiteVillaPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"1日3組限定 最高峰ラグジュアリーグランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉"} url={"https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/"} />
+        <ShareButtons title={"1日3組限定 高級グランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉"} url={"https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -436,7 +436,7 @@ export default function SilverWeekGlampingLuxurySuiteVillaPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"1日3組限定 最高峰ラグジュアリーグランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉"} url={"https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/"} />
+        <ShareButtons title={"1日3組限定 高級グランピングヴィラ：誰にも会わない完全プライベート空間＆客室温泉"} url={"https://croud-travel.pages.dev/silver-week-glamping-luxury-suite-villa-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
