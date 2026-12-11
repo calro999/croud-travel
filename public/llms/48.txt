@@ -1,4 +1,4 @@
-# 全国・複数県の宿泊・観光記事（365件）
+# 全国・複数県の宿泊・観光記事（366件）
 
 ## ADDress（アドレス）とは？月額9,800円からの多拠点居住サブスク【料金・使い方・向いている人】
 - 記事: https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/
@@ -25,6 +25,14 @@
 - エリア: 全国
 
 じゃらんnetと楽天トラベルは結局どっちが安いのかを徹底比較。基本料金が同じになるレートパリティの仕組みから、じゃらんクーポンフェスや楽天5と0のつく日、Ponta・楽天SPUの還元率、失敗しない使い分けの結論までわかりやすく解説します。
+
+## リゾートバイトで貯金はいくらできる？温泉住み込みバイトの1ヶ月・3ヶ月・半年シミュレーション
+- 記事: https://croud-travel.pages.dev/posts/resort-baito-savings-onsen-live-in-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/resort-baito-savings-onsen-live-in-guide.md
+- 宿泊施設名: リゾートバイト ダイブ
+- エリア: 全国
+
+温泉地や観光地に住み込みで働くリゾートバイトの貯金シミュレーションを徹底解説。1ヶ月・3ヶ月・半年の現実的な貯金可能額から、寮費・食費無料の注意点、中抜けシフトや個室寮の選び方までわかりやすくまとめました。
 
 ## ワーケーション長期滞在を安く抑える方法｜1週間・2週間・1ヶ月の宿泊費を比較
 - 記事: https://croud-travel.pages.dev/posts/workation-long-stay-cheap-comparison-guide/
