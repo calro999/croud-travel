@@ -283,6 +283,27 @@ export default async function PrefectureSouvenirsPage({ params }: { params: Prom
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+      {prefInfo.slug === "chiba" && (
+        <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+          <div className="bg-white border border-slate-200 rounded-3xl p-6 space-y-4">
+            <h2 className="text-xl font-black text-emerald-950 border-b border-slate-200 pb-2">
+              千葉お土産ランキング＆車で買える場所（SA・道の駅）
+            </h2>
+            <ol className="list-decimal pl-5 text-xs md:text-sm text-stone-700 space-y-1.5">
+              <li><strong>落花生菓子・ピーナッツペースト</strong>：八街産落花生を使った定番土産。</li>
+              <li><strong>びわゼリー・房総びわスイーツ</strong>：南房総・館山方面のドライブ土産に人気。</li>
+              <li><strong>ぬれ煎餅・銚子醤油グルメ</strong>：銚子電鉄のぬれ煎餅など日持ちする定番品。</li>
+            </ol>
+            <p className="text-xs text-stone-600">
+              <strong>車で買える主なスポット：</strong>アクアライン「海ほたるPA」、京葉道路「幕張PA」、館山自動車道「市原SA」、道の駅「木更津うまくたの里」「保田小学校」など。
+            </p>
+            <div className="space-y-2 pt-2">
+              <h3 className="font-bold text-sm text-stone-900">Q. 千葉のお土産を車での帰り道にまとめて買える場所は？</h3>
+              <p className="text-xs text-stone-600">A. 館山道「市原SA」やアクアライン「海ほたるPA」、道の駅「木更津うまくたの里」は駐車場が広く、落花生から海産物まで一通り揃います。</p>
+            </div>
+          </div>
+        </section>
+      )}
     </div>
   );
 }
