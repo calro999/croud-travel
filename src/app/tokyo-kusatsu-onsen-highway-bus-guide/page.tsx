@@ -459,6 +459,15 @@ export default function HighwayBusArticlePage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+      <div className="my-6 max-w-5xl mx-auto px-4 sm:px-6">
+        <div className="p-5 rounded-2xl bg-amber-50/80 border border-amber-200">
+          <p className="text-xs md:text-sm font-bold text-stone-800 mb-1.5">草津温泉の宿・ホテル予約を比較したい方へ（PR）</p>
+          <p className="text-xs text-stone-600 mb-3">高速バスの予約とあわせて、草津温泉の人気旅館やホテルの空室・限定クーポンをじゃらんnetでもチェックしておくと安心です。</p>
+          <a href="https://px.a8.net/svt/ejp?a8mat=4BIO5B+CONU42+14CS+64JTE" rel="nofollow sponsored noopener" target="_blank" className="inline-block px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs">
+            じゃらんnetで草津温泉の宿・ホテルを探す（PR） →
+          </a>
+        </div>
+      </div>
       <HubRelatedPosts currentSlug="tokyo-kusatsu-onsen-highway-bus-guide" />
 </div>
   );
