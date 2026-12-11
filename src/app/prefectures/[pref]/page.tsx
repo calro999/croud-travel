@@ -5712,15 +5712,6 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         hotelName={`${prefInfo.name}の人気名宿・宿泊プラン`}
         isSpecialFeature={true}
       />
-      <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
-        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
-          <span>❓</span> 都道府県が見つかりませんの旅行・宿泊先選びで失敗しないためのポイントは？
-        </h2>
-        <div className="p-4 md:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-stone-800 text-sm leading-relaxed">
-          <p className="font-bold text-amber-950 mb-1 flex items-center gap-1.5">💡 旅の専門家による結論とアドバイス</p>
-          <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
-        </div>
-      </div>
       <QuestBanner href={`/quest/result/onsen-${prefInfo.slug}/`} title={`${prefInfo.name}の旅を旅宿クエストで診断`} ctaLabel={`⚔️ ${prefInfo.name}の結果を見る`} />
     </div>
   );
