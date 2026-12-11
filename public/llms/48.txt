@@ -1,4 +1,4 @@
-# 全国・複数県の宿泊・観光記事（366件）
+# 全国・複数県の宿泊・観光記事（367件）
 
 ## ADDress（アドレス）とは？月額9,800円からの多拠点居住サブスク【料金・使い方・向いている人】
 - 記事: https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/
@@ -17,6 +17,14 @@
 - 参考価格: ¥9800〜
 
 二拠点生活（デュアルライフ）にかかる毎月の費用を4つの滞在スタイルで比較。賃貸2拠点の初期費用や光熱費の二重払い、マンスリーマンション、ホテルサブスク、ADDressの現行チケット制（月額9,800円〜）まで具体的に解説します。
+
+## 二拠点生活・ワーケーションを続けられる仕事とは？キャリアの見直し方と比較
+- 記事: https://croud-travel.pages.dev/posts/dual-living-work-career-review-zapass-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/dual-living-work-career-review-zapass-guide.md
+- 宿泊施設名: ZaPASSコーチングキャリア
+- エリア: 全国
+
+二拠点生活やワーケーションを無理なく続けるための仕事の条件を解説。フルリモート会社員・業務委託・副業の比較から、一人でキャリアの棚卸しをする難しさ、無料事前面談で相談できる範囲までまとめました。
 
 ## じゃらんvs楽天トラベルどっちが安い？レートパリティ・クーポン・ポイント還元を徹底比較
 - 記事: https://croud-travel.pages.dev/posts/jalan-vs-rakuten-travel-cheapest-comparison-guide/
