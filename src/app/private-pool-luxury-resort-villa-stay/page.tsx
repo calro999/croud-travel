@@ -279,7 +279,7 @@ export default function Page() {
               <h4 className="font-bold text-teal-950">Q. キャンセル料や予約変更はどうなっていますか？</h4>
               <p className="text-emerald-950/80 leading-relaxed">各宿泊施設および予約プランによってキャンセル規定が異なります。ご予約完了前に楽天トラベルの詳細ページにてキャンセルポリシーを必ずご確認ください。
               </p>
-            </div>
+            </div><div className="p-4 rounded-xl bg-teal-50/30 border border-teal-900/10 space-y-1.5"><h4 className="font-bold text-teal-950">Q. プライベートプール付きヴィラは冬や雨の日でも楽しめますか？</h4><p className="text-emerald-950/80 leading-relaxed">屋外プールは水温が下がる冬や雨天時は入りにくくなるため、温水対応か屋内プールか、ジャグジーやサウナが併設されているかを予約前に確認してください。沖縄や石垣島のヴィラでも冬は海風が冷たい日があるので、プール以外の過ごし方がある宿だと天候に左右されにくくなります。</p></div>
           </div>
         </div>
       </div>
@@ -422,6 +422,7 @@ export default function Page() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "プライベートプール・ヴィラ旅の予約でお得な方法はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "楽天トラベルの「5と0のつく日セール」による最大20%割引や、控除上限内であれば自己負担実質2,000円で宿泊できる（寄付額の最大30%クーポン還元）「楽天ふるさと納税宿泊クーポン」の併用が最もお得でおすすめです。"}}, {"@type": "Question", "name": "キャンセル料や予約変更はどうなっていますか？", "acceptedAnswer": {"@type": "Answer", "text": "各宿泊施設および予約プランによってキャンセル規定が異なります。ご予約完了前に楽天トラベルの詳細ページにてキャンセルポリシーを必ずご確認ください。"}}, {"@type": "Question", "name": "プライベートプール付きヴィラは冬や雨の日でも楽しめますか？", "acceptedAnswer": {"@type": "Answer", "text": "屋外プールは水温が下がる冬や雨天時は入りにくくなるため、温水対応か屋内プールか、ジャグジーやサウナが併設されているかを予約前に確認してください。沖縄や石垣島のヴィラでも冬は海風が冷たい日があるので、プール以外の過ごし方がある宿だと天候に左右されにくくなります。"}}]}) }} />
       <HubRelatedPosts currentSlug="private-pool-luxury-resort-villa-stay" />
 </div>
   );

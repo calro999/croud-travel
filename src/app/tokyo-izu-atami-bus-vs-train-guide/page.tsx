@@ -486,6 +486,7 @@ export default function HighwayBusArticlePage() {
           </div>
         </div>
       </section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "東京から熱海・伊東へ特急踊り子で行く場合、安く乗る方法はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "えきねっとの「トクだ値」など事前予約割引を利用すると通常料金より安くなる場合があります（割引率や席数上限は時期により変わります）。"}}, {"@type": "Question", "name": "熱海・伊豆観光は電車と車のどちらが回りやすいですか？", "acceptedAnswer": {"@type": "Answer", "text": "熱海駅周辺・商店街・サンビーチだけなら新幹線と徒歩で完結しますが、伊豆高原・下田・西伊豆方面まで広域に巡る場合は車（または熱海駅でのレンタカー）が圧倒的に便利です。"}}, {"@type": "Question", "name": "週末の東名高速・西湘バイパスの渋滞を避けるには？", "acceptedAnswer": {"@type": "Answer", "text": "往路は朝7時前に東京を出発し、復路は15時台までに熱海・小田原を通過するか、19時以降にずらすと渋滞を回避しやすくなります。"}}]}) }} />
       <HubRelatedPosts currentSlug="tokyo-izu-atami-bus-vs-train-guide" />
 </div>
   );

@@ -469,7 +469,7 @@ export default function HighwayBusArticlePage() {
         </div>
       </div>
             <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
-        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京〜草津温泉 高速バスのよくある質問（FAQ）</h2>
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京〜草津温泉 高速バスのよくある質問（FAQ）</h2><p className="text-sm text-stone-700 leading-relaxed">草津温泉へは車での移動が基本で、湯畑周辺の散策や万座・志賀高原方面への寄り道も車があると自由度が上がります。雪道運転が不安な日や運転を休みたい日は、新宿・東京から直通高速バスでも行ける選択肢として比べてください。</p>
         <div className="space-y-3">
           <div className="p-4 bg-white rounded-xl border border-stone-200">
             <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 東京から草津温泉まで高速バスでどのくらいかかりますか？</h3>
@@ -485,6 +485,7 @@ export default function HighwayBusArticlePage() {
           </div>
         </div>
       </section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "東京から草津温泉まで高速バスでどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "バスタ新宿などから直通バスで約3時間半〜4時間程度が目安です（道路状況や季節により変動します）。"}}, {"@type": "Question", "name": "冬の雪道でも高速バスは運行していますか？", "acceptedAnswer": {"@type": "Answer", "text": "冬用タイヤやチェーン装備で通常運行されますが、大雪時は遅延や運休の可能性があるため、出発前に運行情報を確認してください。"}}, {"@type": "Question", "name": "草津温泉の宿泊費をお得に抑える方法はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ふるさと納税 控除上限額シミュレーターや楽天トラベル セール・クーポンの活用に加え、年末年始の温泉宿予約と混雑回避ガイドも参考にしてみてください。"}}]}) }} />
       <HubRelatedPosts currentSlug="tokyo-kusatsu-onsen-highway-bus-guide" />
 </div>
   );

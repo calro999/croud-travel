@@ -654,6 +654,7 @@ export default function HighwayBusArticlePage() {
           </div>
         </div>
       </section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "東京から軽井沢まで新幹線と高速バス、車でどれくらい時間が違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "北陸新幹線なら東京駅から約1時間10分、高速バス（バスタ新宿・池袋発など）は約3時間〜3時間30分、車（関越道〜上信越道・碓氷軽井沢IC）は約2時間30分前後が目安です。"}}, {"@type": "Question", "name": "軽井沢現地での観光は車なしでも大丈夫ですか？", "acceptedAnswer": {"@type": "Answer", "text": "軽井沢駅周辺のアウトレットや旧軽井沢銀座だけなら徒歩やレンタサイクルでも回れますが、ハルニレテラス（星野エリア）や北軽井沢方面まで巡るなら車が便利です。"}}, {"@type": "Question", "name": "冬の軽井沢へ車で行く際の注意点は？", "acceptedAnswer": {"@type": "Answer", "text": "碓氷軽井沢ICを降りてからの山道や日陰は冬場に路面凍結しやすいため、スタッドレスタイヤの準備と日没前の到着をおすすめします。"}}]}) }} />
       <HubRelatedPosts currentSlug="tokyo-nagano-karuizawa-bus-vs-shinkansen" />
 </div>
   );

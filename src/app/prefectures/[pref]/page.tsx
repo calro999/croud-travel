@@ -5228,6 +5228,8 @@ export default async function PrefectureDetailPage({ params }: { params: Promise
         </section>
       )}
 
+      {prefInfo.slug === "iwate" && (<section className="bg-white border border-emerald-950/10 rounded-3xl p-6 md:p-10 space-y-4 shadow-sm"><h2 className="text-2xl md:text-3xl font-black font-journal-serif text-emerald-950">岩手県の名産</h2><p className="text-sm text-stone-700 leading-relaxed">岩手県の名産といえば、盛岡の三大麺であるわんこそば・盛岡冷麺・じゃじゃ麺がまず挙がります。沿岸部では三陸の海産物、内陸では前沢牛や小岩井農場の乳製品、銘菓では大船渡発祥のかもめの玉子が定番です。県土が広く、盛岡・花巻・平泉・三陸海岸で名産が入れ替わるため、車で回る行程に合わせて買う場所を決めると荷物が増えすぎません。日持ちする名産品や銘菓の比較は、<Link href="/prefectures/iwate/souvenirs/" className="text-teal-800 font-bold underline">岩手県の名産・お土産ランキング</Link>でまとめています。</p></section>)}
+        
       ,{/* 3. 🛍️ トレンドお土産＆銘菓・工芸品特集セクション */}
       ,{prefInfo.souvenirs && prefInfo.souvenirs.length > 0 && (
         <section id="souvenirs" className="scroll-mt-24 bg-gradient-to-br from-emerald-50/60 via-teal-100/30 to-emerald-50/40 border border-emerald-300/40 rounded-3xl p-6 md:p-10 space-y-6 shadow-sm">

@@ -141,7 +141,12 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
     }))
   } : null;
 
-  const cityFaqItems = [
+  const cityFaqItems = (pref === "shimane" && city === "izumo") ? [
+    { q: "出雲といえば何が有名ですか？", a: "出雲といえば、縁結びの神様として知られる出雲大社と、割子そばや釜揚げそばで味わう出雲そばが代表格です。神門通りでそばを食べ、出雲大社へ参拝する流れが初めての出雲観光の王道です。" },
+    { q: "出雲大社と出雲そばは同じ日に回れますか？", a: "出雲大社の境内は広く、参道の神門通りにもそば店が集まっているため、午前中に参拝して昼に出雲そばを食べる組み合わせが無理のない回り方です。車で移動する場合は大社周辺の駐車場が混む週末を避け、朝早めの到着が安心です。" },
+    { q: "出雲観光の拠点はどこに泊まるのが便利ですか？", a: "出雲大社へ歩いて行ける大社門前や、夕日で知られる稲佐の浜に近い宿は朝夕の散策に便利です。玉造温泉や松江方面まで足を延ばすなら、車での移動時間を考えて宿泊地を分けると移動が楽になります。" }
+  ] : [
+
     {
       q: `${cityInfo.cityName}（${cityInfo.prefName}）で見逃せない定番観光スポットはどこですか？`,
       a: `${cityInfo.cityName}を訪れるなら、「${cityInfo.highlights.join("」「")}」が代表的な必見スポットです。午前中に中心部の名所を巡り、周辺の散策やカフェ巡りと組み合わせる1泊2日プランが人気を集めています。`
@@ -164,6 +169,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
   return (
     <div className="space-y-12 max-w-5xl mx-auto">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":cityFaqItems.map((f)=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))}) }} />
       {jsonLdItemList && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdItemList) }} />
       )}
@@ -409,6 +415,7 @@ export default async function CityDetailPage({ params }: { params: Promise<{ pre
         </div>
       </section>
 
+      {pref === "shimane" && city === "izumo" && (<section className="bg-white border border-emerald-950/10 rounded-3xl p-6 md:p-10 space-y-4 shadow-sm"><h2 className="text-xl md:text-2xl font-black font-journal-serif text-emerald-950">出雲といえば出雲大社と出雲そば</h2><p className="text-sm text-stone-700 leading-relaxed">出雲といえば、まず思い浮かぶのが縁結びで知られる出雲大社です。大国主大神を祀る大社造の本殿や、神楽殿の大しめ縄は写真で見るより迫力があります。参拝の前後に味わいたいのが出雲そばで、黒っぽい殻ごと挽いた香りの強い麺を、割子に重ねてつゆを注ぐ割子そばや、そば湯ごと温かく食べる釜揚げそばで楽しみます。神門通りのそば店で昼食を取り、稲佐の浜の夕日まで見て宿へ戻る一日が、出雲らしさを一番濃く味わえる回り方です。車での移動が基本ですが、大社周辺は週末に駐車場が混み合うため、朝のうちに参拝を済ませる行程がおすすめです。</p></section>)}
       {/* ❓ よくある質問（FAQ）セクション（GEO＆FAQPage構造化データ連携） */}
       <section className="bg-white border border-emerald-950/10 rounded-3xl p-6 md:p-10 shadow-sm space-y-6">
         <div className="space-y-2 border-b border-emerald-950/10 pb-4">
