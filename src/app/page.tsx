@@ -197,6 +197,7 @@ export default function Home() {
         </div>
       </section>
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="flex flex-wrap gap-2 mb-4"><Link href="/autumn-leaves/" className="px-3 py-1.5 rounded-full bg-white border border-stone-200 text-xs font-bold text-teal-800 hover:bg-amber-50">🍁 全国の紅葉名所＆温泉宿</Link> <Link href="/posts/newyear-onsen-reservation-crowd-avoidance-guide/" className="px-3 py-1.5 rounded-full bg-white border border-stone-200 text-xs font-bold text-teal-800 hover:bg-amber-50">🎍 年末年始の温泉宿予約ガイド</Link></div>
         <QuestBanner />
       </div>
 

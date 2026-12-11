@@ -422,6 +422,20 @@ export default function Page() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">文豪ゆかりの宿・静かな老舗旅館のよくある質問（FAQ）</h2>
+
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 静かさで一番満足しやすい老舗旅館・文豪の宿の選び方は？</h3>
+            <p className="text-xs text-stone-600">A. 客室数が20室以下の小規模宿、中学生以上限定の大人向けプラン、または離れ・別邸タイプの客室を選ぶと、館内の足音や話し声を抑えて静かに過ごせます。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 執筆や読書に集中したい場合、チェックイン時間帯で気をつけることは？</h3>
+            <p className="text-xs text-stone-600">A. 15時のチェックイン直後はロビーが混み合うため、少し時間をずらして16時前に到着するか、部屋チェックイン対応の宿を選ぶと落ち着いたまま入室できます。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="literary-heritage-bungo-historic-ryokan-stay" />
 </div>
   );

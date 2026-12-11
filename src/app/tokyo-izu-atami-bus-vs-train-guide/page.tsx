@@ -459,6 +459,33 @@ export default function HighwayBusArticlePage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京から熱海・伊豆（踊り子・新幹線・車・バス）のよくある質問（FAQ）</h2>
+        <div className="overflow-x-auto my-3">
+          <table className="w-full text-xs border-collapse border border-stone-200 bg-white">
+            <thead><tr className="bg-emerald-950 text-white"><th className="p-2.5 border text-left">手段</th><th className="p-2.5 border text-left">東京〜熱海の所要目安</th><th className="p-2.5 border text-left">料金の目安</th></tr></thead>
+            <tbody>
+              <tr><td className="p-2.5 border font-bold">東海道新幹線（こだま）</td><td className="p-2.5 border">約40〜45分</td><td className="p-2.5 border">片道約3,700〜4,200円目安</td></tr>
+              <tr className="bg-stone-50"><td className="p-2.5 border font-bold">特急踊り子</td><td className="p-2.5 border">約1時間20分</td><td className="p-2.5 border">片道約3,500〜4,000円目安（えきねっと早特あり）</td></tr>
+              <tr><td className="p-2.5 border font-bold">車（東名〜小田原厚木道路）</td><td className="p-2.5 border">約2時間〜2時間30分</td><td className="p-2.5 border">高速代＋ガソリン代目安（渋滞により変動）</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 東京から熱海・伊東へ特急踊り子で行く場合、安く乗る方法はありますか？</h3>
+            <p className="text-xs text-stone-600">A. えきねっとの「トクだ値」など事前予約割引を利用すると通常料金より安くなる場合があります（割引率や席数上限は時期により変わります）。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 熱海・伊豆観光は電車と車のどちらが回りやすいですか？</h3>
+            <p className="text-xs text-stone-600">A. 熱海駅周辺・商店街・サンビーチだけなら新幹線と徒歩で完結しますが、伊豆高原・下田・西伊豆方面まで広域に巡る場合は車（または熱海駅でのレンタカー）が圧倒的に便利です。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 週末の東名高速・西湘バイパスの渋滞を避けるには？</h3>
+            <p className="text-xs text-stone-600">A. 往路は朝7時前に東京を出発し、復路は15時台までに熱海・小田原を通過するか、19時以降にずらすと渋滞を回避しやすくなります。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="tokyo-izu-atami-bus-vs-train-guide" />
 </div>
   );

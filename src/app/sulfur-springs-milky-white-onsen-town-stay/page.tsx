@@ -422,6 +422,24 @@ export default function Page() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">関東の白濁温泉・濁り湯のよくある質問（FAQ）</h2>
+
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 関東から車で行ける代表的な白濁温泉（濁り湯）はどこですか？</h3>
+            <p className="text-xs text-stone-600">A. 群馬県の草津温泉・万座温泉、栃木県の日光湯元温泉・那須湯本温泉、神奈川県の箱根（大涌谷・仙石原周辺）などが、関東圏から車で2〜3時間半程度でアクセスできる代表的な白濁湯エリアです。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 白濁温泉（硫黄泉）に入る際の注意点はありますか？</h3>
+            <p className="text-xs text-stone-600">A. 硫化水素成分により銀製のアクセサリーが黒く変色するため入浴前に必ず外し、湯上がり後は肌が乾燥しやすいので保湿ケアを行うと安心です。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 冬の白濁温泉エリアへ車で行く場合の必須装備は？</h3>
+            <p className="text-xs text-stone-600">A. 万座温泉や日光湯元温泉など標高の高いエリアは11月〜4月頃まで積雪・路面凍結の恐れがあるため、スタッドレスタイヤの装着が必須となります。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="sulfur-springs-milky-white-onsen-town-stay" />
 </div>
   );

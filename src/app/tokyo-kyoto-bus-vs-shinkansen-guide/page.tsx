@@ -456,6 +456,23 @@ export default function HighwayBusArticlePage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京から京都へ安く行く方法（夜行バス・新幹線・車）FAQ</h2>
+        <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-stone-700">
+          <p className="font-bold text-emerald-950 mb-1">【結論】東京から京都へ一番安く行くなら「夜行高速バス（早割）」、時間重視なら「新幹線（EX早特）」</p>
+          <p>総額の目安は夜行バスが片道数千円台〜（約7〜8時間）、新幹線が約1.4万円前後（約2時間15分）、車（東名・新東名）が高速代＋ガソリン代で片道1.3万〜1.6万円前後（約6〜7時間）となります（時期により変動）。</p>
+        </div>
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 東京から京都へ一番安く移動できる時間帯や予約タイミングは？</h3>
+            <p className="text-xs text-stone-600">A. 平日の夜行バスを2〜3週間前に早割予約するのが最安になりやすいです。新幹線を使う場合はEX早特やぷらっとこだま等の割引商品を事前に比較してください。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 京都駅に着いた後の市内移動はバスと地下鉄のどちらがスムーズですか？</h3>
+            <p className="text-xs text-stone-600">A. 紅葉・桜シーズンや週末は市バスが道路渋滞で遅れやすいため、京都駅から烏丸線・東西線など地下鉄を軸に移動し、駅から離れた寺社だけタクシーやバスを併用すると時間が読みやすくなります。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="tokyo-kyoto-bus-vs-shinkansen-guide" />
 </div>
   );

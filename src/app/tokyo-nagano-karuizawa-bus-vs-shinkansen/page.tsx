@@ -636,6 +636,24 @@ export default function HighwayBusArticlePage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京から軽井沢までの移動手段・よくある質問（FAQ）</h2>
+
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 東京から軽井沢まで新幹線と高速バス、車でどれくらい時間が違いますか？</h3>
+            <p className="text-xs text-stone-600">A. 北陸新幹線なら東京駅から約1時間10分、高速バス（バスタ新宿・池袋発など）は約3時間〜3時間30分、車（関越道〜上信越道・碓氷軽井沢IC）は約2時間30分前後が目安です。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 軽井沢現地での観光は車なしでも大丈夫ですか？</h3>
+            <p className="text-xs text-stone-600">A. 軽井沢駅周辺のアウトレットや旧軽井沢銀座だけなら徒歩やレンタサイクルでも回れますが、ハルニレテラス（星野エリア）や北軽井沢方面まで巡るなら車が便利です。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 冬の軽井沢へ車で行く際の注意点は？</h3>
+            <p className="text-xs text-stone-600">A. 碓氷軽井沢ICを降りてからの山道や日陰は冬場に路面凍結しやすいため、スタッドレスタイヤの準備と日没前の到着をおすすめします。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="tokyo-nagano-karuizawa-bus-vs-shinkansen" />
 </div>
   );

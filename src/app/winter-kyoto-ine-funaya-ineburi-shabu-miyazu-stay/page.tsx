@@ -689,6 +689,26 @@ export default function KyotoIneFunayaMiyazuWinterPage() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">冬の伊根の舟屋・伊根ブリしゃぶのよくある質問（FAQ）</h2>
+        <p className="text-xs text-teal-800 font-bold">
+          丹後半島全体の蟹・冬グルメ情報は <a href="/posts/tango-taiza-crab-ine-funaya-amanohashidate-winter-guide/" className="underline">冬の伊根・天橋立・間人ガニ完全ガイド</a> もあわせてご覧ください。
+        </p>
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 伊根の舟屋に泊まれる宿はいつ頃から予約が埋まりますか？</h3>
+            <p className="text-xs text-stone-600">A. 舟屋1棟貸しや海側の客室は数が限られており、冬の伊根ブリシーズン（11月〜2月）は数ヶ月前から満室になる日が多いため早めの予約が不可欠です。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 冬の伊根町へ車で行く場合、駐車場や雪道の状況は？</h3>
+            <p className="text-xs text-stone-600">A. 舟屋の街並みは道幅が狭いため、宿泊者専用駐車場の位置を事前に確認し、京都縦貫道（宮津天橋立IC等）からスタッドレスタイヤ装着で向かうのが安全です。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 伊根ブリしゃぶをランチや日帰りで味わうこともできますか？</h3>
+            <p className="text-xs text-stone-600">A. 伊根湾めぐり遊覧船乗り場周辺や道の駅「舟屋の里 伊根」内の食事処などで、冬場にブリしゃぶや海鮮丼を提供している店舗があります（営業日は事前確認推奨）。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay" />
 </div>
         </section>

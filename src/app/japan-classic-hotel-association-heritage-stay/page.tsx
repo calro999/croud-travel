@@ -492,6 +492,35 @@ export default function Page() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
+            <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">日本クラシックホテルの会・歴史的ホテルのよくある質問（FAQ）</h2>
+        <div className="overflow-x-auto my-3">
+          <table className="w-full text-xs border-collapse border border-stone-200 bg-white">
+            <thead><tr className="bg-emerald-950 text-white"><th className="p-2.5 border text-left">クラシックホテル名</th><th className="p-2.5 border text-left">所在地</th></tr></thead>
+            <tbody>
+              <tr><td className="p-2.5 border font-bold">日光金谷ホテル / 富士屋ホテル</td><td className="p-2.5 border">栃木県日光市 / 神奈川県箱根町</td></tr>
+              <tr className="bg-stone-50"><td className="p-2.5 border font-bold">万平ホテル / ホテルニューグランド</td><td className="p-2.5 border">長野県軽井沢町 / 神奈川県横浜市</td></tr>
+              <tr><td className="p-2.5 border font-bold">東京ステーションホテル / 奈良ホテル</td><td className="p-2.5 border">東京都千代田区 / 奈良県奈良市</td></tr>
+              <tr className="bg-stone-50"><td className="p-2.5 border font-bold">蒲郡クラシックホテル / 雲仙観光ホテル</td><td className="p-2.5 border">愛知県蒲郡市 / 長崎県雲仙市</td></tr>
+              <tr><td className="p-2.5 border font-bold">川奈ホテル</td><td className="p-2.5 border">静岡県伊東市</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 日本クラシックホテルの会に加盟しているホテルは全部でいくつありますか？</h3>
+            <p className="text-xs text-stone-600">A. 日光金谷ホテル、富士屋ホテル、万平ホテル、奈良ホテル、東京ステーションホテル、ホテルニューグランド、蒲郡クラシックホテル、雲仙観光ホテル、川奈ホテルの9ホテルが加盟しています。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 宿泊せずにランチやアフタヌーンティーだけ利用することもできますか？</h3>
+            <p className="text-xs text-stone-600">A. 多くのクラシックホテルではメインダイニングでのランチやラウンジでのティータイムを宿泊者以外でも利用できるため、日帰りでの雰囲気体験も可能です（要予約の場合あり）。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. クラシックホテルに泊まる際の服装マナーはありますか？</h3>
+            <p className="text-xs text-stone-600">A. 館内散策は普段着でも問題ありませんが、ディナー時のメインダイニングではスマートカジュアル（短パン・ビーチサンダル不可等）を推奨しているホテルが多いため事前確認が安心です。</p>
+          </div>
+        </div>
+      </section>
       <HubRelatedPosts currentSlug="japan-classic-hotel-association-heritage-stay" />
 </div>
         </section>
