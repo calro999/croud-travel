@@ -176,7 +176,7 @@ function main() {
   }
 
   // --- 1. public/sitemap.xml (Sitemap Index) ＆ カテゴリー別分割サイトマップの自動生成 ---
-  const todayStr = new Date().toISOString().split('T')[0];
+  const todayStr = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Tokyo' });
 
   // 1-0. 動的特集ハブページ（166ページ）の自動検出
   const appDir = path.join(__dirname, 'src', 'app');
