@@ -7,8 +7,8 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/tokyo-kyoto-bus-vs-shinkansen-guide/" },
-  title: "東京から京都 安く行く方法：最安3,000円〜の夜行バス vs 新幹線を比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
-  description: "東京から京都へ安く行くには？新幹線のぞみ（約2時間15分・約14,170円）と夜行高速バス（約7時間〜8時間30分・約3,000円〜）を比較！早朝6時台着で人混みゼロの清水寺・嵐山竹林を独占。浮いた2万円で極上和モダン宿に泊まる京都1泊2日満喫モデルコース。",
+  title: "東京から京都へ安く行くには？最安3,000円〜の夜行バスvs新幹線・車を徹底比較",
+  description: "結論：東京から京都へ一番安く行くなら夜行高速バス（片道約3,000円〜）。新幹線のぞみ（約14,170円）や車との往復総額・所要時間を比較し、浮いた予算で泊まれる宿も紹介します。",
   keywords: ["東京から京都", "安く行く方法", "新幹線", "vs", "嵐山1泊2日モデルコース", "温泉宿", "宿泊予約"],
   openGraph: {
     title: "東京から京都 安く行く方法：最安3,000円〜の夜行バス vs 新幹線を比較！早朝6時着で清水寺・嵐山1泊2日モデルコース",
@@ -473,7 +473,20 @@ export default function HighwayBusArticlePage() {
           </div>
         </div>
       </section>
-      <HubRelatedPosts currentSlug="tokyo-kyoto-bus-vs-shinkansen-guide" />
+            <section className="my-6 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-lg font-bold text-stone-900 mb-3">【往復総額比較表】東京〜京都は結局いくら違うのか</h2>
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs border-collapse border border-stone-200 bg-white">
+            <thead><tr className="bg-emerald-950 text-white"><th className="p-2.5 border text-left">移動手段</th><th className="p-2.5 border text-left">往復総額の目安</th><th className="p-2.5 border text-left">片道所要時間</th><th className="p-2.5 border text-left">浮いたお金の目安</th></tr></thead>
+            <tbody>
+              <tr><td className="p-2.5 border font-bold">夜行高速バス（早割）</td><td className="p-2.5 border">約6,000円〜14,000円</td><td className="p-2.5 border">約7〜8時間</td><td className="p-2.5 border">新幹線比で約1.4万〜2.2万円浮く（温泉宿1泊分に相当）</td></tr>
+              <tr className="bg-stone-50"><td className="p-2.5 border font-bold">東海道新幹線（のぞみ）</td><td className="p-2.5 border">約28,340円前後</td><td className="p-2.5 border">約2時間15分</td><td className="p-2.5 border">時間最優先（EX早特で片道1,000円〜2,000円台節約可）</td></tr>
+              <tr><td className="p-2.5 border font-bold">車（東名・新東名）</td><td className="p-2.5 border">約2.6万〜3.2万円（高速＋燃料）</td><td className="p-2.5 border">約6〜7時間</td><td className="p-2.5 border">3〜4人相乗りなら1人あたり1万円以下で移動可能</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+<HubRelatedPosts currentSlug="tokyo-kyoto-bus-vs-shinkansen-guide" />
 </div>
   );
 }

@@ -8,8 +8,8 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
 
 export const metadata: Metadata = {
-  title: "楽天ふるさと納税シミュレーション｜年収別の控除上限額を計算【早見表つき】",
-  description: "年収・家族構成別のふるさと納税控除上限額早見表とシミュレーター！12月31日締切の残り枠を実質自己負担2,000円で賢く使い切る楽天トラベル宿泊クーポンの組み合わせ方、計算手順、注意点、ワンストップ申請（翌年1月10日必着）まで徹底解説。",
+  title: "ふるさと納税の控除上限額を計算｜楽天ふるさと納税シミュレーション・年収別早見表",
+  description: "年収と家族構成を入れるだけで控除上限額が分かる無料シミュレーター。12月31日の年内寄付期限（ワンストップ特例は翌年1月10日必着）に間に合わせる計算手順と年収別早見表を掲載。",
   keywords: [
     "ふるさと納税 シミュレーター",
     "ふるさと納税 控除上限額 早見表",
@@ -579,6 +579,35 @@ export default function SimulatorPage() {
         </div>
       </div>
       <QuestBanner href="/quest/" title="上限額がわかったら旅宿クエストで宿を探そう" description="「ふるさと納税でお得」コースから、あなたの予算と好みに合う宿を提案します。" />
+
+      <section className="my-8 max-w-4xl mx-auto px-4 space-y-4">
+        <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs text-stone-800 space-y-1">
+          <p className="font-bold text-amber-950">【期限情報】2026年分の寄付は12月31日23:59決済完了まで／ワンストップ特例申請書は翌年1月10日必着</p>
+          <p>年収帯別の目安をすぐ確認したい方は、<a href="#sim-table" className="text-teal-700 underline font-bold">年収別の上限額早見表</a>もあわせてご覧ください。</p>
+        </div>
+        <h2 id="sim-table" className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">ふるさと納税 計算・シミュレーションのよくある質問</h2>
+        <div className="space-y-3">
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 年収400万円の上限額はいくらになりますか？</h3>
+            <p className="text-xs text-stone-600">A. 給与収入のみで他の控除がない場合、独身・共働き世帯で約42,000円前後、配偶者控除ありで約33,000円前後が一般的な目安です（総務省公開の目安に基づく）。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 楽天のシミュレーションで計算すると何が分かりますか？</h3>
+            <p className="text-xs text-stone-600">A. 自己負担2,000円を除いた全額が控除対象になる寄付上限額の目安が算出され、そのまま楽天ふるさと納税トラベルクーポン（寄付額の最大30%分）の予算決めに直結します。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 12月に駆け込みで寄付しても今年の控除に間に合いますか？</h3>
+            <p className="text-xs text-stone-600">A. 12月31日23時59分までにクレジットカード等の即時決済が完了すれば当年分の控除対象となります。銀行振込は着金が年明けになる恐れがあるため避けてください。</p>
+          </div>
+          <div className="p-4 bg-white rounded-xl border border-stone-200">
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. ワンストップ特例申請の期限はいつまでですか？</h3>
+            <p className="text-xs text-stone-600">A. 寄付した翌年の1月10日必着です。郵送が間に合わない場合はオンラインワンストップ申請や翌年2月〜3月の確定申告で対応できます。</p>
+          </div>
+        </div>
+        <p className="text-xs text-teal-800 font-bold">
+          関連ガイド：<a href="/posts/furusato-kakekomi-2026-guide/" className="underline">年末駆け込みふるさと納税2026ガイド</a> ／ <a href="/furusato/" className="underline">ふるさと納税トラベルクーポン特集ハブ</a>
+        </p>
+      </section>
     </div>
   );
 }
