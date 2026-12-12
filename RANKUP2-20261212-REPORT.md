@@ -97,3 +97,10 @@
 ### 5. デプロイ・コミット・IndexNow結果
 - **デプロイ方式**：`git push origin main` による Cloudflare Pages 自動ビルド＆デプロイ（最後の1回のみ実行）
 - **コミット・IndexNow**：最終ビルド確認後にコミット＆プッシュし、`https://api.indexnow.org/indexnow` へ主要URLを送信。
+
+### 6. RANKUP8-FINAL 最終実測値（2026-12-12 21:56 JST）
+- **ローカル `out/` 検品結果**：
+  - 主力記事（`out/posts/noto-airport-pokemon-footbath-guide/index.html`）：写真17枚欠落 **0件**、「実際に訪れて撮影した写真」明記 **36箇所**（冒頭＋キャプション17箇所＋JSON-LD等）
+  - 残存秋表現3件（`silver-week-quiet-hidden-hot-springs-hotels-guide`, `silverweek-glamping-outdoor-guide`, `silver-week-glamping-tokai-shizuoka-aichi-guide`）：秋表現残存 **0件**
+  - 常設化対象ディレクトリ（31件）：禁止語句・`シルバーウィーク` 残存 **0件**
+- **デプロイ実行**：`git push origin main` による Cloudflare Pages 自動デプロイ（最後の1回のみ実行）
