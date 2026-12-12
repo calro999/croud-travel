@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/" },
-  title: "シルバーウィーク 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
+  title: "冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
   description:
     "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
-  keywords: ["シルバーウィーク", "安いグランピングおすすめ", "1人1万円台前半！学生", "若者グループ向けの格安コスパ宿", "温泉宿", "宿泊予約", "楽天トラベル"],
+  keywords: ["冬休み・年末年始", "安いグランピングおすすめ", "1人1万円台前半！学生", "若者グループ向けの格安コスパ宿", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
-    title: "シルバーウィーク 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
+    title: "冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
     description: "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "シルバーウィーク 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
+    title: "冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
     description: "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
   }
 };
@@ -72,7 +72,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
     {
       step: "03",
       badge: "学割・連泊割",
-      title: "シルバーウィークの谷間平日や学生限定特典を狙い撃ち",
+      title: "冬休み・連休の谷間平日や学生限定特典を狙い撃ち",
       desc: "連休中日を外した日程や、学生証提示でBBQグリルレンタル料無料、焚き火用薪1束プレゼントなどの学生支援特典を提供している施設が狙い目。楽天トラベルの連休直前クーポンや5と0のつく日割引も重複適用できます。",
     },
     {
@@ -153,7 +153,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【シルバーウィーク 安いグランピングおすすめ】1人1万円台前半！学生・若者グループ向けの格安コスパ宿 ｜ 日本全国・旅宿クラウド",
+    "headline": "【冬休み・年末年始 安いグランピングおすすめ】1人1万円台前半！学生・若者グループ向けの格安コスパ宿 ｜ 日本全国・旅宿クラウド",
     "description": "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/",
     "publisher": {
@@ -167,7 +167,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【シルバーウィーク 安いグランピングおすすめ】1人1万円台前半！学生・若者グループ向けの格安コスパ宿 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬休み・年末年始 安いグランピングおすすめ】1人1万円台前半！学生・若者グループ向けの格安コスパ宿 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/" }
     ]
   };
 
@@ -193,7 +193,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「シルバーウィーク 安いグランピングおすすめ」1人1万円台前半！学生・若者グループ向けの格安コスパ宿</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「冬休み・年末年始 安いグランピングおすすめ」1人1万円台前半！学生・若者グループ向けの格安コスパ宿</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -214,7 +214,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"シルバーウィーク 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/"} />
+        <ShareButtons title={"冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -440,7 +440,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"シルバーウィーク 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/"} />
+        <ShareButtons title={"冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

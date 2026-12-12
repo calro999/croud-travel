@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/" },
-  title: "焚き火BAR＆焼きマシュマロ体験：秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
+  title: "焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
   description:
     "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
   keywords: ["焚き火BAR", "焼きマシュマロ体験", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "焚き火BAR＆焼きマシュマロ体験：秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
+    title: "焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
     description: "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "焚き火BAR＆焼きマシュマロ体験：秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
+    title: "焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
     description: "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
   }
 };
@@ -145,7 +145,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【焚き火BAR＆焼きマシュマロ体験】秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集 ｜ 日本全国・旅宿クラウド",
+    "headline": "【焚き火BAR＆焼きマシュマロ体験】冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集 ｜ 日本全国・旅宿クラウド",
     "description": "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/",
     "publisher": {
@@ -159,7 +159,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【焚き火BAR＆焼きマシュマロ体験】秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【焚き火BAR＆焼きマシュマロ体験】冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/" }
     ]
   };
 
@@ -185,7 +185,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「焚き火BAR＆焼きマシュマロ体験」秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「焚き火BAR＆焼きマシュマロ体験」冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -195,7 +195,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
         </div>
 
           <p className="text-xs md:text-sm text-rose-100/90 leading-relaxed font-medium">
-            パチパチと爆ぜる薪の音、暗闇にゆらめく琥珀色の炎、そしてグラスに注がれる芳醇なウイスキー。夜が長くなるシルバーウィークのグランピングは「夜時間の過ごし方」こそが最大の醍醐味です。フリーフローのナイトBARや本格的な焼きマシュマロ（スモア）体験、星空の下で静かに語り合えるファイヤーピットを完備した、大人のための夜特化型リゾートをご案内します。
+            パチパチと爆ぜる薪の音、暗闇にゆらめく琥珀色の炎、そしてグラスに注がれる芳醇なウイスキー。夜が長くなる冬休み・連休のグランピングは「夜時間の過ごし方」こそが最大の醍醐味です。フリーフローのナイトBARや本格的な焼きマシュマロ（スモア）体験、星空の下で静かに語り合えるファイヤーピットを完備した、大人のための夜特化型リゾートをご案内します。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-rose-300">
@@ -206,7 +206,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"焚き火BAR＆焼きマシュマロ体験：秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集"} url={"https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/"} />
+        <ShareButtons title={"焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集"} url={"https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -216,7 +216,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
       <section className="bg-white border border-rose-200 rounded-3xl p-6 sm:p-10 space-y-6 shadow-sm">
         <div className="border-l-4 border-rose-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-rose-600 uppercase tracking-widest">Night Experience</span>
-          <h2 className="text-xl sm:text-2xl font-black text-stone-900 font-journal-serif">秋の夜長を彩る！大人の焚き火リゾート4つの極上体験</h2>
+          <h2 className="text-xl sm:text-2xl font-black text-stone-900 font-journal-serif">冬の夜長を彩る！大人の焚き火リゾート4つの極上体験</h2>
           <p className="text-xs sm:text-sm text-stone-600">
             都会のバーでは決して味わえない、澄んだ夜風と揺れる炎に包まれる特別なひととき。
           </p>
@@ -404,7 +404,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"焚き火BAR＆焼きマシュマロ体験：秋の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集"} url={"https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/"} />
+        <ShareButtons title={"焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集"} url={"https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/" },
-  title: "関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ",
+  title: "関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ",
   description:
     "関西の秋連休を彩る水辺のグランピングリゾート！琵琶湖畔のプライベートビーチ付きドーム、淡路島の夕日を望むインフィニティプール付きヴィラ、淡路牛・近江牛のプレミアムBBQプラン徹底比較。",
-  keywords: ["関西シルバーウィーク", "グランピング", "琵琶湖レイクビュー", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
+  keywords: ["関西冬休み・年末年始", "グランピング", "琵琶湖レイクビュー", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
-    title: "関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ",
+    title: "関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ",
     description: "関西の秋連休を彩る水辺のグランピングリゾート！琵琶湖畔のプライベートビーチ付きドーム、淡路島の夕日を望むインフィニティプール付きヴィラ、淡路牛・近江牛のプレミアムBBQプラン徹底比較。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ",
+    title: "関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ",
     description: "関西の秋連休を彩る水辺のグランピングリゾート！琵琶湖畔のプライベートビーチ付きドーム、淡路島の夕日を望むインフィニティプール付きヴィラ、淡路牛・近江牛のプレミアムBBQプラン徹底比較。",
   }
 };
@@ -57,8 +57,8 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
 
   const faqList = [
     {
-      q: "琵琶湖エリアと淡路島エリア、それぞれのシルバーウィークの魅力はどう違いますか？",
-      a: "琵琶湖（滋賀）は比良山系やメタセコイア並木の初秋の山景色と穏やかな湖畔の静けさが魅力で、近江牛の贅沢BBQや湖上SUPを楽しみたい方に最適です。一方、淡路島（兵庫）は瀬戸内海・播磨灘に沈むサンセットの絶景、淡路島玉ねぎや淡路牛・海鮮のバーベキュー、そして西海岸の最新おしゃれカフェ巡りを満喫したい方に支持されています。",
+      q: "琵琶湖エリアと淡路島エリア、それぞれの冬休み・連休の魅力はどう違いますか？",
+      a: "琵琶湖（滋賀）は比良山系やメタセコイア並木の冬の山景色と穏やかな湖畔の静けさが魅力で、近江牛の贅沢BBQや湖上SUPを楽しみたい方に最適です。一方、淡路島（兵庫）は瀬戸内海・播磨灘に沈むサンセットの絶景、淡路島玉ねぎや淡路牛・海鮮のバーベキュー、そして西海岸の最新おしゃれカフェ巡りを満喫したい方に支持されています。",
     },
     {
       q: "大阪・神戸からのアクセス所要時間と交通渋滞の傾向は？",
@@ -78,7 +78,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【関西シルバーウィーク グランピング】琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ ｜ 日本全国・旅宿クラウド",
+    "headline": "【関西冬休み・年末年始 グランピング】琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ ｜ 日本全国・旅宿クラウド",
     "description": "関西の秋連休を彩る水辺のグランピングリゾート！琵琶湖畔のプライベートビーチ付きドーム、淡路島の夕日を望むインフィニティプール付きヴィラ、淡路牛・近江牛のプレミアムBBQプラン徹底比較。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/",
     "publisher": {
@@ -92,7 +92,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【関西シルバーウィーク グランピング】琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【関西冬休み・年末年始 グランピング】琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/" }
     ]
   };
 
@@ -125,7 +125,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
             <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
             関西屈指の水辺リゾート特集・2026秋
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「関西シルバーウィーク グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-teal-200 to-sky-200"> 琵琶湖レイクビュー＆淡路島オーシャンビュー </span> <br /> 極上ドームヴィラ＆ブランド牛BBQステイ</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「関西冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-teal-200 to-sky-200"> 琵琶湖レイクビュー＆淡路島オーシャンビュー </span> <br /> 極上ドームヴィラ＆ブランド牛BBQステイ</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -164,7 +164,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/"} />
+        <ShareButtons title={"関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -384,7 +384,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラエリアでは、「ｇｌａｎｔａ　ｇｌａｍｐｉｎｇ　ｖｉｌｌａｇｅ」（楽天評価★4.9・クチコミ69件、所在地：滋賀県長浜市早崎町1669-1）をはじめとする宿を拠点にし、最寄り駅（長浜）やアクセス条件（ＪＲ西日本北陸本線　長浜駅より車で約１５分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
+                A. 関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラエリアでは、「ｇｌａｎｔａ　ｇｌａｍｐｉｎｇ　ｖｉｌｌａｇｅ」（楽天評価★4.9・クチコミ69件、所在地：滋賀県長浜市早崎町1669-1）をはじめとする宿を拠点にし、最寄り駅（長浜）やアクセス条件（ＪＲ西日本北陸本線　長浜駅より車で約１５分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -461,9 +461,9 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -531,7 +531,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「関西シルバーウィーク グランピング」各宿の強みと基本情報</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「関西冬休み・年末年始 グランピング」各宿の強みと基本情報</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -546,7 +546,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
                 <div className="md:col-span-2 space-y-2 text-xs text-stone-700 leading-relaxed">
                   <p><strong>【宿の特徴・魅力】</strong>琵琶湖の隣にある小さな森。水の音、陽の光、鳥の囀り、自然を感じながら穏やかな時間が流れる特別な場所。</p>
                   <p><strong>【所在地・アクセス】</strong>滋賀県長浜市早崎町1669-1 ／ 最寄り駅：長浜 ／ 交通案内：ＪＲ西日本北陸本線　長浜駅より車で約１５分</p>
-                  <p>【関西シルバーウィーク グランピング：琵琶湖レイクビュ】 <strong>【駐車場・マイカー利用】</strong>有り　１０台　無料　予約不要</p>
+                  <p>【関西冬休み・年末年始 グランピング：琵琶湖レイクビュ】 <strong>【駐車場・マイカー利用】</strong>有り　１０台　無料　予約不要</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
                     💬 <strong>宿泊者クチコミ抜粋：</strong>「初めてのグランピング、最高のおもてなしでした初めてのグランピングで利用させて頂きました。結論、最高でした!施設も綺麗で、店員さん達のホスピタリティも素敵で、至れり尽くせりでした!」
@@ -571,7 +571,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り　１０台　無料　先着順</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>ＧＬＡＭＰＩＮＧ＆ＣＡＦＥ　ＭＵＫＵの滞在ポイント：</strong>「関西シルバーウィーク グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>ＧＬＡＭＰＩＮＧ＆ＣＡＦＥ　ＭＵＫＵの滞在ポイント：</strong>「関西冬休み・年末年始 グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -593,7 +593,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り　５台　無料　予約不要</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>Ｇｌａｍｐｉｎｇ　Ｖｉｌｌａ　鮫家　ＡＷＡＪＩ＜淡路島＞の滞在ポイント：</strong>「関西シルバーウィーク グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>Ｇｌａｍｐｉｎｇ　Ｖｉｌｌａ　鮫家　ＡＷＡＪＩ＜淡路島＞の滞在ポイント：</strong>「関西冬休み・年末年始 グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -612,7 +612,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
                 <div className="md:col-span-2 space-y-2 text-xs text-stone-700 leading-relaxed">
                   <p><strong>【宿の特徴・魅力】</strong>【2024年 春OPEN】グランピングやトレーラーなど淡路島 西海岸でアウトドア体験を満喫！</p>
                   <p><strong>【所在地・アクセス】</strong>兵庫県淡路市野島江崎604 ／ 最寄り駅：舞子 ／ 交通案内：神戸淡路鳴門自動車道 淡路ICより車で約10分</p>
-                  <p>【関西シルバーウィーク グランピング：琵琶湖レイクビュ】 <strong>【駐車場・マイカー利用】</strong>有り　１０台　無料　予約不要</p>
+                  <p>【関西冬休み・年末年始 グランピング：琵琶湖レイクビュ】 <strong>【駐車場・マイカー利用】</strong>有り　１０台　無料　予約不要</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
                     💬 <strong>宿泊者クチコミ抜粋：</strong>「丁寧な接客と素晴らしいロケーション接客がとても丁寧でした。ロケーションもよくとても楽しい時間を過ごすことが出来ました。ありがとうございました!」
@@ -647,7 +647,7 @@ export default function SilverWeekGlampingKansaiBiwakoAwajiPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"関西シルバーウィーク グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/"} />
+        <ShareButtons title={"関西冬休み・年末年始 グランピング：琵琶湖レイクビュー＆淡路島オーシャンビュー極上ドームヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kansai-biwako-awaji-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

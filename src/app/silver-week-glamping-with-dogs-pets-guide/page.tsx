@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/" },
-  title: "愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
+  title: "愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
   description:
     "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
-  keywords: ["愛犬と泊まるシルバーウィーク", "グランピング", "プライベートドッグラン付き", "ノーリードOKの極上ヴィラ", "温泉宿", "宿泊予約", "楽天トラベル"],
+  keywords: ["愛犬と泊まる冬休み・年末年始", "グランピング", "プライベートドッグラン付き", "ノーリードOKの極上ヴィラ", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
-    title: "愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
+    title: "愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
     description: "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
+    title: "愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
     description: "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
   }
 };
@@ -57,7 +57,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
 
   const faqList = [
     {
-      q: "なぜ真夏ではなく9月のシルバーウィークが愛犬グランピングのベストシーズンなのですか？",
+      q: "なぜ真夏ではなく9月の冬休み・年末年始が愛犬グランピングのベストシーズンなのですか？",
       a: "犬は人間よりも体高が低く、真夏は熱せられた地面や芝生のアスファルト熱（放射熱）で熱中症や足裏の火傷リスクが非常に高くなります。9月下旬の連休は最高気温が25℃前後に落ち着き、木陰や芝生の上でワンちゃんが思い切り全力疾走できる最適な気候条件が揃うためです。",
     },
     {
@@ -78,7 +78,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【愛犬と泊まるシルバーウィーク グランピング】プライベートドッグラン付き＆ノーリードOKの極上ヴィラ ｜ 日本全国・旅宿クラウド",
+    "headline": "【愛犬と泊まる冬休み・年末年始 グランピング】プライベートドッグラン付き＆ノーリードOKの極上ヴィラ ｜ 日本全国・旅宿クラウド",
     "description": "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/",
     "publisher": {
@@ -92,7 +92,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【愛犬と泊まるシルバーウィーク グランピング】プライベートドッグラン付き＆ノーリードOKの極上ヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【愛犬と泊まる冬休み・年末年始 グランピング】プライベートドッグラン付き＆ノーリードOKの極上ヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/" }
     ]
   };
 
@@ -125,7 +125,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
             <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
             愛犬ファーストの秋連休リゾート滞在記
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「愛犬と泊まるシルバーウィーク グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-200 to-yellow-200"> 専用芝生ドッグラン＆ノーリードOK </span> <br /> 秋風の天然芝を駆け回る極上ヴィラ特集</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「愛犬と泊まる冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-200 to-yellow-200"> 専用芝生ドッグラン＆ノーリードOK </span> <br /> 秋風の天然芝を駆け回る極上ヴィラ特集</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -164,7 +164,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/"} />
+        <ShareButtons title={"愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -243,7 +243,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
         {/* セクション2: 施設一覧 */}
         <section aria-labelledby="hotels-heading" className="space-y-8">
           <div className="border-l-4 border-amber-600 pl-4">
-            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【愛犬同伴対応】シルバーウィークに泊まりたい厳選グランピング施設</h2>
+            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【愛犬同伴対応】冬休み・連休に泊まりたい厳選グランピング施設</h2>
             <p className="text-slate-600 text-sm mt-1">
               プライベートドッグラン付き客室や広大な敷地を誇る、全国の楽天トラベル高評価リゾートを厳選。
             </p>
@@ -376,7 +376,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラエリアでは、「里山グランピングむすび」（楽天評価★4.0・クチコミ1件、所在地：岐阜県瑞浪市日吉町3768）をはじめとする宿を拠点にし、最寄り駅（瑞浪）やアクセス条件（瑞浪駅よりお車で約12分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
+                A. 愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラエリアでは、「里山グランピングむすび」（楽天評価★4.0・クチコミ1件、所在地：岐阜県瑞浪市日吉町3768）をはじめとする宿を拠点にし、最寄り駅（瑞浪）やアクセス条件（瑞浪駅よりお車で約12分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -453,9 +453,9 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -523,7 +523,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">愛犬と泊まるシルバーウィーク グランピングエリアの宿泊施設別スペック＆滞在チェックポイント</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">愛犬と泊まる冬休み・年末年始 グランピングエリアの宿泊施設別スペック＆滞在チェックポイント</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -541,7 +541,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>あり　4台　無料　予約不要</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>里山グランピングむすびの滞在ポイント：</strong>「愛犬と泊まるシルバーウィーク グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>里山グランピングむすびの滞在ポイント：</strong>「愛犬と泊まる冬休み・年末年始 グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -629,7 +629,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り　4台　無料</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>オーシャングランピング日立の滞在ポイント：</strong>「愛犬と泊まるシルバーウィーク グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>オーシャングランピング日立の滞在ポイント：</strong>「愛犬と泊まる冬休み・年末年始 グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -639,7 +639,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"愛犬と泊まるシルバーウィーク グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/"} />
+        <ShareButtons title={"愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

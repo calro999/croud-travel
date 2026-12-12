@@ -199,7 +199,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
         </div>
 
           <p className="text-xs md:text-sm text-amber-100/90 leading-relaxed font-medium">
-            ブドウがたわわに実る秋の勝沼、清冽な仕込み水がクラフトビールを育む信州や新潟の高原。夜風が涼やかさを増すシルバーウィークは、専用生ビールサーバーから注ぐ芳醇なクラフトビールと、地元ワイナリー直送のワインを片手に過ごす「美酒グランピング」のベストシーズンです。極上肉の炭火グリルと合わせるペアリングの贅沢を体感してください。
+            ブドウがたわわに実る秋の勝沼、清冽な仕込み水がクラフトビールを育む信州や新潟の高原。夜風が涼やかさを増す冬休み・年末年始は、専用生ビールサーバーから注ぐ芳醇なクラフトビールと、地元ワイナリー直送のワインを片手に過ごす「美酒グランピング」のベストシーズンです。極上肉の炭火グリルと合わせるペアリングの贅沢を体感してください。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-amber-300">

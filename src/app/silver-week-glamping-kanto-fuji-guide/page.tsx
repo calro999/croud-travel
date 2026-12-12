@@ -8,19 +8,19 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/" },
-  title: "シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
+  title: "冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
   description:
-    "9月シルバーウィークに行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
-  keywords: ["シルバーウィーク2026", "富士山", "関東グランピング", "客室天然温泉", "温泉宿", "宿泊予約", "楽天トラベル"],
+    "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+  keywords: ["冬休み・年末年始2026", "富士山", "関東グランピング", "客室天然温泉", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
-    title: "シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
-    description: "9月シルバーウィークに行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+    title: "冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
+    description: "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
-    description: "9月シルバーウィークに行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+    title: "冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
+    description: "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
   }
 };
 
@@ -58,14 +58,14 @@ export default function SilverWeekGlampingKantoFujiPage() {
   const faqList = [
     {
       q: "9月下旬の富士五湖（山中湖・河口湖）の気温と服装はどう準備すべきですか？",
-      a: "富士五湖エリアは標高800m〜1,000mの高地に位置し、都心より約5〜7℃気温が低くなります。9月下旬のシルバーウィークは日中20℃前後で爽やかですが、日没後は10℃近くまで急冷します。夕食BBQや焚き火を楽しむ際は、厚手のフリースや軽量ダウン、風を通さないマウンテンパーカーを必ず用意してください。",
+      a: "富士五湖エリアは標高800m〜1,000mの高地に位置し、都心より約5〜7℃気温が低くなります。9月下旬の冬休み・年末年始は日中20℃前後で爽やかですが、日没後は10℃近くまで急冷します。夕食BBQや焚き火を楽しむ際は、厚手のフリースや軽量ダウン、風を通さないマウンテンパーカーを必ず用意してください。",
     },
     {
       q: "客室専用の天然温泉露天風呂が付いているグランピングの利点は何ですか？",
       a: "共同浴場や貸切風呂と異なり、夜間の暗闇を外歩きすることなく、好きなタイミングで何度でも湯浴みができる点です。特に秋の澄んだ夜空の下、客室デッキから富士山の稜線や満天の星を眺めながら入浴できる贅沢は、専用温泉付きヴィラならではの特権です。",
     },
     {
-      q: "シルバーウィークの中央自動車道・東名高速の渋滞回避のコツはありますか？",
+      q: "冬休み・連休の中央自動車道・東名高速の渋滞回避のコツはありますか？",
       a: "下り（東京発）は連休初日・中日の早朝6時前、または11時以降の出発が混雑ピークを避ける鉄則です。上り（東京方面）は夕方15時から小仏トンネルや大和トンネルを先頭に30km規模の渋滞が発生するため、14時前に現地を出発するか、夜20時以降まで現地ディナー・温泉を楽しんでから帰路につく分散移動が有効です。",
     },
     {
@@ -78,8 +78,8 @@ export default function SilverWeekGlampingKantoFujiPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【シルバーウィーク2026 富士山・関東グランピング】客室天然温泉＆富士絶景ドームテントおすすめ厳選 ｜ 日本全国・旅宿クラウド",
-    "description": "9月シルバーウィークに行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+    "headline": "【冬休み・年末年始2026 富士山・関東グランピング】客室天然温泉＆富士絶景ドームテントおすすめ厳選 ｜ 日本全国・旅宿クラウド",
+    "description": "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/",
     "publisher": {
       "@type": "Organization",
@@ -92,7 +92,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【シルバーウィーク2026 富士山・関東グランピング】客室天然温泉＆富士絶景ドームテントおすすめ厳選 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【冬休み・年末年始2026 富士山・関東グランピング】客室天然温泉＆富士絶景ドームテントおすすめ厳選 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/" }
     ]
   };
 
@@ -117,7 +117,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
         }}
       />
 
-      {/* ヒーローセクション（Emeraldテーマ：富士山麓の深緑と初秋の澄明な風） */}
+      {/* ヒーローセクション（Emeraldテーマ：富士山麓の深緑と冬の澄明な風） */}
       <header className="relative bg-gradient-to-br from-emerald-950 via-slate-900 to-teal-950 text-white overflow-hidden pt-16 pb-20 px-4 sm:px-6 lg:px-8 border-b border-emerald-800/40">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(16,185,129,0.22),transparent_55%)] pointer-events-none" />
         <div className="max-w-5xl mx-auto relative z-10">
@@ -125,7 +125,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             2026年秋の連休特選・ラグジュアリーアウトドア
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「シルバーウィーク2026 富士山・関東グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-amber-200"> 客室天然温泉＆富士絶景ドームテント </span> <br /> 秋風と焚き火に癒やされる極上リゾート厳選</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「冬休み・年末年始2026 富士山・関東グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-amber-200"> 客室天然温泉＆富士絶景ドームテント </span> <br /> 秋風と焚き火に癒やされる極上リゾート厳選</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -134,7 +134,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
           <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
         </div>
           <p className="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
-            暑さが和らぎ、空気が澄み渡る9月のシルバーウィークは、冠雪前の雄大な富士山を最も美しく仰ぎ見ることができる黄金期。
+            暑さが和らぎ、空気が澄み渡る9月の冬休み・年末年始は、冠雪前の雄大な富士山を最も美しく仰ぎ見ることができる黄金期。
             客室から一歩も出ずに湯浴みできる専用天然温泉、プライベートデッキでの本格炭火BBQ、夜空に揺らめく焚き火の炎。
             関東近郊から2時間前後でアクセスできる、大人のためのハイエンド・グランピングステイを完全ナビゲートします。
           </p>
@@ -147,7 +147,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
             </div>
             <div className="bg-white/10 border border-white/10 rounded-2xl p-3.5 backdrop-blur-sm">
               <div className="text-emerald-300 text-xs font-semibold">富士山眺望率</div>
-              <div className="text-xl sm:text-2xl font-black text-white mt-1">秋晴れ快晴</div>
+              <div className="text-xl sm:text-2xl font-black text-white mt-1">冬晴れ快晴</div>
               <div className="text-[11px] text-slate-300 mt-0.5">秋風で大気が澄むベスト期</div>
             </div>
             <div className="bg-white/10 border border-white/10 rounded-2xl p-3.5 backdrop-blur-sm">
@@ -164,7 +164,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選"} url={"https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/"} />
+        <ShareButtons title={"冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選"} url={"https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -197,7 +197,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
         {/* セクション1: 秋の富士山グランピングが圧倒的に支持される3大理由 */}
         <section aria-labelledby="reasons-heading" className="space-y-6">
           <div className="border-l-4 border-emerald-600 pl-4">
-            <h2 id="reasons-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">なぜシルバーウィークの富士五湖グランピングは争奪戦になるのか</h2>
+            <h2 id="reasons-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">なぜ冬休み・連休の富士五湖グランピングは争奪戦になるのか</h2>
             <p className="text-slate-600 text-sm mt-1">
               真夏の猛暑・虫の多さから解放され、冬の凍結路面リスクもない9月下旬こそがアウトドア愛好家の本命時期です。
             </p>
@@ -208,7 +208,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
               <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 font-black flex items-center justify-center text-lg mb-4">
                 01
               </div>
-              <h3 className="font-bold text-slate-900 text-base mb-2">秋晴れの高気圧で富士山の輪郭が鮮明</h3>
+              <h3 className="font-bold text-slate-900 text-base mb-2">冬晴れの高気圧で富士山の輪郭が鮮明</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 真夏は水蒸気と入道雲に遮られやすい富士山ですが、秋風が吹き始める9月下旬は空気が一気に澄み渡ります。朝焼けに染まる紅富士や夕暮れのシルエット富士を、客室ドームテントのパノラマ窓から心ゆくまで堪能できます。
               </p>
@@ -239,7 +239,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
         {/* セクション2: 施設一覧 */}
         <section aria-labelledby="hotels-heading" className="space-y-8">
           <div className="border-l-4 border-emerald-600 pl-4">
-            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【富士山・関東】シルバーウィークに泊まりたい極上グランピング施設</h2>
+            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【富士山・関東】冬休み・連休に泊まりたい極上グランピング施設</h2>
             <p className="text-slate-600 text-sm mt-1">
               富士山眺望・客室専用温泉・サウナ・BBQ設備など、上質を極めた楽天トラベル厳選宿をご紹介します。
             </p>
@@ -324,7 +324,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
             <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
               <h4 className="font-bold text-emerald-300 text-sm mb-1.5">① 朝5:30の「赤富士・逆さ富士」を見逃さない</h4>
               <p className="text-slate-400 leading-relaxed">
-                秋晴れの早朝は湖面が静まり返り、日の出直後に山肌が朱色に染まる絶景チャンス。ドームテントのカーテンを開けておくか、アラームをセットしてテラスへ出ましょう。
+                冬晴れの早朝は湖面が静まり返り、日の出直後に山肌が朱色に染まる絶景チャンス。ドームテントのカーテンを開けておくか、アラームをセットしてテラスへ出ましょう。
               </p>
             </div>
             <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
@@ -334,7 +334,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
               </p>
             </div>
             <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
-              <h4 className="font-bold text-emerald-300 text-sm mb-1.5">③ シルバーウィーク予約は直前放出枠を狙う</h4>
+              <h4 className="font-bold text-emerald-300 text-sm mb-1.5">③ 冬休み・年末年始予約は直前放出枠を狙う</h4>
               <p className="text-slate-400 leading-relaxed">
                 連休の客室温泉付きドームは2〜3ヶ月前に満室になりがちですが、宿泊日の14日前〜7日前のキャンセル料発生タイミングで空室が復活することが多々あります。こまめなチェックが吉です。
               </p>
@@ -372,7 +372,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選エリアでは、「全室富士山ビュー　ビジョングランピングリゾート山中湖」（楽天評価★4.84・クチコミ278件、所在地：山梨県南都留郡山中湖村山中字栗木林１３８５－４３）をはじめとする宿を拠点にし、最寄り駅（富士吉田）やアクセス条件（富士山駅からバスで30分／山中湖ICより車で5分／河口湖ICより車で15分／御殿場ICより車で30分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
+                A. 冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選エリアでは、「全室富士山ビュー　ビジョングランピングリゾート山中湖」（楽天評価★4.84・クチコミ278件、所在地：山梨県南都留郡山中湖村山中字栗木林１３８５－４３）をはじめとする宿を拠点にし、最寄り駅（富士吉田）やアクセス条件（富士山駅からバスで30分／山中湖ICより車で5分／河口湖ICより車で15分／御殿場ICより車で30分）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -449,9 +449,9 @@ export default function SilverWeekGlampingKantoFujiPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -519,7 +519,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">シルバーウィーク2026 富士山・関東グランピングで比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">冬休み・年末年始2026 富士山・関東グランピングで比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -603,7 +603,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>駐車場 敷地内有(第2駐車場もあり)</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華　＾の滞在ポイント：</strong>「シルバーウィーク2026 富士山・関東グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>Ｍｔ．Ｆｕｊｉグランピングテラス嶺乃華　＾の滞在ポイント：</strong>「冬休み・年末年始2026 富士山・関東グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -625,7 +625,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
                   <p><strong>【駐車場・マイカー利用】</strong>有り</p>
                   
                   <blockquote className="bg-white p-3 rounded-xl border-l-4 border-amber-500 text-stone-600 italic">
-                    💡 <strong>猫穴グランピング　＾の滞在ポイント：</strong>「シルバーウィーク2026 富士山・関東グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
+                    💡 <strong>猫穴グランピング　＾の滞在ポイント：</strong>「冬休み・年末年始2026 富士山・関東グランピングエリアの散策拠点に適した立地。客室タイプや食事の有無・駐車場条件を旅程に合わせて比較するのがおすすめです。」
                   </blockquote>
                 </div>
               </div>
@@ -635,7 +635,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"シルバーウィーク2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選"} url={"https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/"} />
+        <ShareButtons title={"冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選"} url={"https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

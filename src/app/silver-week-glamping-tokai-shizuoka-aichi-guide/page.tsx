@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/" },
-  title: "東海シルバーウィーク グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
+  title: "東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
   description:
     "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
-  keywords: ["東海シルバーウィーク", "グランピング", "静岡", "伊豆", "愛知おすすめ！海鮮BBQ", "みかん狩り体験", "温泉宿"],
+  keywords: ["東海冬休み・年末年始", "グランピング", "静岡", "伊豆", "愛知おすすめ！海鮮BBQ", "みかん狩り体験", "温泉宿"],
   openGraph: {
-    title: "東海シルバーウィーク グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
+    title: "東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
     description: "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "東海シルバーウィーク グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
+    title: "東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
     description: "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
   }
 };
@@ -58,7 +58,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
   const faqList = [
     {
       q: "名古屋・静岡市内から伊豆・静岡グランピングへの車アクセスと連休渋滞回避策は？",
-      a: "名古屋方面からは伊勢湾岸道・新東名高速経由で伊豆縦貫道を利用し約3時間〜3時間半、静岡市街からは東名・新東名経由で約1時間半〜2時間です。シルバーウィーク期間中は東名高速（大和トンネル付近や御殿場〜沼津間）および伊豆縦貫道の三島・函南交差点付近で混雑が発生しやすいため、早朝6時台の出発、もしくは熱海峠・伊豆スカイラインへの迂回ルートを選択すると移動時間を大幅に短縮できます。",
+      a: "名古屋方面からは伊勢湾岸道・新東名高速経由で伊豆縦貫道を利用し約3時間〜3時間半、静岡市街からは東名・新東名経由で約1時間半〜2時間です。冬休み・年末年始期間中は東名高速（大和トンネル付近や御殿場〜沼津間）および伊豆縦貫道の三島・函南交差点付近で混雑が発生しやすいため、早朝6時台の出発、もしくは熱海峠・伊豆スカイラインへの迂回ルートを選択すると移動時間を大幅に短縮できます。",
     },
     {
       q: "秋の伊豆・東海グランピングならではの味覚と食材調達スポットは？",
@@ -78,7 +78,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【東海シルバーウィーク グランピング】静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験 ｜ 日本全国・旅宿クラウド",
+    "headline": "【東海冬休み・年末年始 グランピング】静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験 ｜ 日本全国・旅宿クラウド",
     "description": "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/",
     "publisher": {
@@ -92,7 +92,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【東海シルバーウィーク グランピング】静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【東海冬休み・年末年始 グランピング】静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/" }
     ]
   };
 
@@ -126,7 +126,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
             東海・静岡・伊豆の秋リゾート特集・2026年秋連休
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「東海シルバーウィーク グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-300 via-amber-200 to-yellow-200"> 静岡・伊豆・愛知おすすめ宿厳選 </span> <br /> 海鮮浜焼きBBQ＆秋の味覚体験ステイ</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「東海冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-300 via-amber-200 to-yellow-200"> 静岡・伊豆・愛知おすすめ宿厳選 </span> <br /> 海鮮浜焼きBBQ＆秋の味覚体験ステイ</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -164,7 +164,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"東海シルバーウィーク グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験"} url={"https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/"} />
+        <ShareButtons title={"東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験"} url={"https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -194,7 +194,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
           </div>
         </nav>
 
-        {/* セクション1: 東海・伊豆グランピングがシルバーウィークに選ばれる3大理由 */}
+        {/* セクション1: 東海・伊豆グランピングが冬休み・連休に選ばれる3大理由 */}
         <section aria-labelledby="tokai-features-heading" className="space-y-6">
           <div className="border-l-4 border-orange-600 pl-4">
             <h2 id="tokai-features-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">なぜ秋連休は伊豆・静岡なのか？東海エリアが支持される3大理由</h2>
@@ -215,7 +215,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-orange-100 text-[11px] font-bold text-orange-700">
-                初秋のアウトドア初心者・ファミリーに最適
+                冬のアウトドア初心者・ファミリーに最適
               </div>
             </div>
 
@@ -420,7 +420,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 東海シルバーウィーク グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験エリアでは、「奏の森リゾート　フォレストグランピング」（楽天評価★4.34・クチコミ71件、所在地：静岡県伊東市十足325-1）をはじめとする宿を拠点にし、最寄り駅（伊豆高原）やアクセス条件（伊豆急行線伊豆高原駅より車で約１５分（宿泊者送迎あり）、東名高速道路厚木ＩＣより約１時間約４５分、沼津ＩＣより約１時間）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
+                A. 東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験エリアでは、「奏の森リゾート　フォレストグランピング」（楽天評価★4.34・クチコミ71件、所在地：静岡県伊東市十足325-1）をはじめとする宿を拠点にし、最寄り駅（伊豆高原）やアクセス条件（伊豆急行線伊豆高原駅より車で約１５分（宿泊者送迎あり）、東名高速道路厚木ＩＣより約１時間約４５分、沼津ＩＣより約１時間）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -493,7 +493,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"東海シルバーウィーク グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験"} url={"https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/"} />
+        <ShareButtons title={"東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験"} url={"https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

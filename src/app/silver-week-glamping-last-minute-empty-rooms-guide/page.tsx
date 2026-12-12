@@ -8,19 +8,19 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-last-minute-empty-rooms-guide/" },
-  title: "まだ間に合う！シルバーウィーク直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意",
+  title: "まだ間に合う！冬休み・年末年始直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意",
   description:
-    "連休直前でも諦めない！シルバーウィーク直前に空きが出やすい穴場エリア、キャンセル料発生直前（7日前〜3日前）を狙うキャンセル拾いテクニック、即時予約可能な高評価グランピング施設特集。",
+    "連休直前でも諦めない！冬休み・年末年始直前に空きが出やすい穴場エリア、キャンセル料発生直前（7日前〜3日前）を狙うキャンセル拾いテクニック、即時予約可能な高評価グランピング施設特集。",
   keywords: ["空室ありの穴場施設", "キャンセル拾いの極意", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "まだ間に合う！シルバーウィーク直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意",
-    description: "連休直前でも諦めない！シルバーウィーク直前に空きが出やすい穴場エリア、キャンセル料発生直前（7日前〜3日前）を狙うキャンセル拾いテクニック、即時予約可能な高評価グランピング施設特集。",
+    title: "まだ間に合う！冬休み・年末年始直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意",
+    description: "連休直前でも諦めない！冬休み・年末年始直前に空きが出やすい穴場エリア、キャンセル料発生直前（7日前〜3日前）を狙うキャンセル拾いテクニック、即時予約可能な高評価グランピング施設特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "まだ間に合う！シルバーウィーク直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意",
-    description: "連休直前でも諦めない！シルバーウィーク直前に空きが出やすい穴場エリア、キャンセル料発生直前（7日前〜3日前）を狙うキャンセル拾いテクニック、即時予約可能な高評価グランピング施設特集。",
+    title: "まだ間に合う！冬休み・年末年始直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意",
+    description: "連休直前でも諦めない！冬休み・年末年始直前に空きが出やすい穴場エリア、キャンセル料発生直前（7日前〜3日前）を狙うキャンセル拾いテクニック、即時予約可能な高評価グランピング施設特集。",
   }
 };
 
@@ -145,7 +145,7 @@ export default function SilverWeekGlampingLastMinuteGuidePage() {
     <div className="min-h-screen bg-emerald-950/5 text-slate-800 space-y-12 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【まだ間に合う！シルバーウィーク直前予約グランピング】空室ありの穴場施設＆キャンセル拾いの極意 ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/silver-week-glamping-last-minute-empty-rooms-guide/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【まだ間に合う！冬休み・年末年始直前予約グランピング】空室ありの穴場施設＆キャンセル拾いの極意 ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/silver-week-glamping-last-minute-empty-rooms-guide/"}]}) }}
       />
       <script
         type="application/ld+json"
@@ -160,7 +160,7 @@ export default function SilverWeekGlampingLastMinuteGuidePage() {
             <span>⚡ 直前駆け込み予約・空室レスキュー特集</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-snug font-journal-serif">「まだ間に合う！シルバーウィーク直前予約グランピング」 <br /> <span className="text-emerald-300">空室ありの穴場施設＆キャンセル拾いの極意</span></h1>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-snug font-journal-serif">「まだ間に合う！冬休み・年末年始直前予約グランピング」 <br /> <span className="text-emerald-300">空室ありの穴場施設＆キャンセル拾いの極意</span></h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -170,7 +170,7 @@ export default function SilverWeekGlampingLastMinuteGuidePage() {
         </div>
 
           <p className="text-sm sm:text-base text-emerald-100/90 leading-relaxed max-w-3xl">
-            「シルバーウィーク直前なのにどこも満室で諦めかけている」という方に朗報です。連休直前は、規定ペナルティを避ける仮押さえキャンセルの大放出期。空室が出やすい穴場エリアの選定術と、今すぐ即時予約を狙える実力派リゾートを厳選してご案内します。
+            「冬休み・年末年始直前なのにどこも満室で諦めかけている」という方に朗報です。連休直前は、規定ペナルティを避ける仮押さえキャンセルの大放出期。空室が出やすい穴場エリアの選定術と、今すぐ即時予約を狙える実力派リゾートを厳選してご案内します。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-emerald-200">
@@ -180,7 +180,7 @@ export default function SilverWeekGlampingLastMinuteGuidePage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"まだ間に合う！シルバーウィーク直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意"} url={"https://croud-travel.pages.dev/silver-week-glamping-last-minute-empty-rooms-guide/"} />
+        <ShareButtons title={"まだ間に合う！冬休み・年末年始直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意"} url={"https://croud-travel.pages.dev/silver-week-glamping-last-minute-empty-rooms-guide/"} />
       </div>
       </section>
 
@@ -260,7 +260,7 @@ export default function SilverWeekGlampingLastMinuteGuidePage() {
       <section className="space-y-6" aria-labelledby="hotels-heading">
         <div className="border-l-4 border-emerald-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-emerald-600 uppercase tracking-widest">RECOMMENDED RESORTS</span>
-          <h2 id="hotels-heading" className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">直前空室チェック推奨！シルバーウィーク穴場の厳選アウトドア＆温泉ステイ</h2>
+          <h2 id="hotels-heading" className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">直前空室チェック推奨！冬休み・年末年始穴場の厳選アウトドア＆温泉ステイ</h2>
           <p className="text-xs sm:text-sm text-slate-600">
             客室キャパシティや立地特性から直前でも予約が成立しやすい実力派リゾートです。空き枠を見つけたら即予約をおすすめします。
           </p>
@@ -367,7 +367,7 @@ export default function SilverWeekGlampingLastMinuteGuidePage() {
       <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 space-y-4 border border-slate-800">
         <h3 className="text-base font-bold text-white flex items-center gap-2">連休の直前お出かけに！手軽な日帰りバスツアー特集</h3>
         <p className="text-xs text-slate-300">
-          もしグランピングの宿泊予約が間に合わなかった場合でも、直前予約可能な日帰りバスツアーならシルバーウィークのアウトドアや味覚狩りを手軽に満喫できます。
+          もしグランピングの宿泊予約が間に合わなかった場合でも、直前予約可能な日帰りバスツアーなら冬休み・連休のアウトドアや味覚狩りを手軽に満喫できます。
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
           <Link
@@ -409,7 +409,7 @@ export default function SilverWeekGlampingLastMinuteGuidePage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"まだ間に合う！シルバーウィーク直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意"} url={"https://croud-travel.pages.dev/silver-week-glamping-last-minute-empty-rooms-guide/"} />
+        <ShareButtons title={"まだ間に合う！冬休み・年末年始直前予約グランピング：空室ありの穴場施設＆キャンセル拾いの極意"} url={"https://croud-travel.pages.dev/silver-week-glamping-last-minute-empty-rooms-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

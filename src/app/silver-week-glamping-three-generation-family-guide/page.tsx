@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/" },
-  title: "3世代家族で行くシルバーウィーク グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ",
+  title: "3世代家族で行く冬休み・年末年始 グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ",
   description:
     "おじいちゃん・おばあちゃん、両親、子供の3世代で泊まれる安心グランピング！足腰に優しいフラット設計、畳スペースのある和洋室ヴィラ、食事も椅子席完備でシニアも安心。敬老の日のプレゼント旅行に。",
   keywords: ["グランピング", "和洋室ヴィラ", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "3世代家族で行くシルバーウィーク グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ",
+    title: "3世代家族で行く冬休み・年末年始 グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ",
     description: "おじいちゃん・おばあちゃん、両親、子供の3世代で泊まれる安心グランピング！足腰に優しいフラット設計、畳スペースのある和洋室ヴィラ、食事も椅子席完備でシニアも安心。敬老の日のプレゼント旅行に。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "3世代家族で行くシルバーウィーク グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ",
+    title: "3世代家族で行く冬休み・年末年始 グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ",
     description: "おじいちゃん・おばあちゃん、両親、子供の3世代で泊まれる安心グランピング！足腰に優しいフラット設計、畳スペースのある和洋室ヴィラ、食事も椅子席完備でシニアも安心。敬老の日のプレゼント旅行に。",
   }
 };
@@ -79,7 +79,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
     },
   ];
 
-  // 敬老の日×シルバーウィーク 3世代タイムスケジュール案
+  // 敬老の日×冬休み・年末年始 3世代タイムスケジュール案
   const itineraryFlow = [
     {
       time: "15:00",
@@ -138,7 +138,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【3世代家族で行くシルバーウィーク グランピング】祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ ｜ 日本全国・旅宿クラウド",
+    "headline": "【3世代家族で行く冬休み・年末年始 グランピング】祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ ｜ 日本全国・旅宿クラウド",
     "description": "おじいちゃん・おばあちゃん、両親、子供の3世代で泊まれる安心グランピング！足腰に優しいフラット設計、畳スペースのある和洋室ヴィラ、食事も椅子席完備でシニアも安心。敬老の日のプレゼント旅行に。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/",
     "publisher": {
@@ -152,7 +152,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【3世代家族で行くシルバーウィーク グランピング】祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【3世代家族で行く冬休み・年末年始 グランピング】祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/" }
     ]
   };
 
@@ -185,10 +185,10 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
         <div className="relative z-10 space-y-4 max-w-3xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-900/60 backdrop-blur-md border border-teal-300/30 text-teal-100 text-xs font-semibold">
             <span>👨‍👩‍👧‍👦</span>
-            <span>敬老の日＆シルバーウィーク特別企画</span>
+            <span>敬老の日＆冬休み・年末年始特別企画</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug font-journal-serif">「3世代家族で行くシルバーウィーク グランピング」祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ</h1>
+          <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug font-journal-serif">「3世代家族で行く冬休み・年末年始 グランピング」祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -215,7 +215,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"3世代家族で行くシルバーウィーク グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/"} />
+        <ShareButtons title={"3世代家族で行く冬休み・年末年始 グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/"} />
       </div>
 
       {/* 楽天トラベル クーポンバナー */}
@@ -427,7 +427,7 @@ export default function SilverWeekGlampingThreeGenerationFamilyPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"3世代家族で行くシルバーウィーク グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/"} />
+        <ShareButtons title={"3世代家族で行く冬休み・年末年始 グランピング：祖父母も疲れない！段差なしバリアフリー＆和洋室ヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-three-generation-family-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

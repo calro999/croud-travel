@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/" },
-  title: "九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
+  title: "九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
   description:
     "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
-  keywords: ["九州シルバーウィーク", "グランピング", "阿蘇カルデラ", "糸島ビーチ", "由布院温泉の極上ステイ", "温泉宿", "宿泊予約"],
+  keywords: ["九州冬休み・年末年始", "グランピング", "阿蘇カルデラ", "糸島ビーチ", "由布院温泉の極上ステイ", "温泉宿", "宿泊予約"],
   openGraph: {
-    title: "九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
+    title: "九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
     description: "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
+    title: "九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
     description: "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
   }
 };
@@ -66,7 +66,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
     },
     {
       q: "9月下旬の阿蘇や九州山間部・高原の気温と服装は？",
-      a: "平野部（福岡市内など）は初秋で25℃前後の過ごしやすい陽気ですが、阿蘇カルデラや霧島連山の山麓、飯塚の内陸部は放射冷却により朝晩13〜15℃程度まで冷え込みます。夜の星空観察やテラスBBQを快適に楽しむため、フリースジャケット、ストール、足首を覆うロングパンツなどの防寒ウェアを忘れずに準備してください。",
+      a: "平野部（福岡市内など）は冬で25℃前後の過ごしやすい陽気ですが、阿蘇カルデラや霧島連山の山麓、飯塚の内陸部は放射冷却により朝晩13〜15℃程度まで冷え込みます。夜の星空観察やテラスBBQを快適に楽しむため、フリースジャケット、ストール、足首を覆うロングパンツなどの防寒ウェアを忘れずに準備してください。",
     },
     {
       q: "九州の秋の味覚！持ち込みや夕食BBQで味わうべき食材は？",
@@ -78,7 +78,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【九州シルバーウィーク グランピング】阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ ｜ 日本全国・旅宿クラウド",
+    "headline": "【九州冬休み・年末年始 グランピング】阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ ｜ 日本全国・旅宿クラウド",
     "description": "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/",
     "publisher": {
@@ -92,7 +92,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【九州シルバーウィーク グランピング】阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【九州冬休み・年末年始 グランピング】阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/" }
     ]
   };
 
@@ -126,7 +126,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
             大自然×天然名湯 九州グランピング特集・2026秋
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「九州シルバーウィーク グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-200"> 阿蘇カルデラ・糸島ビーチ・別府由布院 </span> <br /> 源泉かけ流し温泉＆九州黒毛和牛BBQステイ</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「九州冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-200"> 阿蘇カルデラ・糸島ビーチ・別府由布院 </span> <br /> 源泉かけ流し温泉＆九州黒毛和牛BBQステイ</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -164,7 +164,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/"} />
+        <ShareButtons title={"九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -254,7 +254,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
         {/* セクション2: 厳選宿泊施設 */}
         <section aria-labelledby="hotels-heading" className="space-y-8">
           <div className="border-l-4 border-emerald-600 pl-4">
-            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【九州】秋のシルバーウィークにおすすめのグランピング宿</h2>
+            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【九州】秋の冬休み・連休におすすめのグランピング宿</h2>
             <p className="text-slate-600 text-sm mt-1">
               全棟源泉かけ流し温泉付き宿から、アクティビティ完備リゾートまで厳選ラインナップ。
             </p>
@@ -387,7 +387,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイエリアでは、「全室源泉かけ流し温泉付き旅館＆グランピング　美肌の湯　こしかの温泉」（楽天評価★4.58・クチコミ525件、所在地：鹿児島県霧島市隼人町松永2625）をはじめとする宿を拠点にし、最寄り駅（日当山）やアクセス条件（鹿児島空港より車で約15分【19時までなら鹿児島空港・国分駅まで無料送迎（要予約）】）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
+                A. 九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイエリアでは、「全室源泉かけ流し温泉付き旅館＆グランピング　美肌の湯　こしかの温泉」（楽天評価★4.58・クチコミ525件、所在地：鹿児島県霧島市隼人町松永2625）をはじめとする宿を拠点にし、最寄り駅（日当山）やアクセス条件（鹿児島空港より車で約15分【19時までなら鹿児島空港・国分駅まで無料送迎（要予約）】）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -464,9 +464,9 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -516,7 +516,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「九州シルバーウィーク グランピング」各宿の強みと基本情報</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">旅の目的に合わせて選ぶ「九州冬休み・年末年始 グランピング」各宿の強みと基本情報</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>
@@ -588,7 +588,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"九州シルバーウィーク グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/"} />
+        <ShareButtons title={"九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

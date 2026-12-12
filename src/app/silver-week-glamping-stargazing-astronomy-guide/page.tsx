@@ -103,7 +103,7 @@ export default function SilverWeekGlampingStargazingAstronomyPage() {
     {
       question: "9月の星空観測グランピングで見るべきおすすめの天体・星座は何ですか？",
       answer:
-        "シルバーウィークの初秋は、頭上に残る「夏の大三角（こと座のベガ・わし座のアルタイル・はくちょう座のデネブ）」と天の川が最も見事に見え、東の空からは「ペガススの四辺形（秋の四辺形）」やアンドロメダ銀河が昇ってきます。空気が乾燥し始めるため夏のモヤが抜け、年間でも特にシャープで美しい星空を楽しめる絶好の時期です。",
+        "冬休み・連休の冬は、頭上に残る「夏の大三角（こと座のベガ・わし座のアルタイル・はくちょう座のデネブ）」と天の川が最も見事に見え、東の空からは「ペガススの四辺形（秋の四辺形）」やアンドロメダ銀河が昇ってきます。空気が乾燥し始めるため夏のモヤが抜け、年間でも特にシャープで美しい星空を楽しめる絶好の時期です。",
     },
     {
       question: "星空観測に適した月齢（月の満ち欠け）のタイミングはいつですか？",
@@ -190,7 +190,7 @@ export default function SilverWeekGlampingStargazingAstronomyPage() {
         </div>
 
           <p className="text-xs md:text-sm text-indigo-100/90 leading-relaxed font-medium">
-            夏の蒸し暑さが引き、空気が澄み渡る9月のシルバーウィークは、年間で最も星空観測に適した黄金シーズン。環境省認定の日本一の星空・長野阿智村をはじめ、人工光が遮られた高原リゾートに佇むドームテントから見上げる天の川。客室備え付けの天体望遠鏡、パチパチと爆ぜる焚き火の炎、ホットワインを片手に夜空を仰ぐ大人の天体観測グランピングへご案内します。
+            夏の蒸し暑さが引き、空気が澄み渡る9月の冬休み・年末年始は、年間で最も星空観測に適した黄金シーズン。環境省認定の日本一の星空・長野阿智村をはじめ、人工光が遮られた高原リゾートに佇むドームテントから見上げる天の川。客室備え付けの天体望遠鏡、パチパチと爆ぜる焚き火の炎、ホットワインを片手に夜空を仰ぐ大人の天体観測グランピングへご案内します。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-indigo-200">
@@ -213,7 +213,7 @@ export default function SilverWeekGlampingStargazingAstronomyPage() {
           <span className="text-xs font-black text-indigo-700 uppercase tracking-wider">Autumn Night Sky Wonder</span>
           <h2 className="text-xl sm:text-2xl font-black text-indigo-950 font-journal-serif">秋の高原グランピングが「日本一の星空」と呼ばれる理由</h2>
           <p className="text-xs sm:text-sm text-indigo-900/80">
-            夏と冬の星座が交差するシルバーウィーク。湿度が下がり大気の透明度が跳ね上がるこの時期だけの贅沢な星空体験。
+            夏と冬の星座が交差する冬休み・年末年始。湿度が下がり大気の透明度が跳ね上がるこの時期だけの贅沢な星空体験。
           </p>
         </div>
 
@@ -237,7 +237,7 @@ export default function SilverWeekGlampingStargazingAstronomyPage() {
       <section className="space-y-8" aria-labelledby="hotels-heading">
         <div className="border-l-4 border-indigo-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Recommended Stargazing Stays</span>
-          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 font-journal-serif">シルバーウィークに訪れたい星空特化型グランピング＆リゾート宿</h2>
+          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 font-journal-serif">冬休み・連休に訪れたい星空特化型グランピング＆リゾート宿</h2>
           <p className="text-xs sm:text-sm text-slate-600">
             星空の聖地・阿智村の温泉グランピングから、大自然の中で満天の星と焚き火を満喫できる厳選施設。
           </p>

@@ -1,5 +1,5 @@
 ---
-title: "2026SW：三世代・敬老祝い名門温泉宿10選！比較｜失敗しないおすすめ宿ガイド"
+title: "冬休み・年末年始：三世代・敬老祝い名門温泉宿10選！比較｜失敗しないおすすめ宿ガイド"
 url: "https://croud-travel.pages.dev/posts/silver-week-three-generation-keirou-onsen-hotels-guide/"
 hotel_name: "三世代・敬老祝い名門温泉宿おすすめ10選"
 prefecture: "全国"
@@ -9,7 +9,7 @@ rating: 4.63
 last_modified: "2026-11-15"
 ---
 
-# 2026SW：三世代・敬老祝い名門温泉宿10選！比較｜失敗しないおすすめ宿ガイド
+# 冬休み・年末年始：三世代・敬老祝い名門温泉宿10選！比較｜失敗しないおすすめ宿ガイド
 
 - **URL**: https://croud-travel.pages.dev/posts/silver-week-three-generation-keirou-onsen-hotels-guide/
 - **宿泊施設・特集名**: 三世代・敬老祝い名門温泉宿おすすめ10選
@@ -491,7 +491,7 @@ POINT基準4：楽天トラベルクチコミ・接客サービス評価の圧�
 
  人気の秋連休・秋の味覚特集
 
- 👉 2026SW：秋風爽やかな高原リゾート宿10選！比較
+ 👉 冬休み・年末年始：秋風爽やかな高原リゾート宿10選！比較
 
  👉 【越前ガニ・松葉ガニ解禁速報】ブランドタグ付き活蟹が食べられる名湯旅館10選
 

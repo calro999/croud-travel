@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/" },
-  title: "東北シルバーウィーク グランピング：宮城・福島・秋田の雄大な自然＆紅葉先取りステイ",
+  title: "東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ",
   description:
     "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
-  keywords: ["東北シルバーウィーク", "グランピング", "宮城", "福島", "秋田の雄大な自然", "紅葉先取りステイ", "温泉宿"],
+  keywords: ["東北冬休み・年末年始", "グランピング", "宮城", "福島", "秋田の雄大な自然", "冬の絶景ステイ", "温泉宿"],
   openGraph: {
-    title: "東北シルバーウィーク グランピング：宮城・福島・秋田の雄大な自然＆紅葉先取りステイ",
+    title: "東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ",
     description: "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "東北シルバーウィーク グランピング：宮城・福島・秋田の雄大な自然＆紅葉先取りステイ",
+    title: "東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ",
     description: "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
   }
 };
@@ -60,7 +60,7 @@ export default function SilverWeekGlampingTohokuPage() {
     {
       num: "01",
       badge: "紅葉の兆しと高原の清涼気候",
-      title: "残暑とは無縁！標高の高い高原で味わう一足早い初秋の爽快風",
+      title: "残暑とは無縁！標高の高い高原で味わう一足早い冬の爽快風",
       desc: "裏磐梯や安比高原など標高の高いエリアでは、9月下旬になると朝夕の気温が20度を下回り心地よい秋風が吹き抜けます。色づき始める落葉樹と澄んだ空気の中でアウトドアを満喫できます。",
     },
     {
@@ -127,7 +127,7 @@ export default function SilverWeekGlampingTohokuPage() {
     {
       question: "紅葉のピーク時期はいつ頃になりますか？",
       answer:
-        "東北の高山部（蔵王連峰や八幡平、磐梯吾妻スカイラインの標高1,500m以上）では9月下旬のシルバーウィーク頃から徐々に色づきが始まります。グランピング場周辺の山裾は10月中旬〜11月上旬に見頃を迎えますが、初秋の澄んだ空気と爽やかな気候を味わうには9月下旬が最も快適です。",
+        "東北の高山部（蔵王連峰や八幡平、磐梯吾妻スカイラインの標高1,500m以上）では9月下旬の冬休み・年末年始頃から徐々に色づきが始まります。グランピング場周辺の山裾は10月中旬〜11月上旬に見頃を迎えますが、冬の澄んだ空気と爽やかな気候を味わうには9月下旬が最も快適です。",
     },
   ];
 
@@ -149,7 +149,7 @@ export default function SilverWeekGlampingTohokuPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【東北シルバーウィーク グランピング】宮城・福島・秋田の雄大な自然＆紅葉先取りステイ ｜ 日本全国・旅宿クラウド",
+    "headline": "【東北冬休み・年末年始 グランピング】宮城・福島・秋田の雄大な自然＆冬の絶景ステイ ｜ 日本全国・旅宿クラウド",
     "description": "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/",
     "publisher": {
@@ -163,7 +163,7 @@ export default function SilverWeekGlampingTohokuPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【東北シルバーウィーク グランピング】宮城・福島・秋田の雄大な自然＆紅葉先取りステイ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【東北冬休み・年末年始 グランピング】宮城・福島・秋田の雄大な自然＆冬の絶景ステイ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/" }
     ]
   };
 
@@ -189,7 +189,7 @@ export default function SilverWeekGlampingTohokuPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「東北シルバーウィーク グランピング」宮城・福島・秋田の雄大な自然＆紅葉先取りステイ</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「東北冬休み・年末年始 グランピング」宮城・福島・秋田の雄大な自然＆冬の絶景ステイ</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -203,14 +203,14 @@ export default function SilverWeekGlampingTohokuPage() {
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-rose-300">
-            <span className="flex items-center gap-1.5">🍁 標高の高い高原で楽しむ初秋の涼風＆紅葉の気配</span>
+            <span className="flex items-center gap-1.5">🍁 標高の高い高原で楽しむ冬の涼風＆紅葉の気配</span>
             <span className="flex items-center gap-1.5">🥩 三陸直送海鮮＆東北ブランド和牛BBQ</span>
             <span className="flex items-center gap-1.5">♨️ 名湯・源泉かけ流し露天風呂併設リゾート</span>
           </div>
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"東北シルバーウィーク グランピング：宮城・福島・秋田の雄大な自然＆紅葉先取りステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/"} />
+        <ShareButtons title={"東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -436,7 +436,7 @@ export default function SilverWeekGlampingTohokuPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"東北シルバーウィーク グランピング：宮城・福島・秋田の雄大な自然＆紅葉先取りステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/"} />
+        <ShareButtons title={"東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ"} url={"https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

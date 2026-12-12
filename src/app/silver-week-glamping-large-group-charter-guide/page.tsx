@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/" },
-  title: "大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行",
+  title: "大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行",
   description:
     "10人〜20人以上のグループでも気兼ねなく楽しめる大型グランピング＆一棟貸しヴィラ特集！全棟貸切でプライベートBBQ、大人数用焚き火スペース、サークルや親族旅行に最適な施設厳選。",
-  keywords: ["大人数", "10人以上OK", "グランピング", "シルバーウィーク全棟貸切", "サークル合宿", "3世代家族旅行", "温泉宿"],
+  keywords: ["大人数", "10人以上OK", "グランピング", "冬休み・年末年始全棟貸切", "サークル合宿", "3世代家族旅行", "温泉宿"],
   openGraph: {
-    title: "大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行",
+    title: "大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行",
     description: "10人〜20人以上のグループでも気兼ねなく楽しめる大型グランピング＆一棟貸しヴィラ特集！全棟貸切でプライベートBBQ、大人数用焚き火スペース、サークルや親族旅行に最適な施設厳選。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行",
+    title: "大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行",
     description: "10人〜20人以上のグループでも気兼ねなく楽しめる大型グランピング＆一棟貸しヴィラ特集！全棟貸切でプライベートBBQ、大人数用焚き火スペース、サークルや親族旅行に最適な施設厳選。",
   }
 };
@@ -58,7 +58,7 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
   const faqList = [
     {
       q: "10人〜15人以上の大人数で予約する際、いつ頃までに押さえるべきですか？",
-      a: "定員10名以上の大型棟や複数ドームの一括貸切プランは、各施設に1〜2棟しか枠がない希少タイプです。シルバーウィークなどの連休は3〜4ヶ月前（5月〜6月頃）からサークル合宿や親族の同窓会需要で埋まり始めます。8月以降はキャンセル待ちになることが多いため、日程が決まり次第、即座に空室を確保することが最優先です。",
+      a: "定員10名以上の大型棟や複数ドームの一括貸切プランは、各施設に1〜2棟しか枠がない希少タイプです。冬休み・年末年始などの連休は3〜4ヶ月前（5月〜6月頃）からサークル合宿や親族の同窓会需要で埋まり始めます。8月以降はキャンセル待ちになることが多いため、日程が決まり次第、即座に空室を確保することが最優先です。",
     },
     {
       q: "1人あたりの料金コスパや、割り勘精算時のメリットは？",
@@ -78,7 +78,7 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【大人数・10人以上OK グランピング】シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行 ｜ 日本全国・旅宿クラウド",
+    "headline": "【大人数・10人以上OK グランピング】冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行 ｜ 日本全国・旅宿クラウド",
     "description": "10人〜20人以上のグループでも気兼ねなく楽しめる大型グランピング＆一棟貸しヴィラ特集！全棟貸切でプライベートBBQ、大人数用焚き火スペース、サークルや親族旅行に最適な施設厳選。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/",
     "publisher": {
@@ -92,7 +92,7 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【大人数・10人以上OK グランピング】シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【大人数・10人以上OK グランピング】冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/" }
     ]
   };
 
@@ -164,7 +164,7 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行"} url={"https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/"} />
+        <ShareButtons title={"大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行"} url={"https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/"} />
       </div>
 
       {/* メインコンテンツ */}
@@ -254,7 +254,7 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
         {/* セクション2: 厳選宿泊施設 */}
         <section aria-labelledby="hotels-heading" className="space-y-8">
           <div className="border-l-4 border-indigo-600 pl-4">
-            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【10名以上OK】シルバーウィークにおすすめの大型ヴィラ＆グランピング</h2>
+            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【10名以上OK】冬休み・連休におすすめの大型ヴィラ＆グランピング</h2>
             <p className="text-slate-600 text-sm mt-1">
               最大13名収容の古民家貸切から、富士山パノラマヴィラ、白樺林の高原コテージまで。
             </p>
@@ -378,16 +378,16 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
-            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）とシルバーウィーク全棟貸切・サークル合宿・3世代家族旅行の旅ノウハウ</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行の旅ノウハウ</h2>
           </div>
           <div className="space-y-4">
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
               <summary className="font-bold text-stone-900 cursor-pointer flex items-center justify-between text-sm md:text-base">
-                <span>Q. 「シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行」を効率よく巡るコツは？</span>
+                <span>Q. 「冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行」を効率よく巡るコツは？</span>
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行エリアでは、「全室源泉かけ流し温泉付き旅館＆グランピング　美肌の湯　こしかの温泉」（楽天評価★4.58・クチコミ525件、所在地：鹿児島県霧島市隼人町松永2625）をはじめとする宿を拠点にし、最寄り駅（日当山）やアクセス条件（鹿児島空港より車で約15分【19時までなら鹿児島空港・国分駅まで無料送迎（要予約）】）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
+                A. 大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行エリアでは、「全室源泉かけ流し温泉付き旅館＆グランピング　美肌の湯　こしかの温泉」（楽天評価★4.58・クチコミ525件、所在地：鹿児島県霧島市隼人町松永2625）をはじめとする宿を拠点にし、最寄り駅（日当山）やアクセス条件（鹿児島空港より車で約15分【19時までなら鹿児島空港・国分駅まで無料送迎（要予約）】）に合わせて午前中に周辺観光名所を巡り、15時のチェックイン後に温泉や夕食会席を堪能するスケジュールが最も効率的です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -464,9 +464,9 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -619,7 +619,7 @@ export default function SilverWeekGlampingLargeGroupCharterPage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"大人数・10人以上OK グランピング：シルバーウィーク全棟貸切・サークル合宿・3世代家族旅行"} url={"https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/"} />
+        <ShareButtons title={"大人数・10人以上OK グランピング：冬休み・年末年始全棟貸切・サークル合宿・3世代家族旅行"} url={"https://croud-travel.pages.dev/silver-week-glamping-large-group-charter-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

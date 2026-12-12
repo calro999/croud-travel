@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/" },
-  title: "車なし・電車と送迎で行けるグランピング：シルバーウィークに免許なし＆ペーパードライバーでも行ける宿",
+  title: "車なし・電車と送迎で行けるグランピング：冬休み・連休に免許なし＆ペーパードライバーでも行ける宿",
   description:
     "レンタカーや運転免許がなくても秋のグランピングへ！主要駅から徒歩圏内、無料シャトル送迎バス付き、高速バス停留所からすぐの好立地グランピング施設厳選。都心から乗り換え少なめの快適アクセス完全解説。",
-  keywords: ["車なし", "電車と送迎で行けるグランピング", "シルバーウィークに免許なし", "ペーパードライバーでも行ける宿", "温泉宿", "宿泊予約", "楽天トラベル"],
+  keywords: ["車なし", "電車と送迎で行けるグランピング", "冬休み・連休に免許なし", "ペーパードライバーでも行ける宿", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
-    title: "車なし・電車と送迎で行けるグランピング：シルバーウィークに免許なし＆ペーパードライバーでも行ける宿",
+    title: "車なし・電車と送迎で行けるグランピング：冬休み・連休に免許なし＆ペーパードライバーでも行ける宿",
     description: "レンタカーや運転免許がなくても秋のグランピングへ！主要駅から徒歩圏内、無料シャトル送迎バス付き、高速バス停留所からすぐの好立地グランピング施設厳選。都心から乗り換え少なめの快適アクセス完全解説。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "車なし・電車と送迎で行けるグランピング：シルバーウィークに免許なし＆ペーパードライバーでも行ける宿",
+    title: "車なし・電車と送迎で行けるグランピング：冬休み・連休に免許なし＆ペーパードライバーでも行ける宿",
     description: "レンタカーや運転免許がなくても秋のグランピングへ！主要駅から徒歩圏内、無料シャトル送迎バス付き、高速バス停留所からすぐの好立地グランピング施設厳選。都心から乗り換え少なめの快適アクセス完全解説。",
   }
 };
@@ -135,7 +135,7 @@ export default function SilverWeekGlampingCarFreeBusTrainPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【車なし・電車と送迎で行けるグランピング】シルバーウィークに免許なし＆ペーパードライバーでも行ける宿 ｜ 日本全国・旅宿クラウド",
+    "headline": "【車なし・電車と送迎で行けるグランピング】冬休み・連休に免許なし＆ペーパードライバーでも行ける宿 ｜ 日本全国・旅宿クラウド",
     "description": "レンタカーや運転免許がなくても秋のグランピングへ！主要駅から徒歩圏内、無料シャトル送迎バス付き、高速バス停留所からすぐの好立地グランピング施設厳選。都心から乗り換え少なめの快適アクセス完全解説。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/",
     "publisher": {
@@ -149,7 +149,7 @@ export default function SilverWeekGlampingCarFreeBusTrainPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【車なし・電車と送迎で行けるグランピング】シルバーウィークに免許なし＆ペーパードライバーでも行ける宿 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【車なし・電車と送迎で行けるグランピング】冬休み・連休に免許なし＆ペーパードライバーでも行ける宿 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/" }
     ]
   };
 
@@ -175,7 +175,7 @@ export default function SilverWeekGlampingCarFreeBusTrainPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「車なし・電車と送迎で行けるグランピング」シルバーウィークに免許なし＆ペーパードライバーでも行ける宿</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「車なし・電車と送迎で行けるグランピング」冬休み・連休に免許なし＆ペーパードライバーでも行ける宿</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -196,7 +196,7 @@ export default function SilverWeekGlampingCarFreeBusTrainPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"車なし・電車と送迎で行けるグランピング：シルバーウィークに免許なし＆ペーパードライバーでも行ける宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/"} />
+        <ShareButtons title={"車なし・電車と送迎で行けるグランピング：冬休み・連休に免許なし＆ペーパードライバーでも行ける宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -227,7 +227,7 @@ export default function SilverWeekGlampingCarFreeBusTrainPage() {
       <section className="space-y-8" aria-labelledby="hotels-heading">
         <div className="border-l-4 border-teal-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-teal-600 uppercase tracking-widest">Selected Accessible Stays</span>
-          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-stone-900 font-journal-serif">電車と無料送迎で行ける！シルバーウィークおすすめグランピング宿</h2>
+          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-stone-900 font-journal-serif">電車と無料送迎で行ける！冬休み・年末年始おすすめグランピング宿</h2>
           <p className="text-xs sm:text-sm text-stone-600">
             駅前シャトルバス・高速バス直結・空港送迎に対応した全国屈指の人気リゾート。
           </p>
@@ -398,7 +398,7 @@ export default function SilverWeekGlampingCarFreeBusTrainPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"車なし・電車と送迎で行けるグランピング：シルバーウィークに免許なし＆ペーパードライバーでも行ける宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/"} />
+        <ShareButtons title={"車なし・電車と送迎で行けるグランピング：冬休み・連休に免許なし＆ペーパードライバーでも行ける宿"} url={"https://croud-travel.pages.dev/silver-week-glamping-car-free-bus-train-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

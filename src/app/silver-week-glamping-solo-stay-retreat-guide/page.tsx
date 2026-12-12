@@ -195,7 +195,7 @@ export default function SilverWeekGlampingSoloStayRetreatPage() {
         </div>
 
           <p className="text-xs md:text-sm text-teal-100/90 leading-relaxed font-medium">
-            誰にも気兼ねせず、自分の心の声だけに耳を澄ますシルバーウィーク。他人のスケジュールに合わせることなく、読書に没頭し、好きなタイミングでサウナや温泉に入り、静かに燃える焚き火を眺める。ソロキャンプの設営ストレスをゼロにし、ホテルの快適性と大自然の癒やしを両立させた「大人のひとり旅特化型グランピング」を厳選しました。
+            誰にも気兼ねせず、自分の心の声だけに耳を澄ます冬休み・年末年始。他人のスケジュールに合わせることなく、読書に没頭し、好きなタイミングでサウナや温泉に入り、静かに燃える焚き火を眺める。ソロキャンプの設営ストレスをゼロにし、ホテルの快適性と大自然の癒やしを両立させた「大人のひとり旅特化型グランピング」を厳選しました。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-teal-200">
@@ -242,7 +242,7 @@ export default function SilverWeekGlampingSoloStayRetreatPage() {
       <section className="space-y-8" aria-labelledby="hotels-heading">
         <div className="border-l-4 border-teal-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-teal-600 uppercase tracking-widest">Solo Traveler Friendly</span>
-          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 font-journal-serif">シルバーウィークに1人泊できる厳選ソログランピング＆リトリート宿</h2>
+          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 font-journal-serif">冬休み・連休に1人泊できる厳選ソログランピング＆リトリート宿</h2>
           <p className="text-xs sm:text-sm text-slate-600">
             山頂絶景のキャビンからノスタルジックな廃校リノベーション宿、富士山を望むプライベートヴィラまで。
           </p>

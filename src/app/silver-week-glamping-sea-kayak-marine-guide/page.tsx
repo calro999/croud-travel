@@ -106,7 +106,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
 
   const faqs = [
     {
-      question: "9月下旬（シルバーウィーク）の海は泳げますか？寒くないですか？",
+      question: "9月下旬（冬休み・年末年始）の海は泳げますか？寒くないですか？",
       answer:
         "9月の海水温は2ヶ月遅れで推移するため、実は8月とほぼ同等の温かさ（約24〜26℃）が保たれており、SUPやカヤックなどのマリンアクティビティには絶好の季節です。ただし陸上に上がると秋風で肌寒く感じるため、長袖のラッシュガードやウインドブレーカー、着替え用の速乾タオルを準備しておくと快適です。",
     },
@@ -218,7 +218,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
           <span className="text-xs font-black text-cyan-700 uppercase tracking-wider">Autumn Marine Resort</span>
           <h2 className="text-xl sm:text-2xl font-black text-cyan-950 font-journal-serif">秋の海グランピングが大人に支持される3つの理由</h2>
           <p className="text-xs sm:text-sm text-cyan-900/80">
-            日差しのジリジリ感がなくなり、潮風が心地よいシルバーウィーク。山派も思わず感動するオーシャンフロントの魅力。
+            日差しのジリジリ感がなくなり、潮風が心地よい冬休み・年末年始。山派も思わず感動するオーシャンフロントの魅力。
           </p>
         </div>
 

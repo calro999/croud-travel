@@ -8,19 +8,19 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/" },
-  title: "北海道シルバーウィーク グランピング：札幌・富良野・トマム！秋晴れの爽快リゾートヴィラ",
+  title: "北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ",
   description:
-    "湿気ゼロの圧倒的爽やかさ！初秋を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
-  keywords: ["北海道シルバーウィーク", "グランピング", "札幌", "富良野", "温泉宿", "宿泊予約", "楽天トラベル"],
+    "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
+  keywords: ["北海道冬休み・年末年始", "グランピング", "札幌", "富良野", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
-    title: "北海道シルバーウィーク グランピング：札幌・富良野・トマム！秋晴れの爽快リゾートヴィラ",
-    description: "湿気ゼロの圧倒的爽やかさ！初秋を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
+    title: "北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ",
+    description: "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "北海道シルバーウィーク グランピング：札幌・富良野・トマム！秋晴れの爽快リゾートヴィラ",
-    description: "湿気ゼロの圧倒的爽やかさ！初秋を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
+    title: "北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ",
+    description: "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
   }
 };
 
@@ -58,10 +58,10 @@ export default function SilverWeekGlampingHokkaidoPage() {
   // 北海道グランピング 4大エクスペリエンス
   const hokkaidoFeatures = [
     {
-      badge: "爽快な初秋の気候",
+      badge: "爽快な冬の気候",
       tag: "CLIMATE 01",
       title: "湿度ゼロの澄み切った青空と、夜の心地よい薪火暖炉",
-      desc: "9月下旬の北海道は、本州の蒸し暑い残暑から完全に解き放たれるベストシーズン。日中は爽やかな秋晴れのカラッとした心地よさに包まれ、夕暮れ以降は薪ストーブや焚き火の温もりが心地よい季節です。虫の発生も大幅に減少し、屋外でストレスフリーに寛げます。",
+      desc: "9月下旬の北海道は、本州の蒸し暑い残暑から完全に解き放たれるベストシーズン。日中は爽やかな冬晴れのカラッとした心地よさに包まれ、夕暮れ以降は薪ストーブや焚き火の温もりが心地よい季節です。虫の発生も大幅に減少し、屋外でストレスフリーに寛げます。",
     },
     {
       badge: "ダイナミックな大自然",
@@ -83,7 +83,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
     },
   ];
 
-  // 北海道グランピング（初秋） vs 本州グランピング（9月下旬）比較
+  // 北海道グランピング（冬） vs 本州グランピング（9月下旬）比較
   const comparisonList = [
     {
       item: "気温・湿度環境",
@@ -117,7 +117,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
     {
       question: "新千歳空港や旭川空港からの移動・レンタカーは必須ですか？",
       answer:
-        "北海道の広大な自然を巡る旅ではレンタカーの利用が最も効率的です。トマムや富良野、十勝エリアへは高速道路を利用して1時間半〜2時間半ほどで快適にドライブできます。新千歳空港発着のレンタカーはシルバーウィークに予約が埋まりやすいため、航空券・宿と同時に早期確保をおすすめします。",
+        "北海道の広大な自然を巡る旅ではレンタカーの利用が最も効率的です。トマムや富良野、十勝エリアへは高速道路を利用して1時間半〜2時間半ほどで快適にドライブできます。新千歳空港発着のレンタカーは冬休み・連休に予約が埋まりやすいため、航空券・宿と同時に早期確保をおすすめします。",
     },
     {
       question: "札幌市内観光と富良野・トマムのグランピングを組み合わせることはできますか？",
@@ -145,7 +145,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
     <div className="min-h-screen bg-cyan-950/5 text-slate-800 space-y-12 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【北海道シルバーウィーク グランピング】札幌・富良野・トマム！秋晴れの爽快リゾートヴィラ ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【北海道冬休み・年末年始 グランピング】札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/"}]}) }}
       />
       <script
         type="application/ld+json"
@@ -157,10 +157,10 @@ export default function SilverWeekGlampingHokkaidoPage() {
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#06b6d4_1px,transparent_1px)] [background-size:18px_18px]" />
         <div className="relative max-w-4xl mx-auto space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/30 text-cyan-300 text-xs font-semibold">
-            <span>❄️ 残暑ゼロ！初秋の北の大地リゾート</span>
+            <span>❄️ 残暑ゼロ！冬の北の大地リゾート</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-snug font-journal-serif">「北海道シルバーウィーク グランピング」 <br /> <span className="text-cyan-300">札幌・富良野・トマム！秋晴れの爽快リゾートヴィラ</span></h1>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-snug font-journal-serif">「北海道冬休み・年末年始 グランピング」 <br /> <span className="text-cyan-300">札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ</span></h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -170,7 +170,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
         </div>
 
           <p className="text-sm sm:text-base text-cyan-100/90 leading-relaxed max-w-3xl">
-            本州の厳しい残暑から抜け出し、湿気のない爽快な初秋を迎える北海道へ。見渡す限りの丘陵が広がる富良野、奇跡の雲海テラスが待つトマム、森に包まれた十勝フェーリエンドルフ。極上の道産牛と秋サケのちゃんちゃん焼きBBQで彩る至高の北国アウトドア旅を徹底解説します。
+            本州の厳しい残暑から抜け出し、湿気のない爽快な冬を迎える北海道へ。見渡す限りの丘陵が広がる富良野、奇跡の雲海テラスが待つトマム、森に包まれた十勝フェーリエンドルフ。極上の道産牛と秋サケのちゃんちゃん焼きBBQで彩る至高の北国アウトドア旅を徹底解説します。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-cyan-200">
@@ -180,14 +180,14 @@ export default function SilverWeekGlampingHokkaidoPage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"北海道シルバーウィーク グランピング：札幌・富良野・トマム！秋晴れの爽快リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/"} />
+        <ShareButtons title={"北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/"} />
       </div>
       </section>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
       <SpecialCouponBanner variant="prominent" />
 
-      {/* 北海道初秋グランピング 4大エクスペリエンス */}
+      {/* 北海道冬グランピング 4大エクスペリエンス */}
       <section className="bg-white border border-cyan-100 rounded-3xl p-6 sm:p-10 space-y-6 shadow-sm">
         <div className="border-l-4 border-cyan-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-cyan-600 uppercase tracking-widest">HOKKAIDO ESSENCE</span>
@@ -234,7 +234,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
               <tr className="border-b-2 border-cyan-200 bg-cyan-50/60">
                 <th className="py-3 px-4 font-black text-slate-900 w-1/4">比較ポイント</th>
                 <th className="py-3 px-4 font-black text-cyan-950 bg-cyan-100/80 w-3/8">
-                  北海道グランピング（初秋） 🌾
+                  北海道グランピング（冬） 🌾
                 </th>
                 <th className="py-3 px-4 font-bold text-slate-500 w-3/8">
                   本州近郊グランピング（9月下旬）
@@ -260,7 +260,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
       <section className="space-y-6" aria-labelledby="hokkaido-hotels-heading">
         <div className="border-l-4 border-cyan-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-cyan-600 uppercase tracking-widest">SELECTED STAYS</span>
-          <h2 id="hokkaido-hotels-heading" className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">シルバーウィークに訪れたい北海道の厳選グランピング＆プレミアムリゾート</h2>
+          <h2 id="hokkaido-hotels-heading" className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">冬休み・連休に訪れたい北海道の厳選グランピング＆プレミアムリゾート</h2>
           <p className="text-xs sm:text-sm text-slate-600">
             富良野の丘、トマムの雲海、十勝の森コテージ、札幌の温泉拠点ホテルをピックアップ。
           </p>
@@ -409,7 +409,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"北海道シルバーウィーク グランピング：札幌・富良野・トマム！秋晴れの爽快リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/"} />
+        <ShareButtons title={"北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/" },
-  title: "プライベートサウナ付きグランピング2026：秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂",
+  title: "プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂",
   description:
     "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
   keywords: ["天然水風呂", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "プライベートサウナ付きグランピング2026：秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂",
+    title: "プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂",
     description: "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "プライベートサウナ付きグランピング2026：秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂",
+    title: "プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂",
     description: "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
   }
 };
@@ -70,7 +70,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
     {
       icon: "💺",
       title: "秋の澄んだ空気と満天の星空に包まれるインフィニティ外気浴",
-      desc: "真夏のような蒸し暑さがなく、爽やかな秋風がそよぐシルバーウィークは外気浴の黄金期。リクライニングチェアで深呼吸し、極上のととのいへ。",
+      desc: "真夏のような蒸し暑さがなく、爽やかな秋風がそよぐ冬休み・年末年始は外気浴の黄金期。リクライニングチェアで深呼吸し、極上のととのいへ。",
     },
   ];
 
@@ -145,7 +145,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【プライベートサウナ付きグランピング2026】秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド",
+    "headline": "【プライベートサウナ付きグランピング2026】秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド",
     "description": "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/",
     "publisher": {
@@ -159,7 +159,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【プライベートサウナ付きグランピング2026】秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【プライベートサウナ付きグランピング2026】秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/" }
     ]
   };
 
@@ -181,11 +181,11 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
               PRIVATE SAUNA & GLAMPING 2026
             </span>
             <span className="text-[10px] md:text-xs font-bold text-rose-200 bg-rose-900/60 border border-rose-400/40 px-3 py-1 rounded-full">
-              シルバーウィーク秋のととのい特化
+              冬休み・年末年始秋のととのい特化
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「プライベートサウナ付きグランピング2026」秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「プライベートサウナ付きグランピング2026」秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -195,7 +195,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
         </div>
 
           <p className="text-xs md:text-sm text-rose-100/90 leading-relaxed font-medium">
-            涼しい秋風が吹き抜けるシルバーウィークは、1年の中で最も外気浴が気持ちいいサウナのベストシーズン。他人の目を気にせず好きなアロマでセルフロウリュを楽しめる本格バレルサウナ、富士山伏流水や地下水のかけ流し水風呂、満天の星空を見上げるインフィニティチェア。サウナー仲間や大切なパートナーと過ごす極上のアウトドアサウナステイを厳選しました。
+            涼しい秋風が吹き抜ける冬休み・年末年始は、1年の中で最も外気浴が気持ちいいサウナのベストシーズン。他人の目を気にせず好きなアロマでセルフロウリュを楽しめる本格バレルサウナ、富士山伏流水や地下水のかけ流し水風呂、満天の星空を見上げるインフィニティチェア。サウナー仲間や大切なパートナーと過ごす極上のアウトドアサウナステイを厳選しました。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-rose-200">
@@ -206,7 +206,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"プライベートサウナ付きグランピング2026：秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
+        <ShareButtons title={"プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -218,7 +218,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
           <span className="text-xs font-black text-rose-600 uppercase tracking-wider">Autumn Sauna Retreat</span>
           <h2 className="text-xl sm:text-2xl font-black text-rose-950 font-journal-serif">なぜ秋の連休に「サウナ付きグランピング」が選ばれるのか</h2>
           <p className="text-xs sm:text-sm text-rose-900/80">
-            真夏の猛暑が去り、朝晩の涼しさが心地よいシルバーウィーク。サウナ施設とは一線を画す、大自然プライベート空間ならではの体験価値があります。
+            真夏の猛暑が去り、朝晩の涼しさが心地よい冬休み・年末年始。サウナ施設とは一線を画す、大自然プライベート空間ならではの体験価値があります。
           </p>
         </div>
 
@@ -237,7 +237,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
       <section className="space-y-8" aria-labelledby="hotels-heading">
         <div className="border-l-4 border-rose-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-rose-600 uppercase tracking-widest">Recommended Luxury Stays</span>
-          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-stone-900 font-journal-serif">シルバーウィークに泊まりたい極上プライベートサウナグランピング</h2>
+          <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-stone-900 font-journal-serif">冬休み・連休に泊まりたい極上プライベートサウナグランピング</h2>
           <p className="text-xs sm:text-sm text-stone-600">
             客室内サウナ・本格バレルサウナ・源泉温泉・絶景水風呂を備えた全国の人気宿をピックアップ。
           </p>
@@ -414,7 +414,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"プライベートサウナ付きグランピング2026：秋のシルバーウィークにととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
+        <ShareButtons title={"プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

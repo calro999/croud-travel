@@ -8,19 +8,19 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/" },
-  title: "プライベートプール＆温水ジャグジー付きグランピング：シルバーウィークに楽しむ極上リゾートヴィラ",
+  title: "プライベートプール＆温水ジャグジー付きグランピング：冬休み・連休に楽しむ極上リゾートヴィラ",
   description:
-    "まだまだ暖かい9月シルバーウィークにプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
+    "まだまだ暖かい9月冬休み・連休にプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
   keywords: ["プライベートプール", "温水ジャグジー付きグランピング", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "プライベートプール＆温水ジャグジー付きグランピング：シルバーウィークに楽しむ極上リゾートヴィラ",
-    description: "まだまだ暖かい9月シルバーウィークにプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
+    title: "プライベートプール＆温水ジャグジー付きグランピング：冬休み・連休に楽しむ極上リゾートヴィラ",
+    description: "まだまだ暖かい9月冬休み・連休にプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "プライベートプール＆温水ジャグジー付きグランピング：シルバーウィークに楽しむ極上リゾートヴィラ",
-    description: "まだまだ暖かい9月シルバーウィークにプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
+    title: "プライベートプール＆温水ジャグジー付きグランピング：冬休み・連休に楽しむ極上リゾートヴィラ",
+    description: "まだまだ暖かい9月冬休み・連休にプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
   }
 };
 
@@ -60,7 +60,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
     {
       num: "01",
       badge: "温水プール＆デイベッド",
-      title: "初秋の澄んだ空の下、いつでも適温で遊泳できる専用プール",
+      title: "冬の澄んだ空の下、いつでも適温で遊泳できる専用プール",
       desc: "水温が自動調節されるヒートポンプ式温水プールなら、朝夕の涼風が心地よい9月下旬でも冷えを感じずにスイミング。プールサイドのデイベッドで読書やシャンパンを楽しめます。",
     },
     {
@@ -110,9 +110,9 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
   // よくある質問
   const faqs = [
     {
-      question: "9月下旬のシルバーウィークでもプールは寒くなく入れますか？",
+      question: "9月下旬の冬休み・連休でもプールは寒くなく入れますか？",
       answer:
-        "温水循環機能（ヒートポンプ加温）を備えたヴィラであれば、外気温が下がる初秋でも28〜32度前後の快適な水温が保たれています。また、屋外ジャグジー併設施設であれば40度前後の温かいジェットバスに浸かりながら外気浴を楽しめるため、9月のシルバーウィークシーズンはむしろ真夏の熱帯夜よりも心地よく過ごせるベストシーズンです。",
+        "温水循環機能（ヒートポンプ加温）を備えたヴィラであれば、外気温が下がる冬でも28〜32度前後の快適な水温が保たれています。また、屋外ジャグジー併設施設であれば40度前後の温かいジェットバスに浸かりながら外気浴を楽しめるため、9月の冬休み・年末年始シーズンはむしろ真夏の熱帯夜よりも心地よく過ごせるベストシーズンです。",
     },
     {
       question: "浮き輪やビーチタオルの貸し出し・アメニティはありますか？",
@@ -149,8 +149,8 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【プライベートプール＆温水ジャグジー付きグランピング】シルバーウィークに楽しむ極上リゾートヴィラ ｜ 日本全国・旅宿クラウド",
-    "description": "まだまだ暖かい9月シルバーウィークにプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
+    "headline": "【プライベートプール＆温水ジャグジー付きグランピング】冬休み・連休に楽しむ極上リゾートヴィラ ｜ 日本全国・旅宿クラウド",
+    "description": "まだまだ暖かい9月冬休み・連休にプライベートプールを独占！客室専用温水プール、ジェットバスジャグジー、プールサイドでのBBQとシャンパンを楽しむラグジュアリーステイ特集。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/",
     "publisher": {
       "@type": "Organization",
@@ -163,7 +163,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【プライベートプール＆温水ジャグジー付きグランピング】シルバーウィークに楽しむ極上リゾートヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【プライベートプール＆温水ジャグジー付きグランピング】冬休み・連休に楽しむ極上リゾートヴィラ ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/" }
     ]
   };
 
@@ -189,7 +189,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「プライベートプール＆温水ジャグジー付きグランピング」シルバーウィークに楽しむ極上リゾートヴィラ</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「プライベートプール＆温水ジャグジー付きグランピング」冬休み・連休に楽しむ極上リゾートヴィラ</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -199,7 +199,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
         </div>
 
           <p className="text-xs md:text-sm text-cyan-100/90 leading-relaxed font-medium">
-            夏の暑さが和らぎ、澄み切った秋空が広がる9月シルバーウィーク。自分たちだけのテラスに広がるプライベートプールと温水ジャグジーで、人混みとは無縁の贅沢なウォーターリトリートを満喫しませんか。水面に映る夕日、プールサイドでの本格グリル、満天の星を見上げるナイトジャグジーまで、大人の休日を彩る極上ヴィラを厳選しました。
+            夏の暑さが和らぎ、澄み切った秋空が広がる9月冬休み・年末年始。自分たちだけのテラスに広がるプライベートプールと温水ジャグジーで、人混みとは無縁の贅沢なウォーターリトリートを満喫しませんか。水面に映る夕日、プールサイドでの本格グリル、満天の星を見上げるナイトジャグジーまで、大人の休日を彩る極上ヴィラを厳選しました。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-cyan-300">
@@ -210,7 +210,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"プライベートプール＆温水ジャグジー付きグランピング：シルバーウィークに楽しむ極上リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/"} />
+        <ShareButtons title={"プライベートプール＆温水ジャグジー付きグランピング：冬休み・連休に楽しむ極上リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -222,7 +222,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
           <span className="text-xs font-bold text-cyan-600 uppercase tracking-widest">RESORT HIGHLIGHTS</span>
           <h2 className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">水辺を独占する贅沢！専用プール＆ジャグジー滞在が選ばれる理由</h2>
           <p className="text-xs sm:text-sm text-slate-600">
-            初秋のシルバーウィークだからこそ味わえる、温水スイミングと心地よい外気浴のコンビネーション。
+            冬の冬休み・年末年始だからこそ味わえる、温水スイミングと心地よい外気浴のコンビネーション。
           </p>
         </div>
 
@@ -436,7 +436,7 @@ export default function SilverWeekGlampingPrivatePoolJacuzziPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"プライベートプール＆温水ジャグジー付きグランピング：シルバーウィークに楽しむ極上リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/"} />
+        <ShareButtons title={"プライベートプール＆温水ジャグジー付きグランピング：冬休み・連休に楽しむ極上リゾートヴィラ"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-pool-jacuzzi-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

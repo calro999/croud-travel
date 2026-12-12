@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-chugoku-shikoku-setouchi-guide/" },
-  title: "瀬戸内・中四国シルバーウィーク グランピング：しまなみ海道の多島美＆オリーブ牛BBQ",
+  title: "瀬戸内・中四国冬休み・年末年始 グランピング：しまなみ海道の多島美＆オリーブ牛BBQ",
   description:
     "穏やかな海と島々を望むシーサイドグランピング！しまなみ海道サイクリングの拠点、小豆島や香川のオリーブ牛＆瀬戸内真鯛グリル、夕暮れのマジックアワーをテラスで過ごす絶景ステイ。",
-  keywords: ["瀬戸内", "中四国シルバーウィーク", "グランピング", "しまなみ海道の多島美", "オリーブ牛BBQ", "温泉宿", "宿泊予約"],
+  keywords: ["瀬戸内", "中四国冬休み・年末年始", "グランピング", "しまなみ海道の多島美", "オリーブ牛BBQ", "温泉宿", "宿泊予約"],
   openGraph: {
-    title: "瀬戸内・中四国シルバーウィーク グランピング：しまなみ海道の多島美＆オリーブ牛BBQ",
+    title: "瀬戸内・中四国冬休み・年末年始 グランピング：しまなみ海道の多島美＆オリーブ牛BBQ",
     description: "穏やかな海と島々を望むシーサイドグランピング！しまなみ海道サイクリングの拠点、小豆島や香川のオリーブ牛＆瀬戸内真鯛グリル、夕暮れのマジックアワーをテラスで過ごす絶景ステイ。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "瀬戸内・中四国シルバーウィーク グランピング：しまなみ海道の多島美＆オリーブ牛BBQ",
+    title: "瀬戸内・中四国冬休み・年末年始 グランピング：しまなみ海道の多島美＆オリーブ牛BBQ",
     description: "穏やかな海と島々を望むシーサイドグランピング！しまなみ海道サイクリングの拠点、小豆島や香川のオリーブ牛＆瀬戸内真鯛グリル、夕暮れのマジックアワーをテラスで過ごす絶景ステイ。",
   }
 };
@@ -145,7 +145,7 @@ export default function SilverWeekGlampingSetouchiPage() {
     <div className="min-h-screen bg-amber-950/5 text-slate-800 space-y-12 pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【瀬戸内・中四国シルバーウィーク グランピング】しまなみ海道の多島美＆オリーブ牛BBQ ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/silver-week-glamping-chugoku-shikoku-setouchi-guide/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【瀬戸内・中四国冬休み・年末年始 グランピング】しまなみ海道の多島美＆オリーブ牛BBQ ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/silver-week-glamping-chugoku-shikoku-setouchi-guide/"}]}) }}
       />
       <script
         type="application/ld+json"
@@ -160,7 +160,7 @@ export default function SilverWeekGlampingSetouchiPage() {
             <span>🌅 穏やかな内海と多島美リゾート</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-snug font-journal-serif">「瀬戸内・中四国シルバーウィーク グランピング」 <br /> <span className="text-amber-300">しまなみ海道の多島美＆オリーブ牛BBQ</span></h1>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-snug font-journal-serif">「瀬戸内・中四国冬休み・年末年始 グランピング」 <br /> <span className="text-amber-300">しまなみ海道の多島美＆オリーブ牛BBQ</span></h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -180,7 +180,7 @@ export default function SilverWeekGlampingSetouchiPage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"瀬戸内・中四国シルバーウィーク グランピング：しまなみ海道の多島美＆オリーブ牛BBQ"} url={"https://croud-travel.pages.dev/silver-week-glamping-chugoku-shikoku-setouchi-guide/"} />
+        <ShareButtons title={"瀬戸内・中四国冬休み・年末年始 グランピング：しまなみ海道の多島美＆オリーブ牛BBQ"} url={"https://croud-travel.pages.dev/silver-week-glamping-chugoku-shikoku-setouchi-guide/"} />
       </div>
       </section>
 
@@ -260,7 +260,7 @@ export default function SilverWeekGlampingSetouchiPage() {
       <section className="space-y-6" aria-labelledby="setouchi-hotels-heading">
         <div className="border-l-4 border-amber-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-amber-600 uppercase tracking-widest">SETOUCHI LUXURY RESORTS</span>
-          <h2 id="setouchi-hotels-heading" className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">シルバーウィークに泊まりたい瀬戸内・中四国の厳選オーシャンビューヴィラ</h2>
+          <h2 id="setouchi-hotels-heading" className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">冬休み・連休に泊まりたい瀬戸内・中四国の厳選オーシャンビューヴィラ</h2>
           <p className="text-xs sm:text-sm text-slate-600">
             しまなみ海道の島リゾート、香川の天然温泉グランピング、隠れ家離島のプライベートヴィラを厳選。
           </p>
@@ -409,7 +409,7 @@ export default function SilverWeekGlampingSetouchiPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"瀬戸内・中四国シルバーウィーク グランピング：しまなみ海道の多島美＆オリーブ牛BBQ"} url={"https://croud-travel.pages.dev/silver-week-glamping-chugoku-shikoku-setouchi-guide/"} />
+        <ShareButtons title={"瀬戸内・中四国冬休み・年末年始 グランピング：しまなみ海道の多島美＆オリーブ牛BBQ"} url={"https://croud-travel.pages.dev/silver-week-glamping-chugoku-shikoku-setouchi-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

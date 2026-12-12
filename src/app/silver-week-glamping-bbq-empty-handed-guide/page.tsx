@@ -252,7 +252,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
       <section className="bg-amber-50/40 border border-amber-200 rounded-3xl p-6 sm:p-10 space-y-6">
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <span className="text-xs font-black text-amber-700 uppercase tracking-wider">Autumn Feast Menu</span>
-          <h2 className="text-xl sm:text-2xl font-black text-stone-900 font-journal-serif">シルバーウィーク限定！秋の厳選ごちそうBBQメニュー</h2>
+          <h2 className="text-xl sm:text-2xl font-black text-stone-900 font-journal-serif">冬休み・年末年始限定！秋の厳選ごちそうBBQメニュー</h2>
           <p className="text-xs sm:text-sm text-stone-600">
             食材の質に妥協しない、高級レストラン水準のこだわりアウトドアダイニング。
           </p>
@@ -277,7 +277,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
           <span className="text-xs font-bold text-amber-600 uppercase tracking-widest">Selected Gourmet Glamping</span>
           <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-stone-900 font-journal-serif">料理評価が高評価！手ぶらBBQが楽しめるおすすめグランピング宿</h2>
           <p className="text-xs sm:text-sm text-stone-600">
-            熟成肉ステーキ・天然温泉・全天候型ダイニングを完備したシルバーウィークおすすめ施設。
+            熟成肉ステーキ・天然温泉・全天候型ダイニングを完備した冬休み・年末年始おすすめ施設。
           </p>
         </div>
 

@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-rainy-weather-indoor-guide/" },
   title: "雨でも安心！全天候型グランピング：屋根付きBBQデッキ＆冷暖房完備ドームテントで台風・雨天も快適",
   description:
-    "せっかくのシルバーウィークが雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
+    "せっかくの冬休み・年末年始が雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
   keywords: ["屋根付きBBQデッキ", "冷暖房完備ドームテントで台風", "雨天も快適", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
     title: "雨でも安心！全天候型グランピング：屋根付きBBQデッキ＆冷暖房完備ドームテントで台風・雨天も快適",
-    description: "せっかくのシルバーウィークが雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
+    description: "せっかくの冬休み・年末年始が雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "雨でも安心！全天候型グランピング：屋根付きBBQデッキ＆冷暖房完備ドームテントで台風・雨天も快適",
-    description: "せっかくのシルバーウィークが雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
+    description: "せっかくの冬休み・年末年始が雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
   }
 };
 
@@ -141,7 +141,7 @@ export default function SilverWeekGlampingRainyWeatherIndoorPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【雨でも安心！全天候型グランピング】屋根付きBBQデッキ＆冷暖房完備ドームテントで台風・雨天も快適 ｜ 日本全国・旅宿クラウド",
-    "description": "せっかくのシルバーウィークが雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
+    "description": "せっかくの冬休み・年末年始が雨予報でも大丈夫！開閉式ルーフや屋根付きウッドデッキ、室内ボードゲームラウンジ、温泉大浴場が直結した全天候型グランピング施設。雨天キャンセル規定の比較も。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-rainy-weather-indoor-guide/",
     "publisher": {
       "@type": "Organization",
@@ -236,7 +236,7 @@ export default function SilverWeekGlampingRainyWeatherIndoorPage() {
           <span className="text-xs font-bold text-slate-400 uppercase tracking-widest">Risk Management</span>
           <h2 className="text-xl sm:text-2xl font-black text-white font-journal-serif">悪天候時のキャンセル規定＆判断基準のリアル</h2>
           <p className="text-xs sm:text-sm text-slate-300">
-            シルバーウィーク直前に台風が発生した際、慌てないための心得と手順。
+            冬休み・年末年始直前に台風が発生した際、慌てないための心得と手順。
           </p>
         </div>
 
