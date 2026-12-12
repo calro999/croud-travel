@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-kids-play-activity-guide/" },
   title: "子連れグランピング巨大遊具＆体験付き：アスレチック・動物ふれあい・収穫体験で子供が大はしゃぎ！",
   description:
-    "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、秋のサツマイモ・栗拾い体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
+    "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、冬のアウトドア体験体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
   keywords: ["子連れグランピング巨大遊具", "体験付き", "アスレチック", "動物ふれあい", "収穫体験で子供が大はしゃぎ！", "温泉宿", "宿泊予約"],
   openGraph: {
     title: "子連れグランピング巨大遊具＆体験付き：アスレチック・動物ふれあい・収穫体験で子供が大はしゃぎ！",
-    description: "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、秋のサツマイモ・栗拾い体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
+    description: "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、冬のアウトドア体験体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "子連れグランピング巨大遊具＆体験付き：アスレチック・動物ふれあい・収穫体験で子供が大はしゃぎ！",
-    description: "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、秋のサツマイモ・栗拾い体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
+    description: "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、冬のアウトドア体験体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
   }
 };
 
@@ -76,9 +76,9 @@ export default function SilverWeekGlampingKidsPlayActivityPage() {
       icon: "🍕",
     },
     {
-      badge: "秋の収穫体験",
+      badge: "冬の収穫体験",
       title: "ホクホク焼き芋＆栗拾い・どんぐり工作",
-      desc: "9月下旬の冬休み・年末年始は秋の恵みが実るベストシーズン。専用農園で泥んこになってサツマイモ掘りを楽しみ、夜の焚き火ピットでそのまま甘〜い焼き芋にして頬張る感動体験が待っています。",
+      desc: "9月下旬の冬休み・年末年始は冬の恵みが実るベストシーズン。専用農園で泥んこになってサツマイモ掘りを楽しみ、夜の焚き火ピットでそのまま甘〜い焼き芋にして頬張る感動体験が待っています。",
       icon: "🍠",
     },
   ];
@@ -91,7 +91,7 @@ export default function SilverWeekGlampingKidsPlayActivityPage() {
     },
     {
       point: "全室エアコン・加湿空気清浄機完備",
-      detail: "昼は動いて汗ばみ、夜は冷え込む秋の山間部でも、温度調整ボタン一つで子供の寝冷えや風邪をブロック。",
+      detail: "昼は動いて汗ばみ、夜は冷え込む冬の山間部でも、温度調整ボタン一つで子供の寝冷えや風邪をブロック。",
     },
     {
       point: "キッズアメニティ・ベビーベッド貸出",
@@ -146,7 +146,7 @@ export default function SilverWeekGlampingKidsPlayActivityPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【子連れグランピング巨大遊具＆体験付き】アスレチック・動物ふれあい・収穫体験で子供が大はしゃぎ！ ｜ 日本全国・旅宿クラウド",
-    "description": "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、秋のサツマイモ・栗拾い体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
+    "description": "子供が1日中遊び尽くせる体験型グランピング特集！ツリーハウスアスレチック、ヤギやウサギとのふれあい牧場、冬のアウトドア体験体験、ピザ窯焼き体験ができるファミリー向け施設徹底比較。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-kids-play-activity-guide/",
     "publisher": {
       "@type": "Organization",
@@ -218,7 +218,7 @@ export default function SilverWeekGlampingKidsPlayActivityPage() {
           <span className="text-xs font-bold text-amber-600 uppercase tracking-widest">FAMILY ADVENTURE</span>
           <h2 className="text-xl sm:text-2xl font-black text-stone-900 font-journal-serif">子供の五感を刺激する！人気グランピングの4大アクティビティ</h2>
           <p className="text-xs sm:text-sm text-stone-600">
-            ゲームやスマホを置いて、秋の青空の下で夢中になれるとっておきの体験をご紹介。
+            ゲームやスマホを置いて、冬の青空の下で夢中になれるとっておきの体験をご紹介。
           </p>
         </div>
 

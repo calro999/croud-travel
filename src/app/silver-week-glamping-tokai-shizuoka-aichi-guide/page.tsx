@@ -61,7 +61,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
       a: "名古屋方面からは伊勢湾岸道・新東名高速経由で伊豆縦貫道を利用し約3時間〜3時間半、静岡市街からは東名・新東名経由で約1時間半〜2時間です。冬休み・年末年始期間中は東名高速（大和トンネル付近や御殿場〜沼津間）および伊豆縦貫道の三島・函南交差点付近で混雑が発生しやすいため、早朝6時台の出発、もしくは熱海峠・伊豆スカイラインへの迂回ルートを選択すると移動時間を大幅に短縮できます。",
     },
     {
-      q: "秋の伊豆・東海グランピングならではの味覚と食材調達スポットは？",
+      q: "冬の伊豆・東海グランピングならではの味覚と食材調達スポットは？",
       a: "駿河湾・相模湾の新鮮な海の幸（金目鯛、サザエ、伊勢海老、アワビ）の網焼きグリルや、伊豆の朝採れ原木椎茸が格別の美味しさです。現地の道の駅（道の駅 伊東マリンタウン、道の駅 くるら戸田など）や伊東市内のスーパー（ナガヤ、アピタなど）に立ち寄ると、鮮魚コーナーで獲れたての地魚やみかん狩り農園直送の旬柑橘をリーズナブルに入手できます。",
     },
     {
@@ -452,7 +452,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
             </a>
             <a href="/furusato-tax-kiso-valley-magome-tsumago-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>
-              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">木曽路・馬籠宿と妻籠宿の石畳紅葉！木曽福島温泉の清流露天・信州新そば＆木曽牛を味わう秋の中仙道旅</span>
+              <span className="text-xs font-bold text-stone-800 group-hover:text-amber-800 leading-relaxed">木曽路・馬籠宿と妻籠宿の石畳紅葉！木曽福島温泉の清流露天・信州新そば＆木曽牛を味わう冬の中仙道旅</span>
             </a>
             <a href="/traditional-fukushima-aizu-urushi-craft-stay/" className="block p-4 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200 transition group">
               <span className="text-[10px] font-bold text-amber-700 block mb-1">関連特集ガイド</span>

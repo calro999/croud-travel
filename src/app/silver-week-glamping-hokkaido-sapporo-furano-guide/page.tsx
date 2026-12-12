@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-hokkaido-sapporo-furano-guide/" },
   title: "北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ",
   description:
-    "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
+    "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と冬の北海道グルメのちゃんちゃん焼きBBQ完全ガイド。",
   keywords: ["北海道冬休み・年末年始", "グランピング", "札幌", "富良野", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
     title: "北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ",
-    description: "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
+    description: "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と冬の北海道グルメのちゃんちゃん焼きBBQ完全ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "北海道冬休み・年末年始 グランピング：札幌・富良野・トマム！冬晴れの爽快リゾートヴィラ",
-    description: "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と秋サケのちゃんちゃん焼きBBQ完全ガイド。",
+    description: "湿気ゼロの圧倒的爽やかさ！冬を迎える北海道の大自然グランピング。富良野の広大な丘陵パノラマ、トマムの雲海テラス連動ステイ、道産ブランド牛と冬の北海道グルメのちゃんちゃん焼きBBQ完全ガイド。",
   }
 };
 
@@ -67,13 +67,13 @@ export default function SilverWeekGlampingHokkaidoPage() {
       badge: "ダイナミックな大自然",
       tag: "LANDSCAPE 02",
       title: "富良野の丘陵パノラマと、早朝トマムの幻想的な雲海テラス",
-      desc: "十勝岳連峰を望む広大なファームビューや、占冠村のトマムで発生率が高まる秋のダイナミックな雲海。人工的な遮蔽物が一切ない圧倒的スケールの北海道の大自然に囲まれ、朝のモーニングコーヒーを片手に息をのむ絶景パノラマを堪能できます。",
+      desc: "十勝岳連峰を望む広大なファームビューや、占冠村のトマムで発生率が高まる冬のダイナミックな雲海。人工的な遮蔽物が一切ない圧倒的スケールの北海道の大自然に囲まれ、朝のモーニングコーヒーを片手に息をのむ絶景パノラマを堪能できます。",
     },
     {
       badge: "収穫祭・冬の味覚BBQ",
       tag: "GASTRONOMY 03",
       title: "十勝若牛・道産ラム・秋鮭の豪快ちゃんちゃん焼きグリル",
-      desc: "実りの秋を迎えた北海道はまさに食の宝庫。ブランド和牛のサーロインや柔らかい生ラム肉のジンギスカングリルに加え、獲れたての秋サケを丸ごと味噌とバターで蒸し焼きにする郷土料理「ちゃんちゃん焼き」、甘みたっぷりのインカのめざめなど、北の大地ならではの収穫祭BBQが揃います。",
+      desc: "実りの秋を迎えた北海道はまさに食の宝庫。ブランド和牛のサーロインや柔らかい生ラム肉のジンギスカングリルに加え、獲れたての冬の北海道グルメを丸ごと味噌とバターで蒸し焼きにする郷土料理「ちゃんちゃん焼き」、甘みたっぷりのインカのめざめなど、北の大地ならではの収穫祭BBQが揃います。",
     },
     {
       badge: "天然温泉＆北欧サウナ",
@@ -170,7 +170,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
         </div>
 
           <p className="text-sm sm:text-base text-cyan-100/90 leading-relaxed max-w-3xl">
-            本州の厳しい残暑から抜け出し、湿気のない爽快な冬を迎える北海道へ。見渡す限りの丘陵が広がる富良野、奇跡の雲海テラスが待つトマム、森に包まれた十勝フェーリエンドルフ。極上の道産牛と秋サケのちゃんちゃん焼きBBQで彩る至高の北国アウトドア旅を徹底解説します。
+            本州の厳しい残暑から抜け出し、湿気のない爽快な冬を迎える北海道へ。見渡す限りの丘陵が広がる富良野、奇跡の雲海テラスが待つトマム、森に包まれた十勝フェーリエンドルフ。極上の道産牛と冬の北海道グルメのちゃんちゃん焼きBBQで彩る至高の北国アウトドア旅を徹底解説します。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-cyan-200">
@@ -191,7 +191,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
       <section className="bg-white border border-cyan-100 rounded-3xl p-6 sm:p-10 space-y-6 shadow-sm">
         <div className="border-l-4 border-cyan-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-cyan-600 uppercase tracking-widest">HOKKAIDO ESSENCE</span>
-          <h2 className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">秋の北海道グランピングが圧倒的に支持される4つの理由</h2>
+          <h2 className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">冬の北海道グランピングが圧倒的に支持される4つの理由</h2>
           <p className="text-xs sm:text-sm text-slate-600">
             本州では味わえない澄み切った大気、実りの味覚、雄大なパノラマスケールがここにあります。
           </p>
@@ -224,7 +224,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
           <span className="text-xs font-bold text-cyan-700 uppercase tracking-widest">REGIONAL COMPARISON</span>
           <h2 className="text-xl sm:text-2xl font-black text-slate-900 font-journal-serif">北海道（富良野・トマム・十勝） vs 本州グランピング 徹底比較</h2>
           <p className="text-xs sm:text-sm text-slate-600">
-            なぜ秋の大型連休に飛行機に乗って北海道のアウトドアへ向かう価値があるのか。
+            なぜ冬の大型連休に飛行機に乗って北海道のアウトドアへ向かう価値があるのか。
           </p>
         </div>
 
@@ -313,7 +313,7 @@ export default function SilverWeekGlampingHokkaidoPage() {
                   <h3 className="font-black text-slate-900 text-base leading-snug group-hover:text-cyan-700 transition font-journal-serif">{hotel.hotelName}</h3>
 
                   <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                    {hotel.hotelSpecial || "北海道の雄大な大地で過ごす爽快なアウトドアステイ。澄み切った秋の風と道産食材の滋味をお楽しみください。"}
+                    {hotel.hotelSpecial || "北海道の雄大な大地で過ごす爽快なアウトドアステイ。澄み切った冬の風と道産食材の滋味をお楽しみください。"}
                   </p>
 
                   {hotel.access && (

@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/" },
   title: "愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
   description:
-    "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
+    "ワンちゃんと一緒に冬の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。暖かくなる9月がベストシーズンの理由。",
   keywords: ["愛犬と泊まる冬休み・年末年始", "グランピング", "プライベートドッグラン付き", "ノーリードOKの極上ヴィラ", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
     title: "愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
-    description: "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
+    description: "ワンちゃんと一緒に冬の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。暖かくなる9月がベストシーズンの理由。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "愛犬と泊まる冬休み・年末年始 グランピング：プライベートドッグラン付き＆ノーリードOKの極上ヴィラ",
-    description: "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
+    description: "ワンちゃんと一緒に冬の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。暖かくなる9月がベストシーズンの理由。",
   }
 };
 
@@ -79,7 +79,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【愛犬と泊まる冬休み・年末年始 グランピング】プライベートドッグラン付き＆ノーリードOKの極上ヴィラ ｜ 日本全国・旅宿クラウド",
-    "description": "ワンちゃんと一緒に秋の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。涼しくなる9月がベストシーズンの理由。",
+    "description": "ワンちゃんと一緒に冬の連休を満喫！客室直結のプライベート芝生ドッグラン、足洗い場・ペット用アメニティ完備、大型犬OK・多頭飼い対応のグランピング施設特集。暖かくなる9月がベストシーズンの理由。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-with-dogs-pets-guide/",
     "publisher": {
       "@type": "Organization",
@@ -117,7 +117,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
         }}
       />
 
-      {/* ヒーローセクション（Amberテーマ：秋の温かみ、豊かな大地、愛犬とのぬくもり） */}
+      {/* ヒーローセクション（Amberテーマ：冬の温かみ、豊かな大地、愛犬とのぬくもり） */}
       <header className="relative bg-gradient-to-br from-amber-950 via-stone-900 to-amber-900 text-white overflow-hidden pt-16 pb-20 px-4 sm:px-6 lg:px-8 border-b border-amber-800/40">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(245,158,11,0.22),transparent_55%)] pointer-events-none" />
         <div className="max-w-5xl mx-auto relative z-10">
@@ -321,7 +321,7 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
         <section className="bg-gradient-to-br from-stone-900 to-amber-950 text-white rounded-3xl p-6 sm:p-10 border border-amber-800/40 space-y-6">
           <div>
             <span className="text-amber-400 font-black text-xs uppercase tracking-wider">Dog Trip Packing Checklist</span>
-            <h3 className="text-xl sm:text-2xl font-black text-white mt-1">愛犬と行くグランピング【秋の必需品リスト】</h3>
+            <h3 className="text-xl sm:text-2xl font-black text-white mt-1">愛犬と行くグランピング【冬の必需品リスト】</h3>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm text-slate-300">
