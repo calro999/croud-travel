@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/" },
   title: "冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
   description:
-    "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+    "冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と冬風を楽しむラグジュアリーステイ予約ガイド。",
   keywords: ["冬休み・年末年始2026", "富士山", "関東グランピング", "客室天然温泉", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
     title: "冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
-    description: "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+    description: "冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と冬風を楽しむラグジュアリーステイ予約ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "冬休み・年末年始2026 富士山・関東グランピング：客室天然温泉＆富士絶景ドームテントおすすめ厳選",
-    description: "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+    description: "冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と冬風を楽しむラグジュアリーステイ予約ガイド。",
   }
 };
 
@@ -79,7 +79,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【冬休み・年末年始2026 富士山・関東グランピング】客室天然温泉＆富士絶景ドームテントおすすめ厳選 ｜ 日本全国・旅宿クラウド",
-    "description": "9月冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と秋風を楽しむラグジュアリーステイ予約ガイド。",
+    "description": "冬休み・連休に行きたい関東・富士五湖周辺の最高峰グランピング特集！部屋から富士山を望む大型ドームテント、客室専用の天然温泉露天風呂、焚き火と冬風を楽しむラグジュアリーステイ予約ガイド。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-kanto-fuji-guide/",
     "publisher": {
       "@type": "Organization",
@@ -125,7 +125,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             2026年秋の連休特選・ラグジュアリーアウトドア
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「冬休み・年末年始2026 富士山・関東グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-amber-200"> 客室天然温泉＆富士絶景ドームテント </span> <br /> 秋風と焚き火に癒やされる極上リゾート厳選</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「冬休み・年末年始2026 富士山・関東グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-amber-200"> 客室天然温泉＆富士絶景ドームテント </span> <br /> 冬風と焚き火に癒やされる極上リゾート厳選</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -148,7 +148,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
             <div className="bg-white/10 border border-white/10 rounded-2xl p-3.5 backdrop-blur-sm">
               <div className="text-emerald-300 text-xs font-semibold">富士山眺望率</div>
               <div className="text-xl sm:text-2xl font-black text-white mt-1">冬晴れ快晴</div>
-              <div className="text-[11px] text-slate-300 mt-0.5">秋風で大気が澄むベスト期</div>
+              <div className="text-[11px] text-slate-300 mt-0.5">冬風で大気が澄むベスト期</div>
             </div>
             <div className="bg-white/10 border border-white/10 rounded-2xl p-3.5 backdrop-blur-sm">
               <div className="text-emerald-300 text-xs font-semibold">専用設備</div>
@@ -210,7 +210,7 @@ export default function SilverWeekGlampingKantoFujiPage() {
               </div>
               <h3 className="font-bold text-slate-900 text-base mb-2">冬晴れの高気圧で富士山の輪郭が鮮明</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                真夏は水蒸気と入道雲に遮られやすい富士山ですが、秋風が吹き始める9月下旬は空気が一気に澄み渡ります。朝焼けに染まる紅富士や夕暮れのシルエット富士を、客室ドームテントのパノラマ窓から心ゆくまで堪能できます。
+                真夏は水蒸気と入道雲に遮られやすい富士山ですが、冬風が吹き始める9月下旬は空気が一気に澄み渡ります。朝焼けに染まる紅富士や夕暮れのシルエット富士を、客室ドームテントのパノラマ窓から心ゆくまで堪能できます。
               </p>
             </div>
 

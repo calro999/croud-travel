@@ -65,7 +65,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
     {
       badge: "ワイナリー直結",
       title: "ブドウ畑を望むテラスで勝沼・信州ワインの飲み比べ",
-      desc: "日本屈指のワイン産地・勝沼や千曲川ワインバレーに近接。甲州種の爽快な白ワインや樽熟成のマスカット・ベーリーAを、秋風吹き抜けるウッドデッキで嗜む大人の休日。",
+      desc: "日本屈指のワイン産地・勝沼や千曲川ワインバレーに近接。甲州種の爽快な白ワインや樽熟成のマスカット・ベーリーAを、冬風吹き抜けるウッドデッキで嗜む大人の休日。",
     },
     {
       badge: "本格ペアリング",
@@ -185,7 +185,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
               WINE & BREWERY GLAMPING 2026
             </span>
             <span className="text-[10px] md:text-xs font-bold text-amber-200 bg-amber-950/80 border border-amber-500/40 px-3 py-1 rounded-full">
-              美酒とペアリングBBQを嗜む大人の秋旅
+              美酒とペアリングBBQを嗜む大人の冬旅
             </span>
           </div>
 

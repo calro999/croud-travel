@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-stargazing-astronomy-guide/" },
   title: "星空が綺麗すぎるグランピング2026：天の川が見える標高1,000mの高原！天体望遠鏡＆焚き火シネマ",
   description:
-    "9月の澄んだ秋空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
+    "9月の澄んだ冬空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
   keywords: ["焚き火シネマ", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
     title: "星空が綺麗すぎるグランピング2026：天の川が見える標高1,000mの高原！天体望遠鏡＆焚き火シネマ",
-    description: "9月の澄んだ秋空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
+    description: "9月の澄んだ冬空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "星空が綺麗すぎるグランピング2026：天の川が見える標高1,000mの高原！天体望遠鏡＆焚き火シネマ",
-    description: "9月の澄んだ秋空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
+    description: "9月の澄んだ冬空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
   }
 };
 
@@ -140,7 +140,7 @@ export default function SilverWeekGlampingStargazingAstronomyPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【星空が綺麗すぎるグランピング2026】天の川が見える標高1,000mの高原！天体望遠鏡＆焚き火シネマ ｜ 日本全国・旅宿クラウド",
-    "description": "9月の澄んだ秋空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
+    "description": "9月の澄んだ冬空に広がる満天の星！日本一の星空・長野阿智村周辺や八ヶ岳・那須高原の天体観測グランピング特集。客室専用の天体望遠鏡、星空の下の焚き火カフェ、プラネタリウムのようなドームテント。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-stargazing-astronomy-guide/",
     "publisher": {
       "@type": "Organization",
@@ -293,7 +293,7 @@ export default function SilverWeekGlampingStargazingAstronomyPage() {
                   <h3 className="font-black text-slate-900 text-lg leading-snug group-hover:text-indigo-700 transition font-journal-serif">{hotel.hotelName}</h3>
 
                   <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                    {hotel.hotelSpecial || "澄み切った秋空に広がる無数の星々を鑑賞。天体観測と大自然の静寂に癒やされるグランピングリゾート。"}
+                    {hotel.hotelSpecial || "澄み切った冬空に広がる無数の星々を鑑賞。天体観測と大自然の静寂に癒やされるグランピングリゾート。"}
                   </p>
 
                   {hotel.access && (
@@ -380,7 +380,7 @@ export default function SilverWeekGlampingStargazingAstronomyPage() {
             className="block p-4 rounded-2xl bg-white border border-indigo-200/60 hover:border-indigo-400 hover:shadow-md transition group"
           >
             <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full inline-block mb-1.5">
-              秋の味覚狩り・日帰りツアー
+              冬の味覚狩り・日帰りツアー
             </span>
             <div className="font-bold text-xs sm:text-sm text-slate-900 group-hover:text-indigo-700 transition">
               【山梨ぶどう狩りバスツアー日帰りガイド】シャインマスカット食べ放題＆絶景ワイナリー巡り

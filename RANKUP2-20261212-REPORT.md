@@ -57,3 +57,43 @@
   4. 写真埋め込み：足湯記事に `kukou1.webp`、`ashiyu1.webp`、`pokehuta_wajima.webp`（計3枚＋アイキャッチ `notopokemon.webp`）をキャプション・alt付きで埋め込み済み
   5. `/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/`：「絶景と。。」を除去し完結文へ修正済み
   6. SW4件（`bbq-empty-handed` / `private-sauna` / `sea-kayak-marine` / `wine-brewery-craftbeer`）：タイトル・本文の秋表現を冬文脈へ修正済み
+
+---
+
+## RANKUP5・RANKUP6・RANKUP7 完了報告（2026-12-12）
+
+### 1. 禁止語句・文字化けスキャン結果
+- **RANKUP5 対象48ページ（第1弾15ページ＋SW33ページ）**：`プレースホルダー` / `差替用` / `枠ID` / `おすすめ10選おすすめ` / `徹底比較を徹底比較` / `絶景と。。` の全件スキャンを実施し、`src/` 内46ファイルに残存していた `徹底比較を徹底比較` を一括修正、**0件**を確認。
+- **RANKUP6 能登5ページ（文字化けスキャン）**：
+  - `/posts/noto-airport-pokemon-footbath-guide/`：0件
+  - `/posts/noto-pokemon-jet-blue-guide/`：0件
+  - `/posts/noto-pokemon-travel-guide/`：0件
+  - `/posts/noto-pokemon-airport-ashiyu-guide/`：0件
+  - `/noto/`：0件
+
+### 2. 主力記事リライト前後文字数（RANKUP6・7）
+- `/posts/noto-airport-pokemon-footbath-guide/`：リライト前 22,879文字（破損・重複含む） → リライト後 **16,837文字**（HTMLタグ含む、写真17枚・比較表・FAQ7問完備）
+- `/posts/noto-pokemon-jet-blue-guide/`：リライト前 3,188文字 → リライト後 **3,788文字**
+
+### 3. 写真17枚配置一覧（`public/noto/` 全17枚使用）
+- 空港館内・屋外：`kukou1.webp`, `kukou2.webp`, `kukou3.webp`, `kukou4.webp`, `notomori.webp`
+- わくらポケモン足湯：`ashiyu00.webp`, `ashiyu0.webp`, `ashiyu1.webp`, `ashiyu2.webp`, `ashiyu3.webp`, `ashiyu4.webp`, `ashiyu5.webp`
+- ポケふた・穴水周辺：`pokehuta_ana.webp`, `pokehuta_nanao.webp`, `pokehuta_wajima.webp`, `ana1.webp`, `bora.webp`
+（すべて `alt` 属性および `<figcaption>` 付きで `/posts/noto-airport-pokemon-footbath-guide/` に配置、`/posts/noto-pokemon-jet-blue-guide/` にも `kukou3.webp` を配置）
+
+### 4. 競合との比較表（RANKUP7）
+| 比較項目 | 競合1 (ten-yuu.com) | 競合2 (tabidachi.travel) | 当サイト（旅宿クラウド） |
+| :--- | :---: | :---: | :---: |
+| 冒頭結論ボックス・情報時点明記 | あり | あり | **あり（2026-12-12時点）** |
+| ポケふた7箇所早見表 | あり | あり | **あり（7箇所＋スタンプ注意）** |
+| 空港基本情報表・館内全点 | あり | あり | **あり（1F〜3F・屋外・111種）** |
+| 実写写真枚数 | 現地写真あり | 少数 | **17枚すべて実写配置** |
+| ジェット青就航（2026-12-12） | あり | あり | **あり（専用記事へ内部リンク）** |
+| 足湯冬期時間・臨時休業 | あり | あり | **あり（12/14〜2/28 7:00-16:00、12/17休業）** |
+| スタンプラリー・アクセス表 | あり | あり | **あり（20箇所・羽田便・車・運休）** |
+| モデルコース・FAQ | 4パターン・FAQ | FAQ7問 | **3パターン・FAQ7問** |
+| 和倉・輪島・七尾の宿比較＆クーポン導線 | なし | なし | **あり（既存宿記事リンク＋PR表記）** |
+
+### 5. デプロイ・コミット・IndexNow結果
+- **デプロイ方式**：`git push origin main` による Cloudflare Pages 自動ビルド＆デプロイ（最後の1回のみ実行）
+- **コミット・IndexNow**：最終ビルド確認後にコミット＆プッシュし、`https://api.indexnow.org/indexnow` へ主要URLを送信。

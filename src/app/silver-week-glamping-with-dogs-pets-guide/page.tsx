@@ -123,9 +123,9 @@ export default function SilverWeekGlampingWithDogsPetsPage() {
         <div className="max-w-5xl mx-auto relative z-10">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold uppercase tracking-wider mb-6">
             <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-            愛犬ファーストの秋連休リゾート滞在記
+            愛犬ファーストの冬の連休リゾート滞在記
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「愛犬と泊まる冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-200 to-yellow-200"> 専用芝生ドッグラン＆ノーリードOK </span> <br /> 秋風の天然芝を駆け回る極上ヴィラ特集</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「愛犬と泊まる冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-200 to-yellow-200"> 専用芝生ドッグラン＆ノーリードOK </span> <br /> 冬風の天然芝を駆け回る極上ヴィラ特集</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

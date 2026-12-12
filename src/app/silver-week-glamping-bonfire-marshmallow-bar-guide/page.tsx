@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/" },
   title: "焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
   description:
-    "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
+    "パチパチと爆ぜる薪の音と揺れる炎に癒やされる冬の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
   keywords: ["焚き火BAR", "焼きマシュマロ体験", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
     title: "焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
-    description: "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
+    description: "パチパチと爆ぜる薪の音と揺れる炎に癒やされる冬の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "焚き火BAR＆焼きマシュマロ体験：冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集",
-    description: "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
+    description: "パチパチと爆ぜる薪の音と揺れる炎に癒やされる冬の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
   }
 };
 
@@ -75,7 +75,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
     {
       badge: "星空観賞",
       title: "リクライニングチェアで楽しむ秋の星座観察",
-      desc: "焚き火の火を少し落とし、テラスのデッキチェアに身を委ねて見上げる満天の秋空。澄んだ空気の中に広がる天の川や秋の四辺形に息を呑みます。",
+      desc: "焚き火の火を少し落とし、テラスのデッキチェアに身を委ねて見上げる満天の冬空。澄んだ空気の中に広がる天の川や秋の四辺形に息を呑みます。",
     },
   ];
 
@@ -99,7 +99,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
     {
       time: "22:00〜",
       title: "サイレントタイム＆星空リラックス",
-      desc: "炎が熾火（おきび）になる幻想的な光景を見つめながら、静かに語り合う秋の夜更け。",
+      desc: "炎が熾火（おきび）になる幻想的な光景を見つめながら、静かに語り合う冬の夜更け。",
     },
   ];
 
@@ -146,7 +146,7 @@ export default function SilverWeekGlampingBonfireMarshmallowBarPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【焚き火BAR＆焼きマシュマロ体験】冬の夜長をウイスキーと楽しむ！大人の焚き火グランピング特集 ｜ 日本全国・旅宿クラウド",
-    "description": "パチパチと爆ぜる薪の音と揺れる炎に癒やされる秋の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
+    "description": "パチパチと爆ぜる薪の音と揺れる炎に癒やされる冬の夜。フリーフローのクラフトビールやウイスキーBAR、巨大スモア体験、アコースティック音楽が流れる夜特化型グランピングの過ごし方。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-bonfire-marshmallow-bar-guide/",
     "publisher": {
       "@type": "Organization",

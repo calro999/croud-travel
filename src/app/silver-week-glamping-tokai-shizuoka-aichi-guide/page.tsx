@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/" },
   title: "東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
   description:
-    "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
+    "名古屋・静岡発着の冬の連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
   keywords: ["東海冬休み・年末年始", "グランピング", "静岡", "伊豆", "愛知おすすめ！海鮮BBQ", "みかん狩り体験", "温泉宿"],
   openGraph: {
     title: "東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
-    description: "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
+    description: "名古屋・静岡発着の冬の連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "東海冬休み・年末年始 グランピング：静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験",
-    description: "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
+    description: "名古屋・静岡発着の冬の連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
   }
 };
 
@@ -79,7 +79,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【東海冬休み・年末年始 グランピング】静岡・伊豆・愛知おすすめ！海鮮BBQ＆みかん狩り体験 ｜ 日本全国・旅宿クラウド",
-    "description": "名古屋・静岡発着の秋連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
+    "description": "名古屋・静岡発着の冬の連休旅行！伊豆半島の金目鯛・アワビ浜焼き付きグランピング、浜名湖のレイクビューヴィラ、知多半島のサンセットドームテント。温暖な東海エリアで過ごす秋グランピング特集。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-tokai-shizuoka-aichi-guide/",
     "publisher": {
       "@type": "Organization",
@@ -117,16 +117,16 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
         }}
       />
 
-      {/* ヒーローセクション（暖かみと秋の味覚を感じさせるテラコッタ＆アンバーオレンジ） */}
+      {/* ヒーローセクション（暖かみと冬の味覚を感じさせるテラコッタ＆アンバーオレンジ） */}
       <header className="relative bg-gradient-to-br from-amber-950 via-orange-950 to-stone-900 text-white overflow-hidden pt-16 pb-20 px-4 sm:px-6 lg:px-8 border-b border-orange-800/40">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(249,115,22,0.22),transparent_55%)] pointer-events-none" />
         <div className="max-w-5xl mx-auto relative z-10">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/20 border border-orange-400/40 text-orange-300 text-xs font-semibold uppercase tracking-wider mb-6">
             <span className="w-2 h-2 rounded-full bg-orange-400 animate-pulse" />
-            東海・静岡・伊豆の秋リゾート特集・2026年秋連休
+            東海・静岡・伊豆の秋リゾート特集・2026年冬の連休
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「東海冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-300 via-amber-200 to-yellow-200"> 静岡・伊豆・愛知おすすめ宿厳選 </span> <br /> 海鮮浜焼きBBQ＆秋の味覚体験ステイ</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「東海冬休み・年末年始 グランピング」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-300 via-amber-200 to-yellow-200"> 静岡・伊豆・愛知おすすめ宿厳選 </span> <br /> 海鮮浜焼きBBQ＆冬の味覚体験ステイ</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -136,7 +136,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
         </div>
           <p className="text-orange-100/90 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
             名古屋・静岡市街から好アクセスの東海リゾート。相模湾を望む伊豆高原のラグジュアリードームから、手ぶらBBQと天然温泉が揃う極上アウトドアヴィラまで厳選してご紹介。
-            伊豆の金目鯛やアワビの浜焼きグリル、みかん狩り農園や大室山散策と組み合わせた、秋連休に最適な滞在プランを提案します。
+            伊豆の金目鯛やアワビの浜焼きグリル、みかん狩り農園や大室山散策と組み合わせた、冬の連休に最適な滞在プランを提案します。
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
@@ -197,7 +197,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
         {/* セクション1: 東海・伊豆グランピングが冬休み・連休に選ばれる3大理由 */}
         <section aria-labelledby="tokai-features-heading" className="space-y-6">
           <div className="border-l-4 border-orange-600 pl-4">
-            <h2 id="tokai-features-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">なぜ秋連休は伊豆・静岡なのか？東海エリアが支持される3大理由</h2>
+            <h2 id="tokai-features-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">なぜ冬の連休は伊豆・静岡なのか？東海エリアが支持される3大理由</h2>
             <p className="text-slate-600 text-sm mt-1">
               朝晩の冷え込みが早い高原リゾートと比べ、海洋性気候の東伊豆・駿河湾沿いは9月下旬も心地よい暖かさが持続します。
             </p>
@@ -254,7 +254,7 @@ export default function SilverWeekGlampingTokaiShizuokaAichiPage() {
         {/* セクション2: 厳選宿泊施設 */}
         <section aria-labelledby="hotels-heading" className="space-y-8">
           <div className="border-l-4 border-orange-600 pl-4">
-            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【静岡・伊豆】秋連休におすすめの東海グランピング施設</h2>
+            <h2 id="hotels-heading" className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">【静岡・伊豆】冬の連休におすすめの東海グランピング施設</h2>
             <p className="text-slate-600 text-sm mt-1">
               本格熟成肉ディナー、源泉かけ流し貸切温泉、テーマパーク隣接ドームなど、個性豊かな厳選リゾート。
             </p>

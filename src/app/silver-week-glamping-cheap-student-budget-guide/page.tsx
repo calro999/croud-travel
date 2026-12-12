@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/" },
   title: "冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
   description:
-    "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
+    "冬の連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
   keywords: ["冬休み・年末年始", "安いグランピングおすすめ", "1人1万円台前半！学生", "若者グループ向けの格安コスパ宿", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
     title: "冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
-    description: "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
+    description: "冬の連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "冬休み・年末年始 安いグランピングおすすめ：1人1万円台前半！学生・若者グループ向けの格安コスパ宿",
-    description: "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
+    description: "冬の連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
   }
 };
 
@@ -154,7 +154,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【冬休み・年末年始 安いグランピングおすすめ】1人1万円台前半！学生・若者グループ向けの格安コスパ宿 ｜ 日本全国・旅宿クラウド",
-    "description": "秋連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
+    "description": "冬の連休に予算を抑えて楽しむ高コスパグランピング！4〜6人で頭割りして1人1万円台前半、食材持ち込み自由で費用節約、学割・グループ割引プランがある全国の人気コテージ＆ドームテント特集。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-cheap-student-budget-guide/",
     "publisher": {
       "@type": "Organization",
@@ -295,7 +295,7 @@ export default function SilverWeekGlampingCheapStudentBudgetPage() {
           <span className="text-xs font-bold text-emerald-600 uppercase tracking-widest">BUDGET PICKS</span>
           <h2 id="cheap-hotels-heading" className="text-xl sm:text-3xl font-black text-slate-900 font-journal-serif">学生・若者グループにおすすめの高コスパグランピング＆コテージ</h2>
           <p className="text-xs sm:text-sm text-slate-600">
-            秋連休もお得！頭割りで安く泊まれる設備充実の人気リゾートです。
+            冬の連休もお得！頭割りで安く泊まれる設備充実の人気リゾートです。
           </p>
         </div>
 

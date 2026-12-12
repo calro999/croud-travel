@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/" },
   title: "東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ",
   description:
-    "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
+    "仙台・福島から好アクセス！蔵王連峰や裏磐梯の冬風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
   keywords: ["東北冬休み・年末年始", "グランピング", "宮城", "福島", "秋田の雄大な自然", "冬の絶景ステイ", "温泉宿"],
   openGraph: {
     title: "東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ",
-    description: "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
+    description: "仙台・福島から好アクセス！蔵王連峰や裏磐梯の冬風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "東北冬休み・年末年始 グランピング：宮城・福島・秋田の雄大な自然＆冬の絶景ステイ",
-    description: "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
+    description: "仙台・福島から好アクセス！蔵王連峰や裏磐梯の冬風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
   }
 };
 
@@ -61,7 +61,7 @@ export default function SilverWeekGlampingTohokuPage() {
       num: "01",
       badge: "紅葉の兆しと高原の清涼気候",
       title: "残暑とは無縁！標高の高い高原で味わう一足早い冬の爽快風",
-      desc: "裏磐梯や安比高原など標高の高いエリアでは、9月下旬になると朝夕の気温が20度を下回り心地よい秋風が吹き抜けます。色づき始める落葉樹と澄んだ空気の中でアウトドアを満喫できます。",
+      desc: "裏磐梯や安比高原など標高の高いエリアでは、9月下旬になると朝夕の気温が20度を下回り心地よい冬風が吹き抜けます。色づき始める落葉樹と澄んだ空気の中でアウトドアを満喫できます。",
     },
     {
       num: "02",
@@ -87,7 +87,7 @@ export default function SilverWeekGlampingTohokuPage() {
   const comparisonRows = [
     {
       area: "気候・快適性（9月下旬）",
-      tohoku: "日中でも涼しく爽やか。朝晩は澄んだ秋風が心地よいベストシーズン",
+      tohoku: "日中でも涼しく爽やか。朝晩は澄んだ冬風が心地よいベストシーズン",
       kantoNear: "昼間は30度近くまで上がり残暑が厳しく、湿度も高め",
     },
     {
@@ -150,7 +150,7 @@ export default function SilverWeekGlampingTohokuPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【東北冬休み・年末年始 グランピング】宮城・福島・秋田の雄大な自然＆冬の絶景ステイ ｜ 日本全国・旅宿クラウド",
-    "description": "仙台・福島から好アクセス！蔵王連峰や裏磐梯の秋風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
+    "description": "仙台・福島から好アクセス！蔵王連峰や裏磐梯の冬風を感じる東北グランピング特集。一足早い紅葉の兆し、東北のブランド牛BBQ、天然温泉を併設した絶景アウトドアリゾート完全ガイド。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-tohoku-sendai-fukushima-guide/",
     "publisher": {
       "@type": "Organization",
@@ -185,7 +185,7 @@ export default function SilverWeekGlampingTohokuPage() {
               TOHOKU AUTUMN GLAMPING
             </span>
             <span className="text-[10px] md:text-xs font-bold text-rose-200 bg-rose-900/80 border border-rose-400/40 px-3 py-1 rounded-full">
-              宮城・福島・岩手・北東北の秋風トリップ
+              宮城・福島・岩手・北東北の冬風トリップ
             </span>
           </div>
 
@@ -199,7 +199,7 @@ export default function SilverWeekGlampingTohokuPage() {
         </div>
 
           <p className="text-xs md:text-sm text-rose-100/90 leading-relaxed font-medium">
-            都会の蒸し暑さを抜け出し、いち早く澄んだ秋空が広がる東北の杜へ。三陸・気仙沼大島の豊かな潮風、裏磐梯や安比高原を渡る爽やかな風、そして名湯・天然温泉のぬくもり。地元で水揚げされた新鮮な海の幸やブランド牛をテラスで焼き上げ、夜は満天の天の川を見上げる——五感で味わう東北のアウトドアリトリートへご案内します。
+            都会の蒸し暑さを抜け出し、いち早く澄んだ冬空が広がる東北の杜へ。三陸・気仙沼大島の豊かな潮風、裏磐梯や安比高原を渡る爽やかな風、そして名湯・天然温泉のぬくもり。地元で水揚げされた新鮮な海の幸やブランド牛をテラスで焼き上げ、夜は満天の天の川を見上げる——五感で味わう東北のアウトドアリトリートへご案内します。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-rose-300">
@@ -289,7 +289,7 @@ export default function SilverWeekGlampingTohokuPage() {
       <section className="space-y-6" aria-labelledby="tohoku-hotels-heading">
         <div className="border-l-4 border-rose-600 pl-4 space-y-1">
           <span className="text-xs font-bold text-rose-600 uppercase tracking-widest">SELECTED TOHOKU RESORTS</span>
-          <h2 id="tohoku-hotels-heading" className="text-xl sm:text-3xl font-black text-slate-900 font-journal-serif">秋風薫る杜の楽園！東北・北関東エリアの厳選グランピング＆ロッジ4選</h2>
+          <h2 id="tohoku-hotels-heading" className="text-xl sm:text-3xl font-black text-slate-900 font-journal-serif">冬風薫る杜の楽園！東北・北関東エリアの厳選グランピング＆ロッジ4選</h2>
           <p className="text-xs sm:text-sm text-slate-600">
             気仙沼大島のオーシャンビュー、裏磐梯の沼尻高原温泉ロッジ、安比高原リゾートまで。
           </p>

@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/" },
   title: "九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
   description:
-    "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
+    "九州の豊かな大自然と名湯を味わう冬の連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
   keywords: ["九州冬休み・年末年始", "グランピング", "阿蘇カルデラ", "糸島ビーチ", "由布院温泉の極上ステイ", "温泉宿", "宿泊予約"],
   openGraph: {
     title: "九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
-    description: "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
+    description: "九州の豊かな大自然と名湯を味わう冬の連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
     title: "九州冬休み・年末年始 グランピング：阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ",
-    description: "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
+    description: "九州の豊かな大自然と名湯を味わう冬の連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
   }
 };
 
@@ -69,7 +69,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
       a: "平野部（福岡市内など）は冬で25℃前後の過ごしやすい陽気ですが、阿蘇カルデラや霧島連山の山麓、飯塚の内陸部は放射冷却により朝晩13〜15℃程度まで冷え込みます。夜の星空観察やテラスBBQを快適に楽しむため、フリースジャケット、ストール、足首を覆うロングパンツなどの防寒ウェアを忘れずに準備してください。",
     },
     {
-      q: "九州の秋の味覚！持ち込みや夕食BBQで味わうべき食材は？",
+      q: "九州の冬の味覚！持ち込みや夕食BBQで味わうべき食材は？",
       a: "九州産黒毛和牛（あか牛・宮崎牛・鹿児島黒牛）や黒豚、地鶏（博多地鶏・みつせ鶏）の炭火焼きはもちろん、秋に旬を迎える大分のかぼすをたっぷり絞ったタレで味わうのが九州流です。直売所で入手できる地元の採れたて椎茸やサツマイモ（安納芋・紅はるか）をアルミホイルで包んで焚き火に投入する焼き芋も絶品です。",
     },
   ];
@@ -79,7 +79,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【九州冬休み・年末年始 グランピング】阿蘇カルデラ・糸島ビーチ・由布院温泉の極上ステイ ｜ 日本全国・旅宿クラウド",
-    "description": "九州の豊かな大自然と名湯を味わう秋連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
+    "description": "九州の豊かな大自然と名湯を味わう冬の連休！阿蘇の大草原パノラマ、糸島のおしゃれなシーサイドドーム、由布院・別府エリアの天然温泉付きグランピング施設を徹底比較。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-kyushu-fukuoka-kumamoto-guide/",
     "publisher": {
       "@type": "Organization",
@@ -211,7 +211,7 @@ export default function SilverWeekGlampingKyushuFukuokaKumamotoPage() {
                 </div>
                 <h3 className="font-black text-slate-900 text-lg mb-2">360度パノラマと満天の星空ステイ</h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  世界最大級のカルデラが織りなす阿蘇五岳の絶景。澄み切った秋の夜空には天の川が肉眼で広がり、赤身の旨みが凝縮した「阿蘇あか牛」のバーベキューを味わえます。
+                  世界最大級のカルデラが織りなす阿蘇五岳の絶景。澄み切った冬の夜空には天の川が肉眼で広がり、赤身の旨みが凝縮した「阿蘇あか牛」のバーベキューを味わえます。
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-emerald-100 text-[11px] font-bold text-emerald-700">
