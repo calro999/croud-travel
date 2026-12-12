@@ -8,19 +8,19 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/" },
-  title: "海グランピング SUP＆シーカヤック体験：秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート",
+  title: "海グランピング SUP＆シーカヤック体験：冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート",
   description:
-    "山だけでなく海も最高！秋風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
+    "山だけでなく海も最高！冬風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
   keywords: ["海グランピング", "SUP", "シーカヤック体験", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
-    title: "海グランピング SUP＆シーカヤック体験：秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート",
-    description: "山だけでなく海も最高！秋風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
+    title: "海グランピング SUP＆シーカヤック体験：冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート",
+    description: "山だけでなく海も最高！冬風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "海グランピング SUP＆シーカヤック体験：秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート",
-    description: "山だけでなく海も最高！秋風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
+    title: "海グランピング SUP＆シーカヤック体験：冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート",
+    description: "山だけでなく海も最高！冬風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
   }
 };
 
@@ -108,7 +108,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
     {
       question: "9月下旬（冬休み・年末年始）の海は泳げますか？寒くないですか？",
       answer:
-        "9月の海水温は2ヶ月遅れで推移するため、実は8月とほぼ同等の温かさ（約24〜26℃）が保たれており、SUPやカヤックなどのマリンアクティビティには絶好の季節です。ただし陸上に上がると秋風で肌寒く感じるため、長袖のラッシュガードやウインドブレーカー、着替え用の速乾タオルを準備しておくと快適です。",
+        "9月の海水温は2ヶ月遅れで推移するため、実は8月とほぼ同等の温かさ（約24〜26℃）が保たれており、SUPやカヤックなどのマリンアクティビティには絶好の季節です。ただし陸上に上がると冬風で肌寒く感じるため、長袖のラッシュガードやウインドブレーカー、着替え用の速乾タオルを準備しておくと快適です。",
     },
     {
       question: "SUPやシーカヤックの経験が全くない初心者でも参加できますか？",
@@ -144,8 +144,8 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【海グランピング SUP＆シーカヤック体験】秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート ｜ 日本全国・旅宿クラウド",
-    "description": "山だけでなく海も最高！秋風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
+    "headline": "【海グランピング SUP＆シーカヤック体験】冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート ｜ 日本全国・旅宿クラウド",
+    "description": "山だけでなく海も最高！冬風が心地よい9月のシーサイドグランピング特集。目の前のビーチで楽しむSUPやシーカヤック、初心者向け海釣り体験、水平線に沈む夕日と海鮮浜焼きBBQのモデルコース。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/",
     "publisher": {
       "@type": "Organization",
@@ -158,7 +158,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【海グランピング SUP＆シーカヤック体験】秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【海グランピング SUP＆シーカヤック体験】冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/" }
     ]
   };
 
@@ -181,11 +181,11 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
               OCEANFRONT & MARINE GLAMPING 2026
             </span>
             <span className="text-[10px] md:text-xs font-bold text-cyan-200 bg-cyan-950/80 border border-cyan-400/40 px-3 py-1 rounded-full">
-              秋のビーチ直結・海アクティビティ
+              冬のビーチ直結・海アクティビティ
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「海グランピング SUP＆シーカヤック体験」秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「海グランピング SUP＆シーカヤック体験」冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -195,7 +195,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
         </div>
 
           <p className="text-xs md:text-sm text-cyan-100/90 leading-relaxed font-medium">
-            夏休みの大混雑が引いた9月のビーチは、穏やかな波と爽やかな秋風に包まれる知る人ぞ知るベストシーズン。海水温は温かく保たれ、SUPやシーカヤックで透明度の高い海へ漕ぎ出す爽快感は格別です。客室の目の前に広がる白い砂浜、夕暮れのグラデーション、新鮮な伊勢海老やアワビの海鮮浜焼きBBQ。秋の海を五感で味わう贅沢なリゾートステイをお届けします。
+            夏休みの大混雑が引いた9月のビーチは、穏やかな波と爽やかな冬風に包まれる知る人ぞ知るベストシーズン。海水温は温かく保たれ、SUPやシーカヤックで透明度の高い海へ漕ぎ出す爽快感は格別です。客室の目の前に広がる白い砂浜、夕暮れのグラデーション、新鮮な伊勢海老やアワビの海鮮浜焼きBBQ。冬の海を五感で味わう贅沢なリゾートステイをお届けします。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-cyan-200">
@@ -205,7 +205,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
           </div>
         </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"海グランピング SUP＆シーカヤック体験：秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート"} url={"https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/"} />
+        <ShareButtons title={"海グランピング SUP＆シーカヤック体験：冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート"} url={"https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/"} />
       </div>
       </section>
 
@@ -216,7 +216,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
       <section className="bg-cyan-50/60 border border-cyan-200/70 rounded-3xl p-6 sm:p-10 space-y-6">
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <span className="text-xs font-black text-cyan-700 uppercase tracking-wider">Autumn Marine Resort</span>
-          <h2 className="text-xl sm:text-2xl font-black text-cyan-950 font-journal-serif">秋の海グランピングが大人に支持される3つの理由</h2>
+          <h2 className="text-xl sm:text-2xl font-black text-cyan-950 font-journal-serif">冬の海グランピングが大人に支持される3つの理由</h2>
           <p className="text-xs sm:text-sm text-cyan-900/80">
             日差しのジリジリ感がなくなり、潮風が心地よい冬休み・年末年始。山派も思わず感動するオーシャンフロントの魅力。
           </p>
@@ -333,7 +333,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
         <div className="max-w-3xl space-y-6">
           <div className="space-y-1">
             <span className="text-cyan-400 font-black text-xs uppercase tracking-widest">Marine Trip Schedule</span>
-            <h2 className="text-xl sm:text-2xl font-black text-white font-journal-serif">秋の海グランピング 1泊2日アクティビティモデルコース</h2>
+            <h2 className="text-xl sm:text-2xl font-black text-white font-journal-serif">冬の海グランピング 1泊2日アクティビティモデルコース</h2>
             <p className="text-xs sm:text-sm text-slate-300">
               SUP・シーカヤック体験から絶品海鮮ディナー、波音を聞く夜まで無駄のない理想的なリゾートプラン。
             </p>
@@ -419,7 +419,7 @@ export default function SilverWeekGlampingSeaKayakMarinePage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"海グランピング SUP＆シーカヤック体験：秋のビーチ直結！波音を聞いて眠るウォーターフロントリゾート"} url={"https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/"} />
+        <ShareButtons title={"海グランピング SUP＆シーカヤック体験：冬のビーチ直結！波音を聞いて眠るウォーターフロントリゾート"} url={"https://croud-travel.pages.dev/silver-week-glamping-sea-kayak-marine-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

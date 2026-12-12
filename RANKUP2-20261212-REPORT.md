@@ -47,3 +47,13 @@
 - **新規記事URL**: `/posts/noto-pokemon-jet-blue-guide/`
 - **タイトル**: `ポケモンジェット青が就航｜のと里山ポケモン・ウィズ・ユー空港への行き方と能登旅行の楽しみ方`
 - **内部リンク追加先**: `/posts/noto-pokemon-travel-guide/`、`/posts/noto-pokemon-airport-ashiyu-guide/`、`/posts/noto-airport-pokemon-footbath-guide/`
+
+## 4. 差し戻し6項目の修正完了（2026-12-12）
+- **デプロイ**: `git push origin main`（Git連携自動デプロイ・最後の1回）
+- **確認結果（`out/` 検証済み）**:
+  1. `/posts/noto-pokemon-jet-blue-guide/`：公開・`kukou1.webp`＋`pokehuta_wajima.webp`（計2枚＋アイキャッチ `notopokemon.webp`）確認済み
+  2. 既存3記事（`noto-pokemon-travel-guide` / `noto-pokemon-airport-ashiyu-guide` / `noto-airport-pokemon-footbath-guide`）：新規記事への内部リンク追加確認済み
+  3. `/posts/noto-airport-pokemon-footbath-guide/`：タイトル「のと里山ポケモン・ウィズ・ユー空港（能登空港）の足湯とポケモン装飾・周辺宿ガイド」へ修正済み
+  4. 写真埋め込み：足湯記事に `kukou1.webp`、`ashiyu1.webp`、`pokehuta_wajima.webp`（計3枚＋アイキャッチ `notopokemon.webp`）をキャプション・alt付きで埋め込み済み
+  5. `/winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay/`：「絶景と。。」を除去し完結文へ修正済み
+  6. SW4件（`bbq-empty-handed` / `private-sauna` / `sea-kayak-marine` / `wine-brewery-craftbeer`）：タイトル・本文の秋表現を冬文脈へ修正済み

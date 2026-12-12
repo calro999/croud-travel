@@ -8,19 +8,19 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/" },
-  title: "プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂",
+  title: "プライベートサウナ付きグランピング2026：冬の連休にととのう！バレルサウナ＆天然水風呂",
   description:
-    "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
+    "涼しい冬風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
   keywords: ["天然水風呂", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂",
-    description: "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
+    title: "プライベートサウナ付きグランピング2026：冬の連休にととのう！バレルサウナ＆天然水風呂",
+    description: "涼しい冬風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂",
-    description: "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
+    title: "プライベートサウナ付きグランピング2026：冬の連休にととのう！バレルサウナ＆天然水風呂",
+    description: "涼しい冬風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
   }
 };
 
@@ -70,7 +70,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
     {
       icon: "💺",
       title: "秋の澄んだ空気と満天の星空に包まれるインフィニティ外気浴",
-      desc: "真夏のような蒸し暑さがなく、爽やかな秋風がそよぐ冬休み・年末年始は外気浴の黄金期。リクライニングチェアで深呼吸し、極上のととのいへ。",
+      desc: "真夏のような蒸し暑さがなく、爽やかな冬風がそよぐ冬休み・年末年始は外気浴の黄金期。リクライニングチェアで深呼吸し、極上のととのいへ。",
     },
   ];
 
@@ -84,7 +84,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
     {
       time: "16:30",
       title: "サンセット・サウナセッション（1st Round）",
-      detail: "夕暮れ空のグラデーションを眺めながら8〜10分。天然水風呂で急速冷却し、秋風が抜けるテラスのインフィニティチェアでディープリラックス。",
+      detail: "夕暮れ空のグラデーションを眺めながら8〜10分。天然水風呂で急速冷却し、冬風が抜けるテラスのインフィニティチェアでディープリラックス。",
     },
     {
       time: "18:30",
@@ -108,7 +108,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
     {
       question: "グランピングのサウナを利用する際の水着や持ち物は何が必要ですか？",
       answer:
-        "水着（または濡れても速乾性のあるラッシュガード・スポーツウェア）、サウナハット、サンダルを持参してください。ポンチョやサウナマットは施設によって備え付けがある場合とレンタル・持参が必要な場合があります。秋の夜は外気浴中に身体が冷えやすいため、厚手のサウナポンチョがあると重宝します。",
+        "水着（または濡れても速乾性のあるラッシュガード・スポーツウェア）、サウナハット、サンダルを持参してください。ポンチョやサウナマットは施設によって備え付けがある場合とレンタル・持参が必要な場合があります。冬の夜は外気浴中に身体が冷えやすいため、厚手のサウナポンチョがあると重宝します。",
     },
     {
       question: "雨天や強風時でも客室専用サウナや外気浴は利用できますか？",
@@ -145,8 +145,8 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【プライベートサウナ付きグランピング2026】秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド",
-    "description": "涼しい秋風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
+    "headline": "【プライベートサウナ付きグランピング2026】冬の連休にととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド",
+    "description": "涼しい冬風の中で究極の外気浴！完全貸切のフィンランド式バレルサウナ、富士山天然水や地下水の水風呂、星空の下でのインフィニティチェア外気浴が楽しめる極上サウナ付きグランピング特集。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/",
     "publisher": {
       "@type": "Organization",
@@ -159,7 +159,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【プライベートサウナ付きグランピング2026】秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【プライベートサウナ付きグランピング2026】冬の連休にととのう！バレルサウナ＆天然水風呂 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/" }
     ]
   };
 
@@ -185,7 +185,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「プライベートサウナ付きグランピング2026」秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「プライベートサウナ付きグランピング2026」冬の連休にととのう！バレルサウナ＆天然水風呂</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -195,7 +195,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
         </div>
 
           <p className="text-xs md:text-sm text-rose-100/90 leading-relaxed font-medium">
-            涼しい秋風が吹き抜ける冬休み・年末年始は、1年の中で最も外気浴が気持ちいいサウナのベストシーズン。他人の目を気にせず好きなアロマでセルフロウリュを楽しめる本格バレルサウナ、富士山伏流水や地下水のかけ流し水風呂、満天の星空を見上げるインフィニティチェア。サウナー仲間や大切なパートナーと過ごす極上のアウトドアサウナステイを厳選しました。
+            涼しい冬風が吹き抜ける冬休み・年末年始は、1年の中で最も外気浴が気持ちいいサウナのベストシーズン。他人の目を気にせず好きなアロマでセルフロウリュを楽しめる本格バレルサウナ、富士山伏流水や地下水のかけ流し水風呂、満天の星空を見上げるインフィニティチェア。サウナー仲間や大切なパートナーと過ごす極上のアウトドアサウナステイを厳選しました。
           </p>
 
           <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold text-rose-200">
@@ -206,7 +206,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
+        <ShareButtons title={"プライベートサウナ付きグランピング2026：冬の連休にととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -414,7 +414,7 @@ export default function SilverWeekGlampingPrivateSaunaPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"プライベートサウナ付きグランピング2026：秋の冬休み・連休にととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
+        <ShareButtons title={"プライベートサウナ付きグランピング2026：冬の連休にととのう！バレルサウナ＆天然水風呂"} url={"https://croud-travel.pages.dev/silver-week-glamping-private-sauna-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

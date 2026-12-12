@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/" },
-  title: "手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊",
+  title: "手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊",
   description:
     "面倒な買い出し・火起こし・炭の後片付けは一切不要！シェフ監修の特選黒毛和牛サーロイン、オマール海老やアワビの海鮮グリル、地ビール飲み放題プラン付きの美食グランピング比較。女子旅や子連れに大人気。",
-  keywords: ["準備", "片付け不要！黒毛和牛ステーキ", "海鮮が豪華すぎる秋のごちそう泊", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
+  keywords: ["準備", "片付け不要！黒毛和牛ステーキ", "海鮮が豪華すぎる冬のごちそう泊", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
-    title: "手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊",
+    title: "手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊",
     description: "面倒な買い出し・火起こし・炭の後片付けは一切不要！シェフ監修の特選黒毛和牛サーロイン、オマール海老やアワビの海鮮グリル、地ビール飲み放題プラン付きの美食グランピング比較。女子旅や子連れに大人気。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊",
+    title: "手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊",
     description: "面倒な買い出し・火起こし・炭の後片付けは一切不要！シェフ監修の特選黒毛和牛サーロイン、オマール海老やアワビの海鮮グリル、地ビール飲み放題プラン付きの美食グランピング比較。女子旅や子連れに大人気。",
   }
 };
@@ -92,7 +92,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
       desc: "近海で水揚げされた新鮮魚介をバゲットとともに。スキレットでグツグツ煮立つオリーブオイルとガーリックの香りが食欲を刺激。",
     },
     {
-      badge: "秋の味覚",
+      badge: "冬の味覚",
       title: "旬の松茸・キノコ炊き込みご飯＆丸ごと焼き芋",
       desc: "メスティンや南部鉄器で炊き上げる出汁の染みたご飯。デザートには炭火の遠赤外線でねっとり甘く仕上げた安納芋を。",
     },
@@ -145,7 +145,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【手ぶらBBQグランピングおすすめ】準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊 ｜ 日本全国・旅宿クラウド",
+    "headline": "【手ぶらBBQグランピングおすすめ】準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊 ｜ 日本全国・旅宿クラウド",
     "description": "面倒な買い出し・火起こし・炭の後片付けは一切不要！シェフ監修の特選黒毛和牛サーロイン、オマール海老やアワビの海鮮グリル、地ビール飲み放題プラン付きの美食グランピング比較。女子旅や子連れに大人気。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/",
     "publisher": {
@@ -159,7 +159,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【手ぶらBBQグランピングおすすめ】準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【手ぶらBBQグランピングおすすめ】準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/" }
     ]
   };
 
@@ -185,7 +185,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「手ぶらBBQグランピングおすすめ」準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「手ぶらBBQグランピングおすすめ」準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -206,7 +206,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊"} url={"https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/"} />
+        <ShareButtons title={"手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊"} url={"https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -248,7 +248,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
         </div>
       </section>
 
-      {/* 秋の味覚を堪能する特選コースメニュー */}
+      {/* 冬の味覚を堪能する特選コースメニュー */}
       <section className="bg-amber-50/40 border border-amber-200 rounded-3xl p-6 sm:p-10 space-y-6">
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <span className="text-xs font-black text-amber-700 uppercase tracking-wider">Autumn Feast Menu</span>
@@ -393,7 +393,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
             className="block p-4 rounded-2xl bg-white border border-amber-200/60 hover:border-amber-400 hover:shadow-md transition group"
           >
             <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full inline-block mb-1.5">
-              秋の味覚狩り
+              冬の味覚狩り
             </span>
             <div className="font-bold text-xs sm:text-sm text-stone-900 group-hover:text-amber-700 transition">
               【山梨ぶどう狩り・シャインマスカット日帰りバスツアー比較】食べ放題・ワイナリー試飲つき厳選
@@ -427,7 +427,7 @@ export default function SilverWeekGlampingBbqEmptyHandedPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる秋のごちそう泊"} url={"https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/"} />
+        <ShareButtons title={"手ぶらBBQグランピングおすすめ：準備・片付け不要！黒毛和牛ステーキ＆海鮮が豪華すぎる冬のごちそう泊"} url={"https://croud-travel.pages.dev/silver-week-glamping-bbq-empty-handed-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

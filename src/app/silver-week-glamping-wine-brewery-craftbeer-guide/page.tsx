@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/" },
-  title: "ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅",
+  title: "ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅",
   description:
     "お酒好きのための美食グランピング！山梨勝沼のワイナリー巡り隣接宿、クラフトビールサーバー飲み放題付きドームテント、ソムリエ厳選ワインとジビエ・甲州牛のマリアージュを堪能する大人の休日。",
   keywords: ["ワイナリー", "クラフトビール付きグランピング", "勝沼", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   openGraph: {
-    title: "ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅",
+    title: "ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅",
     description: "お酒好きのための美食グランピング！山梨勝沼のワイナリー巡り隣接宿、クラフトビールサーバー飲み放題付きドームテント、ソムリエ厳選ワインとジビエ・甲州牛のマリアージュを堪能する大人の休日。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅",
+    title: "ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅",
     description: "お酒好きのための美食グランピング！山梨勝沼のワイナリー巡り隣接宿、クラフトビールサーバー飲み放題付きドームテント、ソムリエ厳選ワインとジビエ・甲州牛のマリアージュを堪能する大人の休日。",
   }
 };
@@ -149,7 +149,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【ワイナリー・クラフトビール付きグランピング】勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅 ｜ 日本全国・旅宿クラウド",
+    "headline": "【ワイナリー・クラフトビール付きグランピング】勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅 ｜ 日本全国・旅宿クラウド",
     "description": "お酒好きのための美食グランピング！山梨勝沼のワイナリー巡り隣接宿、クラフトビールサーバー飲み放題付きドームテント、ソムリエ厳選ワインとジビエ・甲州牛のマリアージュを堪能する大人の休日。",
     "url": "https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/",
     "publisher": {
@@ -163,7 +163,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【ワイナリー・クラフトビール付きグランピング】勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/" }
+      { "@type": "ListItem", "position": 2, "name": "【ワイナリー・クラフトビール付きグランピング】勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅 ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/" }
     ]
   };
 
@@ -189,7 +189,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「ワイナリー・クラフトビール付きグランピング」勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅</h1>
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「ワイナリー・クラフトビール付きグランピング」勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -210,7 +210,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
         </div>
       </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅"} url={"https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/"} />
+        <ShareButtons title={"ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅"} url={"https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/"} />
       </div>
 
       {/* 楽天トラベルスペシャルクーポンバナー */}
@@ -420,7 +420,7 @@ export default function SilverWeekGlampingWineBreweryCraftbeerPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの秋旅"} url={"https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/"} />
+        <ShareButtons title={"ワイナリー・クラフトビール付きグランピング：勝沼・長野で楽しむ！美酒とペアリングBBQの冬旅"} url={"https://croud-travel.pages.dev/silver-week-glamping-wine-brewery-craftbeer-guide/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
