@@ -1,4 +1,12 @@
-# 石川県の宿泊・観光記事（76件）
+# 石川県の宿泊・観光記事（77件）
+
+## ポケモンジェット青が就航｜のと里山ポケモン・ウィズ・ユー空港への行き方と能登旅行の楽しみ方
+- 記事: https://croud-travel.pages.dev/posts/noto-pokemon-jet-blue-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/noto-pokemon-jet-blue-guide.md
+- 宿泊施設名: のと里山ポケモン・ウィズ・ユー空港
+- エリア: 能登
+
+2026年12月12日に運航開始したANA「ポケモンジェット 青」の就航情報と、初便が到着したのと里山ポケモン・ウィズ・ユー空港（能登空港）へのアクセス・楽しみ方をまとめました。
 
 ## 【2027年春・北陸甲信越の絶景桜】金沢兼六園・高遠城址公園・国宝松本城へ！おすすめ温泉宿ガイド
 - 記事: https://croud-travel.pages.dev/posts/hanami-2027-hokuriku-koshinetsu-kenrokuen-takato-takada-sakura-hotels-guide/
@@ -638,7 +646,7 @@ L'Arc〜en〜Cielの名曲『Link』のミュージックビデオ撮影ロケ�
 
 石川県金沢市本町2-17-21の「加賀屋グループ 料理旅館 金沢茶屋」（楽天トラベル評価4.63／1泊目安¥17,600〜）の魅力と宿泊ポイントを詳しく紹介。金沢駅から徒歩3分の料理旅館。客室の特徴や館内設備、食事プラン、最寄り駅・駐車場アクセスからお得な予約のコツまで詳しくまとめました。
 
-## 能登空港：と里山空港の足湯＆ポケモン（ポケふた）極上旅ガイド！珠洲・輪島復興応援旅
+## のと里山ポケモン・ウィズ・ユー空港（能登空港）の足湯とポケモン装飾・周辺宿ガイド
 - 記事: https://croud-travel.pages.dev/posts/noto-airport-pokemon-footbath-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/noto-airport-pokemon-footbath-guide.md
 - 宿泊施設名: 能登空港・能登半島復興応援宿泊特集

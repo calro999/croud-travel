@@ -42,3 +42,8 @@
 | `/silver-week/` | 冬休み・年末年始＆大型連休：人気ホテル・温泉リゾート厳選特集 | 冬休み・年末年始＆大型連休：人気ホテル・温泉リゾート厳選特集 |
 
 - **「シルバーウィーク」「2026SW」残存確認**: 対象33件すべてで残存0件を確認済み。
+
+## 3. 追加記事：ポケモンジェット青 就航記事（2026-12-12）
+- **新規記事URL**: `/posts/noto-pokemon-jet-blue-guide/`
+- **タイトル**: `ポケモンジェット青が就航｜のと里山ポケモン・ウィズ・ユー空港への行き方と能登旅行の楽しみ方`
+- **内部リンク追加先**: `/posts/noto-pokemon-travel-guide/`、`/posts/noto-pokemon-airport-ashiyu-guide/`、`/posts/noto-airport-pokemon-footbath-guide/`

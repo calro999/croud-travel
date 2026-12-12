@@ -319,6 +319,7 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [ポケモンジェット青が就航｜のと里山ポケモン・ウィズ・ユー空港への行き方と能登旅行の楽しみ方](https://croud-travel.pages.dev/posts/noto-pokemon-jet-blue-guide/): のと里山ポケモン・ウィズ・ユー空港（石川県）
 - [ADDress（アドレス）とは？月額9,800円からの多拠点居住サブスク【料金・使い方・向いている人】](https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/): ADDress（アドレス）（全国）
 - [二拠点生活の費用はいくら？賃貸・マンスリー・ホテル・ADDressを月額比較](https://croud-travel.pages.dev/posts/dual-living-cost-simulation-comparison-guide/): 二拠点生活費用比較（全国）
 - [二拠点生活・ワーケーションを続けられる仕事とは？キャリアの見直し方と比較](https://croud-travel.pages.dev/posts/dual-living-work-career-review-zapass-guide/): ZaPASSコーチングキャリア（全国）
@@ -378,4 +379,3 @@
 - [金沢・兼六園おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-ishikawa-kanazawa-10selection/): 金沢・兼六園おすすめ温泉宿10選（石川県）
 - [和倉温泉・七尾おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-ishikawa-wakura-10selection/): 和倉温泉・七尾おすすめ温泉宿10選（石川県）
 - [黒川温泉【12月】おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-kumamoto-kurokawa-10selection/): 黒川温泉おすすめ温泉宿10選（熊本県）
-- [天橋立・宮津おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-kyoto-amanohashidate-10selection/): 天橋立・宮津おすすめ温泉宿10選（京都府）

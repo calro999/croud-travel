@@ -19,7 +19,7 @@
 - [神奈川県（86件）](https://croud-travel.pages.dev/llms/14.txt)
 - [新潟県（67件）](https://croud-travel.pages.dev/llms/15.txt)
 - [富山県（44件）](https://croud-travel.pages.dev/llms/16.txt)
-- [石川県（76件）](https://croud-travel.pages.dev/llms/17.txt)
+- [石川県（77件）](https://croud-travel.pages.dev/llms/17.txt)
 - [福井県（42件）](https://croud-travel.pages.dev/llms/18.txt)
 - [山梨県（87件）](https://croud-travel.pages.dev/llms/19.txt)
 - [長野県（111件）](https://croud-travel.pages.dev/llms/20.txt)
