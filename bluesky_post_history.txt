@@ -457,3 +457,4 @@ showcase_tochigi
 saitama-onsen-ranking-hotels-guide
 showcase_nara
 autumn-gunma-kusatsu-10selection
+showcase_aomori
