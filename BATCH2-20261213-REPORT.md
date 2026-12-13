@@ -44,3 +44,15 @@
 - `/posts/tokyo-atami-odoriko-daytrip-onsen-budget-guide/`：7,199字 → **8,928字**（HTML 199,572B / 表5 / FAQ7問 / 禁止語句0）
 - `/posts/okinawa-luxury-hotel-furusato-tax-coupon-guide/`：6,735字 → **8,550字**（HTML 199,758B / 表5 / FAQ7問 / 禁止語句0）
 - **サイトマップ掲載**：`out/sitemap-posts.xml` に全4件掲載確認（`SITEMAP_ALL_4: true`）
+
+## 7. 前回追加加筆（BATCH2C）デプロイ・IndexNow実値
+- **コミットハッシュ**：`4faf84294f`
+- **プッシュ時刻（JST）**：`2026-12-13 20:59:57 JST`
+- **IndexNow送信結果**：HTTPステータス `200` ／ 送信URL件数 `4件`
+
+## 8. 今回最終加筆（BATCH2D）4記事の文字数・ローカル `out/` 検品結果
+- `/posts/miyazaki-car-free-aoshima-udo-bus-1night-guide/`：9,361字 → **10,090字**（HTML 203,867B / 表6 / FAQ7問 / 禁止語句0）
+- `/posts/rotenburo-starry-sky-onsen-ryokan-guide/`：10,255字 → **10,821字**（HTML 204,002B / 表6 / FAQ7問 / 禁止語句0）
+- `/posts/tokyo-atami-odoriko-daytrip-onsen-budget-guide/`：8,928字 → **9,838字**（HTML 201,766B / 表6 / FAQ7問 / 禁止語句0）
+- `/posts/okinawa-luxury-hotel-furusato-tax-coupon-guide/`：8,550字 → **9,824字**（HTML 202,791B / 表6 / FAQ7問 / 禁止語句0）
+- **サイトマップ掲載**：`out/sitemap-posts.xml` に全4件掲載確認（`SITEMAP_ALL_4: true`）
