@@ -459,3 +459,4 @@ showcase_nara
 autumn-gunma-kusatsu-10selection
 showcase_aomori
 silverweek-popular-destinations-ranking-guide
+showcase_nara
