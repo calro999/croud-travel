@@ -461,3 +461,4 @@ showcase_aomori
 silverweek-popular-destinations-ranking-guide
 showcase_nara
 silverweek-solo-travel-guide
+showcase_niigata
