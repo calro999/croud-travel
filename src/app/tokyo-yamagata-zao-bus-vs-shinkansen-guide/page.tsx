@@ -452,6 +452,27 @@ export default function HighwayBusArticlePage() {
         </div>
       </div>
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4"><h2 className="text-xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京から蔵王温泉への行き方・よくある質問（FAQ）</h2><div className="space-y-3"><div className="p-4 bg-white rounded-xl border border-stone-200"><h3 className="font-bold text-sm text-stone-900 mb-1">Q. 東京から蔵王温泉へ車で行く場合の注意点は？</h3><p className="text-xs text-stone-600">A. 東北道・山形道経由で山形市内から蔵王温泉へ上がる山道は、冬は積雪や凍結で滑りやすくなります。スタッドレスタイヤを履き、蔵王エコーラインの冬期通行止め区間には入らないよう、宿への到着は日没前を目安にしてください。</p></div><div className="p-4 bg-white rounded-xl border border-stone-200"><h3 className="font-bold text-sm text-stone-900 mb-1">Q. 蔵王の樹氷は車なしでも見に行けますか？</h3><p className="text-xs text-stone-600">A. 蔵王ロープウェイ山麓駅は蔵王温泉街の中にあり、温泉街に泊まれば徒歩で乗り場へ行けます。樹氷が見頃になる厳冬期は山頂付近が氷点下で風も強いため、防寒具と滑りにくい靴を用意してください。</p></div><div className="p-4 bg-white rounded-xl border border-stone-200"><h3 className="font-bold text-sm text-stone-900 mb-1">Q. 蔵王温泉で日帰り入浴と宿泊、どちらが向いていますか？</h3><p className="text-xs text-stone-600">A. 大露天風呂や共同浴場めぐりだけなら日帰りでも楽しめますが、樹氷ライトアップや朝の澄んだ空気の中の露天風呂を狙うなら温泉街に1泊する方が移動に余裕があります。強酸性の湯は長湯で肌がピリつくことがあるので、短めに何度か入るのが安心です。</p></div></div><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "東京から蔵王温泉へ車で行く場合の注意点は？", "acceptedAnswer": {"@type": "Answer", "text": "東北道・山形道経由で山形市内から蔵王温泉へ上がる山道は、冬は積雪や凍結で滑りやすくなります。スタッドレスタイヤを履き、蔵王エコーラインの冬期通行止め区間には入らないよう、宿への到着は日没前を目安にしてください。"}}, {"@type": "Question", "name": "蔵王の樹氷は車なしでも見に行けますか？", "acceptedAnswer": {"@type": "Answer", "text": "蔵王ロープウェイ山麓駅は蔵王温泉街の中にあり、温泉街に泊まれば徒歩で乗り場へ行けます。樹氷が見頃になる厳冬期は山頂付近が氷点下で風も強いため、防寒具と滑りにくい靴を用意してください。"}}, {"@type": "Question", "name": "蔵王温泉で日帰り入浴と宿泊、どちらが向いていますか？", "acceptedAnswer": {"@type": "Answer", "text": "大露天風呂や共同浴場めぐりだけなら日帰りでも楽しめますが、樹氷ライトアップや朝の澄んだ空気の中の露天風呂を狙うなら温泉街に1泊する方が移動に余裕があります。強酸性の湯は長湯で肌がピリつくことがあるので、短めに何度か入るのが安心です。"}}]}) }} /></section>
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2">東京から蔵王温泉「樹氷×夜行バス」日帰り・1泊 総額比較表</h2>
+        <p className="text-sm text-stone-700 leading-relaxed">冬の蔵王樹氷シーズン（例年12月下旬〜2月頃）に東京からアクセスする場合、移動手段によって交通費と現地滞在時間が大きく変わります。山形駅〜蔵王温泉バスターミナル間は路線バス（山交バス）で約40分かかるため、バスの接続時刻を事前に確認しておくことが重要です。</p>
+        <div className="overflow-x-auto bg-white rounded-xl border border-stone-200">
+          <table className="min-w-full text-sm text-left">
+            <thead className="bg-stone-100 text-stone-800">
+              <tr>
+                <th className="px-4 py-2.5 border-b">ルート・手段</th>
+                <th className="px-4 py-2.5 border-b">所要時間（片道目安）</th>
+                <th className="px-4 py-2.5 border-b">特徴・総額を抑えるコツ</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-200 text-stone-700">
+              <tr><td className="px-4 py-2.5 font-semibold">夜行高速バス（東京・新宿〜山形／蔵王直通便）</td><td className="px-4 py-2.5">約6〜7時間</td><td className="px-4 py-2.5">片道3,500円〜と最安クラス。早朝に着くため日帰りでも樹氷観光の時間を確保しやすい。</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">山形新幹線（つばさ）＋ 山形駅から路線バス</td><td className="px-4 py-2.5">約3時間30分〜4時間</td><td className="px-4 py-2.5">移動の快適さと定時性が高い。トクだ値等の早割を活用すると総額を抑えやすい。</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">マイカー・レンタカー（冬タイヤ必須）</td><td className="px-4 py-2.5">約5時間〜（道路状況による）</td><td className="px-4 py-2.5">複数人なら1人あたり割安だが、厳冬期はスタッドレスタイヤ・チェーン携行が必須。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-stone-500">※確認日：2026年12月13日。バス運賃・山形駅からの路線バス時刻・蔵王ロープウェイの運行状況は各公式サイトで最新情報をご確認ください。</p>
+      </section>
       <HubRelatedPosts currentSlug="tokyo-yamagata-zao-bus-vs-shinkansen-guide" />
 </div>
   );

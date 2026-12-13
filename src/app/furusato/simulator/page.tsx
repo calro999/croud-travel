@@ -608,6 +608,27 @@ export default function SimulatorPage() {
           関連ガイド：<a href="/posts/furusato-kakekomi-2026-guide/" className="underline">年末駆け込みふるさと納税2026ガイド</a> ／ <a href="/furusato/" className="underline">ふるさと納税トラベルクーポン特集ハブ</a>
         </p>
       </section>
+
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-teal-300 pb-2">楽天公式シミュレーターの使い分け＆2025年10月ポイント廃止後の活用法</h2>
+        <p className="text-sm text-stone-700 leading-relaxed">2025年10月よりふるさと納税ポータルサイトでのポイント付与が廃止されたため、現在は<strong>「返礼品の還元率・使い勝手そのもの」で選ぶ時代</strong>になっています。中でも旅行好きに人気なのが、寄付額の約30%相当が宿泊割引になる楽天トラベルクーポンです（例：控除上限額が50,000円の場合、50,000円分の寄付で自己負担2,000円を除いた実質負担で15,000円分相当の宿泊クーポンとして活用可能）。</p>
+        <div className="overflow-x-auto bg-white rounded-xl border border-stone-200">
+          <table className="min-w-full text-sm text-left">
+            <thead className="bg-stone-100 text-stone-800">
+              <tr>
+                <th className="px-4 py-2.5 border-b">シミュレーター種別</th>
+                <th className="px-4 py-2.5 border-b">必要な情報</th>
+                <th className="px-4 py-2.5 border-b">おすすめの使い方</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-200 text-stone-700">
+              <tr><td className="px-4 py-2.5 font-semibold">かんたんシミュレーター（当ページ・楽天公式）</td><td className="px-4 py-2.5">年収・家族構成・扶養人数</td><td className="px-4 py-2.5">まずは大まかな上限額を10秒で把握したいときに最適。</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">詳細版シミュレーター（楽天公式）</td><td className="px-4 py-2.5">源泉徴収票の各種控除額・住宅ローン控除・iDeCo</td><td className="px-4 py-2.5">12月の最終寄付前に、1円単位の誤差を減らしたいときに使用。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-stone-500">※確認日：2026年12月13日。最新の控除ルールおよび楽天トラベルクーポンの対象施設は楽天ふるさと納税公式サイトでご確認ください。</p>
+      </section>
     </div>
   );
 }

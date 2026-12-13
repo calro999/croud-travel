@@ -486,6 +486,27 @@ export default function HighwayBusArticlePage() {
         </div>
       </section>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "東京から草津温泉まで高速バスでどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "バスタ新宿などから直通バスで約3時間半〜4時間程度が目安です（道路状況や季節により変動します）。"}}, {"@type": "Question", "name": "冬の雪道でも高速バスは運行していますか？", "acceptedAnswer": {"@type": "Answer", "text": "冬用タイヤやチェーン装備で通常運行されますが、大雪時は遅延や運休の可能性があるため、出発前に運行情報を確認してください。"}}, {"@type": "Question", "name": "草津温泉の宿泊費をお得に抑える方法はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ふるさと納税 控除上限額シミュレーターや楽天トラベル セール・クーポンの活用に加え、年末年始の温泉宿予約と混雑回避ガイドも参考にしてみてください。"}}]}) }} />
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2">2026年12月1日運賃改定対応・発地別バス＆特急草津・四万 比較</h2>
+        <p className="text-sm text-stone-700 leading-relaxed">東京・新宿・上野などから草津温泉バスターミナルへ向かう高速バス（上州ゆめぐり号・東京ゆめぐり号など）は、<strong>2026年12月1日に運賃改定</strong>が行われ、利用日（平日・休前日・繁忙期）に応じたランク別運賃制が導入されています。日帰りで訪れる場合は、現地での滞在時間を確保するため午前発・夕方発の便を選ぶのが基本です。</p>
+        <div className="overflow-x-auto bg-white rounded-xl border border-stone-200">
+          <table className="min-w-full text-sm text-left">
+            <thead className="bg-stone-100 text-stone-800">
+              <tr>
+                <th className="px-4 py-2.5 border-b">出発地・手段</th>
+                <th className="px-4 py-2.5 border-b">所要時間（片道目安）</th>
+                <th className="px-4 py-2.5 border-b">特徴・日帰り滞在の目安</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-200 text-stone-700">
+              <tr><td className="px-4 py-2.5 font-semibold">バスタ新宿（上州ゆめぐり号）</td><td className="px-4 py-2.5">約4時間</td><td className="px-4 py-2.5">便数が最も多く、早朝・午前便を使えば日帰りでも湯畑周辺で4〜5時間程度滞在可能。</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">東京駅八重洲南口（東京ゆめぐり号）</td><td className="px-4 py-2.5">約4時間〜4時間20分</td><td className="px-4 py-2.5">東京駅直結で乗り換えが楽。ネット予約割引の有無を事前に確認。</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">JR特急「草津・四万」＋長野原草津口からバス</td><td className="px-4 py-2.5">約3時間</td><td className="px-4 py-2.5">渋滞の影響を受けにくく定時性が高い。バスより往復総額は上がるが時間重視なら有力。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-stone-500">※確認日：2026年12月13日。2026年12月1日改定後のランク別運賃・正確な発着時刻はJRバス関東およびJR東日本の公式サイトでご確認ください。</p>
+      </section>
       <HubRelatedPosts currentSlug="tokyo-kusatsu-onsen-highway-bus-guide" />
 </div>
   );

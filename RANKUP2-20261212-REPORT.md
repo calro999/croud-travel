@@ -104,3 +104,6 @@
   - 残存秋表現3件（`silver-week-quiet-hidden-hot-springs-hotels-guide`, `silverweek-glamping-outdoor-guide`, `silver-week-glamping-tokai-shizuoka-aichi-guide`）：秋表現残存 **0件**
   - 常設化対象ディレクトリ（31件）：禁止語句・`シルバーウィーク` 残存 **0件**
 - **デプロイ実行**：`git push origin main` による Cloudflare Pages 自動デプロイ（最後の1回のみ実行）
+- **デプロイID（コミットハッシュ）**：`a906519e9c`（Cloudflare Pages 自動デプロイ）
+- **デプロイ実行時刻（JST）**：`2026-12-12 21:55:58 JST`
+- **IndexNow送信結果**：送信時刻 `2026-12-12 21:55:58 JST` ／ HTTPステータス `200` ／ 送信URL件数 `4件`（`noto-airport-pokemon-footbath-guide`, `silver-week-quiet-hidden-hot-springs-hotels-guide`, `silverweek-glamping-outdoor-guide`, `silver-week-glamping-tokai-shizuoka-aichi-guide`）

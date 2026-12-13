@@ -472,6 +472,72 @@
     ]
   },
   {
+    "slug": "furusato-okinawa",
+    "course": "furusato",
+    "courseLabel": "ふるさと納税でお得",
+    "prefSlug": "okinawa",
+    "prefName": "沖縄県",
+    "region": "九州・沖縄",
+    "count": 3,
+    "articles": [
+      {
+        "t": "沖縄の名物グルメ＆観光ガイド！おすすめ温泉宿と宿泊プラン",
+        "u": "/posts/okinawa-famous-things-gourmet-spots-guide/",
+        "p": "okinawa",
+        "pn": "沖縄県",
+        "r": "九州・沖縄",
+        "th": [
+          "onsen",
+          "town",
+          "gourmet"
+        ],
+        "d": "「沖縄県で有名なものは？」「絶対食べるべき名物グルメや日持ちするお土産は？」沖縄の王道名所などの定番観光スポットから、特選石垣牛・もとぶ牛ステーキ・やんばる島豚…"
+      },
+      {
+        "t": "沖縄の高級ホテルにふるさと納税で泊まる｜宿泊クーポンの実質負担と選び方ガイド",
+        "u": "/posts/okinawa-luxury-hotel-furusato-tax-coupon-guide/",
+        "p": "okinawa",
+        "pn": "沖縄県",
+        "r": "九州・沖縄",
+        "th": [
+          "luxury"
+        ],
+        "d": "沖縄の高級リゾートホテルにふるさと納税の宿泊クーポン（楽天トラベルクーポン等）を使ってお得に泊まる方法を解説。寄付額とクーポン額の考え方、12月31日の年末締切…"
+      },
+      {
+        "t": "沖縄おすすめ温泉宿ランキング10選！名湯と露天風呂付き客室",
+        "u": "/posts/okinawa-onsen-ranking-hotels-guide/",
+        "p": "okinawa",
+        "pn": "沖縄県",
+        "r": "九州・沖縄",
+        "th": [
+          "onsen"
+        ],
+        "d": "沖縄県（恩納村・瀬長島琉球温泉・宮古島シギラ黄金温泉・北谷温泉）で本当に泊まるべき温泉旅館・ホテルランキング10選！楽天トラベル高評価の「ＰＧＭホテルリゾート沖…"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "サンプラザホテル＜沖縄県＞",
+        "area": "沖縄県那覇市安里138",
+        "price": "¥2,000〜",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D18195"
+      },
+      {
+        "name": "ダイワロイネットホテル沖縄県庁前",
+        "area": "沖縄県那覇市泉崎1-11-2",
+        "price": "¥4,255〜",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D104526"
+      },
+      {
+        "name": "Ｅｘｃｅｌｌｅｎｃｅ（エクセレンス）＜沖縄県宜野湾市＞",
+        "area": "沖縄県宜野湾市真志喜5-21-11",
+        "price": "¥10,560〜",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D202834"
+      }
+    ]
+  },
+  {
     "slug": "family-hokkaido",
     "course": "family",
     "courseLabel": "家族旅行",
@@ -8139,7 +8205,7 @@
     "prefSlug": "okinawa",
     "prefName": "沖縄県",
     "region": "九州・沖縄",
-    "count": 38,
+    "count": 39,
     "articles": [
       {
         "t": "【沖縄】ホテルサザンヴィレッジ沖縄の宿泊プラン！温泉・客室・料金情報",
@@ -21657,7 +21723,7 @@
     "prefSlug": "okinawa",
     "prefName": "沖縄県",
     "region": "九州・沖縄",
-    "count": 28,
+    "count": 29,
     "articles": [
       {
         "t": "【沖縄・国頭】アダ・ガーデンホテル沖縄の口コミ評価＆滞在ガイド",
@@ -23810,7 +23876,7 @@
     "prefSlug": "tokyo",
     "prefName": "東京都",
     "region": "関東",
-    "count": 53,
+    "count": 54,
     "articles": [
       {
         "t": "東京都観光モデルコース！隠れた秘境と穴場を巡るとおすすめ温泉宿",
@@ -29130,7 +29196,7 @@
     "prefSlug": "miyazaki",
     "prefName": "宮崎県",
     "region": "九州・沖縄",
-    "count": 29,
+    "count": 30,
     "articles": [
       {
         "t": "【宮崎】清武温泉宿泊ガイド！客室・料理・予約のコツ",
@@ -31609,7 +31675,7 @@
     "prefSlug": "tokyo",
     "prefName": "東京都",
     "region": "関東",
-    "count": 56,
+    "count": 57,
     "articles": [
       {
         "t": "東京都観光モデルコース！隠れた秘境と穴場を巡るとおすすめ温泉宿",
@@ -36915,7 +36981,7 @@
     "prefSlug": "miyazaki",
     "prefName": "宮崎県",
     "region": "九州・沖縄",
-    "count": 29,
+    "count": 30,
     "articles": [
       {
         "t": "【宮崎】清武温泉宿泊ガイド！客室・料理・予約のコツ",

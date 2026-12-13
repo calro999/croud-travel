@@ -486,6 +486,30 @@ export default function HighwayBusArticlePage() {
           </table>
         </div>
       </section>
+<section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+  <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2">EX早特21/7・ぷらっとこだま・飛行機・青春18きっぷまで！東京〜京都 格安手段網羅比較</h2>
+  <p className="text-sm text-stone-700 leading-relaxed">夜行バス以外にも、新幹線や在来線・飛行機を組み合わせることで、快適さと安さを両立できる選択肢が複数あります。旅行日までの日数と優先度に合わせて使い分けるのが最安ルート選びのコツです。</p>
+  <div className="overflow-x-auto bg-white rounded-xl border border-stone-200">
+    <table className="min-w-full text-sm text-left">
+      <thead className="bg-stone-100 text-stone-800">
+        <tr>
+          <th className="px-4 py-2.5 border-b">交通手段・割引商品</th>
+          <th className="px-4 py-2.5 border-b">所要時間（片道）</th>
+          <th className="px-4 py-2.5 border-b">特徴・予約条件・向いている人</th>
+        </tr>
+      </thead>
+      <tbody className="divide-y divide-stone-200 text-stone-700">
+        <tr><td className="px-4 py-2.5 font-semibold">夜行高速バス（4列/3列独立）</td><td className="px-4 py-2.5">約7〜8時間</td><td className="px-4 py-2.5">最安3,000円台〜。宿泊費を1泊分浮かせたい人・早朝から観光したい人向け。</td></tr>
+        <tr><td className="px-4 py-2.5 font-semibold">ぷらっとこだま（JR東海ツアーズ）</td><td className="px-4 py-2.5">約3時間40分</td><td className="px-4 py-2.5">前日までの予約で1ドリンク引換券付き。のぞみより安く新幹線の快適さを確保可能。</td></tr>
+        <tr><td className="px-4 py-2.5 font-semibold">EX早特21 / EX早特7（スマートEX）</td><td className="px-4 py-2.5">約2時間15分</td><td className="px-4 py-2.5">21日前・7日前までの事前予約で「のぞみ」普通車指定席が割引に。速さ重視の最有力。</td></tr>
+        <tr><td className="px-4 py-2.5 font-semibold">新幹線＋宿泊パック（ダイナミックパッケージ）</td><td className="px-4 py-2.5">約2時間15分</td><td className="px-4 py-2.5">1泊以上するなら往復新幹線＋ホテルのセット予約が、別々手配より総額で安くなりやすい。</td></tr>
+        <tr><td className="px-4 py-2.5 font-semibold">飛行機（羽田/成田→伊丹/関空＋リムジンバス）</td><td className="px-4 py-2.5">約3時間〜</td><td className="px-4 py-2.5">LCCや早割航空券が安い時期の選択肢。ただし空港〜京都市内の移動費・時間も加算が必要。</td></tr>
+        <tr><td className="px-4 py-2.5 font-semibold">青春18きっぷ（在来線乗り継ぎ）</td><td className="px-4 py-2.5">約8〜9時間</td><td className="px-4 py-2.5">販売期間・連続利用ルールあり。時間に余裕があり鉄道旅そのものを楽しみたい人向け。</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p className="text-xs text-stone-500">※確認日：2026年12月13日。EX早特・ぷらっとこだま・バス運賃は乗車日や繁忙期により変動するため、各公式サイト（スマートEX・JR東海ツアーズ・各バス会社）で最新料金をご確認ください。</p>
+</section>
 <HubRelatedPosts currentSlug="tokyo-kyoto-bus-vs-shinkansen-guide" />
 </div>
   );

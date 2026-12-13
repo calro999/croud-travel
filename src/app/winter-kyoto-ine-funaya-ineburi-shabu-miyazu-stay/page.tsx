@@ -709,6 +709,27 @@ export default function KyotoIneFunayaMiyazuWinterPage() {
           </div>
         </div>
       </section>
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2">伊根ブリしゃぶ・舟屋エリアの宿比較表（提供期間11月〜3月目安）</h2>
+        <p className="text-sm text-stone-700 leading-relaxed">伊根湾の冬の味覚「伊根ブリ」のしゃぶしゃぶは、例年<strong>11月下旬〜3月頃</strong>にかけて提供される季節限定グルメです。舟屋に泊まるか、温泉付きの旅館（奥伊根温泉・天橋立・宮津エリア）に泊まるかで滞在スタイルが大きく変わります。</p>
+        <div className="overflow-x-auto bg-white rounded-xl border border-stone-200">
+          <table className="min-w-full text-sm text-left">
+            <thead className="bg-stone-100 text-stone-800">
+              <tr>
+                <th className="px-4 py-2.5 border-b">宿泊タイプ・エリア</th>
+                <th className="px-4 py-2.5 border-b">ぶりしゃぶ・温泉</th>
+                <th className="px-4 py-2.5 border-b">特徴・選び方の目安</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-200 text-stone-700">
+              <tr><td className="px-4 py-2.5 font-semibold">奥伊根温泉（油屋本館・和亭など）</td><td className="px-4 py-2.5">ぶりしゃぶプランあり・天然温泉</td><td className="px-4 py-2.5">舟屋群から車で約10分。日本海を望む露天風呂と冬のブリ料理を両方楽しみたい方に最適。</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">伊根の舟屋 宿泊施設（一棟貸し等）</td><td className="px-4 py-2.5">素泊まり中心（周辺飲食・仕出し）</td><td className="px-4 py-2.5">海の上に泊まる非日常体験が魅力。温泉は大浴場がない宿が多いため事前確認が必要。</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">天橋立・宮津温泉エリア</td><td className="px-4 py-2.5">冬期ブリ会席・温泉宿多数</td><td className="px-4 py-2.5">伊根まで車で約30分。宿の選択肢と価格帯の幅が広く、観光の拠点にしやすい。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-stone-500">※確認日：2026年12月13日。各宿のぶりしゃぶ提供期間・料金・空室状況は予約サイトでご確認ください。</p>
+      </section>
       <HubRelatedPosts currentSlug="winter-kyoto-ine-funaya-ineburi-shabu-miyazu-stay" />
 </div>
         </section>
