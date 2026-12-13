@@ -20,3 +20,15 @@
 - **全11ページ生成確認**：すべて `out/` に出力済み（`TOTAL_BAD: 0`）
 - **禁止語句**：`プレースホルダー`, `差替用`, `枠ID`, `おすすめ10選おすすめ`, `徹底比較を徹底比較`, `絶景と。。` ＝ **0件**
 - **サイトマップ掲載**：`out/sitemap-posts.xml` に新規4記事すべて掲載確認（`SITEMAP_NEW_4: true`）
+
+## 3. 前回改稿（BATCH2）デプロイ・IndexNow実値
+- **コミットハッシュ**：`67381964d8`
+- **プッシュ時刻（JST）**：`2026-12-13 18:27:05 JST`
+- **IndexNow送信結果**：HTTPステータス `200` ／ 送信URL件数 `11件`
+
+## 4. 今回加筆（BATCH2B）4記事の文字数・ローカル `out/` 検品結果
+- `/posts/miyazaki-car-free-aoshima-udo-bus-1night-guide/`：5,118字 → **8,636字**（HTML 200,295B / 表5 / FAQ7問 / 禁止語句0）
+- `/posts/rotenburo-starry-sky-onsen-ryokan-guide/`：2,909字 → **8,404字**（HTML 198,322B / 表5 / FAQ7問 / 禁止語句0）
+- `/posts/tokyo-atami-odoriko-daytrip-onsen-budget-guide/`：3,184字 → **7,199字**（HTML 195,462B / 表4 / FAQ7問 / 禁止語句0）
+- `/posts/okinawa-luxury-hotel-furusato-tax-coupon-guide/`：2,973字 → **6,735字**（HTML 195,454B / 表4 / FAQ7問 / 禁止語句0）
+- **サイトマップ掲載**：`out/sitemap-posts.xml` に全4件掲載確認（`SITEMAP_ALL_4: true`）
