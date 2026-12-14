@@ -467,3 +467,4 @@ showcase_ehime
 minakami-onsen-tanigawadake-snow-river-roten-guide
 showcase_hiroshima
 winter-family-mie-iseshima-toba-aquarium-guide
+showcase_shiga
