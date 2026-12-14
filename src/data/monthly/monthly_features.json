@@ -25,7 +25,7 @@
         "ふるさと納税 温泉 家族旅行 冬休み",
         "楽天ふるさと納税 トラベル クーポン 使い方"
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "hotels": [
         {
           "hotelNo": 108154,
@@ -332,7 +332,7 @@
         "にごり湯 温泉 露天風呂",
         "電車で行ける 雪見温泉 おすすめ"
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "hotels": [
         {
           "hotelNo": 32482,
@@ -977,7 +977,7 @@
         "冬休み ラグジュアリーホテル カップル",
         "クラブラウンジ 高級ホテル"
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "hotels": [
         {
           "hotelNo": 177985,
@@ -1417,6 +1417,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "38808",
+          "hotelName": "ホテルモントレ　ラ・スール大阪",
+          "rating": 4.26,
+          "minCharge": 4250,
+          "address": "大阪府 大阪市中央区城見2-2-22",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38808/38808.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38808/38808_si.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D38808",
+          "catchCopy": "大阪城の煌めきを望む特等席でふたりだけの聖夜を紡ぐ",
+          "specialHighlight": "JR大阪まで３駅☆ユニバーサルシティまで２０分☆大阪城ホール徒歩７分。宿泊者は天然温泉無料！",
+          "expertReview": "京橋の夜景が窓一面に溶け込む洗練された客室で、大切な人と寄り添うドラマチックな夜。冷えた体に心地よい天然温泉がじんわりと染み渡り、大阪城ホールへと続く余韻すらも愛おしい思い出へと変わる。心ときめく特別な時間がここにあります。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-14 00:17"
+        },
+        {
           "hotelNo": 56778,
           "hotelName": "下呂温泉　ホテルくさかべアルメリア",
           "rating": 4.2,
@@ -1576,7 +1594,7 @@
         "寒ブリ 温泉 旅館",
         "冬休み 温泉 グルメ 食べ放題"
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "hotels": [
         {
           "hotelNo": 183569,
