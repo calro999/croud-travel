@@ -469,3 +469,4 @@ showcase_hiroshima
 winter-family-mie-iseshima-toba-aquarium-guide
 showcase_shiga
 shiga-onsen-ranking-hotels-guide
+showcase_yamanashi
