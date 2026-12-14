@@ -471,3 +471,4 @@ showcase_shiga
 shiga-onsen-ranking-hotels-guide
 showcase_yamanashi
 autumn-kumamoto-kurokawa-10selection
+showcase_aichi
