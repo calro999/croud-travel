@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import combinations from "@/data/quest-combinations.json";
+import questResultGuides from "@/data/questResultGuides.json";
 
 interface Combination {
   slug: string;
@@ -28,6 +29,15 @@ interface Combination {
 }
 
 const ALL_COMBS = combinations as Combination[];
+
+interface QuestResultGuide {
+  lead: string;
+  sections: { h: string; p: string[] }[];
+  course: string[];
+  tips: string[];
+}
+
+const GUIDES = questResultGuides as Record<string, QuestResultGuide>;
 
 export function generateStaticParams() {
   return ALL_COMBS.map((c) => ({ slug: c.slug }));
@@ -68,6 +78,7 @@ export default async function QuestResultPage({
   const { slug } = await params;
   const comb = ALL_COMBS.find((c) => c.slug === slug);
   if (!comb) notFound();
+  const guide = GUIDES[slug];
 
   return (
     <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-8">
@@ -111,6 +122,22 @@ export default async function QuestResultPage({
         </div>
       )}
 
+      {guide && (
+        <section className="space-y-6 rounded-3xl bg-white border border-slate-200 p-6 md:p-8">
+          <p className="text-sm md:text-base text-slate-800 leading-relaxed">{guide.lead}</p>
+          {guide.sections.map((sec) => (
+            <div key={sec.h} className="space-y-2">
+              <h2 className="text-lg font-black text-emerald-950">{sec.h}</h2>
+              {sec.p.map((para, i) => (
+                <p key={i} className="text-sm text-slate-700 leading-relaxed">
+                  {para}
+                </p>
+              ))}
+            </div>
+          ))}
+        </section>
+      )}
+
       <section className="space-y-4">
         <h2 className="text-xl font-black text-emerald-950 border-b border-slate-200 pb-2">
           📜 該当する宿泊ガイド記事
@@ -152,6 +179,33 @@ export default async function QuestResultPage({
               </a>
             ))}
           </div>
+        </section>
+      )}
+
+      {guide && (
+        <section className="space-y-4 rounded-3xl bg-emerald-50 border border-emerald-200 p-6 md:p-8">
+          <h2 className="text-xl font-black text-emerald-950">
+            🚗 車での回り方とモデルコース
+          </h2>
+          <ol className="space-y-2">
+            {guide.course.map((step, i) => (
+              <li key={i} className="text-sm text-slate-800 leading-relaxed">
+                {step}
+              </li>
+            ))}
+          </ol>
+          <h3 className="text-base font-black text-emerald-950 pt-2">
+            {comb.course === "furusato"
+              ? "ふるさと納税旅を快適にするコツ"
+              : "一人旅を快適にするコツ"}
+          </h3>
+          <ul className="space-y-1.5">
+            {guide.tips.map((tip, i) => (
+              <li key={i} className="text-sm text-slate-700 leading-relaxed">
+                ・{tip}
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 
