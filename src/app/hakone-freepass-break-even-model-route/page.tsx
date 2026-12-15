@@ -8,18 +8,18 @@ import SpecialCouponBanner from "@/app/components/SpecialCouponBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/" },
-  title: "箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート",
+  title: "箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルート",
   description:
     "箱根フリーパス（新宿発6,100円）でいくら得する？登山電車・ケーブルカー・ロープウェイ・海賊船・登山バスを通常料金で個別購入した場合（合計約8,200円）との差額比較、元が取れる王道モデルコースと強羅・湯本温泉宿。",
   keywords: ["1泊2日黄金ルート", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   openGraph: {
-    title: "箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート",
+    title: "箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルート",
     description: "箱根フリーパス（新宿発6,100円）でいくら得する？登山電車・ケーブルカー・ロープウェイ・海賊船・登山バスを通常料金で個別購入した場合（合計約8,200円）との差額比較、元が取れる王道モデルコースと強羅・湯本温泉宿。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート",
+    title: "箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルート",
     description: "箱根フリーパス（新宿発6,100円）でいくら得する？登山電車・ケーブルカー・ロープウェイ・海賊船・登山バスを通常料金で個別購入した場合（合計約8,200円）との差額比較、元が取れる王道モデルコースと強羅・湯本温泉宿。",
   }
 };
@@ -215,7 +215,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【箱根フリーパスは本当に元が取れる？】徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート ｜ 日本全国・旅宿クラウド",
+    "headline": "【箱根フリーパスは本当に元が取れる？】通常運賃との差額シミュレーションと1泊2日黄金ルート ｜ 日本全国・旅宿クラウド",
     "description": "箱根フリーパス（新宿発6,100円）でいくら得する？登山電車・ケーブルカー・ロープウェイ・海賊船・登山バスを通常料金で個別購入した場合（合計約8,200円）との差額比較、元が取れる王道モデルコースと強羅・湯本温泉宿。",
     "url": "https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/",
     "publisher": {
@@ -229,7 +229,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【箱根フリーパスは本当に元が取れる？】徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/" }
+      { "@type": "ListItem", "position": 2, "name": "【箱根フリーパスは本当に元が取れる？】通常運賃との差額シミュレーションと1泊2日黄金ルート ｜ 日本全国・旅宿クラウド", "item": "https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/" }
     ]
   };
 
@@ -245,7 +245,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
             関東・首都圏 交通パス収支シミュレーション 2026
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「箱根フリーパスは本当に元が取れる？」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300"> 徹底検証！通常運賃との差額シミュレーション </span> <br /> ＆1泊2日黄金ルート解説</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-6">「箱根フリーパスは本当に元が取れる？」<br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300"> 通常運賃との差額シミュレーション </span> <br /> ＆1泊2日黄金ルート解説</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -283,7 +283,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート"} url={"https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/"} />
+        <ShareButtons title={"箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルート"} url={"https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/"} />
       </div>
 
       {/* 楽天トラベル公式スペシャルバナー */}
@@ -295,7 +295,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルートでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Q. 「通常運賃との差額シミュレーションと1泊2日黄金ルート」を効率よく巡るコツは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルートでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。"}}, {"@type": "Question", "name": "Q. 事前準備や持ち物で注意すべきポイントは？", "acceptedAnswer": {"@type": "Answer", "text": "A. 楽天トラベルで予約する際は、無料駐車場の台数・予約要否、露天風呂付き客室や部屋食プランの有無、そして5と0のつく日クーポンや早期割引プランの対象期間を事前に比較確認しておくと安心です。"}}]}) }}
       />
         {/* セクション1：通常運賃 vs 箱根フリーパス 徹底数字検証 */}
         <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-emerald-100">
@@ -601,16 +601,16 @@ export default function HakoneFreepassBreakEvenRoutePage() {
         <section className="bg-stone-50 rounded-2xl p-6 md:p-10 border border-stone-200/80 mb-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-2.5 h-8 bg-amber-500 rounded-full" />
-            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルートの旅ノウハウ</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-stone-900">よくある質問（FAQ）と通常運賃との差額シミュレーションと1泊2日黄金ルートの旅ノウハウ</h2>
           </div>
           <div className="space-y-4">
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
               <summary className="font-bold text-stone-900 cursor-pointer flex items-center justify-between text-sm md:text-base">
-                <span>Q. 「徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート」を効率よく巡るコツは？</span>
+                <span>Q. 「通常運賃との差額シミュレーションと1泊2日黄金ルート」を効率よく巡るコツは？</span>
                 <span className="text-amber-500 font-bold group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <p className="mt-3 text-xs md:text-sm text-stone-600 leading-relaxed">
-                A. 箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルートでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
+                A. 箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルートでは、最寄り駅からの送迎バス運行時間やチェックイン時刻（通常15:00）から逆算し、午前中に主要な景勝地・寺社・市場を巡り、午後は宿の天然温泉や地元食材の会席料理をゆっくり堪能する行程が最も満足度の高い回り方です。
               </p>
             </details>
             <details className="bg-white p-4 md:p-6 rounded-xl border border-stone-200/60 group">
@@ -627,7 +627,7 @@ export default function HakoneFreepassBreakEvenRoutePage() {
       </main>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート"} url={"https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/"} />
+        <ShareButtons title={"箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルート"} url={"https://croud-travel.pages.dev/hakone-freepass-break-even-model-route/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">

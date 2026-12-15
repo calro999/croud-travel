@@ -108,7 +108,7 @@ export default async function FeaturesPage() {
             </h2>
           </div>
           <span className="text-xs text-emerald-300/80 font-bold bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-500/30">
-            全宿口コミ・料金・プラン徹底検証済み
+            全宿の口コミ・料金・プランを比較
           </span>
         </div>
 

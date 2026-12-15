@@ -292,7 +292,7 @@ export default function OsakaDepartureDaytripBusTourPage() {
             </div>
             <h2 className="text-xl md:text-2xl font-black text-slate-900">日帰りバスツアー vs 自家用車 vs 特急電車 比較対決</h2>
             <p className="text-xs md:text-sm text-slate-600 mt-1">
-              特に「カニツアー」「温泉ツアー」において、なぜ関西では日帰りバスツアーが圧倒的に支持されるのかを徹底検証。
+              特に「カニツアー」「温泉ツアー」において、なぜ関西では日帰りバスツアーが圧倒的に支持されるのかを、口コミ評価と宿の特徴から比べます。
             </p>
           </div>
 

@@ -319,12 +319,12 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [ADDress（アドレス）とは？チケット制で泊まる多拠点居住【2枚9,800円の料金と使い方】](https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/): ADDress（アドレス）（全国）
 - [宮崎一泊二日 車なしモデルコース｜宮崎空港から青島・鵜戸神宮をバスで巡る行程表と宿選び](https://croud-travel.pages.dev/posts/miyazaki-car-free-aoshima-udo-bus-1night-guide/): undefined（undefined）
 - [沖縄の高級ホテルにふるさと納税で泊まる｜宿泊クーポンの実質負担と選び方ガイド](https://croud-travel.pages.dev/posts/okinawa-luxury-hotel-furusato-tax-coupon-guide/): undefined（undefined）
 - [露天風呂から星空が見える温泉宿ガイド｜観察条件・月齢の目安・曇りの日の楽しみ方](https://croud-travel.pages.dev/posts/rotenburo-starry-sky-onsen-ryokan-guide/): undefined（undefined）
 - [東京から熱海「踊り子」日帰り温泉の総額はいくら？交通費・入浴・昼食の予算比較表](https://croud-travel.pages.dev/posts/tokyo-atami-odoriko-daytrip-onsen-budget-guide/): undefined（undefined）
 - [ポケモンジェット青が就航｜のと里山ポケモン・ウィズ・ユー空港への行き方と能登旅行の楽しみ方](https://croud-travel.pages.dev/posts/noto-pokemon-jet-blue-guide/): のと里山ポケモン・ウィズ・ユー空港（石川県）
-- [ADDress（アドレス）とは？月額9,800円からの多拠点居住サブスク【料金・使い方・向いている人】](https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/): ADDress（アドレス）（全国）
 - [二拠点生活の費用はいくら？賃貸・マンスリー・ホテル・ADDressを月額比較](https://croud-travel.pages.dev/posts/dual-living-cost-simulation-comparison-guide/): 二拠点生活費用比較（全国）
 - [二拠点生活・ワーケーションを続けられる仕事とは？キャリアの見直し方と比較](https://croud-travel.pages.dev/posts/dual-living-work-career-review-zapass-guide/): ZaPASSコーチングキャリア（全国）
 - [じゃらんvs楽天トラベルどっちが安い？レートパリティ・クーポン・ポイント還元を徹底比較](https://croud-travel.pages.dev/posts/jalan-vs-rakuten-travel-cheapest-comparison-guide/): じゃらんnet・楽天トラベル比較（全国）

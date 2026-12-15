@@ -422,7 +422,7 @@ export default function AtamiIzuRainyDayIndoorMuseumSpaPage() {
         <section className="bg-stone-900/60 rounded-2xl p-6 sm:p-8 border border-amber-900/60">
           <h2 className="text-lg font-bold text-white mb-2 flex items-center gap-2">熱海・伊豆旅行の役立つ関連ガイド</h2>
           <p className="text-xs text-amber-200/80 mb-4">
-            日帰り温泉ランチや旅行費用の徹底検証ガイドも合わせてお読みいただけます。
+            日帰り温泉ランチや旅行費用の比較ガイドも合わせてお読みいただけます。
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

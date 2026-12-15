@@ -210,7 +210,7 @@ export default function KyotoCoupleLuxuryRyokanPage() {
                   金沢 vs 京都 どっちに行く？古都の魅力徹底比較
                 </span>
                 <span className="text-[11px] text-stone-500">
-                  風情ある街並み、美食、カップルでの歩きやすさ・混雑回避を本音レビュー
+                  風情ある街並み、美食、カップルでの歩きやすさ・混雑回避を口コミと立地から比べる
                 </span>
               </div>
             </Link>

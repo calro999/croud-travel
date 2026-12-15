@@ -164,7 +164,7 @@ export default function OsakaAmazingPassPage() {
               02
             </div>
             <div>
-              <h2 className="text-2xl font-bold text-slate-900">【徹底検証】通常料金 vs 大阪周遊パス 収支表</h2>
+              <h2 className="text-2xl font-bold text-slate-900">通常料金と大阪周遊パスの収支を比べる</h2>
               <p className="text-xs text-rose-700 font-medium">王道スポットを1日巡った場合のリアルな差額</p>
             </div>
           </div>

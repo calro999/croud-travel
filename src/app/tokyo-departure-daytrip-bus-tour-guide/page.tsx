@@ -292,7 +292,7 @@ export default function TokyoDepartureDaytripBusTourPage() {
           </div>
         </section>
 
-        {/* ⚖️ 2. 日帰りバスツアー vs 車・電車 コスパ・快適度徹底検証 */}
+        {/* ⚖️ 2. 日帰りバスツアー vs 車・電車 コスパ・快適度比較 */}
         <section className="bg-white rounded-3xl p-6 md:p-10 border border-emerald-100 shadow-sm space-y-6">
           <div className="border-b border-emerald-100 pb-4">
             <div className="flex items-center gap-2 text-emerald-700 font-extrabold text-xs tracking-wider uppercase mb-1">

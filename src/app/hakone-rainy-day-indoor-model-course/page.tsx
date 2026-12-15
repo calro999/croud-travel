@@ -547,7 +547,7 @@ export default function HakoneRainyDayIndoorCoursePage() {
               <span className="text-xs font-bold text-cyan-400 block mb-1">費用シミュレーション 💰</span>
               <h3 className="text-sm font-bold text-white group-hover:text-cyan-200 transition-colors">【箱根旅行 費用】日帰り・1泊2日いくら？フリーパス活用の交通費＆宿泊相場</h3>
               <p className="text-xs text-slate-400 mt-1">
-                ロマンスカー代や美術館入場料、旅館相場を徹底検証した実用的な予算ガイド。
+                ロマンスカー代や美術館入場料、旅館相場を口コミと公式情報から比べた実用的な予算ガイド。
               </p>
             </Link>
 

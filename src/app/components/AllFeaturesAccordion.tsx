@@ -10395,9 +10395,9 @@ export default function AllFeaturesAccordion() {
               <Link
                 href="/hakone-freepass-break-even-model-route/"
                 className="px-2.5 py-1 text-[11px] font-semibold text-stone-700 bg-white hover:bg-emerald-700 hover:text-white rounded-lg border border-stone-200/80 shadow-2xs transition truncate max-w-[200px]"
-                title="箱根フリーパスは本当に元が取れる？：徹底検証！通常運賃との差額シミュレーション＆1泊2日黄金ルート"
+                title="箱根フリーパスは本当に元が取れる？：通常運賃との差額シミュレーション＆1泊2日黄金ルート"
               >
-                箱根フリーパスは本当に元が取れる？：徹底検証
+                箱根フリーパスは本当に元が取れる？：比較と選び方
               </Link>
               <Link
                 href="/hakone-gora-luxury-stay/"

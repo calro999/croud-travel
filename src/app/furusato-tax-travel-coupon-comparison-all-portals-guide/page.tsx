@@ -63,7 +63,7 @@ export default function FurusatoTravelCouponComparisonAllPortalsGuidePage() {
         <header className="space-y-4 border-b border-stone-200 pb-8">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-amber-100 text-amber-900 font-bold text-xs rounded-full">
             <span>⚖️</span>
-            <span>2026-2027年最新版・ポータル徹底検証</span>
+            <span>2026-2027年最新版・ポータル比較</span>
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold text-stone-950 font-journal-serif leading-tight">
             【主要9社横断比較】ふるさと納税旅行クーポンの方式ぜんぶ比較！有効期限・あとから適用・向いている人完全ガイド

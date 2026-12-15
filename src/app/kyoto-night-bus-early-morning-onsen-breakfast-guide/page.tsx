@@ -434,7 +434,7 @@ export default function KyotoEarlyMorningGuidePage() {
                 <span className="text-[11px] text-rose-600 font-semibold mb-1 block">交通比較</span>
                 <h3 className="font-bold text-sm text-slate-800 mb-1">【東京〜京都】新幹線 vs 高速夜行バス 徹底比較！</h3>
                 <p className="text-xs text-slate-500">
-                  料金差額・所要時間・体力の消耗度を徹底検証。おすすめの夜行便運行会社も紹介。
+                  料金差額・所要時間・体力の消耗度を、口コミ評価と宿の特徴から比べます。おすすめの夜行便運行会社も紹介。
                 </p>
               </div>
               <span className="text-xs text-rose-600 font-bold mt-3 inline-flex items-center gap-1">
