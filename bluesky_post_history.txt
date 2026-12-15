@@ -475,3 +475,4 @@ showcase_aichi
 silverweek-earlybird-family-resorts-guide
 showcase_yamanashi
 gifu-onsen-ranking-hotels-guide
+showcase_wakayama
