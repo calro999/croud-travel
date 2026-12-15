@@ -477,3 +477,4 @@ showcase_yamanashi
 gifu-onsen-ranking-hotels-guide
 showcase_wakayama
 kurokawa-onsen-yuakari-snow-noten-aso-guide
+showcase_tokushima
