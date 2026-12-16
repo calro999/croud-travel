@@ -118,6 +118,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "31366",
+          "hotelName": "鬼怒川温泉　鬼怒川グランドホテル　夢の季（ゆめのとき）",
+          "rating": 4.52,
+          "minCharge": 14300,
+          "address": "栃木県 日光市鬼怒川温泉大原1021",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31366/31366.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31366/31366_kan1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31366",
+          "catchCopy": "豊かな緑に抱かれた九つの湯船で、心ほぐれる渓谷の休日を。",
+          "specialHighlight": "【９つの湯めぐり】緑美しい山並みに包まれて、四季の味わいと天然温泉で喧騒から離れた癒しの季に。",
+          "expertReview": "栃木の豊かな山並みが窓辺いっぱいに広がる鬼怒川グランドホテル夢の季。木々のざわめきを聞きながら浸かる天然温泉は、大浴場や露天風呂、そして趣向を凝らした貸切風呂に至るまで、旅人の身体を芯から温めてくれます。細やかな心づかいが光るおもてなしと四季折々の美食に包まれ、静かな時が流れる極上の滞在をご堪能ください。",
+          "planHighlights": [
+            "天然温泉",
+            "離れの隠れ宿"
+          ],
+          "addedAt": "2026-12-16 20:03"
+        },
+        {
           "hotelNo": 142601,
           "hotelName": "全室オーシャンフロントの宿　河津温泉郷　海遊亭",
           "rating": 4.52,
@@ -351,6 +369,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "28764",
+          "hotelName": "中禅寺温泉　湖畔の見える露天風呂　日光山水",
+          "rating": 5.0,
+          "minCharge": null,
+          "address": "栃木県 日光市中宮祠2478",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28764/28764.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28764/28764_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28764",
+          "catchCopy": "凍てつく中禅寺湖を望み、雪景色に包まれる湖畔の隠れ家",
+          "specialHighlight": "日光中禅寺湖の目の前に建ち湖を一望できる宿。素朴な自然の味覚を用いた料理が好評！",
+          "expertReview": "凛とした冬の空気が湖面をわたる奥日光。窓の外には粉雪を纏った木々と銀世界が広がり、湯煙立ち上る露天風呂からは絵画のような中禅寺湖の絶景が一望できます。芯まで温まったあとは、土地の恵みを映した素朴なご馳走が胃袋と心を満たしてくれる冬ごもりの特等席です。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-16 20:03"
         },
         {
           "hotelNo": 6255,
@@ -1649,6 +1685,25 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "10893",
+          "hotelName": "塩原温泉　割烹旅館　湯の花荘",
+          "rating": 4.83,
+          "minCharge": 35200,
+          "address": "栃木県 那須塩原市塩原323",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/10893/10893.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/10893/10893_rm.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D10893",
+          "catchCopy": "箒川のせせらぎを聞きながら源泉かけ流しの湯と極上の旬味に浸る夜",
+          "specialHighlight": "客室は全て渓流に面しており、源泉100％掛け流しの温泉と毎月変わりの季節料理をご堪能下さい。",
+          "expertReview": "窓を開ければ渓谷を渡る冬の冷気が心地よく、全室から望む箒川の清らかな流れが旅の心を解きほぐします。源泉百パーセントの豊かな湯に身を委ねたあとは、旬の素材が織りなす毎月変わりの贅沢な膳に舌鼓を。細やかな心づくしのおもてなしに包まれ、一年を締めくくるにふさわしい温もりのひとときが流れます。",
+          "planHighlights": [
+            "天然温泉",
+            "季節の会席料理",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-16 20:03"
         },
         {
           "hotelNo": 128470,
