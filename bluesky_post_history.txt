@@ -486,3 +486,4 @@ osaka-onsen-ranking-hotels-guide
 showcase_gifu
 hiroshima-onsen-ranking-hotels-guide
 showcase_ibaraki
+mie-onsen-ranking-hotels-guide
