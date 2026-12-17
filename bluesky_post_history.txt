@@ -488,3 +488,4 @@ hiroshima-onsen-ranking-hotels-guide
 showcase_ibaraki
 mie-onsen-ranking-hotels-guide
 showcase_tottori
+monthly-feature-december-snow-view-onsen-retreat
