@@ -81,6 +81,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "109187",
+          "hotelName": "河津七滝　渓流温泉茶寮　水鞠（ＭＩＺＵＭＡＲＩ）（旧：旬彩つりばし）",
+          "rating": 4.8,
+          "minCharge": 53900,
+          "address": "静岡県 賀茂郡河津町梨本424-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109187/109187.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109187/109187_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D109187",
+          "catchCopy": "清流のせせらぎと自家源泉の湯煙に包まれる、河津の隠れ茶寮",
+          "specialHighlight": "全室自家源泉かけ流しの露天風呂付き＋伊豆の山海の幸をいただく懐石料理が自慢　お子様連れ旅行や一人旅も",
+          "expertReview": "窓を開ければ、天城の豊かな森から吹き抜ける風が頬をなで、耳を澄ませばすぐそばを流れる渓流の調べが心地よく響く。すべての客室にしつらえられた自家源泉かけ流しの露天風呂では、豊かな湯が惜しみなく溢れ、湯面から立ち上る湯煙が木々の緑と溶け合う。伊豆の山海の恵みを丹念に仕込んだ懐石料理の香ばしい湯気が食欲をそそり、心身の奥底から深い寛ぎに満たされていく。",
+          "planHighlights": [
+            "客室露天風呂",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 12:17"
+        },
+        {
           "hotelNo": 31754,
           "hotelName": "伊豆今井浜温泉　今井荘",
           "rating": 4.7,
@@ -529,6 +547,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-17 09:17"
+        },
+        {
+          "hotelNo": "130489",
+          "hotelName": "濁河温泉　湯元館",
+          "rating": 4.5,
+          "minCharge": null,
+          "address": "岐阜県 下呂市小坂町濁河温泉",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130489/130489.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130489/130489_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130489",
+          "catchCopy": "白銀の御嶽山懐に抱かれ、源泉かけ流しの湯と手料理で心解ける冬の隠れ家。",
+          "specialHighlight": "お風呂は内湯、露天共に２４時間入浴可能。夕食/朝食は広間で、当館自慢の手作り料理を。",
+          "expertReview": "標高千八百メートルの山深き地に、しんしんと雪が降り積もる季節。御嶽山の雄大な息吹を感じる濁河温泉では、二十四時間いつでも源泉そのままの湯を満喫できます。湯けむりの向こうに広がる純白の森を眺めながら湯船に身を委ねれば、芯から身体が温まります。広間で囲む温かな手作り料理の香りが、冷えた夜のひとときを心身ともに満たしてくれます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 12:17"
         },
         {
           "hotelNo": 2507,
@@ -1263,6 +1299,24 @@
           "addedAt": "2026-12-03 15:17"
         },
         {
+          "hotelNo": "71921",
+          "hotelName": "ホテル京阪　ユニバーサル・タワー",
+          "rating": 4.58,
+          "minCharge": 5330,
+          "address": "大阪府 大阪市此花区島屋6-2-45",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/71921/71921.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/71921/71921_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D71921",
+          "catchCopy": "きらめく夜景と天然温泉がふたりの聖夜をドラマチックに包み込む特等席。",
+          "specialHighlight": "駅・USJ徒歩スグのオフィシャルホテル！31階天然展望温泉（有料）は大人気",
+          "expertReview": "パークの熱気から一歩踏み出せば、地上百メートルの天空へと誘われるオフィシャルタワー。窓の向こうに広がる大阪ベイエリアの宝石を散りばめたような夜景が、ふたりのクリスマスをドラマチックに演出します。旅の疲れを優しく解きほぐす31階の天然展望温泉からは、星空と街の灯りが溶け合う幻想的なパノラマビューを満喫でき、心まで温まる忘れられない聖夜のひとときが約束されます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 12:17"
+        },
+        {
           "hotelNo": "2055",
           "hotelName": "オークラアクトシティホテル浜松（オークラホテルズ＆リゾーツ）",
           "rating": 4.57,
@@ -1900,6 +1954,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-03 12:17"
+        },
+        {
+          "hotelNo": "70800",
+          "hotelName": "由布院温泉　御宿　なか屋",
+          "rating": 4.65,
+          "minCharge": 12100,
+          "address": "大分県 由布市湯布院町川上1530-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70800/70800.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70800/70800_he.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70800",
+          "catchCopy": "窓一面に豊後富士を仰ぎ、心ときめく湯の香に包まれる一軒。",
+          "specialHighlight": "■□全部屋から豊後富士『由布岳』を眺望！□■故郷の我が家に戻ってきたように気兼ねなく寛げる宿。",
+          "expertReview": "朝霧が晴れゆく窓の向こう、圧倒的な存在感を放つ豊後富士・由布岳が凛とそびえる。観光の喧騒から一歩奥へ入った静寂の地に佇むこの宿では、おだやかな温もりに満ちた時間がゆっくりと流れゆく。手足を伸ばして満たされる名湯のあとに待っているのは、旅の疲れを優しく解きほぐす至福の美食体験。まるですべてを包み込む故郷の我が家のような温もりに抱かれながら、一年を締めくくる贅沢な夜が静かに更けていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 12:17"
         },
         {
           "hotelNo": 167575,
