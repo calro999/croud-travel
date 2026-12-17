@@ -1,4 +1,12 @@
-# 全国・複数県の宿泊・観光記事（371件）
+# 全国・複数県の宿泊・観光記事（372件）
+
+## 1か月だけ別の街で暮らしたいのに、賃貸を借りるほどでもなくて困る
+- 記事: https://croud-travel.pages.dev/posts/hotel-monthly-stay-one-month-worry-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/hotel-monthly-stay-one-month-worry-guide.md
+- 宿泊施設名: goodroomサブスくらし
+- エリア: 全国
+
+1か月だけ別の街で暮らしたいのに賃貸を借りるほどでもない人へ。ホテル・マンスリー滞在の総額を、管理費・会員費・初回登録料・人数追加・駐車場代まで足して14泊と30泊で試算し、キャンセル条件と向かない人も整理しました。
 
 ## ADDress（アドレス）とは？チケット制で泊まる多拠点居住【2枚9,800円の料金と使い方】
 - 記事: https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/

@@ -319,6 +319,7 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [1か月だけ別の街で暮らしたいのに、賃貸を借りるほどでもなくて困る](https://croud-travel.pages.dev/posts/hotel-monthly-stay-one-month-worry-guide/): goodroomサブスくらし（全国）
 - [ADDress（アドレス）とは？チケット制で泊まる多拠点居住【2枚9,800円の料金と使い方】](https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/): ADDress（アドレス）（全国）
 - [宮崎一泊二日 車なしモデルコース｜宮崎空港から青島・鵜戸神宮をバスで巡る行程表と宿選び](https://croud-travel.pages.dev/posts/miyazaki-car-free-aoshima-udo-bus-1night-guide/): undefined（undefined）
 - [沖縄の高級ホテルにふるさと納税で泊まる｜宿泊クーポンの実質負担と選び方ガイド](https://croud-travel.pages.dev/posts/okinawa-luxury-hotel-furusato-tax-coupon-guide/): undefined（undefined）
@@ -378,4 +379,3 @@
 - [登別温泉【12月】おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hokkaido-noboribetsu-10selection/): 登別温泉おすすめ温泉宿10選（北海道）
 - [小樽おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hokkaido-otaru-10selection/): 小樽おすすめ温泉宿10選（北海道）
 - [札幌・定山渓おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hokkaido-sapporo-10selection/): 札幌・定山渓おすすめ温泉宿10選（北海道）
-- [有馬温泉おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hyogo-arima-10selection/): 有馬温泉おすすめ温泉宿10選（兵庫県）
