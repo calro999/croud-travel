@@ -331,3 +331,5 @@ last_modified: "2026-11-27"
  "@id": "https://croud-travel.pages.dev/posts/spring-vacation-college-students-early-summer-island-trip-guide"
  }
 }
+
+関連記事：レンタカー料金は免責補償を足した総額で比べる方法もあわせてご覧ください。

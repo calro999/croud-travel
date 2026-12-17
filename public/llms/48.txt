@@ -1,4 +1,28 @@
-# 全国・複数県の宿泊・観光記事（372件）
+# 全国・複数県の宿泊・観光記事（375件）
+
+## 格安航空券、予定が変わったらキャンセル料で損しそうで買えない
+- 記事: https://croud-travel.pages.dev/posts/flight-ticket-cancel-fee-worry-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/flight-ticket-cancel-fee-worry-guide.md
+- 宿泊施設名: ena（イーナ）
+- エリア: 全国
+
+格安航空券の取消では航空会社の取消料に予約サイトの手続料金が加わります。enaの手配手数料と変更・取消手続料金5,500円、返金されない取扱料金まで含め、予定が変わったときの損失の試算方法を整理しました。
+
+## レンタカーの料金、免責補償を足したら結局いくらになるのか分からない
+- 記事: https://croud-travel.pages.dev/posts/rentacar-total-price-insurance-worry-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/rentacar-total-price-insurance-worry-guide.md
+- 宿泊施設名: たびらいレンタカー
+- エリア: 全国
+
+レンタカーの表示料金に免責補償やカーナビ、ETC車載器が含まれるかはサイトごとに違います。たびらいレンタカーの補償込み表示と、NOC・乗り捨て・キャンセル条件まで含めた総額の比べ方を整理しました。
+
+## スーツケース、何リットルを選べばいいか分からなくて買い替えを迷う
+- 記事: https://croud-travel.pages.dev/posts/suitcase-size-weight-carryon-worry-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/suitcase-size-weight-carryon-worry-guide.md
+- 宿泊施設名: LDUVIN
+- エリア: 全国
+
+スーツケースの容量は泊数から逆算し、機内持ち込みは外寸と重さで決まります。LDUVINのサイズ目安、フロントオープンの向き不向き、180日品質保証、アルミモデルの重さまで購入前に確認する順番で整理しました。
 
 ## 1か月だけ別の街で暮らしたいのに、賃貸を借りるほどでもなくて困る
 - 記事: https://croud-travel.pages.dev/posts/hotel-monthly-stay-one-month-worry-guide/

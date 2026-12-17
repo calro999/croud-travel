@@ -319,6 +319,9 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [格安航空券、予定が変わったらキャンセル料で損しそうで買えない](https://croud-travel.pages.dev/posts/flight-ticket-cancel-fee-worry-guide/): ena（イーナ）（全国）
+- [レンタカーの料金、免責補償を足したら結局いくらになるのか分からない](https://croud-travel.pages.dev/posts/rentacar-total-price-insurance-worry-guide/): たびらいレンタカー（全国）
+- [スーツケース、何リットルを選べばいいか分からなくて買い替えを迷う](https://croud-travel.pages.dev/posts/suitcase-size-weight-carryon-worry-guide/): LDUVIN（全国）
 - [1か月だけ別の街で暮らしたいのに、賃貸を借りるほどでもなくて困る](https://croud-travel.pages.dev/posts/hotel-monthly-stay-one-month-worry-guide/): goodroomサブスくらし（全国）
 - [ADDress（アドレス）とは？チケット制で泊まる多拠点居住【2枚9,800円の料金と使い方】](https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/): ADDress（アドレス）（全国）
 - [宮崎一泊二日 車なしモデルコース｜宮崎空港から青島・鵜戸神宮をバスで巡る行程表と宿選び](https://croud-travel.pages.dev/posts/miyazaki-car-free-aoshima-udo-bus-1night-guide/): undefined（undefined）
@@ -376,6 +379,3 @@
 - [【12月】弘前おすすめ温泉宿10選｜弘前おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-aomori-hirosaki-10selection/): 弘前おすすめ温泉宿10選（青森県）
 - [あわら温泉おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-fukui-awara-10selection/): あわら温泉おすすめ温泉宿10選（福井県）
 - [【12月】函館・湯の川温泉おすすめ温泉宿10選｜函館・湯の川温泉おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hokkaido-hakodate-10selection/): 函館・湯の川温泉おすすめ温泉宿10選（北海道）
-- [登別温泉【12月】おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hokkaido-noboribetsu-10selection/): 登別温泉おすすめ温泉宿10選（北海道）
-- [小樽おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hokkaido-otaru-10selection/): 小樽おすすめ温泉宿10選（北海道）
-- [札幌・定山渓おすすめ10選！温泉と美食プラン](https://croud-travel.pages.dev/posts/december-hokkaido-sapporo-10selection/): 札幌・定山渓おすすめ温泉宿10選（北海道）
