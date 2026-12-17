@@ -495,3 +495,4 @@ showcase_tokyo
 oita-onsen-ranking-hotels-guide
 showcase_hyogo
 ehime-onsen-ranking-hotels-guide
+showcase_fukushima
