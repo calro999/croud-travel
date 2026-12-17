@@ -135,6 +135,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "30918",
+          "hotelName": "若松屋旅館",
+          "rating": 4.67,
+          "minCharge": 11000,
+          "address": "熊本県 上天草市大矢野町登立369-66",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30918/30918.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30918/30918_s.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30918",
+          "catchCopy": "天草の荒波が育んだ天然地魚を味わい尽くす絶景の隠れ宿",
+          "specialHighlight": "楽天トラベル０６年、お食事満足度部門、九州で５位になりました。是非天然の地魚料理をご堪能ください",
+          "expertReview": "島々の間にきらめく有明海の潮風を感じながら、至福の美食体験が待っている。料理長が腕を振るうのは、しおかぜに揉まれたばかりの天然地魚の数々。確かな目利きで仕入れた瑞々しい海の幸が食卓を彩り、ひと口ごとに広がる圧倒的な旨みが旅人の心を深く満たしていく。波音を子守歌に海原を眺める、贅沢な時間がここにある。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 18:17"
+        },
+        {
           "hotelNo": 135426,
           "hotelName": "浜名湖オーベルジュキャトルセゾン",
           "rating": 4.56,
@@ -693,6 +710,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "7734",
+          "hotelName": "八幡平温泉郷　八幡平ハイツ",
+          "rating": 4.36,
+          "minCharge": 13870,
+          "address": "岩手県 八幡平市八幡平温泉郷",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7734/7734.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7734/7734_fu.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7734",
+          "catchCopy": "舞い散る雪と硫黄の香りに包まれる、八幡平の白銀露天風呂",
+          "specialHighlight": "新緑、紅葉、雪景色と移ろいゆく八幡平とほのかに硫黄の香り漂う温泉を満喫できる天然温泉の宿。",
+          "expertReview": "凛とした冬の空気が満ちる八幡平温泉郷。しんしんと雪が積もる庭園を眺めながら、乳白色の湯に身体を沈めれば、じんわりと芯から温まる至福の時間が訪れる。チェックインの温かなおしぼりという細やかな心遣いも心地よく、窓の外に広がる純白の銀世界を眺めながら、静かに過ごす大人の冬ごもりにふさわしい。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 18:17"
         },
         {
           "hotelNo": 80467,
@@ -1352,6 +1387,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-17 12:17"
+        },
+        {
+          "hotelNo": "178689",
+          "hotelName": "ハイアットリージェンシー横浜",
+          "rating": 4.57,
+          "minCharge": 11770,
+          "address": "神奈川県 横浜市中区山下町280-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178689/178689.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D178689",
+          "catchCopy": "歴史薫る日本大通りで紡ぐ、きらめく港町の聖夜",
+          "specialHighlight": "《2020年開業》歴史情緒漂う日本大通りエリアに立地◆山下公園、横浜中華街まで徒歩すぐ",
+          "expertReview": "開港の歴史息づく日本大通りに佇むハイアットリージェンシー横浜。山下公園や中華街へも歩いてすぐの好立地にあり、洗練された空間と温かなホスピタリティがふたりの特別な時間を優しく包み込みます。窓の外に広がる横浜の美しい夜景とともに、忘れられない冬のドラマチックなひとときをお過ごしください。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 18:17"
         },
         {
           "hotelNo": "2055",
@@ -2099,6 +2151,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-03 15:17"
+        },
+        {
+          "hotelNo": "188047",
+          "hotelName": "氷見旅館　たきの荘",
+          "rating": 4.62,
+          "minCharge": 5000,
+          "address": "富山県 氷見市北大町7-38",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/188047/188047.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D188047",
+          "catchCopy": "冬の日本海が育んだ極上の氷見寒ブリと歴史薫る料亭の佇まいに浸る贅沢な夜。",
+          "specialHighlight": "「ひみ番屋街」まで徒歩3分！！氷見や富山観光の拠点としてご利用くださいませ。",
+          "expertReview": "かつての料亭の趣をそのままに残す数寄屋の空間には、しっとりとした大人の時間が流れている。きりりと冷えた潮風を感じて戸を開ければ、すぐ目の前には活気あるひみ番屋街の賑わいが広がる。脂がのりきった冬の味覚を頬張り、芯から温まる湯に身を委ねれば、一年の終わりにふさわしい至福の余韻が静かに心を満たしていく。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 18:17"
         },
         {
           "hotelNo": 53097,

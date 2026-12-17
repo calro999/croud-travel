@@ -493,3 +493,4 @@ showcase_oita
 monthly-hotel-december-snow-view-onsen-retreat-28764
 showcase_tokyo
 oita-onsen-ranking-hotels-guide
+showcase_hyogo
