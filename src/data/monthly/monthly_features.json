@@ -28,6 +28,24 @@
       "updatedAt": "2026-12-17",
       "hotels": [
         {
+          "hotelNo": "4903",
+          "hotelName": "葛城北の丸",
+          "rating": 4.91,
+          "minCharge": 12540,
+          "address": "静岡県 袋井市宇刈2505-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4903/4903.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4903/4903_heya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4903",
+          "catchCopy": "荘厳な城郭の趣に抱かれ、四季の庭園と美食に酔いしれる雅な休日",
+          "specialHighlight": "日本建築の伝統美×美食とワイン×四季折々の庭園が奏でるヤマハのリゾート",
+          "expertReview": "遠州の豊かな緑に包まれた門をくぐれば、伝統的な日本建築が織りなす圧倒的な美の世界が広がる。手入れの行き届いた広大な庭園を一望し、四季折々の風に揺れる木々を眺めながら歩く時間は、何物にも代えがたい贅沢。厳選された美食とワインに心が満たされる、ヤマハが創出した極上のリゾート滞在がここにあります。",
+          "planHighlights": [
+            "季節の会席料理",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 09:17"
+        },
+        {
           "hotelNo": 108154,
           "hotelName": "鷹ノ巣温泉　四季の郷　喜久屋",
           "rating": 4.9,
@@ -494,6 +512,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "25121",
+          "hotelName": "モンゴリアビレッジ　テンゲル",
+          "rating": 4.5,
+          "minCharge": 6490,
+          "address": "栃木県 那須郡那須町高久丙1577-9",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/25121/25121.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/25121/25121_soto.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D25121",
+          "catchCopy": "白銀の那須高原に佇む異国のゲルで、馬頭琴の音色と温もりに包まれる夜。",
+          "specialHighlight": "エアコン完備で冬でもポカポカ！ゲルで過ごす特別な時間★馬頭琴が彩る感動のひとときを♪",
+          "expertReview": "真っ白な雪原に突如として現れるモンゴル伝統の移動式住居「ゲル」。一歩足を踏み入れれば、外の厳しさを忘れるほど心地よい暖気が全身を包み込みます。夜のとばりが降りる頃、どこか懐かしい馬頭琴の旋律が静寂の高原に響き渡り、満天の星空の下で心揺さぶる特別な冬ごもりが叶います。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 09:17"
         },
         {
           "hotelNo": 2507,
@@ -1142,6 +1177,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "28576",
+          "hotelName": "帝国ホテル東京",
+          "rating": 4.71,
+          "minCharge": 23100,
+          "address": "東京都 千代田区内幸町1-1-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28576/28576.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28576/28576_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28576",
+          "catchCopy": "伝統の灯りが優しく包む、聖夜のロビーに響くグラスの音。",
+          "specialHighlight": "帝国ホテルならではの「おもてなしの心」でくつろぎの時間をお約束いたします。",
+          "expertReview": "日比谷の緑を映す窓辺に、冬の冷たい空気が澄み渡る。一歩足を踏み入れれば、歴史に裏打ちされた気品ある香りと、洗練されたスタッフの穏やかな微笑みが迎えてくれる。キャンドルが揺らめく静謐な空間で、大切な人と分かち合う贅沢な夜は、いつまでも心に残り続ける美しい記憶となる。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 09:17"
+        },
+        {
           "hotelNo": "7769",
           "hotelName": "リゾートホテル　モアナコースト",
           "rating": 4.68,
@@ -1758,6 +1810,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "140867",
+          "hotelName": "敦賀ふぐの宿　なかい",
+          "rating": 4.78,
+          "minCharge": 23100,
+          "address": "福井県 敦賀市色浜30-6",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/140867/140867.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/140867/140867_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D140867",
+          "catchCopy": "冬の若狭湾で育まれた極上の敦賀ふぐを味わう至福の休日。",
+          "specialHighlight": "メディアで度々紹介されている当館の敦賀ふぐ！本当に納得できる敦賀ふぐ・敦賀真鯛を大切に育てています♪",
+          "expertReview": "潮風が冷たく頬を撫でる若狭の港町に、ふぐの芳ばしい香りが漂う季節がやってきた。生簀から引き揚げられたばかりの敦賀ふぐは、身が引き締まり、噛みしめるほどに豊かな甘みが口いっぱいに広がる。熱々の鍋から立ち上る湯気とともに、一年の労をねぎらう温もりの時間がゆっくりと流れていく。",
+          "planHighlights": [
+            "本場とらふぐ",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-17 09:17"
         },
         {
           "hotelNo": "38847",
