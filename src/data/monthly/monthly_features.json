@@ -243,6 +243,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "6030",
+          "hotelName": "宮浜温泉　旅館　かんざき",
+          "rating": 4.5,
+          "minCharge": 8250,
+          "address": "広島県 廿日市市宮浜温泉1-21-42",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6030/6030.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6030/6030_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D6030",
+          "catchCopy": "宮島の気配を望む全八室の隠れ家で、中庭の緑と純良な湯に心解くひととき。",
+          "specialHighlight": "宮島に一番近い温泉郷【宮浜温泉】全8室の小さな旅館。中庭を眺めながらごゆっくり静かなお時間を。",
+          "expertReview": "全八室だけの静寂に包まれた館内へ足を踏み入れると、手入れの行き届いた中庭の緑が目に飛び込んでくる。驚くほど広々とした客室は塵ひとつなく磨き上げられ、ただそこにあるだけで心がほどけていく。宮島に一番近い温泉郷の柔らかな湯に身を委ね、波音と風のざわめきだけを聴く、贅沢な大人の隠れ家滞在が叶う。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 08:52"
+        },
+        {
           "hotelNo": 9104,
           "hotelName": "洲本温泉　淡路インターナショナルホテル　ザ・サンプラザ　＜淡路島＞",
           "rating": 4.46,
@@ -816,6 +834,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-03 15:17"
+        },
+        {
+          "hotelNo": "138119",
+          "hotelName": "強羅温泉　強羅にごりの湯宿　のうのう箱根",
+          "rating": 4.24,
+          "minCharge": 12100,
+          "address": "神奈川県 足柄下郡箱根町強羅1320-1080",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/138119/138119.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/138119/138119_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D138119",
+          "catchCopy": "箱根強羅の静寂に包まれ、にごり湯と極上の美食に浸る全十室の隠れ家。",
+          "specialHighlight": "楽天シルバーアワード＆日本の宿2024受賞★お食事好評価♪全10室の強羅のにごり湯宿を満喫！",
+          "expertReview": "木立を抜ける冷涼な風が肌を撫でるころ、湯煙が立ち上る露天風呂へと足が向く。肌あたり柔らかな温泉に身を委ねれば、旅の疲れがゆっくりとほどけていく。湯上がりには、細やかな技が光る絶品の料理が五感を満たし、心まで温まる至福の冬時間が流れていく。",
+          "planHighlights": [
+            "にごり湯名湯",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 08:52"
         },
         {
           "hotelNo": 149193,
@@ -1491,6 +1527,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-17 15:10"
+        },
+        {
+          "hotelNo": "18100",
+          "hotelName": "ザ　ロイヤルパークホテル　アイコニック　東京汐留",
+          "rating": 4.54,
+          "minCharge": 18975,
+          "address": "東京都 港区東新橋1-6-3",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18100/18100.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18100/18100_lo.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D18100",
+          "catchCopy": "地上百メートルの特等席で東京タワーのきらめきを抱きしめる聖夜。",
+          "specialHighlight": "全室26F以上の高層ホテル！銀座、お台場、六本木が近くビジネス･観光にもアクセス最適な立地。",
+          "expertReview": "汐留の高空に身を委ねれば、目の前には宝石を散りばめたような東京の夜景がどこまでも広がる。全室二十六階以上という圧倒的な開放感の中、オレンジ色に燃える東京タワーが二人だけのドラマチックな時間を優しく照らし出す。銀座の華やかな余韻をそのままに、静寂と贅沢に満ちた大人のクリスマスがここで幕を開ける。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 08:52"
         },
         {
           "hotelNo": 391,
@@ -2242,6 +2295,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-06 21:17"
+        },
+        {
+          "hotelNo": "14572",
+          "hotelName": "旅館　高島屋　＜京都府＞",
+          "rating": 4.53,
+          "minCharge": 9350,
+          "address": "京都府 宮津市魚屋1001",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14572/14572.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14572/14572_war.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14572",
+          "catchCopy": "冬の宮津湾が育んだ極上の寒ブリと湯煙に身を委ねる美食の隠れ宿。",
+          "specialHighlight": "癒しのピント湯で別嬪になろう♪旨い魚に舌鼓♪宮津を五感で堪能♪",
+          "expertReview": "日本海の荒波が運ぶ冬の味覚を求めて、魚屋町の一角に灯る旅館高島屋の暖簾をくぐる。冷えた身体を優しく包み込む温泉の温もりと、細やかな気配りが織りなす心地よさに心が解けていく。しっとりと脂の乗った寒ブリの旨みが口いっぱいに広がり、旅の終わりには極上の充足感に満たされる。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 08:52"
         },
         {
           "hotelNo": 6010,
