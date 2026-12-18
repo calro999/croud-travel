@@ -496,3 +496,4 @@ oita-onsen-ranking-hotels-guide
 showcase_hyogo
 ehime-onsen-ranking-hotels-guide
 showcase_fukushima
+kinosaki-onsen-matsuba-crab-snow-sotoyu-meguri-guide
