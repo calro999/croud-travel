@@ -402,6 +402,25 @@
           "addedAt": "2026-12-18 18:17"
         },
         {
+          "hotelNo": "183874",
+          "hotelName": "桜花の郷　ラ・フォーレ庄原",
+          "rating": 4.33,
+          "minCharge": 7000,
+          "address": "広島県 庄原市新庄町5281-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183874/183874.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D183874",
+          "catchCopy": "満天の星を仰ぐ天然温泉と里山の美食に満たされる夜",
+          "specialHighlight": "満点の星空が見える露天風呂と四季折々の旬な食材を使った美食で身体と心を癒す天然温泉ホテル",
+          "expertReview": "標高の高い庄原の澄んだ夜空を見上げながら浸かる露天風呂は、冷えた体にじわりと温もりが染み入る至福のひとときです。国営備北丘陵公園のきらめく光の回廊を楽しんだあとは、四季の旬を映す美食の温もりに包まれる穏やかな滞在が待っています。",
+          "planHighlights": [
+            "天然温泉",
+            "季節の会席料理",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 20:36"
+        },
+        {
           "hotelNo": 68217,
           "hotelName": "内湯旅館　あかね荘",
           "rating": 4.29,
@@ -1944,6 +1963,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "104554",
+          "hotelName": "秋葉原ワシントンホテル",
+          "rating": 4.35,
+          "minCharge": 6770,
+          "address": "東京都 千代田区神田佐久間町1-8-3",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/104554/104554.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/104554/104554_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D104554",
+          "catchCopy": "きらめく都会の夜景を望みながら二人だけの聖夜を紡ぐ特等席。",
+          "specialHighlight": "【JR秋葉原駅より徒歩1分】シンプルなお部屋から秋葉原唯一の鉄道ルームまで！朝食ビュッフェも好評◎",
+          "expertReview": "JR秋葉原駅より徒歩一分という抜群のロケーションにありながら、扉を開ければ外の喧騒を忘れる洗練されたプライベート空間が広がります。秋葉原唯一の鉄道ルームをはじめとする遊び心あふれるお部屋は、クリスマスの高揚感を一層引き立ててくれます。朝の光が差し込むレストランでは、心地よい一日の始まりを告げる温かなひとときが待っています。",
+          "planHighlights": [
+            "贅沢ビュッフェ",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 20:36"
+        },
+        {
           "hotelNo": 39176,
           "hotelName": "ホテル日航姫路",
           "rating": 4.33,
@@ -3100,6 +3137,25 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "137490",
+          "hotelName": "大江戸温泉物語Ｐｒｅｍｉｕｍ　伊勢志摩",
+          "rating": 4.15,
+          "minCharge": 10500,
+          "address": "三重県 志摩市浜島町浜島1035",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/137490/137490.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/137490/137490_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D137490",
+          "catchCopy": "英虞湾の夕暮れを望む絶景露天と冬の美食に心満たされる宿",
+          "specialHighlight": "英虞湾を望む絶景露天風呂と海の幸バイキングが自慢の温泉宿",
+          "expertReview": "おだやかな英虞湾の潮風が心地よい志摩の高台に、心から寛げる大人の隠れ家が佇む。暖炉の火が揺らぐプレミアムラウンジでグラスを傾けたあとは、海の恵みを贅沢に味わうバイキングに舌鼓を打つ。湯煙立ち上る絶景露天風呂に身を委ねれば、一年の疲れが波音とともに溶けていく。",
+          "planHighlights": [
+            "天然温泉",
+            "贅沢ビュッフェ",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 20:36"
         },
         {
           "hotelNo": 54687,
