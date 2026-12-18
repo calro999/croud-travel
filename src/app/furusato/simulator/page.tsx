@@ -8,8 +8,8 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
 
 export const metadata: Metadata = {
-  title: "ふるさと納税の控除上限額を計算｜楽天ふるさと納税シミュレーション・年収別早見表",
-  description: "年収と家族構成を入れるだけで控除上限額が分かる無料シミュレーター。12月31日の年内寄付期限（ワンストップ特例は翌年1月10日必着）に間に合わせる計算手順と年収別早見表を掲載。",
+  title: "ふるさと納税、いくらまでなら損しない？上限額シミュレーションと年収別早見表",
+  description: "年収と家族構成から控除上限額の目安を計算。年収が去年より下がった年や控除が多い年に上限を超えないための決め直し方、住民税通知書の所得割額からの逆算、12月31日決済期限までを整理。",
   keywords: [
     "ふるさと納税 シミュレーター",
     "ふるさと納税 控除上限額 早見表",
@@ -525,6 +525,22 @@ export default function SimulatorPage() {
                     "@type": "Answer",
                     text: "手順は3つです。まず源泉徴収票の「支払金額」で額面年収を確認し、次に本ページの年収別・家族構成別の早見表で上限額の目安を把握します。最後にシミュレーターへ年収と家族構成を入力すると控除上限額が確認できます。住宅ローン控除や医療費控除、iDeCoを併用している場合は上限額が下がるため、余裕を持った金額で寄付してください。"
                   }
+                },
+                {
+                  "@type": "Question",
+                  name: "今年の年収が去年より下がった場合、早見表どおりに寄付して大丈夫ですか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "上限は寄付した年の1月から12月の所得で決まります。転職、残業の減少、育休や時短勤務で今年の年収が下がっている場合は、去年の年収で見た早見表の額まで寄付すると上限を超えることがあります。今年の見込み年収で計算し直し、計算結果の8割から9割程度で止めるのが安全です。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  name: "住民税の決定通知書から控除上限額を出せますか？",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "目安は出せます。通知書の所得割額（市町村民税と道府県民税の合計）を使い、所得割額×20％÷（90％−所得税の税率×1.021）＋2,000円で計算します。たとえば所得割額20万円、所得税率10％なら約52,131円です。ただし通知書は前年の所得が元なので、今年の収入が大きく変わった人はそのまま使わないでください。"
+                  }
                 }
               ]
             })
@@ -565,6 +581,14 @@ export default function SimulatorPage() {
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 楽天ふるさと納税の控除上限額はどう計算しますか？</h3>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 手順は3つです。まず源泉徴収票の「支払金額」で額面年収を確認し、次に本ページの年収別・家族構成別の早見表で上限額の目安を把握します。最後にシミュレーターへ年収と家族構成を入力すると控除上限額が確認できます。住宅ローン控除や医療費控除、iDeCoを併用している場合は上限額が下がるため、余裕を持った金額で寄付してください。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 今年の年収が去年より下がった場合、早見表どおりに寄付して大丈夫ですか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 上限は寄付した年の1月から12月の所得で決まります。転職、残業の減少、育休や時短勤務で今年の年収が下がっている場合は、去年の年収で見た早見表の額まで寄付すると上限を超えることがあります。今年の見込み年収で計算し直し、計算結果の8割から9割程度で止めるのが安全です。</p>
+          </div>
+          <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 住民税の決定通知書から控除上限額を出せますか？</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 目安は出せます。通知書の所得割額（市町村民税と道府県民税の合計）を使い、所得割額×20％÷（90％−所得税の税率×1.021）＋2,000円で計算します。たとえば所得割額20万円、所得税率10％なら約52,131円です。ただし通知書は前年の所得が元なので、今年の収入が大きく変わった人はそのまま使わないでください。</p>
           </div>
         </div>
         <p className="text-xs md:text-sm text-slate-500 leading-relaxed">※「シュミレーション」と検索される方も多いですが、本ページのシミュレーターで控除上限額をそのまま計算できます。</p>
@@ -610,6 +634,40 @@ export default function SimulatorPage() {
       </section>
 
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-teal-300 pb-2">年収が去年と違う年に、上限を超えないための決め直し方</h2>
+        <p className="text-sm text-stone-700 leading-relaxed">早見表は、給与収入だけがあり、ほかの控除が少ない人の目安です。12月になってから寄付額を決める人がつまずくのは、表の年収と今年の実際の年収がずれている場合です。上限は寄付した年の1月から12月の所得で決まるため、去年の源泉徴収票や、6月ごろに届いた住民税の決定通知書だけを見て寄付すると、自己負担2,000円では収まらないことがあります。</p>
+        <div className="overflow-x-auto bg-white rounded-xl border border-stone-200">
+          <table className="min-w-full text-sm text-left">
+            <thead className="bg-stone-100 text-stone-800">
+              <tr>
+                <th className="px-4 py-2.5 border-b">今年の状況</th>
+                <th className="px-4 py-2.5 border-b">早見表とずれる理由</th>
+                <th className="px-4 py-2.5 border-b">寄付額の決め方</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-200 text-stone-700">
+              <tr><td className="px-4 py-2.5 font-semibold">転職・残業減で年収が下がった</td><td className="px-4 py-2.5">上限を決める所得そのものが去年より小さい</td><td className="px-4 py-2.5">12月の給与明細までの合計で今年の見込み年収を出し、その年収の行で計算し直す</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">育休・時短勤務に入った</td><td className="px-4 py-2.5">給与が減る月があり、配偶者側の控除の扱いも変わりやすい</td><td className="px-4 py-2.5">夫婦どちらの名義で寄付するか先に決め、名義の人の今年の収入だけで上限を見る</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">ボーナスが増えた・副収入がある</td><td className="px-4 py-2.5">上限は上がる方向だが、副収入は確定申告が必要になる場合がある</td><td className="px-4 py-2.5">増えた分を全部寄付に回さず、確定申告をする前提かどうかを先に確認する</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">住宅ローン控除・iDeCo・医療費控除がある</td><td className="px-4 py-2.5">税額から引かれる枠を先に使っているため、上限が表より下がる</td><td className="px-4 py-2.5">早見表の額を上限いっぱいまで使わず、詳細版シミュレーターで控除を入れて計算する</td></tr>
+              <tr><td className="px-4 py-2.5 font-semibold">配偶者の収入が増えた・減った</td><td className="px-4 py-2.5">配偶者控除や配偶者特別控除の対象かどうかで上限が変わる</td><td className="px-4 py-2.5">配偶者の今年の見込み収入を確認してから、家族構成の列を選び直す</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 className="text-lg font-bold text-stone-900">住民税の通知書の所得割額から逆算する方法</h3>
+        <p className="text-sm text-stone-700 leading-relaxed">年収の表より自分に近い目安を出したい場合は、住民税の決定通知書にある所得割額（市町村民税と道府県民税の所得割を足した額）を使います。自己負担2,000円で収まる上限の目安は「所得割額×20％÷（90％−所得税の税率×1.021）＋2,000円」です。たとえば所得割額が20万円、所得税の税率が10％なら、40,000円÷0.7979＋2,000円で約52,131円になります。</p>
+        <p className="text-sm text-stone-700 leading-relaxed">ただし、この通知書は前年の所得をもとに作られています。今年の収入が去年より下がっている人がこの計算結果いっぱいまで寄付すると、上限を超えるおそれがあります。収入が下がった年は、計算結果の8割から9割程度、上の例なら約42,000円から47,000円あたりで止めるほうが安全です。逆に今年の収入が増えている場合は、通知書からの計算は控えめな目安になります。</p>
+        <h3 className="text-lg font-bold text-stone-900">12月31日までに寄付する前の最終確認</h3>
+        <ul className="list-disc pl-5 space-y-1.5 text-sm text-stone-700 leading-relaxed">
+          <li>今年分として控除されるのは、12月31日23時59分までに決済が完了した寄付です。申込だけ済んで入金が年明けになると、今年分にはなりません。年末直前は即時決済できる方法を選びます。</li>
+          <li>ワンストップ特例を使う場合は、寄付先が5自治体以内であることと、申請書が翌年1月10日必着であることを確認します。6自治体以上に寄付した場合は確定申告が必要です。</li>
+          <li>寄付の名義は、控除を受けたい本人にそろえます。配偶者の名義や家族名義で寄付しても、本人の税金からは引かれません。</li>
+          <li>すでに今年寄付した分がある場合は、その合計を上限から引いた残り枠で追加の寄付額を決めます。上のシミュレーターの寄付済み額の入力欄で残り枠を確認できます。</li>
+        </ul>
+        <p className="text-sm text-stone-700 leading-relaxed">年末の手続き全体の流れは、<a href="/posts/furusato-kakekomi-2026-guide/" className="text-teal-700 underline font-bold">年末駆け込みふるさと納税2026ガイド</a>でも確認できます。金額の最終判断に迷う場合は、お住まいの市区町村の税務窓口や税理士への確認が確実です。</p>
+      </section>
+
+      <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">
         <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-teal-300 pb-2">楽天公式シミュレーターの使い分け＆2025年10月ポイント廃止後の活用法</h2>
         <p className="text-sm text-stone-700 leading-relaxed">2025年10月よりふるさと納税ポータルサイトでのポイント付与が廃止されたため、現在は<strong>「返礼品の還元率・使い勝手そのもの」で選ぶ時代</strong>になっています。中でも旅行好きに人気なのが、寄付額の約30%相当が宿泊割引になる楽天トラベルクーポンです（例：控除上限額が50,000円の場合、50,000円分の寄付で自己負担2,000円を除いた実質負担で15,000円分相当の宿泊クーポンとして活用可能）。</p>
         <div className="overflow-x-auto bg-white rounded-xl border border-stone-200">
@@ -627,7 +685,7 @@ export default function SimulatorPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-stone-500">※確認日：2026年12月13日。最新の控除ルールおよび楽天トラベルクーポンの対象施設は楽天ふるさと納税公式サイトでご確認ください。</p>
+        <p className="text-xs text-stone-500">※確認日：2026年12月19日。最新の控除ルールおよび楽天トラベルクーポンの対象施設は楽天ふるさと納税公式サイトでご確認ください。</p>
       </section>
     </div>
   );

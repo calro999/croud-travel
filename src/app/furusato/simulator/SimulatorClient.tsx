@@ -149,7 +149,7 @@ export default function SimulatorClient() {
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年12月19日</span>
         </div>
         <p className="text-xs md:text-sm text-emerald-950/75 leading-relaxed max-w-3xl">
           年間の控除枠をオーバーしてしまうと実質負担が増え、余らせてしまうと本来受けられるはずの宿泊割引を逃してしまいます。年収と家族構成を入力し、今年使える「残り枠」をぴったり使い切る楽天トラベル宿泊クーポンの組み合わせを確認しましょう。
