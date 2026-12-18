@@ -421,6 +421,24 @@
           "addedAt": "2026-12-18 20:36"
         },
         {
+          "hotelNo": "28133",
+          "hotelName": "くじゅう高原温泉　レゾネイトクラブくじゅう",
+          "rating": 4.31,
+          "minCharge": 22467,
+          "address": "大分県 竹田市久住町大字有氏字広内1773",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28133/28133.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28133/28133_r.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28133",
+          "catchCopy": "標高八百六十五メートルの高原で風と星に抱かれる夜",
+          "specialHighlight": "阿蘇くじゅう国立公園の敷地内、標高８６５ｍの久住高原に佇む自然との共鳴がコンセプトのリゾートホテル。",
+          "expertReview": "阿蘇くじゅう国立公園の懐深く、久住高原の澄んだ空気が肌を撫でる。窓を開ければ、どこまでも続く雄大な山並みと緑のざわめきがダイレクトに飛び込んでくる。旅の疲れを優しく解きほぐす温泉に浸かったあとは、地元の恵みを活かした温かな食事が五感を満たす。満天の星が天井のように広がる静寂の夜は、ただそこにいるだけで心が満たされていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 21:17"
+        },
+        {
           "hotelNo": 68217,
           "hotelName": "内湯旅館　あかね荘",
           "rating": 4.29,
@@ -1999,6 +2017,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "172910",
+          "hotelName": "ＡＮＡインターコンチネンタル別府リゾート＆スパ　ｂｙ　ＩＨＧ",
+          "rating": 4.32,
+          "minCharge": 25250,
+          "address": "大分県 別府市大字鉄輪499-18",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/172910/172910.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/172910/172910_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D172910",
+          "catchCopy": "湯煙の向こうに星屑が瞬く、別府の高台で叶える聖夜の極上リゾート",
+          "specialHighlight": "温泉地・別府に誕生した、まったく新しいラグジュアリーリゾート。心と五感を解き放つ、 真の贅沢の旅へ",
+          "expertReview": "別府の豊かな自然に抱かれた高台に、世界水準の洗練と日本の温泉美が見事に溶け合う。澄んだ冬空の下、神秘的な湯煙の向こうに別府湾の夜景が広がり、露天風呂に身を委ねれば、日常の時間が緩やかにほどけていく。細やかな心づかいに満ちたホスピタリティが、大切な人と過ごす聖夜を温かくドラマチックに演出する。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 21:17"
+        },
+        {
           "hotelNo": "27929",
           "hotelName": "東京ベイ舞浜ホテル　ファーストリゾート",
           "rating": 4.32,
@@ -3249,6 +3285,25 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "9501",
+          "hotelName": "大江戸温泉物語Ｐｒｅｍｉｕｍ　伊東ホテルニュー岡部",
+          "rating": 4.1,
+          "minCharge": 11500,
+          "address": "静岡県 伊東市桜木町2-1-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9501/9501.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9501/9501_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9501",
+          "catchCopy": "湯けむり立ち上る伊東の街で金目鯛と名湯に酔いしれる年末の夜",
+          "specialHighlight": "金目鯛づくしとあわびの海鮮バイキングと名湯を堪能する温泉ホテル",
+          "expertReview": "温暖な伊豆の風が吹き抜ける伊東ホテルニュー岡部では、心も身体も芯から解きほぐされる贅沢な湯あみが待っています。夕暮れどき、食欲をそそる芳醇な香りが漂うバイキング会場へ足を運べば、脂の乗った極上の金目鯛や職人が目の前で握る寿司の数々が旅の夜を華やかに彩ります。デザートに添えられたアイスの甘やかな余韻に浸りながら、今年一年を振り返る至福のひとときが深く心に刻まれます。",
+          "planHighlights": [
+            "天然温泉",
+            "贅沢ビュッフェ",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 21:17"
         },
         {
           "hotelNo": 54678,
