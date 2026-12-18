@@ -296,6 +296,23 @@
           "addedAt": "2026-12-18 09:17"
         },
         {
+          "hotelNo": "136128",
+          "hotelName": "スパリゾートハワイアンズ　モノリスタワー",
+          "rating": 4.38,
+          "minCharge": 14400,
+          "address": "福島県 いわき市常磐藤原町蕨平50",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136128/136128.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136128/136128_ro1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D136128",
+          "catchCopy": "常夏の風が吹き抜けるいわきで、極上のリゾート時間を紡ぐ場所。",
+          "specialHighlight": "【ハワイアンズ公式宿特典】パーク入場券付・１４：００チェックイン・ひと足お先にプールへGO！",
+          "expertReview": "常夏の楽園へ誘う福島県いわき市のモノリスタワーでは、滞在を彩る公式特典として心躍るパーク入場券をご用意。到着した瞬間から午後二時の特権でひと足お先にプールへ飛び出すことができます。広々とした客室は細やかな気配りが光り、世代を超えて誰もが笑顔になる心地よい滞在を約束してくれます。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 12:17"
+        },
+        {
           "hotelNo": 52877,
           "hotelName": "土出温泉　尾瀬岩鞍リゾートホテル",
           "rating": 4.34,
@@ -1068,6 +1085,24 @@
           "addedAt": "2026-12-04 09:17"
         },
         {
+          "hotelNo": "79358",
+          "hotelName": "くつろぎの森　グリーンピア八女",
+          "rating": 3.89,
+          "minCharge": 12331,
+          "address": "福岡県 八女市黒木町木屋10905",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79358/79358.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79358/79358_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D79358",
+          "catchCopy": "八女の深い森が雪化粧に包まれる頃、静寂の中で湯けむりが舞い上がる。",
+          "specialHighlight": "四季折々の草花が咲きみだれ、お食事、温泉、合宿と　さまざまなプランで、大満足頂けます。",
+          "expertReview": "標高の高い八女の森が純白の世界へと衣替えする季節。木々の梢から粉雪が舞い散る中、湯船に身体を沈めれば、芯からじんわりと温まる至福の時間が訪れます。冷えた空気を深呼吸したあとは、心のこもった温かい食卓が待っています。スタッフの細やかな心遣いに包まれながら、静かに流れる冬の森の時間を心ゆくまで堪能できる隠れ家です。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 12:17"
+        },
+        {
           "hotelNo": "2510",
           "hotelName": "甲府の夜景を独占する温泉　１１種類の風呂　ホテル神の湯温泉",
           "rating": 3.89,
@@ -1682,6 +1717,23 @@
             "きらめく夜景"
           ],
           "addedAt": "2026-11-26 15:19"
+        },
+        {
+          "hotelNo": "13554",
+          "hotelName": "シェラトン沖縄サンマリーナリゾート",
+          "rating": 4.46,
+          "minCharge": 9440,
+          "address": "沖縄県 国頭郡恩納村冨着66-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13554/13554.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13554/13554_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13554",
+          "catchCopy": "白亜のピラミッドが珊瑚礁の海に映える聖夜のリゾート",
+          "specialHighlight": "環境省おすみつきのビーチ前に建つ白亜のピラミッド型ホテル。豊富なアクティビティと屋内外の施設が充実！",
+          "expertReview": "沖縄の冬空の下、環境省が認めた透明度を誇るサンマリーナビーチへ波が穏やかに寄せる。サウスタワーのプレミアムな空間から見下ろす東シナ海は、聖夜の月明かりに照らされてどこまでも青く広がり、大切な人と過ごすドラマチックな時間を優しく包み込んでいく。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 12:17"
         },
         {
           "hotelNo": "388",
@@ -2437,6 +2489,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-03 18:17"
+        },
+        {
+          "hotelNo": "38827",
+          "hotelName": "岩室温泉　高志の宿　高島屋",
+          "rating": 4.48,
+          "minCharge": 21285,
+          "address": "新潟県 新潟市西蒲区岩室温泉678甲",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38827/38827.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38827/38827_ro.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D38827",
+          "catchCopy": "庭園の緑を映す湯船で心ほぐれる、新潟・岩室の雅な隠れ家。",
+          "specialHighlight": "【楽天トラベルアワード2024】ブロンズアワード受賞！大切な日は高島屋で…",
+          "expertReview": "新潟の奥座敷、越後平野の西端に静かに佇む岩室温泉の高志の宿 高島屋。凛とした日本庭園を渡る風が心地よく、肌を優しく包み込む良質な温泉が旅の疲れを深く溶かしていく。随所に職人の技が息づく上質な空間で、心満たされる豊かな休日が静かに流れていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 12:17"
         },
         {
           "hotelNo": 72764,
