@@ -367,6 +367,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "41606",
+          "hotelName": "〜あなご料理専門店〜　民宿　青島",
+          "rating": 4.33,
+          "minCharge": 20800,
+          "address": "岡山県 瀬戸内市牛窓町牛窓5405-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41606/41606.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41606/41606_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D41606",
+          "catchCopy": "瀬戸内の潮風香る港町で、極上のあなご尽くしに舌鼓を打つ夜。",
+          "specialHighlight": "牛窓の港町に佇む「あなご料理専門店」の小さな宿。名物“あなご尽くし会席”が人気。",
+          "expertReview": "温暖な瀬戸内海の青を映す牛窓の港町に、香ばしいタレの匂いを漂わせる小さな宿がある。職人の技が光るあなご料理専門店として名高く、ふっくらと柔らかい身が口の中でほどける会席膳は、旅人たちの胃袋と心を深く満たしてくれる。潮騒を聞きながら、穏やかな島時間を味わう贅沢な一局がここにある。",
+          "planHighlights": [
+            "季節の会席料理",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 15:49"
+        },
+        {
           "hotelNo": 68217,
           "hotelName": "内湯旅館　あかね荘",
           "rating": 4.29,
@@ -1856,6 +1874,23 @@
           "addedAt": "2026-12-07 09:02"
         },
         {
+          "hotelNo": "221",
+          "hotelName": "ＡＮＡクラウンプラザホテル広島　ｂｙ　ＩＨＧ",
+          "rating": 4.36,
+          "minCharge": 5302,
+          "address": "広島県 広島市中区中町7-20",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/221/221.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/221/221_lo.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D221",
+          "catchCopy": "最上階のラウンジから広島の街並みと宮島を望むドラマチックな夜",
+          "specialHighlight": "ホテル最上階22階、クラブフロアにご宿泊のお客様専用の「クラブラウンジ」は好評をいただいております",
+          "expertReview": "ＡＮＡクラウンプラザホテル広島の最上階に足を踏み入れれば、きらめく街の光が聖夜の幕開けを静かに告げます。クラブフロアの特等席から広島のパノラマビューを見渡し、晴れた朝には遠く宮島のシルエットまでが穏やかに浮かび上がる贅沢なひととき。大切な人とグラスを傾けながら過ごす冬の夜は、忘れられない旅の記憶として心に深く刻まれていきます。",
+          "planHighlights": [
+            "上質なラウンジ"
+          ],
+          "addedAt": "2026-12-18 15:49"
+        },
+        {
           "hotelNo": 151233,
           "hotelName": "オーベルジュ　フォンテーヌ・ブロー熱海",
           "rating": 4.35,
@@ -2976,6 +3011,25 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-05 09:17"
+        },
+        {
+          "hotelNo": "5130",
+          "hotelName": "大町温泉郷　黒部ビューホテル",
+          "rating": 4.22,
+          "minCharge": 11000,
+          "address": "長野県 大町市大町温泉郷",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5130/5130.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5130/5130_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5130",
+          "catchCopy": "北アルプスの麓、湯煙る温泉と信州の美味に心満たされる冬の夜",
+          "specialHighlight": "和洋中信州の郷土の味覚を楽しめる朝食バイキングとバラエティ豊かな料理をお愉しみ下さい。",
+          "expertReview": "白銀の北アルプスが静かに見守る大町温泉郷。冷えた空気を深呼吸して暖簾をくぐれば、湯気立ち上る極上の名湯が身体の芯から優しく解きほぐしてくれる。朝晩の寒さが心地よい季節、信州の豊かな大地が育んだ郷土の味覚が食卓を彩り、香ばしい湯気と笑顔があふれる贅沢な年末の夜が静かに更けていく。",
+          "planHighlights": [
+            "天然温泉",
+            "贅沢ビュッフェ",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 15:49"
         },
         {
           "hotelNo": 10637,
