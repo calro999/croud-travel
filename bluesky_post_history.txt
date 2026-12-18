@@ -503,3 +503,4 @@ showcase_yamagata
 okayama-onsen-ranking-hotels-guide
 showcase_yamanashi
 chiba-onsen-ranking-hotels-guide
+showcase_aomori
