@@ -313,6 +313,24 @@
           "addedAt": "2026-12-18 12:17"
         },
         {
+          "hotelNo": "160834",
+          "hotelName": "南紀白浜マリオットホテル",
+          "rating": 4.38,
+          "minCharge": 7955,
+          "address": "和歌山県 西牟婁郡白浜町2428",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/160834/160834.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/160834/160834_onsen.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D160834",
+          "catchCopy": "太平洋の青き水平線と天然温泉が心を解きほぐす南紀の特等席。",
+          "specialHighlight": "温泉露天風呂からの絶景と南紀の恵みをふんだんにあしらったお料理で贅沢な休日を。",
+          "expertReview": "潮風が吹き抜ける白浜の高台に立ち、部屋の窓を開ければ紺碧の海原がどこまでも広がる。湯煙立つ露天風呂に身を委ねれば、水平線に溶け込むような開放感に満たされ、波音だけが静かに耳をかすめる。南紀の豊かな黒潮が育んだ山海の恵みとともに、極上の休日がゆっくりと流れていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 15:17"
+        },
+        {
           "hotelNo": 52877,
           "hotelName": "土出温泉　尾瀬岩鞍リゾートホテル",
           "rating": 4.34,
@@ -1804,6 +1822,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "104678",
+          "hotelName": "ニューオータニイン横浜プレミアム",
+          "rating": 4.37,
+          "minCharge": 5600,
+          "address": "神奈川県 横浜市中区桜木町1-1-7",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/104678/104678.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/104678/104678_ru1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D104678",
+          "catchCopy": "きらめく横浜港の夜景をふたり占めする特別なクリスマス",
+          "specialHighlight": "完全禁煙ホテル。海側眺望の感動夜景がウリ。客室のネット接続は有線、無線（Wi-Fi）無料。",
+          "expertReview": "桜木町の夜風を抜けると、目の前には息を呑むほど鮮やかなベイエリアの光のパノラマが広がります。波間に揺れる街の灯りを映す海側の客室は、聖夜を祝うふたりだけの特等席。靴を脱いで寛げる広めの玄関をしつらえた空間は、旅の荷物をそっとほどいた瞬間から穏やかな時間を紡ぎ出し、心温まるドラマチックな冬の夜を演出してくれます。",
+          "planHighlights": [
+            "きらめく夜景"
+          ],
+          "addedAt": "2026-12-18 15:17"
+        },
+        {
           "hotelNo": "901",
           "hotelName": "ホテルエミシア札幌",
           "rating": 4.37,
@@ -2543,6 +2578,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-04 09:17"
+        },
+        {
+          "hotelNo": "14980",
+          "hotelName": "長門湯本温泉　楊貴妃浪漫の宿　玉仙閣",
+          "rating": 4.44,
+          "minCharge": 11000,
+          "address": "山口県 長門市深川湯本1234",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14980/14980.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14980/14980_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14980",
+          "catchCopy": "清流の音色と新たな温もりに包まれる長門湯本温泉の夜",
+          "specialHighlight": "２０２４年にお食事会場と客室４室をリノベーション、ライトアップされた長門湯本温泉街まで徒歩5分！",
+          "expertReview": "二〇二四年へと生まれ変わったばかりの清々しい十畳の和室には、足元からじんわりと冷えを忘れる掘りごたつが設えられています。音信川のせせらぎを聞きながら歩くライトアップされた温泉街は幻想的で、芯から温まる湯浴みのあとは、山陰ならではの新鮮な海の幸が旅の夜を贅沢に彩ります。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-18 15:17"
         },
         {
           "hotelNo": 10636,
