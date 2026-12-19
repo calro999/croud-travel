@@ -509,6 +509,24 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "5257",
+          "hotelName": "幕岩温泉　ホテル志賀サンバレー",
+          "rating": 4.17,
+          "minCharge": 17050,
+          "address": "長野県 下高井郡山ノ内町志賀高原幕岩温泉",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5257/5257.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5257/5257_jpn.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5257",
+          "catchCopy": "標高の高き幕岩温泉にて星空を仰ぐ極上の湯浴み",
+          "specialHighlight": "幕岩温泉◇展望温泉大浴場◇　ジャグジーでゆったり…　　深夜早朝ご入浴いただけます　",
+          "expertReview": "志賀草津道路の雄大な山並みを抜けた先に、静かに佇む幕岩温泉ホテル志賀サンバレー。窓の外に広がる北信濃の澄んだ空気を感じながら、展望大浴場の湯船に身を委ねる。微かに香る湯の温もりが旅の疲れた体を優しく解きほぐし、旅情を深く満たしてくれる。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-19 12:17"
+        },
+        {
           "hotelNo": 8537,
           "hotelName": "囲炉裏の宿　豊楽",
           "rating": 4.17,
@@ -2192,6 +2210,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "198",
+          "hotelName": "都ホテル　尼崎",
+          "rating": 4.16,
+          "minCharge": 6500,
+          "address": "大阪府 兵庫県尼崎市昭和通2-7-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/198/198.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/198/198_twn.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D198",
+          "catchCopy": "阪神梅田からわずか八分の特等席で、きらめく聖夜の都心をドラマチックに駆け抜ける。",
+          "specialHighlight": "最寄り阪神尼崎駅より梅田まで8分、甲子園球場まで７分、ユニバーサルシティまで約２０分。アクセス抜群！",
+          "expertReview": "阪神尼崎の駅から歩みを進めれば、都会の喧騒をすっと忘れさせる洗練された空間が息づいている。足を踏み入れたエグゼクティブフロアは静謐な高級感に満ち、窓の向こうには宵闇に染まる街の光が宝石のように瞬く。ユニバーサルシティや甲子園へのアクセスも軽快で、大切な人と過ごす冬のひとときをどこまでも美しく演出してくれる。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-19 12:17"
+        },
+        {
           "hotelNo": 198507,
           "hotelName": "大江戸温泉物語Ｐｒｅｍｉｕｍ　長崎ホテル清風（２０２６年４月２９日リニューアルオープン）",
           "rating": 4.07,
@@ -3463,6 +3498,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-19 11:03"
+        },
+        {
+          "hotelNo": "8206",
+          "hotelName": "ふぐ料理　活魚料理の宿　やまに旅館",
+          "rating": 4.0,
+          "minCharge": 9790,
+          "address": "愛知県 知多郡美浜町大字野間字東畠ヶ54番地4",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8206/8206.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8206/8206_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8206",
+          "catchCopy": "大正のロマン薫る野間の宿で、知多の海鮮と名湯に心までほどける贅沢な冬の一夜を。",
+          "specialHighlight": "大正55年創業の宿で歴史探訪◆知多の素材を活かした料理◆日帰り有",
+          "expertReview": "潮風がそっと通り抜ける知多半島・野間の地に、大正ロマンの面影を今に伝える「やまに旅館」。百年の歳月を重ねた木造の温もりが旅人を優しく迎え入れます。冬の寒さが深まる頃、地元の海が育んだ極上の魚介をふんだんに使った滋味あふれる料理の数々が卓を彩り、香ばしい湯気が食欲と旅情をそっと掻き立てます。心まで芯から温まる名湯に身を委ね、一年の歩みを慈しむ至福の時間を味わい尽くす、大人のための冬旅がここにあります。",
+          "planHighlights": [
+            "本場とらふぐ",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-19 12:17"
         },
         {
           "hotelNo": "7243",
