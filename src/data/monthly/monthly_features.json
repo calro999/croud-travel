@@ -578,6 +578,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-19 00:17"
+        },
+        {
+          "hotelNo": "13725",
+          "hotelName": "ホテルドルフ静岡",
+          "rating": 4.07,
+          "minCharge": 2600,
+          "address": "静岡県 静岡市葵区鷹匠2-23-6",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13725/13725.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13725/13725_r1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13725",
+          "catchCopy": "朝食のマグロ盛り放題と充実の夜ラウンジで贅沢に満たされる駿府の隠れ家",
+          "specialHighlight": "【楽天アワード連続受賞宿】マグロ盛り放題の朝食＆夜のおもてなしラウンジが自慢〓無料送迎有",
+          "expertReview": "静岡市葵区の洗練された街並みに溶け込むホテルドルフ静岡。楽天アワード連続受賞の誇りは、扉をくぐった瞬間から始まる。夕暮れ時は寛ぎの夜ラウンジでグラスを傾け、心地よい高揚感に包まれる。そして朝の幕開けを告げるのは、圧倒的なボリュームを誇るマグロの盛り放題。旅の胃袋を贅沢に満たす極上の朝食が、新たな一日の活力へと優しく導いてくれる。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-19 15:17"
         }
       ],
       "comparisonHighlights": [
@@ -2279,6 +2296,23 @@
           "addedAt": "2026-11-26 15:19"
         },
         {
+          "hotelNo": "651",
+          "hotelName": "会津若松ワシントンホテル",
+          "rating": 3.94,
+          "minCharge": 2810,
+          "address": "福島県 会津若松市白虎町201",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/651/651.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/651/651_heya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D651",
+          "catchCopy": "白銀の会津路を歩く旅、駅チカの温もりあふれる拠点。",
+          "specialHighlight": "駅徒歩3分｜14時IN／11時OUT｜会津産コシヒカリや郷土料理を味わう朝食｜会津を愉しむ旅の拠点",
+          "expertReview": "雪化粧に包まれた鶴ヶ城や歴史ある街並みを巡る冬の会津若松。駅から歩いてすぐの温かな灯りに迎え入れられ、旅の疲れが静かにほどけていく。香ばしい湯気を立ち昇らせるつやつやの会津産コシヒカリと滋味豊かな郷土料理を朝食にいただき、特別な人と過ごすドラマチックな冬の物語がここから始まります。",
+          "planHighlights": [
+            "好立地アクセス"
+          ],
+          "addedAt": "2026-12-19 15:17"
+        },
+        {
           "hotelNo": "1480",
           "hotelName": "湯の川温泉　湯の川観光ホテル　祥苑（伊東園ホテルズ）",
           "rating": 3.91,
@@ -3516,6 +3550,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-19 12:17"
+        },
+        {
+          "hotelNo": "5174",
+          "hotelName": "温泉めい想倶楽部　富士屋旅館",
+          "rating": 3.98,
+          "minCharge": 7040,
+          "address": "石川県 加賀市山代温泉桔梗ヶ丘2-121-3",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5174/5174.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5174/5174_ro.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5174",
+          "catchCopy": "山代の湯煙に包まれ、極上の冬美食と心ほどける滞在に浸る夜。",
+          "specialHighlight": "【料理高評価】ライブラリ・ギャラリー・無料卓球・など嬉しいがいっぱい♪◆楽天トラベルアワード受賞の宿",
+          "expertReview": "歴史ある街並みに溶け込む富士屋旅館では、手入れの行き届いた意匠が旅人を温かく迎えてくれます。冬の日本海が育んだ極上の味覚を堪能したあとは、名湯に身を委ねて日々の疲れをゆっくりと洗い流す至福のひとときが待っています。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-19 15:17"
         },
         {
           "hotelNo": "7243",
