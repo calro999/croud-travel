@@ -507,3 +507,4 @@ showcase_aomori
 shimane-onsen-ranking-hotels-guide
 showcase_yamanashi
 monthly-hotel-december-year-end-gourmet-hotpot-ryokan-183569
+showcase_mie
