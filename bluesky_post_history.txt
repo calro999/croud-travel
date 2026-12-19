@@ -505,3 +505,4 @@ showcase_yamanashi
 chiba-onsen-ranking-hotels-guide
 showcase_aomori
 shimane-onsen-ranking-hotels-guide
+showcase_yamanashi
