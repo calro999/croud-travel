@@ -421,6 +421,23 @@
           "addedAt": "2026-12-18 20:36"
         },
         {
+          "hotelNo": "44913",
+          "hotelName": "わんわんパラダイス　奈良生駒（旧：亀の井ホテル　大和平群）",
+          "rating": 4.33,
+          "minCharge": 3465,
+          "address": "奈良県 生駒郡平群町上庄2-16-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44913/44913.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44913/44913_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44913",
+          "catchCopy": "愛犬と紡ぐ生駒の緑豊かな休日、心満たされる寛ぎのひととき。",
+          "specialHighlight": "4月11日に「亀の井ホテル 大和平群」は「わんわんパラダイス 奈良生駒」に生まれ変わりました。",
+          "expertReview": "今春、愛犬と過ごす極上のリゾートとして新たに扉を開いた場所。生駒の穏やかな自然に包まれた空間で、心からの笑顔がこぼれます。夕餉の卓を彩るのは、ゲストから絶賛される柔らかな肉の旨みが口いっぱいに広がる贅沢な逸品。大切な家族の一員である愛犬と並んでテーブルを囲み、誰にも邪魔されない至福の時間を味わうことができます。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-19 09:17"
+        },
+        {
           "hotelNo": "28133",
           "hotelName": "くじゅう高原温泉　レゾネイトクラブくじゅう",
           "rating": 4.31,
@@ -2069,6 +2086,23 @@
           "addedAt": "2026-12-04 00:17"
         },
         {
+          "hotelNo": "104529",
+          "hotelName": "亀の井ホテル　九十九里",
+          "rating": 4.29,
+          "minCharge": 11890,
+          "address": "千葉県 旭市仁玉2280-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/104529/104529.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/104529/104529_wa.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D104529",
+          "catchCopy": "太平洋の水平線が黄金色に染まる冬の特等席でふたりきりの聖夜を。",
+          "specialHighlight": "2025年4月26日ヴィラ棟新規オープン！　ホテル棟は全室オーシャンビュー！",
+          "expertReview": "どこまでも広がる太平洋の海原を全室から一望する九十九里の海岸線。来春のヴィラ棟誕生を控え、胸を高鳴らせる冬の潮風が心地よく頬をなでます。バイキングの食卓には、ふっくらと蒸し上がった大ぶりの牡蠣が湯気を立ち上らせ、朝の澄んだ空気には黄金色のスープが香る絶品の蛤ラーメンが温もりを添える。波音だけが響く静寂の海辺で、大切な人と心を通わせるドラマチックな夜がゆっくりと更けていきます。",
+          "planHighlights": [
+            "オーシャンビュー"
+          ],
+          "addedAt": "2026-12-19 09:17"
+        },
+        {
           "hotelNo": 4932,
           "hotelName": "プレミアホテル－ＣＡＢＩＮ　ＰＲＥＳＩＤＥＮＴ－函館",
           "rating": 4.26,
@@ -3321,6 +3355,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-18 21:17"
+        },
+        {
+          "hotelNo": "79259",
+          "hotelName": "別所温泉　南條旅館",
+          "rating": 4.08,
+          "minCharge": 6352,
+          "address": "長野県 上田市別所温泉212",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79259/79259.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79259/79259_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D79259",
+          "catchCopy": "信州最古の温泉郷で湯煙に包まれる温もりの休日",
+          "specialHighlight": "自然豊かな別所温泉で、心から休まる寛ぎのひと時をお過ごしください。",
+          "expertReview": "信州最古の歴史を紡ぐ別所温泉の静かな一角に、心底から解きほぐされるような穏やかな時間が流れています。肌にしっとりと馴染む硫黄泉の湯に身を委ねれば、日々の冷えや疲れがゆっくりと溶けていくようです。大切な節目を祝う温かなおもてなしに心が満たされる、冬の贅沢な滞在がここにあります。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-19 09:17"
         },
         {
           "hotelNo": 54678,
