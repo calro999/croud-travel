@@ -511,3 +511,4 @@ showcase_mie
 kifune-shrine-snow-lightup-botannabe-kyoto-onsen-guide
 showcase_yamagata
 silver-week-three-generation-keirou-onsen-hotels-guide
+showcase_oita
