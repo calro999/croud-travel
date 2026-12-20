@@ -6,15 +6,15 @@ import SpecialCouponBanner from '@/app/components/SpecialCouponBanner';
 import ShareButtons from '@/app/components/ShareButtons';
 
 export const metadata: Metadata = {
-  title: '黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選',
-  description: '2026年最新！京都・日光・箱根・黒川など、鮮やかに色づく紅葉のライトアップと湯けむり立ち上る夜の露天風呂を堪能できる厳選秋旅名宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
+  title: '紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選',
+  description: '紅葉を見に行っても、夜は宿で終わってしまうのが惜しい人へ。京都・日光・箱根・黒川などで、ライトアップされた庭園と露天風呂を一緒に楽しめる温泉宿を5つ比べました。',
   keywords: ["2026年", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/",
   },
   openGraph: {
-    title: '黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選',
-    description: '2026年最新！京都・日光・箱根・黒川など、鮮やかに色づく紅葉のライトアップと湯けむり立ち上る夜の露天風呂を堪能できる厳選秋旅名宿5選。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
+    title: '紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選',
+    description: '紅葉を見に行っても、夜は宿で終わってしまうのが惜しい人へ。京都・日光・箱根・黒川などで、ライトアップされた庭園と露天風呂を一緒に楽しめる温泉宿を5つ比べました。',
     url: 'https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【2026年】黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選",
-    "description": "2026年最新！京都・日光・箱根・黒川など、鮮やかに色づく紅葉のライトアップと湯けむり立ち上る夜の露天風呂を堪能できる厳選秋旅名宿5選。",
+    "headline": "【2026年】紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選",
+    "description": "京都・日光・箱根・黒川などで、ライトアップされた庭園と露天風呂を一緒に楽しめる紅葉の温泉宿を5つ比べました。",
     "author": {
       "@type": "Organization",
       "name": "日本全国・旅宿クラウド編集部"
@@ -155,7 +155,7 @@ export default function Page() {
             <span>•</span>
             <span>紅葉ライトアップ×庭園露天風呂</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight font-journal-serif leading-tight">「黄金と深紅の幻想美（紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選）」黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight font-journal-serif leading-tight">紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -167,7 +167,7 @@ export default function Page() {
             秋の夜長を彩る幻想的な紅葉のライトアップ。漆黒の夜空に浮かび上がる燃えるような赤と黄金のグラデーション、水面に映る逆さ紅葉、そして澄んだ秋空の下で浸かる至福の露天風呂。心奪われる日本の秋の絶景美を宿にいながら独占できる名旅館を厳選しました。
           </p>
           <div className="pt-2">
-            <ShareButtons title="【2026年】黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選" url="https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/" />
+            <ShareButtons title="【2026年】紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選" url="https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/" />
           </div>
         </div>
       </header>
@@ -176,7 +176,7 @@ export default function Page() {
       <main className="max-w-4xl mx-auto px-4 py-8 space-y-10">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【2026年】黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選 ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"【2026年】紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選 ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/"}]}) }}
       />
         
         {/* クーポンバナー */}
@@ -391,9 +391,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">2026年：黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">2026年：紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「2026年：黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「2026年：紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -575,7 +575,7 @@ export default function Page() {
           </div></section>
 
               <div className="my-8">
-          <ShareButtons title="【2026年】黄金と深紅の幻想美！紅葉ライトアップ＆夜の庭園露天風呂が美しい秋の名宿5選" url="https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/" />
+          <ShareButtons title="【2026年】紅葉の温泉宿、夜のライトアップまで楽しめるのはどこ？5選" url="https://croud-travel.pages.dev/autumn-leaves-illuminated-night-onsen-stay/" />
         </div>
       </main>
     
@@ -589,7 +589,11 @@ export default function Page() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
-      <HubRelatedPosts currentSlug="autumn-leaves-illuminated-night-onsen-stay" />
+       <nav className="my-8 max-w-5xl mx-auto px-4 sm:px-6 p-5 rounded-2xl bg-white border border-stone-200 space-y-2">
+<h2 className="text-lg font-bold text-stone-900">京都の紅葉宿は、何泊するかで予算が変わる</h2>
+<p className="text-sm text-stone-700">宿を絞る前に、<a href="/kyoto-travel-budget-how-many-nights/" className="text-teal-800 underline">京都を安く行くには何泊が得か、1泊2日と2泊3日の費用比較</a>で総額の目安を確かめておくと選びやすくなります。</p>
+</nav>
+ <HubRelatedPosts currentSlug="autumn-leaves-illuminated-night-onsen-stay" />
 </div>
   );
 }

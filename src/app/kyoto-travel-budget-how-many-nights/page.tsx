@@ -7,17 +7,17 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/" },
-  title: "京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較",
-  description: "京都旅行は1泊2日と2泊3日どっちがいい？日数ごとの費用・回れるエリア数・混雑回避テクニックを比較。交通費（新幹線/夜行バス）、宿泊費（町家/駅前ホテル）、食費（湯豆腐/抹茶パフェ）の内訳も。",
+  title: "京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた",
+  description: "京都へ安く行きたいけれど、1泊で詰め込むと結局高くつかないか。交通費と宿泊費、食費を1泊2日と2泊3日で比べ、回れるエリア数と混雑を避ける動き方まで整理しました。",
   openGraph: {
-    title: "京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較",
-    description: "京都旅行は1泊2日と2泊3日どっちがいい？日数ごとの費用・回れるエリア数・混雑回避テクニックを比較。交通費（新幹線/夜行バス）、宿泊費（町家/駅前ホテル）、食費（湯豆腐/抹茶パフェ）の内訳も。",
+    title: "京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた",
+    description: "京都へ安く行きたいけれど、1泊で詰め込むと結局高くつかないか。交通費と宿泊費、食費を1泊2日と2泊3日で比べ、回れるエリア数と混雑を避ける動き方まで整理しました。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較",
-    description: "京都旅行は1泊2日と2泊3日どっちがいい？日数ごとの費用・回れるエリア数・混雑回避テクニックを比較。交通費（新幹線/夜行バス）、宿泊費（町家/駅前ホテル）、食費（湯豆腐/抹茶パフェ）の内訳も。",
+    title: "京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた",
+    description: "京都へ安く行きたいけれど、1泊で詰め込むと結局高くつかないか。交通費と宿泊費、食費を1泊2日と2泊3日で比べ、回れるエリア数と混雑を避ける動き方まで整理しました。",
   }
 };
 
@@ -41,8 +41,8 @@ export default function KyotoNightsGuide() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "【京都旅行 何泊がベスト？】1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較",
-    "description": "京都旅行は1泊2日と2泊3日どっちがいい？日数ごとの費用・回れるエリア数・混雑回避テクニックを比較。交通費（新幹線/夜行バス）、宿泊費（町家/駅前ホテル）、食費（湯豆腐/抹茶パフェ）の内訳も。",
+    "headline": "【京都旅行 何泊がベスト？】京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた",
+    "description": "京都へ安く行きたいけれど、1泊で詰め込むと結局高くつかないか。交通費と宿泊費、食費を1泊2日と2泊3日で比べ、回れるエリア数と混雑を避ける動き方まで整理しました。",
     "url": "https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/",
     "publisher": {
       "@type": "Organization",
@@ -55,14 +55,14 @@ export default function KyotoNightsGuide() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "【京都旅行 何泊がベスト？】1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較", "item": "https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/" }
+      { "@type": "ListItem", "position": 2, "name": "【京都旅行 何泊がベスト？】京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた", "item": "https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/" }
     ]
   };
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-10 bg-stone-50">
       <div className="bg-white rounded-3xl p-8 shadow-sm border border-stone-200">
-        <h1 className="font-journal-serif text-3xl font-bold text-teal-900 mb-4 text-center">「京都旅行 何泊がベスト？」1泊2日 vs 2泊3日<br/> 費用・満足度・モデルコース徹底比較</h1>
+        <h1 className="font-journal-serif text-3xl font-bold text-teal-900 mb-4 text-center">京都を安く行くには何泊が得？<br/>1泊2日と2泊3日の費用を比べた</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -98,7 +98,7 @@ export default function KyotoNightsGuide() {
           </div>
         </section>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較"} url={"https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/"} />
+        <ShareButtons title={"京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた"} url={"https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/"} />
       </div>
 
         <section className="mb-12">
@@ -265,9 +265,9 @@ export default function KyotoNightsGuide() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -480,7 +480,7 @@ export default function KyotoNightsGuide() {
           </div></section>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"京都旅行 何泊がベスト？：1泊2日 vs 2泊3日 費用・満足度・モデルコース徹底比較"} url={"https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/"} />
+        <ShareButtons title={"京都を安く行くには何泊が得？1泊2日と2泊3日の費用を比べた"} url={"https://croud-travel.pages.dev/kyoto-travel-budget-how-many-nights/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
@@ -492,7 +492,11 @@ export default function KyotoNightsGuide() {
           <p>【結論】旅の目的に応じて「温泉の泉質・眺望」「地産地消の旬の味覚」「主要観光地へのアクセスの良さ」を事前に比較し、楽天トラベルの口コミ評価4.0以上の高評価宿を選ぶことが満足度を高める最大の鍵です。</p>
         </div>
       </div>
-      <HubRelatedPosts currentSlug="kyoto-travel-budget-how-many-nights" />
+       <nav className="my-8 max-w-5xl mx-auto px-4 sm:px-6 p-5 rounded-2xl bg-white border border-stone-200 space-y-2">
+<h2 className="text-lg font-bold text-stone-900">秋の京都なら、宿は紅葉の見え方で選ぶ</h2>
+<p className="text-sm text-stone-700">日数を決めたら、<a href="/autumn-leaves-illuminated-night-onsen-stay/" className="text-teal-800 underline">夜のライトアップまで楽しめる紅葉の温泉宿5選</a>で、庭園露天風呂のある宿を先に押さえると旅程が組みやすくなります。</p>
+</nav>
+ <HubRelatedPosts currentSlug="kyoto-travel-budget-how-many-nights" />
 </div>
   );
 }

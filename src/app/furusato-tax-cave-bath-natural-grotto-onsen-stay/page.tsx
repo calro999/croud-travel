@@ -4,15 +4,15 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '荒波迫る海食洞窟と神秘の巨岩風呂！全国の天然洞窟温泉＆名湯旅館×ふるさと納税',
-  description: '打ち寄せる太平洋の怒濤を間近に望む大洞窟風呂から、太古の巨岩に囲まれた神秘の湯処まで！那智勝浦の巨大海食洞窟温泉「忘帰洞」「玄武洞」を擁する「ホテル浦島」、世界遺産・湯の峰温泉で槇風呂と天然蒸し風呂・洞窟の情緒を伝える「旅館あづまや」、',
+  title: '洞窟風呂のある温泉宿はどこ？ふるさと納税で泊まれる名湯',
+  description: '那智勝浦の忘帰洞・玄武洞や湯の峰温泉など、洞窟風呂のある温泉宿を集めました。ふるさと納税の宿泊クーポンで泊まる場合の寄付額と、車での行きやすさも合わせて比べています。',
   keywords: ["名湯旅館×ふるさと納税", "2026年最新", "南紀勝浦", "湯の峰", "上諏訪", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/",
   },
   openGraph: {
-    title: '荒波迫る海食洞窟と神秘の巨岩風呂！全国の天然洞窟温泉＆名湯旅館×ふるさと納税',
-    description: '打ち寄せる太平洋の怒濤を間近に望む大洞窟風呂から、太古の巨岩に囲まれた神秘の湯処まで！那智勝浦の巨大海食洞窟温泉「忘帰洞」「玄武洞」を擁する「ホテル浦島」、世界遺産・湯の峰温泉で槇風呂と天然蒸し風呂・洞窟の情緒を伝える「旅館あづまや」、諏訪湖畔で神秘の自家源泉と畳風呂の癒しを提供する「上諏訪温泉 し…',
+    title: '洞窟風呂のある温泉宿はどこ？ふるさと納税で泊まれる名湯',
+    description: '那智勝浦の忘帰洞・玄武洞や湯の峰温泉など、洞窟風呂のある温泉宿を集めました。ふるさと納税の宿泊クーポンで泊まる場合の寄付額も合わせて比べています。',
     url: 'https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
     locale: 'ja_JP',
@@ -25,8 +25,8 @@ export default function FurusatoCaveBathNaturalGrottoStayPage() {
   const jsonLdArticle = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "荒波迫る海食洞窟と神秘の巨岩風呂！全国の天然洞窟温泉＆名湯旅館×ふるさと納税完全ガイド【2026年最新】南紀勝浦・湯の峰・上諏訪",
-    "description": "打ち寄せる太平洋の怒濤を間近に望む大洞窟風呂から、太古の巨岩に囲まれた神秘の湯処まで！那智勝浦の巨大海食洞窟温泉「忘帰洞」「玄武洞」を擁する「ホテル浦島」、世界遺産・湯の峰温泉で槇風呂と天然蒸し風呂・洞窟の情緒を伝える「旅館あづまや」、諏訪湖畔で神秘の自家源泉と畳風呂の癒しを提供する「上諏訪温泉 しんゆ」。地球の息吹を肌で感じるワイルドで神秘的な名湯体験を、楽天ふるさと納税トラベルクーポンで実質2,000円負担で楽しむ完全ガイド。",
+    "headline": "洞窟風呂のある温泉宿はどこ？ふるさと納税で泊まれる名湯",
+    "description": "那智勝浦の忘帰洞・玄武洞や湯の峰温泉など、洞窟風呂のある温泉宿を集めました。ふるさと納税の宿泊クーポンで泊まる場合の寄付額と、車での行きやすさも合わせて比べています。",
     "url": "https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/",
     "publisher": {
       "@type": "Organization",
@@ -39,7 +39,7 @@ export default function FurusatoCaveBathNaturalGrottoStayPage() {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://croud-travel.pages.dev" },
-      { "@type": "ListItem", "position": 2, "name": "荒波迫る海食洞窟と神秘の巨岩風呂！全国の天然洞窟温泉＆名湯旅館×ふるさと納税完全ガイド【2026年最新】南紀勝浦・湯の峰・上諏訪", "item": "https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/" }
+      { "@type": "ListItem", "position": 2, "name": "洞窟風呂のある温泉宿はどこ？ふるさと納税で泊まれる名湯", "item": "https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/" }
     ]
   };
 
@@ -71,7 +71,7 @@ export default function FurusatoCaveBathNaturalGrottoStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           全国屈指の天然洞窟風呂・巨岩名湯宿特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">荒波迫る海食洞窟と神秘の巨岩風呂！全国の天然洞窟温泉＆名湯旅館×ふるさと納税</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">洞窟風呂のある温泉宿はどこ？ふるさと納税で泊まれる名湯</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -88,7 +88,7 @@ export default function FurusatoCaveBathNaturalGrottoStayPage() {
         </div>
       </header>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"荒波迫る海食洞窟と神秘の巨岩風呂！全国の天然洞窟温泉＆名湯旅館×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/"} />
+        <ShareButtons title={"洞窟風呂のある温泉宿はどこ？ふるさと納税で泊まれる名湯"} url={"https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/"} />
       </div>
 
       {/* リード文ブロック */}
@@ -356,7 +356,7 @@ export default function FurusatoCaveBathNaturalGrottoStayPage() {
           </Link>
         
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"荒波迫る海食洞窟と神秘の巨岩風呂！全国の天然洞窟温泉＆名湯旅館×ふるさと納税"} url={"https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/"} />
+        <ShareButtons title={"洞窟風呂のある温泉宿はどこ？ふるさと納税で泊まれる名湯"} url={"https://croud-travel.pages.dev/furusato-tax-cave-bath-natural-grotto-onsen-stay/"} />
       </div>
       
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
@@ -428,6 +428,7 @@ export default function FurusatoCaveBathNaturalGrottoStayPage() {
       {/* 📊 【楽天トラベル公式連携】ふるさと納税宿泊クーポン早見表 */}
       
     
-    </article>
+   <nav className="my-8 p-5 rounded-2xl bg-white border border-stone-200 space-y-2"><h2 className="text-lg font-bold text-stone-900">寄付する前に、自分の上限額を先に計算する</h2><p className="text-sm text-stone-700">宿泊クーポン分を寄付しすぎないよう、<a href="/furusato/simulator/" className="text-teal-800 underline">楽天ふるさと納税の上限額を年収別シミュレーションで計算</a>してから寄付額を決めるのが安全です。</p></nav>
+ </article>
   );
 }

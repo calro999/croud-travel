@@ -8,8 +8,8 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
 
 export const metadata: Metadata = {
-  title: "ふるさと納税、いくらまでなら損しない？上限額シミュレーションと年収別早見表",
-  description: "年収と家族構成から控除上限額の目安を計算。年収が去年より下がった年や控除が多い年に上限を超えないための決め直し方、住民税通知書の所得割額からの逆算、12月31日決済期限までを整理。",
+  title: "楽天ふるさと納税の上限額はいくら？年収別シミュレーションで計算",
+  description: "楽天ふるさと納税で寄付しすぎて損しないか不安な人へ。年収と家族構成から控除上限額を計算し、年収が下がった年の決め直し方と住民税通知書からの逆算、12月31日の決済期限まで確認できます。",
   keywords: [
     "ふるさと納税 シミュレーター",
     "ふるさと納税 控除上限額 早見表",
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${baseUrl}/furusato/simulator/` },
   openGraph: {
-    title: "楽天ふるさと納税シミュレーション｜年収別の控除上限額を計算【早見表つき】",
-    description: "年収と家族構成から控除上限目安を即座に算出！12月31日締切の残り枠を使い切る旅行クーポン組み合わせ例をご提案。ワンストップ特例申請は翌年1月10日必着対応。",
+    title: "楽天ふるさと納税の上限額はいくら？年収別シミュレーションで計算【早見表つき】",
+    description: "年収と家族構成から控除上限額の目安を計算。残り枠を旅行クーポンに回す組み合わせと、ワンストップ特例の1月10日必着まで、寄付前に確かめたい点をまとめました。",
     url: `${baseUrl}/furusato/simulator/`,
     siteName: "旅宿クラウド",
     type: "website",
@@ -687,6 +687,10 @@ export default function SimulatorPage() {
         </div>
         <p className="text-xs text-stone-500">※確認日：2026年12月19日。最新の控除ルールおよび楽天トラベルクーポンの対象施設は楽天ふるさと納税公式サイトでご確認ください。</p>
       </section>
+ <nav className="my-8 p-5 rounded-2xl bg-white border border-stone-200 space-y-2">
+<h2 className="text-lg font-bold text-stone-900">上限額が分かったら、残り枠の使い道も決めておく</h2>
+<p className="text-sm text-stone-700">計算した枠を宿泊に回すなら、<a href="/furusato-tax-cave-bath-natural-grotto-onsen-stay/" className="text-teal-800 underline">洞窟風呂のある温泉宿をふるさと納税で泊まれる名湯から探す</a>と、寄付額とクーポン額の対応を具体的にイメージできます。</p>
+</nav>
     </div>
   );
 }
