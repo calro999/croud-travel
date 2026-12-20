@@ -513,3 +513,4 @@ showcase_yamagata
 silver-week-three-generation-keirou-onsen-hotels-guide
 showcase_oita
 ishikawa-onsen-ranking-hotels-guide
+showcase_niigata
