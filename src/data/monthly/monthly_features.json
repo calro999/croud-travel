@@ -3894,6 +3894,24 @@
           "addedAt": "2026-12-07 09:17"
         },
         {
+          "hotelNo": "130020",
+          "hotelName": "大江戸温泉物語　あわら",
+          "rating": 3.74,
+          "minCharge": 8200,
+          "address": "福井県 あわら市二面48-10",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130020/130020.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130020",
+          "catchCopy": "庭園露天の湯けむりと旬の美食に心がほぐれるあわらの冬夜",
+          "specialHighlight": "庭園露天風呂で癒しのひと時を。温泉・グルメ・観光を楽しむ温泉宿",
+          "expertReview": "北陸の冷たい風が頬をかすめる頃、しっとりとした庭園露天風呂へと足を踏み入れれば、じんわりと体の芯から温まる至福の時間が訪れます。お腹を満たすのは、活気あふれるバイキングで心ゆくまで味わう冬の贅沢な美味の数々。スタッフの心温まる笑顔に迎えられ、一年を締めくくる旅情豊かな夜がゆっくりと更けていきます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-20 12:17"
+        },
+        {
           "hotelNo": "72750",
           "hotelName": "越後大湯温泉　ホテル湯元（伊東園ホテルズ）",
           "rating": 3.7,
