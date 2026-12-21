@@ -649,6 +649,25 @@
           "addedAt": "2026-12-19 18:17"
         },
         {
+          "hotelNo": "50545",
+          "hotelName": "下田温泉　下田伊東園ホテルはな岬",
+          "rating": 3.78,
+          "minCharge": 6748,
+          "address": "静岡県 下田市武が浜6-12",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/50545/50545.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/50545/50545_wa.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D50545",
+          "catchCopy": "青く輝く下田の海原を一望し、潮風を感じながら美食に浸る至福のひととき。",
+          "specialHighlight": "海を見下ろす落ち着いた雰囲気の和室と開放感のある露天風呂。海の幸中心の多彩なバイキング形式のお食事。",
+          "expertReview": "窓を開ければ、どこまでも広がる紺碧の海原が視界いっぱいに満ちていく。潮騒をBGMに湯けむり漂う露天風呂へ身を委ねれば、旅の疲れが心地よくほどけていくのがわかる。夕暮れ時には波間に夕陽が溶け込み、食卓には港町の恵みである新鮮な海の幸が色鮮やかに並ぶ。五感が満たされる海辺の特等席で、心安らぐ静かな休日を過ごすことができる。",
+          "planHighlights": [
+            "天然温泉",
+            "贅沢ビュッフェ",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-21 12:17"
+        },
+        {
           "hotelNo": "72037",
           "hotelName": "芹ヶ沢温泉　白樺湖ビューホテル（伊東園ホテルズ）",
           "rating": 3.68,
