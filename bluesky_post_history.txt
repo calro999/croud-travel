@@ -523,3 +523,4 @@ showcase_ibaraki
 snow-view-winter-hotspring-secret-onsen-hotels-guide
 showcase_nara
 winter-family-kagoshima-kirishima-sakurajima-guide
+showcase_aomori
