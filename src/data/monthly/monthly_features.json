@@ -649,6 +649,24 @@
           "addedAt": "2026-12-19 18:17"
         },
         {
+          "hotelNo": "54209",
+          "hotelName": "熱海温泉　ホテル大野屋（伊東園ホテルズ）",
+          "rating": 3.86,
+          "minCharge": 7898,
+          "address": "静岡県 熱海市和田浜南町3-9",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54209/54209.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54209/54209_k.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D54209",
+          "catchCopy": "波音を背に湧き出づる四本の自家源泉と歴史あるローマ風呂の湯煙",
+          "specialHighlight": "４本の自家源泉を所有し、３００人同時入浴可能なローマ風呂など、大小９ヶ所自慢のお風呂がございます。",
+          "expertReview": "相模灘の潮風が通り抜ける熱海の地に、圧倒的な湯量を誇る自家源泉がこんこんと湧き上がる。かつての温泉文化の面影を残す広大なローマ風呂へ一歩足を踏み入れれば、古代の浴場を思わせるアーチ型の天井から豊かな湯煙が立ち込め、旅人の心を深くときほぐす。湯上がりに窓辺へ歩み寄ると、暮れゆく海の向こうに熱海の夜景が宝石のようにきらめき、満ち足りた時間が静かに流れていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-22 09:06"
+        },
+        {
           "hotelNo": "50545",
           "hotelName": "下田温泉　下田伊東園ホテルはな岬",
           "rating": 3.78,
@@ -3999,6 +4017,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-05 18:17"
+        },
+        {
+          "hotelNo": "72036",
+          "hotelName": "大子温泉　ホテル奥久慈館（伊東園ホテルズ）",
+          "rating": 3.57,
+          "minCharge": 6748,
+          "address": "茨城県 久慈郡大子町池田2369-3",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72036/72036.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72036/72036_ro.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72036",
+          "catchCopy": "久慈川の清冽な気配と美人の湯が、凍てつく冬の旅人を優しく包み込む。",
+          "specialHighlight": "古くから美人の湯とされた肌を滑らかにする温泉と、袋田の滝をはじめ、久慈川沿いの風光明媚な環境です。",
+          "expertReview": "凛とした冬空の下、大子の山あいへ足を踏み入れれば、久慈川の水面を渡る風が頬を心地よく撫でる。古くから肌を滑らかにする名湯として知られる温泉に身を沈めれば、芯からじんわりと温まり、一年の疲れがほどけていく。湯上がりには、心満たされる豊かな味わいと美酒を心ゆくまで堪能できる。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-22 09:06"
         }
       ],
       "comparisonHighlights": [
