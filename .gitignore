@@ -60,3 +60,13 @@ implementation_plan.md
 fanza_crawler.py
 
 .env
+
+# Muse temp files
+*INSTRUCTION*.md
+TEKOIRE-*.md
+*-backup-*/
+backup-*/
+*.bak
+*.bak-*
+*.orig
+*~
