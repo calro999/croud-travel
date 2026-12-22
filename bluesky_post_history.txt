@@ -533,3 +533,4 @@ showcase_kagoshima
 fukushima-onsen-ranking-hotels-guide
 showcase_toyama
 autumn-gunma-ikaho-single-10selection
+showcase_yamaguchi
