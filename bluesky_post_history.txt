@@ -531,3 +531,4 @@ showcase_saga
 winter-family-tochigi-nikko-edo-wonderland-guide
 showcase_kagoshima
 fukushima-onsen-ranking-hotels-guide
+showcase_toyama
