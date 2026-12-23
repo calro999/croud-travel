@@ -539,3 +539,4 @@ showcase_kanagawa
 silver-week-ocean-view-infinity-onsen-hotels-guide
 showcase_kagoshima
 shizuoka-onsen-ranking-hotels-guide
+showcase_yamagata
