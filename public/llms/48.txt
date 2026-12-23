@@ -1,5 +1,15 @@
 # 全国・複数県の宿泊・観光記事（375件）
 
+## ふるさと納税、12月31日まであと8日…今から間に合う？決済と申請書の期限
+- 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
+- 宿泊施設名: ふるさと納税 駆け込み寄付ガイド
+- エリア: 全国
+- 参考価格: ¥10,000〜
+- 評価: 4.8
+
+12月23日時点で、2026年分のふるさと納税は12月31日の決済完了まであと8日です。今から始めて間に合うのか不安な人へ、決済方法で寄付日が変わる点、2027年1月10日必着のワンストップ申請書が日曜日に当たる注意、旅行クーポンの使い道を整理しました。
+
 ## 格安航空券、予定が変わったらキャンセル料で損しそうで買えない
 - 記事: https://croud-travel.pages.dev/posts/flight-ticket-cancel-fee-worry-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/flight-ticket-cancel-fee-worry-guide.md
@@ -114,16 +124,6 @@
 - 参考価格: ¥19800〜
 
 ワーケーションの長期滞在を安く抑えるための宿泊先選びを解説。ゲストハウス長期割・マンスリーマンション・ホテル連泊プラン・ADDressのチケット制を、1週間・2週間・1ヶ月の滞在日数別に目安料金で比較します。
-
-## ふるさと納税は12/31まで｜駆け込み寄付の完全ガイド【2026年版】間に合う手続きと失敗しない選び方
-- 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
-- 宿泊施設名: ふるさと納税 駆け込み寄付ガイド
-- エリア: 全国
-- 参考価格: ¥10,000〜
-- 評価: 4.8
-
-2026年12月31日のふるさと納税締切に向けた駆け込み完全ガイド。ワンストップ特例（2027年1月10日必着）や確定申告の手順、まだ選べる5つの返礼品カテゴリ、旅行クーポンの活用法、よくある失敗回避策を解説。
 
 ## ふるさと納税で泊まれる温泉宿【全国網羅ガイド】クーポンの仕組みと人気エリア別おすすめ
 - 記事: https://croud-travel.pages.dev/posts/furusato-onsen-hotels-complete-guide/

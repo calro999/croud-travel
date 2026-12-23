@@ -319,6 +319,7 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [ふるさと納税、12月31日まであと8日…今から間に合う？決済と申請書の期限](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 駆け込み寄付ガイド（全国）
 - [格安航空券、予定が変わったらキャンセル料で損しそうで買えない](https://croud-travel.pages.dev/posts/flight-ticket-cancel-fee-worry-guide/): ena（イーナ）（全国）
 - [レンタカーの料金、免責補償を足したら結局いくらになるのか分からない](https://croud-travel.pages.dev/posts/rentacar-total-price-insurance-worry-guide/): たびらいレンタカー（全国）
 - [スーツケース、何リットルを選べばいいか分からなくて買い替えを迷う](https://croud-travel.pages.dev/posts/suitcase-size-weight-carryon-worry-guide/): LDUVIN（全国）
@@ -334,7 +335,6 @@
 - [じゃらんvs楽天トラベルどっちが安い？レートパリティ・クーポン・ポイント還元を徹底比較](https://croud-travel.pages.dev/posts/jalan-vs-rakuten-travel-cheapest-comparison-guide/): じゃらんnet・楽天トラベル比較（全国）
 - [リゾートバイトで貯金はいくらできる？温泉住み込みバイトの1ヶ月・3ヶ月・半年シミュレーション](https://croud-travel.pages.dev/posts/resort-baito-savings-onsen-live-in-guide/): リゾートバイト ダイブ（全国）
 - [ワーケーション長期滞在を安く抑える方法｜1週間・2週間・1ヶ月の宿泊費を比較](https://croud-travel.pages.dev/posts/workation-long-stay-cheap-comparison-guide/): ワーケーション長期滞在比較（全国）
-- [ふるさと納税は12/31まで｜駆け込み寄付の完全ガイド【2026年版】間に合う手続きと失敗しない選び方](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 駆け込み寄付ガイド（全国）
 - [ふるさと納税で泊まれる温泉宿【全国網羅ガイド】クーポンの仕組みと人気エリア別おすすめ](https://croud-travel.pages.dev/posts/furusato-onsen-hotels-complete-guide/): ふるさと納税で泊まれる温泉宿 全国網羅ガイド（全国）
 - [年末年始の温泉宿はまだ間に合う｜空室の探し方とおすすめ宿【2026-2027年版】](https://croud-travel.pages.dev/posts/yearend-newyear-onsen-vacancy-guide/): 年末年始の温泉宿 空室ガイド（全国）
 - [【2026-2027】ふるさと納税クーポンで泊まれる年末年始の温泉宿12選｜12/31締切・残り枠でお得に泊まる](https://croud-travel.pages.dev/posts/furusato-coupon-newyear-onsen-hotels-guide/): ふるさと納税クーポンで泊まる年末年始の温泉宿12選｜草津・箱根・別府・由布院（群馬県）
