@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://croud-travel.pages.dev/posts/silverweek-lastminute-earlybird-shinkansen-hotels-guide/</loc>
+    <lastmod>2026-10-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://croud-travel.pages.dev/posts/winter-family-hokkaido-kiroro-rusutsu-snow-guide/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://croud-travel.pages.dev/posts/winter-youth-okinawa-churaumi-beach-resort-guide/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/</loc>
     <lastmod>2026-10-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -985,12 +1003,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://croud-travel.pages.dev/posts/silverweek-lastminute-earlybird-shinkansen-hotels-guide/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://croud-travel.pages.dev/posts/silverweek-lastminute-vacancy-hotels-guide/</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -1353,12 +1365,6 @@
   <url>
     <loc>https://croud-travel.pages.dev/posts/winter-youth-nikko-kinugawa-edo-wonderland-guide/</loc>
     <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/posts/winter-youth-okinawa-churaumi-beach-resort-guide/</loc>
-    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -2042,12 +2048,6 @@
   </url>
   <url>
     <loc>https://croud-travel.pages.dev/posts/winter-family-gunma-karuizawa-kusatsu-toy-kingdom-guide/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/posts/winter-family-hokkaido-kiroro-rusutsu-snow-guide/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
