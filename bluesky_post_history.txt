@@ -541,3 +541,4 @@ showcase_kagoshima
 shizuoka-onsen-ranking-hotels-guide
 showcase_yamagata
 christmas-date-chubu-hokuriku-guide
+showcase_tochigi
