@@ -543,3 +543,4 @@ showcase_yamagata
 christmas-date-chubu-hokuriku-guide
 showcase_tochigi
 niigata-onsen-ranking-hotels-guide
+showcase_wakayama
