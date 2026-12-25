@@ -553,3 +553,4 @@ showcase_okayama
 fukui-onsen-ranking-hotels-guide
 showcase_fukui
 autumn-hyogo-kinosaki-10selection
+showcase_yamaguchi
