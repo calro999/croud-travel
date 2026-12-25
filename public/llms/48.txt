@@ -1,5 +1,15 @@
 # 全国・複数県の宿泊・観光記事（375件）
 
+## 年末年始の温泉宿、もう満室ばかりで取れない…今からでも間に合う探し方は？
+- 記事: https://croud-travel.pages.dev/posts/winter-newyear-countdown-anaba-onsen-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/winter-newyear-countdown-anaba-onsen-hotels-guide.md
+- 宿泊施設名: 箱根・湯河原・草津・北陸・有馬・九州！コスパ年越しからご褒美お正月まで実測データで厳選比較
+- エリア: 全国特集
+- 参考価格: ¥5,000円〜〜
+- 評価: 4.32
+
+12月25日時点で年末年始の温泉宿が取れていない人向けに、日程を12月30日や1月2日へずらす、エリアを隣へ広げる、キャンセルが出やすいタイミングを狙うなど、今からでも間に合う探し方を場面別に整理しました。
+
 ## ふるさと納税、12月31日まであと8日…今から間に合う？決済と申請書の期限
 - 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
@@ -374,16 +384,6 @@
 - 評価: 4.53
 
 2027年1月・2月・3月の国内旅行おすすめ先と厳選名宿を網羅した総合ハブガイド！1月の雪見露天と活カニ・白川郷ライトアップ、2月のさっぽろ雪まつり・バレンタイン温泉・伊豆河津桜、3月の卒業旅行・ホワイトデー・春休み家族旅行・沖縄海開きまで11大テーマ別に徹底解説。
-
-## 年末年始カウントダウン・年越しイベントのある穴場温泉宿｜大晦日を特別に過ごす旅
-- 記事: https://croud-travel.pages.dev/posts/winter-newyear-countdown-anaba-onsen-hotels-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/winter-newyear-countdown-anaba-onsen-hotels-guide.md
-- 宿泊施設名: 箱根・湯河原・草津・北陸・有馬・九州！コスパ年越しからご褒美お正月まで実測データで厳選比較
-- エリア: 全国特集
-- 参考価格: ¥5,000円〜〜
-- 評価: 4.32
-
-大晦日のカウントダウンや年越しそば・初詣送迎など年越しイベントが楽しめる穴場温泉宿を厳選。予約時期のコツは別記事と連携し、年越しステイならではの選び方を解説します。
 
 ## 【12/31駆け込み】楽天ふるさと納税旅行クーポンおすすめ宿20選
 - 記事: https://croud-travel.pages.dev/posts/furusato-tax-yearend-rush-rakuten-travel-coupon-guide/
