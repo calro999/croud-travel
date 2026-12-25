@@ -549,3 +549,4 @@ showcase_tochigi
 fukuoka-onsen-ranking-hotels-guide
 showcase_ibaraki
 nara-onsen-ranking-hotels-guide
+showcase_okayama
