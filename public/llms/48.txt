@@ -1,5 +1,15 @@
 # 全国・複数県の宿泊・観光記事（375件）
 
+## 年末年始に三世代で温泉へ行くけど、部屋割りと食事の時間で揉めそう…
+- 記事: https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/winter-vacation-three-generations-family-onsen-guide.md
+- 宿泊施設名: 鬼怒川温泉　あさや・有馬温泉　兵衛向陽閣・道後温泉　ふなや・登別温泉　第一滝本館・加賀屋グループ　料理旅館　金沢茶屋
+- エリア: 鬼怒川・有馬・道後・登別
+- 参考価格: ¥15,200円〜〜
+- 評価: 4.65
+
+12月27日時点で年末年始の出発が近づいています。三世代の温泉旅行で揉めやすい部屋割り、夕食の開始時刻、到着時刻の逆算、車移動の休憩間隔を、祖父母と子どもの生活リズムに合わせて出発前に決める順番で整理しました。鬼怒川・有馬・道後・登別の5宿も紹介します。
+
 ## 初詣の混雑と初日の出、元日の朝はどう動く？宿から行く時間の組み立て方
 - 記事: https://croud-travel.pages.dev/posts/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide.md
@@ -284,16 +294,6 @@
 - 評価: 4.71
 
 中高生が「親と旅行に行きたがらない」「旅館の1部屋だと気まずい」悩みを解消！思春期の子どもと適度な距離感を保てる寝室独立型ヴィラや、自然と本音がこぼれる焚き火グランピング、アウトレット自由行動を組み合わせた厳選5宿を徹底解説。
-
-## 祖父母・親・孫の三世代で楽しむ冬休み温泉旅行！おすすめ温泉宿ガイド
-- 記事: https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/winter-vacation-three-generations-family-onsen-guide.md
-- 宿泊施設名: 鬼怒川温泉　あさや・有馬温泉　兵衛向陽閣・道後温泉　ふなや・登別温泉　第一滝本館・加賀屋グループ　料理旅館　金沢茶屋
-- エリア: 鬼怒川・有馬・道後・登別
-- 参考価格: ¥15,200円〜〜
-- 評価: 4.65
-
-年末年始・冬休みの三世代旅行を大成功させる完全ガイド！足腰に優しいエレベーター完備・ベッド付き客室・個室食事処、孫が喜ぶキッズプールやバイキングと祖父母が喜ぶ名湯露天風呂を両立する鬼怒川・有馬・道後・登別の名門5宿を徹底解説。
 
 ## 年末年始 温泉 予約 いつから？12月からでも間に合う年末に泊まれる温泉宿と混雑回避
 - 記事: https://croud-travel.pages.dev/posts/newyear-onsen-reservation-crowd-avoidance-guide/
