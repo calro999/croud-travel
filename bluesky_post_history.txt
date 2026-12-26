@@ -564,3 +564,4 @@ kochi-onsen-ranking-hotels-guide
 showcase_hyogo
 furusato-coupon-newyear-onsen-hotels-guide
 showcase_oita
+tochigi-onsen-ranking-hotels-guide
