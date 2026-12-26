@@ -562,3 +562,4 @@ hokkaido-onsen-ranking-hotels-guide
 showcase_miyazaki
 kochi-onsen-ranking-hotels-guide
 showcase_hyogo
+furusato-coupon-newyear-onsen-hotels-guide

@@ -28,6 +28,24 @@
       "updatedAt": "2026-12-26",
       "hotels": [
         {
+          "hotelNo": "42000",
+          "hotelName": "お宿うち山　伊豆高原　全室露天風呂付き隠れ宿",
+          "rating": 4.97,
+          "minCharge": 51600,
+          "address": "静岡県 静岡県伊東市池628-68",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/42000/42000.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/42000/42000_ha.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D42000",
+          "catchCopy": "海原を望む湯宿で極上の静寂に包まれる旅",
+          "specialHighlight": "楽天トラベルお客様アンケート大賞6年連続8度目の受賞★遠くに海を見渡せる露天風呂付客室で優雅な休日を",
+          "expertReview": "木漏れ日が揺れる伊豆高原の緑深い森を抜けると、遥か水平線まで見晴らす静謐な空間が広がる。全室に備わる開放的な露天風呂では、心地よい潮風を感じながら湯けむりに身をゆだねる至福のひとときを堪能できる。細やかな気配りに満ちたおもてなしと五感を満たす美食の数々が、忘れられない大人の休日を静かに彩っていく。",
+          "planHighlights": [
+            "客室露天風呂",
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-26 18:17"
+        },
+        {
           "hotelNo": "4903",
           "hotelName": "葛城北の丸",
           "rating": 4.91,
@@ -1188,6 +1206,23 @@
             "上質な客室空間"
           ],
           "addedAt": "2026-12-18 08:52"
+        },
+        {
+          "hotelNo": "56904",
+          "hotelName": "元湯大露天風呂　みやま荘",
+          "rating": 4.22,
+          "minCharge": 8800,
+          "address": "福島県 西白河郡西郷村真船馬立1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56904/56904.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56904/56904_ge.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D56904",
+          "catchCopy": "白銀の阿武隈川のせせらぎを聴きながら東北最南端の湯に浸かる冬",
+          "specialHighlight": "東北最南端の秘湯♪地域一大きい大露天風呂は、一度に30人ほど入れる広さで随一の開放感！",
+          "expertReview": "木々が純白の雪衣をまとう福島・西郷村の奥座敷。東北最南端に湧く「元湯大露天風呂 みやま荘」の湯船に身を委ねれば、視界いっぱいに広がる銀世界と湯煙のコントラストに心が奪われます。三十人がゆったりと浸かれる圧倒的な広さを誇る野天風呂は、冷えた外気の中でこそ真価を発揮し、芯から身体を解きほぐしてくれます。湯上がりには、瑞々しく炊き上がった土地の恵みである極上の白米が、旅の胃袋を優しく満たしてくれる至福のひとときが待っています。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2026-12-26 18:17"
         },
         {
           "hotelNo": 149193,
