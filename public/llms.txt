@@ -319,6 +319,7 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [初詣の混雑と初日の出、元日の朝はどう動く？宿から行く時間の組み立て方](https://croud-travel.pages.dev/posts/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/): ホテル鐘山苑・鳥羽国際ホテル 潮路亭・竹野屋旅館・日本平ホテル ほか（全国）
 - [年末年始の温泉宿、もう満室ばかりで取れない…今からでも間に合う探し方は？](https://croud-travel.pages.dev/posts/winter-newyear-countdown-anaba-onsen-hotels-guide/): 箱根・湯河原・草津・北陸・有馬・九州！コスパ年越しからご褒美お正月まで実測データで厳選比較（全国（箱根・北関東・北陸・関西・九州））
 - [冬休み・年末年始＆3連休 直前割・早割人気名宿セレクション｜全国厳選の年末年始おすすめ宿](https://croud-travel.pages.dev/posts/silverweek-lastminute-earlybird-shinkansen-hotels-guide/): 冬休み・年末年始＆3連休 直前割・早割人気名宿セレクション（北海道）
 - [【冬休み子連れ北海道】世界屈指のパウダースノーと室内波のプール＆温泉！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/winter-family-hokkaido-kiroro-rusutsu-snow-guide/): 北海道 キロロ・ルスツ・ニセコ 子連れパウダースノー＆室内アクティビティ名宿5選（北海道）
@@ -378,4 +379,3 @@
 - [【北海道・東北】クリスマスの温泉＆雪見デート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-hokkaido-tohoku-guide/): 緑の風リゾート　きたゆざ・奥入瀬渓流ホテル　ｂｙ　・花巻温泉　佳松園・伝承千年の宿　佐勘 ほか（北海道）
 - [【関東・甲信越】クリスマスの夜景＆高原温泉デート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-kanto-koshinetsu-guide/): 帝国ホテル東京・箱根・強羅　佳ら久（オリ・大洗ホテルＡＮＮＥＸ魚来・草津温泉　ホテル櫻井 ほか（東京都）
 - [【近畿・関西】クリスマスの港夜景＆古都温泉デート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-kinki-kansai-guide/): 翠嵐ラグジュアリーコレク・コンラッド大阪・ホテル　ラ・スイート神戸・おごと温泉　びわこ緑水亭 ほか（京都府）
-- [【九州・沖縄】クリスマスの光の街＆南国冬リゾートデート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-kyushu-okinawa-guide/): 都ホテル博多・ホテルヨーロッパ　ハウス・鹿児島　砂むし温泉　指宿・ハレクラニ沖縄 ほか（福岡県）

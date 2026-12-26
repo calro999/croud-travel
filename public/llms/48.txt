@@ -1,5 +1,15 @@
 # 全国・複数県の宿泊・観光記事（375件）
 
+## 初詣の混雑と初日の出、元日の朝はどう動く？宿から行く時間の組み立て方
+- 記事: https://croud-travel.pages.dev/posts/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide.md
+- 宿泊施設名: ホテル鐘山苑・鳥羽国際ホテル 潮路亭・竹野屋旅館・日本平ホテル ほか
+- エリア: 伊勢・出雲・富士山・宮島・日光・太宰府・琴平・熊野・善光寺・京都
+- 参考価格: ¥8,100円〜〜
+- 評価: 4.60
+
+12月26日時点で元日まで6日。初詣が混む時間帯と空きやすい早朝、2027年1月1日の日の出時刻（東京6時50分・大阪7時05分）、駐車場と交通規制の確認まで、宿泊先から無理なく回る組み立て方を整理しました。
+
 ## 年末年始の温泉宿、もう満室ばかりで取れない…今からでも間に合う探し方は？
 - 記事: https://croud-travel.pages.dev/posts/winter-newyear-countdown-anaba-onsen-hotels-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/winter-newyear-countdown-anaba-onsen-hotels-guide.md
@@ -334,16 +344,6 @@
 - 評価: 4.52
 
 無数のキャンドルが灯る雪灯籠とかまくら体験！雪国ならではのあったか鍋料理と、ライトアップ雪見風呂を楽しむ冬の温泉旅。開催時期やアクセス、かまくら体験の楽しみ方、雪見露天のある宿の選び方まで、冬の雪国旅を計画するポイントをまとめました。
-
-## 【年末年始・初日の出】富士山ビュー＆初詣温泉！開運祈願の名宿10選
-- 記事: https://croud-travel.pages.dev/posts/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide.md
-- 宿泊施設名: ホテル鐘山苑・鳥羽国際ホテル 潮路亭・竹野屋旅館・日本平ホテル ほか
-- エリア: 伊勢・出雲・富士山・宮島・日光・太宰府・琴平・熊野・善光寺・京都
-- 参考価格: ¥8,100円〜〜
-- 評価: 4.60
-
-2026-2027年末年始の空室速報！富士山から昇る初日の出を望む露天風呂や、伊勢神宮・出雲大社至近の開運厄除け名旅館ランキング。初日の出の見える方角や初詣の混雑を避ける時間帯、年末年始の予約を押さえるコツまで、開運旅の計画に役立つ情報をまとめました。
 
 ## 【2026-2027冬〜早春】いちご狩り・冬の味覚＆名湯を満喫！おすすめ温泉宿ガイド
 - 記事: https://croud-travel.pages.dev/posts/silverweek-flower-fruit-harvest-guide/
