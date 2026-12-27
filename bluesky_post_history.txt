@@ -568,3 +568,4 @@ tochigi-onsen-ranking-hotels-guide
 showcase_fukui
 yamagata-onsen-ranking-hotels-guide
 showcase_nagano
+winter-family-kumamoto-kurokawa-onsen-tegata-guide
