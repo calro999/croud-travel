@@ -567,3 +567,4 @@ showcase_oita
 tochigi-onsen-ranking-hotels-guide
 showcase_fukui
 yamagata-onsen-ranking-hotels-guide
+showcase_nagano
