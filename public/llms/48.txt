@@ -1,4 +1,4 @@
-# 全国・複数県の宿泊・観光記事（375件）
+# 全国・複数県の宿泊・観光記事（376件）
 
 ## 年末年始に三世代で温泉へ行くけど、部屋割りと食事の時間で揉めそう…
 - 記事: https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/
@@ -9,6 +9,14 @@
 - 評価: 4.65
 
 12月27日時点で年末年始の出発が近づいています。三世代の温泉旅行で揉めやすい部屋割り、夕食の開始時刻、到着時刻の逆算、車移動の休憩間隔を、祖父母と子どもの生活リズムに合わせて出発前に決める順番で整理しました。鬼怒川・有馬・道後・登別の5宿も紹介します。
+
+## 年末年始、高速の渋滞で宿の夕食に間に合わないかも…何時に出ればいい？
+- 記事: https://croud-travel.pages.dev/posts/yearend-newyear-highway-traffic-jam-departure-time-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/yearend-newyear-highway-traffic-jam-departure-time-guide.md
+- 宿泊施設名: 年末年始 高速渋滞 出発時刻ガイド
+- エリア: 全国
+
+12月30日の下りと1月2日・3日の上りが山です。NEXCOの渋滞予測で示された入口通過時刻から、宿のチェックインと夕食開始に間に合う出発時刻の逆算、途中泊に切り替える目安、ETC休日割引が使えない期間の注意を整理しました。
 
 ## 初詣の混雑と初日の出、元日の朝はどう動く？宿から行く時間の組み立て方
 - 記事: https://croud-travel.pages.dev/posts/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/
