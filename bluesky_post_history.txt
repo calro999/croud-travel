@@ -577,3 +577,4 @@ showcase_fukui
 winter-brand-crab-matsuba-echizen-guide
 showcase_okayama
 hyogo-onsen-ranking-hotels-guide
+showcase_tokushima
