@@ -319,6 +319,8 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [ふるさと納税、12月31日まであと3日…今から間に合う？決済と申請書の期限](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 駆け込み寄付ガイド（全国）
+- [雪の朝、車が出せない。実家と駐車場の雪を一人で片付ける方法](https://croud-travel.pages.dev/posts/snow-morning-car-parking-family-home-electric-snow-blower-guide/): 家庭用電動除雪機 駐車場・実家向けガイド（石川県）
 - [年末年始に三世代で温泉へ行くけど、部屋割りと食事の時間で揉めそう…](https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/): 鬼怒川温泉　あさや・有馬温泉　兵衛向陽閣・道後温泉　ふなや・登別温泉　第一滝本館・加賀屋グループ　料理旅館　金沢茶屋（栃木県・兵庫県・愛媛県・北海道）
 - [年末年始、高速の渋滞で宿の夕食に間に合わないかも…何時に出ればいい？](https://croud-travel.pages.dev/posts/yearend-newyear-highway-traffic-jam-departure-time-guide/): 年末年始 高速渋滞 出発時刻ガイド（全国）
 - [初詣の混雑と初日の出、元日の朝はどう動く？宿から行く時間の組み立て方](https://croud-travel.pages.dev/posts/newyear-hatsumode-sunrise-ryokan-ranking-japan-hotels-guide/): ホテル鐘山苑・鳥羽国際ホテル 潮路亭・竹野屋旅館・日本平ホテル ほか（全国）
@@ -326,7 +328,6 @@
 - [冬休み・年末年始＆3連休 直前割・早割人気名宿セレクション｜全国厳選の年末年始おすすめ宿](https://croud-travel.pages.dev/posts/silverweek-lastminute-earlybird-shinkansen-hotels-guide/): 冬休み・年末年始＆3連休 直前割・早割人気名宿セレクション（北海道）
 - [【冬休み子連れ北海道】世界屈指のパウダースノーと室内波のプール＆温泉！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/winter-family-hokkaido-kiroro-rusutsu-snow-guide/): 北海道 キロロ・ルスツ・ニセコ 子連れパウダースノー＆室内アクティビティ名宿5選（北海道）
 - [冬休みの沖縄本島美ら海水族館巨大ジンベエザメ＆西海岸リゾート学生旅行！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/winter-youth-okinawa-churaumi-beach-resort-guide/): 沖縄 恩納村・本部 美ら海水族館ジンベエザメ＆ジップライン 学生卒業旅行名宿5選（沖縄県）
-- [ふるさと納税、12月31日まであと8日…今から間に合う？決済と申請書の期限](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 駆け込み寄付ガイド（全国）
 - [格安航空券、予定が変わったらキャンセル料で損しそうで買えない](https://croud-travel.pages.dev/posts/flight-ticket-cancel-fee-worry-guide/): ena（イーナ）（全国）
 - [レンタカーの料金、免責補償を足したら結局いくらになるのか分からない](https://croud-travel.pages.dev/posts/rentacar-total-price-insurance-worry-guide/): たびらいレンタカー（全国）
 - [スーツケース、何リットルを選べばいいか分からなくて買い替えを迷う](https://croud-travel.pages.dev/posts/suitcase-size-weight-carryon-worry-guide/): LDUVIN（全国）
@@ -378,5 +379,3 @@
 - [【中部・東海・北陸】クリスマスの海見え＆冬花火デート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-chubu-hokuriku-guide/): 名古屋マリオットアソシア・下呂温泉　水明館・志摩観光ホテル　ザ　クラ・宇奈月温泉の老舗旅館　延 ほか（愛知県）
 - [【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-chugoku-shikoku-guide/): 皆生游月・玉造温泉　佳翠苑　皆美・倉敷国際ホテル・宮島潮湯温泉　錦水館 ほか（鳥取県）
 - [【北海道・東北】クリスマスの温泉＆雪見デート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-hokkaido-tohoku-guide/): 緑の風リゾート　きたゆざ・奥入瀬渓流ホテル　ｂｙ　・花巻温泉　佳松園・伝承千年の宿　佐勘 ほか（北海道）
-- [【関東・甲信越】クリスマスの夜景＆高原温泉デート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-kanto-koshinetsu-guide/): 帝国ホテル東京・箱根・強羅　佳ら久（オリ・大洗ホテルＡＮＮＥＸ魚来・草津温泉　ホテル櫻井 ほか（東京都）
-- [雪の朝、車が出せない。実家と駐車場の雪を一人で片付ける方法](https://croud-travel.pages.dev/posts/snow-morning-car-parking-family-home-electric-snow-blower-guide/): PR：雪の朝に車が出せない人向けに、家庭用電動除雪機4種を駐車場・実家向け順に比較。重さ・除雪幅・除雪高・電源・価格目安と、石川の湿った雪での注意、安全注意を公式仕様ベースで整理します。
