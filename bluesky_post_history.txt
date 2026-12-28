@@ -575,3 +575,4 @@ showcase_nagasaki
 winter-vacation-solo-retreat-book-onsen-guide
 showcase_fukui
 winter-brand-crab-matsuba-echizen-guide
+showcase_okayama
