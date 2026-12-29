@@ -498,7 +498,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
               <span>PR</span>
               <span>※本記事にはプロモーション（広告）が含まれています。</span>
             </span>
-            <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: 2026年11月30日</span>
+            {post.date && <span className="text-xs text-stone-500 font-bold ml-2">最終更新日: {String(post.date).replace(/-/g, "/")}</span>}
           </div>
           <div className="flex flex-wrap gap-1.5">
             {post.categories?.map((cat) => (

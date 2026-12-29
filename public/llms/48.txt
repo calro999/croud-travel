@@ -1,4 +1,53 @@
-# 全国・複数県の宿泊・観光記事（377件）
+# 全国・複数県の宿泊・観光記事（379件）
+
+## ADDress（アドレス）とは？チケット制で泊まる多拠点居住【2枚9,800円の料金と使い方】
+- 記事: https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/address-multi-home-subscription-guide.md
+- 宿泊施設名: ADDress（アドレス）
+- エリア: 全国
+- 参考価格: ¥9800〜
+
+全国47都道府県・数百か所の家に、1枚で1泊できるチケット制で泊まれる住まいのサブスク「ADDress（アドレス）」を解説。コミュニティ980円、2枚9,800円、5枚19,800円、15枚54,400円、30枚99,800円の料金、6か月繰越と初期費用なしの仕組み、使い方と向いている人をまとめました。
+
+## ホテルのドライヤーが弱くて髪が乾かない…予約前に風量と機種をどう確かめる？
+- 記事: https://croud-travel.pages.dev/posts/hotel-dryer-power-refa-dyson-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/hotel-dryer-power-refa-dyson-hotels-guide.md
+- 宿泊施設名: ホテルのドライヤー風量・機種の確認ガイド
+- エリア: 全国
+- 参考価格: ¥12337〜
+- 評価: 4.49
+
+宿の備え付けドライヤーは、固定式か貸出式か、機種名が公開されているかで使い心地が変わります。予約サイトの客室アメニティ欄と宿公式の客室設備で風量・機種を確かめる順番と、持参を考える境目を整理しました。
+
+## 旅館のヘアアイロン貸出はある？ドライヤーと一緒に予約前に確かめること
+- 記事: https://croud-travel.pages.dev/posts/ryokan-hair-dryer-iron-rental-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/ryokan-hair-dryer-iron-rental-guide.md
+- 宿泊施設名: 旅館のヘアアイロン貸出・ドライヤー確認ガイド
+- エリア: 全国
+- 参考価格: ¥11500〜
+- 評価: 4.88
+
+ヘアアイロンは客室に常設されていない宿が多く、フロント貸出や大浴場のパウダールーム設置など形が分かれます。貸出台数と置き場所、ドライヤーの機種まで予約前に確かめる順番を整理しました。
+
+## 年末年始の温泉宿、もう満室ばかりで取れない…今からでも間に合う探し方は？
+- 記事: https://croud-travel.pages.dev/posts/winter-newyear-countdown-anaba-onsen-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/winter-newyear-countdown-anaba-onsen-hotels-guide.md
+- 宿泊施設名: 箱根・湯河原・草津・北陸・有馬・九州！コスパ年越しからご褒美お正月まで実測データで厳選比較
+- エリア: 全国特集
+- 参考価格: ¥5,000円〜〜
+- 評価: 4.32
+
+12月30日時点で年末年始の温泉宿が取れていない人へ。1月2日・3日泊へずらす、素泊まりや朝食のみのプランを探す、キャンセル料の区切り前後と当日に空室を確認する順番を、車での移動とあわせて整理しました。
+
+## ふるさと納税は12月31日まで…今から間に合う？決済と申請書の期限
+- 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
+- 宿泊施設名: ふるさと納税 駆け込み寄付ガイド
+- エリア: 全国
+- 参考価格: ¥10,000〜
+- 評価: 4.8
+
+2026年分のふるさと納税は12月31日までに決済完了が必要です。今から始めて間に合うか不安な人へ、決済方法で寄付日が変わる点、2027年1月10日必着のワンストップ申請書の注意、残り枠で選びやすい返礼品5件を整理しました。
 
 ## 樹氷はいつ行けば見られる？1月の蔵王・八甲田と宿の選び方
 - 記事: https://croud-travel.pages.dev/posts/snow-monster-juhyo-winter-panoramic-resort-hotels-guide/
@@ -18,16 +67,6 @@
 - 参考価格: ¥2550〜
 
 車中泊や宿で白湯とお茶のお湯が用意できない人へ。折りたたみ、車載12V、ボトル型など沸かせる水筒と電気ケトル5種を、電源・容量・沸騰時間・温度調節・漏れ対策・価格で比べました。保温だけのボトルとの区別も明記します。
-
-## ふるさと納税は12月31日まで…今から間に合う？決済と申請書の期限
-- 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
-- 宿泊施設名: ふるさと納税 駆け込み寄付ガイド
-- エリア: 全国
-- 参考価格: ¥10,000〜
-- 評価: 4.8
-
-2026年分のふるさと納税は12月31日までに決済完了が必要です。今から始めて間に合うか不安な人へ、決済方法で寄付日が変わる点、2027年1月10日必着のワンストップ申請書の注意、残り枠で選びやすい返礼品5件を整理しました。
 
 ## 年末年始に三世代で温泉へ行くけど、部屋割りと食事の時間で揉めそう…
 - 記事: https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/
@@ -56,16 +95,6 @@
 - 評価: 4.60
 
 12月26日時点で元日まで6日。初詣が混む時間帯と空きやすい早朝、2027年1月1日の日の出時刻（東京6時50分・大阪7時05分）、駐車場と交通規制の確認まで、宿泊先から無理なく回る組み立て方を整理しました。
-
-## 年末年始の温泉宿、もう満室ばかりで取れない…今からでも間に合う探し方は？
-- 記事: https://croud-travel.pages.dev/posts/winter-newyear-countdown-anaba-onsen-hotels-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/winter-newyear-countdown-anaba-onsen-hotels-guide.md
-- 宿泊施設名: 箱根・湯河原・草津・北陸・有馬・九州！コスパ年越しからご褒美お正月まで実測データで厳選比較
-- エリア: 全国特集
-- 参考価格: ¥5,000円〜〜
-- 評価: 4.32
-
-12月25日時点で年末年始の温泉宿が取れていない人向けに、日程を12月30日や1月2日へずらす、エリアを隣へ広げる、キャンセルが出やすいタイミングを狙うなど、今からでも間に合う探し方を場面別に整理しました。
 
 ## 格安航空券、予定が変わったらキャンセル料で損しそうで買えない
 - 記事: https://croud-travel.pages.dev/posts/flight-ticket-cancel-fee-worry-guide/
@@ -98,15 +127,6 @@
 - エリア: 全国
 
 1か月だけ別の街で暮らしたいのに賃貸を借りるほどでもない人へ。ホテル・マンスリー滞在の総額を、管理費・会員費・初回登録料・人数追加・駐車場代まで足して14泊と30泊で試算し、キャンセル条件と向かない人も整理しました。
-
-## ADDress（アドレス）とは？チケット制で泊まる多拠点居住【2枚9,800円の料金と使い方】
-- 記事: https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/address-multi-home-subscription-guide.md
-- 宿泊施設名: ADDress（アドレス）
-- エリア: 全国
-- 参考価格: ¥9800〜
-
-全国47都道府県・数百か所の家に、1枚で1泊できるチケット制で泊まれる住まいのサブスク「ADDress（アドレス）」を解説。コミュニティ980円、2枚9,800円、5枚19,800円、15枚54,400円、30枚99,800円の料金、6か月繰越と初期費用なしの仕組み、使い方と向いている人をまとめました。
 
 ## 宮崎一泊二日 車なしモデルコース｜宮崎空港から青島・鵜戸神宮をバスで巡る行程表と宿選び
 - 記事: https://croud-travel.pages.dev/posts/miyazaki-car-free-aoshima-udo-bus-1night-guide/

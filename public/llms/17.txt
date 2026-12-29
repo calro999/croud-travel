@@ -1,4 +1,13 @@
-# 石川県の宿泊・観光記事（77件）
+# 石川県の宿泊・観光記事（78件）
+
+## 雪の朝、車が出せない。実家と駐車場の雪を一人で片付ける方法
+- 記事: https://croud-travel.pages.dev/posts/snow-morning-car-parking-family-home-electric-snow-blower-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/snow-morning-car-parking-family-home-electric-snow-blower-guide.md
+- 宿泊施設名: 家庭用電動除雪機 駐車場・実家向けガイド
+- エリア: 全国
+- 参考価格: ¥78900〜
+
+雪の朝に車が出せない人向けに、家庭用電動除雪機4種を駐車場・実家向け順に比較。重さ・除雪幅・除雪高・電源・価格目安と、石川の湿った雪での注意、安全注意を公式仕様ベースで整理します。
 
 ## ポケモンジェット青が就航｜のと里山ポケモン・ウィズ・ユー空港への行き方と能登旅行の楽しみ方
 - 記事: https://croud-travel.pages.dev/posts/noto-pokemon-jet-blue-guide/

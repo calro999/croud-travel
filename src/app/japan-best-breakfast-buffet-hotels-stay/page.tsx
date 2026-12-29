@@ -7,18 +7,18 @@ import path from "path";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://croud-travel.pages.dev/japan-best-breakfast-buffet-hotels-stay/" },
-  title: "朝食の美味しいホテル日本一：いくら盛り放題・勝手丼＆焼きたてクロワッサン 厳選ガイド",
-  description: "旅行口コミサイト朝食ランキング上位ホテル完全特化！北海道・函館・札幌の「いくら・海鮮盛り放題勝手丼」、目の前で焼き上げる極上フレンチトースト、ご当地名物料理ビュッフェと朝から感動する宿泊体験を徹底解説。",
+  title: "函館のいくら丼か、神戸のパンか…朝食の名物で選ぶホテルはどこが違う？",
+  description: "朝食の名物はエリアで変わります。函館・札幌のいくらと海鮮の勝手丼、焼きたてクロワッサンとフレンチトースト、ご当地名物のビュッフェを、朝食付きプランの確認点とあわせて比べました。",
   keywords: ["朝食の美味しいホテル日本一", "いくら盛り放題", "勝手丼", "焼きたてクロワッサン", "温泉宿", "宿泊予約", "楽天トラベル"],
   openGraph: {
-    title: "朝食の美味しいホテル日本一：いくら盛り放題・勝手丼＆焼きたてクロワッサン 厳選ガイド",
-    description: "旅行口コミサイト朝食ランキング上位ホテル完全特化！北海道・函館・札幌の「いくら・海鮮盛り放題勝手丼」、目の前で焼き上げる極上フレンチトースト、ご当地名物料理ビュッフェと朝から感動する宿泊体験を徹底解説。",
+    title: "函館のいくら丼か、神戸のパンか…朝食の名物で選ぶホテルはどこが違う？",
+    description: "朝食の名物はエリアで変わります。函館・札幌のいくらと海鮮の勝手丼、焼きたてクロワッサンとフレンチトースト、ご当地名物のビュッフェを、朝食付きプランの確認点とあわせて比べました。",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "朝食の美味しいホテル日本一：いくら盛り放題・勝手丼＆焼きたてクロワッサン 厳選ガイド",
-    description: "旅行口コミサイト朝食ランキング上位ホテル完全特化！北海道・函館・札幌の「いくら・海鮮盛り放題勝手丼」、目の前で焼き上げる極上フレンチトースト、ご当地名物料理ビュッフェと朝から感動する宿泊体験を徹底解説。",
+    title: "函館のいくら丼か、神戸のパンか…朝食の名物で選ぶホテルはどこが違う？",
+    description: "朝食の名物はエリアで変わります。函館・札幌のいくらと海鮮の勝手丼、焼きたてクロワッサンとフレンチトースト、ご当地名物のビュッフェを、朝食付きプランの確認点とあわせて比べました。",
   }
 };
 
@@ -73,7 +73,7 @@ export default function GourmetCuisineHubPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "【朝食の美味しいホテル日本一】いくら盛り放題・勝手丼＆焼きたてクロワッサン 完全ガイド ｜ 日本全国・旅宿クラウド",
-    "description": "旅行口コミサイト朝食ランキング上位ホテル完全特化！北海道・函館・札幌の「いくら・海鮮盛り放題勝手丼」、目の前で焼き上げる極上フレンチトースト、ご当地名物料理ビュッフェと朝から感動する宿泊体験を徹底解説。",
+    "description": "朝食の名物はエリアで変わります。函館・札幌のいくらと海鮮の勝手丼、焼きたてクロワッサンとフレンチトースト、ご当地名物のビュッフェを、朝食付きプランの確認点とあわせて比べました。",
     "url": "https://croud-travel.pages.dev/japan-best-breakfast-buffet-hotels-stay/",
     "publisher": {
       "@type": "Organization",
@@ -100,7 +100,7 @@ export default function GourmetCuisineHubPage() {
           <span className="text-[10px] md:text-xs font-black tracking-widest bg-amber-400 text-stone-950 px-3.5 py-1 rounded-full uppercase inline-block">
             JAPAN BEST BREAKFAST GUIDE
           </span>
-          <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">「朝食の美味しいホテル日本一」いくら盛り放題・勝手丼＆焼きたてクロワッサン 厳選ガイド</h1>
+          <h1 className="text-3xl md:text-5xl font-black font-journal-serif tracking-tight leading-tight text-white">函館のいくら丼か、神戸のパンか…朝食の名物で選ぶホテルはどこが違う？</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -114,7 +114,7 @@ export default function GourmetCuisineHubPage() {
         </div>
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-6">
-        <ShareButtons title={"朝食の美味しいホテル日本一：いくら盛り放題・勝手丼＆焼きたてクロワッサン 厳選ガイド"} url={"https://croud-travel.pages.dev/japan-best-breakfast-buffet-hotels-stay/"} />
+        <ShareButtons title={"函館のいくら丼か、神戸のパンか…朝食の名物で選ぶホテルはどこが違う？"} url={"https://croud-travel.pages.dev/japan-best-breakfast-buffet-hotels-stay/"} />
       </div>
 
       {/* テーマ別徹底ガイド＆おすすめ宿 */}
@@ -243,10 +243,25 @@ export default function GourmetCuisineHubPage() {
       </div>
     
       <div className="max-w-5xl mx-auto px-4 sm:px-6 my-8">
-        <ShareButtons title={"朝食の美味しいホテル日本一：いくら盛り放題・勝手丼＆焼きたてクロワッサン 厳選ガイド"} url={"https://croud-travel.pages.dev/japan-best-breakfast-buffet-hotels-stay/"} />
+        <ShareButtons title={"函館のいくら丼か、神戸のパンか…朝食の名物で選ぶホテルはどこが違う？"} url={"https://croud-travel.pages.dev/japan-best-breakfast-buffet-hotels-stay/"} />
       </div>
       
+      
       <div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
+        <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4">エリアと名物で分ける、朝食ホテルの選び方</h2>
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm border border-stone-200">
+            <thead><tr className="bg-amber-50"><th className="p-3 text-left">エリア</th><th className="p-3 text-left">朝食の名物</th><th className="p-3 text-left">向いている人</th></tr></thead>
+            <tbody>
+              <tr><td className="p-3">函館・札幌</td><td className="p-3">いくら・海鮮の勝手丼</td><td className="p-3">朝から海鮮をしっかり食べたい人</td></tr>
+              <tr><td className="p-3">神戸など洋食の街</td><td className="p-3">焼きたてクロワッサン、フレンチトースト</td><td className="p-3">パンと洋食でゆっくり朝を過ごしたい人</td></tr>
+              <tr><td className="p-3">各地のご当地ビュッフェ</td><td className="p-3">土地の名物料理の食べ比べ</td><td className="p-3">夕食と重ならない名物を朝に味わいたい人</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 text-sm text-stone-700 leading-relaxed">朝食で知られるホテルを名物別に比べる場合は<Link href="/award-winning-breakfast-gourmet-hotel-ranking/" className="text-teal-800 font-bold underline">いくら盛り放題と焼きたてパンのホテルの選び分け</Link>もあわせて確認してください。素泊まりプランでは朝食が付かない場合があるため、予約前にプラン内容と朝食時刻を確認してください（2026年12月30日更新）。</p>
+      </div>
+<div className="my-8 max-w-5xl mx-auto px-4 sm:px-6">
         <h2 className="text-xl md:text-2xl font-bold text-stone-900 border-b border-amber-300 pb-2 mb-4 flex items-center gap-2">
           <span>❓</span> 本特集の旅行・宿泊先選びで失敗しないためのポイントは？
         </h2>
