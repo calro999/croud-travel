@@ -579,3 +579,4 @@ showcase_okayama
 hyogo-onsen-ranking-hotels-guide
 showcase_tokushima
 tokushima-onsen-ranking-hotels-guide
+showcase_fukui
