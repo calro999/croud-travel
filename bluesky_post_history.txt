@@ -581,3 +581,4 @@ showcase_tokushima
 tokushima-onsen-ranking-hotels-guide
 showcase_fukui
 monthly-hotel-furusato-tax-december-yearend-rush-luxury-stay-42000
+showcase_saga
