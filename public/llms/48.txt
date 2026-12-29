@@ -1,4 +1,33 @@
-# 全国・複数県の宿泊・観光記事（376件）
+# 全国・複数県の宿泊・観光記事（377件）
+
+## 樹氷はいつ行けば見られる？1月の蔵王・八甲田と宿の選び方
+- 記事: https://croud-travel.pages.dev/posts/snow-monster-juhyo-winter-panoramic-resort-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/snow-monster-juhyo-winter-panoramic-resort-hotels-guide.md
+- 宿泊施設名: 樹氷が見える絶景温泉ホテルおすすめ10選
+- エリア: 全国（山形・青森・秋田・長野・岩手）
+- 参考価格: ¥6,792円〜〜
+- 評価: 4.37
+
+年末年始の次に樹氷を見に行きたいけれど、12月ではまだ小さく、吹雪の日は山頂まで上がっても見えないことがあります。蔵王と八甲田の見頃、ロープウェイの締切、車での雪道と予備日の取り方を、温泉宿10選とあわせて整理しました。
+
+## 車中泊・旅先でお湯が沸かせない。折りたたみと車載で選ぶ沸かせる水筒5種
+- 記事: https://croud-travel.pages.dev/posts/car-camping-travel-hot-water-electric-bottle-kettle-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/car-camping-travel-hot-water-electric-bottle-kettle-guide.md
+- 宿泊施設名: 沸かせる水筒・トラベルケトル5種ランキング
+- エリア: 全国
+- 参考価格: ¥2550〜
+
+車中泊や宿で白湯とお茶のお湯が用意できない人へ。折りたたみ、車載12V、ボトル型など沸かせる水筒と電気ケトル5種を、電源・容量・沸騰時間・温度調節・漏れ対策・価格で比べました。保温だけのボトルとの区別も明記します。
+
+## ふるさと納税、12月31日まであと3日…今から間に合う？決済と申請書の期限
+- 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
+- 宿泊施設名: ふるさと納税 駆け込み寄付ガイド
+- エリア: 全国
+- 参考価格: ¥10,000〜
+- 評価: 4.8
+
+12月28日時点で、2026年分のふるさと納税は12月31日の決済完了まであと3日です。今から始めて間に合うのか不安な人へ、決済方法で寄付日が変わる点、2027年1月10日必着のワンストップ申請書が日曜日に当たる注意、残り枠で選びやすい返礼品5件を整理しました。
 
 ## 年末年始に三世代で温泉へ行くけど、部屋割りと食事の時間で揉めそう…
 - 記事: https://croud-travel.pages.dev/posts/winter-vacation-three-generations-family-onsen-guide/
@@ -37,16 +66,6 @@
 - 評価: 4.32
 
 12月25日時点で年末年始の温泉宿が取れていない人向けに、日程を12月30日や1月2日へずらす、エリアを隣へ広げる、キャンセルが出やすいタイミングを狙うなど、今からでも間に合う探し方を場面別に整理しました。
-
-## ふるさと納税、12月31日まであと8日…今から間に合う？決済と申請書の期限
-- 記事: https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/furusato-kakekomi-2026-guide.md
-- 宿泊施設名: ふるさと納税 駆け込み寄付ガイド
-- エリア: 全国
-- 参考価格: ¥10,000〜
-- 評価: 4.8
-
-12月23日時点で、2026年分のふるさと納税は12月31日の決済完了まであと8日です。今から始めて間に合うのか不安な人へ、決済方法で寄付日が変わる点、2027年1月10日必着のワンストップ申請書が日曜日に当たる注意、旅行クーポンの使い道を整理しました。
 
 ## 格安航空券、予定が変わったらキャンセル料で損しそうで買えない
 - 記事: https://croud-travel.pages.dev/posts/flight-ticket-cancel-fee-worry-guide/
@@ -372,16 +391,6 @@
 - 評価: 4.26
 
 冬の冷え対策や年の瀬のリフレッシュに人気の「プチ湯治」と連泊温泉旅！山梨・竜王ラドン温泉、新潟・栃尾又温泉、群馬・伊香保/草津/四万/沢渡の名湯宿を泉質・アクセス・連泊のしやすさで厳選紹介。
-
-## 樹氷が見える絶景温泉ホテル10選！比較｜失敗しないおすすめ宿ガイド
-- 記事: https://croud-travel.pages.dev/posts/snow-monster-juhyo-winter-panoramic-resort-hotels-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/snow-monster-juhyo-winter-panoramic-resort-hotels-guide.md
-- 宿泊施設名: 樹氷が見える絶景温泉ホテルおすすめ10選
-- エリア: 全国（山形・青森・秋田・長野・岩手）
-- 参考価格: ¥6,792円〜〜
-- 評価: 4.37
-
-冬の奇跡スノーモンスター！山形蔵王温泉から青森八甲田ホテル、酸ヶ湯温泉、秋田森吉山まで徹底比較。幻想的な樹氷ライトアップと白銀パノラマ雪見露天風呂が凄い名門ホテル10選を、料金目安と口コミ、アクセスの違いから比べる。全施設楽天公式最新空室リンク付き。
 
 ## 冬〜春（1・2・3月）国内旅行おすすめ名宿！雪見温泉と早春の絶景
 - 記事: https://croud-travel.pages.dev/posts/winter-early-spring-jan-feb-mar-travel-japan-hub-guide/

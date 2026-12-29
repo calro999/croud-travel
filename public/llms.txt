@@ -319,6 +319,7 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [樹氷はいつ行けば見られる？1月の蔵王・八甲田と宿の選び方](https://croud-travel.pages.dev/posts/snow-monster-juhyo-winter-panoramic-resort-hotels-guide/): 樹氷が見える絶景温泉ホテルおすすめ10選（全国）
 - [車中泊・旅先でお湯が沸かせない。折りたたみと車載で選ぶ沸かせる水筒5種](https://croud-travel.pages.dev/posts/car-camping-travel-hot-water-electric-bottle-kettle-guide/): 沸かせる水筒・トラベルケトル5種ランキング（全国）
 - [ふるさと納税、12月31日まであと3日…今から間に合う？決済と申請書の期限](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 駆け込み寄付ガイド（全国）
 - [雪の朝、車が出せない。実家と駐車場の雪を一人で片付ける方法](https://croud-travel.pages.dev/posts/snow-morning-car-parking-family-home-electric-snow-blower-guide/): 家庭用電動除雪機 駐車場・実家向けガイド（石川県）
@@ -378,4 +379,3 @@
 - [長野の雲場池の雪景色水鏡！名湯とグルメを満喫する人気宿5選](https://croud-travel.pages.dev/posts/autumn-winter-karuizawa-kumobaike-illumination-resort-hotels-guide/): ルグラン軽井沢ホテル＆リゾート（グランベルホテルズ＆リゾーツ）・軽井沢マリオットホテル ほか（長野県）
 - [北海道のさっぽろホワイトイルミネ！絶景とディナーを満喫する人気宿5選](https://croud-travel.pages.dev/posts/autumn-winter-sapporo-white-illumination-odori-park-hotels-guide/): ＪＲタワーホテル日航札幌・定山渓温泉 定山渓第一寶亭留 翠山亭 ほか（北海道）
 - [【中部・東海・北陸】クリスマスの海見え＆冬花火デート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-chubu-hokuriku-guide/): 名古屋マリオットアソシア・下呂温泉　水明館・志摩観光ホテル　ザ　クラ・宇奈月温泉の老舗旅館　延 ほか（愛知県）
-- [【中国・四国】クリスマスの名湯＆瀬戸内リゾートデート旅行完全攻略2026！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/christmas-date-chugoku-shikoku-guide/): 皆生游月・玉造温泉　佳翠苑　皆美・倉敷国際ホテル・宮島潮湯温泉　錦水館 ほか（鳥取県）
