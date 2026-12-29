@@ -585,3 +585,4 @@ showcase_saga
 miyagi-onsen-ranking-hotels-guide
 showcase_chiba
 okinawa-onsen-ranking-hotels-guide
+showcase_saga
