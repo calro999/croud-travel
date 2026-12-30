@@ -587,3 +587,4 @@ showcase_chiba
 okinawa-onsen-ranking-hotels-guide
 showcase_saga
 silverweek-shinkansen-discount-hotels-guide
+showcase_tokushima
