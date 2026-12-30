@@ -1816,6 +1816,23 @@
           "addedAt": "2026-12-03 12:17"
         },
         {
+          "hotelNo": "183412",
+          "hotelName": "琉球ホテル＆リゾート　名城ビーチ",
+          "rating": 4.62,
+          "minCharge": 12155,
+          "address": "沖縄県 糸満市名城963番地",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183412/183412.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D183412",
+          "catchCopy": "冬の沖縄で出逢う、黄金色の夕日と煌めく名城ビーチの聖夜",
+          "specialHighlight": "【2022年7月開業】全室オーシャンビュー、沖縄最大級のプール、白砂の天然ビーチを誇る最新リゾート",
+          "expertReview": "那覇空港から南へ車を走らせた先に広がる、まだ新しい洗練された楽園。冷たい冬の空気が澄み渡る季節だからこそ、一面のオーシャンビューがドラマチックに輝きます。朝の光に包まれる白砂のビーチを散策した後は、丁寧に作られた絶品の朝食に心までほどけていく優雅な時間が流れます。",
+          "planHighlights": [
+            "オーシャンビュー"
+          ],
+          "addedAt": "2026-12-30 15:17"
+        },
+        {
           "hotelNo": "1917",
           "hotelName": "グランドニッコー東京　台場",
           "rating": 4.59,
