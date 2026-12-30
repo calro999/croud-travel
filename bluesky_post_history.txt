@@ -591,3 +591,4 @@ showcase_tokushima
 winter-family-kanagawa-yokohama-minatomirai-guide
 showcase_kanagawa
 aomori-onsen-ranking-hotels-guide
+showcase_akita
