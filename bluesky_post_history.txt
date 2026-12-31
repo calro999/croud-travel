@@ -595,3 +595,4 @@ showcase_akita
 autumn-momiji-gourmet-top10-guide
 showcase_ehime
 winter-autumn-shuttle-bus-snow-onsen-hotels-guide
+showcase_shimane
