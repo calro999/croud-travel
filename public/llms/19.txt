@@ -1,5 +1,15 @@
 # 山梨県の宿泊・観光記事（87件）
 
+## 【手ぶらで楽しむグランピング】温泉＆星空BBQを満喫するおすすめ人気宿
+- 記事: https://croud-travel.pages.dev/posts/silverweek-glamping-outdoor-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/silverweek-glamping-outdoor-guide.md
+- 宿泊施設名: 冬の冴えわたる星空・パチパチと爆ぜる焚き火・暖房完備の快適テント＆温泉付き高規格グランピング特集
+- エリア: 甲信越
+- 参考価格: ¥21420〜
+- 評価: 4.83
+
+連休のグランピング・アウトドア旅行ガイド。冬休み・年末年始はもちろん、春休み、ゴールデンウィーク、秋のシルバーウィーク時期にも使える、富士山ビュー・客室露天風呂・天然温泉付き・手ぶらBBQや星空焚き火が楽しめるドームテント＆ヴィラ5軒を比較しました。
+
 ## 【2027年春・富士河口湖花見宿】富士山×五重塔×桜を攻略！おすすめ温泉宿ガイド
 - 記事: https://croud-travel.pages.dev/posts/hanami-2027-yamanashi-kawaguchiko-fuji-shizuoka-sakura-onsen-hotels-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/hanami-2027-yamanashi-kawaguchiko-fuji-shizuoka-sakura-onsen-hotels-guide.md
@@ -39,16 +49,6 @@
 - 評価: 4.88
 
 旬のシャインマスカットや巨峰を心ゆくまで味わい、甲州ワインと名湯に酔いしれる冬の至福ステイ。日本一のぶどうの郷・山梨県勝沼エリア。9月から10月にかけては、大人気のシャインマスカットや芳醇な巨峰、ピオーネが旬のピークを迎えます。ワイナリー巡りとともに、近隣の石和温泉や勝沼...楽天トラベル公式データ連携の最新おすすめ宿泊・観光ガイド。
-
-## 【手ぶらで楽しむグランピング】温泉＆星空BBQを満喫するおすすめ人気宿
-- 記事: https://croud-travel.pages.dev/posts/silverweek-glamping-outdoor-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/silverweek-glamping-outdoor-guide.md
-- 宿泊施設名: 冬の冴えわたる星空・パチパチと爆ぜる焚き火・暖房完備の快適テント＆温泉付き高規格グランピング特集
-- エリア: 甲信越
-- 参考価格: ¥21420〜
-- 評価: 4.83
-
-冬休み・連休のグランピング・アウトドア旅行完全ガイド！「冬休み・年末年始×グランピング」で人気の富士山ビュー、客室露天風呂・天然温泉付き、手ぶらBBQや星空焚き火が楽しめる極上ドームテント＆ヴィラを徹底比較。冬の連休・年末年始予約のポイントや注意点も解説。
 
 ## 【2026年11月限定】山中湖「夕焼けの渚 冬景色と名湯」＆ダイヤモンド富士完全攻略特選宿5選
 - 記事: https://croud-travel.pages.dev/posts/autumn-november-yamanakako-diamond-fuji-guide/

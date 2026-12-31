@@ -1,5 +1,15 @@
 # 長野県の宿泊・観光記事（111件）
 
+## 【冬休み・シルバーウィーク】混雑知らずの穴場温泉宿＆隠れ家離れ6選
+- 記事: https://croud-travel.pages.dev/posts/silverweek-anaba-travel-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/silverweek-anaba-travel-guide.md
+- 宿泊施設名: 年末年始や週末の喧騒を離れ、離れ客室・雪見の秘湯・個室食で静かに憩う穴場名宿セレクション
+- エリア: 甲信越
+- 参考価格: ¥6,500円〜〜
+- 評価: 4.46
+
+冬休み・年末年始や秋の連休に混雑を避けて泊まれる穴場温泉宿＆隠れ家離れ6選。2027年9月は18日（土）〜20日（月・敬老の日）の3連休と23日（木・秋分の日）に分かれ、21日・22日を休めば6連休になります。秘湯や全室離れ客室の口コミ・参考料金を楽天トラベル公式データで比較しました。
+
 ## 長野の雲場池の雪景色水鏡！名湯とグルメを満喫する人気宿5選
 - 記事: https://croud-travel.pages.dev/posts/autumn-winter-karuizawa-kumobaike-illumination-resort-hotels-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/autumn-winter-karuizawa-kumobaike-illumination-resort-hotels-guide.md
@@ -69,16 +79,6 @@
 - 評価: 4.52
 
 長野県・白馬・上高地・乗鞍・渋・昼神エリアで本当に泊まるべきおすすめ温泉旅館・ホテル10選！楽天トラベルで高評価を誇る「白馬八方温泉　ホテル五龍館」「白骨の名湯　泡の湯」など全10施設の客室・露天風呂・旬の料理・宿泊料金目安を徹底比較。2026秋冬〜年末年始の予約に最適です。
-
-## 【2026-2027冬休み・年末年始】混雑知らずの穴場温泉宿＆隠れ家離れ6選
-- 記事: https://croud-travel.pages.dev/posts/silverweek-anaba-travel-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/silverweek-anaba-travel-guide.md
-- 宿泊施設名: 年末年始や週末の喧騒を離れ、離れ客室・雪見の秘湯・個室食で静かに憩う穴場名宿セレクション
-- エリア: 甲信越
-- 参考価格: ¥6,500円〜〜
-- 評価: 4.46
-
-2026-2027年の冬休み・年末年始に混雑を避けて泊まれる穴場温泉宿＆隠れ家離れ6選！奥飛騨・奥鬼怒・小野川・鹿児島・箱根などの秘湯や全室離れ客室の口コミ・源泉・参考料金を楽天トラベル公式データで徹底比較。
 
 ## 全国厳選の年末年始・冬休み 目的地別おすすめ宿！温泉と客室を楽しむ厳選プラン
 - 記事: https://croud-travel.pages.dev/posts/silverweek-destination-recommendations-hotels-guide/
