@@ -599,3 +599,4 @@ showcase_shimane
 winter-family-oita-yunohira-onsen-shiraunso-guide
 showcase_mie
 winter-family-kyoto-kyotango-taiza-crab-guide
+showcase_fukuoka
