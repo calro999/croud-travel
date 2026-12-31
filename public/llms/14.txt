@@ -1,5 +1,15 @@
 # 神奈川県の宿泊・観光記事（86件）
 
+## 1月の箱根・芦ノ湖、雪道と駅伝の日はどう泊まる？宿10選
+- 記事: https://croud-travel.pages.dev/posts/january-kanagawa-hakoneashinoko-10selection/
+- 全文Markdown: https://croud-travel.pages.dev/ai/january-kanagawa-hakoneashinoko-10selection.md
+- 宿泊施設名: 箱根・芦ノ湖おすすめ温泉宿10選
+- エリア: 箱根・芦ノ湖
+- 参考価格: ¥4,900円〜〜
+- 評価: 4.74
+
+1月の箱根は富士山が見えやすい反面、雪や凍結で車の移動が読みにくい。駅伝の1月2日・3日とロープウェイ点検運休の時期を分けて、芦ノ湖・強羅・湯本の宿10選の選び方を整理した。車で行く場合は冬用タイヤかチェーンの準備が前提になる。
+
 ## 【神奈川の花見温泉】小田原城・鎌倉・箱根強羅！桜を愛でる厳選宿5選
 - 記事: https://croud-travel.pages.dev/posts/hanami-2027-kanagawa-hakone-kamakura-odawara-sakura-onsen-hotels-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/hanami-2027-kanagawa-hakone-kamakura-odawara-sakura-onsen-hotels-guide.md
@@ -29,16 +39,6 @@
 - 評価: 4.66
 
 都心から小田急ロマンスカーで最速75分、箱根の玄関口として歴史ある風情と湯量を誇る箱根湯本温泉。早川沿いのせせらぎや風情ある温泉街の散策、肌触り滑らかなアルカリ性単純温泉を満喫できる厳選宿10選をご紹介します。冬の静寂と温泉情緒を楽しむ滞在に最適です。
-
-## 箱根・芦ノ湖おすすめ10選！温泉と美食プラン
-- 記事: https://croud-travel.pages.dev/posts/january-kanagawa-hakoneashinoko-10selection/
-- 全文Markdown: https://croud-travel.pages.dev/ai/january-kanagawa-hakoneashinoko-10selection.md
-- 宿泊施設名: 箱根・芦ノ湖おすすめ温泉宿10選
-- エリア: 箱根・芦ノ湖
-- 参考価格: ¥4,900円〜〜
-- 評価: 4.74
-
-澄み渡る冬空に浮かぶ雄大な富士山と芦ノ湖の絶景を望む箱根屈指の景勝地・芦ノ湖エリア。湖畔の静けさに包まれながら良質なにごり湯や美肌の湯に浸かり、冬ならではのクリアな眺望と美食を堪能できる名宿10選を詳しく解説します。
 
 ## 鎌倉・江ノ島おすすめ10選！温泉と美食プラン
 - 記事: https://croud-travel.pages.dev/posts/january-kanagawa-kamakura-10selection/
