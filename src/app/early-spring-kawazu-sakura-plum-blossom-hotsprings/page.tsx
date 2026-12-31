@@ -6,15 +6,15 @@ import SpecialCouponBanner from '@/app/components/SpecialCouponBanner';
 import ShareButtons from '@/app/components/ShareButtons';
 
 export const metadata: Metadata = {
-  title: '一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館',
-  description: '伊豆河津・南伊豆・熱海など2月から濃いピンク色の花を咲かせる早咲きの河津桜や名木が揃う梅まつり。春の息吹を感じながら浸かる絶景露天風呂。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
+  title: '2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方',
+  description: '2月の河津桜を見に車で行きたいのに、満開の週末は駐車場に入れないのではと不安な人へ。第37回河津桜まつり2027年2月6日〜3月7日の日程と夜桜、駐車料金の上がる条件、見頃宣言前後と泊まる・日帰りの分け方をまとめました。',
   keywords: ["一足早い春の訪れ！早咲き河津桜", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/early-spring-kawazu-sakura-plum-blossom-hotsprings/",
   },
   openGraph: {
-    title: '一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館',
-    description: '伊豆河津・南伊豆・熱海など2月から濃いピンク色の花を咲かせる早咲きの河津桜や名木が揃う梅まつり。春の息吹を感じながら浸かる絶景露天風呂。。楽天トラベルの最新宿泊プランやお得なクーポン情報を詳しくご紹介。快適なご旅行をサポートします。',
+    title: '2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方',
+    description: '2月の河津桜を見に車で行きたいのに、満開の週末は駐車場に入れないのではと不安な人へ。第37回河津桜まつり2027年2月6日〜3月7日の日程と夜桜、駐車料金の上がる条件、見頃宣言前後と泊まる・日帰りの分け方をまとめました。',
     url: 'https://croud-travel.pages.dev/early-spring-kawazu-sakura-plum-blossom-hotsprings/',
     siteName: '日本全国・旅宿クラウド',
     type: 'article',
@@ -26,8 +26,8 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館",
-    "description": "伊豆河津・南伊豆・熱海など2月から濃いピンク色の花を咲かせる早咲きの河津桜や名木が揃う梅まつり。春の息吹を感じながら浸かる絶景露天風呂。",
+    "headline": "2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方",
+    "description": "2月の河津桜を見に車で行きたいのに、満開の週末は駐車場に入れないのではと不安な人へ。第37回河津桜まつり2027年2月6日〜3月7日の日程と夜桜、駐車料金の上がる条件、見頃宣言前後と泊まる・日帰りの分け方をまとめました。",
     "author": {
       "@type": "Organization",
       "name": "日本全国・旅宿クラウド編集部"
@@ -41,7 +41,7 @@ export default function Page() {
       }
     },
     "datePublished": "2026-11-01",
-    "dateModified": "2026-11-15",
+    "dateModified": "2027-01-01",
     "mainEntityOfPage": "https://croud-travel.pages.dev/early-spring-kawazu-sakura-plum-blossom-hotsprings/"
   };
 
@@ -129,7 +129,7 @@ export default function Page() {
     <div className="space-y-10 max-w-4xl mx-auto">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館 ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/early-spring-kawazu-sakura-plum-blossom-hotsprings/"}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://croud-travel.pages.dev/"},{"@type":"ListItem","position":2,"name":"特集一覧","item":"https://croud-travel.pages.dev/features/"},{"@type":"ListItem","position":3,"name":"2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方 ｜ 日本全国・旅宿クラウド","item":"https://croud-travel.pages.dev/early-spring-kawazu-sakura-plum-blossom-hotsprings/"}]}) }}
       />
       <script
         type="application/ld+json"
@@ -151,27 +151,53 @@ export default function Page() {
             <span className="bg-amber-100 text-amber-900 font-extrabold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">
               早咲き桜・梅まつり 特選ガイド
             </span>
-            <span className="text-[10px] text-slate-400 font-bold">2026年最新版</span>
+            <span className="text-[10px] text-slate-400 font-bold">2027年最新版</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-black font-journal-serif text-emerald-950 leading-tight">一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館</h1>
+          <h1 className="text-2xl md:text-4xl font-black font-journal-serif text-emerald-950 leading-tight">2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方</h1>
+          <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium pt-2">
+            2月の河津桜を見に車で行きたいのに、満開の週末は駐車場に入れないのではと不安な人へ。第37回河津桜まつり2027年2月6日〜3月7日の日程と夜桜、駐車料金の上がる条件、見頃宣言前後と泊まる・日帰りの分け方をまとめました。
+          </p>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2027年1月1日</span>
         </div>
-          <p className="text-xs md:text-sm text-emerald-950/80 leading-relaxed font-medium pt-2">
-            まだ冬の寒さが残る2月から、鮮やかな濃いピンク色の花びらで春の先陣を切る河津桜。川沿いに咲き誇る桜並木と黄色の菜の花のコントラストを楽しんだ後は、湯量豊富な天然温泉露天風呂で温まる。春の訪れを日本でいち早く実感できる、風情あふれるお花見名宿をご紹介します。
-          </p>
+
         </div>
 
         <div className="pt-2">
           <ShareButtons
-            title="一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館"
+            title="2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方"
             url="https://croud-travel.pages.dev/early-spring-kawazu-sakura-plum-blossom-hotsprings/"
           />
         </div>
+
+        <section className="space-y-4 pt-6">
+          <h2 className="text-xl md:text-2xl font-black font-journal-serif text-emerald-950 border-b border-emerald-950/10 pb-3">1月中に分けるのは、見頃宣言前か後か・泊まるか日帰りか</h2>
+          <p className="text-sm text-emerald-950/80 leading-relaxed">
+            第37回河津桜まつりは2027年2月6日から3月7日まで、夜桜ライトアップは18時から21時までと公式に案内されています。開催期間と見頃は同じではありません。見頃宣言が出る前は比較的動きやすく、宣言後の土日祝は駐車料金が1,000円から2,000円に上がる条件もあるため、車で向かう場合は「いつ行くか」を先に決めることが混雑回避の第一歩です。平日でも混雑する時期があるため、朝の早い時間に着く計画か、伊豆高原で車を置いて電車に乗り換えるパーク＆トレインの併用も選択肢に入れてください。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border-collapse">
+              <thead><tr className="bg-emerald-50"><th className="border p-3 text-left">行き方</th><th className="border p-3 text-left">向いている人</th><th className="border p-3 text-left">1月中に決めること</th></tr></thead>
+              <tbody>
+                <tr><td className="border p-3 font-bold">車で泊まる</td><td className="border p-3">夜桜まで見て、翌朝もう一度川沿いを歩きたい人</td><td className="border p-3">宿の駐車場とチェックイン時間、2日目の出発時刻</td></tr>
+                <tr><td className="border p-3 font-bold">車で日帰り</td><td className="border p-3">見頃宣言前の平日や早朝に動ける人</td><td className="border p-3">到着目標時刻と、満車だった場合の代替駐車場</td></tr>
+                <tr><td className="border p-3 font-bold">電車で泊まる</td><td className="border p-3">駐車の心配をなくし、温泉でゆっくりしたい人</td><td className="border p-3">河津駅からの送迎有無と、宿の夕食時間</td></tr>
+                <tr><td className="border p-3 font-bold">電車で日帰り</td><td className="border p-3">週末の満開を狙い、帰りの時間を固定できる人</td><td className="border p-3">帰りの電車の最終便に余裕を持った折り返し時刻</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-emerald-950/80 leading-relaxed">
+            泊まる場合は、河津町内だけでなく伊豆高原・熱海・松崎まで範囲を広げると選択肢が増えます。下のTOP3は伊豆高原と松崎の宿で、車でも電車でも組み立てやすい立地です。全国の桜前線と合わせて計画する場合は<Link href="/posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/" className="text-teal-800 font-bold underline">2027年全国花見ハブ</Link>、3月の春休み旅行とつなげる場合は<Link href="/posts/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide/" className="text-teal-800 font-bold underline">春休み家族旅行の宿ガイド</Link>もあわせて確認してください。
+          </p>
+          <h3 className="text-lg font-black text-emerald-950">よくある質問</h3>
+          <p className="text-sm text-emerald-950/80 leading-relaxed"><strong>Q. まつり期間中ならいつでも満開ですか？</strong><br />A. 開催期間は2027年2月6日〜3月7日ですが、見頃はその中の一定期間です。開花の進み具合で前後するため、出発前に公式の開花情報を確認し、見頃宣言前なら混雑の軽さ、宣言後なら花の濃さと引き換えに早朝到着や宿泊を組み合わせるのが現実的です。</p>
+          <p className="text-sm text-emerald-950/80 leading-relaxed"><strong>Q. 駐車料金が上がるのはどんなときですか？</strong><br />A. 公式案内では駐車料金1,000円、見頃宣言後の土日祝は2,000円となる条件があります。料金そのものより、満車で入れない時間の損失が大きいため、週末は宿泊して朝に歩くか、パーク＆トレインで車を置く分け方を先に決めてください。</p>
+        </section>
+
         {/* クーポン特大バナー */}
         <SpecialCouponBanner />
 
@@ -261,7 +287,7 @@ export default function Page() {
         {/* シェアボタン */}
         <div className="pt-6 border-t border-emerald-950/5">
           <ShareButtons
-            title="一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館"
+            title="2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方"
             url="https://croud-travel.pages.dev/early-spring-kawazu-sakura-plum-blossom-hotsprings/"
           />
         </div>
@@ -291,9 +317,9 @@ export default function Page() {
             <span className="text-[11px] font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-0.5 rounded-full uppercase">
               HOTEL SPECS &amp; ACCESS GUIDE
             </span>
-            <h2 className="text-xl md:text-2xl font-bold text-stone-900">一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-stone-900">2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方：掲載宿スペック一覧比較表＆宿泊者クチコミ・アクセス詳細分析</h2>
             <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-              「一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
+              「2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方」掲載宿の所在地・最寄り駅・駐車場条件・クチコミ評価・参考最安料金を一覧で比較できます。公共交通機関（新幹線・在来線・送迎バス）利用の方もマイカー・レンタカー利用の方も、旅のスタイルに合った一軒をお選びください。
             </p>
           </div>
 
@@ -343,7 +369,7 @@ export default function Page() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">一足早い春の訪れ！早咲き河津桜＆梅まつりを愛でる花見露天風呂温泉旅館で比較したい各宿のロケーション・駐車場・料金詳細</h3>
+            <h3 className="text-lg font-bold text-stone-900 border-l-4 border-amber-600 pl-3">2月の河津桜、満開の週末に車で行くと駐車場に入れない？2027年まつりと宿の分け方で比較したい各宿のロケーション・駐車場・料金詳細</h3>
             <div className="bg-stone-50 rounded-2xl p-5 md:p-6 border border-stone-200 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-3">
                 <div>

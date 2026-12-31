@@ -1,5 +1,15 @@
 # 全国・複数県の宿泊・観光記事（379件）
 
+## 【全国花見旅行】桜前線に合わせた特等席で桜を愛でる厳選名宿ガイド
+- 記事: https://croud-travel.pages.dev/posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide.md
+- 宿泊施設名: 全国花見フラッグシップ厳選名宿10選
+- エリア: 日本全国（桜前線縦断）
+- 参考価格: ¥¥7,168〜〜
+- 評価: 4.55
+
+2027年の春（3月下旬〜GW5月上旬）の国内花見旅行を完全制覇する総合親ハブガイド！東京・京都・神奈川・富士河口湖・関西・東海・北陸甲信越・西日本・東北・北海道の全国10大エリア特化ガイドと直結。桜前線カレンダー、人混み回避の鉄則、楽天API連携の厳選名宿10選を徹底解説。
+
 ## ADDress（アドレス）とは？チケット制で泊まる多拠点居住【2枚9,800円の料金と使い方】
 - 記事: https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/address-multi-home-subscription-guide.md
@@ -361,16 +371,6 @@
 - 評価: 4.50
 
 冬の国内旅行完全ガイド！銀世界に抱かれる雪見露天風呂の魅力と見頃時期、澄んだ夜空にきらめく全国イルミネーションスポット、定山渓・銀山・長良川・会津などの楽天トラベル高評価温泉旅館・リゾートホテル5選を徹底解説。
-
-## 【全国花見旅行】桜前線に合わせた特等席で桜を愛でる厳選名宿ガイド
-- 記事: https://croud-travel.pages.dev/posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide.md
-- 宿泊施設名: 全国花見フラッグシップ厳選名宿10選
-- エリア: 日本全国（桜前線縦断）
-- 参考価格: ¥¥7,168〜〜
-- 評価: 4.55
-
-2027年の春（3月下旬〜GW5月上旬）の国内花見旅行を完全制覇する総合親ハブガイド！東京・京都・神奈川・富士河口湖・関西・東海・北陸甲信越・西日本・東北・北海道の全国10大エリア特化ガイドと直結。桜前線カレンダー、人混み回避の鉄則、楽天API連携の厳選名宿10選を徹底解説。
 
 ## 【全国版】クリスマスデート旅行完全攻略2026！おすすめ温泉宿ガイド
 - 記事: https://croud-travel.pages.dev/posts/christmas-date-travel-japan-hub-guide/

@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://croud-travel.pages.dev/posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://croud-travel.pages.dev/posts/last-minute-obon-summer-vacation-hotels-guide/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://croud-travel.pages.dev/posts/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://croud-travel.pages.dev/posts/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://croud-travel.pages.dev/posts/silverweek-anaba-travel-guide/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://croud-travel.pages.dev/posts/spring-gw-anaba-onsen-reservation-guide/</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://croud-travel.pages.dev/posts/january-kanagawa-hakoneashinoko-10selection/</loc>
     <lastmod>2026-10-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -13,28 +49,10 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://croud-travel.pages.dev/posts/last-minute-obon-summer-vacation-hotels-guide/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/posts/silverweek-anaba-travel-guide/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://croud-travel.pages.dev/posts/silverweek-glamping-outdoor-guide/</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/posts/spring-gw-anaba-onsen-reservation-guide/</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://croud-travel.pages.dev/posts/address-multi-home-subscription-guide/</loc>
@@ -327,12 +345,6 @@
   <url>
     <loc>https://croud-travel.pages.dev/posts/hanami-2027-hokuriku-koshinetsu-kenrokuen-takato-takada-sakura-hotels-guide/</loc>
     <lastmod>2026-10-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/</loc>
-    <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -787,20 +799,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://croud-travel.pages.dev/posts/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://croud-travel.pages.dev/posts/march-okinawa-miyakojima-early-summer-whale-watching-luxury-resorts-guide/</loc>
     <lastmod>2026-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://croud-travel.pages.dev/posts/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide/</loc>
-    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

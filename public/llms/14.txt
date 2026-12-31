@@ -1,5 +1,15 @@
 # 神奈川県の宿泊・観光記事（86件）
 
+## 卒業旅行の宿代が予算を超えそう…USJ・京都・金沢で安く泊まる分け方は？
+- 記事: https://croud-travel.pages.dev/posts/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide.md
+- 宿泊施設名: 箱根湯本温泉　天成園・熱海温泉　ホテル大野屋（・ホテルユニバーサルポート ほか
+- エリア: 箱根・熱海・大阪USJ・京都・金沢・福岡博多
+- 参考価格: ¥6,200円〜〜
+- 評価: 4.43
+
+卒業旅行に行きたいのに宿代が予算を超えそうで不安な学生へ。大阪USJ・京都・金沢・箱根・熱海・福岡で、人数割りと平日ずらし、車と電車の分け方で総額を抑える宿6軒と、予約前に確認するキャンセル条件をまとめました。
+
 ## 1月の箱根・芦ノ湖、雪道と駅伝の日はどう泊まる？宿10選
 - 記事: https://croud-travel.pages.dev/posts/january-kanagawa-hakoneashinoko-10selection/
 - 全文Markdown: https://croud-travel.pages.dev/ai/january-kanagawa-hakoneashinoko-10selection.md
@@ -49,16 +59,6 @@
 - 評価: 4.46
 
 神奈川県・鎌倉・江ノ島エリアで本当に泊まるべきおすすめ温泉旅館・ホテル10選！楽天トラベルで高評価を誇る「鎌倉プリンスホテル」「かいひん荘鎌倉」など全10施設の客室・露天風呂・旬の料理・宿泊料金目安を徹底比較。1月・雪見露天＆冬の味覚旅の予約に最適です。
-
-## 【卒業旅行＆春休み】USJ・京都・金沢！コスパ抜群おすすめ名宿6選
-- 記事: https://croud-travel.pages.dev/posts/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/march-graduation-trip-student-spring-break-onsen-themepark-hotels-guide.md
-- 宿泊施設名: 箱根湯本温泉　天成園・熱海温泉　ホテル大野屋（・ホテルユニバーサルポート ほか
-- エリア: 箱根・熱海・大阪USJ・京都・金沢・福岡博多
-- 参考価格: ¥6,200円〜〜
-- 評価: 4.43
-
-2027年1月・2月・3月の箱根・熱海・大阪USJ・京都・金沢・福岡博多旅行完全攻略ガイド！箱根湯本・熱海銀座のレトロ商店街食べ歩き＆絶景日帰り温泉や熱海プリン・いちごボンボン・箱根の温泉まんじゅう食べ歩きの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。
 
 ## 【神奈川の直前予約・空室速報】週末連休・年末年始に今すぐ泊まれるおすすめ人気ホテル＆温泉宿
 - 記事: https://croud-travel.pages.dev/posts/obon-kanagawa-lastminute-guide/

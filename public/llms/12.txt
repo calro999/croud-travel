@@ -1,5 +1,15 @@
 # 千葉県の宿泊・観光記事（63件）
 
+## 春休みの家族旅行、プールとバイキングで子どもが退屈しない宿はどこ？6選
+- 記事: https://croud-travel.pages.dev/posts/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide.md
+- 宿泊施設名: 東京ベイ舞浜ホテル　ファ・スパリゾートハワイアンズ・那須温泉　ホテルエピナー ほか
+- エリア: 舞浜・那須・熱海・いわき・長島・別府
+- 参考価格: ¥7,236円〜〜
+- 評価: 4.43
+
+春休みに家族で泊まりたいのに、子どもが退屈しない宿が分からない人へ。舞浜・那須・熱海・いわき・長島・別府で、温水プールやいちご狩り、バイキングを楽しめる宿6軒を、車での移動と予約時期の分け方とあわせてまとめました。
+
 ## 【南房総・鴨川】早春の花摘み＆いちご狩り温泉旅行！海見え露天の名宿6選
 - 記事: https://croud-travel.pages.dev/posts/february-march-minamiboso-flower-strawberry-ocean-onsen-hotels-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/february-march-minamiboso-flower-strawberry-ocean-onsen-hotels-guide.md
@@ -19,16 +29,6 @@
 - 評価: 4.54
 
 千葉県・勝浦・鴨川エリアで本当に泊まるべきおすすめ温泉旅館・ホテル10選！楽天トラベルで高評価を誇る「三日月シーパークホテル勝浦」「房総鴨川温泉　是空　－ＺＥＫＵ」など全10施設の客室・露天風呂・旬の料理・宿泊料金目安を徹底比較。1月・雪見露天＆冬の味覚旅の予約に最適です。
-
-## 【春休み家族旅行】温水プール＆いちご狩り！バイキングが楽しい名宿6選
-- 記事: https://croud-travel.pages.dev/posts/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/march-spring-break-family-kids-pool-buffet-strawberry-hotels-guide.md
-- 宿泊施設名: 東京ベイ舞浜ホテル　ファ・スパリゾートハワイアンズ・那須温泉　ホテルエピナー ほか
-- エリア: 舞浜・那須・熱海・いわき・長島・別府
-- 参考価格: ¥7,236円〜〜
-- 評価: 4.43
-
-2027年1月・2月・3月の舞浜・那須・熱海・いわき・長島・別府旅行完全攻略ガイド！東京ディズニーリゾート＆スパリゾートハワイアンズ全天候プールやキッズコーナー充実！シェフ実演の和洋中90種バイキング・ビュッフェの見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。
 
 ## 【千葉の直前予約・空室速報】週末連休・年末年始に今すぐ泊まれるおすすめ人気ホテル＆温泉宿
 - 記事: https://croud-travel.pages.dev/posts/obon-chiba-lastminute-guide/
