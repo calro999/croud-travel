@@ -597,3 +597,4 @@ showcase_ehime
 winter-autumn-shuttle-bus-snow-onsen-hotels-guide
 showcase_shimane
 winter-family-oita-yunohira-onsen-shiraunso-guide
+showcase_mie
