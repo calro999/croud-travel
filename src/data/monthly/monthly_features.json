@@ -169,6 +169,24 @@
           "addedAt": "2027-01-01 09:17"
         },
         {
+          "hotelNo": "40091",
+          "hotelName": "熱海温泉　法悦",
+          "rating": 4.46,
+          "minCharge": 17800,
+          "address": "静岡県 熱海市西山町10-9",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40091/40091.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40091/40091_he.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D40091",
+          "catchCopy": "樹齢二千年の大楠が迎える来宮神社の杜と、源泉かけ流しの貸切風呂で清らかな初春を祝う。",
+          "specialHighlight": "創業６１年！８室の静かな家族経営旅館♪ ◆来宮神社まで徒歩3分◆異なる4種類の無料貸切温泉◆",
+          "expertReview": "創業六十余年、西山の閑静な高台に佇む八室だけの隠れ宿。一歩外へ出れば、新春の澄んだ空気に包まれて来宮神社への参拝も歩いてわずか三分という至便さです。趣の異なる四つの貸切風呂へ足を運べば、良質な熱海の湯が旅の疲れを優しく解きほぐし、家族経営ならではの温もりのあるもてなしが心に染み入ります。新たな一年の始まりに、穏やかな福を呼び込む静謐な湯浴みのひとときがここにあります。",
+          "planHighlights": [
+            "貸切風呂完備",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 12:17"
+        },
+        {
           "hotelNo": "6008",
           "hotelName": "川治温泉　祝い宿　寿庵（じゅあん）",
           "rating": 4.42,
@@ -283,6 +301,25 @@
             "上質な客室空間"
           ],
           "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "32086",
+          "hotelName": "いろり会席と源泉１００％秘湯の宿　湯西川温泉　上屋敷　平の高房",
+          "rating": 4.54,
+          "minCharge": 15200,
+          "address": "栃木県 日光市湯西川1483",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32086/32086.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32086/32086_r1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D32086",
+          "catchCopy": "粉雪舞う最奥の秘湯で、源泉掛け流しの湯けむりに身を委ねる。",
+          "specialHighlight": "湯西川温泉の最も奥にある木造りの秘湯の宿。源泉掛け流しの美肌の湯が自慢。サウナ付き客室もございます！",
+          "expertReview": "平家の落人伝説が息づく湯西川温泉の最も奥深く、音なき銀世界に包まれて木造りの宿が佇む。シンと冷え込んだ冬の空気を吸い込みながら一歩足を踏み入れる源泉掛け流しの露天風呂は、頬を撫でる雪の冷たさと体の芯からとろけるような温もりのコントラストがたまらない。囲炉裏を囲む香ばしい土地の恵みに舌鼓を打ち、静謐な夜の帳が降りる頃、真っ白な雪景色へと溶けていくような極上の寛ぎが待っている。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "季節の会席料理",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 12:17"
         },
         {
           "hotelNo": "106120",
@@ -704,6 +741,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "80680",
+          "hotelName": "南知多温泉郷　知多の魚と温泉宿　佐宗",
+          "rating": 4.35,
+          "minCharge": 14800,
+          "address": "愛知県 知多郡南知多町大字内海字小桝１４９-１",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/80680/80680.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/80680/80680_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D80680",
+          "catchCopy": "波音を背に、伊勢湾の恵みを食す至福のひととき。",
+          "specialHighlight": "知多の味を大切に、本物の味をとことん追求。地元鮮魚を惜しみなく使った本格懐石料理は、まさに極上。",
+          "expertReview": "潮風がそっと頬を撫でる南知多の海沿いに、職人の確かな技が息づく美食の宿がある。館内に足を踏み入れれば、どこか懐かしい畳の香りが旅人の緊張を優しく解きほぐしてくれる。伊勢湾の荒波が育て上げた知多の海の幸を惜しみなく盛り込んだ本格懐石は、ひと口ごとに素材本来の豊かな旨みが広がり、心まで深く満たされていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 12:17"
         }
       ]
     },
@@ -747,6 +802,24 @@
             "離れの隠れ宿"
           ],
           "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "76913",
+          "hotelName": "天橋立温泉　和のリゾート　文珠荘",
+          "rating": 4.56,
+          "minCharge": 16500,
+          "address": "京都府 宮津市字文珠510",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76913/76913.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76913/76913_to.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D76913",
+          "catchCopy": "日本三景の運河を渡る潮風と、新生サウナが誘う至福の冬景色。",
+          "specialHighlight": "日本三景天橋立の運河に佇む宿。2023年春サウナ付大浴場誕生。新しい和のリゾートをお楽しみください。",
+          "expertReview": "日本三景・天橋立の静謐な運河沿いに佇む文珠荘。2023年春に誕生したサウナ付大浴場では、凛とした冬の冷気が火照った身体を優しく包み込み、名湯との温冷交代浴が深いリラクゼーションへと導く。木の温もりに満ちた和のリゾートで、潮騒を聞きながら贅沢な時間に身を委ねる。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 12:17"
         },
         {
           "hotelNo": "9104",
