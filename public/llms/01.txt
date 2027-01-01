@@ -1,5 +1,15 @@
 # 北海道の宿泊・観光記事（153件）
 
+## さっぽろ雪まつりの宿、中心部が空いていない…2月4〜11日で泊まる場所の分け方
+- 記事: https://croud-travel.pages.dev/posts/february-hokkaido-sapporo-snow-festival-otaru-jozankei-hotels-guide/
+- 全文Markdown: https://croud-travel.pages.dev/ai/february-hokkaido-sapporo-snow-festival-otaru-jozankei-hotels-guide.md
+- 宿泊施設名: ＪＲタワーホテル日航札幌・札幌グランドホテル・京王プラザホテル札幌 ほか
+- エリア: 札幌・小樽・定山渓
+- 参考価格: ¥4,870円〜〜
+- 評価: 4.49
+
+さっぽろ雪まつりは2027年2月4日から11日まで。中心部の宿が空いていないときは、平日にずらすか地下鉄・JRで戻れるエリアへ広げるかが分かれ目です。大通・札幌駅・新札幌・小樽・定山渓の夜の帰り方を整理しました。宿6選のエリアも比べます。
+
 ## 冬休み・年末年始＆3連休 直前割・早割人気名宿セレクション｜全国厳選の年末年始おすすめ宿
 - 記事: https://croud-travel.pages.dev/posts/silverweek-lastminute-earlybird-shinkansen-hotels-guide/
 - 全文Markdown: https://croud-travel.pages.dev/ai/silverweek-lastminute-earlybird-shinkansen-hotels-guide.md
@@ -99,16 +109,6 @@
 - 評価: 4.39
 
 「オホーツク海の流氷ウォークや流氷砕氷船おーろら・ガリンコ号をし絶景温泉露天風呂と知床牛や海鮮を堪能したい！」北こぶし知床、KIKI知床、あばしり湖鶴雅、知床第一まで徹底比較。流氷宿厳選10選の選び方を、口コミ評価と宿ごとの設備から整理する。楽天公式最新空室リンク付き。
-
-## 【2027年2月】さっぽろ雪まつり＆小樽雪あかりの路・定山渓雪見露天完全攻略！おすすめ温泉宿ガイド
-- 記事: https://croud-travel.pages.dev/posts/february-hokkaido-sapporo-snow-festival-otaru-jozankei-hotels-guide/
-- 全文Markdown: https://croud-travel.pages.dev/ai/february-hokkaido-sapporo-snow-festival-otaru-jozankei-hotels-guide.md
-- 宿泊施設名: ＪＲタワーホテル日航札幌・札幌グランドホテル・京王プラザホテル札幌 ほか
-- エリア: 札幌・小樽・定山渓
-- 参考価格: ¥4,870円〜〜
-- 評価: 4.49
-
-2027年1月・2月・3月の札幌・小樽・定山渓旅行完全攻略ガイド！さっぽろ雪まつり（大通公園・すすきの会場）や北海道三大ガニ（タラバ・ズワイ・毛ガニ）の見どころ、予約前に解消したい10の不安と対策、楽天トラベル高評価の厳選宿6選を徹底解説。
 
 ## 【北海道の直前予約・空室速報】週末連休・年末年始に今すぐ泊まれるおすすめ人気ホテル＆温泉宿
 - 記事: https://croud-travel.pages.dev/posts/obon-hokkaido-lastminute-guide/
