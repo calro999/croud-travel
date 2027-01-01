@@ -111,7 +111,7 @@ export default function Page() {
             <h3 className="font-bold text-amber-900 text-sm mb-1">【冬旅のポイント】ふるさと納税トラベルクーポンの特徴</h3>
             <ul className="list-disc list-inside text-xs md:text-sm text-amber-800 space-y-1">
               <li>寄付金額に応じた宿泊補助（最大30%相当のクーポン付与）</li>
-              <li>有効期限は最長3年間！12月31日までの寄附で冬休み・年末年始・春休みの旅行にも使える</li>
+              <li>有効期限は最長3年間！2027年分の寄付で春休み・GW・夏休みの旅行にも使えるか自治体ごとに確認</li>
               <li>予約時に即時利用可能で、現地での支払い負担を大幅に軽減</li>
             </ul>
           </div>

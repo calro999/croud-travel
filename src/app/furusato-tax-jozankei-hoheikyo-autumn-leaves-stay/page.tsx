@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】定山渓温泉・白銀の渓谷美と雪見露天風呂！札幌市ふるさと納税宿泊クーポン',
+  title: '定山渓温泉・白銀の渓谷美と雪見露天風呂！札幌市ふるさと納税宿泊クーポン',
   description: '札幌中心部から約1時間の雪国温泉リゾート・定山渓温泉！渓谷の雪景色を望む絶景露天風呂と北海道ビュッフェ。札幌市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["定山渓温泉の豊平峡ダム紅葉", "2026年末・冬休み対応", "北海道", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-jozankei-hoheikyo-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】定山渓温泉・白銀の渓谷美と雪見露天風呂！札幌市ふるさと納税宿泊クーポン',
+    title: '定山渓温泉・白銀の渓谷美と雪見露天風呂！札幌市ふるさと納税宿泊クーポン',
     description: '札幌中心部から約1時間の雪国温泉リゾート・定山渓温泉！渓谷の雪景色を望む絶景露天風呂と北海道ビュッフェ。札幌市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-jozankei-hoheikyo-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -112,11 +112,11 @@ export default function FeatureArticlePage() {
       <header className="bg-gradient-to-br from-amber-950 via-red-950 to-stone-900 text-white py-14 md:py-20 px-4 mb-10 shadow-lg">
         <div className="max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold mb-5 text-amber-200">
-            <span>🍁 12/31締切 年末駆け込み＆冬休み対応</span>
+            <span>❄️ 2027年分の計画＆冬の温泉旅</span>
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】定山渓温泉・白銀の渓谷美と雪見露天風呂！札幌市ふるさと納税宿泊クーポン</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">定山渓温泉・白銀の渓谷美と雪見露天風呂！札幌市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

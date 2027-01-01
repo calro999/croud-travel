@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】蔵王温泉・スノーモンスター樹氷と強酸性硫黄泉！山形市ふるさと納税宿泊クーポン',
+  title: '蔵王温泉・スノーモンスター樹氷と強酸性硫黄泉！山形市ふるさと納税宿泊クーポン',
   description: '世界に誇る冬の奇跡「スノーモンスター樹氷」と標高900mの蔵王温泉！肌を滑らかにする強酸性の白濁硫黄泉と山形牛。山形市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["強酸性白濁名湯", "蔵王温泉で味わう極上山形牛", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-zao-echoline-autumn-leaves-stay/",
   },
   openGraph: {
-    title: '【12/31締切】蔵王温泉・スノーモンスター樹氷と強酸性硫黄泉！山形市ふるさと納税宿泊クーポン',
+    title: '蔵王温泉・スノーモンスター樹氷と強酸性硫黄泉！山形市ふるさと納税宿泊クーポン',
     description: '世界に誇る冬の奇跡「スノーモンスター樹氷」と標高900mの蔵王温泉！肌を滑らかにする強酸性の白濁硫黄泉と山形牛。山形市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-zao-echoline-autumn-leaves-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -77,7 +77,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】蔵王温泉・スノーモンスター樹氷と強酸性硫黄泉！山形市ふるさと納税宿泊クーポン</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">蔵王温泉・スノーモンスター樹氷と強酸性硫黄泉！山形市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -365,7 +365,7 @@ export default function Page() {
           <div className="bg-amber-950/60 p-4 rounded-xl border border-amber-500/30 text-xs sm:text-sm text-amber-100 flex items-start gap-2">
             <span>ℹ️</span>
             <span>
-              <strong>年末駆け込み＆先々の旅行予約に対応：</strong>2026年分の寄附控除枠は12月31日まで。返礼品の宿泊クーポンは有効期限が最長3年間と長く、予約済みの宿泊に「あとから割引適用」することも可能です。
+              <strong>2027年分の旅行計画と先々の予約に対応：</strong>2026年分の寄付は2026年12月31日で締め切られ、寄付済みの人はワンストップ申請書が2027年1月10日必着です。返礼品の宿泊クーポンは有効期限が最長3年間と長く、予約済みの宿泊に「あとから割引適用」することも可能です（条件は自治体ごとに申込前再確認）。
             </span>
           </div>
         </section>

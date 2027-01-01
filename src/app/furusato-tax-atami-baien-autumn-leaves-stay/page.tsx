@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】熱海温泉＆早咲き梅園・冬花火！熱海市ふるさと納税宿泊クーポン',
+  title: '熱海温泉＆早咲き梅園・冬花火！熱海市ふるさと納税宿泊クーポン',
   description: '熱海梅園の日本一早咲きの梅（1〜2月）と熱海海上花火大会、名湯露天風呂を満喫！静岡県熱海市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限最大3年・あとから適用対応で賢く泊まる冬の熱海旅。',
   keywords: ["熱海梅園の日本一遅い紅葉まつり", "2026年末・冬休み対応", "静岡", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-atami-baien-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】熱海温泉＆早咲き梅園・冬花火！熱海市ふるさと納税宿泊クーポン',
+    title: '熱海温泉＆早咲き梅園・冬花火！熱海市ふるさと納税宿泊クーポン',
     description: '熱海梅園の日本一早咲きの梅（1〜2月）と熱海海上花火大会、名湯露天風呂を満喫！静岡県熱海市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限最大3年・あとから適用対応で賢く泊まる冬の熱海旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-atami-baien-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -112,11 +112,11 @@ export default function FeatureArticlePage() {
       <header className="bg-gradient-to-br from-orange-950 via-rose-950 to-stone-900 text-white py-14 md:py-20 px-4 mb-10 shadow-lg">
         <div className="max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold mb-5 text-amber-200">
-            <span>🍁 12/31締切 年末駆け込み＆冬休み対応</span>
+            <span>❄️ 2027年分の計画＆冬の温泉旅</span>
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】熱海温泉＆早咲き梅園・冬花火！熱海市ふるさと納税宿泊クーポン</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">熱海温泉＆早咲き梅園・冬花火！熱海市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

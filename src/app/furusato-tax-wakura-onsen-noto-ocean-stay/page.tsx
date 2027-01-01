@@ -223,10 +223,10 @@ export default function FurusatoArticlePage() {
       <section className="my-8 bg-amber-50/80 border border-amber-300 rounded-2xl p-5 text-xs text-amber-950 space-y-2">
         <h4 className="font-bold text-amber-900 flex items-center gap-1.5 text-sm">
           <span>🚨</span>
-          <span>12月31日締切！ふるさと納税 駆け込み・控除上限お役立ちガイド</span>
+          <span>2027年分のふるさと納税 計画・控除上限お役立ちガイド</span>
         </h4>
         <p className="text-slate-700 leading-relaxed">
-          年末の寄付締め切りは12月31日23:59まで（決済完了）。ワンストップ特例申請は翌年1月10日必着です。
+          2026年分に寄付した人は、ワンストップ特例申請書が2027年1月10日必着です。2027年分は旅行時期と控除上限の目安を先に決めてから自治体を比べましょう（2027年1月1日確認）。
         </p>
         <div className="flex flex-wrap gap-3 pt-1">
           <Link href="/furusato-tax-december-yearend-rush-guide/" className="font-bold text-amber-800 underline hover:text-amber-950">

@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】冬の沖縄リゾート・花粉ゼロの温暖リゾートホテル！ふるさと納税宿泊クーポン',
+  title: '冬の沖縄リゾート・花粉ゼロの温暖リゾートホテル！ふるさと納税宿泊クーポン',
   description: '真冬でも平均気温18度！花粉知らずの南国リゾートでオーシャンビュー客室と極上スパ。沖縄県恩納村・名護市等のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の沖縄旅。',
   keywords: ["2026年最新", "ハレクラニ", "ルネッサンス", "ロワジール", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-okinawa-beach-resort-luxury-stay/",
   },
   openGraph: {
-    title: '【12/31締切】冬の沖縄リゾート・花粉ゼロの温暖リゾートホテル！ふるさと納税宿泊クーポン',
+    title: '冬の沖縄リゾート・花粉ゼロの温暖リゾートホテル！ふるさと納税宿泊クーポン',
     description: '真冬でも平均気温18度！花粉知らずの南国リゾートでオーシャンビュー客室と極上スパ。沖縄県恩納村・名護市等のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の沖縄旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-okinawa-beach-resort-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoOkinawaBeachResortStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           憧れの南国！沖縄本島最高峰ビーチリゾート特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】冬の沖縄リゾート・花粉ゼロの温暖リゾートホテル！ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">冬の沖縄リゾート・花粉ゼロの温暖リゾートホテル！ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】冬の箱根強羅温泉・大涌谷望む名湯露天と会席！箱根町ふるさと納税宿泊クーポン',
+  title: '冬の箱根強羅温泉・大涌谷望む名湯露天と会席！箱根町ふるさと納税宿泊クーポン',
   description: '都心からアクセス抜群の箱根強羅温泉！客室露天風呂やにごり湯、美術館巡りと箱根フレンチを堪能。神奈川県箱根町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の箱根旅。',
   keywords: ["2026年末・冬休み対応", "神奈川", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行", "観光ガイド"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hakone-gora-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】冬の箱根強羅温泉・大涌谷望む名湯露天と会席！箱根町ふるさと納税宿泊クーポン',
+    title: '冬の箱根強羅温泉・大涌谷望む名湯露天と会席！箱根町ふるさと納税宿泊クーポン',
     description: '都心からアクセス抜群の箱根強羅温泉！客室露天風呂やにごり湯、美術館巡りと箱根フレンチを堪能。神奈川県箱根町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の箱根旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-hakone-gora-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -112,11 +112,11 @@ export default function FeatureArticlePage() {
       <header className="bg-gradient-to-br from-amber-950 via-stone-900 to-red-950 text-white py-14 md:py-20 px-4 mb-10 shadow-lg">
         <div className="max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold mb-5 text-amber-200">
-            <span>🍁 12/31締切 年末駆け込み＆冬休み対応</span>
+            <span>❄️ 2027年分の計画＆冬の温泉旅</span>
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】冬の箱根強羅温泉・大涌谷望む名湯露天と会席！箱根町ふるさと納税宿泊クーポン</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">冬の箱根強羅温泉・大涌谷望む名湯露天と会席！箱根町ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

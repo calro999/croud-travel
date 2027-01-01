@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和',
+  title: '世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和',
   description: '10月下旬〜11月下旬にかけて山裾から山頂へと色づく吉野山。桜の名所が冬の温泉情緒の海と化す秋の幽玄な景色と、吉野の秘湯・大和牛・吉野葛料理をふるさと納税で楽しむ贅沢ステイ。',
   keywords: ["世界遺産", "大和牛会席", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yoshinoyama-autumn-leaves-stay/",
   },
   openGraph: {
-    title: '【12/31締切】世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和',
+    title: '世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和',
     description: '10月下旬〜11月下旬にかけて山裾から山頂へと色づく吉野山。桜の名所が冬の温泉情緒の海と化す秋の幽玄な景色と、吉野の秘湯・大和牛・吉野葛料理をふるさと納税で楽しむ贅沢ステイ。',
     url: 'https://croud-travel.pages.dev/furusato-tax-yoshinoyama-autumn-leaves-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -77,7 +77,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">世界遺産・吉野山の冬雪景グラデーション（下千本〜奥千本）と千年の歴史漂う隠れ宿＆大和牛会席｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -379,7 +379,7 @@ export default function Page() {
           <div className="bg-amber-950/60 p-4 rounded-xl border border-amber-500/30 text-xs sm:text-sm text-amber-100 flex items-start gap-2">
             <span>ℹ️</span>
             <span>
-              <strong>年末駆け込み＆先々の旅行予約に対応：</strong>2026年分の寄附控除枠は12月31日まで。返礼品の宿泊クーポンは有効期限が最長3年間と長く、予約済みの宿泊に「あとから割引適用」することも可能です。
+              <strong>2027年分の旅行計画と先々の予約に対応：</strong>2026年分の寄付は2026年12月31日で締め切られ、寄付済みの人はワンストップ申請書が2027年1月10日必着です。返礼品の宿泊クーポンは有効期限が最長3年間と長く、予約済みの宿泊に「あとから割引適用」することも可能です（条件は自治体ごとに申込前再確認）。
             </span>
           </div>
         </section>

@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】道後温泉本館・冬の名湯散策と瀬戸内鯛めし！松山市ふるさと納税宿泊クーポン',
+  title: '道後温泉本館・冬の名湯散策と瀬戸内鯛めし！松山市ふるさと納税宿泊クーポン',
   description: '保存修理を終えた道後温泉本館へ徒歩すぐ！3000年の歴史を誇る美肌の湯と新鮮な瀬戸内鯛めし会席。愛媛県松山市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の道後温泉旅。',
   keywords: ["2026年最新", "ふなや", "道後御湯", "道後プリンス", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-dogo-onsen-honkan-walk-luxury-stay/",
   },
   openGraph: {
-    title: '【12/31締切】道後温泉本館・冬の名湯散策と瀬戸内鯛めし！松山市ふるさと納税宿泊クーポン',
+    title: '道後温泉本館・冬の名湯散策と瀬戸内鯛めし！松山市ふるさと納税宿泊クーポン',
     description: '保存修理を終えた道後温泉本館へ徒歩すぐ！3000年の歴史を誇る美肌の湯と新鮮な瀬戸内鯛めし会席。愛媛県松山市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の道後温泉旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-dogo-onsen-honkan-walk-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoDogoOnsenHonkanStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           日本最古の名湯！愛媛県松山市 道後温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】道後温泉本館・冬の名湯散策と瀬戸内鯛めし！松山市ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">道後温泉本館・冬の名湯散策と瀬戸内鯛めし！松山市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

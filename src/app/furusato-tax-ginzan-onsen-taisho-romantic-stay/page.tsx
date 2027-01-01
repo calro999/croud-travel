@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン',
+  title: '銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン',
   description: '世界中の旅人を魅了する白銀の銀山温泉！雪化粧の木造多層建築とガス灯が織りなす大正ロマンの夜景。山形県尾花沢市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の銀山温泉旅。',
   keywords: ["2026年最新", "能登屋", "銀山荘", "古勢起屋", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-ginzan-onsen-taisho-romantic-stay/",
   },
   openGraph: {
-    title: '【12/31締切】銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン',
+    title: '銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン',
     description: '世界中の旅人を魅了する白銀の銀山温泉！雪化粧の木造多層建築とガス灯が織りなす大正ロマンの夜景。山形県尾花沢市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬の銀山温泉旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-ginzan-onsen-taisho-romantic-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoGinzanOnsenRomanticStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           雪景色とガス灯の大正ロマン！山形県銀山温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">銀山温泉・白銀の大正ロマンとガス灯雪景色！尾花沢市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

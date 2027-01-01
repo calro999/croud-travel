@@ -8,8 +8,8 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
 
 export const metadata: Metadata = {
-  title: "【主要20自治体比較】ふるさと納税旅行クーポン一覧！草津・箱根・別府",
-  description: "草津温泉・箱根・軽井沢・別府・由布院など人気20自治体の楽天トラベルふるさと納税宿泊クーポンを横断比較！寄付額ごとのクーポン額面（最大30%）や有効期限（最長3年）を一覧化。年内寄付は12月31日決済完了まで、ワンストップ申請は翌年1月10日必着です。",
+  title: "2027年の温泉旅行、ふるさと納税クーポンはどの自治体が使いやすい？20自治体比較",
+  description: "2027年分のふるさと納税で温泉旅行を計画したい人へ。草津・箱根・軽井沢・別府など20自治体の宿泊クーポンを、寄付額ごとの額面、有効期限、除外日で比べました。2026年分寄付者はワンストップ申請書が2027年1月10日必着です。",
   keywords: [
     "ふるさと納税 クーポン 比較",
     "楽天トラベル 自治体クーポン 一覧",
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${baseUrl}/furusato/coupon-table/` },
   openGraph: {
-    title: "【主要20自治体比較】ふるさと納税旅行クーポン一覧！草津・箱根・別府",
-    description: "草津・箱根・軽井沢・別府など主要20自治体のふるさと納税宿泊クーポンを徹底比較。寄付額ごとのクーポン額面や有効期限を整理。12月31日締切・翌年1月10日ワンストップ必着対応。",
+    title: "2027年の温泉旅行、ふるさと納税クーポンはどの自治体が使いやすい？20自治体比較",
+    description: "2027年分のふるさと納税で温泉旅行を計画したい人へ。草津・箱根・軽井沢・別府など20自治体の宿泊クーポンを、寄付額ごとの額面、有効期限、除外日で比べました。2026年分寄付者はワンストップ申請書が2027年1月10日必着です。",
     url: `${baseUrl}/furusato/coupon-table/`,
     siteName: "旅宿クラウド",
     type: "article",
@@ -60,14 +60,15 @@ export default function CouponTablePage() {
           <span>楽天トラベル公式連携データ・主要20自治体</span>
         </div>
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-black font-journal-serif text-emerald-950 leading-tight">
-          主要20自治体 ふるさと納税旅行クーポン横断比較表
+          2027年の温泉旅行、ふるさと納税クーポンはどの自治体が使いやすい？20自治体比較
         </h1>
-        <div className="my-2 flex items-center justify-center gap-2">
+        <p className="text-sm md:text-base leading-relaxed max-w-3xl">2027年分のふるさと納税で温泉旅行を計画したい人へ。草津・箱根・軽井沢・別府など20自治体の宿泊クーポンを、寄付額ごとの額面、有効期限、除外日で比べました。2026年分寄付者はワンストップ申請書が2027年1月10日必着です。</p>
+<div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2027年1月1日</span>
         </div>
         <p className="text-xs md:text-sm text-emerald-950/75 leading-relaxed max-w-3xl">
           草津、箱根、軽井沢、別府、由布院など、当サイトで人気の高い温泉地・リゾートを抱える全国20自治体の楽天トラベルふるさと納税宿泊クーポンを横断比較しました。寄付額ごとのクーポン額面（最大30%還元）、対象エリア、有効期限、除外日条件、提携宿ガイドをご確認いただけます。
@@ -117,18 +118,25 @@ export default function CouponTablePage() {
         >
           <div>
             <span className="text-[10px] font-black text-orange-800 uppercase block">YEAR-END</span>
-            <span className="text-xs font-bold text-orange-950">駆け込み厳選20選</span>
+            <span className="text-xs font-bold text-orange-950">2027年分の厳選20選</span>
           </div>
           <span className="text-orange-700 font-bold text-xs">→</span>
         </Link>
       </div>
+
+      
+      <section className="bg-white rounded-3xl p-6 md:p-8 border border-emerald-200 shadow-sm space-y-3">
+        <h2 className="text-xl font-black text-emerald-950">2027年1月に比べるのは、額面より先に除外日と利用開始日</h2>
+        <p className="text-sm text-stone-700 leading-relaxed">同じ寄付額でも、除外日が多い自治体や利用開始日が旅行直前になるクーポンは使いにくくなります。春休み・GWに泊まりたい人は旅行の数週間前までに寄付し、宿の空室とあわせて確認しましょう。寄付額・クーポン額面・在庫は2027年1月1日時点で断定せず、申込前に自治体ページで再確認してください。</p>
+        <p className="text-xs md:text-sm text-stone-700">関連：<a href="/furusato/" className="text-teal-700 underline font-bold">ふるさと納税宿泊クーポンの選び方</a>／<a href="/furusato/simulator/" className="text-teal-700 underline font-bold">控除上限シミュレーター</a></p>
+      </section>
 
       {/* ⚠️ 年末期限・ワンストップ特例締切の注意喚起アラート */}
       <div className="p-5 rounded-2xl bg-red-50 border-2 border-red-200 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-xs">
         <div className="space-y-1">
           <span className="px-2.5 py-0.5 bg-red-600 text-white font-black text-[10px] rounded-full inline-block">期限注意</span>
           <p className="font-bold text-red-950">
-            当年度寄付締め切り：<span className="text-red-700 font-black">12月31日 23:59 決済完了</span> ／ ワンストップ特例申請書：<span className="text-red-700 font-black">翌年1月10日 必着</span>
+            2026年分寄付者のワンストップ申請書：<span className="text-red-700 font-black">2027年1月10日 必着</span> ／ 2027年分は旅行時期から逆算して計画（寄付額・在庫は申込前再確認）
           </p>
           <p className="text-stone-600 text-[11px]">
             ※大晦日夜間は決済通信集中が予想されます。マイナンバーカード対応自治体では「オンラインワンストップ申請」を活用すると郵送不要でスムーズです。
@@ -265,7 +273,7 @@ export default function CouponTablePage() {
                 <td className="border border-slate-200 p-3 font-semibold text-slate-900">最大約3年間<br/><span className="text-[10px] font-normal text-slate-500">寄付利用開始日（原則寄付日の翌々日）から3年間</span></td>
                 <td className="border border-slate-200 p-3 font-bold text-emerald-800 bg-emerald-50/50">◯ 可能<br/><span className="text-[10px] font-normal text-slate-500">チェックイン前日まで</span></td>
                 <td className="border border-slate-200 p-3 font-mono text-slate-700">翌日〜数日</td>
-                <td className="border border-slate-200 p-3 text-slate-700 text-xs">対象宿数国内最大級。部屋を先に確保して後からクーポンを充当できるため年末駆け込みに最も安全。</td>
+                <td className="border border-slate-200 p-3 text-slate-700 text-xs">対象宿数国内最大級。部屋を先に確保して後からクーポンを充当できるため2027年分の計画に使いやすい。</td>
               </tr>
               <tr className="hover:bg-slate-50/80">
                 <td className="border border-slate-200 p-3 font-bold text-slate-800 bg-slate-50/50">
@@ -307,7 +315,7 @@ export default function CouponTablePage() {
             失敗しない！ふるさと納税旅行クーポンの自治体選び 3大判断軸
           </h2>
           <p className="text-xs text-stone-500">
-            年末の駆け込みで「とりあえず寄付したけれど使い道に困った」を防ぐためのチェックポイントです。
+            2027年分で「とりあえず寄付したけれど使い道に困った」を防ぐためのチェックポイントです。
           </p>
         </div>
 
@@ -349,10 +357,10 @@ export default function CouponTablePage() {
         <div className="space-y-1">
           <span className="text-[10px] font-black uppercase tracking-wider text-amber-800">DEADLINES & RULES FAQ</span>
           <h2 className="text-lg md:text-xl font-black text-emerald-950 font-journal-serif">
-            年末駆け込み＆ワンストップ申請の重要ルール FAQ
+            2027年分の計画＆ワンストップ申請の重要ルール FAQ
           </h2>
           <p className="text-xs text-stone-500">
-            12月31日の寄付締め切り、翌年1月10日のワンストップ特例申請締め切りなど、失敗しないための重要ポイントを整理しました。
+            2026年分寄付者のワンストップ申請書2027年1月10日必着と、2027年分を旅行時期から逆算する計画の重要ポイントを整理しました。
           </p>
         </div>
 
@@ -360,10 +368,10 @@ export default function CouponTablePage() {
           <div className="pt-4 first:pt-0 space-y-1.5">
             <h4 className="text-sm font-bold text-slate-900 flex items-start gap-2">
               <span className="text-amber-700 font-black">Q.</span>
-              <span>12月31日の何時までに寄付を完了すれば今年度の控除になりますか？</span>
+              <span>2026年分に寄付した人の申請書はいつまでですか？</span>
             </h4>
             <p className="text-xs text-slate-700 leading-relaxed pl-5">
-              12月31日 23時59分までにクレジットカード決済などの決済処理が完了している必要があります。大晦日の23時台はアクセス集中や決済通信遅延が発生する可能性があるため、23時前までの余裕をもった手続きを強くおすすめします。
+              ワンストップ特例申請書は2027年1月10日必着です。1月10日は日曜日のため、郵送は1月8日（金）までの到着が目安で、オンライン申請の可否は自治体ごとに確認してください。確定申告をする人は申告で寄附金控除を受けてください。
             </p>
           </div>
 
@@ -380,10 +388,10 @@ export default function CouponTablePage() {
           <div className="pt-4 space-y-1.5">
             <h4 className="text-sm font-bold text-slate-900 flex items-start gap-2">
               <span className="text-amber-700 font-black">Q.</span>
-              <span>年末に寄付した旅行クーポンは、いつ使えますか？</span>
+              <span>2027年分として寄付した旅行クーポンは、いつ使えますか？</span>
             </h4>
             <p className="text-xs text-slate-700 leading-relaxed pl-5">
-              寄付完了後、通常翌日〜数日以内にお手持ちの楽天会員アカウントへ宿泊クーポンが自動付与されます。有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」あるため、年末に寄付して翌年のゴールデンウィークや夏休み、あるいは翌々年の旅行までじっくり使うことができます。
+              寄付完了後、通常翌日〜数日以内にお手持ちの楽天会員アカウントへ宿泊クーポンが自動付与されます。有効期限は「利用開始日（原則として寄付日の翌々日）から3年間」あるため、2027年分として早めに寄付して春休みやゴールデンウィーク、夏休みの旅行に使うことができます。
             </p>
           </div>
 

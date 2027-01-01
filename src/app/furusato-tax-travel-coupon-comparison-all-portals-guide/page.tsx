@@ -317,7 +317,7 @@ export default function FurusatoTravelCouponComparisonAllPortalsGuidePage() {
             <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
               <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
                 <span className="px-2 py-0.5 bg-amber-600 text-white text-xs font-black rounded-md">Q</span>
-                12月31日の大晦日に駆け込み寄付する場合、一番安全なポータルはどこですか？
+                2027年分を年末に寄付する場合、決済方法は何を選べばいいですか？
               </h3>
               <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-amber-300">
                 <span className="font-bold text-amber-800">A. </span>
@@ -366,7 +366,7 @@ export default function FurusatoTravelCouponComparisonAllPortalsGuidePage() {
             迷ったら最も使い勝手の良い楽天トラベルクーポンがおすすめ
           </h2>
           <p className="text-xs sm:text-sm text-teal-100 max-w-xl mx-auto leading-relaxed">
-            掲載宿数No.1、有効期限3年間、予約後のあとから割引に対応。12月31日の締切直前でも即日寄付して枠をキープできます。
+            掲載宿数No.1、有効期限3年間、予約後のあとから割引に対応。2027年分として早めに寄付して旅行時期に合わせて使えます。
           </p>
           <div className="pt-2">
             <a

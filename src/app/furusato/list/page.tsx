@@ -8,8 +8,8 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
 
 export const metadata: Metadata = {
-  title: "【12/31締切】楽天トラベルふるさと納税宿泊クーポン完全攻略ガイド",
-  description: "年内寄付12月31日締切直前でも間に合う！楽天トラベルふるさと納税宿泊クーポンの賢い使い方を徹底解説。実質2,000円負担で最大30%相当のクーポンを獲得、有効期限最長3年＆あとから予約適用OK。ワンストップ特例申請は翌年1月10日必着です。",
+  title: "2027年の旅行をふるさと納税で先に決めたい…宿泊クーポンの選び方",
+  description: "2027年分のふるさと納税で宿泊クーポンを選ぶ前に、寄付額とクーポン額面、有効期限、除外日を確認したい人へ。2026年分寄付者はワンストップ申請書が2027年1月10日必着です。自治体ごとの条件は申込前に再確認してください。",
   keywords: [
     "楽天トラベル ふるさと納税",
     "ふるさと納税 宿泊クーポン",
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${baseUrl}/furusato/` },
   openGraph: {
-    title: "【12/31締切】楽天トラベルふるさと納税宿泊クーポン完全攻略ガイド",
-    description: "年内寄付12月31日締切直前でも間に合う！楽天トラベルふるさと納税宿泊クーポンの賢い使い方を徹底解説。実質2,000円負担で最大30%相当のクーポンを獲得。ワンストップ特例申請は翌年1月10日必着です。",
+    title: "2027年の旅行をふるさと納税で先に決めたい…宿泊クーポンの選び方",
+    description: "2027年分のふるさと納税で宿泊クーポンを選ぶ前に、寄付額とクーポン額面、有効期限、除外日を確認したい人へ。2026年分寄付者はワンストップ申請書が2027年1月10日必着です。自治体ごとの条件は申込前に再確認してください。",
     url: `${baseUrl}/furusato/`,
     siteName: "旅宿クラウド",
     type: "article",
@@ -76,8 +76,8 @@ const MONTHLY_RECOMMENDATIONS = [
   },
   {
     month: "11月・12月",
-    title: "年末駆け込み寄付の決定版！翌年使える旅のストック",
-    tag: "年末最大チャンス",
+    title: "2027年分の計画で先に決める旅のストック",
+    tag: "計画の立てどき",
     description: "年間控除枠のラストスパート！「どこに寄付するか迷っている」「今年の枠を使い切りたい」方は、有効期限最長3年間の宿泊クーポンに変えておくのが一番損をしない鉄則ルートです。",
     popularAreas: ["全国47都道府県の全温泉地", "箱根・湯河原", "有馬温泉・城崎", "由布院・別府"],
     sampleBudget: "寄付額 50,000円〜300,000円以上（枠をまとめて消化）"
@@ -200,12 +200,13 @@ export default function FurusatoPage() {
             <span className="bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-300 bg-clip-text text-transparent">
               宿泊クーポン完全活用ガイド
             </span></h1>
-        <div className="my-2 flex items-center justify-center gap-2">
+        <p className="text-sm md:text-base leading-relaxed max-w-3xl">2027年分のふるさと納税で宿泊クーポンを選ぶ前に、寄付額とクーポン額面、有効期限、除外日を確認したい人へ。2026年分寄付者はワンストップ申請書が2027年1月10日必着です。自治体ごとの条件は申込前に再確認してください。</p>
+<div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2027年1月1日</span>
         </div>
 
           {/* 📢 ポイント付与終了と旅行クーポンの明記 */}
@@ -214,7 +215,7 @@ export default function FurusatoPage() {
           </div>
 
           <p className="text-emerald-100/90 text-sm md:text-base leading-relaxed font-medium">
-            「年末に控除枠が余っているけれど、お肉やお米を頼むと冷凍庫に入りきらない…」「旅行の予定がまだ決まっていない」と寄付先を後回しにしていませんか？
+            「2027年は旅行に使える返礼品を選びたいけれど、どの自治体のクーポンが使いやすいか分からない」「2026年分に寄付した申請書の期限が心配」と手が止まっていませんか？
             楽天トラベルのふるさと納税クーポンなら、寄付金額の最大30%相当が宿泊割引として付与され、有効期限は最長3年間。すでに予約済みの宿泊にもあとから割引を適用できます。
             年収別の控除目安から、月別・目的別・季節別の厳選宿まで、迷わず賢く選ぶための基準を徹底ナビゲートします。
           </p>
@@ -224,7 +225,7 @@ export default function FurusatoPage() {
               href="/furusato-tax-december-yearend-rush-guide/"
               className="px-6 py-3 rounded-xl bg-red-600 text-white font-black text-xs md:text-sm hover:bg-red-700 transition shadow-lg flex items-center gap-1.5"
             >
-              <span>🚨 12月駆け込み完全ガイド（31日締切）→</span>
+              <span>2027年分の計画と申請書の期限を確認する →</span>
             </Link>
             <a
               href={AFFILIATE_FURUSATO_URL}
@@ -250,22 +251,22 @@ export default function FurusatoPage() {
       <div className="my-6 p-4 rounded-2xl bg-gradient-to-r from-emerald-950 via-teal-950 to-slate-900 text-white shadow-md border border-emerald-800/30">
         <div className="flex items-center justify-between mb-3">
           <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
-            <span>✨</span><span>12月最新！年末駆け込み＆冬の4大特設特集</span>
+            <span>✨</span><span>2027年1月更新！冬の温泉と春先取りの特設特集</span>
           </span>
-          <span className="text-[10px] text-emerald-200/80">12月31日締切・有効期限3年</span>
+          <span className="text-[10px] text-emerald-200/80">2027年分を計画・有効期限は自治体ごとに確認</span>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
           <a href="/features/furusato-tax-december-yearend-rush-luxury-stay" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
-            <span>👑</span><span className="font-bold truncate">年末駆け込み最高峰宿</span>
+            <span>👑</span><span className="font-bold truncate">2027年分で狙いたい宿</span>
           </a>
           <a href="/features/december-christmas-luxury-anniversary-hotel" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
-            <span>🎄</span><span className="font-bold truncate">クリスマス記念日ホテル</span>
+            <span>🎄</span><span className="font-bold truncate">冬の記念日・バレンタインホテル</span>
           </a>
           <a href="/features/december-snow-view-onsen-retreat" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
             <span>❄️</span><span className="font-bold truncate">雪見・冬ごもり名湯</span>
           </a>
           <a href="/features/december-year-end-gourmet-hotpot-ryokan" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
-            <span>🍲</span><span className="font-bold truncate">年末ご褒美美食・蟹鍋</span>
+            <span>🍲</span><span className="font-bold truncate">冬のご褒美美食・蟹鍋</span>
           </a>
         </div>
       </div>
@@ -291,7 +292,7 @@ export default function FurusatoPage() {
           </div>
           <div className="p-2.5 bg-white rounded-xl border border-amber-200/60 shadow-2xs">
             <span className="block text-[11px] text-stone-500 font-bold">年内控除締切</span>
-            <span className="text-base font-black text-rose-700">12月31日 23:59</span>
+            <span className="text-base font-black text-rose-700">2027年1月10日必着</span>
           </div>
         </div>
       </div>
@@ -2850,11 +2851,25 @@ export default function FurusatoPage() {
         url={`${baseUrl}/furusato/`}
       />
 
+      
+      <section className="bg-white rounded-3xl p-6 md:p-8 border border-emerald-200 shadow-sm space-y-4">
+        <h2 className="text-xl md:text-2xl font-black text-emerald-950">2027年1月の時点で分けるのは、申請書の期限と旅行時期</h2>
+        <p className="text-sm text-stone-700 leading-relaxed">2026年分に寄付した人は、まずワンストップ特例申請書の2027年1月10日必着（郵送は1月8日金曜日までの到着が目安、オンライン申請の可否は自治体ごとに確認）を先に片付けましょう。これから2027年分を考える人は、年末に慌てないよう旅行時期から逆算して自治体を選ぶのが近道です。寄付額・クーポン額面・在庫は2027年1月1日時点で断定せず、申込前に自治体ページで再確認してください。</p>
+        <div className="overflow-x-auto"><table className="w-full text-left border-collapse text-xs md:text-sm bg-white">
+          <thead><tr className="bg-emerald-800 text-white"><th className="p-3">場面</th><th className="p-3">先に確認すること</th><th className="p-3">次の一手</th></tr></thead>
+          <tbody>
+            <tr className="border-b border-stone-200"><td className="p-3 font-bold">2026年分を寄付済み</td><td className="p-3">ワンストップ申請書が2027年1月10日必着か、確定申告をするかどうか</td><td className="p-3">寄付先ごとに申請方法を確認し、決済完了メールを保管する</td></tr>
+            <tr className="border-b border-stone-200"><td className="p-3 font-bold">春休み・GWに泊まりたい</td><td className="p-3">クーポンの利用開始日（原則寄付日の翌々日）と除外日</td><td className="p-3">旅行の数週間前までに寄付し、宿の空室とあわせて確認する</td></tr>
+            <tr><td className="p-3 font-bold">旅行時期が未定</td><td className="p-3">有効期限（最長3年）と控除上限の目安</td><td className="p-3">シミュレーターで上限の目安を出し、自治体比較表で候補を絞る</td></tr>
+          </tbody></table></div>
+        <p className="text-xs md:text-sm text-stone-700">関連：<a href="/furusato/simulator/" className="text-teal-700 underline font-bold">控除上限シミュレーター</a>／<a href="/furusato/coupon-table/" className="text-teal-700 underline font-bold">主要20自治体クーポン比較表</a>／<a href="/posts/furusato-kakekomi-2026-guide/" className="text-teal-700 underline font-bold">2027年分の計画と申請書の期限</a></p>
+      </section>
+
       {/* 年末駆け込みふるさと納税キラー特集への特設誘導 */}
       <section className="bg-gradient-to-r from-amber-50 via-orange-50 to-amber-50 border-2 border-amber-300 rounded-3xl p-6 md:p-8 shadow-sm flex flex-col md:flex-row items-center justify-between gap-5">
         <div className="space-y-1.5">
-          <span className="inline-block px-3 py-0.5 rounded-full bg-amber-600 text-white text-[11px] font-black tracking-wider">12月31日締切・年末駆け込み特集</span>
-          <h2 className="text-lg md:text-xl font-black text-amber-950 font-journal-serif">ふるさと納税の駆け込み寄付×楽天トラベル宿泊クーポン対象 高級温泉宿20選</h2>
+          <span className="inline-block px-3 py-0.5 rounded-full bg-amber-600 text-white text-[11px] font-black tracking-wider">2027年分を計画する特集</span>
+          <h2 className="text-lg md:text-xl font-black text-amber-950 font-journal-serif">2027年分のふるさと納税×楽天トラベル宿泊クーポン対象 高級温泉宿20選</h2>
           <p className="text-xs md:text-sm text-amber-900/80 leading-relaxed">
             年内最後の控除枠を旅行で賢く消化したい方向けに、楽天トラベル公式データから厳選した「あとから割引適用OK・有効期限3年」の対象温泉宿20軒と自治体別攻略法を総まとめしました。
           </p>
@@ -2872,17 +2887,17 @@ export default function FurusatoPage() {
         <div className="flex items-center gap-2">
           <span className="px-3 py-1 bg-red-600 text-white font-black text-xs rounded-full">重要</span>
           <h3 className="text-base md:text-lg font-black text-red-950 font-journal-serif">
-            年末の駆け込み寄附＆ワンストップ特例申請の期限厳守ルール
+            2026年分寄付者の申請期限と2027年分の計画ルール
           </h3>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs md:text-sm">
           <div className="p-4 bg-white rounded-2xl border border-red-200 space-y-1.5">
             <div className="flex items-center gap-2 font-black text-red-900">
               <span className="text-base">⏰</span>
-              <span>当年度寄附締切：12月31日 23:59 決済完了</span>
+              <span>当年度寄附締切：2027年1月10日必着 決済完了</span>
             </div>
             <p className="text-stone-700 leading-relaxed text-xs">
-              当年度の税控除対象となる寄附は<strong>「12月31日 23時59分までに決済完了」</strong>が絶対条件です。大晦日の夜間はアクセス集中による通信遅延リスクがあるため、23時前までの手続き完了を推奨します。
+              2026年分の寄付は2026年12月31日で締め切られました。寄付済みの人は、ワンストップ特例申請書を<strong>2027年1月10日必着</strong>で寄付先ごとに届けるか、確定申告で申告してください。
             </p>
           </div>
           <div className="p-4 bg-white rounded-2xl border border-red-200 space-y-1.5">
@@ -2891,7 +2906,7 @@ export default function FurusatoPage() {
               <span>ワンストップ特例申請締切：翌年1月10日 必着</span>
             </div>
             <p className="text-stone-700 leading-relaxed text-xs">
-              ワンストップ特例申請書の提出期限は<strong>寄附翌年の1月10日必着</strong>です。年末年始の郵便事情を考慮し、マイナンバーカードを用いたスマホ「オンラインワンストップ特例申請（自治体マイページ等）」の活用が安心です。
+              2027年1月10日は日曜日のため、郵送は1月8日（金）までの到着が目安です。オンライン申請に対応している自治体では、マイナンバーカードを用いた申請も確認してください。
             </p>
           </div>
         </div>
@@ -2905,7 +2920,7 @@ export default function FurusatoPage() {
             ふるさと納税返礼品 主要5大ジャンル徹底比較
           </h2>
           <p className="text-xs md:text-sm text-stone-600 leading-relaxed">
-            お肉・お米・海産物・日用品と「楽天トラベル宿泊クーポン」を比較。年末の控除残枠消化において旅行クーポンが選ばれる理由を整理しました。
+            お肉・お米・海産物・日用品と「楽天トラベル宿泊クーポン」を比較。2027年分の計画で旅行クーポンが選ばれる理由を整理しました。
           </p>
         </div>
 
@@ -2933,7 +2948,7 @@ export default function FurusatoPage() {
                   寄付先自治体内の対象宿に限る
                 </td>
                 <td className="p-3 border border-amber-200 text-amber-900 font-black">
-                  年末駆け込み・大型連休旅行の先取り
+                  大型連休旅行の先取り
                 </td>
               </tr>
               <tr className="hover:bg-slate-50 transition">
@@ -3096,7 +3111,7 @@ export default function FurusatoPage() {
           </div>
           <h3 className="text-base font-bold text-emerald-950">有効期限はたっぷり最長3年間</h3>
           <p className="text-xs text-emerald-950/70 leading-relaxed">
-            クーポンの有効期限は利用開始日（寄付日の翌々日）から3年間と非常に長いため、年末の枠消化で寄付しておき、翌年の大型連休や記念日旅行の計画に合わせてじっくり使用可能です。
+            クーポンの有効期限は利用開始日（寄付日の翌々日）から3年間と非常に長いため、2027年分として早めに寄付しておき、翌年の大型連休や記念日旅行の計画に合わせてじっくり使用可能です。
           </p>
         </div>
       </section>
@@ -3448,9 +3463,9 @@ export default function FurusatoPage() {
 
           <div className="pt-4 space-y-1.5">
             <h4 className="text-sm font-bold text-emerald-950 flex items-start gap-2"><span className="text-amber-600 font-black">Q.</span>
-              <span>クーポンの有効期限はいつまでですか？ 年末に寄付しても来年使えますか？</span></h4>
+              <span>クーポンの有効期限はいつまでですか？ 2027年分として寄付したらいつ使えますか？</span></h4>
             <p className="text-xs text-emerald-950/75 leading-relaxed pl-5">
-              クーポンの有効期限は「利用開始日（寄付日の翌々日）から3年間」です。12月の年末調整時期に年間の控除枠を使い切るためにまとめて寄付しておき、翌年や翌々年のゴールデンウィーク、夏休み、シルバーウィークなどの旅行でゆっくり利用できます。
+              クーポンの有効期限は「利用開始日（寄付日の翌々日）から3年間」です。旅行時期が決まった時点で2027年分として寄付しておき、翌年や翌々年のゴールデンウィーク、夏休み、シルバーウィークなどの旅行でゆっくり利用できます。
             </p>
           </div>
 

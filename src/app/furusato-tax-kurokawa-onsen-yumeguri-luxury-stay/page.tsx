@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】黒川温泉・入湯手形で巡る冬の雪見秘湯露天！南小国町ふるさと納税宿泊クーポン',
+  title: '黒川温泉・入湯手形で巡る冬の雪見秘湯露天！南小国町ふるさと納税宿泊クーポン',
   description: '渓流沿いに広がる風情ある黒川温泉郷！入湯手形での湯めぐりと名物あか牛の囲炉裏料理。熊本県南小国町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の黒川温泉ステイ。',
   keywords: ["阿蘇の秘湯", "黒川温泉の入湯手形めぐり", "2026年最新", "山みず木", "奥の湯", "新明館", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kurokawa-onsen-yumeguri-luxury-stay/",
   },
   openGraph: {
-    title: '【12/31締切】黒川温泉・入湯手形で巡る冬の雪見秘湯露天！南小国町ふるさと納税宿泊クーポン',
+    title: '黒川温泉・入湯手形で巡る冬の雪見秘湯露天！南小国町ふるさと納税宿泊クーポン',
     description: '渓流沿いに広がる風情ある黒川温泉郷！入湯手形での湯めぐりと名物あか牛の囲炉裏料理。熊本県南小国町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の黒川温泉ステイ。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kurokawa-onsen-yumeguri-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoKurokawaOnsenYumeguriStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           自然と共生する日本の秘湯！黒川温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】黒川温泉・入湯手形で巡る冬の雪見秘湯露天！南小国町ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">黒川温泉・入湯手形で巡る冬の雪見秘湯露天！南小国町ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

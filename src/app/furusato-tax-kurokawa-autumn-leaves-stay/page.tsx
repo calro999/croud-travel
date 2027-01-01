@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】黒川温泉・冬の湯めぐりと里山雪見露天！南小国町ふるさと納税宿泊クーポン',
+  title: '黒川温泉・冬の湯めぐりと里山雪見露天！南小国町ふるさと納税宿泊クーポン',
   description: '里山に佇む秘湯・黒川温泉！名物「入湯手形」で3か所の露天風呂を巡り、川沿いの雪景色とあか牛会席を満喫。熊本県南小国町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["阿蘇", "2026年末・冬休み対応", "熊本", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】黒川温泉・冬の湯めぐりと里山雪見露天！南小国町ふるさと納税宿泊クーポン',
+    title: '黒川温泉・冬の湯めぐりと里山雪見露天！南小国町ふるさと納税宿泊クーポン',
     description: '里山に佇む秘湯・黒川温泉！名物「入湯手形」で3か所の露天風呂を巡り、川沿いの雪景色とあか牛会席を満喫。熊本県南小国町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kurokawa-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -67,7 +67,7 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               熊本・阿蘇黒川温泉＆渓流紅葉特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】黒川温泉・冬の湯めぐりと里山雪見露天！南小国町ふるさと納税宿泊クーポン</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">黒川温泉・冬の湯めぐりと里山雪見露天！南小国町ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

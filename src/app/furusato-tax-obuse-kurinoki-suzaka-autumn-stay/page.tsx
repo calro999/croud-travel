@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
+  title: '小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
   description: '冬の長野・小布施栗の木小路と須坂の蔵の町並みへ！北斎館冬期展や名物の温かい栗ぜんざい、信州味噌鍋を堪能する温泉旅。年末締切前のふるさと納税で手に入る楽天トラベルクーポンを使ってお得に泊まれるおすすめ宿ガイド。',
   keywords: ["小布施", "りんご）", "信州牛を味わう極上温泉旅", "旅宿クラウドふるさと納税", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
+    title: '小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉',
     description: '冬の長野・小布施栗の木小路と須坂の蔵の町並みへ！北斎館冬期展や名物の温かい栗ぜんざい、信州味噌鍋を堪能する温泉旅。年末締切前のふるさと納税で手に入る楽天トラベルクーポンを使ってお得に泊まれるおすすめ宿ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-obuse-kurinoki-suzaka-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -77,7 +77,7 @@ export default function Page() {
               ふるさと納税 宿泊クーポン対象
             </span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉！北信濃の冬果実・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">小布施・栗の小径の冬の味覚＆新栗グルメと須坂温泉！北信濃の冬果実・信州牛を味わう極上温泉旅｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -370,7 +370,7 @@ export default function Page() {
                 <div className="text-stone-500 text-xs">楽天トラベルで対象宿の予約時にクーポンを適用して割引完了</div>
               </div>
             </div>
-            <p className="text-xs sm:text-sm text-stone-600">※2026年分のふるさと納税寄附期限は12月31日までです。返礼品の楽天トラベルクーポンは有効期限が最長3年間あるため、年末年始や来春の旅行にも余裕を持って活用いただけます。</p>
+            <p className="text-xs sm:text-sm text-stone-600">※2026年分の寄付は2026年12月31日で締め切られました。寄付済みの人はワンストップ申請書が2027年1月10日必着です。2027年分の寄付額・クーポン額面・在庫は断定せず、申込前に自治体ページで再確認してください（2027年1月1日確認）。</p>
           </div>
         </section>
 

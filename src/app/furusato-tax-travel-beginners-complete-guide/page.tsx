@@ -55,7 +55,7 @@ export default function FurusatoTaxTravelBeginnersGuide() {
           <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
             <span>✨</span><span>12月最新！年末駆け込み＆冬の4大特設特集</span>
           </span>
-          <span className="text-[10px] text-emerald-200/80">12月31日締切・有効期限3年</span>
+          <span className="text-[10px] text-emerald-200/80">2027年分を計画・有効期限は自治体ごとに確認</span>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
           <a href="/features/furusato-tax-december-yearend-rush-luxury-stay" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
@@ -254,7 +254,7 @@ export default function FurusatoTaxTravelBeginnersGuide() {
             </div>
 
             <p className="text-xs text-stone-500">
-              ※返礼品の楽天トラベルクーポンは有効期限が最長3年間と長いため、12月31日までの駆け込み寄附でも、冬休み・年末年始から来春以降の旅行までじっくり日程を選べます。
+              ※返礼品の楽天トラベルクーポンは有効期限が最長3年間と長いため、2027年分の寄付でも春以降の旅行までじっくり日程を選べます。寄付額・在庫は申込前に再確認してください。
             </p>
           </div>
         </section>

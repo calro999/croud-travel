@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】由布院温泉・冬の朝霧と金鱗湖・離れ客室露天！由布市ふるさと納税宿泊クーポン',
+  title: '由布院温泉・冬の朝霧と金鱗湖・離れ客室露天！由布市ふるさと納税宿泊クーポン',
   description: '冬の早朝、幻想的な朝霧が立ち込める由布院・金鱗湖！由布岳の絶景を望む静寂の離れ客室露天風呂と豊後牛。大分県由布市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["2026年最新", "花由", "秀峰館", "梅園", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-yufuin-onsen-kinrinko-luxury-stay/",
   },
   openGraph: {
-    title: '【12/31締切】由布院温泉・冬の朝霧と金鱗湖・離れ客室露天！由布市ふるさと納税宿泊クーポン',
+    title: '由布院温泉・冬の朝霧と金鱗湖・離れ客室露天！由布市ふるさと納税宿泊クーポン',
     description: '冬の早朝、幻想的な朝霧が立ち込める由布院・金鱗湖！由布岳の絶景を望む静寂の離れ客室露天風呂と豊後牛。大分県由布市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-yufuin-onsen-kinrinko-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoYufuinOnsenKinrinkoStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           全国憧れNo.1！由布院温泉名門宿特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】由布院温泉・冬の朝霧と金鱗湖・離れ客室露天！由布市ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">由布院温泉・冬の朝霧と金鱗湖・離れ客室露天！由布市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

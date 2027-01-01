@@ -272,9 +272,9 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
             <div className="p-4 bg-white rounded-2xl border border-stone-200 shadow-sm flex items-start gap-4">
               <span className="w-8 h-8 rounded-full bg-teal-800 text-white font-bold flex items-center justify-center shrink-0">3</span>
               <div>
-                <h3 className="font-bold text-stone-900 text-sm sm:text-base">12月31日23:59までに楽天ふるさと納税で寄付決済を完了する</h3>
+                <h3 className="font-bold text-stone-900 text-sm sm:text-base">2027年分として楽天ふるさと納税で寄付決済を完了する</h3>
                 <p className="text-xs sm:text-sm text-stone-600 mt-1 leading-relaxed">
-                  クレジットカード決済であれば、12月31日の深夜でも即時年内寄付扱いとなります。寄付完了後、原則として翌々日に楽天トラベルの「マイクーポン」に自動反映されます。
+                  クレジットカード決済であれば、決済完了時点でその年の寄付扱いとなります。寄付完了後、原則として翌々日に楽天トラベルの「マイクーポン」に自動反映されます。
                 </p>
               </div>
             </div>
@@ -340,7 +340,7 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
               </h3>
               <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-200">
                 <span className="font-bold text-teal-800">A. </span>
-                寄付した翌年の1月10日自治体必着です。12月31日の大晦日に寄付した場合、郵送申請だと書類の返送が間に合わないリスクがあるため、マイナンバーカードを使ったオンラインワンストップ申請（「自治体マイページ」や「IAM」アプリ等）に対応している自治体を選ぶと即日完了できて安心です。
+                寄付した翌年の1月10日自治体必着です。年末に寄付した場合、郵送申請だと書類の返送が間に合わないリスクがあるため、マイナンバーカードを使ったオンラインワンストップ申請（「自治体マイページ」や「IAM」アプリ等）に対応している自治体を選ぶと即日完了できて安心です。
               </p>
             </div>
           </div>
@@ -352,7 +352,7 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
             今年の残り枠を無駄にしない！楽天ふるさと納税で宿を探す
           </h2>
           <p className="text-xs sm:text-sm text-amber-50 max-w-xl mx-auto leading-relaxed">
-            有効期限は利用開始日からたっぷり3年間。12月31日の寄付締切直前でも間に合います。全国の人気温泉地・リゾートホテルの宿泊クーポンを今すぐチェックしましょう。
+            有効期限は利用開始日からたっぷり3年間。2027年分は旅行時期から逆算して自治体を選べます。全国の人気温泉地・リゾートホテルの宿泊クーポンをチェックしましょう。
           </p>
           <div className="pt-2">
             <a
@@ -397,12 +397,12 @@ export default function FurusatoTaxRemainingAllowanceGuidePage() {
             <div className="p-4 rounded-xl bg-amber-50/50 border border-amber-200">
               <h3 className="font-bold text-amber-950 mb-2">【年末駆け込み時】端数枠35,000円のスマート消化術</h3>
               <p className="text-sm text-stone-700 leading-relaxed">
-                12月31日直前に端数が出た場合、有効期限3年間の楽天トラベルクーポン（10,000円×2口＝6,000円クーポン＋15,000円×1口＝4,500円クーポン）に全額寄付しておけば、翌年〜翌々年の旅行計画が決まるまでじっくり保有できます。
+                2027年分の上限目安に端数が出た場合、有効期限3年間の楽天トラベルクーポン（10,000円×2口＝6,000円クーポン＋15,000円×1口＝4,500円クーポン）に全額寄付しておけば、翌年〜翌々年の旅行計画が決まるまでじっくり保有できます。
               </p>
             </div>
           </div>
           <p className="text-stone-700 leading-relaxed">
-            寄付の完了は12月31日23:59までの決済完了が条件となります。クレジットカードの承認遅延やメンテナンスを考慮し、12月31日の22:00頃までには寄付手続きを完了させておくのが鉄則です。
+            2027年分として扱われるには2027年12月31日23:59までの決済完了が条件です。年末に慌てないよう、旅行時期が決まった時点で早めに手続きするのが安心です。
           </p>
         </section>
 

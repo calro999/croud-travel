@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】箱根温泉・客室露天風呂付き宿で雪見風呂！箱根町ふるさと納税宿泊クーポン',
+  title: '箱根温泉・客室露天風呂付き宿で雪見風呂！箱根町ふるさと納税宿泊クーポン',
   description: '誰にも邪魔されない至福の時間！箱根の客室露天風呂付き温泉宿特集。神奈川県箱根町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用可能。実質自己負担2,000円で予約する贅沢な大人の箱根旅。',
   keywords: ["2026年最新", "天成園", "おかだ", "南風荘", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-hakone-onsen-open-air-bath-stay/",
   },
   openGraph: {
-    title: '【12/31締切】箱根温泉・客室露天風呂付き宿で雪見風呂！箱根町ふるさと納税宿泊クーポン',
+    title: '箱根温泉・客室露天風呂付き宿で雪見風呂！箱根町ふるさと納税宿泊クーポン',
     description: '誰にも邪魔されない至福の時間！箱根の客室露天風呂付き温泉宿特集。神奈川県箱根町のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用可能。実質自己負担2,000円で予約する贅沢な大人の箱根旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-hakone-onsen-open-air-bath-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoHakoneOnsenOpenAirBathStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           全国屈指の超人気温泉地！箱根湯本温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】箱根温泉・客室露天風呂付き宿で雪見風呂！箱根町ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">箱根温泉・客室露天風呂付き宿で雪見風呂！箱根町ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

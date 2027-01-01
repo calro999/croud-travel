@@ -9,7 +9,7 @@ const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4ab
 
 export const metadata: Metadata = {
   title: "楽天ふるさと納税の上限額はいくら？年収別シミュレーションで計算",
-  description: "楽天ふるさと納税で寄付しすぎて損しないか不安な人へ。年収と家族構成から控除上限額を計算し、年収が下がった年の決め直し方と住民税通知書からの逆算、12月31日の決済期限まで確認できます。",
+  description: "2027年分のふるさと納税で寄付しすぎて損しないか不安な人へ。年収と家族構成から控除上限額の目安を計算し、年収が下がった年の決め直し方と、2026年分寄付者のワンストップ申請書2027年1月10日必着まで確認できます。",
   keywords: [
     "ふるさと納税 シミュレーター",
     "ふるさと納税 控除上限額 早見表",
@@ -55,7 +55,7 @@ export default function SimulatorPage() {
           </a>
         </h3>
         <p className="text-xs text-stone-700 leading-relaxed">
-          独身または共働きの場合、<strong>年収400万円で上限約42,000円</strong>（返礼品クーポン約12,000円分）、<strong>年収600万円で上限約77,000円</strong>（クーポン約23,000円分）、<strong>年収800万円で上限約129,000円</strong>（クーポン約38,000円分）が実質負担2,000円で利用できる上限目安です。12月31日の締切までに寄付を完了することで、翌々日から使える3年間有効の宿泊クーポンが手に入ります。
+          独身または共働きの場合、<strong>年収400万円で上限約42,000円</strong>（返礼品クーポン約12,000円分）、<strong>年収600万円で上限約77,000円</strong>（クーポン約23,000円分）、<strong>年収800万円で上限約129,000円</strong>（クーポン約38,000円分）が実質負担2,000円で利用できる上限目安です。2027年分として寄付を完了すれば、原則として翌々日から使える有効期限最長3年の宿泊クーポンが手に入ります（条件は自治体ごとに申込前再確認）。
         </p>
       </div>
 
@@ -491,7 +491,7 @@ export default function SimulatorPage() {
                   name: "2026年分のふるさと納税はいつまでに寄付すれば間に合いますか？",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "2026年12月31日23時59分までに決済（入金）が完了している分が2026年分の控除対象です。銀行振込やコンビニ払いは着金が年明けになる恐れがあるため、年末直前はクレジットカード等の即時決済が確実です。"
+                    text: "2026年分は2026年12月31日23時59分までに決済が完了した分が対象で、すでに締め切られました。寄付済みの人はワンストップ申請書が2027年1月10日必着です。2027年分は2027年12月31日までの決済完了が条件です。"
                   }
                 },
                 {
@@ -507,7 +507,7 @@ export default function SimulatorPage() {
                   name: "楽天トラベルのふるさと納税クーポンはいつ届きますか？",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。"
+                    text: "寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、2027年分として早めに寄付して春休みやGWの旅行に利用できます。"
                   }
                 },
                 {
@@ -564,7 +564,7 @@ export default function SimulatorPage() {
           </div>
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 2026年分のふるさと納税はいつまでに寄付すれば間に合いますか？</h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 2026年12月31日23時59分までに決済（入金）が完了している分が2026年分の控除対象です。銀行振込やコンビニ払いは着金が年明けになる恐れがあるため、年末直前はクレジットカード等の即時決済が確実です。</p>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 2026年分は2026年12月31日23時59分までに決済が完了した分が対象で、すでに締め切られました。寄付済みの人はワンストップ申請書が2027年1月10日必着です。2027年分は2027年12月31日までの決済完了が条件です。</p>
           </div>
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 中学生以下の子どもがいる場合、控除上限額は変わりますか？</h3>
@@ -572,7 +572,7 @@ export default function SimulatorPage() {
           </div>
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 楽天トラベルのふるさと納税クーポンはいつ届きますか？</h3>
-            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、年末に寄付して翌年の連休や旅行に利用できます。</p>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">A. 寄付手続き完了後、通常翌日〜数日以内に楽天会員アカウントに宿泊クーポンとして自動付与されます。有効期限は利用開始日（寄付日の翌々日）から3年間あるため、2027年分として早めに寄付して春休みやGWの旅行に利用できます。</p>
           </div>
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">Q. 夫婦それぞれでふるさと納税をする場合、上限額はどうなりますか？</h3>
@@ -606,7 +606,7 @@ export default function SimulatorPage() {
 
       <section className="my-8 max-w-4xl mx-auto px-4 space-y-4">
         <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs text-stone-800 space-y-1">
-          <p className="font-bold text-amber-950">【期限情報】2026年分の寄付は12月31日23:59決済完了まで／ワンストップ特例申請書は翌年1月10日必着</p>
+          <p className="font-bold text-amber-950">【期限情報】2026年分寄付者のワンストップ申請書は2027年1月10日必着／2027年分は旅行時期から逆算して計画</p>
           <p>年収帯別の目安をすぐ確認したい方は、<a href="#sim-table" className="text-teal-700 underline font-bold">年収別の上限額早見表</a>もあわせてご覧ください。</p>
         </div>
         <h2 id="sim-table" className="text-lg font-black text-emerald-950 border-b border-stone-200 pb-2">ふるさと納税 計算・シミュレーションのよくある質問</h2>
@@ -620,8 +620,8 @@ export default function SimulatorPage() {
             <p className="text-xs text-stone-600">A. 自己負担2,000円を除いた全額が控除対象になる寄付上限額の目安が算出され、そのまま楽天ふるさと納税トラベルクーポン（寄付額の最大30%分）の予算決めに直結します。</p>
           </div>
           <div className="p-4 bg-white rounded-xl border border-stone-200">
-            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 12月に駆け込みで寄付しても今年の控除に間に合いますか？</h3>
-            <p className="text-xs text-stone-600">A. 12月31日23時59分までにクレジットカード等の即時決済が完了すれば当年分の控除対象となります。銀行振込は着金が年明けになる恐れがあるため避けてください。</p>
+            <h3 className="font-bold text-sm text-stone-900 mb-1">Q. 2027年分はいつ寄付すれば旅行に間に合いますか？</h3>
+            <p className="text-xs text-stone-600">A. クーポンの利用開始日は原則として寄付日の翌々日です。旅行の数週間前までに寄付し、除外日と宿の空室をあわせて確認してください。2027年分として扱われるには2027年12月31日までの決済完了が必要です。</p>
           </div>
           <div className="p-4 bg-white rounded-xl border border-stone-200">
             <h3 className="font-bold text-sm text-stone-900 mb-1">Q. ワンストップ特例申請の期限はいつまでですか？</h3>
@@ -629,7 +629,7 @@ export default function SimulatorPage() {
           </div>
         </div>
         <p className="text-xs text-teal-800 font-bold">
-          関連ガイド：<a href="/posts/furusato-kakekomi-2026-guide/" className="underline">年末駆け込みふるさと納税2026ガイド</a> ／ <a href="/furusato/" className="underline">ふるさと納税トラベルクーポン特集ハブ</a>
+          関連ガイド：<a href="/posts/furusato-kakekomi-2026-guide/" className="underline">2027年分の計画と申請書の期限ガイド</a> ／ <a href="/furusato/" className="underline">ふるさと納税トラベルクーポン特集ハブ</a>
         </p>
       </section>
 
@@ -657,14 +657,14 @@ export default function SimulatorPage() {
         <h3 className="text-lg font-bold text-stone-900">住民税の通知書の所得割額から逆算する方法</h3>
         <p className="text-sm text-stone-700 leading-relaxed">年収の表より自分に近い目安を出したい場合は、住民税の決定通知書にある所得割額（市町村民税と道府県民税の所得割を足した額）を使います。自己負担2,000円で収まる上限の目安は「所得割額×20％÷（90％−所得税の税率×1.021）＋2,000円」です。たとえば所得割額が20万円、所得税の税率が10％なら、40,000円÷0.7979＋2,000円で約52,131円になります。</p>
         <p className="text-sm text-stone-700 leading-relaxed">ただし、この通知書は前年の所得をもとに作られています。今年の収入が去年より下がっている人がこの計算結果いっぱいまで寄付すると、上限を超えるおそれがあります。収入が下がった年は、計算結果の8割から9割程度、上の例なら約42,000円から47,000円あたりで止めるほうが安全です。逆に今年の収入が増えている場合は、通知書からの計算は控えめな目安になります。</p>
-        <h3 className="text-lg font-bold text-stone-900">12月31日までに寄付する前の最終確認</h3>
+        <h3 className="text-lg font-bold text-stone-900">2027年分を寄付する前の最終確認</h3>
         <ul className="list-disc pl-5 space-y-1.5 text-sm text-stone-700 leading-relaxed">
-          <li>今年分として控除されるのは、12月31日23時59分までに決済が完了した寄付です。申込だけ済んで入金が年明けになると、今年分にはなりません。年末直前は即時決済できる方法を選びます。</li>
+          <li>2027年分として控除されるのは、2027年12月31日23時59分までに決済が完了した寄付です。2026年分に寄付した人は、ワンストップ申請書の2027年1月10日必着を先に確認してください。</li>
           <li>ワンストップ特例を使う場合は、寄付先が5自治体以内であることと、申請書が翌年1月10日必着であることを確認します。6自治体以上に寄付した場合は確定申告が必要です。</li>
           <li>寄付の名義は、控除を受けたい本人にそろえます。配偶者の名義や家族名義で寄付しても、本人の税金からは引かれません。</li>
           <li>すでに今年寄付した分がある場合は、その合計を上限から引いた残り枠で追加の寄付額を決めます。上のシミュレーターの寄付済み額の入力欄で残り枠を確認できます。</li>
         </ul>
-        <p className="text-sm text-stone-700 leading-relaxed">年末の手続き全体の流れは、<a href="/posts/furusato-kakekomi-2026-guide/" className="text-teal-700 underline font-bold">年末駆け込みふるさと納税2026ガイド</a>でも確認できます。金額の最終判断に迷う場合は、お住まいの市区町村の税務窓口や税理士への確認が確実です。</p>
+        <p className="text-sm text-stone-700 leading-relaxed">2027年分の計画と申請手続き全体の流れは、<a href="/posts/furusato-kakekomi-2026-guide/" className="text-teal-700 underline font-bold">2027年分の計画と申請書の期限ガイド</a>でも確認できます。金額の最終判断に迷う場合は、お住まいの市区町村の税務窓口や税理士への確認が確実です。</p>
       </section>
 
       <section className="my-8 max-w-5xl mx-auto px-4 sm:px-6 space-y-4">

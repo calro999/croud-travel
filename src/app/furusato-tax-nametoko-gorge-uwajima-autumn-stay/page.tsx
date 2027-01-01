@@ -361,7 +361,7 @@ export default function Page() {
           <div className="bg-amber-950/60 p-4 rounded-xl border border-amber-500/30 text-xs sm:text-sm text-amber-100 flex items-start gap-2">
             <span>ℹ️</span>
             <span>
-              <strong>年末駆け込み＆先々の旅行予約に対応：</strong>2026年分の寄附控除枠は12月31日まで。返礼品の宿泊クーポンは有効期限が最長3年間と長く、予約済みの宿泊に「あとから割引適用」することも可能です。
+              <strong>2027年分の旅行計画と先々の予約に対応：</strong>2026年分の寄付は2026年12月31日で締め切られ、寄付済みの人はワンストップ申請書が2027年1月10日必着です。返礼品の宿泊クーポンは有効期限が最長3年間と長く、予約済みの宿泊に「あとから割引適用」することも可能です（条件は自治体ごとに申込前再確認）。
             </span>
           </div>
         </section>

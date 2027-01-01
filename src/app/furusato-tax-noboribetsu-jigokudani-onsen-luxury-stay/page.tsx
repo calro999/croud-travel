@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】登別温泉・冬の地獄谷と9つの名湯雪見露天！登別市ふるさと納税宿泊クーポン',
+  title: '登別温泉・冬の地獄谷と9つの名湯雪見露天！登別市ふるさと納税宿泊クーポン',
   description: '北海道屈指の温泉郷・登別温泉！湯煙立ち込める地獄谷の雪景色と、硫黄泉・食塩泉など多彩な名湯を巡る大浴場。北海道登別市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["湯量毎分3000L", "2026年最新", "第一滝本館", "まほろば", "グランドホテル", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-noboribetsu-jigokudani-onsen-luxury-stay/",
   },
   openGraph: {
-    title: '【12/31締切】登別温泉・冬の地獄谷と9つの名湯雪見露天！登別市ふるさと納税宿泊クーポン',
+    title: '登別温泉・冬の地獄谷と9つの名湯雪見露天！登別市ふるさと納税宿泊クーポン',
     description: '北海道屈指の温泉郷・登別温泉！湯煙立ち込める地獄谷の雪景色と、硫黄泉・食塩泉など多彩な名湯を巡る大浴場。北海道登別市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-noboribetsu-jigokudani-onsen-luxury-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoNoboribetsuJigokudaniStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           温泉のデパート！北海道登別温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】登別温泉・冬の地獄谷と9つの名湯雪見露天！登別市ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">登別温泉・冬の地獄谷と9つの名湯雪見露天！登別市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】城崎温泉・七大外湯めぐりと本場冬のカニ会席！豊岡市ふるさと納税宿泊クーポン',
+  title: '城崎温泉・七大外湯めぐりと本場冬のカニ会席！豊岡市ふるさと納税宿泊クーポン',
   description: '浴衣と下駄でカラコロ巡る城崎温泉の七大外湯！雪化粧の柳並木、名物カニすき会席と但馬牛。兵庫県豊岡市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の城崎温泉旅。',
   keywords: ["最高峰但馬牛", "2026年最新", "招月庭", "小宿縁", "つちや旅館", "温泉宿", "宿泊予約"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-kinosaki-onsen-sotoyu-meguri-ryokan-stay/",
   },
   openGraph: {
-    title: '【12/31締切】城崎温泉・七大外湯めぐりと本場冬のカニ会席！豊岡市ふるさと納税宿泊クーポン',
+    title: '城崎温泉・七大外湯めぐりと本場冬のカニ会席！豊岡市ふるさと納税宿泊クーポン',
     description: '浴衣と下駄でカラコロ巡る城崎温泉の七大外湯！雪化粧の柳並木、名物カニすき会席と但馬牛。兵庫県豊岡市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質自己負担2,000円で予約する冬の城崎温泉旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-kinosaki-onsen-sotoyu-meguri-ryokan-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoKinosakiSotoyuMeguriStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           全国屈指の温泉街情緒！城崎温泉 外湯めぐり特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】城崎温泉・七大外湯めぐりと本場冬のカニ会席！豊岡市ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">城崎温泉・七大外湯めぐりと本場冬のカニ会席！豊岡市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

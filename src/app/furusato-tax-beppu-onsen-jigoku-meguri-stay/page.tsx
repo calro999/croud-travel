@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】別府温泉・地獄めぐりと絶景温泉リゾートホテル！別府市ふるさと納税宿泊クーポン',
+  title: '別府温泉・地獄めぐりと絶景温泉リゾートホテル！別府市ふるさと納税宿泊クーポン',
   description: '湯けむり立ち込める世界屈指の温泉都市・別府！コバルトブルーの海地獄や血の池地獄観光と名湯リゾートホテル。大分県別府市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
   keywords: ["源泉数", "湧出量日本一！別府八湯", "2026年最新", "杉乃井", "山水館", "亀の井", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-beppu-onsen-jigoku-meguri-stay/",
   },
   openGraph: {
-    title: '【12/31締切】別府温泉・地獄めぐりと絶景温泉リゾートホテル！別府市ふるさと納税宿泊クーポン',
+    title: '別府温泉・地獄めぐりと絶景温泉リゾートホテル！別府市ふるさと納税宿泊クーポン',
     description: '湯けむり立ち込める世界屈指の温泉都市・別府！コバルトブルーの海地獄や血の池地獄観光と名湯リゾートホテル。大分県別府市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・実質2,000円負担で予約する冬旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-beppu-onsen-jigoku-meguri-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoBeppuOnsenJigokuStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           日本一の湧出量を誇る温泉王国！大分県別府温泉特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】別府温泉・地獄めぐりと絶景温泉リゾートホテル！別府市ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">別府温泉・地獄めぐりと絶景温泉リゾートホテル！別府市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

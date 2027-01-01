@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】雲仙温泉・冬の地獄湯煙と白濁硫黄泉！雲仙市ふるさと納税宿泊クーポン',
+  title: '雲仙温泉・冬の地獄湯煙と白濁硫黄泉！雲仙市ふるさと納税宿泊クーポン',
   description: '日本初の国立公園・雲仙温泉！もうもうと立ちのぼる雲仙地獄の湯煙と濃厚な白濁硫黄泉。長崎県雲仙市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約する冬の雲仙温泉旅。',
   keywords: ["雲仙仁田峠の紅葉ロープウェイ", "2026年末・冬休み対応", "長崎", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-unzen-autumn-leaves-stay/"
   },
   openGraph: {
-    title: '【12/31締切】雲仙温泉・冬の地獄湯煙と白濁硫黄泉！雲仙市ふるさと納税宿泊クーポン',
+    title: '雲仙温泉・冬の地獄湯煙と白濁硫黄泉！雲仙市ふるさと納税宿泊クーポン',
     description: '日本初の国立公園・雲仙温泉！もうもうと立ちのぼる雲仙地獄の湯煙と濃厚な白濁硫黄泉。長崎県雲仙市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約する冬の雲仙温泉旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-unzen-autumn-leaves-stay/',
     siteName: '旅宿クラウド',
@@ -67,7 +67,7 @@ export default function FeatureArticlePage() {
             <span className="inline-block bg-amber-500/20 text-amber-300 text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-full border border-amber-400/30">
               長崎・雲仙温泉＆仁田峠紅葉特集
             </span>
-            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】雲仙温泉・冬の地獄湯煙と白濁硫黄泉！雲仙市ふるさと納税宿泊クーポン</h1>
+            <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">雲仙温泉・冬の地獄湯煙と白濁硫黄泉！雲仙市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

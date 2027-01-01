@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】岡山・倉敷美観地区＆津山城・冬情景',
+  title: '岡山・倉敷美観地区＆津山城・冬情景',
   description: '10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が冬の温泉情緒に映える美観地区、日本三名城の石垣冬の温泉情緒、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。',
   keywords: ["岡山", "倉敷美観地区", "津山城！白壁の秋情景と美作三湯", "千屋牛", "瀬戸内鰆", "旅宿クラウドふるさと納税", "温泉宿"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-okayama-kurashiki-tsuyama-autumn-stay/",
   },
   openGraph: {
-    title: '【12/31締切】岡山・倉敷美観地区＆津山城・冬情景',
+    title: '岡山・倉敷美観地区＆津山城・冬情景',
     description: '10月・11月の岡山・倉敷美観地区＆津山城跡を特集。柳並木と白壁屋敷が冬の温泉情緒に映える美観地区、日本三名城の石垣冬の温泉情緒、日本最古の蔓牛「千屋牛」や瀬戸内の戻り鰆を堪能する厳選ホテルとふるさと納税宿泊クーポン情報。',
     url: 'https://croud-travel.pages.dev/furusato-tax-okayama-kurashiki-tsuyama-autumn-stay/',
     siteName: '旅宿クラウド (croud-travel.pages.dev)',
@@ -71,7 +71,7 @@ export default function Page() {
           <div className="inline-block bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             年末駆け込み＆冬休み特集 絶景＆味覚特集
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】岡山・倉敷美観地区＆津山城・冬情景！白壁の冬情景と美作三湯・千屋牛＆瀬戸内寒鰆｜ふるさと納税で泊まれる名宿ガイド</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">岡山・倉敷美観地区＆津山城・冬情景！白壁の冬情景と美作三湯・千屋牛＆瀬戸内寒鰆｜ふるさと納税で泊まれる名宿ガイド</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
@@ -111,7 +111,7 @@ export default function Page() {
             <h3 className="font-bold text-amber-900 text-sm mb-1">【旅行のポイント】ふるさと納税トラベルクーポンの特徴</h3>
             <ul className="list-disc list-inside text-xs md:text-sm text-amber-800 space-y-1">
               <li>寄付金額に応じた宿泊補助（最大30%相当のクーポン付与）</li>
-              <li>有効期限は最長3年間！12月31日までの寄附で冬休み・年末年始・春休みの旅行にも使える</li>
+              <li>有効期限は最長3年間！2027年分の寄付で春休み・GW・夏休みの旅行にも使えるか自治体ごとに確認</li>
               <li>予約時に即時利用可能で、現地での支払い負担を大幅に軽減</li>
             </ul>
           </div>

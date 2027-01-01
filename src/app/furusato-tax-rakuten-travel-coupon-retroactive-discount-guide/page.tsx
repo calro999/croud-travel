@@ -59,7 +59,7 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
           <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
             <span>✨</span><span>12月最新！年末駆け込み＆冬の4大特設特集</span>
           </span>
-          <span className="text-[10px] text-emerald-200/80">12月31日締切・有効期限3年</span>
+          <span className="text-[10px] text-emerald-200/80">2027年分を計画・有効期限は自治体ごとに確認</span>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
           <a href="/features/furusato-tax-december-yearend-rush-luxury-stay" className="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition flex items-center gap-2">
@@ -280,11 +280,11 @@ export default function FurusatoTaxRetroactiveDiscountGuidePage() {
             <div className="p-5 rounded-2xl bg-white border border-stone-200 shadow-xs space-y-2">
               <h3 className="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
                 <span className="px-2 py-0.5 bg-teal-700 text-white text-xs font-black rounded-md">Q</span>
-                大晦日12月31日に寄付した場合、三が日（1月1日〜3日）の宿泊にあとから適用できますか？
+                寄付してすぐの宿泊にクーポンをあとから適用できますか？
               </h3>
               <p className="text-xs sm:text-sm text-stone-700 leading-relaxed pl-6 border-l-2 border-teal-300">
                 <span className="font-bold text-teal-800">A. </span>
-                間に合わない可能性が高いです。12月31日寄付の場合、利用開始日は翌々日（1月2日頃）となり、チェックイン前日23:59までの期限に引っかかります。年明けすぐの旅行ではなく、1月中旬以降や春以降の旅行への適用をおすすめします。
+                間に合わない可能性が高いです。利用開始日は原則として寄付日の翌々日で、チェックイン前日23:59までの適用期限に引っかかる場合があります。旅行の数週間前までに寄付を済ませるのが安心です。
               </p>
             </div>
           </div>

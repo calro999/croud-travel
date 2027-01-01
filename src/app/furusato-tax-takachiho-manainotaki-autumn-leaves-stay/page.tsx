@@ -112,7 +112,7 @@ export default function FeatureArticlePage() {
       <header className="bg-gradient-to-br from-orange-950 via-teal-950 to-stone-900 text-white py-14 md:py-20 px-4 mb-10 shadow-lg">
         <div className="max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold mb-5 text-amber-200">
-            <span>🍁 12/31締切 年末駆け込み＆冬休み対応</span>
+            <span>❄️ 2027年分の計画＆冬の温泉旅</span>
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>

@@ -7,8 +7,8 @@ const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://croud-travel.pages.
 const AFFILIATE_FURUSATO_URL = "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fspecial%2Ffurusato%2F";
 
 export const metadata: Metadata = {
-  title: "【ふるさと納税12月駆け込み完全ガイド】31日23:59締切・失敗しない宿泊クーポン攻略",
-  description: "12月31日23:59のふるさと納税駆け込み完全マニュアル！支払方法別の締切時間、31日夜のアクセス集中失敗パターン、ワンストップ申請（翌年1月10日必着）の注意点、期限3年の楽天トラベル宿泊クーポンによる賢い残り枠消化法を徹底解説。",
+  title: "2027年分のふるさと納税、旅行クーポンは早めに決める？申請書の期限も",
+  description: "2027年分のふるさと納税で宿泊クーポンを選ぶ前に、決済方法で寄付日が変わる点と、2026年分寄付者のワンストップ申請書2027年1月10日必着を確認したい人へ。寄付額・在庫は申込前に自治体ページで再確認してください。",
   keywords: [
     "ふるさと納税 12月 駆け込み",
     "ふるさと納税 締切 12月31日",
@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${baseUrl}/furusato-tax-december-yearend-rush-guide/` },
   openGraph: {
-    title: "【ふるさと納税12月駆け込み完全ガイド】31日23:59締切・失敗しない宿泊クーポン攻略",
-    description: "12月31日23:59締切！支払方法別の決済期限、大晦日の失敗パターン、翌年1月10日必着のワンストップ特例申請まで、年末のふるさと納税を安全に完結させる完全ガイド。",
+    title: "2027年分のふるさと納税、旅行クーポンは早めに決める？申請書の期限も",
+    description: "2027年分のふるさと納税で宿泊クーポンを選ぶ前に、決済方法で寄付日が変わる点と、2026年分寄付者のワンストップ申請書2027年1月10日必着を確認したい人へ。寄付額・在庫は申込前に自治体ページで再確認してください。",
     url: `${baseUrl}/furusato-tax-december-yearend-rush-guide/`,
     siteName: "旅宿クラウド",
     type: "article",
@@ -34,7 +34,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "ホーム", item: `${baseUrl}/` },
       { "@type": "ListItem", position: 2, name: "ふるさと納税宿泊クーポン完全攻略", item: `${baseUrl}/furusato/` },
-      { "@type": "ListItem", position: 3, name: "12月駆け込み完全ガイド", item: `${baseUrl}/furusato-tax-december-yearend-rush-guide/` }
+      { "@type": "ListItem", position: 3, name: "2027年分の計画ガイド", item: `${baseUrl}/furusato-tax-december-yearend-rush-guide/` }
     ]
   };
 
@@ -48,24 +48,25 @@ export default function FurusatoDecemberYearendRushGuidePage() {
         <span>›</span>
         <Link href="/furusato/" className="hover:text-amber-700 transition underline underline-offset-2">ふるさと納税宿泊クーポン完全攻略</Link>
         <span>›</span>
-        <span className="text-slate-900 font-bold">12月駆け込み完全ガイド</span>
+        <span className="text-slate-900 font-bold">2027年分の計画ガイド</span>
       </nav>
 
       {/* ヘッダー */}
       <header className="space-y-4 border-b border-slate-200 pb-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-100 text-red-900 text-xs font-black">
           <span>🚨</span>
-          <span>12月31日 23:59 決済完了期限・年末最終防衛ライン</span>
+          <span>2026年分寄付者の申請書は2027年1月10日必着</span>
         </div>
         <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-          【ふるさと納税12月駆け込み完全ガイド】31日23:59締切・失敗しない宿泊クーポン攻略
+          2027年分のふるさと納税、旅行クーポンは早めに決める？申請書の期限も
         </h1>
-        <div className="my-2 flex items-center justify-center gap-2">
+        <p className="text-sm md:text-base leading-relaxed max-w-3xl">2027年分のふるさと納税で宿泊クーポンを選ぶ前に、決済方法で寄付日が変わる点と、2026年分寄付者のワンストップ申請書2027年1月10日必着を確認したい人へ。寄付額・在庫は申込前に自治体ページで再確認してください。</p>
+<div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年11月30日</span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2027年1月1日</span>
         </div>
         <p className="text-sm md:text-base text-slate-600 leading-relaxed">
           12月のふるさと納税は年間の3〜5倍の寄付が集中する最大のピークです。支払方法別の決済締切、大晦日23時台のアクセス集中トラブル、翌年1月10日必着のワンストップ特例申請、そして「枠が余ったけれど何を選べばいいか分からない」を解決する楽天トラベル宿泊クーポンの活用法まで、失敗を防ぐ全ノウハウを凝縮しました。
@@ -73,7 +74,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
       </header>
 
       <div className="max-w-5xl mx-auto px-2">
-        <ShareButtons title={"【ふるさと納税12月駆け込み完全ガイド】31日23:59締切・失敗しない宿泊クーポン攻略"} url={`${baseUrl}/furusato-tax-december-yearend-rush-guide/`} />
+        <ShareButtons title={"2027年分のふるさと納税、旅行クーポンは早めに決める？申請書の期限も"} url={`${baseUrl}/furusato-tax-december-yearend-rush-guide/`} />
       </div>
 
       {/* ⚠️ 制度改正の告知 */}
@@ -94,7 +95,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
             PAYMENT DEADLINE TABLE
           </span>
           <h2 className="text-xl md:text-2xl font-black text-slate-900">
-            【支払方法別】12月駆け込み寄付の決済締切時間 一覧比較表
+            支払方法別に見る寄付日の決まり方 一覧比較表
           </h2>
           <p className="text-xs text-slate-500">
             「申込完了」ではなく「自治体側の決済・入金完了」が当年控除の判定基準となります。
@@ -108,7 +109,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
                 <th className="border border-slate-200 p-3">決済手段</th>
                 <th className="border border-slate-200 p-3">当年控除の締切日時</th>
                 <th className="border border-slate-200 p-3">安全圏の目安</th>
-                <th className="border border-slate-200 p-3">大晦日駆け込みの可否</th>
+                <th className="border border-slate-200 p-3">年末に寄付するときの注意</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
@@ -186,13 +187,13 @@ export default function FurusatoDecemberYearendRushGuidePage() {
             ANNUAL SCHEDULE
           </span>
           <h2 className="text-xl md:text-2xl font-black text-slate-900">
-            ふるさと納税 駆け込み後の年間手続きスケジュール
+            ふるさと納税 寄付後の年間手続きスケジュール
           </h2>
         </div>
 
         <div className="relative border-l-2 border-teal-800 pl-6 ml-3 space-y-6 text-xs md:text-sm">
           <div className="space-y-1">
-            <div className="font-black text-teal-900 text-sm md:text-base">12月31日 23:59【寄付申込・決済完了締切】</div>
+            <div className="font-black text-teal-900 text-sm md:text-base">2027年12月31日 23:59までに決済完了（2027年分）</div>
             <p className="text-slate-600">クレジットカード・即時決済で今年の控除枠を使い切る最終期限。</p>
           </div>
           <div className="space-y-1">
@@ -271,7 +272,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
       {/* CTAセクション */}
       <section className="bg-gradient-to-br from-amber-500 via-amber-600 to-amber-700 rounded-3xl p-8 text-white shadow-xl text-center space-y-4">
         <span className="inline-block text-xs font-black uppercase tracking-widest bg-black/20 px-3.5 py-1 rounded-full">
-          12月31日 23:59 締切！
+          2027年分は早めに計画を
         </span>
         <h3 className="text-xl md:text-2xl font-black">
           今すぐ楽天ふるさと納税で宿泊クーポンを確保する
@@ -297,13 +298,13 @@ export default function FurusatoDecemberYearendRushGuidePage() {
       <section className="mt-16 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-10 text-slate-800">
         <div>
           <span className="px-3 py-1 bg-red-100 text-red-800 font-bold text-xs rounded-full">
-            12月31日直前・失敗ゼロのための完全実務ガイド
+            2027年分の計画で外しやすい点の実務ガイド
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3 font-journal-serif">
             スマホで完結するオンラインワンストップ申請手順と残り枠の最適配分ガイド
           </h2>
           <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-            年末のふるさと納税駆け込みで最も多くの人が直面するトラブルが、「翌年1月10日のワンストップ特例申請書必着」の壁です。
+            2026年分に寄付した人が直面するのが、「2027年1月10日のワンストップ特例申請書必着」の壁です。
             大晦日の深夜に寄付した場合、自治体から紙の申請書が届くのを待っていては確実に期限（1月10日）に間に合いません。
             ここでは、マイナンバーカードを使って郵便局へ行かずにスマホアプリで数分で完結できる「オンラインワンストップ申請」の具体的手順と、残り枠（あと1万・3万・5万・10万円）に応じた後悔しない返礼品・旅行クーポンの選び方を徹底整理しました。
           </p>
@@ -425,7 +426,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
         {/* 実践アドバイス: 駆け込みで後悔しないための自治体選びと返礼品タイプ別比較 */}
         <div className="space-y-4">
           <h3 className="text-xl font-bold text-slate-900 border-l-4 border-red-600 pl-3">
-            3. 年末駆け込みで失敗しない自治体選びの3大基準と旅行クーポンの優位性
+            3. 年末2027年分で外しにくい自治体選びの3大基準と旅行クーポンの優位性
           </h3>
           <p className="text-sm text-slate-700 leading-relaxed">
             大晦日の限られた時間の中で寄付先を選ぶ際、焦って適当な返礼品を選んでしまうと「年明けに届いたものの保管場所がない」「不在時に届いて受け取れなかった」といったトラブルが発生しがちです。
@@ -456,11 +457,11 @@ export default function FurusatoDecemberYearendRushGuidePage() {
         {/* よくある年末駆け込みの疑問と回答 */}
         <div className="space-y-4">
           <h3 className="text-xl font-bold text-slate-900 border-l-4 border-red-600 pl-3">
-            4. 駆け込み寄付に関するよくある疑問（Q&A）
+            4. 2027年分の計画に関するよくある疑問（Q&A）
           </h3>
           <div className="space-y-3 text-xs sm:text-sm">
             <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
-              <strong className="text-slate-900 block font-bold">Q. 12月31日に寄付した場合、受領証明書はいつ届きますか？確定申告に間に合いますか？</strong>
+              <strong className="text-slate-900 block font-bold">Q. 2026年分に寄付した場合、受領証明書はいつ届きますか？確定申告に間に合いますか？</strong>
               <p className="text-slate-600 leading-relaxed">
                 A. 年末の寄付に対する「寄附金受領証明書」は、多くの自治体で1月中旬から下旬にかけて郵送されます。確定申告の受付期間は2月16日〜3月15日ですので、確定申告には十分間に合います。また、楽天ふるさと納税のマイページから「寄附金控除に関する証明書（xmlファイル）」を電子交付ダウンロードすれば、紙の証明書を待たずにe-Taxで即時申告も可能です。
               </p>
@@ -502,7 +503,7 @@ export default function FurusatoDecemberYearendRushGuidePage() {
       <FloatingMobileCTA
         affiliateUrl={AFFILIATE_FURUSATO_URL}
         hotelName="ふるさと納税 宿泊クーポン"
-        price="12月31日締切・実質2,000円負担"
+        price="2027年分を計画・実質2,000円負担"
       />
     </article>
   );

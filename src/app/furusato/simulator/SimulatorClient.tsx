@@ -56,7 +56,7 @@ const RECOMMEND_POSTS = [
   { minRem: 50000, slug: "furusato-tax-hakone-gora-onsen-art-luxury-stay", title: "箱根強羅温泉 名門旅館＆客室露天風呂特集", label: "人気温泉宿" },
   { minRem: 30000, slug: "furusato-tax-kusatsu-onsen-yubatake-heritage-stay", title: "草津温泉 湯畑周辺老舗名旅館特集", label: "名湯・湯巡り" },
   { minRem: 20000, slug: "furusato-tax-beppu-kannawa-onsen-jigokumushi-stay", title: "別府鉄輪温泉 源泉かけ流し湯治宿特集", label: "手頃な寄付枠" },
-  { minRem: 10000, slug: "posts/furusato-tax-yearend-rush-rakuten-travel-coupon-guide", title: "年末駆け込み対応！あとから適用OK温泉宿20選", label: "1万円〜使い切り" }
+  { minRem: 10000, slug: "posts/furusato-tax-yearend-rush-rakuten-travel-coupon-guide", title: "2027年分で選ぶ！あとから適用OK温泉宿20選", label: "1万円〜使い切り" }
 ];
 
 export default function SimulatorClient() {
@@ -144,12 +144,13 @@ export default function SimulatorClient() {
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-black font-journal-serif text-emerald-950 leading-tight">
           ふるさと納税 控除上限シミュレーター＆残り枠ぴったり使い切り提案
         </h1>
-        <div className="my-2 flex items-center justify-center gap-2">
+        <p className="text-sm md:text-base leading-relaxed max-w-3xl">2027年分のふるさと納税で寄付しすぎて損しないか不安な人へ。年収と家族構成から控除上限額の目安を計算し、年収が下がった年の決め直し方と、2026年分寄付者のワンストップ申請書2027年1月10日必着まで確認できます。</p>
+<div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>
             <span>※本記事にはプロモーション（広告）が含まれています。</span>
           </span>
-          <span className="text-xs text-stone-400 ml-2">最終更新日: 2026年12月19日</span>
+          <span className="text-xs text-stone-400 ml-2">最終更新日: 2027年1月1日</span>
         </div>
         <p className="text-xs md:text-sm text-emerald-950/75 leading-relaxed max-w-3xl">
           年間の控除枠をオーバーしてしまうと実質負担が増え、余らせてしまうと本来受けられるはずの宿泊割引を逃してしまいます。年収と家族構成を入力し、今年使える「残り枠」をぴったり使い切る楽天トラベル宿泊クーポンの組み合わせを確認しましょう。
@@ -395,13 +396,13 @@ export default function SimulatorClient() {
                 👉 楽天ふるさと納税で対象宿を探す ↗
               </a>
               <div className="p-3 bg-emerald-50/80 border border-emerald-200 rounded-xl space-y-1.5">
-                <p className="text-[11px] font-bold text-emerald-950">🏨 この金額で泊まれる宿を探す・駆け込み手続きガイド</p>
+                <p className="text-[11px] font-bold text-emerald-950">🏨 この金額で泊まれる宿を探す・2027年分の計画ガイド</p>
                 <div className="flex flex-col gap-1 text-xs">
                   <Link href="/posts/furusato-coupon-newyear-onsen-hotels-guide/" className="text-emerald-800 hover:text-emerald-950 underline underline-offset-2 font-semibold">
-                    → ふるさと納税クーポンで泊まれる年末年始の温泉宿12選を見る
+                    → ふるさと納税クーポンで泊まれる冬の温泉宿12選を見る
                   </Link>
                   <Link href="/posts/furusato-kakekomi-2026-guide/" className="text-emerald-800 hover:text-emerald-950 underline underline-offset-2 font-semibold">
-                    → 12/31締切・駆け込み寄付の完全ガイド（手続き・返礼品実例）を見る
+                    → 2027年分の計画と申請書の期限ガイド（手続き・返礼品実例）を見る
                   </Link>
                 </div>
               </div>

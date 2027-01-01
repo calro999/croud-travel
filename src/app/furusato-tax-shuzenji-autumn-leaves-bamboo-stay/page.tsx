@@ -4,14 +4,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】修善寺温泉・冬の竹林の小径と伊豆の小京都！伊豆市ふるさと納税宿泊クーポン',
+  title: '修善寺温泉・冬の竹林の小径と伊豆の小京都！伊豆市ふるさと納税宿泊クーポン',
   description: '伊豆の小京都・修善寺温泉！清流桂川沿いの竹林の小径や独鈷の湯を散策。静岡県伊豆市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用対応で風情ある老舗旅館に実質2,000円で泊まる旅。',
   keywords: ["伊豆修善寺温泉の竹林の小径紅葉", "2026年末・冬休み対応", "静岡", "温泉宿", "宿泊予約", "楽天トラベル", "国内旅行"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-shuzenji-autumn-leaves-bamboo-stay/"
   },
   openGraph: {
-    title: '【12/31締切】修善寺温泉・冬の竹林の小径と伊豆の小京都！伊豆市ふるさと納税宿泊クーポン',
+    title: '修善寺温泉・冬の竹林の小径と伊豆の小京都！伊豆市ふるさと納税宿泊クーポン',
     description: '伊豆の小京都・修善寺温泉！清流桂川沿いの竹林の小径や独鈷の湯を散策。静岡県伊豆市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用対応で風情ある老舗旅館に実質2,000円で泊まる旅。',
     url: 'https://croud-travel.pages.dev/furusato-tax-shuzenji-autumn-leaves-bamboo-stay/',
     siteName: '旅宿クラウド',
@@ -112,11 +112,11 @@ export default function FeatureArticlePage() {
       <header className="bg-gradient-to-br from-emerald-950 via-stone-900 to-amber-950 text-white py-14 md:py-20 px-4 mb-10 shadow-lg">
         <div className="max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold mb-5 text-amber-200">
-            <span>🍁 12/31締切 年末駆け込み＆冬休み対応</span>
+            <span>❄️ 2027年分の計画＆冬の温泉旅</span>
             <span>•</span>
             <span>楽天ふるさと納税トラベルクーポン対応</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】修善寺温泉・冬の竹林の小径と伊豆の小京都！伊豆市ふるさと納税宿泊クーポン</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">修善寺温泉・冬の竹林の小径と伊豆の小京都！伊豆市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

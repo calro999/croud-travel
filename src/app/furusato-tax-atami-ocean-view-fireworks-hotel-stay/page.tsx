@@ -4,14 +4,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】熱海海上花火大会・客室から観賞する冬花火の宿！熱海市ふるさと納税宿泊クーポン',
+  title: '熱海海上花火大会・客室から観賞する冬花火の宿！熱海市ふるさと納税宿泊クーポン',
   description: '夜空と相模湾を彩る大迫力の熱海海上花火大会！人混みを避けて客室やお風呂から花火を独占。静岡県熱海市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約する冬の熱海花火ステイ。',
   keywords: ["2026年最新", "後楽園", "ニューアカオ", "パールスター", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-atami-ocean-view-fireworks-hotel-stay/",
   },
   openGraph: {
-    title: '【12/31締切】熱海海上花火大会・客室から観賞する冬花火の宿！熱海市ふるさと納税宿泊クーポン',
+    title: '熱海海上花火大会・客室から観賞する冬花火の宿！熱海市ふるさと納税宿泊クーポン',
     description: '夜空と相模湾を彩る大迫力の熱海海上花火大会！人混みを避けて客室やお風呂から花火を独占。静岡県熱海市のふるさと納税で寄付額の最大30%分の宿泊クーポンを獲得。有効期限3年・あとから適用OKで予約する冬の熱海花火ステイ。',
     url: 'https://croud-travel.pages.dev/furusato-tax-atami-ocean-view-fireworks-hotel-stay/',
     siteName: '旅行とホテル・ふるさと納税の総合ポータル',
@@ -71,7 +71,7 @@ export default function FurusatoAtamiOceanViewFireworksStayPage() {
         <div className="inline-block bg-gradient-to-r from-amber-600 to-amber-800 text-white text-xs md:text-sm font-bold px-3 py-1 rounded-full mb-3 shadow-sm">
           全国屈指の超人気！熱海花火＆オーシャンビュー宿特集
         </div>
-        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】熱海海上花火大会・客室から観賞する冬花火の宿！熱海市ふるさと納税宿泊クーポン</h1>
+        <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">熱海海上花火大会・客室から観賞する冬花火の宿！熱海市ふるさと納税宿泊クーポン</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

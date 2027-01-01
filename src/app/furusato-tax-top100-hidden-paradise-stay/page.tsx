@@ -6,14 +6,14 @@ import Image from 'next/image';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '【12/31締切】秘境百選の隠れ宿と源泉秘湯オーベルジュ×ふるさと納税厳選ガイド祖谷・高千穂・秋山郷',
+  title: '秘境百選の隠れ宿と源泉秘湯オーベルジュ×ふるさと納税厳選ガイド祖谷・高千穂・秋山郷',
   description: '日常を遠く離れた山深き日本の桃源郷！平家落人伝説の徳島「祖谷渓谷」、神話のふるさと宮崎「高千穂峡」、豪雪と秘湯の長野「信州秋山郷」。ケーブルカーで下る谷底露天風呂や極上宿坊を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
   keywords: ["2026年最新", "祖谷", "高千穂", "秋山郷", "温泉宿", "宿泊予約", "楽天トラベル"],
   alternates: {
     canonical: "https://croud-travel.pages.dev/furusato-tax-top100-hidden-paradise-stay/",
   },
   openGraph: {
-    title: '【12/31締切】秘境百選の隠れ宿と源泉秘湯オーベルジュ×ふるさと納税厳選ガイド祖谷・高千穂・秋山郷',
+    title: '秘境百選の隠れ宿と源泉秘湯オーベルジュ×ふるさと納税厳選ガイド祖谷・高千穂・秋山郷',
     description: '日常を遠く離れた山深き日本の桃源郷！平家落人伝説の徳島「祖谷渓谷」、神話のふるさと宮崎「高千穂峡」、豪雪と秘湯の長野「信州秋山郷」。ケーブルカーで下る谷底露天風呂や極上宿坊を楽天ふるさと納税宿泊クーポンでお得に楽しむ完全ガイド。',
     url: 'https://croud-travel.pages.dev/furusato-tax-top100-hidden-paradise-stay/',
     siteName: '旅宿クラウド',
@@ -109,7 +109,7 @@ export default function FurusatoUpgradedPage() {
             <span>✨</span>
             <span>日本の秘境百選・桃源郷ステイ特集</span>
           </div>
-          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">【12/31締切】秘境百選の隠れ宿と源泉秘湯オーベルジュ×ふるさと納税厳選ガイド祖谷・高千穂・秋山郷</h1>
+          <h1 className="text-2xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">秘境百選の隠れ宿と源泉秘湯オーベルジュ×ふるさと納税厳選ガイド祖谷・高千穂・秋山郷</h1>
         <div className="my-2 flex items-center justify-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-bold bg-stone-800 text-amber-400 border border-amber-500/30">
             <span>PR</span>

@@ -356,7 +356,7 @@ export default function Page() {
                 <div className="text-stone-500 text-xs">楽天トラベルで対象宿の予約時にクーポンを適用して割引完了</div>
               </div>
             </div>
-            <p className="text-xs sm:text-sm text-stone-600">※2026年分のふるさと納税寄附期限は12月31日までです。返礼品の楽天トラベルクーポンは有効期限が最長3年間あるため、年末年始や来春の旅行にも余裕を持って活用いただけます。</p>
+            <p className="text-xs sm:text-sm text-stone-600">※2026年分の寄付は2026年12月31日で締め切られました。寄付済みの人はワンストップ申請書が2027年1月10日必着です。2027年分の寄付額・クーポン額面・在庫は断定せず、申込前に自治体ページで再確認してください（2027年1月1日確認）。</p>
           </div>
         </section>
 
