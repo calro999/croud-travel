@@ -23,7 +23,207 @@
         "開運 温泉"
       ],
       "updatedAt": "2027-01-01",
-      "hotels": []
+      "hotels": [
+        {
+          "hotelNo": "44250",
+          "hotelName": "下諏訪温泉　料理自慢の宿　梅月",
+          "rating": 4.71,
+          "minCharge": 22000,
+          "address": "長野県 諏訪郡下諏訪町3313",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44250/44250.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44250/44250_hu.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44250",
+          "catchCopy": "諏訪大社の厳かな初詣のあと、源泉かけ流しの湯と極上の美味に満たされる大人の隠れ家。",
+          "specialHighlight": "夕食は個室で、別注料理も豊富。源泉かけ流し貸切露天風呂で癒される大人だけの贅沢宿",
+          "expertReview": "凛とした新春の空気をまとう下諏訪の街で、心静かに初詣を済ませたなら、梅月への扉を叩こう。扉の向こうには、しっとりと肌を包み込む源泉かけ流しの貸切露天風呂が待っている。湯上がりには、地元の恵みを丁寧に仕立てた質量ともに見事な料理の数々が個室で供され、食通の大人たちの舌を深く唸らせる。寝具にそっと忍ばせられた湯たんぽの温もりに宿の人々の細やかな気配りを感じながら、旅の夜は静かに更けていく。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "13930",
+          "hotelName": "湯ノ本温泉　旅館　千石荘　＜壱岐島＞",
+          "rating": 4.67,
+          "minCharge": 7200,
+          "address": "長崎県 壱岐市勝本町湯本浦58",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13930/13930.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13930/13930_war.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13930",
+          "catchCopy": "一千七百年の湯煙と玄界灘の幸に満たされる壱岐の休日",
+          "specialHighlight": "新鮮な海の幸たっぷりのお料理と約1700年の歴史を持つ温泉が自慢♪庶民派のアットホーム宿です。",
+          "expertReview": "歴史の息吹を感じる勝本町の路地を抜け、暖簾をくぐれば、気さくな主人と女将の温もりが出迎えてくれます。西海の荒波が育んだ贅沢な海の幸を頬張り、約十七世紀もの古より湧き続ける名湯に身を委ねるひととき。初春の澄んだ空気が心地よい島時間を、心ゆくまで味わい尽くす旅へ出かけませんか。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "4719",
+          "hotelName": "草津温泉　湯宿　みゆき",
+          "rating": 4.6,
+          "minCharge": 12430,
+          "address": "群馬県 吾妻郡草津町482",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4719/4719.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4719/4719_heya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4719",
+          "catchCopy": "湯畑の湯煙香る路地裏で、三つの源泉を心ゆくまで巡る冬の休日。",
+          "specialHighlight": "草津温泉・湯畑徒歩3分｜3つの源泉と5つの無料貸切半露天風呂を楽しむ素泊まり宿",
+          "expertReview": "初詣の冷えた空気をまといながら石畳を踏みしめると、湯畑から立ち昇る白い湯煙が出迎えてくれる。歩いてわずか三分という好立地に佇む湯宿みゆきでは、館内にいながらにして三つの異なる源泉を贅沢に湯めぐりできる。誰にも邪魔されない五つの無料貸切半露天風呂に身を沈めれば、芯から体が温まり、新しい一年の穏やかな平穏と福を静かに呼び込んでくれる。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "130640",
+          "hotelName": "温泉旅館　福助",
+          "rating": 4.55,
+          "minCharge": 13200,
+          "address": "静岡県 下田市白浜2745-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130640/130640.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130640/130640_h.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130640",
+          "catchCopy": "白浜の海原から昇る初日の出と波音に包まれる朝",
+          "specialHighlight": "窓から白い砂浜、キラキラ光る海、朝日、波の音、海をいっぱい満喫でき、磯料理、部屋食の宿です。",
+          "expertReview": "障子を開ければ、伊豆白浜のまばゆい白砂と紺碧の海原が視界いっぱいに広がる。潮騒を枕に心地よい湯あみを楽しみ、波の音をBGMに地元の磯料理を部屋でじっくりと味わう。厳かな初詣の後に心身が深くほどけていく、新年を寿ぐにふさわしい特別な休日がここにある。",
+          "planHighlights": [
+            "天然温泉",
+            "安心の部屋食",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "6100",
+          "hotelName": "和銅鉱泉　薬師の湯　ゆの宿　和どう",
+          "rating": 4.53,
+          "minCharge": 4356,
+          "address": "埼玉県 秩父市黒谷813",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6100/6100.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6100/6100_ky.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D6100",
+          "catchCopy": "秩父の聖地で初詣を済ませ、自家源泉の温もりに心身を委ねる静謐な夜。",
+          "specialHighlight": "３年連続「楽天トラベルアワード」受賞。自家源泉「和銅鉱泉」は、身体がポカポカになると評判です♪",
+          "expertReview": "秩父の山懐に抱かれた和銅鉱泉の宿では、歴史ある社寺の厳かな参拝のあとに、肌を包み込むような自家源泉が待っている。湯上がりには、静かな客室で味わう土地の滋味豊かな膳が旅の余韻を深く染み込ませ、新たな一年の始まりを穏やかに祝う贅沢な時間が流れていく。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "31236",
+          "hotelName": "松之山温泉　酒の宿　玉城屋",
+          "rating": 4.47,
+          "minCharge": 21200,
+          "address": "新潟県 十日町市松之山湯本13",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31236/31236.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31236/31236_kan1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31236",
+          "catchCopy": "豪雪の秘境で日本三大薬湯と極上の酒ペアリングに酔いしれる夜",
+          "specialHighlight": "日本三大薬湯松之山温泉源泉かけ流し。酒に寄り添う雪国キュイジーヌとともに玉城屋だけのペアリング体験を",
+          "expertReview": "白銀の世界に包まれた松之山温泉の湯煙が、冷えた身体を芯からじんわりと解きほぐしていきます。日本三大薬湯の濃厚な源泉に浸かったあとは、雪国の豊かな食材と地酒が織りなす極上のペアリング体験へ。静寂に満ちた空間で、心身が研ぎ澄まされる贅沢なひとときが待っています。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "30940",
+          "hotelName": "極楽温泉　匠の宿",
+          "rating": 4.47,
+          "minCharge": 14300,
+          "address": "宮崎県 西諸県郡高原町蒲牟田7449",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30940/30940.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30940/30940_k.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30940",
+          "catchCopy": "霧島連山の麓、極楽温泉で清らかな湯煙に包まれる新春の休日",
+          "specialHighlight": "当館は新燃岳噴火による火砕流、土石流の危険地域外となっています。",
+          "expertReview": "新年のはじまりは、厳かな祈りと豊かな湯に満たされる宮崎・高原町の隠れ家へ。霧島の冷涼な空気が頬を撫でる中、名湯に身を委ねれば、心身の奥底からじんわりと温もりが染み渡ります。静寂に包まれた極上の湯浴みが、一年の良き幕開けをそっと祝福してくれます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "41382",
+          "hotelName": "日光温泉　日光千姫物語",
+          "rating": 4.46,
+          "minCharge": 19250,
+          "address": "栃木県 日光市安川町6-48",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41382/41382.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41382/41382_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D41382",
+          "catchCopy": "東照宮の静寂に包まれ、湯煙と懐石の香りに福をいただく初春のひととき。",
+          "specialHighlight": "訪れる旅人に「夢のような美しい物語」を。地元の厳選素材を使った本格懐石料理で料理自慢の宿です！",
+          "expertReview": "社寺の厳かな空気が残る日光の地に、温かなもてなしの物語を紡ぐ千姫物語。新春の澄み切った朝の光を浴びながら手をつなぎ神社仏閣へ詣でたあとは、旅人を優しく迎える名湯の湯浴みが待っています。料理長が腕を振るう地元の厳選素材を用いた本格懐石は、一口ごとに旬の滋味が広がり、一年の良き幕開けを鮮やかに彩ってくれます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "6008",
+          "hotelName": "川治温泉　祝い宿　寿庵（じゅあん）",
+          "rating": 4.42,
+          "minCharge": 9900,
+          "address": "栃木県 日光市川治温泉川治52",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6008/6008.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6008/6008_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D6008",
+          "catchCopy": "炭火の香ばしい湯気が立ち上る川治の里で、福を呼ぶ新春の湯浴みを満喫する。",
+          "specialHighlight": "26年5月新炭火ダイニング誕生！夕朝食4.6★2時間焼く絶品岩魚など”出来立て”にこだわる里山会席",
+          "expertReview": "鬼怒川の清流が織りなす渓谷の静けさに抱かれ、心身が解きほぐされていく。新春の澄んだ空気を吸い込みながら足を踏み入れると、囲炉裏の炭火から漂う香ばしい匂いが旅人の五感を優しく目覚めさせる。二時間じっくりと火を入れた岩魚は、箸を入れた瞬間にほどけるほど身が柔らかく、素朴ながらも滋味深い味わいが身体の芯まで染み渡る。湯煙がもうもうと立ち込める名湯に身を委ねれば、一年の平穏と新たな福を祈る清らかな時間が静かに満ちていく。",
+          "planHighlights": [
+            "天然温泉",
+            "季節の会席料理",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "5284",
+          "hotelName": "弥彦温泉　四季の宿　みのや",
+          "rating": 4.41,
+          "minCharge": 7700,
+          "address": "新潟県 西蒲原郡弥彦村弥彦２９２７－１",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5284/5284.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5284/5284_heya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5284",
+          "catchCopy": "厳かな彌彦神社の門前で霊峰を望み清らかな湯に浸かる新年",
+          "specialHighlight": "▽越後一の宮彌彦神社門前の宿★最上階にある展望風呂からは弥彦山を一望できる",
+          "expertReview": "凛とした新春の空気が社殿の森を渡る越後一の宮、彌彦神社のすぐ傍らに老舗の温もりを湛える宿があります。一歩館内に足を踏み入れれば、隅々まで磨き上げられた心地よい空間が旅人を迎えてくれます。最上階の展望風呂へ向かえば、雪化粧をまとった雄大な弥彦山が眼前に広がり、じんわりと身体の芯から温まる名湯が新年の清らかな始まりをそっと包み込んでくれます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "14068",
+          "hotelName": "富士山健康開運温泉　猫と犬の宿ペンションブルーポピー",
+          "rating": 4.3,
+          "minCharge": 7500,
+          "address": "山梨県 南都留郡富士河口湖町大石2123-87",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14068/14068.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14068/14068_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14068",
+          "catchCopy": "富士の懐に抱かれた霊峰の湯と愛おしい動物たちと迎える福寿の朝",
+          "specialHighlight": "☆ベストオブ旅の宿賞受賞の宿。犬と猫と泊まる宿。ママの健康料理。無料貸切温泉。",
+          "expertReview": "凛とした冬空に富士のシルエットが神々しく映える河口湖のほとり。ベストオブ旅の宿賞に輝く一軒家には、あたたかな笑顔の女将と愛らしい猫や犬たちが穏やかな時間を紡いでいます。芯から温まる無料の貸切温泉で一年の平穏を祈り、滋味あふれる手料理に心を満たす、至福の新春のひとときがここにあります。",
+          "planHighlights": [
+            "貸切風呂完備",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        }
+      ]
     },
     {
       "id": "jan-snow-viewing-onsen",
@@ -47,7 +247,224 @@
         "秘湯 雪見"
       ],
       "updatedAt": "2027-01-01",
-      "hotels": []
+      "hotels": [
+        {
+          "hotelNo": "32482",
+          "hotelName": "貸切露天風呂の宿　新潟・松之山温泉　山の森のホテル　ふくずみ",
+          "rating": 5.0,
+          "minCharge": 24350,
+          "address": "新潟県 十日町市松之山湯本1388-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32482/32482.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32482/32482_k.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D32482",
+          "catchCopy": "静寂の豪雪地帯で純白のヴェールに包まれる温かな湯のぬくもり。",
+          "specialHighlight": "深夜に星空が広がる貸切露天風呂は、２４時間無料で何度でも利用可能！もちろん雪見温泉も♪",
+          "expertReview": "木々が重い雪をまとう十日町の奥座敷。松之山の夜気はどこまでも澄み渡り、扉を開ければ湯気と冷気が織りなす白銀の世界が広がる。誰にも邪魔されない貸切露天風呂では、頭上に瞬く満天の星を見上げながら、体の芯からほどけていくような至福の湯あみを心ゆくまで愉しめる。",
+          "planHighlights": [
+            "貸切風呂完備",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "28764",
+          "hotelName": "中禅寺温泉　湖畔の見える露天風呂　日光山水",
+          "rating": 5.0,
+          "minCharge": null,
+          "address": "栃木県 日光市中宮祠2478",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28764/28764.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28764/28764_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28764",
+          "catchCopy": "白銀に包まれた中禅寺湖を望み、湯けむりに身を委ねる極上の冬時間。",
+          "specialHighlight": "日光中禅寺湖の目の前に建ち湖を一望できる宿。素朴な自然の味覚を用いた料理が好評！",
+          "expertReview": "木々が純白の衣装を纏う奥日光の冬。凛と冷えた空気を吸い込みながら一歩外へ踏み出すと、もうもうと立ち上る湯煙の向こうに、凍てつく中禅寺湖の大パノラマが広がります。肌を刺す寒さと、心の芯まで溶かすような温泉の温もりが最高のコントラストを描き出し、静寂に満ちた湖畔の絶景が訪れる者の心を深く満たします。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "106120",
+          "hotelName": "秘湯にごり湯の宿　渓雲閣",
+          "rating": 4.53,
+          "minCharge": 13612,
+          "address": "栃木県 那須塩原市湯本塩原37",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/106120/106120.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/106120/106120_spa.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D106120",
+          "catchCopy": "白銀の静寂に包まれ、乳白色の湯に身を委ねる極上の冬時間。",
+          "specialHighlight": "硫黄の香り漂う秘湯にごり湯！展望風呂や無料の貸切露天風呂からの四季絶景！食事お部屋出し料理も絶品！",
+          "expertReview": "戸外の冷気が頬を撫でる中、雪景色に染まる露天風呂へと足を踏み入れる。満ち足りた乳白色の湯に肩まで浸かれば、鼻腔をくすぐる濃厚な硫黄の香りと共に、芯からじんわりと温もりが染み渡っていく。湯煙の向こうに広がる木々のモノトーンの絶景を眺めながら過ごすひとときは、旅人だけが許された至高の贅沢そのものである。湯上がりには、卓上に並ぶ滋味豊かな旬の料理と豊富に取り揃えられた銘酒の数々に舌鼓を打ち、冷えた夜の気配さえも心地よい酔いへと溶けていく。",
+          "planHighlights": [
+            "貸切風呂完備",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "5650",
+          "hotelName": "塩原温泉　やまの宿　下藤屋",
+          "rating": 4.52,
+          "minCharge": 18150,
+          "address": "栃木県 那須塩原市湯本塩原11",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5650/5650.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5650/5650_bath.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5650",
+          "catchCopy": "舞い散る雪と乳白色の湯が織りなす塩原の冬景色",
+          "specialHighlight": "平成温泉旅館番付にも掲載された栃木県を代表する　にごり湯の温泉です。",
+          "expertReview": "栃木県を代表する名湯、塩原温泉の奥座敷に身を委ねる。シンと静まり返った山間に純白の雪が積もり、煌めく湯気立ち昇る露天風呂へと誘われる。肌にまとわりつくような濃厚なにごり湯に肩まで浸かれば、冷えた身体の芯からじんわりと温もりが染み渡っていく。手入れの行き届いた館内には心地よい静寂が満ち、心から安らぐ贅沢な冬の一夜が過ごせる。",
+          "planHighlights": [
+            "にごり湯名湯",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "37958",
+          "hotelName": "露天風呂のオーベルジュ　つつじとかえで",
+          "rating": 4.5,
+          "minCharge": 18500,
+          "address": "長野県 茅野市北山4035-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/37958/37958.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/37958/37958_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D37958",
+          "catchCopy": "舞い散る雪が湯面に溶ける、白銀の奥蓼科で味わう極上の温もり。",
+          "specialHighlight": "信州・掛け流しの天然温泉と料理の宿。『洋』の本館４室、『和』の別館離れの隠れ家２室。",
+          "expertReview": "八ヶ岳の麓、木々が静かに眠る深い雪景色の中へ足を踏み入れると、もうもうと立ち上る湯煙が冷えた空気に優しく溶けていく。離れの客室に用意された静寂の湯船に身を委ねれば、頭上には凍てついた冬空の星々が瞬き、しんしんと降る雪が周囲の音をすべて吸い込んでいく。芯から体が温まった後は、信州の豊かな恵みを独創的な皿へと昇華させた料理の数々が、旅人の五感を深く満たしてくれる。",
+          "planHighlights": [
+            "天然温泉",
+            "本格フレンチ",
+            "離れの隠れ宿"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "8400",
+          "hotelName": "信州乗鞍高原温泉　濁り湯・掛け流し　温泉宿けやき山荘",
+          "rating": 4.48,
+          "minCharge": 6900,
+          "address": "長野県 松本市安曇鈴蘭4254-5",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8400/8400.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8400/8400_heya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8400",
+          "catchCopy": "古民家の温もりに抱かれ、純白の乗鞍で乳白色の湯に身を委ねる静寂のひととき。",
+          "specialHighlight": "江戸時代の古民家を移築しました、温泉は白い濁り湯です。上高地への駐車場までは１５分と便利です",
+          "expertReview": "江戸時代の息吹を伝える古民家の梁が重厚な趣を醸す山荘へ足を踏み入れれば、外の世界は音のない銀世界。窓の外に広がる木々の梢から粉雪が舞い散る中、湯船に満ちる純白の濁り湯へと静かに身を沈める。芯から身体が温まる贅沢な掛け流しの湯は、湯上がりの肌を優しく包み込み、澄んだ冬の夜空には星々が冴え渡る。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "9154",
+          "hotelName": "万座温泉　万座ホテルジュラク",
+          "rating": 4.42,
+          "minCharge": 14000,
+          "address": "群馬県 吾妻郡嬬恋村万座温泉",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9154/9154.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9154/9154_lob.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9154",
+          "catchCopy": "標高千八百メートルの白銀世界、乳白色の湯に身を委ねる至福の雪見露天。",
+          "specialHighlight": "乳白色の露天風呂「空噴（からぶき）」を望む圧倒的な開放感！オールインクルーシブで優雅な温泉ステイ",
+          "expertReview": "木立を抜ける冷たい風が頬を刺す極寒の朝、湯気煙る乳白色の露天風呂に肩まで浸かれば、全身がじんわりとほどけていく。標高の高い山あいに佇む万座ホテルジュラクでは、眼下に広がる空噴の壮大な雪景色を独り占めできる。ロッジ風の温もりある館内に入れば、きめ細やかなおもてなしが旅人を優しく包み込み、心身ともに満たされる優雅な冬のひとときが流れていく。",
+          "planHighlights": [
+            "にごり湯名湯",
+            "上質なラウンジ"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "32030",
+          "hotelName": "塩原温泉　奥塩原高原ホテル",
+          "rating": 4.39,
+          "minCharge": 12100,
+          "address": "栃木県 那須塩原市湯本塩原113-4",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32030/32030.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32030/32030_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D32030",
+          "catchCopy": "舞い散る雪と乳白色の硫黄泉が織りなす極上の冬景色",
+          "specialHighlight": "にごり湯(硫黄泉）掛流しの温泉が自慢です。　柔らかな木漏れ日と爽やかな風が渡る高原の温泉ホテル",
+          "expertReview": "木々が純白の衣をまとう奥塩原の高原に、もうもうと湯煙が立ち上る。冷え切った空気を胸いっぱいに吸い込みながら身を沈めれば、肌にまとわりつくような濃厚な硫黄のにごり湯が芯から温めてくれる。料理長が腕をふるう温かな馳走の数々も旅の夜を深く満たしていく。",
+          "planHighlights": [
+            "にごり湯名湯",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "56904",
+          "hotelName": "元湯大露天風呂　みやま荘",
+          "rating": 4.17,
+          "minCharge": 8800,
+          "address": "福島県 西白河郡西郷村真船馬立1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56904/56904.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56904/56904_ge.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D56904",
+          "catchCopy": "白銀の静寂に湯煙が舞い、三十人がゆったり浸かる東北随一の大露天風呂。",
+          "specialHighlight": "東北最南端の秘湯♪地域一大きい大露天風呂は、一度に30人ほど入れる広さで随一の開放感！",
+          "expertReview": "福島県の南端、深い森の懐に抱かれたみやま荘には、凛とした冬の空気が満ちている。雪化粧した木々を見上げる大露天風呂は、息をのむほどの開放感。こんこんと湧き出る熱い湯に肩まで浸かれば、冷えた頬を湯けむりが優しく撫でる。湯上がりには、ふっくらと炊き上がった土地の極上米が身体の芯まで染み渡る。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "67057",
+          "hotelName": "万座温泉　万座高原ホテル",
+          "rating": 4.06,
+          "minCharge": 3380,
+          "address": "群馬県 吾妻郡嬬恋村万座温泉",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67057/67057.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67057/67057_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67057",
+          "catchCopy": "標高千八百メートルの白銀世界で乳白色の湯けむりに包まれる極上の雪見露天",
+          "specialHighlight": "4種の源泉、8つの浴槽からなる露天風呂をお楽しみください。",
+          "expertReview": "木々が純白のドレスを纏う群馬・万座温泉の万座高原ホテルでは、標高の高さゆえの澄み切った冷気の中で湯浴みを堪能できる。敷地内から湧き出る四つの異なる源泉を引いた八つの浴槽は、それぞれに湯の色や肌触りが異なり、雪景色を眺めながら巡る湯めぐりは格別である。頬を刺す冬の風と身体の芯から温まる濃厚な硫黄泉のコントラストが、旅人の心を深く満たしていく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "9340",
+          "hotelName": "１１種類の貸切露天風呂　水上高原／奥利根温泉　ホテルサンバード",
+          "rating": 4.01,
+          "minCharge": 9900,
+          "address": "群馬県 利根郡みなかみ町藤原4957-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9340/9340.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9340/9340_rote.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9340",
+          "catchCopy": "純白の雪原に湯煙が立ち昇る、十一の露天風呂を巡る冬の特等席。",
+          "specialHighlight": "１１種の貸切露天風呂や滝を望む高台の露天風呂など湯めぐりを満喫！高原ＢＢＱプランも大人気！",
+          "expertReview": "群馬県みなかみ町の奥利根に位置するホテルサンバードでは、しんしんと降る雪を眺めながら極上の湯浴みが堪能できます。滝を望む高台の露天風呂や趣向を凝らした十一種類の貸切露天風呂を巡れば、心まで芯から温まります。豊富な雪上アクティビティで冬景色を全身で満喫したあとは、香ばしい高原BBQに舌鼓を打つ充実の休日が待っています。",
+          "planHighlights": [
+            "貸切風呂完備",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "28491",
+          "hotelName": "四季彩の宿　やまぶき",
+          "rating": 4.0,
+          "minCharge": 14000,
+          "address": "長野県 松本市安曇4297-10",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28491/28491.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28491/28491_heya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28491",
+          "catchCopy": "窓の外には息を呑む白銀のゲレンデ。白濁の湯に身を委ねる至福の雪見露天。",
+          "specialHighlight": "ゲレンデ目の前の温泉宿。白濁の源泉１００％かけ流し温泉と信州産あったかお食事をお楽しみ下さい。",
+          "expertReview": "木々の梢から舞い散る雪が、乳白色の湯面にふわりと溶けていく。長野の澄んだ冷気が頬を撫でる中、源泉１００％かけ流しの熱い湯に肩まで浸かれば、芯からじんわりと解きほぐされていくような感覚に包まれます。湯上がりには、香ばしい湯気をまとった信州の滋味豊かなごちそうが待っています。",
+          "planHighlights": [
+            "にごり湯名湯",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        }
+      ]
     },
     {
       "id": "jan-winter-delicacies-hotpot",
@@ -73,6 +490,168 @@
       "updatedAt": "2027-01-01",
       "hotels": [
         {
+          "hotelNo": "144993",
+          "hotelName": "湯平温泉　癒しの宿　鷹勝",
+          "rating": 4.85,
+          "minCharge": 21000,
+          "address": "大分県 由布市湯布院町湯平791",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/144993/144993.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D144993",
+          "catchCopy": "石畳の湯平に隠れ家を得て、玄界灘の極上魚を愛でる贅沢な夜",
+          "specialHighlight": "秘湯・秘境＜湯平温泉＞福岡市内・銀座に生け簀料理店と会員制寿司店を構える鷹勝の「和風旅館」。",
+          "expertReview": "石畳の坂道が夕闇に沈む頃、湯平の谷あいから立ち上る湯煙が旅人を優しく包み込む。福岡や銀座で美食家を唸らせる老舗が営むこの宿では、選び抜かれた旬の味覚が生け簀からそのまま膳へと昇り、圧倒的な鮮度と技で訪れる者の心を奪う。名湯に身を委ねたあと、静寂に満ちた和の空間で至福の美味を噛み締める、大人のための隠れ家である。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "108619",
+          "hotelName": "天然温泉　浜辺の宿あさひや",
+          "rating": 4.65,
+          "minCharge": 21450,
+          "address": "富山県 氷見市島尾2195",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108619/108619.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108619/108619_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D108619",
+          "catchCopy": "目の前に広がる冬の日本海、全六室の小宿で味わい尽くす極上の寒鰤づくし。",
+          "specialHighlight": "島尾海岸が目の前の天然温泉あさひや。6室の小宿だからできるこだわりの食材とおもてなしが好評です。",
+          "expertReview": "白波寄せる島尾海岸のすぐそばに佇む隠れ家では、しんしんと冷える冬の夜に心まで温まる天然温泉が旅人を迎える。扉を開ければ、富山湾の荒波が育て上げた寒鰤の舟盛りが圧倒的な存在感を放ち、脂の乗った極上の旨味が口いっぱいに広がる。わずか六つの客室だからこそ叶う、静寂と贅を極めた冬の美食旅がここにある。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "15063",
+          "hotelName": "源泉の一軒宿　ふくみつ華山温泉",
+          "rating": 4.63,
+          "minCharge": 16380,
+          "address": "富山県 南砺市川西588-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15063/15063.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15063/15063_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15063",
+          "catchCopy": "白銀の富山を潤す名湯と、心づくしのおもてなしに満たされる隠れ宿",
+          "specialHighlight": "★貸切風呂無料！★五箇山・白川郷・金沢に至近★金沢駅・福光駅送迎★露天風呂付客室７室★個室ダイニング",
+          "expertReview": "五箇山や白川郷の雪景色をめぐる旅の途次、静寂の地に佇む「ふくみつ華山温泉」へ足を踏み入れると、心まで芯から温まる極上の時間が始まります。自家源泉の湯煙が優しく包み込む露天風呂付客室では、窓の外に広がる冬木立の静けさを独り占めできます。旅人の心に寄り添う温かな配慮が行き届いた個室ダイニングでは、富山の豊かな大地が育んだ旬の美味が湯気を立ち上らせ、忘れられない冬の宵を彩ります。",
+          "planHighlights": [
+            "客室露天風呂",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "28350",
+          "hotelName": "山代温泉　たちばな四季亭",
+          "rating": 4.62,
+          "minCharge": 27312,
+          "address": "石川県 加賀市山代温泉万松園通16",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28350/28350.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28350/28350_lob.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28350",
+          "catchCopy": "明治元年の創業より受け継がれる加賀の老舗宿で、桐の香りと名湯に浸かる贅沢なひとときを。",
+          "specialHighlight": "明治元年創業の桐づくしの宿。温泉は歴史ある1号源泉使用。お部屋食の対応も可能です。",
+          "expertReview": "加賀の温泉街に暖簾を掲げる明治元年創業の老舗には、館内の至るところに職人技が光る桐の意匠が息づいています。歴史ある一号源泉から湧き出るやわらかな湯が肌を包み込み、旅の疲れを穏やかに解きほぐしていきます。世代を超えて心から寛げる温かなおもてなしに満ちた空間で、忘れられない冬の休日をお過ごしください。",
+          "planHighlights": [
+            "天然温泉",
+            "安心の部屋食",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "136004",
+          "hotelName": "料理の宿　ニュー太洋",
+          "rating": 4.62,
+          "minCharge": 9350,
+          "address": "千葉県 山武市本須賀3841-72",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136004/136004.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136004/136004_wa1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D136004",
+          "catchCopy": "九十九里の波打ち際まで歩数にしてわずかゼロ分、潮風香る大人の隠れ家",
+          "specialHighlight": "◆九十九里本須賀海岸徒歩0分◆低価格ですがお食事が高評価！夏はガーデンテラスで海鮮BBQが人気",
+          "expertReview": "玄関を一歩またげば、どこか懐かしい昭和の空気が旅人の心を優しく解きほぐす。目の前に広がる九十九里の荒波をすぐ間近に感じながら、驚くほど贅沢な海の幸に舌鼓を打つ夜が待っている。飾らない温もりと極上の食卓が交差する海岸沿いの特等席で、心満たされるひとときを。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "17490",
+          "hotelName": "湯田温泉　湯の宿　味の宿　梅乃屋",
+          "rating": 4.57,
+          "minCharge": 11550,
+          "address": "山口県 山口市湯田温泉4-3-19",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/17490/17490.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/17490/17490_so.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D17490",
+          "catchCopy": "ふぐの繊細な旨味と美肌の湯に浸かる贅沢な冬の夜",
+          "specialHighlight": "＼2025年・大浴場が新たに誕生／旬の味覚×源泉かけ流し美肌の湯を満喫♪＜食事高評価の宿＞",
+          "expertReview": "白壁の街並みに歴史が息づく湯田温泉にて、ふくの芳醇な香りが旅人の心を解きほぐす。新しく生まれ変わった大浴場へ足を運べば、とろりとした源泉が肌を優しく包み込み、日々の疲れが溶けていく。食材から調味料に至るまで細やかな心遣いが光る絶品料理を味わい、心身ともに満たされる静謐なひとときを堪能できる。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "72764",
+          "hotelName": "いわき湯本温泉　湯の宿　美笹",
+          "rating": 4.52,
+          "minCharge": 7700,
+          "address": "福島県 いわき市常磐湯本町吹谷70",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72764/72764.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72764/72764_gr.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72764",
+          "catchCopy": "湯煙立つトロントロンの名湯と温もりに満ちる小さな隠れ家",
+          "specialHighlight": "貸切入浴可☆お夕食と100％源泉かけ流しの泉質自慢、湯本で一番小さな宿",
+          "expertReview": "木造の温もりが優しく包み込む湯本で一番小さな宿には、旅人の心を解きほぐす静謐な時間が流れています。足を踏み入れれば、細やかな心遣いが光る清潔な館内に冷水やコーヒーの嬉しいサービスが。源泉100％かけ流しの湯は肌にまとわりつくようなトロントロンの質感で、体の芯からじんわりと温まります。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "108198",
+          "hotelName": "伊良湖温泉　浪漫の宿　井筒楼",
+          "rating": 4.5,
+          "minCharge": 15400,
+          "address": "愛知県 田原市福江町下地13",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108198/108198.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108198/108198_kya.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D108198",
+          "catchCopy": "築百五十年の文化財で潮風を感じながら新鮮な海の幸を頬張る夜",
+          "specialHighlight": "国の登録有形文化財指定。築150年の趣きの中、新鮮な海鮮を堪能。",
+          "expertReview": "国の登録有形文化財に指定された築百五十年の歴史ある空間には、時間の流れが緩やかに感じられます。木造建築特温もりに包まれた館内を歩けば、どこか懐かしい郷愁へと誘われます。伊良湖の豊かな海が育んだ新鮮な魚介を心ゆくまで味わい、愛らしい看板猫との心温まる出会いが旅の記憶をより一層色鮮やかに彩ります。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "11366",
+          "hotelName": "月岡温泉　湯あそび宿　曙",
+          "rating": 4.5,
+          "minCharge": 5693,
+          "address": "新潟県 新発田市月岡温泉552-4",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11366/11366.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11366/11366_war.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D11366",
+          "catchCopy": "硫黄の香るエメラルドグリーンの湯に身を委ね、心づくしの美味に酔いしれる夜",
+          "specialHighlight": "日本海の旬の幸を一品一品手作りでもてなす純和風のお宿",
+          "expertReview": "微かに白濁した神秘的な湯が満ちる月岡温泉の夜。一歩館内に足を踏み入れれば、温かな笑顔と心地よい静寂が旅人を包み込みます。日本海の荒波が育んだ極上の旬味を職人の技が一品ずつ丁寧に仕立て、五感を満たす至福のひとときが静かに流れていきます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
           "hotelNo": "50838",
           "hotelName": "伊良湖温泉　和味の宿　角上楼",
           "rating": 4.46,
@@ -90,6 +669,41 @@
             "上質な客室空間"
           ],
           "addedAt": "2027-01-01 00:17"
+        },
+        {
+          "hotelNo": "12573",
+          "hotelName": "潮騒の宿　丸徳",
+          "rating": 4.38,
+          "minCharge": 7800,
+          "address": "茨城県 ひたちなか市磯崎町4318",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12573/12573.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12573/12573_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12573",
+          "catchCopy": "荒磯を渡る潮風と濃厚なあんこうの旨みに酔いしれる夜",
+          "specialHighlight": "常陸牛サーロイン陶板焼き料理とあんこうフルコースあん肝ソテー料理・海鮮料理あわびソテー・キンキ煮！",
+          "expertReview": "常陸の海原を間近に望む潮騒の宿丸徳では、冬の訪れとともに至高の味覚が主役となります。あんこうの身から肝まで余すことなく堪能できる贅沢なフルコースに加え、香ばしく焼き上げられた常陸牛サーロインが旅の夜を深く彩ります。窓の外に広がる波音を聞きながら、心身が解きほぐされる極上のひとときを過ごせます。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "20589",
+          "hotelName": "氷見温泉郷　くつろぎの宿　うみあかり",
+          "rating": 4.35,
+          "minCharge": 20900,
+          "address": "富山県 氷見市宇波10-1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20589/20589.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20589/20589_hon.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20589",
+          "catchCopy": "冬色の富山湾と立山連峰を望み、脂の乗った氷見の寒ブリに舌鼓を打つ極上の時間。",
+          "specialHighlight": "朝夕に輝く富山湾の海や雄大な立山連峰の自然の景色の中で氷見の海の幸・山の幸を堪能。",
+          "expertReview": "冬の冷たい潮風が富山湾の波を白く染める頃、氷見の海は最も艶やかな季節を迎える。全館から見渡す雄大な立山連峰の雪景色は、窓辺に広がる一枚の屏風絵のよう。改装された真新しい客室には木の香りがほのかに漂い、乳幼児連れの家族でも我が家のようにくつろげる温かな空気が満ちている。夕餉の膳には、身が引き締まり濃厚な脂を蓄えた寒ブリのしゃぶしゃぶが湯気を立て、心までとろけるような至福の余韻を残していく。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
         }
       ]
     },
@@ -115,7 +729,224 @@
         "露天風呂 サウナ"
       ],
       "updatedAt": "2027-01-01",
-      "hotels": []
+      "hotels": [
+        {
+          "hotelNo": "70790",
+          "hotelName": "河口湖温泉寺　露天風呂の宿　夢殿",
+          "rating": 5.0,
+          "minCharge": 38500,
+          "address": "山梨県 南都留郡富士河口湖町船津6677",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70790/70790.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70790/70790_w.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70790",
+          "catchCopy": "厳冬の富士が魅せる静謐な絶景と、心までほどける極上の湯宿。",
+          "specialHighlight": "全客室露天風呂付き。大切なあの方をおもてなしする心の離れ家へ。",
+          "expertReview": "凛とした冬の空気が河口湖の湖畔を包み込む頃、門をくぐった先には贅沢な離れの空間が広がります。全客室に備えられた露天風呂から見上げる星空は驚くほど近く、肌を刺す冷気の中で湯煙に包まれる時間は何物にも代えがたい心地よさをもたらしてくれます。",
+          "planHighlights": [
+            "客室露天風呂",
+            "離れの隠れ宿"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "9104",
+          "hotelName": "洲本温泉　淡路インターナショナルホテル　ザ・サンプラザ　＜淡路島＞",
+          "rating": 4.48,
+          "minCharge": 17050,
+          "address": "兵庫県 洲本市小路谷1279-13",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9104/9104.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9104/9104_w.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9104",
+          "catchCopy": "紀淡海峡の潮風を胸いっぱいに吸い込み、蒼海と溶け合う極上のととのいへ。",
+          "specialHighlight": "海を一望するオーシャンビューに包まれ、四季の移ろいを五感で味わう、特別な旅を。洲本温泉うるおいの湯。",
+          "expertReview": "目の前に果てしない海原が広がる淡路島の特等席で、波音を聞きながら心地よい熱気と冷気に身を委ねる。洲本温泉の柔らかな湯に浸かったあとは、瀬戸内の豊かな恵みが詰まった極上の美食がテーブルを彩り、心身ともに深い充足感で満たされていく。",
+          "planHighlights": [
+            "天然温泉",
+            "オーシャンビュー"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "67210",
+          "hotelName": "蔵王温泉　たかみや瑠璃倶楽リゾート　‐ＲＵＲＩＫＵＲＡ　ＲＥＳＯＲＴ‐",
+          "rating": 4.44,
+          "minCharge": 25250,
+          "address": "山形県 山形市蔵王温泉三度川1118-7",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67210/67210.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67210/67210_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67210",
+          "catchCopy": "白銀の蔵王で雪風を浴び、名湯の温もりに心酔する極上のひととき。",
+          "specialHighlight": "〜名湯一門　高見屋〜　蔵王温泉に佇む、雄大な景色と山形の美食を満喫する高原のリゾート。",
+          "expertReview": "木々の梢を揺らす冷たい山風が火照った肌を撫で、蔵王の厳しくも美しい自然と一体になるような深いととのいが訪れる。湯煙がもうもうと立ち上る天然温泉に身を委ねたあとは、山形の風土が育んだ極上のしゃぶしゃぶが待っている。心身の隅々まで満たされる冬の高原リゾート。",
+          "planHighlights": [
+            "天然温泉",
+            "季節の会席料理",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "9598",
+          "hotelName": "草津温泉　草津ナウリゾートホテル",
+          "rating": 4.43,
+          "minCharge": 20800,
+          "address": "群馬県 吾妻郡草津町草津白根750",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9598/9598.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9598/9598_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9598",
+          "catchCopy": "白根山の冷涼な風が火照った肌を撫でる、森の隠れ家サウナ",
+          "specialHighlight": "自然豊かな森に囲まれたリゾートホテル。草津の名湯と高原ならではのアクティビティが一度に満喫できる。",
+          "expertReview": "標高千メートルの深い森に抱かれた高原リゾート。木々のざわめきに耳を澄ませながらサウナで汗を流した後は、草津白根の豊かな自然が放つキリッとした冷気が全身を包み込みます。万代鉱源泉から引いた肌ざわり柔らかな天然温泉へと体を沈めれば、芯からほどけていくような至福の解放感に満たされます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "183865",
+          "hotelName": "象潟モンゴルヴィレッジバイガル",
+          "rating": 4.4,
+          "minCharge": null,
+          "address": "秋田県 にかほ市象潟町冠石下63-3",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183865/183865.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D183865",
+          "catchCopy": "冬枯れの日本海を望むゲルで、心ほどける温もりと出会う。",
+          "specialHighlight": "象潟海水浴場が目の前！夕陽と潮騒に囲まれたモンゴル遊牧民の宿",
+          "expertReview": "秋田の荒涼とした冬景色の中、日本海を望む象潟海水浴場にモンゴルの伝統住居ゲルが佇む。一歩足を踏み入れれば、木製の梁が醸す温もりの空間が広がり、冷え切った身体を芯から解きほぐしてくれる。夕暮れ時には日本海に沈む茜色の夕陽が水平線を染め上げ、夜のとばりと共に馬頭琴の物悲しくも美しい調べが心地よく響き渡る。鳥海山の冬山を巡った旅人たちを優しく包み込む、唯一無二の異国情緒に満ちた北国の隠れ家である。",
+          "planHighlights": [
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "191906",
+          "hotelName": "塩原温泉　露天風呂付きヴィラ　紅葉（くれは）",
+          "rating": 4.39,
+          "minCharge": 29200,
+          "address": "栃木県 那須塩原市上塩原22",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/191906/191906.jpg",
+          "roomImageUrl": "",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D191906",
+          "catchCopy": "那須の森深い静寂に包まれ、極上の熱気と冷気を行き来するヴィラ滞在。",
+          "specialHighlight": "２００平米を誇るゆったりとした間取りが印象的なメゾネットタイプのラグジュアリーヴィラ。",
+          "expertReview": "広大なメゾネット空間には、誰にも邪魔されないプライベートサウナと岩盤浴が息づいています。心地よい発汗のあとは、塩原の大気がもたらすキリッとした冷気浴で全身が目覚める快感を堪能。客室を彩る贅沢な天然温泉の湯煙が旅の疲れを優しく解きほぐし、大切な人と過ごす冬の夜をドラマチックに演出してくれます。",
+          "planHighlights": [
+            "客室露天風呂",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "109464",
+          "hotelName": "芦別温泉スターライトホテル＆おふろｃａｆｅ星遊館　満天の星空×サウナリゾート",
+          "rating": 4.32,
+          "minCharge": 9875,
+          "address": "北海道 芦別市旭町油谷1",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109464/109464.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109464/109464_twn.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D109464",
+          "catchCopy": "極寒の空気と極上の熱気が交差する、満天の星空を仰ぐサウナリゾート。",
+          "specialHighlight": "おふろcafeでのんびり！星空露天風呂と３種のサウナでととのう旅を♪　空知・旭川・富良野美瑛観光に！",
+          "expertReview": "北海道芦別の澄み切った冬空の下、氷点下の冷気が火照った体を心地よく包み込む。豊かな自然に囲まれたオープンエアの露天風呂では、宝石を散りばめたような満天の星が頭上に広がり、心身が深くほどけていく。個性豊かなサウナで極限まで温まった後の外気浴は、ここでしか味わえない至福のディープリラックスへと誘う。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "137357",
+          "hotelName": "露天風呂の宿　九条",
+          "rating": 4.3,
+          "minCharge": 6000,
+          "address": "静岡県 賀茂郡南伊豆町下賀茂121",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/137357/137357.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/137357/137357_wa.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D137357",
+          "catchCopy": "青野川の冷涼な風が火照った肌を撫でる、南伊豆の隠れ家温泉リゾート。",
+          "specialHighlight": "豊かな大自然に囲まれた南伊豆◇みなみの桜と菜の花で有名な青野川沿いに佇む下賀茂温泉の小さな温泉民宿",
+          "expertReview": "豊かな緑に抱かれた下賀茂温泉の一角、青野川のせせらぎが聞こえる小さな宿。芯から温まる天然温泉で満たされた後には、南伊豆ならではの澄み切った冬の冷気が待っています。心身が解きほぐされるような極上のととのい体験が、ここにはあります。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "108787",
+          "hotelName": "水上温泉　ＫＫＲ水上　水明荘（国家公務員共済組合連合会水上保養所）",
+          "rating": 4.21,
+          "minCharge": 8800,
+          "address": "群馬県 利根郡みなかみ町大穴859",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108787/108787.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108787/108787_kan.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D108787",
+          "catchCopy": "利根川の雪景色と樽サウナ、極上の湯けむりが誘う白銀の隠れ家。",
+          "specialHighlight": "KKR宿泊施設は国家公務員共済組合連合会が組合員等の利用を目的として運営しています。一般の方も宿泊可",
+          "expertReview": "利根川の豊かなせせらぎを望むみなかみの大自然に抱かれ、心身が芯から解きほぐされる白銀のひととき。香り高い本格樽サウナでたっぷりと汗を流したあとは、冷たい利根の冷気で一気にクールダウン。貸切風呂のやわらかな天然温泉に身を委ねれば、雪深い冬の寒ささえも心地よい至福のヴェールへと変わります。湯上がりには、ふっくらと炊き上がった絶品の新潟コシヒカリが五感を優しく満たし、静寂に包まれた夜の帳が極上のととのいへと誘います。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "28442",
+          "hotelName": "那須温泉　ホテル・フロラシオン那須",
+          "rating": 4.19,
+          "minCharge": 3810,
+          "address": "栃木県 那須郡那須町高久丙1796",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28442/28442.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28442/28442_furo.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28442",
+          "catchCopy": "標高の澄んだ冷気が火照った肌を撫でる、那須高原の本格サウナリゾート。",
+          "specialHighlight": "那須の滞在型ホテルへようこそ〜高原の自然に囲まれて、温泉とお食事をご堪能いただけます。",
+          "expertReview": "木立を抜ける白樺の風が心地よい那須高原に、心身を解き放つ極上の空間が広がります。豊かな自然に抱かれた温泉では、心地よいぬる湯が身体を芯から温め、サウナ後の火照った肌を優しく包み込みます。窓の外に広がる雄大な四季の景色を眺めながら、ただ静かに深呼吸をするだけの贅沢な時間が流れていきます。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "166345",
+          "hotelName": "わたり温泉鳥の海",
+          "rating": 4.07,
+          "minCharge": 13200,
+          "address": "宮城県 亘理郡亘理町荒浜築港通り41-2",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/166345/166345.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/166345/166345_kan1.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D166345",
+          "catchCopy": "太平洋の潮風と湯煙が包む冬の絶景サウナリゾート",
+          "specialHighlight": "刻々と変化する＜景色＞と＜波音＞に癒される、当館自慢「絶景露天」",
+          "expertReview": "荒浜の海岸線に立つわたり温泉鳥の海では、刻々と表情を変える太平洋の大パノラマを眺めながら極上の外気浴に浸ることができます。満天の星と波音を全身で感じた後は、旅人の心を温める絶品のしゃぶしゃぶと香ばしい煮魚に舌鼓を打つ贅沢な夜が待っています。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        },
+        {
+          "hotelNo": "7249",
+          "hotelName": "湯ノ浦温泉　汐の丸　瀬戸内の水軍浪漫をたどる宿",
+          "rating": 4.04,
+          "minCharge": 5100,
+          "address": "愛媛県 今治市湯ノ浦30番地",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7249/7249.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7249/7249_twn.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7249",
+          "catchCopy": "瀬戸の潮風と名湯が誘う、水軍浪漫の温もり。",
+          "specialHighlight": "全面滑りづらい畳敷の大浴場でお子様・シニアもご安心！地元名物〈宝楽焼き〉や〈鯛めし〉なども大好評。",
+          "expertReview": "今治の穏やかな潮の香りが漂う湯ノ浦温泉。歴史の浪漫を宿すこの地で、心まで解きほぐされるような極上の湯浴みが待っています。館内へ一歩足を踏み入れると、どこか懐かしい温もりに包まれ、畳敷きの心地よい大浴場では、素足のまま瀬戸内の名湯をしみじみと味わうことができます。お腹を満たすのは、香ばしく焼き上げられた名物の宝楽焼きや滋味豊かな鯛めし。土地の恵みを五感で堪能する、忘れられない旅のひとときがここにあります。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-01 09:17"
+        }
+      ]
     }
   ]
 }

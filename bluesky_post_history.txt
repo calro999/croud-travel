@@ -605,3 +605,4 @@ showcase_fukui
 monthly-feature-january-snow-view-onsen-guide
 showcase_miyazaki
 monthly-hotel-january-winter-delicacies-hotpot-ryokan-50838
+showcase_kanagawa
