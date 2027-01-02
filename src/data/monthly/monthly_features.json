@@ -260,6 +260,24 @@
           "addedAt": "2027-01-01 15:17"
         },
         {
+          "hotelNo": "147700",
+          "hotelName": "小浜温泉　湯宿　蒸気家",
+          "rating": 4.26,
+          "minCharge": 6000,
+          "address": "長崎県 雲仙市小浜町北本町14-7",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147700/147700.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147700/147700_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147700",
+          "catchCopy": "もうもうと立ち昇る湯煙の街で、琥珀色の恵みに身を委ねる新年。",
+          "specialHighlight": "小浜の中でも濃いといわれるかけ流しの源泉。温泉蒸気の蒸し風呂＆素材の旨みが引き立つ蒸釜料理体験も♪",
+          "expertReview": "橘湾の潮風が通り抜ける小浜温泉の街並みに、勢いよく白煙を上げる湯宿 蒸気家。一歩足を踏み入れれば、大地の底から湧き出る温泉の熱量が肌を包み込みます。濃密な源泉を湛えるかけ流しの湯で芯から温まったあとは、もうもうと上がる温泉蒸気を利用した蒸し釜料理体験へ。地元の食材を仕込み、蓋を開けた瞬間に広がる香ばしい湯気と素材そのものの旨みが、旅の夜を豊かに彩ります。初詣の清らかな余韻のまま、心も体もほどける至福の湯浴みが待っています。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-02 12:17"
+        },
+        {
           "hotelNo": "19431",
           "hotelName": "箱根湯本温泉　箱根路開雲",
           "rating": 4.15,
@@ -1065,6 +1083,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2027-01-02 10:34"
+        },
+        {
+          "hotelNo": "14026",
+          "hotelName": "和倉温泉　味な宿　宝仙閣",
+          "rating": 4.16,
+          "minCharge": 5500,
+          "address": "石川県 七尾市和倉町ヨ部19番地２",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14026/14026.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14026/14026_bath.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14026",
+          "catchCopy": "七尾湾の穏やかな潮風を感じながら能登の旬を味わう和みの温泉宿",
+          "specialHighlight": "能登半島の旬の幸と良質の温泉で至福の時間が過ごせる家庭的な宿",
+          "expertReview": "七尾湾の景色を一望する広々とした客室に身を委ねれば、旅の疲れが波音とともに溶けてゆく。能登半島の豊かな自然が育んだ海の幸を心ゆくまで堪能したあとは、良質な温泉がじんわりと身体を包み込む。温かなもてなしと極上の美味が、冬の旅情を深く満たしてくれる。",
+          "planHighlights": [
+            "天然温泉",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-02 12:17"
         }
       ]
     },
