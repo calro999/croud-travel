@@ -319,6 +319,7 @@
 - [OKINAWA 観光名所・名物グルメ・人気温泉ホテル完全ガイド](https://croud-travel.pages.dev/prefectures/okinawa/)
 
 ## 最新厳選宿・観光ルポ記事
+- [白川郷ライトアップは予約なしで入れない？1月11・17・24・31日と宿の組み方](https://croud-travel.pages.dev/posts/january-february-shirakawago-snow-lightup-takayama-okuhida-hotels-guide/): 飛騨高山温泉　高山グリー・飛騨花里の湯　高山桜庵（・ヒルトン高山リゾート（旧 ほか（岐阜県）
 - [さっぽろ雪まつりの宿、中心部が空いていない…2月4〜11日で泊まる場所の分け方](https://croud-travel.pages.dev/posts/february-hokkaido-sapporo-snow-festival-otaru-jozankei-hotels-guide/): ＪＲタワーホテル日航札幌・札幌グランドホテル・京王プラザホテル札幌 ほか（北海道）
 - [2027年分のふるさと納税、旅行クーポンは早めに決める？申請書の期限も](https://croud-travel.pages.dev/posts/furusato-kakekomi-2026-guide/): ふるさと納税 2027年分の計画ガイド（全国）
 - [【全国花見旅行】桜前線に合わせた特等席で桜を愛でる厳選名宿ガイド](https://croud-travel.pages.dev/posts/hanami-2027-japan-cherry-blossom-sakura-view-hotels-hub-guide/): 全国花見フラッグシップ厳選名宿10選（全国）
@@ -378,4 +379,3 @@
 - [【冬の国内旅行2026-2027】雪見温泉とイルミネーションの楽しみ方！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/winter-yukimi-onsen-illumination-guide/): 雪見温泉＆イルミネーション厳選名宿5選（全国）
 - [【2027年GW・北海道花見ホテル】五稜郭1,500本桜＆松前城へ！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/hanami-2027-hokkaido-hakodate-goryokaku-matsumae-sapporo-sakura-hotels-guide/): 湯の川温泉　平成館　しおさい亭　別館花月・ラビスタ函館ベイＡＮＮＥＸ（共立リゾート） ほか厳選5宿（北海道）
 - [【2027年春・北陸甲信越の絶景桜】金沢兼六園・高遠城址公園・国宝松本城へ！おすすめ温泉宿ガイド](https://croud-travel.pages.dev/posts/hanami-2027-hokuriku-koshinetsu-kenrokuen-takato-takada-sakura-hotels-guide/): 金沢白鳥路　ホテル山楽・ホテル日航金沢 ほか厳選5宿（石川県）
-- [【神奈川の花見温泉】小田原城・鎌倉・箱根強羅！桜を愛でる厳選宿5選](https://croud-travel.pages.dev/posts/hanami-2027-kanagawa-hakone-kamakura-odawara-sakura-onsen-hotels-guide/): 箱根湯本温泉　天成園・鎌倉プリンスホテル ほか厳選5宿（神奈川県）
