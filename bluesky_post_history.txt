@@ -611,3 +611,4 @@ showcase_fukui
 monthly-hotel-january-sauna-onsen-winter-retreat-70790
 showcase_wakayama
 monthly-hotel-january-hatsumode-onsen-retreat-44250
+showcase_ishikawa
