@@ -22,7 +22,7 @@
         "正月 温泉宿",
         "開運 温泉"
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "hotels": [
         {
           "hotelNo": "44250",
@@ -294,6 +294,24 @@
             "上質な客室空間"
           ],
           "addedAt": "2027-01-01 18:18"
+        },
+        {
+          "hotelNo": "51177",
+          "hotelName": "皆生温泉　芙蓉別館",
+          "rating": 4.13,
+          "minCharge": 8415,
+          "address": "鳥取県 米子市皆生温泉3-14-10",
+          "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/51177/51177.jpg",
+          "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/51177/51177_room.jpg",
+          "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D51177",
+          "catchCopy": "日本海の潮風を感じる皆生温泉で、源泉掛け流しの湯に身を委ねる贅沢な新春。",
+          "specialHighlight": "【全室禁煙】絶景を見下ろすお風呂は源泉掛け流しで、広々とした内湯のほか露天やサウナも完備。",
+          "expertReview": "冬の日本海から吹く澄んだ風の向こうに、湯煙がもうもうと立ち上る。弓ヶ浜の穏やかな景観を見下ろす皆生温泉 芙蓉別館では、良質な源泉掛け流しの湯が心身をじんわりと解きほぐしてくれる。広々とした内湯から露天風呂へと続く湯巡りは、新しい一年の始まりにふさわしい清らかな時間を約束する。",
+          "planHighlights": [
+            "源泉かけ流し",
+            "上質な客室空間"
+          ],
+          "addedAt": "2027-01-02 00:17"
         }
       ]
     },
@@ -318,7 +336,7 @@
         "にごり湯 雪見",
         "秘湯 雪見"
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "hotels": [
         {
           "hotelNo": "32482",
@@ -632,7 +650,7 @@
         "とらふぐ 温泉宿",
         "あんこう鍋 宿"
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "hotels": [
         {
           "hotelNo": "144993",
@@ -945,7 +963,7 @@
         "バレルサウナ 温泉",
         "露天風呂 サウナ"
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "hotels": [
         {
           "hotelNo": "70790",
